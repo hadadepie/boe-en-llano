@@ -80,6 +80,28 @@ def test_titular_corto(simplificado, esperado):
     assert resumir.titular_corto(simplificado) == esperado
 
 
+@pytest.mark.parametrize("simplificado, esperado", [
+    # Real Decreto-ley 44/2026 (BOE-A-2026-24700): la materia (jornada, duelo) quedaba tras «…».
+    ("Se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto "
+     "Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado "
+     "Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y "
+     "reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir "
+     "y de nacimiento y cuidado del menor.",
+     "Se modifican, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de "
+     "fallecimiento…"),
+    # Fuera «aprobado por…»; si ya cabe, no se reordena.
+    ("Se modifica el Reglamento General de Circulación, aprobado por Real Decreto 1428/2003, de 21 de "
+     "noviembre, en materia de protección a usuarios vulnerables de la vía.",
+     "Se modifica el Reglamento General de Circulación, en materia de protección a usuarios vulnerables de la vía."),
+    # Sin coma, «en materia de» es parte del nombre citado: no se mueve.
+    ("Se modifica el texto refundido de las disposiciones legales de la Comunidad Autónoma de Galicia en materia "
+     "de tributos cedidos por el Estado, para ampliar las deducciones autonómicas por alquiler de vivienda.",
+     "Se modifica el texto refundido de las disposiciones legales de la Comunidad Autónoma de Galicia en materia de tributos…"),
+])
+def test_titular_corto_pone_delante_la_materia(simplificado, esperado):
+    assert resumir.titular_corto(simplificado) == esperado
+
+
 def test_titular_corto_no_pasa_del_maximo_ni_anade_palabras():
     largo = ("Se modifican el Real Decreto 956/2017, de 3 de noviembre, por el que se establece el marco "
              "regulador de ayudas a las organizaciones profesionales del sector de la pesca y de la acuicultura, "

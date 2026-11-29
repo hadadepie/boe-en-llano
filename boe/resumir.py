@@ -131,10 +131,29 @@ def titular_corto(titular, maximo=MAX_TITULAR_CORTO):
     t = re.sub(rf"\b(recursos?)(?: contencioso-administrativos?)?(?: (?:n\.º )?{_REFERENCIA})?,? interpuestos? por .+? contra ", r"\1 contra ", t)
     # Acuerdos internacionales: ", hecho en Madrid el 3 y 4 de agosto de 2026" fuera.
     t = re.sub(r", hech[oa] en [^.;]+? el [^.;]+?\d{4}(?=[.;]|$)", "", t)
+    # Con qué norma se aprobó un texto citado: "el Reglamento del IRPF, aprobado por el Real Decreto 439/2007," fuera.
+    t = re.sub(rf", aprobad[oa]s? por (?:el |la )?{_RANGO_APROBADO} {_REFERENCIA}(?:,(?= y ))?", "", t)
     t = re.sub(r"\s+,", ",", t).strip()
     if not t.endswith((".", "…")):
         t += "."
+    if len(t) > maximo:
+        t = _materia_delante(t)
     return _cortar(t, maximo)
+
+
+_RANGO_APROBADO = r"(?:Real Decreto Legislativo|Decreto Legislativo|Real Decreto|Decreto|Ley Orgánica|Ley|Orden)"
+
+
+def _materia_delante(t):
+    """'Se modifican A y B, en materia de X.' -> 'Se modifican, en materia de X, A y B.'
+
+    Solo cuando el titular no cabe: lo que cambia (la materia) suele ir al final y el corte lo
+    escondería tras «…». Mismas palabras, otro orden. Con «, en materia de» (con coma), que se
+    refiere a la modificación; sin coma suele ser parte del nombre de la norma citada."""
+    m = re.match(r"^(Se modifican?) (.+?), (en materia de .+?)\.$", t)
+    if not m or ", en materia de " in m.group(2):
+        return t
+    return f"{m.group(1)}, {m.group(3)}, {m.group(2)}."
 
 
 # ---------- Párrafos numerados ----------
