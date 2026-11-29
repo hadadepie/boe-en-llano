@@ -3,6 +3,18 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 29/11/2026
+Arreglos de claridad tras la revisión de la web (sin cambiar ningún dato; nota en «Correcciones» de la web):
+- Titulares cortos (`boe.resumir.titular_corto`): fuera «, aprobado por el Real Decreto Legislativo N/AAAA» y, si
+  el titular no cabe, «Se modifica(n) A, en materia de X» pasa a «Se modifica(n), en materia de X, A» (mismas
+  palabras). Cambian 47 titulares de la legislatura; el del RDL 42/2026 pasa de «…aprobado por el Real Decreto
+  Legislativo…» a «Se modifican, en materia de adaptación y reducción de jornada, de permisos por duelo…». Las
+  frases `textos_oficiales.objeto` no sirven aquí: los reales decretos-ley de la semana no la tienen.
+- «¿Quién decidió?» de la portada: decretos-ley «pendientes de convalidar en el Congreso (tiene 30 días hábiles)»
+  si todos siguen en plazo (`congreso.estado`); las decisiones de tribunales, aparte y explicadas.
+- Ficha y portada: «Lo que dice la propia norma en su preámbulo»; la etiqueta de impacto lleva «(estimación)» y
+  enlaza a `como.html#clasificacion`; `dinero.html` aclara que «presupuestado frente a gastado» pendiente es del Estado.
+
 ## Hecho el 26/11/2026
 Importes de los créditos extraordinarios y suplementos (prioridad 5, pieza 2): `boe/importes_creditos.py` (importe
 con su unidad, a dónde va por la clasificación económica, avisos), página de revisión interna
@@ -39,7 +51,7 @@ recuadro de la portada; Sankey de los Presupuestos (`boe/hacienda.py`, `exportar
 paralela) y llamada de prueba de la ejecución presupuestaria (3.9).
 
 ## Correcciones registradas (también en la web)
-Validador (miles con espacio y números con letra); sumario (cuarta estructura: 12 días y 10 normas perdidas en sep-oct); RDL 26 y 27/2026 (votados por llamamiento, aparecían «sin datos»). 24/11/2026: textos que daban a entender fichas de IA publicadas; sección T sin barra en el gráfico; RDL 8/2023 publicado como derogado por empate (el BOE publicó su convalidación); RDL 24, 25, 28 y 29/2026 «sin votación» (los decidió la Diputación Permanente); decretos-ley de 2023–2026 «pendientes» y sin voto por grupos. 25/11/2026: la Guía decía que «qué pasó después» solo cubría normas desde el 26/08/2026 (también 2023); fechas de «qué ha pasado después» sin año; «PSOE votaron» con un solo grupo; la nota de los tribunales decía que las sentencias del Constitucional «aún no se recogen». Sin nota en la web: un commit de documentación se llevó cambios a medias de otra sesión en `web/como.html` (deshecho y rehecho antes de subir).
+Validador (miles con espacio y números con letra); sumario (cuarta estructura: 12 días y 10 normas perdidas en sep-oct); RDL 26 y 27/2026 (votados por llamamiento, aparecían «sin datos»). 24/11/2026: textos que daban a entender fichas de IA publicadas; sección T sin barra en el gráfico; RDL 8/2023 publicado como derogado por empate (el BOE publicó su convalidación); RDL 24, 25, 28 y 29/2026 «sin votación» (los decidió la Diputación Permanente); decretos-ley de 2023–2026 «pendientes» y sin voto por grupos. 25/11/2026: la Guía decía que «qué pasó después» solo cubría normas desde el 26/08/2026 (también 2023); fechas de «qué ha pasado después» sin año; «PSOE votaron» con un solo grupo; la nota de los tribunales decía que las sentencias del Constitucional «aún no se recogen». Sin nota en la web: un commit de documentación se llevó cambios a medias de otra sesión en `web/como.html` (deshecho y rehecho antes de subir). 29/11/2026: claridad de titulares, «¿Quién decidió?», el preámbulo, la etiqueta de impacto y la nota final de `dinero.html` (ver «Hecho el 29/11/2026»).
 
 ## Trabajo hecho del 23 al 24/11/2026 (antiguos «Próximos pasos»)
 1. ~~Cerrar mejora 5~~ Hecho: `boe.legislatura` (819 días revisados). Cifras al día en el punto 16 (53 convalidados, 14 derogados, 5 sin votación; el «empate» del RDL 8/2023 era un error: el BOE publicó su convalidación).
