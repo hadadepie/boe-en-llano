@@ -216,3 +216,16 @@ def test_completar_cambia_solo_las_que_no_lo_tienen(tmp_path, monkeypatch):
     norma = json.loads((tmp_path / "normas" / "BOE-A-2024-00001.json").read_text(encoding="utf-8"))
     assert len(norma["cambia"]) == 3
     assert guardar.completar_cambia(tmp_path) == 0
+
+
+def test_corrige_lee_la_norma_corregida_del_analisis_del_boe():
+    import xml.etree.ElementTree as ET
+    raiz = ET.fromstring("""<documento><analisis><referencias><anteriores>
+      <anterior referencia="BOE-A-2023-16821" orden="2120"><palabra codigo="201">CORRECCIÓN de errores</palabra>
+        <texto>del Real Decreto 676/2023, de 18 de julio</texto></anterior>
+      <anterior referencia="BOE-A-2023-16821" orden="2121"><palabra codigo="201">CORRECCIÓN de errores</palabra><texto>repetida</texto></anterior>
+      <anterior referencia="---" orden="1"><palabra>CORRECCIÓN de erratas</palabra><texto>sin id del BOE</texto></anterior>
+      <anterior referencia="BOE-A-2020-1" orden="2"><palabra>MODIFICA</palabra><texto>no es corrección</texto></anterior>
+    </anteriores></referencias></analisis></documento>""")
+    assert guardar.corrige_de_raiz(raiz) == [
+        {"id": "BOE-A-2023-16821", "relacion": "Corrección de errores", "texto": "del Real Decreto 676/2023, de 18 de julio"}]

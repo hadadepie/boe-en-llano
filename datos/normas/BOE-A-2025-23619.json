@@ -61,5 +61,12 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "corrige": [
+    {
+      "id": "BOE-A-2025-13147",
+      "relacion": "Corrección de errores",
+      "texto": "del Real Decreto 532/2025, de 24 de junio"
+    }
+  ]
 }

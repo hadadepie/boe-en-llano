@@ -4,6 +4,12 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+Correcciones de errores del BOE enlazadas: campo `corrige` (`guardar.corrige_de_raiz`, de
+`analisis/referencias/anteriores` con palabra «CORRECCIÓN de errores/erratas»; solo en las correcciones; las ya
+guardadas, con `python -m boe.guardar --corrige`: 169, sin descargar nada) y `exportar.enlazar_correcciones` (fecha y
+titular de la corregida y `corregida_por` en ella). 164 de errores y 5 de erratas; 153 corregidas están en nuestros
+datos. En la web: tira «Norma corregida → Corrección» y correcciones en «¿Qué ha pasado después?» y «Después». Las normas
+corregidas de tipo «otra» (p. ej. acuerdos internacionales) siguen sin tira; su «¿Qué ha pasado después?» sí lo dice.
 «Correcciones» como línea de tiempo (`como.js`, `pintarCorrecciones`): cada `<li>` de `como.html#correcciones` lleva
 `data-tipo` (novedad, correccion, mejora; puesto a mano leyendo las 50 entradas: 28, 13 y 9) y, si una novedad incluye
 una corrección, `data-tambien="correccion"` (6). `tests/test_web.py` exige el tipo en cada entrada nueva.

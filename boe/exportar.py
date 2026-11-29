@@ -699,9 +699,28 @@ def norma_para_web(n):
         "textos_oficiales": n.get("textos_oficiales") or {},
         "creditos": n.get("creditos") or [],
         "vida": n.get("vida"),
+        "corrige": n.get("corrige") or None,
         "cambios": n.get("cambios"),
         "tramitacion": n.get("tramitacion"),
     }
+
+
+def enlazar_correcciones(normas):
+    """Une cada corrección de errores o erratas con la norma que corrige (campo «corrige», del XML del BOE):
+    a la corrección le añade fecha y titular de la corregida si está en nuestros datos (sección I de la
+    legislatura) y a la corregida, «corregida_por» con cada corrección. Las corregidas de fuera solo llevan
+    el identificador y el texto del BOE («del Real Decreto 676/2023, de 18 de julio»)."""
+    por_id = {n["id"]: n for n in normas}
+    for n in normas:
+        for c in n.get("corrige") or []:
+            original = por_id.get(c["id"])
+            if original:
+                c["fecha"] = original["fecha"]
+                c["titular"] = original["titular"]
+                original.setdefault("corregida_por", []).append({"id": n["id"], "fecha": n["fecha"], "relacion": c["relacion"]})
+    for n in normas:
+        if n.get("corregida_por"):
+            n["corregida_por"].sort(key=lambda c: (c["fecha"], c["id"]))
 
 
 def construir(carpeta_datos=CARPETA_DATOS):
@@ -728,6 +747,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
     votaciones_leyes = leer_votaciones_leyes(carpeta_datos)
     enlazar_votaciones_leyes(normas, votaciones_leyes)
     enlazar_importes_creditos(normas, leer_importes_creditos(carpeta_datos))
+    enlazar_correcciones(normas)
 
     lista_ediciones = ediciones(dias, normas, convalidaciones=convalidaciones)
     seguimiento = seguimiento_semanas(normas, legislatura)

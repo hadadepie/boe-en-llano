@@ -1026,16 +1026,26 @@ function preguntaDespues(n) {
   const t = n.tramitacion;
   const partes = [];
   const detalle = [];
+  // Sus correcciones de errores o erratas, del BOE del día (exportar.enlazar_correcciones): se saben aunque el
+  // BOE no tenga versión consolidada.
+  const corregida = n.corregida_por || [];
+  const idsCorreccion = new Set(corregida.map((c) => c.id));
   if (v && v.consolidada) {
-    // Las sentencias del Constitucional ya van aparte, con su fecha y su resultado.
+    // Las sentencias del Constitucional ya van aparte, con su fecha y su resultado; las correcciones, también.
     const conSentencia = new Set((n.sentencias_tc || []).map((s) => s.id));
-    const despues = (v.despues || []).filter((h) => !conSentencia.has(h.id));
-    if (despues.length || !(n.sentencias_tc || []).length) partes.push(despues.length
+    const despues = (v.despues || []).filter((h) => !conSentencia.has(h.id) && !idsCorreccion.has(h.id));
+    if (despues.length || !((n.sentencias_tc || []).length || corregida.length)) partes.push(despues.length
       ? despues.map((h) => `${relacionLegible(n, h)}${h.fecha ? ` (${fechaCorta(h.fecha)} ${h.fecha.slice(0, 4)})` : ""}`).join(" · ") + "." // con año: hay normas de 2023 y 2024
       : "Nada por ahora, según el BOE.");
     detalle.push(lineaTiempoVida(n));
   } else if (!t) {
-    partes.push("Sin datos: el BOE no tiene (todavía) una versión consolidada de esta norma.");
+    partes.push(corregida.length ? "El BOE no tiene (todavía) una versión consolidada: de otros cambios, sin datos."
+      : "Sin datos: el BOE no tiene (todavía) una versión consolidada de esta norma.");
+  }
+  if (corregida.length) {
+    partes.unshift(corregida.map((c) => `${c.relacion === "Corrección de erratas" ? "Se corrigen erratas" : "Se corrigen errores"} (${fechaCorta(c.fecha)} ${c.fecha.slice(0, 4)})`).join(" · ") + ".");
+    detalle.push(el("ul", { clase: "lista-sentencias" }, ...corregida.map((c) => el("li", {},
+      `${c.relacion}, publicada el ${fechaMedia(c.fecha)}: `, el("a", { href: `#${c.id}`, texto: "ver la corrección" })))));
   }
   if (t) {
     partes.push(/caducad/i.test(t.resultado || "") ? "Su tramitación como proyecto de ley caducó." : `Se tramita como proyecto de ley${t.resultado ? ` (${t.resultado})` : ""}.`);
@@ -1091,7 +1101,7 @@ function botonCompartir(n) {
 const ICONO_PASO = { hecho: "✓", pendiente: "…", no: "✕", neutro: "–", "sin-dato": "?", novedad: "•" };
 const ESTADO_PASO = { hecho: "hecho", pendiente: "pendiente", no: "resultado en contra", neutro: "sin votación o sin resultado", "sin-dato": "sin dato", novedad: "hay novedades" };
 
-const paso = (estadoPaso, nombre, detalle = "", ayuda = "", corto = nombre) => ({ estado: estadoPaso, nombre, detalle, ayuda, corto });
+const paso = (estadoPaso, nombre, detalle = "", ayuda = "", corto = nombre, enlace = null) => ({ estado: estadoPaso, nombre, detalle, ayuda, corto, enlace });
 const fechaPaso = (iso) => (iso ? `${fechaCorta(iso)} ${iso.slice(0, 4)}` : "");
 
 function pasoVigor(n) {
@@ -1174,6 +1184,12 @@ function pasoDespues(n) {
       : `${sentencias.length > 1 ? `${sentencias.length} sentencias o autos del Constitucional` : "sentencia del Constitucional"}: ${NOMBRE_RESULTADO_TC_FICHA[sentencias[0].resultado] || "ver la ficha"}${sentencias.length > 1 ? " y otros" : ""}`);
     cortos.push("Constitucional");
   }
+  const corregida = n.corregida_por || [];
+  if (corregida.length) {
+    const dias = diasEntre(n.fecha, corregida[0].fecha);
+    partes.push(`${corregida.length === 1 ? "se corrigen errores" : `se corrigen errores ${corregida.length} veces`} (${corregida.length === 1 ? "" : "la primera, "}${dias === 0 ? "el mismo día" : `${plural(dias, "día", "días")} después`})`);
+    cortos.push("corrección");
+  }
   if (v.consolidada) {
     const conSentencia = new Set(sentencias.map((x) => x.id));
     const hechos = (v.despues || []).filter((h) => !conSentencia.has(h.id) && !esDerogacionDelCongreso(n, h));
@@ -1181,11 +1197,16 @@ function pasoDespues(n) {
     for (const g of GRUPOS_DESPUES) {
       // Con sentencia del Constitucional ya contada, sus recursos no se repiten (no se pueden casar uno a uno).
       if (g.clave === "recurso" && sentencias.length) continue;
+      if (g.clave === "corrige" && corregida.length) continue; // ya contadas con su fecha, desde el BOE del día
       const ids = new Set(hechos.filter((h) => g.relaciones.includes(h.relacion)).map((h) => h.id || h.texto));
       if (ids.size) { partes.push(g.texto(ids.size, n)); cortos.push(g.corto); }
     }
   }
   const ayuda = v.consultado ? `Según la versión consolidada del BOE, consultada el ${fechaMedia(v.consultado)}. El detalle, en «¿Qué ha pasado después?».` : "";
+  if (partes.length && !v.consolidada && !sentencias.length) {
+    // Solo sabemos de sus correcciones: sin versión consolidada no sabemos si otra norma la ha cambiado.
+    return paso("novedad", "Después", `${partes.join("; ")}; de otros cambios, sin dato`, "Sin versión consolidada del BOE no sabemos si otra norma la ha cambiado.", `Después: ${cortos[0]}`);
+  }
   if (partes.length) {
     const mas = partes.length > MAX_PARTES_DESPUES ? "; y más en la ficha" : "";
     return paso("novedad", "Después", partes.slice(0, MAX_PARTES_DESPUES).join("; ") + mas, ayuda, `Después: ${cortos.slice(0, 2).join(", ")}`);
@@ -1194,7 +1215,24 @@ function pasoDespues(n) {
   return paso("sin-dato", "Después", "sin dato: el BOE aún no tiene su versión consolidada", "Sin versión consolidada del BOE no sabemos si otra norma la ha cambiado.", "Después: sin dato");
 }
 
+// Una corrección de errores o erratas: la norma corregida (enlazada a su ficha si está en nuestros datos o al BOE)
+// y cuándo se corrigió. El campo «corrige» sale del análisis del propio BOE.
+const diasEntre = (a, b) => Math.round((aFecha(b) - aFecha(a)) / 86400000);
+function pasosCorreccion(n) {
+  const c = (n.corrige || [])[0];
+  if (!c) return null;
+  const dentro = Boolean(c.fecha);
+  // El BOE la nombra «del Real Decreto 676/2023, de 18 de julio»: sin el «del» inicial.
+  const nombreBoe = (c.texto || c.id).replace(/^(del|de la|de los|de las|de)\s+/i, "");
+  const original = paso("hecho", "Norma corregida", dentro ? `${c.titular}, publicada el ${fechaPaso(c.fecha)}` : mayusculaInicial(nombreBoe), "", "Norma",
+    dentro ? `#${c.id}` : `https://www.boe.es/buscar/doc.php?id=${c.id}`);
+  const dias = dentro ? diasEntre(c.fecha, n.fecha) : null;
+  const corregida = paso("hecho", c.relacion, `${fechaPaso(n.fecha)}${dias != null ? `, ${plural(dias, "día", "días")} después` : ""}`, "", "Corrección");
+  return [original, corregida];
+}
+
 function pasosBase(n) {
+  if ((n.rango || "").startsWith("Corrección")) return pasosCorreccion(n);
   if (n.rango === "Real Decreto-ley") return pasosDecretoLey(n);
   if (n.ambito === "Estatal" && (n.rango === "Ley" || n.rango === "Ley Orgánica")) return pasosLey(n);
   if (n.decision === "autonomica") {
@@ -1209,7 +1247,8 @@ function pasosBase(n) {
 
 function pasosRecorrido(n) {
   const pasos = pasosBase(n);
-  return pasos ? [...pasos, pasoDespues(n)] : null;
+  if (!pasos) return null;
+  return (n.rango || "").startsWith("Corrección") ? pasos : [...pasos, pasoDespues(n)];
 }
 
 function recorrido(n, { compacto = false } = {}) {
@@ -1222,7 +1261,7 @@ function recorrido(n, { compacto = false } = {}) {
       el("span", { clase: "paso-icono", "aria-hidden": "true", texto: ICONO_PASO[p.estado] }),
       el("span", { clase: "paso-texto" },
         el("span", { clase: "paso-nombre", texto: compacto ? p.corto : p.nombre }),
-        p.detalle && !compacto ? el("span", { clase: "paso-detalle", texto: p.detalle }) : null,
+        p.detalle && !compacto ? el("span", { clase: "paso-detalle" }, p.enlace ? el("a", { href: p.enlace, texto: p.detalle }) : p.detalle) : null,
         el("span", { clase: "solo-lectores", texto: ` (${ESTADO_PASO[p.estado]})` })))));
   return el("div", { clase: "tira-caja" }, el("p", { clase: "tira-rango", texto: n.rango ? `${n.rango}: el recorrido` : "El recorrido" }), lista);
 }

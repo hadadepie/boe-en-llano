@@ -433,3 +433,16 @@ def test_cifras_portada_resume_el_informe_sin_cargarlo_entero():
                  "sentencias_tc": {"sentencias": 124, "nulidad": 68}}
     # Sin bloque de Presupuestos no se afirma «ninguna ley de Presupuestos».
     assert exportar.cifras_portada({})["leyes_presupuestos"] is None
+
+
+def test_enlazar_correcciones_une_correccion_y_norma_corregida():
+    original = {"id": "BOE-A-2023-1", "fecha": "2023-09-18", "titular": "Acuerdo"}
+    correccion = {"id": "BOE-A-2023-2", "fecha": "2023-10-10",
+                  "corrige": [{"id": "BOE-A-2023-1", "relacion": "Corrección de errores", "texto": "del Acuerdo"}]}
+    fuera = {"id": "BOE-A-2023-3", "fecha": "2023-10-11",
+             "corrige": [{"id": "BOE-A-2019-9", "relacion": "Corrección de erratas", "texto": "de la Ley 1/2019"}]}
+    exportar.enlazar_correcciones([original, correccion, fuera])
+    assert correccion["corrige"][0]["fecha"] == "2023-09-18" and correccion["corrige"][0]["titular"] == "Acuerdo"
+    assert original["corregida_por"] == [{"id": "BOE-A-2023-2", "fecha": "2023-10-10", "relacion": "Corrección de errores"}]
+    # La corregida de fuera de nuestros datos solo lleva lo que dice el BOE.
+    assert "fecha" not in fuera["corrige"][0]

@@ -5,6 +5,7 @@ Uso:
     python -m boe.guardar 2026-11-16 2026-11-20   # un rango (ambos incluidos)
     python -m boe.guardar --textos                # recalcula objeto, entrada en vigor, competencia, tribunales y créditos
     python -m boe.guardar --cambia                # añade «cambia» (qué normas cambia) a las guardadas sin ese campo
+    python -m boe.guardar --corrige               # añade «corrige» (qué norma corrige) a las correcciones sin ese campo
 
 Qué se guarda (versionado en Git):
     datos/recuentos.json          {"2026-11-20": {"1": 27, "2A": 12, ...}, ...}
@@ -85,6 +86,7 @@ def metadatos_de_xml(xml):
         "url_eli": _texto(meta, "url_eli"),
         "materias": [m.text.strip() for m in raiz.findall("analisis/materias/materia") if m.text],
         "cambia": cambia_de_raiz(raiz),
+        **({"corrige": corrige} if (corrige := corrige_de_raiz(raiz)) else {}),
     }
 
 
@@ -106,6 +108,21 @@ def cambia_de_raiz(raiz):
             vistas.add(clave)
             cambia.append({"id": clave[0], "relacion": relacion.capitalize()})
     return cambia
+
+
+def corrige_de_raiz(raiz):
+    """Qué norma corrige esta, si es una corrección de errores o de erratas: [{"id", "relacion", "texto"}].
+
+    Sale del análisis del propio BOE («CORRECCIÓN de errores» / «CORRECCIÓN de erratas» con la referencia de la
+    norma corregida), más fiable que casar títulos. Solo con identificador del BOE; una por norma y relación."""
+    vistas, corrige = set(), []
+    for a in raiz.findall("analisis/referencias/anteriores/anterior"):
+        palabra = (a.findtext("palabra") or "").strip()
+        clave = (a.get("referencia"), palabra.upper())
+        if _ID_BOE.match(clave[0] or "") and clave[1].startswith("CORRECCIÓN") and clave not in vistas:
+            vistas.add(clave)
+            corrige.append({"id": clave[0], "relacion": palabra.capitalize(), "texto": (a.findtext("texto") or "").strip()})
+    return corrige
 
 
 def texto_de_xml(xml):
@@ -349,6 +366,22 @@ def completar_cambia(carpeta_datos=CARPETA_DATOS):
     return completadas
 
 
+def completar_corrige(carpeta_datos=CARPETA_DATOS):
+    """Añade «corrige» a las correcciones de errores o erratas guardadas sin ese campo (desde el XML en crudo;
+    solo lo descarga si falta). Las demás normas no llevan el campo. Devuelve cuántas completa."""
+    carpeta_datos = Path(carpeta_datos)
+    completadas = 0
+    for archivo in sorted((carpeta_datos / "normas").glob("*.json")):
+        norma = json.loads(archivo.read_text(encoding="utf-8"))
+        if "corrige" in norma or not (norma.get("rango") or "").startswith("Corrección"):
+            continue
+        xml = descargar.descargar_norma_xml(norma["id"], carpeta=carpeta_datos / "crudo" / "normas")
+        norma["corrige"] = corrige_de_raiz(ET.fromstring(xml))
+        escribir_json(archivo, norma)
+        completadas += 1
+    return completadas
+
+
 def main():
     parser = argparse.ArgumentParser(description="Descarga y guarda días del BOE.")
     parser.add_argument("desde", nargs="?", help="AAAA-MM-DD")
@@ -357,9 +390,14 @@ def main():
                         help="releer los sumarios ya guardados y corregir recuentos y normas")
     parser.add_argument("--textos", action="store_true",
                         help="recalcular objeto, entrada en vigor, competencia y tribunales de todas las normas (desde datos/crudo/)")
+    parser.add_argument("--corrige", action="store_true",
+                        help="añadir qué norma corrige cada corrección de errores o erratas guardada sin ese campo (desde datos/crudo/)")
     parser.add_argument("--cambia", action="store_true",
                         help="añadir qué normas cambia cada una a las guardadas sin ese campo (desde datos/crudo/)")
     args = parser.parse_args()
+    if args.corrige:
+        print(f"Correcciones completadas: {completar_corrige()}")
+        return
     if args.cambia:
         print(f"Normas completadas: {completar_cambia()}")
         return
