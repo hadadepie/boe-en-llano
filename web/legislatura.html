@@ -27,8 +27,8 @@
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=a127b9ac4f" defer></script>
-  <script src="informe.js?v=80e7d09b34" defer></script>
-  <script src="legislatura.js?v=c18b2c3593" defer></script>
+  <script src="informe.js?v=8bd9e34b96" defer></script>
+  <script src="legislatura.js?v=db0778e91a" defer></script>
 </head>
 <body>
   <a class="saltar" href="#informe">Saltar a la legislatura</a>
@@ -54,6 +54,10 @@
   <main class="contenedor">
     <h1 class="titulo-pagina">La legislatura</h1>
     <p class="ayuda">Toda la legislatura, no una semana: quién aprobó cada norma, qué hicieron con ellas el Congreso y el Senado, y qué pasó después. Se cuenta lo publicado, sin valorar las normas. El dinero y los tribunales tienen página propia (<a href="dinero.html">«El dinero público»</a> y <a href="tribunales.html">«Los tribunales»</a>); el método, en <a href="como.html">«Cómo se ha hecho»</a>.</p>
+    <ul class="ideas-fijas" aria-label="Para leer las cifras">
+      <li><strong>Más normas no es mejor gobierno.</strong> Se cuenta lo publicado, no su calidad.</li>
+      <li><strong>Legislar no es aplicar.</strong> Una norma puede necesitar desarrollo, dinero o que otra administración la ejecute.</li>
+    </ul>
     <nav class="indice-pagina" aria-label="En esta página">
       <a href="#informe">Quién decidió</a>
       <a href="#vigencia">Cuándo entran en vigor</a>
@@ -66,8 +70,14 @@
 
     <section id="informe" class="bloque-periodico" aria-labelledby="t-informe" hidden>
       <h2 id="t-informe" class="titulillo">Quién decidió</h2>
+      <div class="esencial">
+        <p id="esencial-informe" class="esencial-texto"></p>
+        <div class="grafico grafico-quien"><canvas id="grafico-quien" role="img" aria-label="Barras horizontales con las normas del Estado de la legislatura según quién las aprobó"></canvas></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> cuenta normas publicadas, no su importancia ni si se cumplen: una ley de cientos de artículos y una orden de trámite cuentan una vez cada una.</p>
+      <details class="mas-detalle">
+      <summary>Más detalle: el recuento completo, mes a mes y por tema</summary>
       <p id="informe-resumen" class="lectura"></p>
-      <div class="grafico grafico-quien"><canvas id="grafico-quien" role="img" aria-label="Barras horizontales con las normas del Estado de la legislatura según quién las aprobó"></canvas></div>
       <dl id="informe-categorias" class="categorias-informe"></dl>
 
       <h3 class="subtitulo-grafico">Mes a mes</h3>
@@ -80,9 +90,25 @@
       <p class="nota">Cada barra es un tema y suma el 100 %: qué parte de sus normas fueron leyes de las Cortes, reales decretos-ley o reales decretos. El tema lo asignan reglas sobre el título y las materias oficiales, y puede fallar.</p>
       <div class="grafico grafico-temas-via"><canvas id="grafico-temas-via" role="img" aria-label="Barras horizontales al 100 % con la parte de cada tema que fue ley, real decreto-ley o real decreto"></canvas></div>
 
-      <h3 id="vigencia" class="subtitulo-grafico">Cuánto tiempo hay para adaptarse</h3>
+      <details class="tabla-datos">
+        <summary id="resumen-leyes">Ver las leyes de la legislatura</summary>
+        <div class="desplazable"><table id="tabla-leyes" class="tabla-legislatura"></table></div>
+      </details>
+      <p id="informe-nota" class="nota"></p>
+      <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a> (sumarios y textos de la sección I).</p>
+    </section>
+
+    <section id="vigencia" class="bloque-periodico" aria-labelledby="t-vigencia" hidden>
+      <h2 id="t-vigencia" class="titulillo">Cuándo entran en vigor</h2>
+      <div class="esencial"><p id="esencial-vigencia" class="esencial-texto"></p></div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> entrar en vigor no es aplicarse: una norma puede necesitar después un reglamento, dinero o que otra administración la ejecute.</p>
+      <details class="mas-detalle">
+      <summary>Más detalle: por tipo de norma y por ministerio</summary>
+      <h3 class="subtitulo-grafico">Cuánto tiempo hay para adaptarse</h3>
       <p id="lectura-vigencia" class="lectura"></p>
-      <p class="nota">Lo que dice el párrafo de entrada en vigor de cada norma (la regla general; algunas tienen excepciones). Es un dato, no una valoración: hay motivos legítimos para que una norma se aplique enseguida. Las normas cuyo párrafo no se ha encontrado no cuentan en el porcentaje.</p>
+      <p class="nota">Lo que dice el párrafo de entrada en vigor de cada norma (la regla general; algunas tienen excepciones). Es un dato, no una valoración: hay motivos legítimos para que una norma entre en vigor enseguida. Las normas cuyo párrafo no se ha encontrado no cuentan en el porcentaje.</p>
       <div class="grafico grafico-vigencia"><canvas id="grafico-vigencia" role="img" aria-label="Barras horizontales al 100 % con cuándo entran en vigor las normas de cada tipo"></canvas></div>
 
       <h3 id="vigencia-ministerios" class="subtitulo-grafico">Cuánto tiempo deja cada ministerio</h3>
@@ -90,16 +116,17 @@
       <p id="nota-vigencia-ministerios" class="nota"></p>
       <div class="grafico grafico-vigencia-ministerios"><canvas id="grafico-vigencia-ministerios" role="img" aria-label="Barras horizontales al 100 % con cuándo entran en vigor los reales decretos y órdenes de cada ministerio"></canvas></div>
 
-      <details class="tabla-datos">
-        <summary id="resumen-leyes">Ver las leyes de la legislatura</summary>
-        <div class="desplazable"><table id="tabla-leyes" class="tabla-legislatura"></table></div>
-      </details>
-      <p id="informe-nota" class="nota"></p>
       <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a> (el párrafo de entrada en vigor de cada norma).</p>
     </section>
 
     <section id="legislatura" class="bloque-periodico" aria-labelledby="t-legislatura">
       <h2 id="t-legislatura" class="titulillo">Qué pasó con los decretos-ley</h2>
+      <div class="esencial"><p class="esencial-texto"><span id="esencial-legislatura"></span> <span id="esencial-tramitados"></span></p></div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> que el Congreso convalide un decreto-ley, o que un grupo vote sí, no dice si la norma es buena ni si ya se aplica.</p>
+      <details class="mas-detalle">
+      <summary>Más detalle: temas, tamaño, votos por grupo y todas las votaciones</summary>
       <p id="legislatura-resumen" class="lectura"></p>
 
       <h3 class="subtitulo-grafico">De qué trataban</h3>
@@ -139,10 +166,19 @@
       </details>
       <p id="legislatura-nota" class="nota"></p>
       <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, datos abiertos de votaciones</a>, <a href="https://www.congreso.es/es/opendata/iniciativas">Congreso, datos abiertos de iniciativas</a> y <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a>.</p>
     </section>
 
     <section id="senado" class="bloque-periodico" aria-labelledby="t-senado" hidden>
       <h2 id="t-senado" class="titulillo">Las leyes: votación y Senado</h2>
+      <div class="esencial">
+        <p id="esencial-senado" class="esencial-texto"></p>
+        <div class="grafico grafico-senado-leyes"><canvas id="grafico-senado-leyes" role="img" aria-label="Barras horizontales con las leyes que llegaron al Senado según lo que hizo con ellas y lo que aceptó después el Congreso"></canvas></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> que un grupo vote sí no dice si la ley es buena, y que el Constitucional admita un conflicto no dice quién tiene razón.</p>
+      <details class="mas-detalle">
+      <summary>Más detalle: votos por grupo, el Senado ley a ley y los conflictos</summary>
       <div id="bloque-grupos-leyes" hidden>
         <h3 class="subtitulo-grafico">Cómo votó cada grupo las leyes</h3>
         <p id="lectura-grupos-leyes" class="lectura"></p>
@@ -156,7 +192,6 @@
 
       <h3 class="subtitulo-grafico">Qué hizo el Senado con las leyes</h3>
       <p id="lectura-senado-leyes" class="lectura"></p>
-      <div class="grafico grafico-senado-leyes"><canvas id="grafico-senado-leyes" role="img" aria-label="Barras horizontales con las leyes que llegaron al Senado según lo que hizo con ellas y lo que aceptó después el Congreso"></canvas></div>
       <details class="tabla-datos">
         <summary id="resumen-senado-leyes">Ver los textos</summary>
         <div class="desplazable"><table id="tabla-senado-leyes" class="tabla-legislatura"></table></div>
@@ -173,11 +208,17 @@
         <div class="desplazable"><table id="tabla-senado" class="tabla-legislatura"></table></div>
       </details>
       <p id="senado-nota" class="nota"></p>
-      <p class="como-calcula"><a href="como.html#conflictos">Cómo se calcula</a></p>
+      <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a> · <a href="como.html#conflictos">los conflictos</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.senado.es/web/relacionesciudadanos/datosabiertos/catalogodatos/index.html">Senado, datos abiertos</a>, <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, datos abiertos de votaciones</a> y <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a>.</p>
     </section>
 
     <section id="despues" class="bloque-periodico" aria-labelledby="t-despues" hidden>
       <h2 id="t-despues" class="titulillo">Qué pasó después: normas cambiadas o derogadas</h2>
+      <div class="esencial"><p id="esencial-despues" class="esencial-texto"></p></div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> que una norma se cambie no significa que estuviera mal: muchas se escriben para ajustarse cada año o cuando cambian las circunstancias.</p>
+      <details class="mas-detalle">
+      <summary>Más detalle: por tipo de norma, las más cambiadas y las normas anteriores</summary>
       <p id="lectura-despues" class="lectura"></p>
       <p class="nota">Una norma puede cambiarse después (otra norma modifica, añade o suprime artículos, o alarga un plazo) o derogarse: dejar de estar en vigor, entera o en parte. Solo se sabe de las normas que el BOE <span data-termino="legislación consolidada">consolida</span>, porque es en la legislación consolidada donde apunta, para cada una, qué otras la cambiaron. No consolida muchas órdenes y resoluciones de trámite ni las leyes y decretos que solo modifican otras normas: su contenido pasa a la norma que cambian. Cambiarse no dice nada malo de una norma: muchas se escriben para ajustarse cada año o según cambian las circunstancias.</p>
       <h3 class="subtitulo-grafico">Qué pasó con cada tipo de norma</h3>
@@ -196,10 +237,16 @@
       </details>
       <p id="despues-nota" class="nota"></p>
       <p class="como-calcula"><a href="como.html#vida">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a> (legislación consolidada).</p>
     </section>
 
     <section id="correcciones" class="bloque-periodico" aria-labelledby="t-correcciones" hidden>
       <h2 id="t-correcciones" class="titulillo">Cuántas veces se corrige lo publicado</h2>
+      <div class="esencial"><p id="esencial-correcciones" class="esencial-texto"></p></div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> más correcciones no indican peor trabajo por sí solas: depende de cuánto y qué publica cada órgano, y el BOE no dice si es una errata o un error de fondo.</p>
+      <details class="mas-detalle">
+      <summary>Más detalle: por órgano y las normas corregidas</summary>
       <p id="lectura-correcciones" class="lectura"></p>
       <p class="nota">Cuando una norma sale en el BOE con un error, el órgano que la aprobó publica una <span data-termino="corrección de errores">corrección de errores</span> con el texto bueno. Puede ser una errata menor (una letra, una fecha, la remisión a otro artículo) o un error en una cifra o en un anexo: el BOE no dice de qué tipo es en un dato aparte, y aquí no se valora. Una tasa más alta no significa normas peores: depende también de cuántas normas publica cada órgano y de lo largas que son.</p>
       <h3 class="subtitulo-grafico">Correcciones por cada 100 normas que publica cada órgano</h3>
@@ -210,6 +257,8 @@
       </details>
       <p id="correcciones-nota" class="nota"></p>
       <p class="como-calcula"><a href="como.html#correcciones-errores">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a> (sección I, rango «Corrección (errores o erratas)»).</p>
     </section>
   </main>
 

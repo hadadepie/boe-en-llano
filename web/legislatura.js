@@ -27,6 +27,10 @@ function pintarLegislatura() {
   $("legislatura").hidden = !L;
   if (!L) return;
   const r = L.resumen;
+  const sinVotacion = r["sin votación publicada"];
+  $("esencial-legislatura").textContent =
+    `De los reales decretos-ley del Gobierno, el Congreso convalidó ${miles(r.convalidado)} y derogó ${miles(r.derogado)}` +
+    (sinVotacion ? `; de ${miles(sinVotacion)} no hay votación publicada todavía.` : ".");
   $("legislatura-resumen").textContent =
     `En la ${L.legislatura} legislatura se han convalidado ${r.convalidado} reales decretos-ley y derogado ${r.derogado}` +
     (r.empates ? ` (${r.empates === 1 ? "uno de ellos" : `${r.empates} de ellos`} por empate)` : "") + `. ` +
@@ -176,10 +180,17 @@ const TIPOS_VIGOR = [
 
 function pintarInforme(I) {
   $("informe").hidden = !I;
+  $("vigencia").hidden = !I;
   if (!I) return;
   const cat = Object.fromEntries(I.categorias.map((c) => [c.clave, c]));
   const leyes = cat.cortes.n;
   const sd = I.subvenciones_directas;
+  const resto = I.categorias.filter((c) => !["cortes", "rdl", "rd"].includes(c.clave)).sort((a, b) => b.n - a.n)
+    .map((c) => `${c.etiqueta.charAt(0).toLowerCase()}${c.etiqueta.slice(1)} (${miles(c.n)})`);
+  $("esencial-informe").textContent =
+    `Entre el ${fechaMedia(I.desde)} y el ${fechaMedia(I.hasta)}, la sección I del BOE publicó ${miles(I.estatales)} normas y decisiones del Estado. ` +
+    `Las Cortes aprobaron ${plural(leyes, "ley", "leyes")}; el Gobierno, ${plural(cat.rdl.n, "real decreto-ley", "reales decretos-ley")} y ${plural(cat.rd.n, "real decreto", "reales decretos")}. ` +
+    (resto.length ? `El resto: ${lista(resto)}.` : "");
   $("informe-resumen").textContent =
     `Entre el ${fechaMedia(I.desde)} y el ${fechaMedia(I.hasta)}, la sección I del BOE («Disposiciones generales») publicó ${miles(I.total)} textos. ` +
     `Quitadas ${miles(I.correcciones)} correcciones de errores y ${miles(I.convalidaciones_publicadas)} publicaciones de convalidaciones de decretos-ley, ` +
@@ -239,8 +250,12 @@ function pintarLecturas(I) {
   const rdl = g["Reales decretos-ley"];
   const masPlazo = I.vigencia.filter((x) => conParrafo(x) >= 10)
     .sort((a, b) => b.tipos.plazo / conParrafo(b) - a.tipos.plazo / conParrafo(a))[0];
+  $("esencial-vigencia").textContent =
+    `El ${pct(enseguida, total)} % de las normas que dicen cuándo entran en vigor lo hacen el mismo día de publicarse o al siguiente. ` +
+    (masPlazo && masPlazo.tipos.plazo ? `Las que más a menudo dejan un plazo antes de entrar en vigor son las ${masPlazo.grupo.toLowerCase()}: ` +
+      `${miles(masPlazo.tipos.plazo)} de ${miles(conParrafo(masPlazo))}.` : "");
   $("lectura-vigencia").textContent =
-    `El ${pct(enseguida, total)} % de las normas con párrafo de entrada en vigor se aplican el mismo día de publicarse o al siguiente. ` +
+    `El ${pct(enseguida, total)} % de las normas que dicen cuándo entran en vigor lo hacen el mismo día de publicarse o al siguiente. ` +
     (rdl ? `Reales decretos-ley: ${miles(rdl.tipos.mismo_dia + rdl.tipos.dia_siguiente)} de ${miles(conParrafo(rdl))}, ${rdl.tipos.plazo ? `y ${miles(rdl.tipos.plazo)} con plazo de espera` : "y ninguno con plazo de espera"}. ` : "") +
     (masPlazo && masPlazo.tipos.plazo ? `Donde más se da un plazo de espera es en las ${masPlazo.grupo.toLowerCase()}: ` +
       `${miles(masPlazo.tipos.plazo)} de ${miles(conParrafo(masPlazo))} (${pct(masPlazo.tipos.plazo, conParrafo(masPlazo))} %).` : "");
@@ -324,11 +339,11 @@ Con párrafo de entrada en vigor: ${miles(m.con_parrafo)} de ${plural(m.total, "
   const masPlazo = [...V.ministerios].sort((a, b) => b.tipos.plazo / b.con_parrafo - a.tipos.plazo / a.con_parrafo)[0];
   const sinPlazo = V.ministerios.filter((m) => !m.tipos.plazo).map((m) => organoCorto(m.ministerio));
   $("lectura-vigencia-ministerios").textContent =
-    `En los ${V.ministerios.length} ministerios con más normas, el ${pct(enseguida, con)} % de sus reales decretos y órdenes se aplican el mismo día de publicarse o al siguiente. ` +
+    `En los ${V.ministerios.length} ministerios con más normas, el ${pct(enseguida, con)} % de sus reales decretos y órdenes entran en vigor el mismo día de publicarse o al siguiente. ` +
     (masPlazo.tipos.plazo ? `Donde más se deja un plazo de espera es en ${organoCorto(masPlazo.ministerio)}: ${miles(masPlazo.tipos.plazo)} de ${miles(masPlazo.con_parrafo)} (${pct(masPlazo.tipos.plazo, masPlazo.con_parrafo)} %). ` : "") +
     (sinPlazo.length ? `Sin ninguno con plazo de espera: ${sinPlazo.join("; ")}.` : ""); // «;»: hay nombres con comas
   $("nota-vigencia-ministerios").textContent =
-    `Solo reales decretos y órdenes, que se pueden comparar entre sí: las resoluciones se aplican casi siempre el mismo día. ` +
+    `Solo reales decretos y órdenes, que se pueden comparar entre sí: las resoluciones entran en vigor casi siempre el mismo día. ` +
     `El ministerio es el que propone la norma, con el nombre que le da el BOE (no se juntan los de antes y después de noviembre de 2023). ` +
     `Ministerios con al menos ${V.minimo} normas con párrafo de entrada en vigor, ordenados por cuántas publican, no por el resultado` +
     (V.fuera.ministerios ? `; quedan fuera ${V.fuera.ministerios} con menos (${plural(V.fuera.normas, "norma", "normas")}).` : ".") +
@@ -391,6 +406,9 @@ function pintarTramitados(I) {
   const caducados = T.resultados.Caducado || 0;
   const fechas = [...new Set(T.lista.filter((x) => x.resultado?.startsWith("Caducado")).map((x) => x.fecha_resultado))];
   const [faseMas, nFase] = Object.entries(T.fases)[0];
+  $("esencial-tramitados").textContent =
+    `${T.convalidados ? `De los convalidados, ${miles(T.n)}` : miles(T.n)} se tramitaron además como proyecto de ley` +
+    (caducados === T.n ? `, y ninguna de esas tramitaciones terminó: ${T.n === 1 ? "caducó" : "caducaron todas"}.` : `; ${miles(caducados)} caducaron.`);
   $("lectura-tramitados").textContent =
     (T.convalidados ? `De los ${miles(T.convalidados)} decretos-ley convalidados, ${miles(T.n)} se tramitaron además como proyecto de ley. `
       : `${miles(T.n)} decretos-ley se tramitaron además como proyecto de ley. `) +
@@ -463,9 +481,28 @@ function pintarSenadoLeyes(I) {
     `Las votaciones de cada ley todavía no se recogen.`;
 }
 
+function pintarSenadoEsencial(I) {
+  const L = I.senado_leyes, S = I.senado;
+  let texto = "";
+  if (L) {
+    const r = L.resultados;
+    texto += `Llegaron al Senado ${plural(L.n, "texto aprobado", "textos aprobados")} por el Congreso: no cambió ${miles(r.sin_cambios)}, ` +
+      `enmendó ${miles(r.con_enmiendas)} y vetó o rechazó ${miles(r.veto + r.veto_por_rechazo)}` +
+      (r.caducada ? `; ${miles(r.caducada)} caducaron al disolverse las Cortes. ` : ". ") +
+      (r.veto + r.veto_por_rechazo ? "Ningún veto impidió que la ley se publicara. " : "");
+  }
+  if (S) {
+    const delSenado = S.por_quien["el Senado"] || 0;
+    texto += `El Constitucional admitió a trámite ${plural(S.n, "conflicto", "conflictos")} entre órganos constitucionales` +
+      (delSenado ? `; ${miles(delSenado)} los planteó el Senado.` : ".");
+  }
+  $("esencial-senado").textContent = texto.trim();
+}
+
 function pintarSenado(I) {
   const S = I.senado;
   $("senado").hidden = !S && !I.senado_leyes;
+  pintarSenadoEsencial(I);
   pintarSenadoLeyes(I);
   if (!S) return;
   const p = S.parejas;
@@ -537,6 +574,10 @@ function pintarDespues(I) {
   const quien = D.quien_cambia[0];
   const totalQuien = D.quien_cambia.reduce((s, q) => s + q.n, 0);
   const totalDerogados = ((estado.indice.legislatura || {}).resumen || {}).derogado || 0;
+  $("esencial-despues").textContent =
+    `El BOE consolida ${miles(D.consolidadas)} de las ${miles(D.consolidadas + D.no_consolidadas)} normas del Estado de la legislatura: solo de ellas se sabe qué pasó después. ` +
+    `${mayuscula(plural(D.cambiadas, "se cambió o se derogó", "se cambiaron o se derogaron"))} después por otra norma (el ${pct(D.cambiadas, D.consolidadas)} % de las consolidadas); ` +
+    (D.derogada ? `de ellas, ${plural(D.derogada, "se derogó entera", "se derogaron enteras")}.` : "ninguna se derogó entera.");
   $("lectura-despues").textContent =
     `De las ${miles(D.consolidadas + D.no_consolidadas)} normas del Estado de la legislatura (leyes, decretos-ley, reales decretos, órdenes y resoluciones, y otros órganos; ` +
     `sin acuerdos internacionales ni decisiones de tribunales, por eso son menos que las ${miles(I.estatales)} de arriba), ` +
@@ -614,6 +655,10 @@ function pintarCorrecciones(I) {
   if (!C) return;
   const mayor = C.organos.reduce((a, o) => (o.tasa > a.tasa ? o : a), C.organos[0]);
   const exteriores = C.organos.find((o) => o.organo.startsWith("Ministerio de Asuntos Exteriores"));
+  $("esencial-correcciones").textContent =
+    `Entre el ${fechaMedia(I.desde)} y el ${fechaMedia(I.hasta)}, la sección I del BOE publicó ${plural(C.total, "corrección de errores", "correcciones de errores")}; ` +
+    `las de órganos del Estado son unas ${decimal((100 * C.estatales) / C.normas_estatales)} por cada 100 normas del Estado. ` +
+    (C.dias ? `La mitad llegó en ${plural(C.dias.mediana, "día", "días")} o menos desde la norma corregida.` : "");
   $("lectura-correcciones").textContent =
     `Entre el ${fechaMedia(I.desde)} y el ${fechaMedia(I.hasta)}, la sección I del BOE publicó ${plural(C.total, "corrección de errores", "correcciones de errores")}: ` +
     `${miles(C.estatales)} de órganos del Estado y ${miles(C.autonomicas)} de comunidades autónomas. ` +

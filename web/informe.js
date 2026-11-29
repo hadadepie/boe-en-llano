@@ -20,10 +20,25 @@ function repintarAlCambiar(repintar) {
 
 // Las secciones están ocultas hasta que llegan los datos: el navegador no puede bajar solo al ancla
 // de la URL (p. ej. tribunales.html#sentencias-tc), así que se baja al terminar de pintar.
+// Si el ancla está dentro de un «Más detalle» plegado (<details>), se despliega antes de bajar.
+function abrirHasta(destino) {
+  for (let d = destino.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
+}
 function irAlAncla() {
   const destino = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
-  if (destino) destino.scrollIntoView();
+  if (destino) { abrirHasta(destino); destino.scrollIntoView(); }
 }
+// Lo mismo con los enlaces de la propia página (el índice «En esta página»).
+document.addEventListener("click", (e) => {
+  const a = e.target.closest && e.target.closest('a[href^="#"]');
+  const destino = a && a.getAttribute("href").length > 1 && document.getElementById(a.getAttribute("href").slice(1));
+  if (destino) abrirHasta(destino);
+});
+// Un gráfico dibujado con su «Más detalle» plegado mide 0: al desplegarlo, se ajusta a su caja.
+document.addEventListener("toggle", (e) => {
+  if (!e.target.open || !window.Chart) return;
+  Object.values(Chart.instances).forEach((g) => { if (e.target.contains(g.canvas)) g.resize(); });
+}, true);
 
 const graficosInforme = {};
 const pct = (parte, total) => (total ? Math.round((100 * parte) / total) : 0);
