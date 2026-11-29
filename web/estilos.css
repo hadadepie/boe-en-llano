@@ -256,6 +256,16 @@ select { max-width: 260px; }
 .informes a strong { color: var(--acento); font-size: .95rem; }
 .informes a span { display: block; color: var(--tinta-2); }
 .informes a:hover, .informes a:focus-visible { border-color: var(--acento); background: var(--acento-suave); }
+.titular-decision { margin: 4px 0 8px; font-size: .85rem; font-weight: 600; color: var(--tinta-2); }
+.informes-transparencia { flex-basis: 100%; margin: 6px 0 0; font-size: .85rem; color: var(--tinta-2); }
+.informes .informes-transparencia a { display: inline; height: auto; padding: 0; border: 0; background: none; color: var(--acento); text-decoration: underline; font-size: inherit; }
+.informes-cifras { display: block; margin-top: 18px; }
+.informes-cifras .informes-titulo { margin-bottom: 8px; }
+.informes-cifras li { flex: 1 1 210px; }
+.informes .tarjeta-cifra { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; }
+.informes .tarjeta-cifra .cifra-grande { font-family: var(--serif); font-size: 1.45rem; line-height: 1.15; color: var(--tinta); }
+.informes .tarjeta-cifra .cifra-texto { color: var(--tinta-2); font-size: .9rem; line-height: 1.4; flex: 1; }
+.informes .tarjeta-cifra .cifra-enlace { color: var(--acento); font-weight: 600; font-size: .88rem; }
 @media (max-width: 600px) {
   /* En móvil, tres botones cortos en una o dos líneas: la noticia principal no debe bajar mucho. */
   .informes { display: block; }
@@ -264,6 +274,13 @@ select { max-width: 260px; }
   .informes li { flex: 1 1 auto; }
   .informes a { padding: 6px 10px; text-align: center; }
   .informes a span { display: none; }
+  /* Las cifras de la legislatura, en una tira que se desliza de lado: se leen enteras y la
+     noticia principal baja solo lo que mide una tarjeta. */
+  .informes-cifras ul { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+  .informes-cifras li { flex: 0 0 78%; scroll-snap-align: start; }
+  .informes .tarjeta-cifra { text-align: left; padding: 10px 12px; }
+  .informes .tarjeta-cifra span { display: block; }
+  .informes .tarjeta-cifra .cifra-grande { font-size: 1.25rem; }
 }
 .seguimiento-seccion { margin-top: 22px; }
 .en-cifras .seguimiento { grid-template-columns: 1fr; gap: 0; }

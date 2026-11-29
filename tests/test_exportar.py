@@ -419,3 +419,17 @@ def test_presupuestos_van_en_su_archivo_y_no_en_el_indice(tmp_path):
     (tmp_path / "hacienda" / "presupuestos.json").write_text(
         '{"edicion": "2025-P", "fuente": {"organismo": "SEPG", "pagina": "https://www.sepg.pap.hacienda.gob.es/"}}', encoding="utf-8")
     assert exportar.leer_presupuestos(tmp_path) == {"edicion": "2025-P", "fuente": {"organismo": "SEPG"}}
+
+
+def test_cifras_portada_resume_el_informe_sin_cargarlo_entero():
+    inf = {"desde": "2023-08-17", "hasta": "2026-11-28",
+           "categorias": [{"clave": "cortes", "n": 36}, {"clave": "rdl", "n": 76}, {"clave": "rd", "n": 1071}],
+           "sin_presupuestos": {"leyes": [], "rdl": 76},
+           "tramitados_como_ley": {"n": 43, "resultados": {"Caducado": 43}},
+           "sentencias_tc": {"sentencias": 124, "resultados": {"nulidad": 68, "desestima": 65}}}
+    c = exportar.cifras_portada(inf)
+    assert c == {"desde": "2023-08-17", "hasta": "2026-11-28", "leyes": 36, "rdl": 76, "rd": 1071,
+                 "leyes_presupuestos": 0, "tramitados": {"n": 43, "caducados": 43},
+                 "sentencias_tc": {"sentencias": 124, "nulidad": 68}}
+    # Sin bloque de Presupuestos no se afirma «ninguna ley de Presupuestos».
+    assert exportar.cifras_portada({})["leyes_presupuestos"] is None

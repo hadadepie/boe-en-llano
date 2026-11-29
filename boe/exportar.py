@@ -764,6 +764,22 @@ def resumen_cambios(n):
             "recibidos": len([c for c in n.get("cambios_recibidos") or [] if c.get("bloques")])}
 
 
+def cifras_portada(inf):
+    """Las pocas cifras de la legislatura que enseña la portada, sacadas de informe.json
+    para no cargarlo entero (unos 100 KB) en la primera página."""
+    cat = {c["clave"]: c["n"] for c in inf.get("categorias") or []}
+    sp = inf.get("sin_presupuestos") or {}
+    tram = inf.get("tramitados_como_ley") or {}
+    tc = inf.get("sentencias_tc") or {}
+    return {
+        "desde": inf.get("desde"), "hasta": inf.get("hasta"),
+        "leyes": cat.get("cortes", 0), "rdl": cat.get("rdl", 0), "rd": cat.get("rd", 0),
+        "leyes_presupuestos": len(sp.get("leyes") or []) if sp else None,
+        "tramitados": {"n": tram.get("n", 0), "caducados": (tram.get("resultados") or {}).get("Caducado", 0)},
+        "sentencias_tc": {"sentencias": tc.get("sentencias", 0), "nulidad": (tc.get("resultados") or {}).get("nulidad", 0)},
+    }
+
+
 def norma_ligera(n):
     """La norma tal como va en el archivo de su semana."""
     ligera = {k: v for k, v in n.items() if k not in CAMPOS_DETALLE}
@@ -815,6 +831,8 @@ def partir(datos):
     indice = {k: v for k, v in datos.items() if k not in ("normas", "ediciones", "dias", "informe", "presupuestos", "autonomicas")}
     indice["ediciones"] = ediciones
     indice["num_normas"] = len(datos["normas"])
+    if datos.get("informe"):
+        indice["cifras_legislatura"] = cifras_portada(datos["informe"])
     archivos["indice.json"] = indice
     archivos["buscar.json"] = indice_busqueda(datos)
     if datos.get("informe"):

@@ -33,6 +33,23 @@ function entradilla(n) {
     el("span", { clase: "entradilla-fuente", texto: "Por qué, según la propia norma (su preámbulo): " }), `«${primeraFrase(porque)}»`);
 }
 
+// Bajo cada titular, quién la decidió: lo que distingue esta web de un resumen del BOE.
+const QUIEN_DECIDIO = {
+  votada: "votada en las Cortes",
+  gobierno: "del Gobierno o la Administración, sin votación en las Cortes",
+  autonomica: "norma autonómica",
+  tribunal: "decisión de un tribunal",
+};
+function lineaDecision(n) {
+  let texto = QUIEN_DECIDIO[n.decision];
+  if (n.decision === "pendiente") {
+    texto = (n.congreso || {}).estado === "pendiente de votación"
+      ? "del Gobierno, pendiente de convalidar en el Congreso" : "sin votación conocida todavía";
+  }
+  if (!texto) return null;
+  return el("p", { clase: "titular-decision" }, n.rango ? `${n.rango} · ` : "", texto);
+}
+
 function pintarPortada(portada) {
   const { principal, secundarios } = portada;
   if (!principal) {
@@ -44,12 +61,57 @@ function pintarPortada(portada) {
   $("principal").replaceChildren(...[
     etiquetas(principal),
     el("h2", { clase: "titular-principal" }, enlaceNorma(principal, "", [titular(principal)])),
+    lineaDecision(principal),
     entradilla(principal),
     enlaceNorma(principal, "leer-mas", ["Leer la ficha →"]),
   ].filter(Boolean));
   $("secundarios").replaceChildren(...secundarios.map((n) => el("article", { clase: `secundario ${claseTema(n)}` },
     etiquetas(n),
-    el("h3", { clase: "titular-secundario" }, enlaceNorma(n, "", [titular(n)])))));
+    el("h3", { clase: "titular-secundario" }, enlaceNorma(n, "", [titular(n)])),
+    lineaDecision(n))));
+}
+
+// ---------- La legislatura en cifras ----------
+// Cuatro cifras de toda la legislatura (indice.cifras_legislatura, sacado de informe.json), cada
+// una enlazada a su bloque. Sin datos, quedan los enlaces fijos de index.html.
+
+function tarjetaCifra(href, cifra, texto, enlace) {
+  return el("li", {}, el("a", { clase: "tarjeta-cifra", href },
+    el("strong", { clase: "cifra-grande", texto: cifra }),
+    el("span", { clase: "cifra-texto", texto }),
+    el("span", { clase: "cifra-enlace", texto: `${enlace} →` })));
+}
+
+function pintarCifrasLegislatura() {
+  const C = estado.indice.cifras_legislatura;
+  if (!C || !C.leyes) return;
+  const L = (estado.indice.legislatura || {}).resumen;
+  const tarjetas = [
+    tarjetaCifra("legislatura.html#informe", plural(C.leyes, "ley", "leyes"),
+      `aprobaron las Cortes. En el mismo tiempo, el Gobierno aprobó ${plural(C.rdl, "real decreto-ley", "reales decretos-ley")} y ${plural(C.rd, "real decreto", "reales decretos")}.`,
+      "Quién decidió"),
+  ];
+  if (L) {
+    const t = C.tramitados;
+    const tram = t.n ? ` ${plural(t.n, "se tramitó", "se tramitaron")} además como ley; ` +
+      (t.caducados === t.n ? "esa tramitación caducó." : `${plural(t.caducados, "tramitación caducó", "tramitaciones caducaron")}.`) : "";
+    tarjetas.push(tarjetaCifra("legislatura.html#legislatura", `${miles(L.convalidado)} convalidados`,
+      `de los reales decretos-ley votados en el Congreso; ${miles(L.derogado)} derogados.${tram}`, "Los decretos-ley"));
+  }
+  if (C.leyes_presupuestos === 0) {
+    tarjetas.push(tarjetaCifra("dinero.html", "Ninguna ley de Presupuestos",
+      "en toda la legislatura: siguieron prorrogados los de 2023. De dónde sale el dinero y a dónde va.", "El dinero público"));
+  } else {
+    tarjetas.push(tarjetaCifra("dinero.html", "El dinero", "de dónde sale el dinero público y a dónde va.", "El dinero público"));
+  }
+  const tc = C.sentencias_tc;
+  tarjetas.push(tc.sentencias
+    ? tarjetaCifra("tribunales.html", plural(tc.nulidad, "vez", "veces"),
+      `declaró el Constitucional la nulidad, en todo o en parte, de lo juzgado en sus ${miles(tc.sentencias)} sentencias sobre normas.`, "Los tribunales")
+    : tarjetaCifra("tribunales.html", "Los tribunales", "qué normas se recurren y qué decidió el Constitucional.", "Los tribunales"));
+  $("t-informes").textContent = `La legislatura en cifras, desde el ${fechaMedia(C.desde)}`;
+  $("informes-lista").replaceChildren(...tarjetas);
+  $("informes-lista").closest("nav").classList.add("informes-cifras");
 }
 
 // ---------- ¿Quién decidió? ----------
@@ -267,6 +329,7 @@ window.PAGINA = {
   pintar() {
     const portada = elegirPortada(estado.normas);
     pintarPortada(portada);
+    pintarCifrasLegislatura();
     pintarDecisiones();
     pintarSeguimiento();
   },

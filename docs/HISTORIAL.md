@@ -4,6 +4,11 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+Portada que destaca los puntos fuertes (sin cambiar datos ni páginas): «La legislatura en cifras» en lugar de «Más
+allá de la semana» (`portada.js`, `pintarCifrasLegislatura`; datos en `indice.cifras_legislatura`, que
+`exportar.cifras_portada` saca de `informe.json` para no cargar sus ~100 KB en la portada; sin datos quedan los enlaces
+fijos), línea «quién decidió» bajo cada titular (`lineaDecision`) y línea de fuentes, correcciones y «Avisar de un
+error» arriba. En el móvil, las cuatro tarjetas van en una tira que se desliza de lado.
 Arreglos de claridad tras la revisión de la web (sin cambiar ningún dato; nota en «Correcciones» de la web):
 - Titulares cortos (`boe.resumir.titular_corto`): fuera «, aprobado por el Real Decreto Legislativo N/AAAA» y, si
   el titular no cabe, «Se modifica(n) A, en materia de X» pasa a «Se modifica(n), en materia de X, A» (mismas
