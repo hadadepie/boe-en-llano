@@ -301,8 +301,15 @@ function etiquetas(n) {
   // Antetítulo de texto: a quién afecta, tema (con su icono) y, si no es estatal, el ámbito.
   const partes = [n.ambito && n.ambito !== "Estatal" ? n.ambito : null].filter(Boolean);
   return el("p", { clase: "antetitulo" },
-    el("span", { clase: `antetitulo-impacto impacto-${n.impacto}`, texto: nombreImpacto(n.impacto) }),
+    enlaceImpacto(n.impacto),
     " · ", iconoTema(n.tema), n.tema, partes.length ? ` · ${partes.join(" · ")}` : "");
+}
+
+// «A quién afecta» lo decide una regla automática: la etiqueta lo dice y enlaza a su método.
+const EXPLICA_IMPACTO = "Estimación automática con reglas sobre el tipo de norma y su asunto, no una valoración. Cómo se calcula.";
+function enlaceImpacto(impacto) {
+  return el("a", { clase: `antetitulo-impacto impacto-${impacto}`, href: "como.html#clasificacion", title: EXPLICA_IMPACTO },
+    nombreImpacto(impacto), el("span", { clase: "estimacion", texto: " (estimación)" }));
 }
 
 // ---------- Cabecera ----------
@@ -756,9 +763,10 @@ function preguntaQueEs(n) {
   else detalle.push(seccionCambios(n));
 
   const c = n.clasificacion || {};
-  const datos = [["Publicada", fechaLarga(n.fecha)], ["Ámbito", n.ambito], ["Tema", n.tema], ["A quién afecta", nombreImpacto(n.impacto)], ["¿Se votó?", n.decision ? nombreDecision(n.decision) : null], ["Identificador", n.id]];
+  const datos = [["Publicada", fechaLarga(n.fecha)], ["Ámbito", n.ambito], ["Tema", n.tema], ["A quién afecta", n.impacto ? el("span", {}, `${nombreImpacto(n.impacto)}. Estimación con reglas automáticas, no una valoración (`,
+    el("a", { href: "como.html#clasificacion", texto: "cómo se calcula" }), ").") : null], ["¿Se votó?", n.decision ? nombreDecision(n.decision) : null], ["Identificador", n.id]];
   const mas = el("details", { clase: "mas-detalles" }, el("summary", { texto: "Datos y clasificación" }),
-    el("dl", { clase: "datos" }, ...datos.filter(([, v]) => v).flatMap(([t, v]) => [el("dt", { texto: t }), el("dd", { texto: v })])));
+    el("dl", { clase: "datos" }, ...datos.filter(([, v]) => v).flatMap(([t, v]) => [el("dt", { texto: t }), el("dd", {}, v)])));
   if (n.decision) mas.append(el("p", { clase: "nota", texto: NOTA_SE_VOTO }));
   if (c.metodo === "reglas") {
     mas.append(el("p", { clase: "motivos", texto: `Clasificada con reglas automáticas: ${[...(c.motivos_tema || []), ...(c.motivos_impacto || [])].join(" · ")}.` }));
@@ -780,7 +788,7 @@ function preguntaPorQue(n) {
   ];
   if (p.parrafos.length < (p.total_parrafos || 0)) detalle.push(el("p", { clase: "nota", texto: "No se ha podido cargar el resto del preámbulo." }));
   if (p.recortado) detalle.push(el("p", { clase: "nota", texto: "El preámbulo completo sigue en el texto oficial." }));
-  return pregunta("¿Por qué?", [el("span", { clase: "fuente-respuesta", texto: "Según su preámbulo: " }), `«${primeraFrase(p.parrafos[0], 200)}»`], detalle);
+  return pregunta("¿Por qué?", [el("span", { clase: "fuente-respuesta", texto: "Lo que dice la propia norma en su preámbulo: " }), `«${primeraFrase(p.parrafos[0], 200)}»`], detalle);
 }
 
 function preguntaCompetencia(n) {

@@ -340,6 +340,9 @@ select { max-width: 260px; }
 .antetitulo { margin: 0; font-size: .8rem; letter-spacing: .02em; color: var(--tinta-2); }
 .antetitulo-impacto { font-weight: 700; color: var(--tinta-2); }
 .antetitulo-impacto.impacto-Directo { color: var(--acento); }
+a.antetitulo-impacto { text-decoration: none; }
+a.antetitulo-impacto:hover, a.antetitulo-impacto:focus-visible { text-decoration: underline; }
+.antetitulo-impacto .estimacion { font-weight: 400; color: var(--tinta-tenue); }
 .entradilla-fuente { font-size: .85rem; color: var(--tinta-2); font-style: normal; font-weight: 600; }
 .entradilla { font-style: italic; }
 .secundario { border-top: 0; padding-top: 0; }
