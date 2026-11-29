@@ -4,6 +4,9 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+«Correcciones» como línea de tiempo (`como.js`, `pintarCorrecciones`): cada `<li>` de `como.html#correcciones` lleva
+`data-tipo` (novedad, correccion, mejora; puesto a mano leyendo las 50 entradas: 28, 13 y 9) y, si una novedad incluye
+una corrección, `data-tambien="correccion"` (6). `tests/test_web.py` exige el tipo en cada entrada nueva.
 Paso «Después» en el recorrido (`pasoDespues`, `GRUPOS_DESPUES`): Constitucional (con cuántas nulidades), derogación,
 recursos (solo si no hay sentencia, porque no se pueden casar uno a uno), cambios, desarrollo y correcciones, contando
 normas distintas; no cuenta la publicación de la convalidación ni «Se declara» sin sentencia. Un RDL derogado dice

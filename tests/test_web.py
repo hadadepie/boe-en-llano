@@ -109,3 +109,15 @@ def test_fecha_de_la_norma_sale_del_titulo_solo_si_empieza_por_su_rango():
     assert fecha("Resolución de 1 de septiembre de 2023, de la Presidencia...", "Resolución") == "1 de septiembre de 2023"
     assert fecha("Corrección de errores del Real Decreto 676/2023, de 18 de julio, por...", "Corrección (errores o erratas)") is None
     assert fecha("Recurso de inconstitucionalidad n.º 5580-2023, contra la Ley 4/2023, de 6 de julio, ...", "Providencia") is None
+
+
+def test_cada_correccion_dice_su_tipo():
+    """La línea de tiempo de «Correcciones» (como.js) pinta cada entrada según su data-tipo, puesto a mano."""
+    import re
+    html = (WEB / "como.html").read_text(encoding="utf-8")
+    i = html.index('id="correcciones"')
+    bloque = html[i:html.index("</ul>", i)]
+    entradas = re.findall(r"<li[^>]*>", bloque)
+    assert entradas
+    sin_tipo = [e for e in entradas if not re.search(r'data-tipo="(novedad|correccion|mejora)"', e)]
+    assert not sin_tipo, f"Entradas de «Correcciones» sin data-tipo: {sin_tipo}"
