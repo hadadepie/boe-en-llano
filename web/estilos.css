@@ -821,6 +821,10 @@ html { scroll-padding-top: calc(var(--alto-cabecera, 0px) + 12px); }
 .fuente { margin: 6px 0 0; font-size: .85rem; color: var(--tinta-2); }
 .lista-detalle { margin: 4px 0 8px; padding-left: 18px; font-size: .9rem; color: var(--tinta-2); max-width: 75ch; }
 .lista-detalle li { margin: 3px 0; }
+/* «La legislatura en pocas frases» (29/11/2026): una frase por apartado, con su enlace. */
+.pocas-frases { margin: 4px 0 10px; padding-left: 20px; max-width: 72ch; line-height: 1.5; }
+.pocas-frases li { margin: 6px 0; }
+.pocas-frases a { font-weight: 600; white-space: nowrap; }
 /* Las dos ideas fijas para leer las cifras («Más normas no es mejor gobierno», «Legislar no es aplicar»). */
 .ideas-fijas { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .ideas-fijas li { padding: 8px 12px; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--superficie);

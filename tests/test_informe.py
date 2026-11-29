@@ -60,6 +60,15 @@ def test_nuevo_gobierno_y_ritmo():
     assert (g["hasta"], g["rd"], g["rdl"], g["cortes"]) == ("2024-02-01", 1, 1, 2)
 
 
+def test_ritmo_tras_la_disolucion_hasta_el_ultimo_dia_incluido():
+    r = informe.construir(NORMAS, {"hasta_pleno": "2024-01-11"})["ritmo"]
+    assert (r["con_gobierno"]["hasta"], r["con_gobierno"]["cortes"], r["con_gobierno"]["rdl"]) == ("2024-01-11", 1, 1)
+    t = r["tras_disolucion"]
+    assert (t["desde"], t["hasta"], t["dias"], t["cortes"], t["rdl"]) == ("2024-01-11", "2024-02-03", 23, 1, 0)
+    assert t["rdl_cada_30_dias"] == 0.0
+    assert informe.construir(NORMAS)["ritmo"]["tras_disolucion"] is None
+
+
 def test_por_mes_rellena_los_meses_sin_normas():
     m = informe.construir(NORMAS)["por_mes"]
     assert m["meses"] == ["2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02"]

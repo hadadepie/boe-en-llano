@@ -237,7 +237,7 @@ function frasesLegislatura(I, resumenDecretos) {
   const anios = Object.keys(porAnio);
   if (anios.length > 1)
     di(`Decretos-ley publicados cada año: ${lista(anios.map((a) => `${miles(porAnio[a])} en ${a}`))} ` +
-      `(${anios[0]}, desde el ${fechaMedia(I.desde)}; ${anios.at(-1)}, hasta el ${fechaMedia(I.hasta)}).`, "#informe-meses");
+      `(contados desde el ${fechaMedia(I.desde)} hasta el ${fechaMedia(I.hasta)}).`, "#informe-meses");
 
   const t = I.ritmo && I.ritmo.tras_disolucion, g = I.ritmo && I.ritmo.con_gobierno;
   if (t && t.dias)
@@ -248,7 +248,7 @@ function frasesLegislatura(I, resumenDecretos) {
 
   const S = I.sin_presupuestos;
   if (S && !S.leyes.length)
-    di(`No se publicó ninguna ley de Presupuestos Generales del Estado; ${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} decretos-ley conceden créditos de gasto.`,
+    di(`No se publicó ninguna ley de Presupuestos Generales del Estado; ${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} decretos-ley conceden créditos extraordinarios o suplementos de crédito.`,
       "dinero.html#sin-presupuestos");
 
   const T = I.tramitados_como_ley, R = resumenDecretos;

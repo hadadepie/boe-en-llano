@@ -41,7 +41,7 @@ Las normas autonómicas que se publican también en el BOE se cuentan aparte.
 
 import re
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, timedelta
 
 from boe import consolidada, vigencia
 
@@ -104,7 +104,8 @@ def _ritmo(normas, desde, hasta):
     cuenta = Counter(c for n, c in normas if desde <= n["fecha_publicacion"] < hasta)
     return {"desde": desde, "hasta": hasta, "dias": dias,
             **{c: cuenta[c] for c in DECIDEN_LEYES},
-            "rd_cada_30_dias": round(cuenta["rd"] * 30 / dias, 1) if dias else None}
+            "rd_cada_30_dias": round(cuenta["rd"] * 30 / dias, 1) if dias else None,
+            "rdl_cada_30_dias": round(cuenta["rdl"] * 30 / dias, 1) if dias else None}
 
 
 def vigencia_por_grupo(normas):
@@ -710,7 +711,12 @@ def construir(normas, legislatura=None, convalidaciones=None, senado_iniciativas
         "nuevo_gobierno": nuevo_gobierno,
         "disolucion": disolucion,
         "ritmo": ({"en_funciones": _ritmo(estatales, desde, nuevo_gobierno["fecha"]),
-                   "con_gobierno": _ritmo(estatales, nuevo_gobierno["fecha"], disolucion or hasta)}
+                   "con_gobierno": _ritmo(estatales, nuevo_gobierno["fecha"], disolucion or hasta),
+                   # Con las Cortes disueltas (la Diputación Permanente convalida los decretos-ley), hasta el último
+                   # día publicado incluido.
+                   "tras_disolucion": (_ritmo(estatales, disolucion,
+                                              (date.fromisoformat(hasta) + timedelta(days=1)).isoformat())
+                                       if disolucion and disolucion <= hasta else None)}
                   if nuevo_gobierno else None),
         "por_mes": {"meses": meses, **{c: [por_mes[c][m] for m in meses] for c in DECIDEN_LEYES}},
         "por_tema": sorted(({"tema": t, **{c: v[c] for c in DECIDEN_LEYES}} for t, v in por_tema.items()),
