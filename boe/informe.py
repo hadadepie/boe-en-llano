@@ -447,8 +447,10 @@ def senado_leyes(iniciativas, normas):
 # tras «Corrección de errores del…») y el órgano, que es el mismo que publicó la norma.
 _PREFIJO_CORRECCION = re.compile(
     r"^Correcci[óo]n de (?:errores|erratas)(?: y erratas)? (?:del|de la|de las|de los|de|en la|en el|a las|a la|al)\s+", re.I)
+# Sin «Acuerdo»: en Exteriores, un título que empieza por «Acuerdo entre el Reino de España y…» es un tratado.
+# (Hasta el 29/11/2026 la expresión llevaba un carácter de control en lugar de \b y no casaba nunca.)
 _RANGO_EN_TITULO = re.compile(r"^(Real Decreto-ley|Real Decreto Legislativo|Real Decreto|Ley Orgánica|Ley|Orden|Resolución|"
-                              r"Circular|Instrucción|Decreto-ley|Decreto Legislativo|Decreto|Sentencia|Acuerdo)")
+                              r"Circular|Instrucción|Decreto-ley|Decreto Legislativo|Decreto|Sentencia)\b")
 _INTERNACIONAL = ("Acuerdo Internacional", "Nota Diplomática")
 MINIMO_NORMAS_TASA = 50  # por debajo, una o dos correcciones bastan para mover mucho la tasa
 EJEMPLOS_CORRECCIONES = 8

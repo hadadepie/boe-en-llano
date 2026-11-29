@@ -367,3 +367,12 @@ def test_anteriores_cambiadas_cuenta_normas_distintas_y_pone_titulo():
     assert (primera["id"], primera["titulo"], primera["veces"], primera["ultima"]) == ("BOE-A-2006-20764", "Ley 35/2006", 2, "2024-05-10")
     assert primera["relaciones"] == {"Modifica": 2, "Añade": 1}
     assert informe.anteriores_cambiadas([b | {"cambia": []}]) is None
+
+
+def test_que_corrige_reconoce_tratados_de_exteriores_sin_enlazar():
+    from boe import informe as inf
+    ext = "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación"
+    tratado = {"titulo": "Corrección de errores del Acuerdo entre el Reino de España y la UNESCO, hecho en Barcelona", "departamento": ext}
+    orden = {"titulo": "Corrección de errores de la Orden AUC/319/2024, de 9 de abril", "departamento": ext}
+    assert inf._que_corrige(tratado, None) == "internacional"
+    assert inf._que_corrige(orden, None) == "otra"
