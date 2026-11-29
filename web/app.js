@@ -1231,12 +1231,45 @@ function pasosCorreccion(n) {
   return [original, corregida];
 }
 
+// Un acuerdo internacional: la firma (si el título dice «hecho en…»), la autorización de las Cortes y el
+// instrumento de España solo si el texto oficial los menciona, la publicación y la entrada en vigor, en orden de
+// fechas: muchos entran en vigor para España antes de publicarse en el BOE.
+const AYUDA_CORTES_ACUERDO = "Algunos tratados necesitan la autorización previa de las Cortes (artículo 94.1 de la Constitución); de los demás se informa al Congreso y al Senado (artículo 94.2). El texto publicado de este no lo dice.";
+const AYUDA_VIGOR_ACUERDO = "Un acuerdo puede obligar a España desde su entrada en vigor internacional; forma parte del derecho interno una vez publicado oficialmente en España (artículo 96.1 de la Constitución).";
+const INSTRUMENTO_PASO = { ratificación: "España lo ratifica", adhesión: "España se adhiere", aceptación: "España lo acepta", aprobación: "España lo aprueba" };
+
+function pasosAcuerdo(n) {
+  const a = n.acuerdo || {};
+  const pasos = [];
+  // Dónde y cuándo se firmó, con las palabras del título («hecho en Madrid y París el 11, 13 y 16 de octubre de
+  // 2023»). La fecha de la disposición no sirve: en un instrumento de ratificación es la del instrumento.
+  const firma = (n.titulo || "").match(/\bhech[oa]s? (en .+?)\.?$/);
+  if (firma) pasos.push(paso("hecho", "Se firma", firma[1], "", "Firma"));
+  pasos.push(a.cortes_94_1 ? paso("hecho", "Lo autorizan las Cortes", "artículo 94.1 de la Constitución", "", "Cortes")
+    : paso("sin-dato", "Cortes", "el texto publicado no dice si lo autorizaron", AYUDA_CORTES_ACUERDO, "Cortes: sin dato"));
+  if (a.instrumento) pasos.push(paso("hecho", INSTRUMENTO_PASO[a.instrumento] || "Instrumento de España", `instrumento de ${a.instrumento}`, "", mayusculaInicial(a.instrumento)));
+  const v = n.fecha_vigencia;
+  if (v && v < n.fecha) {
+    pasos.push(paso("hecho", "En vigor", `desde el ${fechaPaso(v)}, antes de publicarse en el BOE`, AYUDA_VIGOR_ACUERDO, "En vigor"), pasoBoe(n));
+  } else {
+    pasos.push(pasoBoe(n), pasoVigor(n));
+  }
+  return pasos;
+}
+
 function pasosBase(n) {
   if ((n.rango || "").startsWith("Corrección")) return pasosCorreccion(n);
+  if (n.rango === "Acuerdo Internacional") return pasosAcuerdo(n);
   if (n.rango === "Real Decreto-ley") return pasosDecretoLey(n);
   if (n.ambito === "Estatal" && (n.rango === "Ley" || n.rango === "Ley Orgánica")) return pasosLey(n);
   if (n.decision === "autonomica") {
-    return [paso("sin-dato", `La aprueba ${n.rango === "Decreto-ley" ? "el gobierno" : "el parlamento"} de ${n.ambito}`, "votación no recogida"), pasoBoe(n), pasoVigor(n)];
+    // Una ley autonómica publicada la aprobó su parlamento (lo que no recogemos es la votación); un decreto-ley
+    // autonómico lo aprueba su gobierno y lo convalida después el parlamento, que tampoco recogemos.
+    const pasos = /decreto-ley/i.test(n.rango || "")
+      ? [paso("hecho", `Lo aprueba el gobierno de ${n.ambito}`, "", "", `Gobierno de ${n.ambito}`),
+        paso("sin-dato", "El parlamento lo convalida o deroga", "no recogemos las votaciones autonómicas", "", "Convalidación: sin dato")]
+      : [paso("hecho", `La aprueba el parlamento de ${n.ambito}`, "no recogemos sus votaciones", "", `Parlamento de ${n.ambito}`)];
+    return [...pasos, pasoBoe(n), pasoVigor(n)];
   }
   if (n.decision === "gobierno") {
     return [paso("hecho", "La aprueba", n.organo || "el Gobierno o la Administración", "", "Gobierno o Administración"),
@@ -1251,7 +1284,20 @@ function pasosRecorrido(n) {
   return (n.rango || "").startsWith("Corrección") ? pasos : [...pasos, pasoDespues(n)];
 }
 
-function recorrido(n, { compacto = false } = {}) {
+// La tira en una línea de texto (dentro de un botón, como en la lista de «Explorar», no cabe una lista): iconos y
+// nombres cortos, con el estado para lectores de pantalla.
+function tiraEnLinea(n) {
+  const pasos = (pasosRecorrido(n) || []).filter((p) => !(p.nombre === "Después" && p.estado === "sin-dato"));
+  if (!pasos.length) return null;
+  return el("span", { clase: "tira-linea" }, ...pasos.flatMap((p, i) => [
+    i ? el("span", { clase: "tira-linea-sep", "aria-hidden": "true", texto: " › " }) : null,
+    el("span", { clase: `tira-linea-paso paso-${p.estado}` },
+      el("span", { clase: "paso-icono", "aria-hidden": "true", texto: ICONO_PASO[p.estado] }), ` ${p.corto}`,
+      el("span", { clase: "solo-lectores", texto: ` (${ESTADO_PASO[p.estado]})` })),
+  ]));
+}
+
+function recorrido(n, { compacto = false, destacado = false } = {}) {
   let pasos = pasosRecorrido(n);
   if (!pasos) return null;
   // En la tira compacta, un «Después» sin dato ocuparía sitio sin decir nada: se deja para la ficha.
@@ -1263,7 +1309,8 @@ function recorrido(n, { compacto = false } = {}) {
         el("span", { clase: "paso-nombre", texto: compacto ? p.corto : p.nombre }),
         p.detalle && !compacto ? el("span", { clase: "paso-detalle" }, p.enlace ? el("a", { href: p.enlace, texto: p.detalle }) : p.detalle) : null,
         el("span", { clase: "solo-lectores", texto: ` (${ESTADO_PASO[p.estado]})` })))));
-  return el("div", { clase: "tira-caja" }, el("p", { clase: "tira-rango", texto: n.rango ? `${n.rango}: el recorrido` : "El recorrido" }), lista);
+  const rotulo = destacado ? `En resumen: el recorrido${n.rango ? ` (${n.rango.toLowerCase()})` : ""}` : n.rango ? `${n.rango}: el recorrido` : "El recorrido";
+  return el("div", { clase: `tira-caja${destacado ? " tira-destacada" : ""}` }, el("p", { clase: "tira-rango", texto: rotulo }), lista);
 }
 
 function pintarFicha(n) {
@@ -1271,8 +1318,9 @@ function pintarFicha(n) {
   $("ficha").replaceChildren(
     etiquetas(n),
     el("h2", { id: "ficha-titulo", clase: "articulo-titular", texto: titularLargo(n) }),
+    recorrido(n, { destacado: true }),
     botonCompartir(n),
-    recorrido(n),
+    el("p", { clase: "detalle-rotulo", texto: "El detalle: cada pregunta se despliega con el texto oficial y las fuentes" }),
     el("div", { clase: "preguntas" }, preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienApoyo(n), preguntaDespues(n)),
     el("a", { clase: "enlace", href: ficha.enlace || n.url_html, target: "_blank", rel: "noopener", texto: "Leer el texto oficial en boe.es →" }),
     el("p", { clase: "aviso", texto: ficha.aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }),

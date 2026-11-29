@@ -229,3 +229,13 @@ def test_corrige_lee_la_norma_corregida_del_analisis_del_boe():
     </anteriores></referencias></analisis></documento>""")
     assert guardar.corrige_de_raiz(raiz) == [
         {"id": "BOE-A-2023-16821", "relacion": "Corrección de errores", "texto": "del Real Decreto 676/2023, de 18 de julio"}]
+
+
+def test_acuerdo_lee_cortes_e_instrumento_solo_con_la_formula_de_espana():
+    ratificado = ("Concedida por las Cortes Generales la autorización prevista en el artículo 94.1 de la Constitución,\n"
+                  "Manifiesto el consentimiento de España en obligarse por este Protocolo y expido el presente "
+                  "Instrumento de Ratificación firmado por Mí.")
+    assert guardar.acuerdo_de_texto(ratificado) == {"cortes_94_1": True, "instrumento": "ratificación"}
+    # Las cláusulas del propio tratado sobre el «depósito del instrumento de adhesión» no son de España.
+    generico = "entrará en vigor tres meses después del depósito del instrumento de adhesión en poder del Secretario General."
+    assert guardar.acuerdo_de_texto(generico) == {"cortes_94_1": False, "instrumento": None}

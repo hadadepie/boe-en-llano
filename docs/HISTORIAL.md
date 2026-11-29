@@ -4,6 +4,16 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+Tira con más protagonismo (recuadro «En resumen» en la ficha y el titular principal, `tiraEnLinea` en la lista de
+«Explorar») y para los acuerdos internacionales: campo `acuerdo` (`guardar.acuerdo_de_texto`: autorización del art.
+94.1 y la fórmula «expido el presente instrumento de…», no las cláusulas genéricas; `--acuerdos` completó los 328, 1
+XML descargado): 21 con Cortes, 13 ratificaciones, 10 adhesiones, 1 aprobación. La firma sale del título («hecho en…»),
+no de `fecha_disposicion` (en un instrumento es la del instrumento). 230 de 283 con fecha entran en vigor antes de
+publicarse. Leyes autonómicas: «La aprueba el parlamento» pasa de «sin dato» a hecho.
+Arreglo en `informe._RANGO_EN_TITULO`: llevaba un carácter de control (retroceso) en lugar de `` desde 0435bf2 y no
+casaba nunca, así que toda corrección de Exteriores sin enlazar contaba como de acuerdo internacional; además incluía
+«Acuerdo», que habría contado como «otra» la del acuerdo con la UNESCO. Sin «Acuerdo» y con ``, la cifra publicada
+(27 de 28) no cambia.
 Correcciones de errores del BOE enlazadas: campo `corrige` (`guardar.corrige_de_raiz`, de
 `analisis/referencias/anteriores` con palabra «CORRECCIÓN de errores/erratas»; solo en las correcciones; las ya
 guardadas, con `python -m boe.guardar --corrige`: 169, sin descargar nada) y `exportar.enlazar_correcciones` (fecha y

@@ -6,6 +6,7 @@ Uso:
     python -m boe.guardar --textos                # recalcula objeto, entrada en vigor, competencia, tribunales y créditos
     python -m boe.guardar --cambia                # añade «cambia» (qué normas cambia) a las guardadas sin ese campo
     python -m boe.guardar --corrige               # añade «corrige» (qué norma corrige) a las correcciones sin ese campo
+    python -m boe.guardar --acuerdos              # añade «acuerdo» (Cortes, instrumento) a los acuerdos internacionales
 
 Qué se guarda (versionado en Git):
     datos/recuentos.json          {"2026-11-20": {"1": 27, "2A": 12, ...}, ...}
@@ -250,7 +251,28 @@ def derivados_de_texto(norma, texto):
     creditos = presupuestos.creditos(texto)
     if creditos:
         derivados["creditos"] = creditos
+    if norma.get("rango") == "Acuerdo Internacional":
+        derivados["acuerdo"] = acuerdo_de_texto(texto)
     return derivados
+
+
+_CORTES_94_1 = re.compile(r"Cortes Generales la autorizaci[óo]n prevista en el art[íi]culo 94\.?\s*1", re.I)
+# La fórmula del instrumento que expide España; las menciones genéricas del propio tratado («depósito del
+# instrumento de ratificación…») no cuentan.
+_INSTRUMENTO = re.compile(r"expido el presente instrumento de (ratificaci[óo]n|adhesi[óo]n|aceptaci[óo]n|aprobaci[óo]n)", re.I)
+
+
+_NOMBRE_INSTRUMENTO = {"rati": "ratificación", "adhe": "adhesión", "acep": "aceptación", "apro": "aprobación"}
+
+
+def acuerdo_de_texto(texto):
+    """Lo que dice el texto oficial de un acuerdo internacional sobre su tramitación en España:
+    si las Cortes dieron la autorización del artículo 94.1 de la Constitución y si España expidió un
+    instrumento de ratificación, adhesión, aceptación o aprobación. Sin la frase, no se afirma nada."""
+    plano = re.sub(r"\s+", " ", texto or "")
+    instrumento = _INSTRUMENTO.search(plano)
+    return {"cortes_94_1": bool(_CORTES_94_1.search(plano)),
+            "instrumento": _NOMBRE_INSTRUMENTO[instrumento.group(1)[:4].lower()] if instrumento else None}
 
 
 def procesar_dia(fecha, carpeta_datos=CARPETA_DATOS):
@@ -382,6 +404,22 @@ def completar_corrige(carpeta_datos=CARPETA_DATOS):
     return completadas
 
 
+def completar_acuerdos(carpeta_datos=CARPETA_DATOS):
+    """Añade «acuerdo» a los acuerdos internacionales guardados sin ese campo (desde el XML en crudo;
+    solo lo descarga si falta). Devuelve cuántos completa."""
+    carpeta_datos = Path(carpeta_datos)
+    completados = 0
+    for archivo in sorted((carpeta_datos / "normas").glob("*.json")):
+        norma = json.loads(archivo.read_text(encoding="utf-8"))
+        if "acuerdo" in norma or norma.get("rango") != "Acuerdo Internacional":
+            continue
+        xml = descargar.descargar_norma_xml(norma["id"], carpeta=carpeta_datos / "crudo" / "normas")
+        norma["acuerdo"] = acuerdo_de_texto(texto_de_xml(xml))
+        escribir_json(archivo, norma)
+        completados += 1
+    return completados
+
+
 def main():
     parser = argparse.ArgumentParser(description="Descarga y guarda días del BOE.")
     parser.add_argument("desde", nargs="?", help="AAAA-MM-DD")
@@ -390,11 +428,16 @@ def main():
                         help="releer los sumarios ya guardados y corregir recuentos y normas")
     parser.add_argument("--textos", action="store_true",
                         help="recalcular objeto, entrada en vigor, competencia y tribunales de todas las normas (desde datos/crudo/)")
+    parser.add_argument("--acuerdos", action="store_true",
+                        help="añadir a los acuerdos internacionales guardados si los autorizaron las Cortes y qué instrumento expidió España (desde datos/crudo/)")
     parser.add_argument("--corrige", action="store_true",
                         help="añadir qué norma corrige cada corrección de errores o erratas guardada sin ese campo (desde datos/crudo/)")
     parser.add_argument("--cambia", action="store_true",
                         help="añadir qué normas cambia cada una a las guardadas sin ese campo (desde datos/crudo/)")
     args = parser.parse_args()
+    if args.acuerdos:
+        print(f"Acuerdos completados: {completar_acuerdos()}")
+        return
     if args.corrige:
         print(f"Correcciones completadas: {completar_corrige()}")
         return

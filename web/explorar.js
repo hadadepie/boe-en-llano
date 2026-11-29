@@ -292,6 +292,7 @@ function pintarLista() {
     el("span", { clase: "t", texto: titular(n) }),
     el("span", { clase: "m", texto: `${fechaCorta(n.fecha)} · ${n.rango || ""} · ${n.ambito}` }),
     el("span", { clase: "m", texto: `${n.tema} · ${nombreImpacto(n.impacto)}${n.ficha && n.ficha.estado === "ok" ? " · resumen automático" : ""}` }),
+    tiraEnLinea(n),
   ))));
 }
 

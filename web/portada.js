@@ -62,7 +62,7 @@ function pintarPortada(portada) {
   $("principal").replaceChildren(...[
     etiquetas(principal),
     el("h2", { clase: "titular-principal" }, enlaceNorma(principal, "", [titular(principal)])),
-    recorrido(principal) || lineaDecision(principal),
+    recorrido(principal, { destacado: true }) || lineaDecision(principal),
     entradilla(principal),
     enlaceNorma(principal, "leer-mas", ["Leer la ficha →"]),
   ].filter(Boolean));

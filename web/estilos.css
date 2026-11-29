@@ -785,3 +785,19 @@ html { scroll-padding-top: calc(var(--alto-cabecera, 0px) + 12px); }
 .entrada-tipo { margin: 0 0 2px; font-size: .8rem; font-weight: 700; color: var(--tinta); }
 .entrada-tambien { font-weight: 500; color: var(--pendiente); }
 .entrada-texto { line-height: 1.5; }
+
+/* La tira, con más protagonismo (29/11/2026): recuadro «En resumen» en la ficha y en el titular principal; en
+   una línea en la lista de «Explorar». */
+.tira-destacada { background: var(--superficie-2); border: 1px solid var(--borde); border-radius: var(--radio); padding: 4px 14px 2px; margin: 12px 0 14px; }
+.tira-destacada .tira-rango { color: var(--tinta-2); }
+.tira-destacada .paso-icono { width: 26px; height: 26px; font-size: .9rem; }
+.tira-destacada .tira:not(.tira-compacta) .paso::before { top: 13px; left: 28px; }
+.tira-destacada .paso-texto { font-size: .86rem; }
+.detalle-rotulo { margin: 14px 0 4px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-tenue); }
+.tira-linea { display: block; margin-top: 4px; font-size: .76rem; color: var(--tinta-2); }
+.tira-linea-paso { white-space: nowrap; }
+.tira-linea .paso-icono { width: 15px; height: 15px; font-size: .6rem; border-width: 1.5px; vertical-align: -2px; }
+.tira-linea-sep { color: var(--tinta-tenue); }
+@media (max-width: 600px) {
+  .tira-destacada .tira:not(.tira-compacta) .paso::before { top: 28px; left: 12px; }
+}

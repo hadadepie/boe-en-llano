@@ -700,6 +700,8 @@ def norma_para_web(n):
         "creditos": n.get("creditos") or [],
         "vida": n.get("vida"),
         "corrige": n.get("corrige") or None,
+        # Acuerdos internacionales: lo que dice su texto sobre las Cortes y el instrumento (guardar.acuerdo_de_texto).
+        "acuerdo": n.get("acuerdo") or None,
         "cambios": n.get("cambios"),
         "tramitacion": n.get("tramitacion"),
     }
