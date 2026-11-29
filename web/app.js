@@ -32,7 +32,9 @@ const nombreImpacto = (i) => (IMPACTO[i] ? IMPACTO[i].nombre : i);
 // «corto» [singular, plural] va tras una cifra («3 se votaron…»); «nombre» en filtros y fichas.
 const DECISION = {
   votada: { nombre: "Se votó en el Congreso o las Cortes", corto: ["se votó en el Congreso o las Cortes", "se votaron en el Congreso o las Cortes"] },
-  pendiente: { nombre: "Real decreto-ley: votación pendiente o sin datos", corto: ["es un real decreto-ley sin votación conocida todavía", "son reales decretos-ley sin votación conocida todavía"] },
+  pendiente: { nombre: "Real decreto-ley: votación pendiente o sin datos", corto: ["es un real decreto-ley sin votación conocida todavía", "son reales decretos-ley sin votación conocida todavía"],
+    // Si todos siguen dentro del plazo (congreso.estado «pendiente de votación», boe.congreso):
+    enPlazo: ["es un real decreto-ley del Gobierno pendiente de convalidar en el Congreso (tiene 30 días hábiles)", "son reales decretos-ley del Gobierno pendientes de convalidar en el Congreso (tiene 30 días hábiles)"] },
   gobierno: { nombre: "Gobierno o Administración, sin votación", corto: ["la aprobó el Gobierno o la Administración, sin votación", "las aprobó el Gobierno o la Administración, sin votación"] },
   autonomica: { nombre: "Norma autonómica (votaciones no recogidas)", corto: ["es una norma autonómica (no recogemos sus votaciones)", "son normas autonómicas (no recogemos sus votaciones)"] },
   tribunal: { nombre: "Decisión de un tribunal", corto: ["es una decisión de un tribunal", "son decisiones de un tribunal"] },

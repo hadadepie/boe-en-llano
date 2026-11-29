@@ -54,24 +54,41 @@ function pintarPortada(portada) {
 
 // ---------- ¿Quién decidió? ----------
 // Cuántas normas de la semana se votaron en el Parlamento y cuántas decidió el Gobierno u otro
-// órgano; cada fila enlaza a «Explorar» con ese filtro.
+// órgano; cada fila enlaza a «Explorar» con ese filtro. Las decisiones de tribunales van aparte,
+// con una línea que explica por qué están entre las normas generales (sección I del BOE).
+
+function enlaceDecision(d, texto) {
+  const url = new URL(urlPagina("datos.html"), location.href);
+  url.searchParams.set("decision", d);
+  url.hash = "normas";
+  return el("a", { href: `${url.pathname.split("/").pop()}${url.search}${url.hash}`, texto });
+}
+
+function textoDecision(d, delGrupo) {
+  const forma = delGrupo.length === 1 ? 0 : 1;
+  // Real decreto-ley: «pendiente de convalidar» solo si todos siguen en plazo; si no, «sin votación conocida».
+  const enPlazo = d === "pendiente" && delGrupo.every((x) => (x.congreso || {}).estado === "pendiente de votación");
+  return (enPlazo ? DECISION[d].enPlazo : DECISION[d].corto)[forma];
+}
 
 function pintarDecisiones() {
   const normas = estado.normas;
   const filas = estado.indice.decisiones
-    .map((d) => ({ d, n: normas.filter((x) => x.decision === d).length }))
-    .filter((f) => f.n > 0 || f.d === "votada"); // «0 se votaron» también es una respuesta
+    .filter((d) => d !== "tribunal")
+    .map((d) => ({ d, delGrupo: normas.filter((x) => x.decision === d) }))
+    .filter((f) => f.delGrupo.length > 0 || f.d === "votada"); // «0 se votaron» también es una respuesta
+  const tribunales = normas.filter((x) => x.decision === "tribunal").length;
   $("decisiones").hidden = !normas.length;
   if (!normas.length) return;
-  $("decisiones").replaceChildren(
+  $("decisiones").replaceChildren(...[
     el("p", { clase: "embudo-etiqueta" }, "De las ", el("strong", { texto: miles(normas.length) }), " normas generales de la semana:"),
-    el("ul", { clase: "embudo-leyenda decisiones-lista" }, ...filas.map(({ d, n }) => {
-      const url = new URL(urlPagina("datos.html"), location.href);
-      url.searchParams.set("decision", d);
-      url.hash = "normas";
-      return el("li", {}, el("strong", { texto: miles(n) }), " ",
-        el("a", { href: `${url.pathname.split("/").pop()}${url.search}${url.hash}`, texto: DECISION[d].corto[n === 1 ? 0 : 1] }));
-    })));
+    el("ul", { clase: "embudo-leyenda decisiones-lista" }, ...filas.map(({ d, delGrupo }) =>
+      el("li", {}, el("strong", { texto: miles(delGrupo.length) }), " ", enlaceDecision(d, textoDecision(d, delGrupo))))),
+    tribunales ? el("p", { clase: "decisiones-aparte" },
+      el("strong", { texto: miles(tribunales) }), " ",
+      enlaceDecision("tribunal", DECISION.tribunal.corto[tribunales === 1 ? 0 : 1]),
+      ". No vienen del Gobierno ni del Parlamento: el BOE las publica entre las disposiciones generales porque se refieren a leyes o normas (admitir un recurso contra ellas, anularlas…).") : null,
+  ].filter(Boolean));
 }
 
 // ---------- Qué ha pasado con normas anteriores ----------
