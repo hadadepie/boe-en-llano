@@ -1,0 +1,89 @@
+{
+  "id": "BOE-A-2026-24926",
+  "fecha_publicacion": "2026-11-27",
+  "departamento_sumario": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+  "epigrafe": "Energía eléctrica",
+  "titulo": "Real Decreto 1064/2026, de 26 de noviembre, por el que se establecen requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad de las instalaciones que se conecten a las redes de transporte y distribución de energía eléctrica.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24926",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24926.pdf",
+  "rango": "Real Decreto",
+  "departamento": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "1064/2026",
+  "fecha_disposicion": "2026-11-26",
+  "fecha_vigencia": "2027-01-01",
+  "url_eli": "https://www.boe.es/eli/es/rd/2026/11/26/1064",
+  "materias": [
+    "Distribución de energía",
+    "Energía eléctrica",
+    "Normas de calidad",
+    "Política energética",
+    "Producción de energía",
+    "Reglamentaciones técnicas",
+    "Transporte de energía"
+  ],
+  "cambia": [],
+  "preambulo": {
+    "parrafos": [
+      "La transición energética que actualmente está atravesando el sistema energético español está reconfigurando de manera profunda los modelos de producción y consumo de energía eléctrica en todo el territorio nacional.",
+      "Por el lado de la oferta, las tecnologías renovables ya desempeñan en la actualidad un rol innegablemente protagonista, con cuotas de producción anual que han superado el 50 por ciento del mix de generación de energía eléctrica. Este proceso de descarbonización del sector eléctrico está lejos de detenerse, gracias al importante contingente de proyectos renovables que actualmente se encuentra en fase de tramitación y construcción, y ha generado a su vez un efecto de atracción de nuevas demandas que buscan los costes competitivos de energía que ofrecen las energías renovables.",
+      "Por el lado de la demanda de energía eléctrica, aunque esta transformación se encuentra en una etapa previa, los nuevos vectores de consumo ya están suponiendo un incremento de solicitudes sobre las redes de transporte y de distribución de energía eléctrica para atender a estas demandas. Los procesos de descarbonización y electrificación de la industria, los nuevos proyectos estratégicos para la descarbonización del transporte marítimo y terrestre, el hidrógeno renovable como nuevo vector energético o el consumo asociado a los centros de datos para atender a las necesidades de digitalización e inteligencia artificial van a suponer un cambio profundo en el uso y consumo de la energía eléctrica producida en España.",
+      "A los cambios en la oferta y demanda antes mencionados debe añadírsele la irrupción del almacenamiento como instrumento para dotar al sistema eléctrico de la necesaria flexibilidad y firmeza en este proceso de transición energética. Los 22,5 GW de almacenamiento que el Plan Nacional Integrado de Energía y Clima (PNIEC) prevé que se encuentren en funcionamiento en 2030 contribuirán de forma decisiva a la consecución de los objetivos de reducción de emisiones a los que se ha comprometido el Reino de España.",
+      "Para garantizar la integración efectiva y segura en el sistema eléctrico de todos estos proyectos, así como para maximizar el aprovechamiento de las redes existentes, resulta imprescindible establecer y actualizar los requisitos técnicos que deberán cumplir dichas instalaciones."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "objeto": {
+      "parrafo": 39,
+      "texto": "Este real decreto tiene por objeto establecer los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad de las instalaciones que se conecten a la red de transporte, así como de las instalaciones de generación, demanda, almacenamiento, sistemas de alta tensión en corriente continua (HVDC) y de cualquier otro tipo que se conecten a las redes de transporte y distribución del Sistema Eléctrico Español."
+    },
+    "entrada_en_vigor": {
+      "parrafo": 267,
+      "texto": "El presente real decreto entrará en vigor el 1 de enero de 2027."
+    },
+    "competencia": {
+      "parrafo": 265,
+      "texto": "El presente real decreto tiene carácter básico y se dicta al amparo de lo establecido en el artículo 149.1.13.ª y 25.ª de la Constitución Española, que atribuyen al Estado la competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica, y bases del régimen minero y energético",
+      "articulos": [
+        "149.1.13.ª",
+        "149.1.25.ª"
+      ]
+    }
+  },
+  "tema": "Movilidad, energía y medio ambiente",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "15 puntos",
+      "título: transporte",
+      "epígrafe: energ",
+      "título: energ",
+      "epígrafe: electric",
+      "título: electric",
+      "materia: distribucion de energia"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se establecen requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad de las instalaciones que se conecten a las redes de transporte y distribución de energía eléctrica.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24926",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": true,
+    "consultado": "2026-11-29",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24926",
+    "entrada_en_vigor": null,
+    "notas": [],
+    "modifica": [],
+    "despues": []
+  }
+}

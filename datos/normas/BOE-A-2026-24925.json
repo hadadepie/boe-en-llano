@@ -1,0 +1,96 @@
+{
+  "id": "BOE-A-2026-24925",
+  "fecha_publicacion": "2026-11-27",
+  "departamento_sumario": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+  "epigrafe": "Energía eléctrica",
+  "titulo": "Real Decreto 1063/2026, de 26 de noviembre, por el que se modifican determinados aspectos relativos al autoconsumo de energía eléctrica y de impulso al almacenamiento distribuido.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24925",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24925.pdf",
+  "rango": "Real Decreto",
+  "departamento": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "1063/2026",
+  "fecha_disposicion": "2026-11-26",
+  "fecha_vigencia": "2026-11-28",
+  "url_eli": "https://www.boe.es/eli/es/rd/2026/11/26/1063",
+  "materias": [
+    "Consumidores y usuarios",
+    "Consumo de energía",
+    "Dirección General de Política Energética y Minas",
+    "Distribución de energía",
+    "Energía eléctrica",
+    "Facturas",
+    "Política energética",
+    "Reglamentaciones técnicas",
+    "Suministro de energía",
+    "Transporte de energía"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2011-19242",
+      "relacion": "Deroga"
+    },
+    {
+      "id": "BOE-A-2007-16478",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2019-5089",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "El autoconsumo ha demostrado ser una herramienta eficaz para la electrificación de la economía, que representa una condición sine qua non para la transición hacia una economía descarbonizada de la manera más eficiente posible, tal y como se desprende del escenario objetivo propuesto en el Plan Nacional Integrado de Energía y Clima 2023-2030, cuya actualización se aprobó mediante el Real Decreto 986/2024, de 24 de septiembre.",
+      "El Real Decreto 244/2019, de 5 de abril, por el que se regulan las condiciones administrativas, técnicas y económicas del autoconsumo de energía eléctrica, ha logrado un fuerte desarrollo del autoconsumo, estimándose más de 8 GW de potencia instalada desde su aprobación.",
+      "La crisis abierta en febrero de 2026 por el conflicto en el estrecho de Ormuz ha trasladado a los mercados de petróleo y gas natural una volatilidad que sigue condicionando los precios de la energía y ha vuelto a mostrar hasta qué punto la seguridad de suministro y la competitividad de la economía española dependen de factores geopolíticos que inciden de forma directa en la volatilidad de los precios de hidrocarburos y, de forma indirecta, en los de generación eléctrica. En este escenario, y con el objeto de reforzar la soberanía energética y la autonomía estratégica, resulta imprescindible habilitar herramientas que faciliten la sustitución de combustibles fósiles importados por electricidad generada en el propio territorio. El autoconsumo y el almacenamiento distribuido son infraestructuras de despliegue rápido y capilar, al alcance de hogares, comunidades de propietarios, pymes e industria, y constituyen por ello una de las respuestas más inmediatas de que dispone el sistema energético.",
+      "Por ello, el Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio, ya adoptó medidas urgentes de impulso al autoconsumo. Amplió hasta 5.000 metros la distancia admisible para las instalaciones fotovoltaicas y eólicas de hasta 5 MW, sin restricción de ubicación; permitió que un consumidor participe a la vez en un autoconsumo individual sin excedentes y en otro próximo a través de la red; incorporó a la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, la figura del gestor de autoconsumo y su acceso al servicio de atención de las empresas distribuidoras, entre otras medidas.",
+      "Este despliegue se ha apoyado en el Plan de Recuperación, Transformación y Resiliencia. Mediante el Real Decreto 477/2021, de 29 de junio, por el que se aprueba la concesión directa a las comunidades autónomas y a las ciudades de Ceuta y Melilla de ayudas para la ejecución de diversos programas de incentivos ligados al autoconsumo y al almacenamiento, con fuentes de energía renovable, así como a la implantación de sistemas térmicos renovables en el sector residencial, en el marco del Plan de Recuperación, Transformación y Resiliencia, se han destinado más de 2.085 millones de euros, tras sucesivas ampliaciones, a las inversiones C7.I1, C8.I1 y C31.I1 del Plan. A finales de septiembre de 2026, las comunidades autónomas y las ciudades de Ceuta y Melilla habían resuelto más de 280.000 actuaciones, con más de 4.500 MW de potencia renovable."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 184,
+      "texto": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», salvo la disposición adicional tercera, que producirá efectos desde la entrada en vigor de la norma reglamentaria a la que se refiere su apartado 4."
+    },
+    "competencia": {
+      "parrafo": 182,
+      "texto": "El presente real decreto se dicta al amparo de lo establecido en el artículo 149.1.13.ª y 25.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva para determinar las bases y coordinación de la planificación general de la actividad económica y las bases del régimen minero y energético, respectivamente.",
+      "articulos": [
+        "149.1.13.ª",
+        "149.1.25.ª"
+      ]
+    }
+  },
+  "tema": "Movilidad, energía y medio ambiente",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "13 puntos",
+      "epígrafe: energ",
+      "título: energ",
+      "epígrafe: electric",
+      "título: electric",
+      "materia: consumo de energia",
+      "materia: direccion general de politica energetica y minas"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifican determinados aspectos relativos al autoconsumo de energía eléctrica y de impulso al almacenamiento distribuido.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24925",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-11-29"
+  }
+}

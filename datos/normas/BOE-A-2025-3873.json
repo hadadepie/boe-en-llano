@@ -108,5 +108,322 @@
       "id": "BOE-A-2005-16830",
       "relacion": "Deroga"
     }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-22792",
+      "referencia": "lo indicado del anexo, por Orden TED/1149/2026, de 30 de octubre",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "c1",
+          "titulo": "Capítulo 1",
+          "nuevo": false,
+          "en_vigor_desde": "2026-10-31",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 107
+            },
+            {
+              "añadido": "– Instalación del sistema o equipo de consumo sensible al O2, H2 y CO2: Aquella infraestructura o equipo de consumo conectado al sistema gasista cuyos requerimientos de integridad, condiciones de seguridad u operabilidad puedan verse comprometidos por desviaciones de la calidad del gas cuando se supere el valor de referencia de calidad en el sistema, sin que existan medidas técnicas y económicamente viables de gestión, mitigación o adaptación interna. Esta circunstancia deberá ser debidamente justificada y cuantificada económicamente conforme al procedimiento previsto en el apartado 2.5.2.5. Estas instalaciones o equipos se incluirán en el Registro de Instalaciones y Equipos Sensibles del GTS referido en el mismo apartado."
+            },
+            {
+              "añadido": "A efectos del análisis por el GTS de incrementos en los valores de O₂, CO₂ y H₂ en la red, tendrán la consideración de instalaciones sensibles del sistema los almacenamientos subterráneos, las conexiones internacionales y los procesos industriales con sensibilidad acreditada a dichos componentes."
+            },
+            {
+              "añadido": "– Instalación del sistema o equipo de consumo sensible a otros parámetros: Aquella infraestructura o equipo de consumo conectado al sistema gasista cuyos requerimientos de integridad, condiciones de seguridad u operabilidad puedan verse comprometidos por alguna molécula o compuesto traza distintos del O₂, CO₂ e H₂, dentro de las especificaciones determinadas en la tabla 4, sin que existan medidas técnica y económicamente viables de gestión, mitigación o adaptación interna. Esta circunstancia deberá ser debidamente justificada y cuantificada económicamente por parte del titular de la instalación o equipo, aplicando la normativa nacional y europea o, en su defecto, las mejores prácticas mayoritariamente aceptadas por los agentes del sistema, e incluyendo la cuantificación de las medidas de mitigación. Estas instalaciones o equipos se incluirán en el Registro de Instalaciones y Equipos Sensibles del GTS referido en el apartado 2.5.2.5."
+            },
+            {
+              "iguales": 19
+            }
+          ]
+        },
+        {
+          "bloque": "c2",
+          "titulo": "Capítulo 2",
+          "nuevo": false,
+          "en_vigor_desde": "2026-10-31",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 225
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "– (1) O2:"
+                ],
+                [
+                  "-",
+                  "en redes de presión menor o igual a 16 bar sin flujo reverso hacia redes de transporte"
+                ],
+                [
+                  "=",
+                  "se aplicará como límite superior un"
+                ],
+                [
+                  "-",
+                  "1 % mol. Este límite se aplicará también en las demás redes"
+                ],
+                [
+                  "+",
+                  "0, 4% mol para todos los niveles de presión,"
+                ],
+                [
+                  "=",
+                  "siempre que el GTS"
+                ],
+                [
+                  "-",
+                  "acredite"
+                ],
+                [
+                  "+",
+                  "acredite,"
+                ],
+                [
+                  "=",
+                  "mediante simulaciones"
+                ],
+                [
+                  "-",
+                  "hidráulicas"
+                ],
+                [
+                  "+",
+                  "hidráulicas, basadas en análisis multi-escenario representativos del sistema y teniendo en cuenta situaciones de menor dilución del biometano, para asegurar la mayor protección del sistema,"
+                ],
+                [
+                  "=",
+                  "que en"
+                ],
+                [
+                  "+",
+                  "las"
+                ],
+                [
+                  "=",
+                  "instalaciones del sistema y equipos de consumo sensibles al"
+                ],
+                [
+                  "-",
+                  "O2,"
+                ],
+                [
+                  "+",
+                  "O₂,"
+                ],
+                [
+                  "=",
+                  "como son, entre otros, los almacenamientos subterráneos y las conexiones internacionales, el gas vehiculado"
+                ],
+                [
+                  "-",
+                  "contenga un porcentaje"
+                ],
+                [
+                  "+",
+                  "cumple condiciones compatibles con la seguridad e integridad"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "O2 igual o inferior al 0.01 % mol."
+                ],
+                [
+                  "+",
+                  "dichas instalaciones."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "– (2) CO2:"
+                ],
+                [
+                  "-",
+                  "en redes de presión menor o igual a 16 bar sin flujo reverso hacia redes de transporte"
+                ],
+                [
+                  "=",
+                  "se aplicará como límite superior el 4 %"
+                ],
+                [
+                  "-",
+                  "mol. Este límite se aplicará también en las demás redes"
+                ],
+                [
+                  "+",
+                  "mol para todos los niveles de presión,"
+                ],
+                [
+                  "=",
+                  "siempre que el GTS acredite, mediante simulaciones hidráulicas,"
+                ],
+                [
+                  "+",
+                  "basadas en análisis multi-escenario representativos del sistema y teniendo en cuenta situaciones de menor dilución del biometano, para asegurar la mayor protección del sistema,"
+                ],
+                [
+                  "=",
+                  "que en"
+                ],
+                [
+                  "+",
+                  "las"
+                ],
+                [
+                  "=",
+                  "instalaciones del sistema y equipos de consumo sensibles al"
+                ],
+                [
+                  "-",
+                  "límite al CO2,"
+                ],
+                [
+                  "+",
+                  "CO₂,"
+                ],
+                [
+                  "=",
+                  "como son, entre otros, los almacenamientos subterráneos y las conexiones internacionales, el gas vehiculado"
+                ],
+                [
+                  "-",
+                  "contenga un porcentaje"
+                ],
+                [
+                  "+",
+                  "cumple condiciones compatibles con la seguridad e integridad"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "CO2 igual o inferior al 2,5 % mol."
+                ],
+                [
+                  "+",
+                  "dichas instalaciones, en términos equivalentes a los valores de referencia establecidos en esta norma."
+                ]
+              ]
+            },
+            {
+              "iguales": 7
+            },
+            {
+              "añadido": "2.5.2.5 Registro de Instalaciones y Equipos Sensibles."
+            },
+            {
+              "añadido": "La identificación, evaluación y gestión de las instalaciones del sistema y equipos de consumo sensibles al O2, H2 y CO2 se realizará conforme a un procedimiento desarrollado por el GTS, que regulará los criterios de acreditación, niveles de sensibilidad y la evaluación, inscripción, revisión y exclusión del Registro de Instalaciones y Equipos Sensibles."
+            },
+            {
+              "añadido": "La solicitud de inclusión en este registro deberá acompañarse de un informe técnico elaborado por una entidad o ingeniería independiente con experiencia acreditada en la materia, que justifique la sensibilidad de la instalación, evalúe las posibles afecciones derivadas de variaciones en la calidad del gas e identifique, en su caso, las medidas de mitigación necesarias y sus costes asociados. La permanencia en el registro estará condicionada al mantenimiento de las circunstancias técnicas que motivaron su reconocimiento."
+            },
+            {
+              "eliminado": "En los puntos de inyección autorizados previamente a la entrada en vigor de esta orden, el gas que se inyecta podrá no cumplir las especificaciones recogidas en este apartado, siempre y cuando cumpla la normativa sobre calidad de gas en vigor en el momento en que se autorizó la inyección. Esta excepción no se aplicará a las ampliaciones de capacidad de inyección que se soliciten con posteridad a la entrada en vigor de esta orden."
+            },
+            {
+              "iguales": 245
+            }
+          ]
+        },
+        {
+          "bloque": "c6",
+          "titulo": "Capítulo 6",
+          "nuevo": false,
+          "en_vigor_desde": "2026-10-31",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 150
+            },
+            {
+              "añadido": "Asimismo, el GTS dispondrá en el SLATR de la información de contactos operativos de emergencia de los consumidores no protegidos con consumo anual superior a 15 GWh/año, los cuales habrán sido aportados por los comercializadores y consumidores directos en mercado a los transportistas y distribuidores y éstos al GTS, según la forma y los plazos dispuestos en el apartado 5.3. Éstos serán identificados por código universal de punto de suministro, incluyendo un contacto principal y un contacto de respaldo disponibles las veinticuatro horas del día, los siete días de la semana mediante teléfono y correo electrónico, de modo que se garantice el registro de la fecha y hora de la comunicación efectivamente realizada. Estos datos de contacto serán usados exclusivamente para fines de seguridad de suministro y para la aplicación de los planes de restricción de consumos."
+            },
+            {
+              "iguales": 107
+            }
+          ]
+        },
+        {
+          "bloque": "an-2",
+          "titulo": "ANEXO",
+          "nuevo": false,
+          "en_vigor_desde": "2026-10-31",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 13
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "El Grupo D, al ser el sector encargado del suministro de energía eléctrica, gas, vapor y aire"
+                ],
+                [
+                  "-",
+                  "acondicionado"
+                ],
+                [
+                  "+",
+                  "acondicionado,"
+                ],
+                [
+                  "=",
+                  "no se verá afectado por esta norma y se atendrá a lo dispuesto, en caso de emergencia, por el Gobierno. Tampoco"
+                ],
+                [
+                  "-",
+                  "será afectado"
+                ],
+                [
+                  "+",
+                  "quedarán afectados"
+                ],
+                [
+                  "=",
+                  "por esta"
+                ],
+                [
+                  "-",
+                  "norma,"
+                ],
+                [
+                  "+",
+                  "norma"
+                ],
+                [
+                  "=",
+                  "aquellos consumidores que, no perteneciendo al Grupo D, dispongan de cogeneración en su proceso productivo, atendiendo a la información facilitada por los operadores según lo indicado en el apartado 5.3."
+                ],
+                [
+                  "+",
+                  "Estos últimos solo estarán excluidos de esta norma por el volumen de gas consumido dedicado a la cogeneración."
+                ]
+              ]
+            },
+            {
+              "iguales": 2
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
   ]
 }

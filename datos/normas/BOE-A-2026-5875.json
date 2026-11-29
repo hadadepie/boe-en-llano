@@ -191,5 +191,99 @@
       "id": "BOE-A-2011-17174",
       "relacion": "Modifica"
     }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-24309",
+      "referencia": "el art. 58.2.b), por Real Decreto 1019/2026, de 18 de noviembre",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "a5-10",
+          "titulo": "Artículo 58",
+          "nuevo": false,
+          "en_vigor_desde": "2026-11-21",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 4
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "b)"
+                ],
+                [
+                  "-",
+                  "Que"
+                ],
+                [
+                  "+",
+                  "que"
+                ],
+                [
+                  "=",
+                  "sean parte del acuerdo"
+                ],
+                [
+                  "+",
+                  "al menos"
+                ],
+                [
+                  "=",
+                  "las dos terceras partes de los productores de"
+                ],
+                [
+                  "+",
+                  "la"
+                ],
+                [
+                  "=",
+                  "materia"
+                ],
+                [
+                  "-",
+                  "prima"
+                ],
+                [
+                  "+",
+                  "prima, o sus representantes,"
+                ],
+                [
+                  "=",
+                  "que"
+                ],
+                [
+                  "-",
+                  "representen"
+                ],
+                [
+                  "+",
+                  "supongan"
+                ],
+                [
+                  "=",
+                  "al menos"
+                ],
+                [
+                  "-",
+                  "a"
+                ],
+                [
+                  "=",
+                  "dos terceras partes de la producción de dicha materia prima en la zona geográfica concreta."
+                ]
+              ]
+            },
+            {
+              "iguales": 6
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
   ]
 }

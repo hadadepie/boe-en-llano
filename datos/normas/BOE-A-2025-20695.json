@@ -84,5 +84,186 @@
       "id": "BOE-A-2006-5516",
       "relacion": "Deroga"
     }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-14502",
+      "referencia": "los arts. 5.5 y 10.4, por Real Decreto 538/2026, de 30 de junio",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "a5",
+          "titulo": "Artículo 5",
+          "nuevo": false,
+          "en_vigor_desde": "2026-07-05",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 14
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "i) Una persona en representación de los Consejos Generales, Colegios y asociaciones de Colegios de ámbito nacional que representen a las titulaciones académicas"
+                ],
+                [
+                  "+",
+                  "que habiliten para el ejercicio"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Ingeniería Superior y Máster en Ingeniería."
+                ],
+                [
+                  "+",
+                  "la profesión de Ingeniero."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "j) Una persona en representación de los Consejos Generales, Colegios y asociaciones de Colegios de ámbito nacional que representen a las titulaciones académicas"
+                ],
+                [
+                  "+",
+                  "que habiliten para el ejercicio"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Ingeniería Técnica y Grado en Ingeniería."
+                ],
+                [
+                  "+",
+                  "la profesión de Ingeniero Técnico."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "k) Una persona en representación de las Conferencias de Directores de Escuelas de las titulaciones académicas"
+                ],
+                [
+                  "+",
+                  "que habiliten para el ejercicio"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Ingeniería Superior y Máster en Ingeniería."
+                ],
+                [
+                  "+",
+                  "la profesión de Ingeniero."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "l) Una persona en representación de las Conferencias de Directores de Escuelas de las titulaciones académicas"
+                ],
+                [
+                  "+",
+                  "que habiliten para el ejercicio"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Ingeniería Técnica y Grado en Ingeniería."
+                ],
+                [
+                  "+",
+                  "la profesión de Ingeniero Técnico."
+                ]
+              ]
+            },
+            {
+              "iguales": 25
+            }
+          ]
+        },
+        {
+          "bloque": "a1-2",
+          "titulo": "Artículo 10",
+          "nuevo": false,
+          "en_vigor_desde": "2026-07-05",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 6
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "b) Una persona en representación del Consejo Superior de Colegios de Arquitectos de España, una persona en representación del Consejo General de la Arquitectura Técnica de España, una persona en representación del Colegio de Ingenieros de Caminos, Canales y Puertos, una persona en representación del Colegio de Ingenieros Técnicos de Obras Públicas, una persona en representación del Consejo General de Colegios Oficiales de Ingenieros Industriales, una persona en representación del Instituto de Graduados en Ingeniería e Ingenieros Técnicos de España y una persona en representación de los restantes Consejos Generales, Colegios o asociaciones de Colegios de ámbito nacional"
+                ],
+                [
+                  "+",
+                  "que representen a las titulaciones académicas que habiliten para el ejercicio"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Ingeniería Superior"
+                ],
+                [
+                  "+",
+                  "la profesión de Ingeniero"
+                ],
+                [
+                  "=",
+                  "e"
+                ],
+                [
+                  "-",
+                  "Ingeniería Técnica"
+                ],
+                [
+                  "+",
+                  "Ingeniero Técnico"
+                ],
+                [
+                  "=",
+                  "que soliciten integrarse."
+                ]
+              ]
+            },
+            {
+              "iguales": 14
+            },
+            {
+              "añadido": "Se modifica el párrafo b) del apartado 4 por la disposición final 3.2 del Real Decreto 538/2026, de 30 de junio. Ref. BOE-A-2026-14502"
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
   ]
 }

@@ -1,0 +1,94 @@
+{
+  "id": "BOE-A-2026-24919",
+  "fecha_publicacion": "2026-11-27",
+  "departamento_sumario": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+  "epigrafe": "Enseñanzas artísticas",
+  "titulo": "Real Decreto 1050/2026, de 26 de noviembre, por el que se establece la ordenación de las enseñanzas artísticas superiores y los procedimientos de garantía de su calidad.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24919",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24919.pdf",
+  "rango": "Real Decreto",
+  "departamento": "Ministerio de Educación, Formación Profesional y Deportes",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "1050/2026",
+  "fecha_disposicion": "2026-11-26",
+  "fecha_vigencia": "2026-11-28",
+  "url_eli": "https://www.boe.es/eli/es/rd/2026/11/26/1050",
+  "materias": [
+    "Admisión de alumnos",
+    "Centros de enseñanzas artísticas",
+    "Control de calidad",
+    "Currículo",
+    "Enseñanza Artística",
+    "Enseñanza Universitaria de Posgrado",
+    "Formularios administrativos",
+    "Normas de calidad",
+    "Planes de estudios",
+    "Títulos académicos y profesionales"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2009-17005",
+      "relacion": "Deroga"
+    }
+  ],
+  "preambulo": null,
+  "textos_oficiales": {
+    "objeto": {
+      "parrafo": 146,
+      "texto": "1. El presente real decreto tiene por objeto establecer la estructura y aspectos básicos de la ordenación de las enseñanzas artísticas superiores, en consonancia con los principios generales del Espacio Europeo de Educación Superior (en adelante, EEES). Además, se regulan las modalidades de la oferta académica, la oferta de títulos propios o de otros estudios no oficiales en el ámbito de la formación permanente y se desarrollan aspectos sobre la internacionalización de estas enseñanzas.\n2. Asimismo, se establece el marco regulador básico de la prueba específica para el acceso a los estudios de grado en enseñanzas artísticas superiores, así como otras pruebas relacionadas con el acceso, y se regulan los aspectos básicos de los procedimientos de admisión.\n3. Además, se establecen las directrices, condiciones y los procedimientos de aseguramiento de la calidad de los planes de estudios de…"
+    },
+    "entrada_en_vigor": {
+      "parrafo": 717,
+      "texto": "1. El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».\n2. La sección segunda del capítulo III relativa al acceso y admisión a los estudios de grado en enseñanzas artísticas superiores entrará en vigor en el curso académico 2027-2028 para el acceso al curso académico 2028–2029."
+    },
+    "competencia": {
+      "parrafo": 713,
+      "texto": "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.30.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución.",
+      "articulos": [
+        "149.1.30.ª"
+      ]
+    }
+  },
+  "tema": "Educación, cultura y ciencia",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "8 puntos",
+      "epígrafe: ensenanza",
+      "título: ensenanza",
+      "materia: centros de ensenanzas artisticas",
+      "materia: curriculo",
+      "materia: ensenanza artistica"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se establece la ordenación de las enseñanzas artísticas superiores y los procedimientos de garantía de su calidad.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24919",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": true,
+    "consultado": "2026-11-29",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24919",
+    "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 3, el 28 de noviembre de 2026.",
+    "notas": [
+      "Entrada en vigor, con la salvedad indicada en la disposición final 3, el 28 de noviembre de 2026."
+    ],
+    "modifica": [
+      {
+        "relacion": "Deroga",
+        "texto": "el Real Decreto 1614/2009, de 26 de octubre",
+        "id": "BOE-A-2009-17005"
+      }
+    ],
+    "despues": []
+  }
+}

@@ -106,5 +106,71 @@
       "id": "BOE-A-2013-6312",
       "relacion": "Modifica"
     }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-12045",
+      "referencia": "la disposición final 3.3, con cambio de efectos, por Orden TDF/558/2026, de 4 de junio",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "df-3",
+          "titulo": "Disposición final tercera",
+          "nuevo": false,
+          "en_vigor_desde": "2026-06-06",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 3
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "3. Los artículos 7.2 y 8 de la presente orden"
+                ],
+                [
+                  "-",
+                  "producirá"
+                ],
+                [
+                  "+",
+                  "producirán"
+                ],
+                [
+                  "=",
+                  "efectos a"
+                ],
+                [
+                  "-",
+                  "los quince meses"
+                ],
+                [
+                  "+",
+                  "partir del día 15"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "su entrada en vigor."
+                ],
+                [
+                  "+",
+                  "septiembre de 2026."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
   ]
 }

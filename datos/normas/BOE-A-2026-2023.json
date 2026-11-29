@@ -138,5 +138,34 @@
       }
     ]
   },
-  "cambia": []
+  "cambia": [],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-23104",
+      "referencia": "con los efectos indicados, la disposición adicional 1, por Real Decreto-ley 32/2026, de 3 de noviembre",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "da",
+          "titulo": "Disposición adicional primera",
+          "nuevo": false,
+          "en_vigor_desde": "2026-11-04",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 10
+            },
+            {
+              "añadido": "8. A efectos de la adecuada tramitación, instrucción y resolución del procedimiento de concesión de estas ayudas, configuradas como anticipos de las indemnizaciones derivadas de la responsabilidad civil, los órganos judiciales competentes para la instrucción, enjuiciamiento o ejecución de los procesos penales incoados con ocasión de estos accidentes ferroviarios notificarán o facilitarán al órgano instructor del procedimiento administrativo para tramitación y concesión de estas ayudas, a solicitud de éste y con carácter previo a la resolución de concesión, las resoluciones judiciales o cuanta información sobre el estado de las actuaciones procesales que resulten necesarias relacionadas con las indemnizaciones por responsabilidad civil que se hubieran anticipado, consignado o satisfecho a las víctimas del accidente, a fin de garantizar la correcta determinación de la ayuda y, en su caso, la eventual subrogación en la titularidad de los derechos de crédito derivados de las indemnizaciones o el pago directo a las personas beneficiarias cuando el importe reconocido exceda de la ayuda otorgada. No se facilitarán las actuaciones procesales o resoluciones que sean o hubieran sido declaradas secretas o reservadas conforme a la ley."
+            },
+            {
+              "añadido": "El órgano instructor del procedimiento administrativo resolverá las solicitudes de ayuda en concepto de anticipo dentro del plazo máximo previsto, a la vista de la información facilitada por los órganos judiciales competentes conforme al párrafo anterior. Si transcurrido un mes desde la solicitud de la información al órgano judicial competente la información no se hubiera recibido o fuera insuficiente para la tramitación de la ayuda, el plazo máximo para resolver quedará suspendido hasta la recepción de la información necesaria para la tramitación. Esta suspensión no afectará a la tramitación ni al pago de las ayudas previstas en el artículo 3."
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
+  ]
 }

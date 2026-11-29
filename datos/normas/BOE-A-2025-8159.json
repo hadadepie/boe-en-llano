@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-11-29",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-8159",
     "entrada_en_vigor": null,
     "notas": [],
@@ -82,6 +82,12 @@
       },
       {
         "relacion": "Se modifica",
+        "texto": "el art. 7, por Real Decreto 1043/2026, de 25 de noviembre",
+        "id": "BOE-A-2026-24915",
+        "fecha": null
+      },
+      {
+        "relacion": "Se modifica",
         "texto": "la disposición adicional 2.1, por Real Decreto 398/2025, de 20 de mayo",
         "id": "BOE-A-2025-9965",
         "fecha": null
@@ -92,6 +98,41 @@
     {
       "id": "BOE-A-2019-2637",
       "relacion": "Deroga"
+    }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-24915",
+      "referencia": "el art. 7, por Real Decreto 1043/2026, de 25 de noviembre",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "a7",
+          "titulo": "Artículo 7",
+          "nuevo": false,
+          "en_vigor_desde": "2026-11-28",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 10
+            },
+            {
+              "añadido": "8. La entidad que confiera el encargo deberá incluir en el expediente del encargo a que se refiere el apartado 1 la justificación del cumplimiento de una de las dos circunstancias previstas en el artículo 86.2, de la Ley 40/2015, de 1 de octubre, esto es, alternativamente en su letra a) o en su letra b), según proceda."
+            },
+            {
+              "añadido": "Cuando se trate de la concurrencia del requisito previsto en el artículo 86.2 a) de la Ley 40/2015, de 1 de octubre, la entidad que confiera el encargo deberá justificar la concurrencia del requisito de eficiencia, atendiendo a las circunstancias y características concretas de las prestaciones objeto del mismo. Para ello, podrá utilizar una pluralidad de criterios basados en el principio de mejor relación calidad-precio, tales como los relacionados con el coste y la calidad de la prestación, la sostenibilidad ambiental y social, la especialización técnica, la disponibilidad de medios o cualesquiera otros factores que contribuyan a la adecuada consecución de la finalidad que constituya el objeto del encargo."
+            },
+            {
+              "añadido": "Cuando las tarifas aplicables al encargo, aprobadas y, en su caso, revisadas por la Comisión de Tarifas, sean inferiores a los precios de mercado, la entidad que realiza el encargo podrá emplear como elemento de juicio cualificado para determinar el cumplimiento de dicho requisito el informe técnico que, a tal efecto, TRAGSA o su filial TRAGSATEC aportará al expediente, en que se contenga la desagregación pormenorizada de la relación entre las tarifas aplicables al encargo, consideradas en conjunto y con el peso combinado de todas ellas en el presupuesto, y los precios de mercado."
+            },
+            {
+              "añadido": "En el expediente del encargo la entidad que lo realiza podrá tomar como referencia la evaluación realizada en el informe señalado en el párrafo anterior."
+            }
+          ]
+        }
+      ],
+      "recortado": false
     }
   ]
 }

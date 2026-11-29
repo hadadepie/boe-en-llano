@@ -1,0 +1,5194 @@
+{
+  "id": "BOE-A-2026-24916",
+  "fecha_publicacion": "2026-11-27",
+  "departamento_sumario": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+  "epigrafe": "Formación profesional",
+  "titulo": "Real Decreto 1047/2026, de 26 de noviembre, de garantía de calidad de los centros privados del Sistema de Formación Profesional integrados en el sistema educativo, y por el que se regulan los centros asociados, los centros de segunda oportunidad en el Sistema de Formación Profesional, la Red Estatal de Centros de Excelencia de Formación Profesional, y se modifican el Real Decreto 1558/2005, de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, el Real Decreto 229/2008, de 15 de febrero, por el que se regulan los Centros de Referencia Nacional en el ámbito de la formación profesional, y el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24916",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24916.pdf",
+  "rango": "Real Decreto",
+  "departamento": "Ministerio de Educación, Formación Profesional y Deportes",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "1047/2026",
+  "fecha_disposicion": "2026-11-26",
+  "fecha_vigencia": "2027-01-02",
+  "url_eli": "https://www.boe.es/eli/es/rd/2026/11/26/1047",
+  "materias": [
+    "Autorizaciones",
+    "Centros de Educación Especial",
+    "Centros de enseñanza privada",
+    "Centros especiales de empleo",
+    "Control de calidad",
+    "Enseñanza de Formación Profesional",
+    "Formación profesional",
+    "Ministerio de Educación Formación Profesional y Deportes"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2024-13181",
+      "relacion": "Deroga"
+    },
+    {
+      "id": "BOE-A-2024-13180",
+      "relacion": "Deroga"
+    },
+    {
+      "id": "BOE-A-2024-13179",
+      "relacion": "Deroga"
+    },
+    {
+      "id": "BOE-A-2023-16889",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2008-3526",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2005-21534",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "El Sistema de Formación Profesional constituye una pieza esencial para garantizar el derecho de las personas a la formación a lo largo de la vida, mejorar la cualificación profesional de la ciudadanía, favorecer la igualdad de oportunidades y contribuir a la transformación del modelo productivo. La Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional, ha configurado un sistema único, flexible, acumulable y acreditable, orientado a dar respuesta tanto a las necesidades formativas de las personas como a las demandas de cualificación y recualificación de los sectores productivos.",
+      "Este nuevo modelo se asienta en una concepción integral de la Formación Profesional como política pública de educación, empleo, cohesión social y adecuación a un sistema productivo cambiante. Su finalidad no se agota en la obtención de títulos, certificados o acreditaciones, sino que comprende la mejora permanente de las competencias profesionales de las personas, la adaptación a los cambios tecnológicos y organizativos, la empleabilidad, la promoción profesional, la inclusión social y laboral, la igualdad efectiva entre mujeres y hombres y la capacidad del sistema productivo para innovar y competir en un entorno cambiante.",
+      "Como consecuencia del desarrollo de dicho marco legal, el Sistema de Formación Profesional ha experimentado en los últimos años una profunda transformación, caracterizada por la ampliación de las ofertas formativas, la diversificación de modalidades de impartición, el impulso de la formación en empresa u organismo equiparado, la consolidación de la orientación profesional, la extensión de los procedimientos de acreditación de competencias básicas y profesionales adquiridas por experiencia laboral u otras vías no formales e informales, el refuerzo de la innovación y la investigación aplicada, y la creciente conexión de los centros con el entorno social y productivo.",
+      "Esta transformación se ha producido, además, en un contexto de incremento sostenido de la demanda social de Formación Profesional y de expansión de la oferta en los distintos grados del sistema. Cada vez más personas jóvenes y adultas acuden a la Formación Profesional como vía de cualificación inicial, recualificación, actualización competencial, mejora de la empleabilidad o progresión profesional y adquisición y certificación competencial. Al mismo tiempo, las empresas, sectores productivos y Administraciones públicas requieren respuestas formativas más ágiles, flexibles y ajustadas a las necesidades de cualificación presentes y futuras.",
+      "La extensión del Sistema de Formación Profesional y la pluralidad de centros, ofertas y modalidades que lo integran hacen necesario reforzar las garantías mínimas de calidad, de modo que su crecimiento se produzca con criterios homogéneos suficientes en todo el territorio y con pleno respeto a las competencias de las administraciones competentes. La confianza de las personas en formación, de las familias, de las empresas y del conjunto de la sociedad en las acreditaciones, certificados y títulos de Formación Profesional requiere que todos los centros del sistema desarrollen su actividad conforme a estándares adecuados de calidad docente, orientación profesional, atención al alumnado, formación en empresa u organismo equiparado, innovación, evaluación, seguimiento y mejora continua, instalaciones y equipamientos adecuados."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "objeto": {
+      "parrafo": 59,
+      "texto": "1. Este real decreto tiene por objeto regular la garantía de calidad de los centros privados autorizados para impartir ofertas de grados D y E del Sistema de Formación Profesional, así como las condiciones básicas y requisitos mínimos exigibles para su autorización administrativa, seguimiento, control y supervisión.\n2. Asimismo, tiene por objeto desarrollar, en el marco de la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional, la regulación de los centros asociados, de los centros de segunda oportunidad y de la Red Estatal de Centros de Excelencia de Formación Profesional, así como de los centros que la integran.\n3. Además, mediante este real decreto, se adaptan los Centros de Referencia Nacional del Sistema de Formación Profesional y los Centros Integrados a los nuevos estándares de calidad y operatividad que requiere el Sistema de Formación…"
+    },
+    "entrada_en_vigor": {
+      "parrafo": 838,
+      "texto": "El presente real decreto entrará en vigor el 2 de enero de 2027."
+    },
+    "competencia": {
+      "parrafo": 831,
+      "texto": "1. El presente real decreto se dicta al amparo de las competencias que corresponden al Estado conforme al artículo 149.1.1.ª de la Constitución Española, que atribuye al Estado la regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales, y al artículo 149.1.30.ª de la Constitución Española, en relación con la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y con las normas básicas para el desarrollo del artículo 27 de la Constitución Española.\n2. Asimismo, las previsiones relativas a la formación vinculada a personas trabajadoras, a la cualificación y recualificación de las personas trabajadoras, a la formación en empresa u organismo equiparado, a los centros asociados para la impartición de ofertas de grados A, B…",
+      "articulos": [
+        "149.1.1.ª",
+        "149.1.30.ª"
+      ]
+    }
+  },
+  "tema": "Educación, cultura y ciencia",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "8 puntos",
+      "epígrafe: formacion profesional",
+      "título: formacion profesional",
+      "materia: centros de educacion especial",
+      "materia: centros de ensenanza privada",
+      "materia: ensenanza de formacion profesional"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Garantía de calidad de los centros privados del Sistema de Formación Profesional integrados en el sistema educativo, y por el que se regulan los centros asociados, los centros de segunda oportunidad en el Sistema de Formación Profesional, la Red Estatal de Centros de Excelencia de Formación Profesional, y se modifican el Real Decreto 1558/2005, de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, el Real Decreto 229/2008, de 15 de febrero, por el que se regulan los Centros de Referencia Nacional en el ámbito de la formación profesional, y el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24916",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": true,
+    "consultado": "2026-11-29",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24916",
+    "entrada_en_vigor": null,
+    "notas": [],
+    "modifica": [
+      {
+        "relacion": "Deroga",
+        "texto": "el art. 13.15 de la Orden EFD/659/2024, de 25 de junio",
+        "id": "BOE-A-2024-13181"
+      },
+      {
+        "relacion": "Deroga",
+        "texto": "el art. 13.14 de la Orden EFD/658/2024, de 25 de junio",
+        "id": "BOE-A-2024-13180"
+      },
+      {
+        "relacion": "Deroga",
+        "texto": "el art. 13.15 de la Orden EFD/657/2024, de 25 de junio",
+        "id": "BOE-A-2024-13179"
+      },
+      {
+        "relacion": "Modifica",
+        "texto": "determinados preceptos del Real Decreto 659/2023, de 18 de julio",
+        "id": "BOE-A-2023-16889"
+      },
+      {
+        "relacion": "Modifica",
+        "texto": "los arts. 1, 2 y 5 a 9 del Real Decreto 229/2008, de 15 de febrero",
+        "id": "BOE-A-2008-3526"
+      },
+      {
+        "relacion": "Modifica",
+        "texto": "determinados preceptos del Real Decreto 1558/2005, de 23 de diciembre",
+        "id": "BOE-A-2005-21534"
+      }
+    ],
+    "despues": []
+  },
+  "cambios": [
+    {
+      "norma": "BOE-A-2023-16889",
+      "relacion": "Modifica",
+      "referencia": "determinados preceptos del Real Decreto 659/2023, de 18 de julio",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "a1-10",
+          "titulo": "Artículo 18",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 14
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "12. En el caso de las formaciones de"
+                ],
+                [
+                  "-",
+                  "cualquier Grado"
+                ],
+                [
+                  "+",
+                  "grados"
+                ],
+                [
+                  "=",
+                  "B, C, D y E cursadas en modalidad virtual, la evaluación final"
+                ],
+                [
+                  "-",
+                  "para"
+                ],
+                [
+                  "+",
+                  "de"
+                ],
+                [
+                  "=",
+                  "cada"
+                ],
+                [
+                  "-",
+                  "uno de los módulos profesionales"
+                ],
+                [
+                  "+",
+                  "módulo profesional"
+                ],
+                [
+                  "=",
+                  "exigirá la"
+                ],
+                [
+                  "+",
+                  "realización y"
+                ],
+                [
+                  "=",
+                  "superación de pruebas presenciales en centros del Sistema de Formación"
+                ],
+                [
+                  "-",
+                  "Profesional que garanticen"
+                ],
+                [
+                  "+",
+                  "Profesional, destinadas a garantizar"
+                ],
+                [
+                  "=",
+                  "el logro de los resultados de"
+                ],
+                [
+                  "-",
+                  "aprendizaje, y se armonizarán con los procesos de evaluación desarrollados a lo largo del curso, en los términos que las administraciones responsables en cada caso determinen."
+                ],
+                [
+                  "+",
+                  "aprendizaje."
+                ]
+              ]
+            },
+            {
+              "añadido": "Dichas pruebas deberán integrarse de forma coherente con los procesos de evaluación desarrollados a lo largo de la formación y realizados de acuerdo con lo establecido con carácter general para la modalidad virtual en este real decreto, en los términos que determinen las administraciones competentes."
+            },
+            {
+              "iguales": 3
+            }
+          ]
+        },
+        {
+          "bloque": "a2-6",
+          "titulo": "Artículo 24",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1."
+                ],
+                [
+                  "-",
+                  "Todas las"
+                ],
+                [
+                  "+",
+                  "Las"
+                ],
+                [
+                  "=",
+                  "ofertas de formación profesional de"
+                ],
+                [
+                  "-",
+                  "Grado"
+                ],
+                [
+                  "+",
+                  "grados"
+                ],
+                [
+                  "=",
+                  "A, B, C, D y"
+                ],
+                [
+                  "-",
+                  "E,"
+                ],
+                [
+                  "+",
+                  "E"
+                ],
+                [
+                  "=",
+                  "podrán"
+                ],
+                [
+                  "-",
+                  "autorizarse por las administraciones competentes en cada caso e"
+                ],
+                [
+                  "=",
+                  "impartirse en"
+                ],
+                [
+                  "-",
+                  "cualquiera de"
+                ],
+                [
+                  "=",
+                  "las modalidades presencial, semipresencial y virtual,"
+                ],
+                [
+                  "-",
+                  "siempre que:"
+                ],
+                [
+                  "+",
+                  "de acuerdo con lo previsto en este real decreto y en la normativa aplicable."
+                ]
+              ]
+            },
+            {
+              "añadido": "2. Se entiende por modalidad presencial aquella en la que el conjunto de la actividad lectiva que integra el plan de estudios o programa formativo se desarrolla mediante interacción directa entre profesorado, personal formador o personas expertas y alumnado en el mismo espacio físico del centro de formación, ya sea aula, laboratorio, taller u otros espacios formativos especializados, sin perjuicio de la actividad correspondiente al período de empresa u organismo equiparado."
+            },
+            {
+              "añadido": "A efectos del cómputo de la actividad lectiva, queda excluido el periodo de formación en empresa u organismo equiparado."
+            },
+            {
+              "añadido": "3. Se entiende por modalidad virtual aquella en la que entre el 61 y el 85 por ciento, ambos inclusive, del conjunto de la actividad lectiva que integra el plan de estudios o programa formativo se articula mediante la interacción académica entre profesorado, personal formador o personas expertas y alumnado en un entorno virtual de formación y aprendizaje, sin presencia física simultánea en el mismo espacio del centro de formación profesional."
+            },
+            {
+              "añadido": "El resto de la actividad lectiva, entre el 39 y el 15 por ciento, ambos inclusive, se desarrollará de forma presencial, mediante interacción entre profesorado, personal formador o personas expertas y alumnado en el mismo espacio físico."
+            },
+            {
+              "añadido": "Esta modalidad se caracteriza por el uso intensivo de tecnologías digitales de la información y la comunicación, sin perjuicio de la parte presencial obligatoria que deba desarrollarse para garantizar la adquisición, desarrollo y comprobación de los resultados de aprendizaje."
+            },
+            {
+              "añadido": "A efectos del cómputo de la actividad lectiva, quedará excluido el período de formación desarrollado en la empresa u organismo equiparado. En la modalidad dual intensiva, la carga horaria presencial en el centro se determinará en función del volumen de formación realizado en la empresa u organismo equiparado, de forma que el incremento de esta formación conlleve la correspondiente reducción de la formación presencial en el centro, garantizando en todo caso la adquisición de los resultados de aprendizaje previstos y la adecuada coordinación entre ambos entornos formativos."
+            },
+            {
+              "añadido": "En las ofertas habilitantes para el ejercicio profesional mediante regulación oficial, la actividad lectiva presencial deberá respetar la presencialidad exigida por la normativa reguladora correspondiente y, cuando proceda, situarse en el porcentaje máximo de presencialidad previsto para la modalidad virtual. La presencialidad exigida en cada ciclo formativo se determinará mediante orden ministerial por la persona titular del Ministerio de Educación, Formación Profesional y Deportes."
+            },
+            {
+              "añadido": "Las actividades lectivas presenciales de cada oferta se dedicarán, al menos, a:"
+            },
+            {
+              "añadido": "a) La realización de pruebas presenciales que garanticen el logro de los resultados de aprendizaje."
+            },
+            {
+              "añadido": "b) El desarrollo de actividades lectivas presenciales necesarias para la adquisición, desarrollo y comprobación de determinados resultados de aprendizaje de la oferta, de acuerdo con las condiciones de calidad establecidas en el currículo o programa formativo correspondiente."
+            },
+            {
+              "añadido": "4. Se entiende por modalidad semipresencial aquella en la que el conjunto de la actividad lectiva que integra el plan de estudios o programa formativo se desarrolla combinando actividad presencial, y el estudio autónomo, manteniendo la unidad y coherencia del proyecto formativo."
+            },
+            {
+              "añadido": "En esta modalidad, la actividad lectiva presencial se situará entre el 40 y el 60 por ciento, ambos inclusive, del conjunto de la actividad lectiva del plan de estudios o programa formativo, y la actividad autónoma entre el 40 y el 60 por ciento, ambos inclusive."
+            },
+            {
+              "añadido": "A efectos del cómputo de la actividad lectiva, queda excluido el periodo de formación en empresa u organismo equiparado."
+            },
+            {
+              "añadido": "5. Las ofertas de formación profesional de grados A, B, C, D y E podrán autorizarse por las administraciones competentes en las modalidades presencial, semipresencial y virtual, siempre que se cumplan simultáneamente las siguientes condiciones:"
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "a)"
+                ],
+                [
+                  "-",
+                  "La"
+                ],
+                [
+                  "+",
+                  "Que la"
+                ],
+                [
+                  "=",
+                  "modalidad responda a las"
+                ],
+                [
+                  "-",
+                  "características, necesidades y perfiles de los destinatarios; y a las"
+                ],
+                [
+                  "=",
+                  "características"
+                ],
+                [
+                  "-",
+                  "de la oferta formativa."
+                ],
+                [
+                  "+",
+                  "generales básicas establecidas en este artículo."
+                ]
+              ]
+            },
+            {
+              "añadido": "b) Que la modalidad sea adecuada a las características de la oferta formativa y a las necesidades, perfiles y circunstancias de las personas destinatarias."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "b) Esté garantizada, sea síncrona o asíncronamente,"
+                ],
+                [
+                  "+",
+                  "c) Que esté garantizada"
+                ],
+                [
+                  "=",
+                  "la interacción didáctica adecuada,"
+                ],
+                [
+                  "-",
+                  "continua,"
+                ],
+                [
+                  "+",
+                  "continua"
+                ],
+                [
+                  "=",
+                  "y de"
+                ],
+                [
+                  "-",
+                  "calidad,"
+                ],
+                [
+                  "+",
+                  "calidad"
+                ],
+                [
+                  "=",
+                  "en el entorno de un centro autorizado del Sistema de Formación Profesional, de acuerdo con el artículo 77 de la Ley Orgánica 3/2022, de 31 de marzo, y"
+                ],
+                [
+                  "-",
+                  "el artículo"
+                ],
+                [
+                  "+",
+                  "con lo establecido en los artículos 25, 26, 27 y"
+                ],
+                [
+                  "=",
+                  "198 de"
+                ],
+                [
+                  "-",
+                  "la presente disposición."
+                ],
+                [
+                  "+",
+                  "este real decreto."
+                ]
+              ]
+            },
+            {
+              "añadido": "Los centros del Sistema de Formación Profesional integrados en el sistema educativo deberán cumplir, además, los requisitos y condiciones básicas previstos en la normativa básica vigente de autorización de centros."
+            },
+            {
+              "añadido": "6. A efectos del cómputo del número de unidades previsto en el procedimiento de autorización de centros, cada unidad no podrá superar las ratios establecidas para cada modalidad en la disposición adicional séptima."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "2."
+                ],
+                [
+                  "+",
+                  "7."
+                ],
+                [
+                  "=",
+                  "Una persona no podrá estar matriculada o inscrita, en un mismo"
+                ],
+                [
+                  "-",
+                  "período y"
+                ],
+                [
+                  "+",
+                  "periodo, en un mismo"
+                ],
+                [
+                  "=",
+                  "módulo"
+                ],
+                [
+                  "-",
+                  "profesional"
+                ],
+                [
+                  "+",
+                  "profesional,"
+                ],
+                [
+                  "=",
+                  "en distintas ofertas formativas o en distintas modalidades."
+                ],
+                [
+                  "-",
+                  "Las matrículas efectuadas en infracción de esta prohibición, una"
+                ],
+                [
+                  "+",
+                  "Una"
+                ],
+                [
+                  "=",
+                  "vez detectadas,"
+                ],
+                [
+                  "-",
+                  "serán anuladas"
+                ],
+                [
+                  "+",
+                  "decaerá la segunda"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "dejadas sin efecto."
+                ],
+                [
+                  "+",
+                  "sucesivas matrículas realizadas."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bloque": "a2-7",
+          "titulo": "Artículo 25",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 6
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1.º Las medidas necesarias"
+                ],
+                [
+                  "-",
+                  "y dictar las instrucciones precisas"
+                ],
+                [
+                  "=",
+                  "para la"
+                ],
+                [
+                  "+",
+                  "autorización,"
+                ],
+                [
+                  "=",
+                  "puesta en"
+                ],
+                [
+                  "-",
+                  "marcha"
+                ],
+                [
+                  "+",
+                  "marcha, funcionamiento, supervisión"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "funcionamiento"
+                ],
+                [
+                  "+",
+                  "seguimiento"
+                ],
+                [
+                  "=",
+                  "de las modalidades semipresencial y virtual de formación profesional,"
+                ],
+                [
+                  "-",
+                  "así como su supervisión y seguimiento,"
+                ],
+                [
+                  "=",
+                  "con el fin de"
+                ],
+                [
+                  "+",
+                  "garantizar"
+                ],
+                [
+                  "=",
+                  "que se"
+                ],
+                [
+                  "-",
+                  "imparta"
+                ],
+                [
+                  "+",
+                  "impartan"
+                ],
+                [
+                  "=",
+                  "con los espacios, equipamientos,"
+                ],
+                [
+                  "-",
+                  "recursos"
+                ],
+                [
+                  "+",
+                  "recursos, plataformas, materiales"
+                ],
+                [
+                  "=",
+                  "y equipos docentes"
+                ],
+                [
+                  "-",
+                  "que garanticen su calidad,"
+                ],
+                [
+                  "+",
+                  "adecuados,"
+                ],
+                [
+                  "=",
+                  "de acuerdo con"
+                ],
+                [
+                  "-",
+                  "lo establecido"
+                ],
+                [
+                  "+",
+                  "los requisitos básicos generales y específicos establecidos"
+                ],
+                [
+                  "=",
+                  "en"
+                ],
+                [
+                  "+",
+                  "este real decreto, con"
+                ],
+                [
+                  "=",
+                  "los currículos"
+                ],
+                [
+                  "+",
+                  "o programas formativos"
+                ],
+                [
+                  "=",
+                  "correspondientes y"
+                ],
+                [
+                  "-",
+                  "bajo matrícula abierta."
+                ],
+                [
+                  "+",
+                  "con las instrucciones que dicten las administraciones competentes."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "2.º Las ratios"
+                ],
+                [
+                  "-",
+                  "adecuadas, que, en el caso de"
+                ],
+                [
+                  "+",
+                  "máximas aplicables a"
+                ],
+                [
+                  "=",
+                  "los centros que impartan"
+                ],
+                [
+                  "-",
+                  "Grados"
+                ],
+                [
+                  "+",
+                  "grados"
+                ],
+                [
+                  "=",
+                  "A,"
+                ],
+                [
+                  "-",
+                  "B"
+                ],
+                [
+                  "+",
+                  "B, C, D"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "C"
+                ],
+                [
+                  "+",
+                  "E"
+                ],
+                [
+                  "=",
+                  "en"
+                ],
+                [
+                  "-",
+                  "la"
+                ],
+                [
+                  "=",
+                  "modalidad"
+                ],
+                [
+                  "-",
+                  "virtual,"
+                ],
+                [
+                  "+",
+                  "virtual"
+                ],
+                [
+                  "=",
+                  "será de"
+                ],
+                [
+                  "-",
+                  "35"
+                ],
+                [
+                  "+",
+                  "cincuenta"
+                ],
+                [
+                  "=",
+                  "personas por profesor, profesora, formador, formadora o persona"
+                ],
+                [
+                  "-",
+                  "experta; ratio,"
+                ],
+                [
+                  "+",
+                  "experta, sin perjuicio de las ratios inferiores"
+                ],
+                [
+                  "=",
+                  "que"
+                ],
+                [
+                  "+",
+                  "puedan establecer"
+                ],
+                [
+                  "=",
+                  "las administraciones"
+                ],
+                [
+                  "-",
+                  "podrán adaptar a las características"
+                ],
+                [
+                  "+",
+                  "competentes. Asimismo, la implantación"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "+",
+                  "esta previsión se ajustará al régimen de implantación progresiva previsto en"
+                ],
+                [
+                  "=",
+                  "la"
+                ],
+                [
+                  "-",
+                  "oferta formativa concreta, los destinatarios y sus necesidades específicas."
+                ],
+                [
+                  "+",
+                  "disposición adicional séptima de este real decreto."
+                ]
+              ]
+            },
+            {
+              "añadido": "Las actividades lectivas presenciales desarrolladas en la modalidad virtual se ajustarán a las ratios establecidas con carácter general para las ofertas presenciales correspondientes."
+            },
+            {
+              "añadido": "La ratio en la modalidad semipresencial será la misma que la establecida para la modalidad presencial."
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "3.º"
+                ],
+                [
+                  "-",
+                  "Los"
+                ],
+                [
+                  "+",
+                  "El cumplimiento de los"
+                ],
+                [
+                  "=",
+                  "requisitos"
+                ],
+                [
+                  "+",
+                  "básicos"
+                ],
+                [
+                  "=",
+                  "para la autorización de estas modalidades de oferta en centros"
+                ],
+                [
+                  "-",
+                  "privados"
+                ],
+                [
+                  "+",
+                  "privados,"
+                ],
+                [
+                  "=",
+                  "que incluirán,"
+                ],
+                [
+                  "-",
+                  "como mínimo,"
+                ],
+                [
+                  "+",
+                  "al menos,"
+                ],
+                [
+                  "=",
+                  "la previsión de"
+                ],
+                [
+                  "-",
+                  "destinatarios,"
+                ],
+                [
+                  "+",
+                  "personas destinatarias, la"
+                ],
+                [
+                  "=",
+                  "programación de la"
+                ],
+                [
+                  "-",
+                  "formación y"
+                ],
+                [
+                  "+",
+                  "formación,"
+                ],
+                [
+                  "=",
+                  "su"
+                ],
+                [
+                  "-",
+                  "organización,"
+                ],
+                [
+                  "+",
+                  "organización académica, las"
+                ],
+                [
+                  "=",
+                  "especificaciones de la plataforma de formación,"
+                ],
+                [
+                  "+",
+                  "las"
+                ],
+                [
+                  "=",
+                  "características y organización de la parte presencial"
+                ],
+                [
+                  "-",
+                  "de la modalidad semipresencial, características"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "organización"
+                ],
+                [
+                  "=",
+                  "de la parte"
+                ],
+                [
+                  "-",
+                  "virtual de la modalidad semipresencial,"
+                ],
+                [
+                  "+",
+                  "virtual, el"
+                ],
+                [
+                  "=",
+                  "cumplimiento de los requisitos de espacios e instalaciones propios de la oferta,"
+                ],
+                [
+                  "+",
+                  "la composición y dedicación del"
+                ],
+                [
+                  "=",
+                  "equipo"
+                ],
+                [
+                  "-",
+                  "docente"
+                ],
+                [
+                  "+",
+                  "docente, la capacidad de mantener matrícula abierta cuando proceda, la garantía de realización de la totalidad del período de formación práctica en empresa u organismo equiparado para el alumnado matriculado cuando corresponda,"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "capacidad para mantener"
+                ],
+                [
+                  "+",
+                  "cualesquiera otros requisitos básicos establecidos en"
+                ],
+                [
+                  "=",
+                  "la"
+                ],
+                [
+                  "-",
+                  "matrícula abierta."
+                ],
+                [
+                  "+",
+                  "normativa básica de autorización y garantía de calidad de centros privados, de acuerdo con los términos que desarrollen y determinen las administraciones competentes."
+                ]
+              ]
+            },
+            {
+              "iguales": 2
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "2. La impartición de formación profesional en centros privados, o"
+                ],
+                [
+                  "+",
+                  "en aquellos otros centros o entidades a los"
+                ],
+                [
+                  "=",
+                  "que"
+                ],
+                [
+                  "-",
+                  "por su naturaleza y titularidad así lo determine"
+                ],
+                [
+                  "+",
+                  "resulte exigible conforme a"
+                ],
+                [
+                  "=",
+                  "la normativa vigente, en cualquiera de"
+                ],
+                [
+                  "-",
+                  "sus"
+                ],
+                [
+                  "+",
+                  "las"
+                ],
+                [
+                  "=",
+                  "modalidades presencial, semipresencial o"
+                ],
+                [
+                  "-",
+                  "virtual está"
+                ],
+                [
+                  "+",
+                  "virtual, estará"
+                ],
+                [
+                  "=",
+                  "sujeta a autorización administrativa previa por parte de la"
+                ],
+                [
+                  "-",
+                  "Administración competente, que deberá garantizar su seguimiento, control y supervisión."
+                ],
+                [
+                  "+",
+                  "administración competente."
+                ]
+              ]
+            },
+            {
+              "añadido": "La autorización administrativa deberá garantizar el seguimiento y control de la actividad autorizada y se concederá de conformidad con los requisitos mínimos establecidos en el Real Decreto 132/2010, de 12 de febrero, con los requisitos y condiciones básicas establecidos en la normativa básica de garantía de calidad de los centros privados del Sistema de Formación Profesional, con lo dispuesto en este real decreto y con la normativa reguladora de los títulos de Técnico Básico, Técnico, Técnico Superior, Especialista y Máster de Formación Profesional, así como los reales decretos reguladores de los certificados profesionales vigentes y publicados al amparo del Real Decreto 34/2008, de 18 de enero, por el que se regulan los certificados de profesionalidad."
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "La autorización"
+                ],
+                [
+                  "-",
+                  "será competencia de"
+                ],
+                [
+                  "+",
+                  "corresponderá a"
+                ],
+                [
+                  "=",
+                  "la"
+                ],
+                [
+                  "-",
+                  "o las administraciones"
+                ],
+                [
+                  "+",
+                  "administración competente"
+                ],
+                [
+                  "=",
+                  "en cuyo territorio esté"
+                ],
+                [
+                  "+",
+                  "físicamente"
+                ],
+                [
+                  "=",
+                  "ubicado"
+                ],
+                [
+                  "-",
+                  "físicamente"
+                ],
+                [
+                  "=",
+                  "el centro, con independencia del"
+                ],
+                [
+                  "-",
+                  "Grado"
+                ],
+                [
+                  "+",
+                  "grado"
+                ],
+                [
+                  "=",
+                  "y modalidad"
+                ],
+                [
+                  "-",
+                  "a impartir, en los términos establecidos en este artículo. Esta"
+                ],
+                [
+                  "+",
+                  "de impartición. Dicha"
+                ],
+                [
+                  "=",
+                  "autorización"
+                ],
+                [
+                  "-",
+                  "tendrá"
+                ],
+                [
+                  "+",
+                  "producirá"
+                ],
+                [
+                  "=",
+                  "efectos en el ámbito territorial de la"
+                ],
+                [
+                  "-",
+                  "Administración"
+                ],
+                [
+                  "+",
+                  "administración"
+                ],
+                [
+                  "=",
+                  "que"
+                ],
+                [
+                  "-",
+                  "lo otorga. Queda prohibida"
+                ],
+                [
+                  "+",
+                  "la otorgue y no habilitará para desarrollar actividades formativas en el territorio de otra administración competente sin"
+                ],
+                [
+                  "=",
+                  "la autorización"
+                ],
+                [
+                  "-",
+                  "de centros privados u otras entidades cuya denominación induzca"
+                ],
+                [
+                  "+",
+                  "que corresponda conforme"
+                ],
+                [
+                  "=",
+                  "a"
+                ],
+                [
+                  "-",
+                  "equívoco en"
+                ],
+                [
+                  "=",
+                  "la"
+                ],
+                [
+                  "-",
+                  "ciudadanía en cuanto a las acciones formativas a impartir."
+                ],
+                [
+                  "+",
+                  "normativa aplicable."
+                ]
+              ]
+            },
+            {
+              "añadido": "No podrá autorizarse la impartición de ofertas de formación profesional por centros privados u otras entidades cuya denominación, identificación pública, marca, plataforma, sitio web o actividad publicitaria pueda inducir a error sobre su naturaleza, titularidad, autorización administrativa, ofertas autorizadas, modalidad de impartición, ámbito territorial de actuación o efectos académicos o profesionales."
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "Los centros que operen en varias comunidades autónomas deberán contar con la autorización de"
+                ],
+                [
+                  "-",
+                  "la o"
+                ],
+                [
+                  "=",
+                  "las administraciones"
+                ],
+                [
+                  "+",
+                  "competentes"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "+",
+                  "todas"
+                ],
+                [
+                  "=",
+                  "las comunidades autónomas"
+                ],
+                [
+                  "-",
+                  "donde esté o"
+                ],
+                [
+                  "+",
+                  "en las que"
+                ],
+                [
+                  "=",
+                  "estén físicamente ubicadas"
+                ],
+                [
+                  "-",
+                  "su o"
+                ],
+                [
+                  "=",
+                  "sus sedes, así como"
+                ],
+                [
+                  "-",
+                  "la"
+                ],
+                [
+                  "=",
+                  "de aquellas"
+                ],
+                [
+                  "-",
+                  "otras"
+                ],
+                [
+                  "=",
+                  "en cuyo territorio pretendan"
+                ],
+                [
+                  "-",
+                  "realizar, de manera recurrente,"
+                ],
+                [
+                  "+",
+                  "realizar"
+                ],
+                [
+                  "=",
+                  "actividades"
+                ],
+                [
+                  "-",
+                  "presenciales"
+                ],
+                [
+                  "+",
+                  "lectivas o formativas"
+                ],
+                [
+                  "=",
+                  "vinculadas a ofertas de formación"
+                ],
+                [
+                  "-",
+                  "profesional."
+                ],
+                [
+                  "+",
+                  "profesional, con independencia de la ubicación de la sede social de la entidad titular. Se podrán exceptuar la realización de las estancias formativas en empresa u organismo equiparado siempre en aras de velar por la idoneidad y calidad de este período formativo."
+                ]
+              ]
+            },
+            {
+              "añadido": "En estos supuestos, tanto la sede central como el resto de sedes, deberán figurar inscritas en el Registro General de Centros de Formación Profesional y, cuando proceda, en el Registro Estatal de Centros Docentes no Universitarios."
+            },
+            {
+              "añadido": "Los requisitos y condiciones previstos en este apartado serán aplicables a los centros que impartan ofertas de formación profesional en cualquiera de sus modalidades presencial, semipresencial y virtual."
+            },
+            {
+              "eliminado": "Tratándose de actividades en las modalidades semipresencial y virtual que se realicen fuera de las comunidades autónomas donde el centro esté autorizado, este deberá efectuar comunicación previa a la Administración que haya autorizado la impartición de la formación en tal modalidad, así como a la o las administraciones en cuyo territorio vaya a desarrollarse la actividad. La comunicación incluirá el detalle del número de personas implicadas en la actividad de formación, fechas y horarios, espacios, instalaciones y equipamientos, garantizando que se cumplen los requisitos de instalaciones y recursos definidos en la normativa reguladora de la acción formativa en la que se incluye la actividad."
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "a) Contar con autorización previa para impartir la misma oferta en modalidad presencial, y mantener simultáneamente dicha impartición presencial durante el periodo de autorización de la modalidad semipresencial o virtual."
+            },
+            {
+              "añadido": "Asimismo, el centro deberá garantizar que dispone de los espacios, equipamientos, recursos, plataforma, equipo docente y condiciones organizativas necesarias para desarrollar la oferta semipresencial o virtual de forma simultánea a la modalidad presencial."
+            },
+            {
+              "añadido": "Excepcionalmente, la administración competente podrá autorizar la impartición de ofertas en modalidad virtual a centros que, aun contando con autorización para la correspondiente oferta presencial, no la estén desarrollando efectivamente, siempre que acrediten el mantenimiento de los requisitos de espacios, equipamientos, condiciones básicas y demás recursos que justificaron dicha autorización. Esta autorización excepcional tendrá una vigencia máxima de dos años. Transcurrido dicho plazo, la continuidad de la impartición en modalidad virtual requerirá el desarrollo efectivo de la correspondiente oferta presencial."
+            },
+            {
+              "añadido": "En caso contrario, la autorización excepcional solo podrá concederse cuando se formalice un convenio, acuerdo u otro instrumento jurídico ajustado a derecho con un centro de formación profesional que imparta la correspondiente oferta en modalidad presencial y que garantice el desarrollo de las actividades lectivas presenciales requeridas para la modalidad semipresencial o virtual."
+            },
+            {
+              "añadido": "Quedan exceptuados del requisito de simultaneidad los centros del Sistema de Formación Profesional pertenecientes a las Administraciones públicas cuyo carácter sea el de centro especializado en innovación en metodologías no presenciales, siempre que cuenten para el desarrollo de la formación presencial con el conjunto de centros de la red pública."
+            },
+            {
+              "eliminado": "a) Contar con la autorización previa para la impartición de las mismas ofertas en modalidad presencial, y estar desarrollando dicha impartición. Excepcionalmente, en el caso de contar con la autorización para la oferta presencial pero no disponer de la misma simultáneamente, se deberá garantizar fehacientemente que continua disponiendo de los requisitos de espacios y recursos prescriptivos o, en su caso, formalizar un convenio o acuerdo público en cualquier forma jurídica ajustada a Derecho, con un centro de formación profesional que, impartiendo las referidas ofertas en modalidad presencial, garantice la presencialidad en los casos necesarios y, como mínimo, para las pruebas finales de cada módulo formativo y los momentos que cada Administración establezca. Quedan exceptuados de este requisito los centros del Sistema de Formación Profesional pertenecientes a las administraciones, cuyo carácter sea el de centro especializado en innovación en metodologías no presenciales."
+            },
+            {
+              "iguales": 1
+            }
+          ]
+        },
+        {
+          "bloque": "a2-9",
+          "titulo": "Artículo 27",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "1. En la modalidad virtual, además de lo establecido con carácter general en el artículo 18 para todas las modalidades, la evaluación de los módulos profesionales deberá integrar adecuadamente los instrumentos y procesos de evaluación realizados en la parte virtual con los instrumentos y procesos de evaluación realizados en la parte presencial, que incluirán la realización de pruebas presenciales que garanticen el logro de los resultados de aprendizaje. Estas pruebas se deberán realizar de acuerdo con lo establecido en el artículo 25.2 en la comunidad autónoma que haya autorizado estas enseñanzas."
+            },
+            {
+              "añadido": "La evaluación de los módulos profesionales será realizada por el profesorado, personal formador o personas expertas responsables, mediante el seguimiento del proceso de aprendizaje y la realización de la prueba final presencial."
+            },
+            {
+              "añadido": "El seguimiento del proceso de aprendizaje comprenderá tanto el realizado en el entorno virtual de aprendizaje, incluida la valoración de actividades, trabajos y participación en las herramientas de comunicación establecidas, como el desarrollado en las actividades lectivas presenciales."
+            },
+            {
+              "añadido": "Los criterios de evaluación de las actividades desarrolladas en los entornos virtual y presencial deberán estar definidos en el proyecto formativo y aplicarse de forma coherente con la programación de la oferta."
+            },
+            {
+              "eliminado": "1. En la modalidad virtual, además de lo establecido con carácter general en el artículo 18 de esta disposición para todas las modalidades, la evaluación de los módulos formativos será realizada por el profesorado, formadores y formadoras y personas expertas, mediante un seguimiento del proceso de aprendizaje y una prueba de evaluación final de carácter presencial. El seguimiento del proceso de aprendizaje incluirá el análisis de las actividades y los trabajos presentados en la plataforma virtual y realizados a lo largo de la acción formativa, así como la participación en las herramientas de comunicación que se establezcan. Los criterios de evaluación establecidos de forma cuantificada de cada una de las actividades que intervienen en el proceso de aprendizaje se aplicarán según lo definido en el proyecto formativo."
+            },
+            {
+              "iguales": 2
+            }
+          ]
+        },
+        {
+          "bloque": "a4-9",
+          "titulo": "Artículo 47",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. Se entenderá por otros programas formativos"
+                ],
+                [
+                  "-",
+                  "aquellos"
+                ],
+                [
+                  "+",
+                  "aquellas ofertas de duración variable"
+                ],
+                [
+                  "=",
+                  "que,"
+                ],
+                [
+                  "-",
+                  "pudiendo incluir"
+                ],
+                [
+                  "+",
+                  "incorporando en su caso"
+                ],
+                [
+                  "=",
+                  "formación complementaria adaptada a las características"
+                ],
+                [
+                  "-",
+                  "especiales del colectivo beneficiario que favorezca"
+                ],
+                [
+                  "+",
+                  "de las personas destinatarias para"
+                ],
+                [
+                  "=",
+                  "la adquisición de"
+                ],
+                [
+                  "-",
+                  "las"
+                ],
+                [
+                  "=",
+                  "competencias"
+                ],
+                [
+                  "-",
+                  "básicas de la educación básica y"
+                ],
+                [
+                  "+",
+                  "básicas, tengan por finalidad facilitar"
+                ],
+                [
+                  "=",
+                  "el inicio"
+                ],
+                [
+                  "-",
+                  "de"
+                ],
+                [
+                  "+",
+                  "y progresión en"
+                ],
+                [
+                  "=",
+                  "un itinerario formativo"
+                ],
+                [
+                  "-",
+                  "personal, tengan una duración variable"
+                ],
+                [
+                  "+",
+                  "personal y la adquisición de resultados de aprendizaje que permitan la acreditación de ofertas de los grados A, B o C de los niveles 1 y 2 del Catálogo Nacional de Ofertas de Formación Profesional"
+                ],
+                [
+                  "=",
+                  "y reúnan los siguientes requisitos:"
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "b) Estar compuestos, en al menos el 75 % de su duración, por uno o más módulos profesionales del Catálogo Modular de Formación"
+                ],
+                [
+                  "-",
+                  "Profesional."
+                ],
+                [
+                  "+",
+                  "Profesional, en programas formativos que incluyan grados A, B y C."
+                ]
+              ]
+            },
+            {
+              "eliminado": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de la letra b) del apartado 1, en cuanto aplicable a los programas formativos en el grado D, en los términos del fundamento jurídico 5 B) a), por Sentencia del TC 82/2025, de 26 de marzo. Ref. BOE-A-2025-8977"
+            },
+            {
+              "iguales": 1
+            }
+          ]
+        },
+        {
+          "bloque": "a6-2",
+          "titulo": "Artículo 60",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 2
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "2. Cuando un centro del Sistema de Formación Profesional proponga la totalidad de los grados B que componen un Grado C estará obligado a contemplar la oferta de la realización de un periodo de formación en empresa u organismo equiparado"
+                ],
+                [
+                  "-",
+                  "de ochenta horas, para aquellas personas"
+                ],
+                [
+                  "+",
+                  "previsto"
+                ],
+                [
+                  "=",
+                  "en"
+                ],
+                [
+                  "-",
+                  "formación que estuvieran interesadas en obtener un Grado C por acumulación de los grados B."
+                ],
+                [
+                  "+",
+                  "el artículo 71."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bloque": "a8-2",
+          "titulo": "Artículo 80",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 3
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "b) Acumulación de certificados de competencia de"
+                ],
+                [
+                  "-",
+                  "Grado"
+                ],
+                [
+                  "+",
+                  "grado"
+                ],
+                [
+                  "=",
+                  "B que completen la totalidad del currículo y los módulos profesionales incluidos en el"
+                ],
+                [
+                  "-",
+                  "Grado"
+                ],
+                [
+                  "+",
+                  "grado"
+                ],
+                [
+                  "=",
+                  "C, siempre que exista exención del periodo de formación en empresa u organismo equiparado o se haya realizado"
+                ],
+                [
+                  "-",
+                  "el mismo"
+                ],
+                [
+                  "+",
+                  "dicho periodo"
+                ],
+                [
+                  "=",
+                  "con"
+                ],
+                [
+                  "-",
+                  "una"
+                ],
+                [
+                  "+",
+                  "la"
+                ],
+                [
+                  "=",
+                  "duración"
+                ],
+                [
+                  "-",
+                  "de 80 horas, de acuerdo con lo establecido"
+                ],
+                [
+                  "+",
+                  "prevista"
+                ],
+                [
+                  "=",
+                  "en el"
+                ],
+                [
+                  "-",
+                  "apartado 2 del"
+                ],
+                [
+                  "=",
+                  "artículo"
+                ],
+                [
+                  "-",
+                  "60."
+                ],
+                [
+                  "+",
+                  "71."
+                ]
+              ]
+            },
+            {
+              "iguales": 2
+            }
+          ]
+        },
+        {
+          "bloque": "a1-14",
+          "titulo": "Artículo 102",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. El currículo del ciclo formativo"
+                ],
+                [
+                  "-",
+                  "debe incorporar"
+                ],
+                [
+                  "+",
+                  "incorporará"
+                ],
+                [
+                  "=",
+                  "una parte de optatividad, integrada bien por un módulo de duración anual, bien por dos módulos cuatrimestrales a lo largo del ciclo formativo, cuyo cómputo horario"
+                ],
+                [
+                  "+",
+                  "básico"
+                ],
+                [
+                  "=",
+                  "será de 80 horas."
+                ]
+              ]
+            },
+            {
+              "iguales": 9
+            }
+          ]
+        },
+        {
+          "bloque": "a1-26",
+          "titulo": "Artículo 114",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 5
+            },
+            {
+              "añadido": "5. Las administraciones competentes regularán la exención de la prueba de acceso, manteniendo, al menos:"
+            },
+            {
+              "eliminado": "5. De la realización de la prueba de acceso se eximirá:"
+            },
+            {
+              "iguales": 5
+            }
+          ]
+        },
+        {
+          "bloque": "a1-52",
+          "titulo": "Artículo 140",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 3
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "b) La"
+                ],
+                [
+                  "-",
+                  "solicitud tras haber obtenido la"
+                ],
+                [
+                  "+",
+                  "obtención del título, certificado o"
+                ],
+                [
+                  "=",
+                  "acreditación"
+                ],
+                [
+                  "-",
+                  "oficial de"
+                ],
+                [
+                  "+",
+                  "correspondiente podrá solicitarse una vez acreditados oficialmente"
+                ],
+                [
+                  "=",
+                  "todos los estándares de competencia"
+                ],
+                [
+                  "-",
+                  "profesional"
+                ],
+                [
+                  "+",
+                  "profesionales"
+                ],
+                [
+                  "=",
+                  "incluidos en la oferta formativa,"
+                ],
+                [
+                  "-",
+                  "mediante el"
+                ],
+                [
+                  "+",
+                  "a través del"
+                ],
+                [
+                  "=",
+                  "procedimiento de acreditación de"
+                ],
+                [
+                  "-",
+                  "las"
+                ],
+                [
+                  "=",
+                  "competencias profesionales adquiridas"
+                ],
+                [
+                  "-",
+                  "por"
+                ],
+                [
+                  "+",
+                  "mediante la"
+                ],
+                [
+                  "=",
+                  "experiencia laboral u otras vías no formales o informales"
+                ],
+                [
+                  "-",
+                  "incluidas"
+                ],
+                [
+                  "+",
+                  "de formación. Asimismo, será necesario superar los módulos no asociados a estándares de competencia que formen parte de la oferta y realizar o,"
+                ],
+                [
+                  "=",
+                  "en"
+                ],
+                [
+                  "-",
+                  "alguno"
+                ],
+                [
+                  "+",
+                  "su caso, obtener la exención"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "+",
+                  "la fase de formación en empresa u organismo equiparado, en"
+                ],
+                [
+                  "=",
+                  "los"
+                ],
+                [
+                  "-",
+                  "títulos, certificados o acreditaciones del Sistema de Formación Profesional."
+                ],
+                [
+                  "+",
+                  "términos previstos en la normativa aplicable."
+                ]
+              ]
+            },
+            {
+              "añadido": "c) La superación de las pruebas libres para la obtención de módulos profesionales incluidos en títulos de Técnico o Técnico Superior requerirá, a efectos de titulación realizar la fase de formación en empresa u organismo equiparado vinculada a los estándares de competencia asociados o, en su caso, obtener su exención total o parcial. A estos efectos, la duración de la fase de formación en empresa u organismo equiparado podrá adecuarse proporcionalmente a la carga formativa correspondiente a los módulos profesionales superados, todo ello de conformidad con los criterios, procedimientos y directrices que establezcan las administraciones competentes."
+            },
+            {
+              "eliminado": "c) La superación de las pruebas libres para la superación de módulos profesionales incluidos en títulos de Técnico y Técnico Superior."
+            }
+          ]
+        },
+        {
+          "bloque": "a1-64",
+          "titulo": "Artículo 152",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. La formación"
+                ],
+                [
+                  "+",
+                  "en empresa u organismo equiparado"
+                ],
+                [
+                  "=",
+                  "podrá realizarse en una o"
+                ],
+                [
+                  "-",
+                  "en"
+                ],
+                [
+                  "=",
+                  "varias empresas u organismos equiparados y en sus centros de trabajo, que se complementen entre sí"
+                ],
+                [
+                  "-",
+                  "en"
+                ],
+                [
+                  "+",
+                  "para"
+                ],
+                [
+                  "=",
+                  "la adquisición de resultados de aprendizaje"
+                ],
+                [
+                  "-",
+                  "diferentes. A estos efectos, cualquier empresa u organismo equiparado podrá intervenir conjuntamente con otra u otras para formar una red capaz de completar la formación determinada con el centro de formación profesional,"
+                ],
+                [
+                  "+",
+                  "diferentes,"
+                ],
+                [
+                  "=",
+                  "siempre que"
+                ],
+                [
+                  "-",
+                  "no estén incursas en procedimientos penales o laborales y acrediten su solvencia económica y técnica o profesional."
+                ],
+                [
+                  "+",
+                  "se adecúen al perfil profesional del correspondiente grado."
+                ]
+              ]
+            },
+            {
+              "añadido": "A estos efectos, cualquier empresa u organismo equiparado podrá intervenir juntamente con otra u otras para formar una red capaz de completar la formación acordada con el centro de formación profesional, siempre que no esté incursa en procedimientos penales o laborales que resulten incompatibles con el desarrollo de la formación."
+            },
+            {
+              "iguales": 6
+            }
+          ]
+        },
+        {
+          "bloque": "a1-65",
+          "titulo": "Artículo 153",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 8
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "a) Garantizar el acceso a"
+                ],
+                [
+                  "-",
+                  "las"
+                ],
+                [
+                  "+",
+                  "sus"
+                ],
+                [
+                  "=",
+                  "dependencias"
+                ],
+                [
+                  "-",
+                  "de la misma"
+                ],
+                [
+                  "=",
+                  "al tutor o tutora dual del centro formativo para realizar las visitas y llevar a cabo las actuaciones de revisión de la programación, valoración y supervisión del proceso formativo de la persona en"
+                ],
+                [
+                  "-",
+                  "formación."
+                ],
+                [
+                  "+",
+                  "formación, así como al Inspector o Inspectora educativa del centro de formación profesional en el caso de los grados D y E, y a la persona que realice funciones de inspección de la formación en el caso de los grados A, B y C."
+                ]
+              ]
+            },
+            {
+              "iguales": 13
+            }
+          ]
+        },
+        {
+          "bloque": "a1-68",
+          "titulo": "Artículo 156",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. El centro de formación profesional autorizado para impartir"
+                ],
+                [
+                  "-",
+                  "las"
+                ],
+                [
+                  "=",
+                  "ofertas de formación profesional establecerá un acuerdo marco o convenio de cooperación con la empresa, empresas u organismos"
+                ],
+                [
+                  "-",
+                  "equiparados,"
+                ],
+                [
+                  "+",
+                  "equiparados identificados"
+                ],
+                [
+                  "=",
+                  "en los términos"
+                ],
+                [
+                  "+",
+                  "establecidos en el artículo 152.1, de acuerdo con lo"
+                ],
+                [
+                  "=",
+                  "que"
+                ],
+                [
+                  "+",
+                  "establezca"
+                ],
+                [
+                  "=",
+                  "cada"
+                ],
+                [
+                  "-",
+                  "Administración competente establezca."
+                ],
+                [
+                  "+",
+                  "administración competente."
+                ]
+              ]
+            },
+            {
+              "iguales": 12
+            }
+          ]
+        },
+        {
+          "bloque": "a1-73",
+          "titulo": "Artículo 161",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1."
+                ],
+                [
+                  "-",
+                  "Podrán"
+                ],
+                [
+                  "+",
+                  "De acuerdo con lo establecido en el artículo 131.2, podrán"
+                ],
+                [
+                  "=",
+                  "quedar"
+                ],
+                [
+                  "-",
+                  "exentos, total o parcialmente,"
+                ],
+                [
+                  "+",
+                  "exentos totalmente"
+                ],
+                [
+                  "=",
+                  "de la formación en empresa u organismo equiparado quienes acrediten una experiencia laboral correspondiente a seis meses a tiempo completo, o su equivalente, para los grados C y"
+                ],
+                [
+                  "-",
+                  "E;"
+                ],
+                [
+                  "+",
+                  "E,"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "+",
+                  "a"
+                ],
+                [
+                  "=",
+                  "un año a tiempo completo, o su equivalente, para los grados D,"
+                ],
+                [
+                  "+",
+                  "siempre"
+                ],
+                [
+                  "=",
+                  "que"
+                ],
+                [
+                  "+",
+                  "dicha experiencia"
+                ],
+                [
+                  "=",
+                  "se corresponda con la formación cursada."
+                ],
+                [
+                  "-",
+                  "A estos efectos se podrán aportar la experiencia laboral de los cinco años anteriores."
+                ]
+              ]
+            },
+            {
+              "añadido": "Asimismo, podrán quedar exentos parcialmente de la formación en empresa u organismo equiparado quienes acrediten una experiencia laboral correspondiente a tres meses a tiempo completo, o su equivalente, para los grados C y E, y a seis meses a tiempo completo, o su equivalente, para los grados D, siempre que dicha experiencia se corresponda con la formación cursada en los términos previstos en el artículo 131.4."
+            },
+            {
+              "añadido": "A efectos de lo previsto en este apartado, podrá aportarse experiencia laboral correspondiente a los cinco años anteriores a la solicitud de exención."
+            },
+            {
+              "iguales": 1
+            }
+          ]
+        },
+        {
+          "bloque": "a1-75",
+          "titulo": "Artículo 163",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 4
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "4. El tutor o tutora dual de la empresa u organismo equiparado valorará en términos de"
+                ],
+                [
+                  "-",
+                  "«superado»"
+                ],
+                [
+                  "+",
+                  "“superado”"
+                ],
+                [
+                  "=",
+                  "o"
+                ],
+                [
+                  "-",
+                  "«no superado»"
+                ],
+                [
+                  "+",
+                  "“no superado”"
+                ],
+                [
+                  "=",
+                  "cada resultado de aprendizaje"
+                ],
+                [
+                  "+",
+                  "desarrollado en la empresa u organismo equiparado"
+                ],
+                [
+                  "=",
+                  "y realizará una valoración cualitativa"
+                ],
+                [
+                  "+",
+                  "global"
+                ],
+                [
+                  "=",
+                  "de la estancia formativa de la persona y"
+                ],
+                [
+                  "+",
+                  "de"
+                ],
+                [
+                  "=",
+                  "sus competencias profesionales y para la"
+                ],
+                [
+                  "-",
+                  "empleabilidad. El"
+                ],
+                [
+                  "+",
+                  "empleabilidad, también en términos de “superada”"
+                ],
+                [
+                  "=",
+                  "o"
+                ],
+                [
+                  "-",
+                  "la docente, formador, formadora o persona experta responsable de cada módulo profesional en el centro de Formación Profesional recogerá la valoración sobre los resultados de aprendizaje de su módulo profesional y ajustará su evaluación, y posterior calificación, en función del informe de la estancia en empresa."
+                ],
+                [
+                  "+",
+                  "“no superada”."
+                ]
+              ]
+            },
+            {
+              "añadido": "El profesorado, personal formador o persona experta responsable de cada módulo profesional en el centro de formación profesional recogerá la valoración de los resultados de aprendizaje correspondientes a su módulo profesional y la valoración global de la estancia formativa, y ajustará su evaluación y posterior calificación en función del informe de la estancia en empresa u organismo equiparado."
+            },
+            {
+              "iguales": 1
+            }
+          ]
+        },
+        {
+          "bloque": "a1-108",
+          "titulo": "Artículo 196",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 10
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "c) Potenciarán los contactos y la progresiva coordinación de los centros"
+                ],
+                [
+                  "+",
+                  "de las distintas redes"
+                ],
+                [
+                  "=",
+                  "del Sistema de Formación Profesional promoviendo iniciativas"
+                ],
+                [
+                  "-",
+                  "conjuntas y evitando el mantenimiento de redes paralelas."
+                ],
+                [
+                  "+",
+                  "conjuntas."
+                ]
+              ]
+            },
+            {
+              "iguales": 2
+            }
+          ]
+        },
+        {
+          "bloque": "a1-110",
+          "titulo": "Artículo 198",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "1. La autorización de los centros del Sistema de Formación Profesional corresponde a las administraciones competentes en materia de formación profesional, en cualquiera de las modalidades presencial, semipresencial o virtual y para cada uno de los grados."
+            },
+            {
+              "añadido": "Esta autorización se realizará atendiendo al cumplimiento de los requisitos mínimos establecidos en el Real Decreto 132/2010, de 12 de febrero, de los requisitos y condiciones básicas establecidos en la normativa básica de garantía de calidad de centros privados, de lo dispuesto en este real decreto y de la normativa reguladora de los títulos de Técnico Básico, Técnico, Técnico Superior, Especialista y Máster de Formación Profesional."
+            },
+            {
+              "añadido": "No podrán ser autorizados los centros o entidades solicitantes que se vean afectados por circunstancias que impidan la autorización para impartir ofertas de formación profesional conforme a lo establecido en la Ley Orgánica 3/2022, de 31 de marzo, en este real decreto, en la normativa básica de garantía de calidad de centros privados o en las demás normas que resulten aplicables."
+            },
+            {
+              "añadido": "La autorización para impartir ofertas de formación profesional en modalidad semipresencial o virtual se regirá, además, por lo dispuesto en los artículos 24 a 27."
+            },
+            {
+              "eliminado": "1. La autorización de los centros del Sistema de Formación Profesional corresponde a las administraciones competentes en materia de formación profesional, en cualquiera de las modalidades presencial o virtual y para cada uno de los grados. Esta autorización se realizará atendiendo al cumplimiento de los requisitos mínimos establecidos con carácter general para los centros del Sistema de Formación Profesional y los específicos asociados para las ofertas formativas a impartir, siempre que los centros y entidades solicitantes no se vean afectadas previamente por las circunstancias limitantes que impidan la autorización para impartir las ofertas de formación profesional establecidas en la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional y en este real decreto. Asimismo, la autorización para impartir ofertas de formación profesional en modalidad virtual se regirá por lo dispuesto en el artículo 25."
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "a) Ser centros o entidades de formación sancionados o suspendidos de otro registro autonómico en los últimos dos años, por incumplimiento de requisitos mínimos o irregularidades de funcionamiento. A tal efecto, la"
+                ],
+                [
+                  "-",
+                  "Administración"
+                ],
+                [
+                  "+",
+                  "administración"
+                ],
+                [
+                  "=",
+                  "sancionadora deberá notificarlo al Registro General de Centros de Formación Profesional."
+                ]
+              ]
+            },
+            {
+              "iguales": 4
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "4. En el supuesto de que el centro o entidad solicitante de autorización como centro del Sistema de Formación Profesional para grados A, B, C, D y E estuviera vinculado a centros pertenecientes a otros sistemas educativos diferentes del sistema educativo español no universitario, la autorización se llevará a cabo por la comunidad autónoma en cuyo territorio vaya a ubicarse, previo informe preceptivo del Ministerio de"
+                ],
+                [
+                  "-",
+                  "Educación"
+                ],
+                [
+                  "+",
+                  "Educación, Formación Profesional"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "Formación Profesional."
+                ],
+                [
+                  "+",
+                  "Deportes."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "5. El Ministerio de"
+                ],
+                [
+                  "-",
+                  "Educación"
+                ],
+                [
+                  "+",
+                  "Educación, Formación Profesional"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "Formación Profesional,"
+                ],
+                [
+                  "+",
+                  "Deportes,"
+                ],
+                [
+                  "=",
+                  "a efectos de la realización de acciones formativas dentro de su ámbito de gestión o mediante gestión directa, reconocerá los centros y entidades acreditados por parte de otras administraciones competentes en su ámbito territorial, de acuerdo con la información que conste en el Registro General de Centros de Formación Profesional, no siendo necesario solicitar una nueva autorización."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "Tendrán prohibida la publicidad equívoca, que tienda a dar informaciones no veraces a la población en materia de formación profesional y los efectos de las acciones de formación que desarrollen. Las"
+                ],
+                [
+                  "-",
+                  "administraciones"
+                ],
+                [
+                  "+",
+                  "Administraciones"
+                ],
+                [
+                  "=",
+                  "públicas competentes deberán velar por la observancia de esta prohibición."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "7. Los centros, fundaciones y"
+                ],
+                [
+                  "-",
+                  "otras"
+                ],
+                [
+                  "+",
+                  "demás"
+                ],
+                [
+                  "=",
+                  "personas jurídicas públicas o privadas existentes en el ámbito"
+                ],
+                [
+                  "-",
+                  "o"
+                ],
+                [
+                  "+",
+                  "del sistema universitario,"
+                ],
+                [
+                  "=",
+                  "al amparo del"
+                ],
+                [
+                  "-",
+                  "sistema universitario u"
+                ],
+                [
+                  "+",
+                  "mismo o en"
+                ],
+                [
+                  "=",
+                  "otros sistemas"
+                ],
+                [
+                  "-",
+                  "diferentes"
+                ],
+                [
+                  "+",
+                  "distintos"
+                ],
+                [
+                  "=",
+                  "del"
+                ],
+                [
+                  "+",
+                  "Sistema"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "formación profesional,"
+                ],
+                [
+                  "+",
+                  "Formación Profesional,"
+                ],
+                [
+                  "=",
+                  "no podrán impartir"
+                ],
+                [
+                  "-",
+                  "y"
+                ],
+                [
+                  "+",
+                  "ofertas del Sistema de Formación Profesional ni"
+                ],
+                [
+                  "=",
+                  "realizar propuestas de titulación asociadas a"
+                ],
+                [
+                  "-",
+                  "ofertas"
+                ],
+                [
+                  "+",
+                  "dichas ofertas, salvo que cuenten con la autorización correspondiente como centros"
+                ],
+                [
+                  "=",
+                  "del Sistema de Formación"
+                ],
+                [
+                  "-",
+                  "Profesional, salvo"
+                ],
+                [
+                  "+",
+                  "Profesional y exista una"
+                ],
+                [
+                  "=",
+                  "diferenciación"
+                ],
+                [
+                  "-",
+                  "indubitada en su estatuto"
+                ],
+                [
+                  "+",
+                  "indubitada, estatutaria, organizativa, registral y de denominación"
+                ],
+                [
+                  "=",
+                  "respecto"
+                ],
+                [
+                  "-",
+                  "a su objeto y diferenciación en la denominación"
+                ],
+                [
+                  "=",
+                  "de los centros"
+                ],
+                [
+                  "-",
+                  "regulados para el ámbito"
+                ],
+                [
+                  "+",
+                  "y enseñanzas propios"
+                ],
+                [
+                  "=",
+                  "del sistema"
+                ],
+                [
+                  "-",
+                  "universitario."
+                ],
+                [
+                  "+",
+                  "universitario o de otros sistemas."
+                ]
+              ]
+            },
+            {
+              "añadido": "La organización y funcionamiento de los centros deberán garantizar en todo momento la identificación clara e inequívoca de la entidad titular, del centro autorizado y de las ofertas, enseñanzas y modalidades para las que se hubiera obtenido autorización."
+            },
+            {
+              "añadido": "No podrán utilizarse fórmulas societarias, organizativas o contractuales que tengan por objeto o efecto eludir los requisitos de autorización aplicables, dificultar el ejercicio de las funciones de supervisión e inspección o generar confusión sobre la identidad del centro autorizado, su titularidad o las enseñanzas impartidas."
+            },
+            {
+              "añadido": "A estos efectos, las administraciones competentes podrán valorar, entre otras circunstancias:"
+            },
+            {
+              "añadido": "a) La utilización de sociedades instrumentales, entidades interpuestas o estructuras análogas dirigidas a eludir los requisitos de autorización."
+            },
+            {
+              "añadido": "b) La existencia de confusión patrimonial, organizativa, funcional o de dirección entre entidades sometidas a distintos regímenes jurídicos o pertenecientes a diferentes sistemas formativos."
+            },
+            {
+              "añadido": "c) La utilización de publicidad común, marcas compartidas, plataformas comunes o cualquier otra forma de presentación unitaria susceptible de inducir a error sobre la identidad del centro autorizado, su titularidad o las enseñanzas impartidas."
+            },
+            {
+              "añadido": "d) La existencia de unidad de dirección, confusión de responsabilidades o actuación conjunta que dificulte identificar el centro autorizado, la entidad titular responsable, la oferta impartida, la modalidad de impartición o sus efectos académicos y profesionales."
+            },
+            {
+              "añadido": "Lo dispuesto en este apartado tiene por finalidad garantizar la identificación inequívoca de los centros, sus titulares y las enseñanzas autorizadas, así como prevenir la utilización fraudulenta de estructuras destinadas a eludir los requisitos establecidos en la normativa aplicable."
+            }
+          ]
+        },
+        {
+          "bloque": "a1-111",
+          "titulo": "Artículo 199",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "1. Todos los centros y entidades autorizados para impartir ofertas de formación profesional deberán cumplir las condiciones establecidas en este real decreto, en el Real Decreto 1047/2026, de 26 de noviembre, de garantía de calidad de los centros privados del Sistema de Formación Profesional integrados en el sistema educativo, y por el que se regulan los centros asociados y los centros de segunda oportunidad en el Sistema de Formación Profesional, y la Red Estatal de Centros de Excelencia de Formación Profesional, y se modifican el Real Decreto 1558/2005, de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, el Real Decreto 229/2008, de 15 de febrero, por el que se regulan los Centros de Referencia Nacional en el ámbito de la formación profesional, y el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, y en la normativa que resulte aplicable."
+            },
+            {
+              "eliminado": "Todos los centros y entidades autorizados para impartir ofertas de formación profesional:"
+            },
+            {
+              "eliminado": "a) Contarán con una denominación específica indicativa de su carácter de centro oficial autorizado del Sistema de Formación Profesional, que deberá constar en toda su documentación."
+            },
+            {
+              "eliminado": "b) Deberán estar inscritos en el Registro General de Centros de Formación Profesional."
+            },
+            {
+              "eliminado": "Los centros no podrán emplear denominación o dato identificativo alguno distinto del que figure en la correspondiente inscripción registral."
+            },
+            {
+              "eliminado": "Los registros autonómicos deberán mantenerse actualizados y trasferir la inscripción de cualquier centro en los plazos que se establezcan reglamentariamente."
+            },
+            {
+              "eliminado": "c) Garantizarán que los documentos oficiales de evaluación de las personas en formación den fe y solo contengan asientos correspondientes al propio centro en el que están matriculados, que será coincidente con el centro donde se les haya impartido la formación correspondiente."
+            },
+            {
+              "eliminado": "d) Deberán participar en los controles y procesos de calidad que acuerde la Administración competente, en el marco de los sistemas de evaluación y calidad del Sistema de Formación Profesional, sin perjuicio de las atribuciones asignadas a la inspección educativa en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en los centros del sistema educativo no universitario."
+            },
+            {
+              "eliminado": "e) Deberán asegurar el cumplimiento de las condiciones de accesibilidad exigidas por la legislación vigente y promover la adecuación de las condiciones físicas y tecnológicas de los centros, así como la garantía de dotación de recursos materiales y de acceso a la formación adecuados a las personas con discapacidad, de modo que no se conviertan en factor de discriminación y garanticen una atención inclusiva y universalmente accesible."
+            },
+            {
+              "cambiado": [
+                [
+                  "+",
+                  "2."
+                ],
+                [
+                  "=",
+                  "Corresponde a las administraciones competentes, en su respectivo ámbito de gestión, el seguimiento, control y supervisión de las acciones formativas impartidas."
+                ]
+              ]
+            },
+            {
+              "añadido": "Cada cuatro años deberá verificarse el cumplimiento de los requisitos mínimos y condiciones básicas que motivaron la autorización. El incumplimiento de dichos requisitos y condiciones podrá dar lugar a la revocación de la autorización concedida, previa tramitación del correspondiente procedimiento, de acuerdo con lo dispuesto en el artículo 23 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación."
+            },
+            {
+              "añadido": "El procedimiento de revocación también podrá iniciarse cuando se constate la no impartición efectiva de la formación desarrollada en el centro o de la formación desarrollada en empresa u organismo equiparado en los términos en que fue autorizada."
+            },
+            {
+              "añadido": "La resolución por la que se revoque la autorización y se declare el cese de actividades docentes de un centro podrá establecer que sus efectos se produzcan de forma progresiva, con el fin de evitar perjuicios al alumnado matriculado, garantizar la continuidad de su trayectoria educativa y formativa y asegurar, en su caso, el traslado de los expedientes académicos."
+            }
+          ]
+        },
+        {
+          "bloque": "a2-14",
+          "titulo": "Artículo 202",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. Los centros del Sistema de Formación Profesional podrán"
+                ],
+                [
+                  "-",
+                  "realizar oferta"
+                ],
+                [
+                  "+",
+                  "impartir ofertas"
+                ],
+                [
+                  "=",
+                  "de grados A, B, C, D y E en modalidad"
+                ],
+                [
+                  "+",
+                  "virtual siempre que cumplan los requisitos básicos establecidos en este real decreto y, en particular, los previstos en el artículo 25.3.a) para la autorización de ofertas en las modalidades semipresencial y"
+                ],
+                [
+                  "=",
+                  "virtual."
+                ]
+              ]
+            },
+            {
+              "añadido": "2. Serán requisitos mínimos para la autorización e impartición de ofertas en modalidad virtual los siguientes:"
+            },
+            {
+              "eliminado": "2. En el caso de centros privados, la modalidad de impartición está sujeta a autorización administrativa previa, de acuerdo con lo establecido en esta disposición."
+            },
+            {
+              "eliminado": "3. Además del cumplimiento de los requisitos generales para impartir formación profesional y los específicos asociados a cada especialidad, serán requisitos mínimos para la acreditación e impartición en la modalidad virtual:"
+            },
+            {
+              "iguales": 2
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1.º Herramientas de gestión de contenidos, de comunicación y colaboración, de seguimiento y evaluación, complementarias, así como integración de herramientas de"
+                ],
+                [
+                  "-",
+                  "Administración"
+                ],
+                [
+                  "+",
+                  "administración"
+                ],
+                [
+                  "=",
+                  "y gestión para los procesos de inscripción y registro."
+                ]
+              ]
+            },
+            {
+              "iguales": 2
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "b) Disponer de un proyecto formativo en el que se detalle la planificación"
+                ],
+                [
+                  "-",
+                  "didáctica,"
+                ],
+                [
+                  "+",
+                  "didáctica de"
+                ],
+                [
+                  "=",
+                  "la"
+                ],
+                [
+                  "-",
+                  "metodología"
+                ],
+                [
+                  "+",
+                  "oferta, incluyendo las actividades presenciales"
+                ],
+                [
+                  "=",
+                  "de aprendizaje, las"
+                ],
+                [
+                  "+",
+                  "actividades virtuales de aprendizaje, la metodología aplicable, el sistema de"
+                ],
+                [
+                  "=",
+                  "tutorías presenciales"
+                ],
+                [
+                  "-",
+                  "o"
+                ],
+                [
+                  "+",
+                  "y"
+                ],
+                [
+                  "=",
+                  "en"
+                ],
+                [
+                  "-",
+                  "línea si proceden, así como"
+                ],
+                [
+                  "+",
+                  "línea,"
+                ],
+                [
+                  "=",
+                  "el seguimiento"
+                ],
+                [
+                  "+",
+                  "del alumnado"
+                ],
+                [
+                  "=",
+                  "y los instrumentos de evaluación."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "d) Garantizar la disponibilidad de los espacios y equipamientos necesarios para desarrollar con garantía de calidad, al menos, el porcentaje mínimo de actividad lectiva presencial requerido en cada oferta para la adquisición, desarrollo y comprobación de los resultados de aprendizaje de los módulos profesionales y de las competencias generales asociadas a la misma."
+            },
+            {
+              "añadido": "La actividad lectiva presencial comprenderá actividades de aprendizaje vinculadas a resultados de aprendizaje de los módulos profesionales, actividades de tutoría y actividades evaluativas, entre las que se incluirá obligatoriamente una actividad de evaluación final de carácter presencial."
+            },
+            {
+              "eliminado": "d) Garantizar la disponibilidad de los espacios para cubrir las horas de enseñanza presencial correspondientes a:"
+            },
+            {
+              "eliminado": "1.º Las ofertas formativas autorizadas al centro en régimen presencial."
+            },
+            {
+              "eliminado": "2.º Las horas presenciales o en línea de tutorías individuales y de tutoría colectiva que, en su caso, se prevean en el proyecto formativo del centro correspondientes a modalidad virtual."
+            },
+            {
+              "eliminado": "3.º La realización de las pruebas presenciales finales, de asistencia obligatoria."
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "e) Asegurar el cumplimiento de requisitos del profesorado, personal formador y experto en los términos establecidos en la"
+                ],
+                [
+                  "-",
+                  "LO"
+                ],
+                [
+                  "+",
+                  "Ley Orgánica"
+                ],
+                [
+                  "=",
+                  "3/2022,"
+                ],
+                [
+                  "+",
+                  "de 31 de marzo,"
+                ],
+                [
+                  "=",
+                  "la presente norma y las normativas que establecen cada oferta."
+                ]
+              ]
+            },
+            {
+              "añadido": "En relación con el requisito previsto en la letra d), cuando el centro cuente con autorización para impartir la oferta presencial pero no la desarrolle simultáneamente a la autorización de la modalidad virtual, podrá concederse una autorización excepcional en los términos previstos en el artículo 25."
+            },
+            {
+              "añadido": "3. En el caso de centros privados del Sistema de Formación Profesional integrados en el sistema educativo, la modalidad virtual de impartición estará sujeta a autorización administrativa previa, que deberá atender al cumplimiento de los requisitos mínimos establecidos en el Real Decreto 132/2010, de 12 de febrero, de los requisitos y condiciones básicas establecidos en la normativa básica de garantía de calidad de centros privados, de lo dispuesto en este real decreto y de la normativa reguladora de los títulos de Técnico Básico, Técnico, Técnico Superior, Especialista y Máster de Formación Profesional."
+            },
+            {
+              "eliminado": "El requisito d) podrá acreditarse en el caso de centros que, contando con la autorización previa para la impartición de las ofertas formativas en modalidad presencial, no dispongan de dicha oferta presencial simultáneamente, mediante la garantía anual fehacientemente de que continua disponiendo de los requisitos de espacios y recursos prescriptivos o, en su caso, convenio o cualquier otra forma jurídica ajustada a derecho, con un centro de Formación Profesional que cumpla este requisito y garantice la presencialidad en los casos necesarios."
+            }
+          ]
+        },
+        {
+          "bloque": "a2-17",
+          "titulo": "Artículo 205",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 19
+            },
+            {
+              "añadido": "g) El resto de los requisitos y condiciones básicas de autorización que resulten aplicables conforme a la normativa básica de garantía de calidad de centros privados, a este real decreto y a la normativa reguladora de la oferta correspondiente."
+            },
+            {
+              "iguales": 3
+            }
+          ]
+        },
+        {
+          "bloque": "a2-32",
+          "titulo": "Artículo 220",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. Las administraciones promoverán la implantación, en los centros del"
+                ],
+                [
+                  "-",
+                  "sistema formación profesional"
+                ],
+                [
+                  "+",
+                  "Sistema de Formación Profesional"
+                ],
+                [
+                  "=",
+                  "públicos, sostenidos con fondos públicos o que ejecutan la oferta con financiación pública, de marcos de calidad internos como parte de un ciclo de mejora permanente. Podrán acudir a sistemas certificadores independientes de gestión de la calidad o a sistemas de evaluación basados en los indicadores generados en el ejercicio de la supervisión por parte de la"
+                ],
+                [
+                  "-",
+                  "Administración"
+                ],
+                [
+                  "+",
+                  "administración"
+                ],
+                [
+                  "=",
+                  "competente o del Ministerio de"
+                ],
+                [
+                  "-",
+                  "Educación"
+                ],
+                [
+                  "+",
+                  "Educación, Formación Profesional"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "+",
+                  "Deportes. Los centros que hayan acreditado un determinado nivel de calidad de acuerdo con el Marco de Referencia Europeo de Garantía de la Calidad en la"
+                ],
+                [
+                  "=",
+                  "Formación"
+                ],
+                [
+                  "-",
+                  "Profesional."
+                ],
+                [
+                  "+",
+                  "Profesional (EQAVET) podrán solicitar su certificación siguiendo el procedimiento que se determine reglamentariamente. Dicho procedimiento promoverá la gestión coordinada de las Administraciones públicas en el ejercicio de sus competencias. Esta certificación tendrá los mismos efectos que otros sistemas de certificación de calidad reconocidos por la normativa vigente."
+                ]
+              ]
+            },
+            {
+              "añadido": "La evaluación incorporará indicadores de equidad, inclusión, igualdad de género y empleabilidad entre otros."
+            },
+            {
+              "iguales": 1
+            }
+          ]
+        },
+        {
+          "bloque": "da-5",
+          "titulo": "Disposición adicional quinta",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "Disposición adicional quinta."
+                ],
+                [
+                  "-",
+                  "Titulaciones"
+                ],
+                [
+                  "+",
+                  "Competencias básicas"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "certificaciones declaradas equivalentes a los efectos"
+                ],
+                [
+                  "+",
+                  "requisitos"
+                ],
+                [
+                  "=",
+                  "de acceso a"
+                ],
+                [
+                  "-",
+                  "los"
+                ],
+                [
+                  "=",
+                  "grados C."
+                ]
+              ]
+            },
+            {
+              "añadido": "1. Las habilidades de comunicación y la referencia a las competencias básicas previas que deben poseerse para el acceso al grado C de nivel 1, previstas en el artículo 75.a), se entenderán en el marco de lo regulado en el Real Decreto 86/2025, de 11 de febrero, de evaluación y acreditación de las competencias básicas adquiridas por experiencia laboral, vías no formales de formación y aprendizajes informales."
+            },
+            {
+              "añadido": "A estos efectos, se considerará suficiente la acreditación de las competencias básicas de nivel 1 del Marco de Referencia regulado en dicho real decreto."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "1."
+                ],
+                [
+                  "+",
+                  "2."
+                ],
+                [
+                  "=",
+                  "Además de las titulaciones requeridas para el acceso al"
+                ],
+                [
+                  "-",
+                  "Grado"
+                ],
+                [
+                  "+",
+                  "grado"
+                ],
+                [
+                  "=",
+                  "C de nivel 2"
+                ],
+                [
+                  "-",
+                  "recogidas"
+                ],
+                [
+                  "+",
+                  "previstas"
+                ],
+                [
+                  "=",
+                  "en el"
+                ],
+                [
+                  "-",
+                  "apartado b) del"
+                ],
+                [
+                  "=",
+                  "artículo"
+                ],
+                [
+                  "-",
+                  "75,"
+                ],
+                [
+                  "+",
+                  "75.b),"
+                ],
+                [
+                  "=",
+                  "se considerará equivalente para dicho acceso el cumplimiento de alguno de los siguientes requisitos:"
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "a) Haber superado un curso de formación específico preparatorio para el acceso a ciclos"
+                ],
+                [
+                  "+",
+                  "formativos"
+                ],
+                [
+                  "=",
+                  "de grado medio en centros públicos o privados autorizados por la Administración educativa."
+                ]
+              ]
+            },
+            {
+              "iguales": 3
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "e) Tener superada la prueba de acceso a la universidad para mayores de veinticinco años"
+                ],
+                [
+                  "-",
+                  "y/o"
+                ],
+                [
+                  "+",
+                  "o"
+                ],
+                [
+                  "=",
+                  "de cuarenta y cinco años."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "g) Tener acreditadas las competencias básicas de nivel 3 del Marco de Referencia regulado por el Real Decreto 86/2025, de 11 de febrero."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "2."
+                ],
+                [
+                  "+",
+                  "3."
+                ],
+                [
+                  "=",
+                  "Además de las titulaciones requeridas para el acceso al"
+                ],
+                [
+                  "-",
+                  "Grado"
+                ],
+                [
+                  "+",
+                  "grado"
+                ],
+                [
+                  "=",
+                  "C de nivel 3"
+                ],
+                [
+                  "-",
+                  "recogidas"
+                ],
+                [
+                  "+",
+                  "previstas"
+                ],
+                [
+                  "=",
+                  "en el"
+                ],
+                [
+                  "-",
+                  "apartado c) del"
+                ],
+                [
+                  "=",
+                  "artículo"
+                ],
+                [
+                  "-",
+                  "75,"
+                ],
+                [
+                  "+",
+                  "75.c),"
+                ],
+                [
+                  "=",
+                  "se considerará equivalente para dicho acceso el cumplimiento de alguno de los siguientes requisitos:"
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "a) Haber superado un curso de formación específico preparatorio para el acceso a ciclos"
+                ],
+                [
+                  "+",
+                  "formativos"
+                ],
+                [
+                  "=",
+                  "de grado superior en centros públicos o privados autorizados por la Administración educativa."
+                ]
+              ]
+            },
+            {
+              "iguales": 2
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "d) Estar en posesión de un"
+                ],
+                [
+                  "-",
+                  "Certificado"
+                ],
+                [
+                  "+",
+                  "certificado"
+                ],
+                [
+                  "=",
+                  "de profesionalidad de nivel 3."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "e) Tener superada la prueba de acceso a la universidad para mayores de veinticinco años"
+                ],
+                [
+                  "-",
+                  "y/o"
+                ],
+                [
+                  "+",
+                  "o"
+                ],
+                [
+                  "=",
+                  "de cuarenta y cinco años."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "f) Tener superados los estudios conducentes al"
+                ],
+                [
+                  "-",
+                  "título"
+                ],
+                [
+                  "+",
+                  "Título"
+                ],
+                [
+                  "=",
+                  "de Bachiller regulado por la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "g) Tener"
+                ],
+                [
+                  "-",
+                  "acreditación"
+                ],
+                [
+                  "+",
+                  "acreditada,"
+                ],
+                [
+                  "=",
+                  "mediante certificación"
+                ],
+                [
+                  "-",
+                  "académica"
+                ],
+                [
+                  "+",
+                  "académica,"
+                ],
+                [
+                  "=",
+                  "la superación de todas las asignaturas conducentes a la obtención del"
+                ],
+                [
+                  "-",
+                  "título"
+                ],
+                [
+                  "+",
+                  "Título"
+                ],
+                [
+                  "=",
+                  "de Bachiller regulado por la Ley 14/1970, de 4 de agosto,"
+                ],
+                [
+                  "-",
+                  "General de Educación y Financiamiento de la Reforma Educativa,"
+                ],
+                [
+                  "=",
+                  "tras la finalización del tercer curso de dichas enseñanzas."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "i) Tener acreditadas las competencias básicas de nivel 4 del Marco de Referencia regulado por el Real Decreto 86/2025, de 11 de febrero."
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    },
+    {
+      "norma": "BOE-A-2008-3526",
+      "relacion": "Modifica",
+      "referencia": "los arts. 1, 2 y 5 a 9 del Real Decreto 229/2008, de 15 de febrero",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "a1",
+          "titulo": "Artículo 1",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1."
+                ],
+                [
+                  "-",
+                  "El presente"
+                ],
+                [
+                  "+",
+                  "Este"
+                ],
+                [
+                  "=",
+                  "real decreto tiene por objeto"
+                ],
+                [
+                  "-",
+                  "desarrollar, de conformidad con lo previsto en la Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, la regulación de"
+                ],
+                [
+                  "+",
+                  "regular"
+                ],
+                [
+                  "=",
+                  "los Centros de Referencia Nacional en el ámbito de la formación profesional y"
+                ],
+                [
+                  "-",
+                  "de"
+                ],
+                [
+                  "=",
+                  "la Red de Centros de Referencia"
+                ],
+                [
+                  "-",
+                  "Nacional."
+                ],
+                [
+                  "+",
+                  "Nacional, de conformidad con lo previsto en la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional."
+                ]
+              ]
+            },
+            {
+              "añadido": "2. La colaboración entre la Administración General del Estado y las administraciones autonómicas o locales titulares de centros que puedan ser calificados como Centros de Referencia Nacional se articulará mediante los correspondientes convenios. Cuando se trate de centros de titularidad de la Administración General del Estado, dicha colaboración se formalizará mediante el acuerdo o instrumento que proceda de acuerdo con la normativa aplicable."
+            },
+            {
+              "eliminado": "2. La colaboración entre la Administración General del Estado y la Administración autonómica, para todo lo previsto en este real decreto, se articulará a través de convenios de colaboración."
+            }
+          ]
+        },
+        {
+          "bloque": "a2",
+          "titulo": "Artículo 2",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. Serán considerados Centros de Referencia Nacional aquellos centros públicos que, reuniendo las condiciones establecidas en"
+                ],
+                [
+                  "-",
+                  "el presente"
+                ],
+                [
+                  "+",
+                  "este"
+                ],
+                [
+                  "=",
+                  "real decreto, realicen acciones de"
+                ],
+                [
+                  "-",
+                  "innovación"
+                ],
+                [
+                  "+",
+                  "innovación, experimentación"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "experimentación"
+                ],
+                [
+                  "+",
+                  "formación especializada"
+                ],
+                [
+                  "=",
+                  "en materia de formación profesional,"
+                ],
+                [
+                  "-",
+                  "especializados en"
+                ],
+                [
+                  "+",
+                  "vinculadas a"
+                ],
+                [
+                  "=",
+                  "los diferentes sectores productivos, a través de las familias profesionales reguladas en el Real Decreto"
+                ],
+                [
+                  "-",
+                  "1128/2003,"
+                ],
+                [
+                  "+",
+                  "69/2025,"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "5"
+                ],
+                [
+                  "+",
+                  "4"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "septiembre,"
+                ],
+                [
+                  "+",
+                  "febrero,"
+                ],
+                [
+                  "=",
+                  "por el que se"
+                ],
+                [
+                  "-",
+                  "regula el Catálogo"
+                ],
+                [
+                  "+",
+                  "desarrollan los elementos integrantes y los instrumentos de gestión del Sistema"
+                ],
+                [
+                  "=",
+                  "Nacional de"
+                ],
+                [
+                  "-",
+                  "Cualificaciones Profesionales, modificado por"
+                ],
+                [
+                  "+",
+                  "Formación Profesional y se modifica el"
+                ],
+                [
+                  "=",
+                  "Real Decreto"
+                ],
+                [
+                  "-",
+                  "1416/2005,"
+                ],
+                [
+                  "+",
+                  "375/1999,"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "25"
+                ],
+                [
+                  "+",
+                  "5"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "noviembre,"
+                ],
+                [
+                  "+",
+                  "marzo, por el que se crea el Instituto Nacional de las Cualificaciones,"
+                ],
+                [
+                  "=",
+                  "sin perjuicio de las competencias en materia de innovación y experimentación que"
+                ],
+                [
+                  "-",
+                  "tengan"
+                ],
+                [
+                  "+",
+                  "correspondan a"
+                ],
+                [
+                  "=",
+                  "otras Administraciones públicas."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "3. Los Centros de Referencia Nacional podrán"
+                ],
+                [
+                  "-",
+                  "incluir"
+                ],
+                [
+                  "+",
+                  "desarrollar"
+                ],
+                [
+                  "=",
+                  "acciones formativas dirigidas a estudiantes,"
+                ],
+                [
+                  "-",
+                  "trabajadores ocupados"
+                ],
+                [
+                  "+",
+                  "personas trabajadoras ocupadas"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "desempleados, así como a empresarios, formadores"
+                ],
+                [
+                  "+",
+                  "desempleadas, empresas, personal formador"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "profesores,"
+                ],
+                [
+                  "+",
+                  "profesorado,"
+                ],
+                [
+                  "=",
+                  "relacionadas con la innovación y la experimentación en formación"
+                ],
+                [
+                  "-",
+                  "profesional, vinculadas al"
+                ],
+                [
+                  "+",
+                  "profesional e incorporadas en el"
+                ],
+                [
+                  "=",
+                  "Catálogo Nacional de"
+                ],
+                [
+                  "-",
+                  "Cualificaciones Profesionales."
+                ],
+                [
+                  "+",
+                  "Ofertas de Formación Profesional."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bloque": "a5",
+          "titulo": "Artículo 5",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 2
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "2. La Red de Centros de Referencia Nacional dará cobertura a"
+                ],
+                [
+                  "-",
+                  "todas"
+                ],
+                [
+                  "=",
+                  "las familias profesionales en las que se estructura el Catálogo Nacional de"
+                ],
+                [
+                  "-",
+                  "Cualificaciones"
+                ],
+                [
+                  "+",
+                  "Estándares de Competencias"
+                ],
+                [
+                  "=",
+                  "Profesionales, abarcando"
+                ],
+                [
+                  "-",
+                  "a todos"
+                ],
+                [
+                  "=",
+                  "los sectores"
+                ],
+                [
+                  "-",
+                  "productivos."
+                ],
+                [
+                  "+",
+                  "productivos vinculados a dichas familias."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "4. La creación de nuevos Centros de Referencia Nacional o la calificación de centros públicos ya existentes como Centros de Referencia Nacional se realizará mediante real decreto, a propuesta de la persona titular del Ministerio de Educación, Formación Profesional y Deportes, previo informe del Consejo General de la Formación Profesional."
+            },
+            {
+              "eliminado": "4. La creación de los Centros de Referencia Nacional o la calificación de los ya existentes, en el ámbito del Sistema de Formación Profesional, se realizará por real decreto, a propuesta del Ministerio de Educación y Formación Profesional, en el que se publicará como anexo el convenio de colaboración con la comunidad autónoma en la que vayan a estar o estén ubicados, previo informe del Consejo General de la Formación Profesional. En el supuesto de que se califique más de un Centro de Referencia Nacional para una misma familia profesional, cada uno estará especializado en un subsector productivo o área profesional de la correspondiente familia profesional, y sus actuaciones serán coordinadas por el Ministerio de Educación y Formación Profesional a través de los planes de trabajo de cada centro."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "5. La titularidad"
+                ],
+                [
+                  "+",
+                  "El real decreto"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "estos Centros será de"
+                ],
+                [
+                  "+",
+                  "creación o calificación incorporará o irá acompañado del correspondiente convenio, o acuerdo con"
+                ],
+                [
+                  "=",
+                  "la Administración"
+                ],
+                [
+                  "-",
+                  "autonómica o, en su caso, de la"
+                ],
+                [
+                  "+",
+                  "autonómica, local, o"
+                ],
+                [
+                  "=",
+                  "Administración General del"
+                ],
+                [
+                  "-",
+                  "Estado."
+                ],
+                [
+                  "+",
+                  "Estado, titular del centro."
+                ]
+              ]
+            },
+            {
+              "añadido": "En el supuesto de que se califique más de un Centro de Referencia Nacional para una misma familia profesional, cada uno de ellos estará especializado en un subsector productivo o área profesional de dicha familia. Sus actuaciones serán coordinadas por el Ministerio de Educación, Formación Profesional y Deportes a través de los respectivos planes de trabajo."
+            },
+            {
+              "añadido": "5. La titularidad de los Centros de Referencia Nacional corresponderá a una Administración autonómica, a una entidad local o, en su caso, a la Administración General del Estado. Podrán existir Centros de Referencia Nacional cuya titularidad corresponda al Ministerio de Educación, Formación Profesional y Deportes en su ámbito de gestión."
+            },
+            {
+              "eliminado": "6. En la consecución de los objetivos de cada Centro de Referencia Nacional podrán colaborar, como entidades asociadas al mismo, centros integrados, centros especializados, centros de la red estatal de excelencia, institutos o entidades de innovación educativa y entidades relacionadas con la innovación tecnológica del sector."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "7."
+                ],
+                [
+                  "+",
+                  "6."
+                ],
+                [
+                  "=",
+                  "Con una periodicidad de cuatro años, y teniendo en cuenta las evaluaciones"
+                ],
+                [
+                  "-",
+                  "anuales"
+                ],
+                [
+                  "+",
+                  "bienales"
+                ],
+                [
+                  "=",
+                  "de las actuaciones"
+                ],
+                [
+                  "+",
+                  "desarrolladas por estos centros, podrá revocarse la condición"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "estos centros podrá revocarse,"
+                ],
+                [
+                  "+",
+                  "Centro de Referencia Nacional, previa tramitación del procedimiento correspondiente y"
+                ],
+                [
+                  "=",
+                  "previo informe"
+                ],
+                [
+                  "-",
+                  "favorable"
+                ],
+                [
+                  "=",
+                  "del Consejo General de la Formación"
+                ],
+                [
+                  "-",
+                  "Profesional,"
+                ],
+                [
+                  "+",
+                  "Profesional ante el incumplimiento de requisitos establecidos en el artículo 6 o"
+                ],
+                [
+                  "=",
+                  "la"
+                ],
+                [
+                  "-",
+                  "condición"
+                ],
+                [
+                  "+",
+                  "no superación"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "los Centros de Referencia Nacional."
+                ],
+                [
+                  "+",
+                  "la evaluación bienal."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "8. El"
+                ],
+                [
+                  "+",
+                  "7. La persona titular del"
+                ],
+                [
+                  "=",
+                  "Ministerio de"
+                ],
+                [
+                  "-",
+                  "Educación y"
+                ],
+                [
+                  "+",
+                  "Educación,"
+                ],
+                [
+                  "=",
+                  "Formación Profesional"
+                ],
+                [
+                  "+",
+                  "y Deportes, previo Acuerdo del Consejo Social del Centro de Referencia Nacional,"
+                ],
+                [
+                  "=",
+                  "podrá autorizar colaboraciones de los"
+                ],
+                [
+                  "-",
+                  "centros"
+                ],
+                [
+                  "+",
+                  "Centros"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "referencia nacional"
+                ],
+                [
+                  "+",
+                  "Referencia Nacional"
+                ],
+                [
+                  "=",
+                  "en aspectos externos al Sistema de Formación Profesional y vinculados a la formación de"
+                ],
+                [
+                  "-",
+                  "trabajadores"
+                ],
+                [
+                  "+",
+                  "personas trabajadoras"
+                ],
+                [
+                  "=",
+                  "mediante convenios entre el citado ministerio, la comunidad autónoma, el centro de referencia nacional y el organismo demandante."
+                ],
+                [
+                  "+",
+                  "Además, se podrán realizar colaboraciones con centros del Sistema de Formación Profesional del sector o subsector."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bloque": "a6",
+          "titulo": "Artículo 6",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 2
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "2. Los Centros de Referencia Nacional deberán disponer de"
+                ],
+                [
+                  "-",
+                  "instalaciones adecuadas"
+                ],
+                [
+                  "+",
+                  "instalaciones, espacios y equipamientos adecuados, vinculados con la familia profesional, área profesional, sector o subsector profesional que tengan asignado,"
+                ],
+                [
+                  "=",
+                  "que reúnan las condiciones exigidas por la"
+                ],
+                [
+                  "-",
+                  "legislación vigente,"
+                ],
+                [
+                  "+",
+                  "normativa vigente y permitan el desarrollo"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "equipamientos y de espacios, vinculados con la familia profesional o área profesional que tengan asignada, a efectos de que puedan realizar"
+                ],
+                [
+                  "=",
+                  "las funciones"
+                ],
+                [
+                  "-",
+                  "descritas"
+                ],
+                [
+                  "+",
+                  "previstas"
+                ],
+                [
+                  "=",
+                  "en el artículo"
+                ],
+                [
+                  "-",
+                  "4 de la presente norma."
+                ],
+                [
+                  "+",
+                  "4."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "Los convenios"
+                ],
+                [
+                  "-",
+                  "de colaboración,"
+                ],
+                [
+                  "+",
+                  "o instrumentos"
+                ],
+                [
+                  "=",
+                  "correspondientes a la creación o calificación de los Centros de Referencia"
+                ],
+                [
+                  "-",
+                  "Nacional, establecerán los"
+                ],
+                [
+                  "+",
+                  "Nacional establecerán, en cada caso, las condiciones y"
+                ],
+                [
+                  "=",
+                  "requisitos"
+                ],
+                [
+                  "-",
+                  "básicos que deben reunir"
+                ],
+                [
+                  "+",
+                  "necesarios"
+                ],
+                [
+                  "=",
+                  "para el cumplimiento de sus funciones y finalidades."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "4. De igual forma y siguiendo los procedimientos correspondientes de acuerdo a la normativa de la Administración pública titular del Centro, en su caso, los Centros de Referencia Nacional podrán establecer acuerdos de colaboración con entidades, organismos o empresas del sector productivo de referencia, para que las instalaciones, aulas y equipamientos de los mismos puedan ser utilizados"
+                ],
+                [
+                  "-",
+                  "por los trabajadores en"
+                ],
+                [
+                  "+",
+                  "para"
+                ],
+                [
+                  "=",
+                  "la realización de acciones"
+                ],
+                [
+                  "-",
+                  "formativas."
+                ],
+                [
+                  "+",
+                  "formativas de personas trabajadoras recogidas en el plan de actuación bienal."
+                ]
+              ]
+            },
+            {
+              "añadido": "En el caso en que dichos acuerdos de colaboración no formaran parte del plan de actuación se requerirá el informe del Consejo Social."
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "5. Los Centros de Referencia Nacional deberán incorporar procedimientos e indicadores de calidad,"
+                ],
+                [
+                  "+",
+                  "seguimiento y evaluación,"
+                ],
+                [
+                  "=",
+                  "de acuerdo con los establecidos en el"
+                ],
+                [
+                  "-",
+                  "Plan"
+                ],
+                [
+                  "+",
+                  "plan"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Actuación plurianual."
+                ],
+                [
+                  "+",
+                  "trabajo bienal."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bloque": "a7",
+          "titulo": "Artículo 7",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "1. El Ministerio de Educación, Formación Profesional y Deportes, a través de la Secretaría General de Formación Profesional, aprobará instrucciones de carácter bienal, previo conocimiento del órgano correspondiente del Consejo General de la Formación Profesional, en las que se establecerán los objetivos prioritarios y estratégicos, las líneas de actuación que deban desarrollarse por la Red de Centros de Referencia Nacional y los procedimientos y mecanismos de coordinación, seguimiento y evaluación."
+            },
+            {
+              "eliminado": "1. El Ministerio de Educación y Formación Profesional elaborará un plan de actuación plurianual, de carácter estatal, para el desarrollo de las funciones de los Centros de Referencia Nacional en el marco del Sistema de Formación Profesional, en colaboración con las comunidades autónomas y las organizaciones empresariales y sindicales más representativas. Dicha colaboración se articulará a través del Consejo General de la Formación Profesional."
+            },
+            {
+              "eliminado": "2. El Plan de Actuación establecerá los objetivos prioritarios, los procedimientos y mecanismos de coordinación, seguimiento y evaluación de la Red, así como las Comisiones de Coordinación correspondientes."
+            },
+            {
+              "eliminado": "En función del Plan de Actuación, la Administración General del Estado, en colaboración con las comunidades autónomas, establecerá los criterios de distribución presupuestaria para la ejecución del mismo."
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "Asimismo,"
+                ],
+                [
+                  "-",
+                  "incluirá"
+                ],
+                [
+                  "+",
+                  "dichas instrucciones incluirán"
+                ],
+                [
+                  "=",
+                  "los procedimientos e indicadores de calidad"
+                ],
+                [
+                  "-",
+                  "que permitan"
+                ],
+                [
+                  "+",
+                  "necesarios para"
+                ],
+                [
+                  "=",
+                  "evaluar el cumplimiento de los fines y objetivos de los"
+                ],
+                [
+                  "-",
+                  "Centros."
+                ],
+                [
+                  "+",
+                  "centros y de la red."
+                ]
+              ]
+            },
+            {
+              "añadido": "2. Cada Centro de Referencia Nacional desarrollará un plan de trabajo bienal de acuerdo con las instrucciones previstas en el apartado anterior. Dicho plan concretará las actuaciones que deban desarrollarse, su planificación temporal, los recursos previstos, los mecanismos de seguimiento y evaluación y los indicadores necesarios para valorar su cumplimiento."
+            },
+            {
+              "añadido": "El plan de trabajo bienal será propuesto por el Consejo Social del centro y aprobado por la Comisión de Seguimiento prevista en el correspondiente convenio, acuerdo o instrumento de creación o calificación."
+            },
+            {
+              "eliminado": "3. Para cada uno de los Centros de Referencia Nacional se acordará un Plan de actuación plurianual, con la misma duración del Plan de Actuación plurianual de carácter estatal al que se refiere el apartado 1, a partir de la propuesta del Consejo Social del Centro, que será reflejado en un convenio de colaboración entre la Administración General del Estado y la Administración autonómica. Anualmente, y en el seno de las Comisiones de Coordinación y Seguimiento de los convenios para la calificación o creación de los Centros de Referencia Nacional, se aprobará un Plan de Trabajo anual en el que se concretarán las actuaciones a realizar y la aportación económica de la Administración General del Estado."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "4."
+                ],
+                [
+                  "+",
+                  "3."
+                ],
+                [
+                  "=",
+                  "El plan de trabajo"
+                ],
+                [
+                  "+",
+                  "bienal"
+                ],
+                [
+                  "=",
+                  "incorporará las"
+                ],
+                [
+                  "-",
+                  "acciones"
+                ],
+                [
+                  "+",
+                  "actuaciones"
+                ],
+                [
+                  "=",
+                  "a realizar"
+                ],
+                [
+                  "-",
+                  "en función del plan de actuación"
+                ],
+                [
+                  "=",
+                  "y su aplicación"
+                ],
+                [
+                  "-",
+                  "concreta"
+                ],
+                [
+                  "=",
+                  "al funcionamiento general del Sistema de Formación Profesional, al sector productivo correspondiente, a la red de centros del Sistema de Formación Profesional y a las funciones establecidas en este real decreto."
+                ],
+                [
+                  "-",
+                  "Asimismo, en el plan de trabajo se establecerán las acciones a ejecutar por las entidades asociadas a las que se hace mención en el artículo 5.6 de la presente norma."
+                ]
+              ]
+            },
+            {
+              "añadido": "Asimismo, el plan de trabajo bienal establecerá, en su caso, las actuaciones que deban desarrollarse en el marco de las colaboraciones previstas en el artículo 5.7, de acuerdo con las instrucciones del Ministerio de Educación, Formación Profesional y Deportes."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "5."
+                ],
+                [
+                  "+",
+                  "4."
+                ],
+                [
+                  "=",
+                  "En el desarrollo y ejecución del"
+                ],
+                [
+                  "-",
+                  "Plan"
+                ],
+                [
+                  "+",
+                  "plan"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Trabajo,"
+                ],
+                [
+                  "+",
+                  "trabajo bienal,"
+                ],
+                [
+                  "=",
+                  "los Centros"
+                ],
+                [
+                  "+",
+                  "de Referencia Nacional"
+                ],
+                [
+                  "=",
+                  "dispondrán de autonomía organizativa, pedagógica y de gestión económica, de acuerdo con lo establecido en la normativa propia de cada"
+                ],
+                [
+                  "-",
+                  "Administración"
+                ],
+                [
+                  "+",
+                  "administración"
+                ],
+                [
+                  "=",
+                  "competente."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "6."
+                ],
+                [
+                  "+",
+                  "5."
+                ],
+                [
+                  "=",
+                  "Las"
+                ],
+                [
+                  "-",
+                  "comunidades autónomas"
+                ],
+                [
+                  "+",
+                  "administraciones autonómicas, las entidades locales o la Administración General del Estado"
+                ],
+                [
+                  "=",
+                  "podrán desarrollar, en los Centros de Referencia Nacional de los que sean titulares,"
+                ],
+                [
+                  "-",
+                  "cuantas"
+                ],
+                [
+                  "=",
+                  "otras actividades"
+                ],
+                [
+                  "+",
+                  "que"
+                ],
+                [
+                  "=",
+                  "consideren adecuadas, siempre que sean compatibles con"
+                ],
+                [
+                  "-",
+                  "el desarrollo"
+                ],
+                [
+                  "+",
+                  "los fines, funciones y actuaciones propias del centro como Centro"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "los fines y las funciones que tienen asignados,"
+                ],
+                [
+                  "+",
+                  "Referencia Nacional"
+                ],
+                [
+                  "=",
+                  "y cuenten con"
+                ],
+                [
+                  "-",
+                  "el acuerdo"
+                ],
+                [
+                  "+",
+                  "la conformidad"
+                ],
+                [
+                  "=",
+                  "del Ministerio de"
+                ],
+                [
+                  "-",
+                  "Educación"
+                ],
+                [
+                  "+",
+                  "Educación, Formación Profesional"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "Formación Profesional. Estas actividades serán financiadas con cargo a sus propios presupuestos de gasto y no estarán incluidas en el plan de trabajo."
+                ],
+                [
+                  "+",
+                  "Deportes."
+                ]
+              ]
+            },
+            {
+              "añadido": "Estas actividades serán financiadas con cargo a los presupuestos de la Administración o entidad titular correspondiente y no formarán parte del plan de trabajo bienal, salvo que se incorporen expresamente a este de acuerdo con lo previsto en el convenio, acuerdo o instrumento aplicable."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "7."
+                ],
+                [
+                  "+",
+                  "6."
+                ],
+                [
+                  "=",
+                  "Sin perjuicio del ejercicio de la función"
+                ],
+                [
+                  "-",
+                  "inspectora"
+                ],
+                [
+                  "+",
+                  "inspectora,"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "los centros"
+                ],
+                [
+                  "+",
+                  "seguimiento y de supervisión"
+                ],
+                [
+                  "=",
+                  "que"
+                ],
+                [
+                  "-",
+                  "corresponde"
+                ],
+                [
+                  "+",
+                  "corresponda"
+                ],
+                [
+                  "=",
+                  "a las Administraciones públicas"
+                ],
+                [
+                  "-",
+                  "competentes,"
+                ],
+                [
+                  "+",
+                  "competentes respecto de los centros de su titularidad o ámbito de gestión,"
+                ],
+                [
+                  "=",
+                  "la"
+                ],
+                [
+                  "-",
+                  "Administración General"
+                ],
+                [
+                  "+",
+                  "persona titular"
+                ],
+                [
+                  "=",
+                  "del"
+                ],
+                [
+                  "-",
+                  "Estado"
+                ],
+                [
+                  "+",
+                  "Ministerio de Educación, Formación Profesional"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "la comunidad autónoma correspondiente evaluarán"
+                ],
+                [
+                  "+",
+                  "Deportes evaluará"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "revisarán anualmente"
+                ],
+                [
+                  "+",
+                  "revisará"
+                ],
+                [
+                  "=",
+                  "el cumplimiento del"
+                ],
+                [
+                  "-",
+                  "Plan"
+                ],
+                [
+                  "+",
+                  "plan"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Trabajo"
+                ],
+                [
+                  "+",
+                  "trabajo bienal"
+                ],
+                [
+                  "=",
+                  "de cada"
+                ],
+                [
+                  "-",
+                  "Centro,"
+                ],
+                [
+                  "+",
+                  "centro,"
+                ],
+                [
+                  "=",
+                  "así como"
+                ],
+                [
+                  "+",
+                  "el mantenimiento de"
+                ],
+                [
+                  "=",
+                  "los requisitos y funciones"
+                ],
+                [
+                  "+",
+                  "necesarios"
+                ],
+                [
+                  "=",
+                  "para"
+                ],
+                [
+                  "-",
+                  "mantener"
+                ],
+                [
+                  "+",
+                  "conservar"
+                ],
+                [
+                  "=",
+                  "la calificación como Centro de Referencia Nacional."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bloque": "a8",
+          "titulo": "Artículo 8",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "1. La Administración General del Estado garantizará los recursos económicos suficientes para el desarrollo de las funciones de los Centros de Referencia Nacional. A tal fin, el Ministerio de Educación, Formación Profesional y Deportes financiará, con cargo a los créditos presupuestarios disponibles y de acuerdo con la normativa presupuestaria aplicable, las actuaciones de ámbito estatal vinculadas a la Red de Centros de Referencia Nacional y a los planes de trabajo bienales."
+            },
+            {
+              "añadido": "La financiación del plan de trabajo bienal para acciones de ámbito nacional se instrumentará mediante subvenciones de concesión directa, de acuerdo con lo previsto en el artículo 22.2, a) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y en la normativa presupuestaria aplicable."
+            },
+            {
+              "añadido": "Las resoluciones o instrumentos por los que se otorguen estas subvenciones establecerán las actuaciones financiables, las condiciones y compromisos aplicables, el régimen de justificación, los mecanismos de seguimiento y las consecuencias derivadas del incumplimiento."
+            },
+            {
+              "añadido": "Asimismo, la financiación podrá comprender, cuando proceda, inversiones destinadas a la actualización de los equipamientos necesarios para el adecuado funcionamiento del centro y para el desarrollo de las funciones asignadas como Centro de Referencia Nacional."
+            },
+            {
+              "añadido": "2. Los planes de trabajo bienales podrán contener compromisos de financiación para la actualización de equipamientos, la realización de proyectos de innovación y experimentación, la formación especializada, la transferencia de conocimiento y las demás actuaciones vinculadas a las funciones de los Centros de Referencia Nacional."
+            },
+            {
+              "eliminado": "1. La Administración General del Estado garantizará los recursos económicos suficientes para el desempeño de las funciones asignadas a los Centros de Referencia Nacional y de las actividades establecidas en el Plan de Actuación plurianual. Para ello, y en función del Plan de actuación plurianual acordado para cada Centro de Referencia Nacional, la Administración General del Estado financiará un Plan de Trabajo anual para las acciones de ámbito nacional a través de subvenciones de concesión directa. En las resoluciones por las que se otorguen estas subvenciones se establecerán las condiciones y compromisos aplicables y el régimen de justificación de la aplicación dada a las subvenciones de conformidad con lo dispuesto en la Ley 38/2003, de 17 de noviembre, General de Subvenciones. Asimismo, facilitará, en su caso, las inversiones requeridas para la actualización de los equipamientos que se consideren necesarios para su adecuado funcionamiento."
+            },
+            {
+              "eliminado": "No obstante, los convenios de colaboración entre la Administración General del Estado y las comunidades autónomas respectivas podrán contener compromisos de estas últimas para la financiación de los Centros de los que sean titulares."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "2."
+                ],
+                [
+                  "+",
+                  "3."
+                ],
+                [
+                  "=",
+                  "Las"
+                ],
+                [
+                  "-",
+                  "Administraciones"
+                ],
+                [
+                  "+",
+                  "administraciones"
+                ],
+                [
+                  "=",
+                  "competentes podrán regular el procedimiento que permita a los Centros de Referencia Nacional obtener recursos complementarios mediante la"
+                ],
+                [
+                  "-",
+                  "oferta"
+                ],
+                [
+                  "+",
+                  "prestación"
+                ],
+                [
+                  "=",
+                  "de servicios, de acuerdo con su normativa"
+                ],
+                [
+                  "-",
+                  "presupuestaria"
+                ],
+                [
+                  "+",
+                  "presupuestaria, patrimonial y de gestión económica"
+                ],
+                [
+                  "=",
+                  "y con la"
+                ],
+                [
+                  "-",
+                  "autorización"
+                ],
+                [
+                  "+",
+                  "conformidad"
+                ],
+                [
+                  "=",
+                  "del Ministerio de"
+                ],
+                [
+                  "-",
+                  "Educación"
+                ],
+                [
+                  "+",
+                  "Educación, Formación Profesional"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "Formación Profesional."
+                ],
+                [
+                  "+",
+                  "Deportes cuando dichos servicios afecten al desarrollo de las funciones propias del centro como Centro de Referencia Nacional."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bloque": "a9",
+          "titulo": "Artículo 9",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-02",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. Los Centros de Referencia Nacional, en el ámbito de la familia"
+                ],
+                [
+                  "+",
+                  "profesional, área profesional, sector o subsector"
+                ],
+                [
+                  "=",
+                  "profesional"
+                ],
+                [
+                  "-",
+                  "asignada,"
+                ],
+                [
+                  "+",
+                  "que tengan asignado,"
+                ],
+                [
+                  "=",
+                  "contarán con el personal necesario para realizar las acciones de innovación,"
+                ],
+                [
+                  "-",
+                  "experimentación y formación. Además de la Dirección y de la Secretaría del Centro, contarán con Departamentos o Unidades con contenido propio, relativas a la observación e investigación, al desarrollo, innovación, experimentación y"
+                ],
+                [
+                  "+",
+                  "experimentación,"
+                ],
+                [
+                  "=",
+                  "formación"
+                ],
+                [
+                  "-",
+                  "y, finalmente, a la"
+                ],
+                [
+                  "+",
+                  "especializada, observación, investigación aplicada,"
+                ],
+                [
+                  "=",
+                  "acreditación y"
+                ],
+                [
+                  "-",
+                  "el"
+                ],
+                [
+                  "=",
+                  "reconocimiento de"
+                ],
+                [
+                  "-",
+                  "cualificaciones profesionales. Todo ello en los términos"
+                ],
+                [
+                  "+",
+                  "competencias profesionales"
+                ],
+                [
+                  "=",
+                  "y"
+                ],
+                [
+                  "-",
+                  "con los contenidos"
+                ],
+                [
+                  "+",
+                  "transferencia de conocimiento"
+                ],
+                [
+                  "=",
+                  "que"
+                ],
+                [
+                  "-",
+                  "se determinen en el correspondiente convenio de colaboración."
+                ],
+                [
+                  "+",
+                  "les correspondan."
+                ]
+              ]
+            },
+            {
+              "añadido": "Además de la dirección y la secretaría del centro, contarán con las unidades funcionales necesarias para el desarrollo de sus funciones, relativas, al menos, a la observación e investigación, al desarrollo, innovación, experimentación y formación, y a la acreditación y reconocimiento de competencias profesionales. Todo ello se concretará en el correspondiente convenio, acuerdo o instrumento de creación o calificación."
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "3. Los Centros de Referencia Nacional contarán con un Consejo Social u órgano de participación social. El Consejo Social es el órgano de planificación y participación del sector productivo en dichos centros y será presidido por la Administración"
+                ],
+                [
+                  "+",
+                  "o entidad"
+                ],
+                [
+                  "=",
+                  "titular"
+                ],
+                [
+                  "-",
+                  "de los mismos."
+                ],
+                [
+                  "+",
+                  "del centro."
+                ]
+              ]
+            },
+            {
+              "añadido": "El Consejo Social estará compuesto por representantes del Ministerio de Educación, Formación Profesional y Deportes, de la Administración autonómica, entidad local u organismo o entidad pública titular del centro, y de las organizaciones empresariales y sindicales más representativas según el ámbito que corresponda."
+            },
+            {
+              "añadido": "La mitad de las personas miembros del Consejo Social se designará paritariamente por las organizaciones empresariales y sindicales más representativas. La otra mitad estará integrada por representantes del Ministerio de Educación, Formación Profesional y Deportes y de la Administración autonómica, entidad local u organismo o entidad pública titular del centro, de forma paritaria entre ambas partes."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "El"
+                ],
+                [
+                  "+",
+                  "En el caso de Centros de Referencia Nacional cuya titularidad corresponda al Ministerio de Educación, Formación Profesional y Deportes, el"
+                ],
+                [
+                  "=",
+                  "Consejo Social estará compuesto por representantes"
+                ],
+                [
+                  "+",
+                  "del Ministerio,"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "las Administraciones competentes"
+                ],
+                [
+                  "+",
+                  "la dirección provincial correspondiente"
+                ],
+                [
+                  "=",
+                  "en"
+                ],
+                [
+                  "-",
+                  "el ámbito estatal y autonómicas"
+                ],
+                [
+                  "+",
+                  "Ceuta o Melilla, en su caso,"
+                ],
+                [
+                  "=",
+                  "y de las organizaciones empresariales y sindicales más representativas. La mitad de"
+                ],
+                [
+                  "-",
+                  "los mismos"
+                ],
+                [
+                  "+",
+                  "las personas miembros"
+                ],
+                [
+                  "=",
+                  "se"
+                ],
+                [
+                  "-",
+                  "designarán"
+                ],
+                [
+                  "+",
+                  "designará"
+                ],
+                [
+                  "=",
+                  "paritariamente por las organizaciones empresariales y sindicales más representativas."
+                ],
+                [
+                  "-",
+                  "De la"
+                ],
+                [
+                  "+",
+                  "La"
+                ],
+                [
+                  "=",
+                  "otra"
+                ],
+                [
+                  "-",
+                  "mitad, existirá una representación paritaria"
+                ],
+                [
+                  "+",
+                  "mitad estará integrada por representantes del Ministerio y, en su caso,"
+                ],
+                [
+                  "=",
+                  "de la"
+                ],
+                [
+                  "-",
+                  "Administración del Estado y de la Administración autonómica."
+                ],
+                [
+                  "+",
+                  "dirección provincial correspondiente."
+                ]
+              ]
+            },
+            {
+              "añadido": "En todo caso, formarán parte del Consejo Social:"
+            },
+            {
+              "añadido": "a) Por parte del Centro de Referencia Nacional:"
+            },
+            {
+              "añadido": "1.º La persona directora del Centro."
+            },
+            {
+              "añadido": "2.º La persona representante de la administración titular, que ejercerá la Presidencia."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "En todo caso"
+                ],
+                [
+                  "+",
+                  "La persona que ejerza la Secretaría"
+                ],
+                [
+                  "=",
+                  "será"
+                ],
+                [
+                  "-",
+                  "miembro del Consejo Social"
+                ],
+                [
+                  "+",
+                  "nombrada por alguno de los anteriores de entre"
+                ],
+                [
+                  "=",
+                  "el"
+                ],
+                [
+                  "-",
+                  "Director del Centro, y el Secretario"
+                ],
+                [
+                  "+",
+                  "personal"
+                ],
+                [
+                  "=",
+                  "del Centro"
+                ],
+                [
+                  "+",
+                  "y"
+                ],
+                [
+                  "=",
+                  "asistirá a las reuniones del mismo, con voz, pero sin voto."
+                ]
+              ]
+            },
+            {
+              "añadido": "b) Por parte del Ministerio de Educación, Formación Profesional y Deportes, formarán parte del Consejo Social dos personas funcionarias de nivel 24 o superior pertenecientes a la Subdirección General de Centros y Emprendimiento y nombradas por la persona titular de la Dirección General de Planificación, Innovación y Gestión de la Formación Profesional."
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "El Consejo Social tendrá, al menos, las"
+                ],
+                [
+                  "-",
+                  "funciones de"
+                ],
+                [
+                  "+",
+                  "siguientes funciones:"
+                ],
+                [
+                  "=",
+                  "proponer las"
+                ],
+                [
+                  "-",
+                  "directrices plurianuales y el Plan"
+                ],
+                [
+                  "+",
+                  "actuaciones del plan"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Trabajo"
+                ],
+                [
+                  "+",
+                  "trabajo bienal"
+                ],
+                [
+                  "=",
+                  "del"
+                ],
+                [
+                  "-",
+                  "Centro;"
+                ],
+                [
+                  "+",
+                  "centro;"
+                ],
+                [
+                  "=",
+                  "informar la propuesta de presupuesto y el balance"
+                ],
+                [
+                  "-",
+                  "anual y"
+                ],
+                [
+                  "+",
+                  "anual; informar"
+                ],
+                [
+                  "=",
+                  "la"
+                ],
+                [
+                  "+",
+                  "propuesta"
+                ],
+                [
+                  "=",
+                  "de nombramiento"
+                ],
+                [
+                  "-",
+                  "del"
+                ],
+                [
+                  "+",
+                  "de la Directora o"
+                ],
+                [
+                  "=",
+                  "Director del"
+                ],
+                [
+                  "-",
+                  "Centro;"
+                ],
+                [
+                  "+",
+                  "centro;"
+                ],
+                [
+                  "=",
+                  "aprobar la memoria"
+                ],
+                [
+                  "-",
+                  "anual"
+                ],
+                [
+                  "+",
+                  "bienal"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "actividades"
+                ],
+                [
+                  "+",
+                  "ejecución del centro"
+                ],
+                [
+                  "=",
+                  "y su propio"
+                ],
+                [
+                  "-",
+                  "reglamento"
+                ],
+                [
+                  "+",
+                  "Reglamento"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "funcionamiento, así como"
+                ],
+                [
+                  "+",
+                  "funcionamiento;"
+                ],
+                [
+                  "=",
+                  "conocer el informe"
+                ],
+                [
+                  "-",
+                  "anual"
+                ],
+                [
+                  "=",
+                  "de evaluación del"
+                ],
+                [
+                  "-",
+                  "centro,"
+                ],
+                [
+                  "+",
+                  "centro;"
+                ],
+                [
+                  "=",
+                  "supervisar la eficacia de sus"
+                ],
+                [
+                  "-",
+                  "servicios"
+                ],
+                [
+                  "+",
+                  "servicios;"
+                ],
+                [
+                  "=",
+                  "y colaborar en la búsqueda de financiación complementaria o de equipamiento del centro."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    },
+    {
+      "norma": "BOE-A-2005-21534",
+      "relacion": "Modifica",
+      "referencia": "determinados preceptos del Real Decreto 1558/2005, de 23 de diciembre",
+      "consolidada": true,
+      "bloques": [],
+      "recortado": false
+    }
+  ]
+}

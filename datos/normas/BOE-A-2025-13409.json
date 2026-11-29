@@ -129,5 +129,91 @@
       "id": "BOE-A-2020-15872",
       "relacion": "Modifica"
     }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-20270",
+      "referencia": "el art. 19.3, por Real Decreto 682/2026, de 26 de agosto",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "a1-11",
+          "titulo": "Artículo 19",
+          "nuevo": false,
+          "en_vigor_desde": "2026-10-01",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 3
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "3. Aquellos laboratorios nacionales de referencia"
+                ],
+                [
+                  "+",
+                  "en el ámbito de aplicación de este real decreto"
+                ],
+                [
+                  "=",
+                  "cuyo ámbito competencial recaiga en el Ministerio de Agricultura, Pesca y Alimentación,"
+                ],
+                [
+                  "-",
+                  "seguirán"
+                ],
+                [
+                  "+",
+                  "además de lo dispuesto por este real decreto, son"
+                ],
+                [
+                  "=",
+                  "los"
+                ],
+                [
+                  "-",
+                  "procedimientos"
+                ],
+                [
+                  "+",
+                  "previstos en la Orden por la que se designan los laboratorios nacionales"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "designación establecidos a tal efecto por el Ministerio"
+                ],
+                [
+                  "+",
+                  "referencia en materia agroalimentaria y"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "Agricultura, Pesca y Alimentación."
+                ],
+                [
+                  "+",
+                  "sanidad de la producción primaria."
+                ]
+              ]
+            },
+            {
+              "iguales": 4
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
   ]
 }

@@ -83,5 +83,34 @@
       }
     ]
   },
-  "cambia": []
+  "cambia": [],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-15460",
+      "referencia": "la disposición final 2, con cambio de la entrada en vigor a 28 de agosto de 2026, por Real Decreto 592/2026, de 15 de julio",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "df-2",
+          "titulo": "Disposición final segunda",
+          "nuevo": false,
+          "en_vigor_desde": "2026-07-17",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "añadido": "La presente orden entrará en vigor el 28 de agosto de 2026."
+            },
+            {
+              "eliminado": "La presente orden entrará en vigor a los nueve meses de su publicación en el «Boletín Oficial del Estado», excepto la previsión establecida en el artículo 4.2 para las comunidades autónomas y ciudades de Ceuta y Melilla, que entrará en vigor a los 12 meses de su publicación en el «Boletín Oficial del Estado»."
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
+  ]
 }

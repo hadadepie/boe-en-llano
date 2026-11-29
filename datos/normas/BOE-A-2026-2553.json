@@ -61,7 +61,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-11-29",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2553",
     "entrada_en_vigor": null,
     "notas": [],
@@ -72,12 +72,28 @@
         "id": "BOE-A-2024-8194"
       }
     ],
-    "despues": []
+    "despues": [
+      {
+        "relacion": "Se modifica",
+        "texto": "los arts. 4, 14, 16, 23, 24, 26 a 28 y 33.1, por Real Decreto 1041/2026, de 25 de noviembre",
+        "id": "BOE-A-2026-24913",
+        "fecha": null
+      }
+    ]
   },
   "cambia": [
     {
       "id": "BOE-A-2024-8194",
       "relacion": "Modifica"
+    }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-24913",
+      "referencia": "los arts. 4, 14, 16, 23, 24, 26 a 28 y 33.1, por Real Decreto 1041/2026, de 25 de noviembre",
+      "consolidada": true,
+      "bloques": [],
+      "recortado": false
     }
   ]
 }

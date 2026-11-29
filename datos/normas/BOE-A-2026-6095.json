@@ -101,5 +101,463 @@
       "id": "BOE-A-2025-4085",
       "relacion": "Deroga"
     }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-16758",
+      "referencia": "con efectos desde el 26 de junio de 2026, los anexos A y D, por Resolución ISP/1933/2026, de 15 de junio de 2026",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "aa",
+          "titulo": "ANEXO A",
+          "nuevo": false,
+          "en_vigor_desde": "2026-06-26",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 3
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "Red Red internacional Red de accesos a Barcelona Red de accesos Costa Brava Red de accesos Pirineos Vía AP-7 A-2 AP-2 A-7 C-31 C-32 B-23 A-2 C-58 B-24 C-33 C-16 N-II C-35 C-63 GI-681 GI-682 N-145 C-14 N-260 C-35* Semana Santa. Jueves Santo 2/04. T T (L) T T T T T T T T T T T T T T T T T T Viernes Santo 3/04. M M (L) M M M M M M M M M M M M M M M M M M Domingo de Pascua 5/04. T T (B) T T T T T T T T T T T T T T T T T T Lunes de Pascua 6/04. D D D D D D D D D D D D D D D D D T T T 1 de Mayo. Domingo 3/05. T Moto GP. Viernes 15/05. 6 a 20 h Sábado 16/05. M 6 a 20 h Domingo 17/05. *** 6 a 20 h Segunda Pascua. Lunes 25/05. T (B)** Fórmula 1. Viernes 12/06. 6 a 20 h Sábado 13/06. M 6 a 20 h Domingo 14/06. *** 6 a 20 h San Juan. Martes 23/06. T Verano. Domingos y festivos del 21/06 al 13/09. T **** T **** T **** T **** Eclipse. Miércoles 12/08*****. T La Diada. Domingo 13/09. T La Mercè. Miércoles 23/09. T Jueves 24/09. M Domingo 27/09. T El Pilar. Viernes 9/10. T Sábado 10/10. M Lunes 12/10. T La Inmaculada Concepción. Viernes 4/12. T T (L) T T T T Sábado 5/12. M M (L) M M M M Martes 8/12. T T (B) T T T T Invierno. Sábados del 3/01 al 28/03 y del 28/11 al 26/12. M M M Domingos y festivos del 4/01 al 29/03 y del 6/12 al 27/12. T T T Anual. Sábados. M Domingos. T Restricciones: M de 10 a 14"
+                ],
+                [
+                  "-",
+                  "horas."
+                ],
+                [
+                  "+",
+                  "horas,"
+                ],
+                [
+                  "=",
+                  "T de 17 a 22 horas y D de 10 a 22 horas. Sentidos: B, hacia Barcelona;"
+                ],
+                [
+                  "-",
+                  "L"
+                ],
+                [
+                  "+",
+                  "L,"
+                ],
+                [
+                  "=",
+                  "hacia"
+                ],
+                [
+                  "-",
+                  "Lleida."
+                ],
+                [
+                  "+",
+                  "Lérida;"
+                ],
+                [
+                  "=",
+                  "* C-35 del PK 28 al PK 32 dos"
+                ],
+                [
+                  "-",
+                  "sentidos."
+                ],
+                [
+                  "+",
+                  "sentidos;"
+                ],
+                [
+                  "=",
+                  "**"
+                ],
+                [
+                  "-",
+                  "Del"
+                ],
+                [
+                  "+",
+                  "del"
+                ],
+                [
+                  "=",
+                  "PK 84,5 al PK"
+                ],
+                [
+                  "-",
+                  "210."
+                ],
+                [
+                  "+",
+                  "210;"
+                ],
+                [
+                  "=",
+                  "*** AP-7 del PK 84 al PK 149 dos"
+                ],
+                [
+                  "-",
+                  "sen"
+                ],
+                [
+                  "+",
+                  "se"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "bloque": "ad",
+          "titulo": "ANEXO D",
+          "nuevo": false,
+          "en_vigor_desde": "2026-06-26",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 28
+            },
+            {
+              "añadido": "GRUPO I"
+            },
+            {
+              "eliminado": "Grupo I"
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "A. Empresas con accesos por el vial de Els Prats:"
+                ],
+                [
+                  "-",
+                  "Todos"
+                ],
+                [
+                  "+",
+                  "todos"
+                ],
+                [
+                  "=",
+                  "los movimientos de entrada o salida de la empresa BASF deben"
+                ],
+                [
+                  "-",
+                  "hacerse"
+                ],
+                [
+                  "+",
+                  "realizarse"
+                ],
+                [
+                  "=",
+                  "exclusivamente por la carretera TV-3145 hasta el cruce con la N-340 (La Canonja):"
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "A.1 Desde la autopista AP-7/E-15 hasta estas empresas:"
+                ],
+                [
+                  "-",
+                  "Enlaces"
+                ],
+                [
+                  "+",
+                  "enlaces"
+                ],
+                [
+                  "=",
+                  "35, Reus-Salou-Vila-seca dirección Port Aventura > acceso a la calzada principal A-7 sentido Barcelona > vial de Els"
+                ],
+                [
+                  "-",
+                  "Prats."
+                ],
+                [
+                  "+",
+                  "Prats, para enlazar con la TV-3146 > C-31B. Provisionalmente, y mientras duren las obras en TV-3146, la ruta a seguir es: A-7>TV-3148>C-31B."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "A.2 Desde estas empresas hacia la zona de la refinería de La Pobla de Mafumet:"
+                ],
+                [
+                  "-",
+                  "Vial"
+                ],
+                [
+                  "+",
+                  "vial"
+                ],
+                [
+                  "=",
+                  "de Els Prats > A-7 > AP-7/E-15 entrada 35 > AP-7/E-15 salida 33 > A-27 > T-750."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "A.3 Desde estas empresas hasta el puerto marítimo:"
+                ],
+                [
+                  "-",
+                  "Vial"
+                ],
+                [
+                  "+",
+                  "vial"
+                ],
+                [
+                  "=",
+                  "de Els Prats > A-7 sentido Valencia > AP-7/E-15 entrada 35> AP-7/E-15 salida 33 > A-27 > puerto."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "A.4 Desde estas empresas hasta las empresas con accesos a la carretera N-340 (entre Vila-seca y Bonavista):"
+                ],
+                [
+                  "-",
+                  "Vial"
+                ],
+                [
+                  "+",
+                  "vial"
+                ],
+                [
+                  "=",
+                  "de Els Prats > A-7 sentido Barcelona > N-340, hacia cada empresa."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "A.5 Desde estas empresas hasta las empresas con accesos por la carretera C-31B:"
+                ],
+                [
+                  "-",
+                  "Vial"
+                ],
+                [
+                  "+",
+                  "vial"
+                ],
+                [
+                  "=",
+                  "de Els Prats sentido"
+                ],
+                [
+                  "-",
+                  "C-31B"
+                ],
+                [
+                  "+",
+                  "C-31B, para enlazar con la TV-3146"
+                ],
+                [
+                  "=",
+                  "> C-31B sentido Tarragona hasta cada empresa."
+                ],
+                [
+                  "+",
+                  "Provisionalmente, y mientras duren las obras en TV-3146, la ruta a seguir es: A-7>TV-3148>C-31B."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "B.1 Desde la autopista AP-7/E-15 hasta estas empresas:"
+                ],
+                [
+                  "-",
+                  "Salida"
+                ],
+                [
+                  "+",
+                  "salida"
+                ],
+                [
+                  "=",
+                  "35 > dirección Port Aventura > acceso a A-7 > N-340."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "B.3 Desde estas empresas hacia el puerto marítimo: N-340 > A-7 sentido Valencia > AP-7/E-15 entrada 35 > AP-7/E-15 salida 33"
+                ],
+                [
+                  "-",
+                  "> A-27"
+                ],
+                [
+                  "+",
+                  ">A-27"
+                ],
+                [
+                  "=",
+                  "> puerto."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "B.4 Desde estas empresas hasta las empresas con accesos por el vial de Els Prats: N-340 sentido Vila-seca >"
+                ],
+                [
+                  "-",
+                  "A-7 >"
+                ],
+                [
+                  "+",
+                  "A-7>"
+                ],
+                [
+                  "=",
+                  "vial de Els Prats."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "B.5 Desde estas empresas hasta las empresas con accesos a la C-31B: N-340 sentido Vila-seca > A-7"
+                ],
+                [
+                  "-",
+                  "> vial"
+                ],
+                [
+                  "+",
+                  ">vial"
+                ],
+                [
+                  "=",
+                  "de Els"
+                ],
+                [
+                  "-",
+                  "Prats"
+                ],
+                [
+                  "+",
+                  "Prats, para enlazar con la TV-3146"
+                ],
+                [
+                  "=",
+                  ">"
+                ],
+                [
+                  "-",
+                  "C-31B."
+                ],
+                [
+                  "+",
+                  "C-31B sentido Tarragona hasta cada empresa. Provisionalmente, y mientras duren las obras en la TV-3146, la ruta a seguir es: A-7>TV-3148>C-31B."
+                ]
+              ]
+            },
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "C.1 Desde la autopista AP-7/E-15 hasta estas empresas:"
+                ],
+                [
+                  "-",
+                  "Salida"
+                ],
+                [
+                  "+",
+                  "salida"
+                ],
+                [
+                  "=",
+                  "35 sentido Port Aventura > calzada lateral A-7 > A-7 > vial de Els"
+                ],
+                [
+                  "-",
+                  "Prats"
+                ],
+                [
+                  "+",
+                  "Prats, para enlazar con la TV-3146"
+                ],
+                [
+                  "=",
+                  ">"
+                ],
+                [
+                  "-",
+                  "C-31B."
+                ],
+                [
+                  "+",
+                  "C-31B sentido Tarragona hasta cada empresa. Provisionalmente, y mientras duren las obras en TV-3146, la ruta a seguir es: A-7>TV-3148>C-31B."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "C.2 Desde estas empresas hacia la zona de la refinería: C-31B > vial de Els Prats > A-7"
+                ],
+                [
+                  "-",
+                  "> entrada"
+                ],
+                [
+                  "+",
+                  ">entrada"
+                ],
+                [
+                  "=",
+                  "35 de la autopista AP-7/E-15 > salida 33 > A-27 > T-750."
+                ]
+              ]
+            },
+            {
+              "iguales": 30
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
   ]
 }

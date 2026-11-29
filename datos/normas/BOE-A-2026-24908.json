@@ -1,0 +1,83 @@
+{
+  "id": "BOE-A-2026-24908",
+  "fecha_publicacion": "2026-11-27",
+  "departamento_sumario": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+  "epigrafe": "Agencia Española de Medicamentos y Productos Sanitarios. Estatuto",
+  "titulo": "Real Decreto 1036/2026, de 25 de noviembre, por el que se aprueba el Estatuto de la Agencia estatal «Agencia Española de Medicamentos y Productos Sanitarios».",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24908",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24908.pdf",
+  "rango": "Real Decreto",
+  "departamento": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "1036/2026",
+  "fecha_disposicion": "2026-11-25",
+  "fecha_vigencia": "2026-11-28",
+  "url_eli": "https://www.boe.es/eli/es/rd/2026/11/25/1036",
+  "materias": [
+    "Agencia Española de Medicamentos y Productos Sanitarios",
+    "Agencias estatales",
+    "Organización de la Administración del Estado"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2011-15044",
+      "relacion": "Deroga"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "El Real Decreto 1275/2011, de 16 de septiembre, por el que se crea la Agencia estatal «Agencia Española de Medicamentos y Productos Sanitarios» y se aprueba su Estatuto, supuso la transformación de un organismo autónomo en Agencia Estatal, de manera conveniente y en aras de una gestión autónoma y flexible para la implantación del modelo de gestión por objetivos, dotándola así de una estructura organizativa y funcional adecuada para el cumplimiento de sus fines en materia de medicamentos, productos sanitarios y otros productos de interés sanitario.",
+      "La entrada en vigor de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, estableció la obligación de adaptar los estatutos y normas reguladoras de los organismos públicos a lo dispuesto en dicha ley, de conformidad con su disposición adicional cuarta. En este contexto, resulta necesario actualizar el Estatuto de la Agencia Española de Medicamentos y Productos Sanitarios (en adelante, Agencia) para garantizar su plena adecuación al marco jurídico vigente.",
+      "Además de esta adaptación, la experiencia acumulada durante los años transcurridos desde la creación de la Agencia ha puesto de manifiesto la necesidad de reforzar su estructura y funcionamiento para responder a los retos actuales en el ámbito de la salud pública y la regulación de los medicamentos, productos sanitarios, cosméticos y los productos de cuidado personal.",
+      "Es por ello por lo que se crea una Dirección Adjunta con rango de Subdirección General, destinada a asumir, entre otras, funciones de gestión y coordinación de las relaciones institucionales con las administraciones y organismos nacionales, de la Unión Europea e internacionales competentes en materias propias de la Agencia, así como gestionar la participación de la Agencia en distintos foros multilaterales, organismos de la Unión Europea e internacionales. Asimismo, la Dirección Adjunta asumirá funciones transversales en materia de comunicación, coordinación de los mecanismos de participación de los agentes relacionados con los productos competencia de la Agencia (partes interesadas), coordinación de la política de calidad, planificación estratégica y articulación de actuaciones comunes en el conjunto de la organización, en coherencia con las funciones que se le atribuyen en el Estatuto.",
+      "La creación de esta unidad directiva permite dotar de una posición orgánica adecuada a un conjunto de responsabilidades horizontales con entidad propia, alcance transversal e impacto directo en la proyección institucional, la coordinación interna y externa y el funcionamiento estratégico y conjunto de la Agencia."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 33,
+      "texto": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    }
+  },
+  "tema": "Salud, consumo y animales",
+  "impacto": "Técnico",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "11 puntos",
+      "epígrafe: sanitari",
+      "título: sanitari",
+      "epígrafe: medicamento",
+      "título: medicamento",
+      "materia: agencia espanola de medicamentos y productos sanitarios"
+    ],
+    "motivos_impacto": [
+      "estatuto de un organismo público"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se aprueba el Estatuto de la Agencia estatal «Agencia Española de Medicamentos y Productos Sanitarios».",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24908",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": true,
+    "consultado": "2026-11-29",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24908",
+    "entrada_en_vigor": null,
+    "notas": [],
+    "modifica": [
+      {
+        "relacion": "Deroga",
+        "texto": "el Real Decreto 1275/2011, de 16 de septiembre",
+        "id": "BOE-A-2011-15044"
+      }
+    ],
+    "despues": []
+  }
+}

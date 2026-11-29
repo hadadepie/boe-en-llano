@@ -337,5 +337,75 @@
       "id": "BOE-A-2006-20764",
       "relacion": "Modifica"
     }
+  ],
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-20265",
+      "referencia": "el art. 35, por Real Decreto-ley 25/2026, de 29 de septiembre",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "a3-7",
+          "titulo": "Artículo 35",
+          "nuevo": false,
+          "en_vigor_desde": "2026-10-01",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 1
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "1. Para afrontar las labores de reconstrucción de las zonas dañadas en municipios cuyos habitantes hayan sido total o parcialmente desalojados o evacuados o en aquellos municipios afectados que se determinen en los términos del artículo 7.2, se autoriza al Gobierno para"
+                ],
+                [
+                  "-",
+                  "aprobar un"
+                ],
+                [
+                  "+",
+                  "aprobar, mediante"
+                ],
+                [
+                  "=",
+                  "real"
+                ],
+                [
+                  "-",
+                  "decreto para"
+                ],
+                [
+                  "+",
+                  "decreto,"
+                ],
+                [
+                  "=",
+                  "la concesión directa por el Servicio Público de Empleo Estatal de subvenciones destinadas a financiar con"
+                ],
+                [
+                  "-",
+                  "cincuenta millones de"
+                ],
+                [
+                  "+",
+                  "55.573.365"
+                ],
+                [
+                  "=",
+                  "euros la contratación por las corporaciones locales afectadas de personas desempleadas en el marco del programa de inserción laboral a través de obras o servicios de interés general y social, regulado en los artículos 41 a 46 del Real Decreto 818/2021, de 28 de septiembre, por el que se regulan los programas comunes de activación para el empleo del Sistema Nacional de Empleo."
+                ]
+              ]
+            },
+            {
+              "iguales": 2
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
   ]
 }
