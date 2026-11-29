@@ -113,6 +113,7 @@ function pintarCifrasLegislatura() {
   $("t-informes").textContent = `La legislatura en cifras, desde el ${fechaMedia(C.desde)}`;
   $("informes-lista").replaceChildren(...tarjetas);
   $("informes-lista").closest("nav").classList.add("informes-cifras");
+  $("informes-capas").hidden = false; // «lo que no dicen», «Más detalle» y la fuente (index.html)
 }
 
 // ---------- ¿Quién decidió? ----------
@@ -142,6 +143,7 @@ function pintarDecisiones() {
     .filter((f) => f.delGrupo.length > 0 || f.d === "votada"); // «0 se votaron» también es una respuesta
   const tribunales = normas.filter((x) => x.decision === "tribunal").length;
   $("decisiones").hidden = !normas.length;
+  pintarDecisionesEsencial(normas, filas);
   if (!normas.length) return;
   $("decisiones").replaceChildren(...[
     el("p", { clase: "embudo-etiqueta" }, "De las ", el("strong", { texto: miles(normas.length) }), " normas generales de la semana:"),
@@ -152,6 +154,22 @@ function pintarDecisiones() {
       enlaceDecision("tribunal", DECISION.tribunal.corto[tribunales === 1 ? 0 : 1]),
       ". No vienen del Gobierno ni del Parlamento: el BOE las publica entre las disposiciones generales porque se refieren a leyes o normas (admitir un recurso contra ellas, anularlas…).") : null,
   ].filter(Boolean));
+}
+
+// Lo esencial: una o dos frases con las mismas cifras de la lista (votadas, del Gobierno sin votación y,
+// si hay, decretos-ley pendientes), con los textos de DECISION. La lista entera va en «Más detalle».
+function pintarDecisionesEsencial(normas, filas) {
+  if (!normas.length) {
+    $("decisiones-esencial").textContent = "Esta semana todavía no hay normas generales publicadas.";
+    return;
+  }
+  const fila = (d) => filas.find((f) => f.d === d);
+  const frase = (f) => `${miles(f.delGrupo.length)} ${textoDecision(f.d, f.delGrupo)}`;
+  const votada = fila("votada"), gobierno = fila("gobierno"), pendiente = fila("pendiente");
+  $("decisiones-esencial").textContent =
+    `De las ${miles(normas.length)} normas generales de la semana, ${frase(votada)}` +
+    (gobierno ? ` y ${frase(gobierno)}.` : ".") +
+    (pendiente ? ` Además, ${frase(pendiente)}.` : "");
 }
 
 // ---------- Qué ha pasado con normas anteriores ----------
@@ -219,9 +237,27 @@ function elementoSeguimiento(e) {
       el("ul", {}, ...e.grupo.map((h) => el("li", {}, enlaceHecho(h))))));
 }
 
+// Lo esencial: cuántas novedades y de qué tipo (la etiqueta de cada hecho); la lista va en «Más detalle».
+const ETIQUETA_ESENCIAL = {
+  Modificada: ["modificada", "modificadas"], Derogada: ["derogada", "derogadas"],
+  "Sin efecto": ["dejada sin efecto", "dejadas sin efecto"],
+  Convalidado: ["decreto-ley convalidado", "decretos-ley convalidados"], Derogado: ["decreto-ley derogado", "decretos-ley derogados"],
+};
+function pintarSeguimientoEsencial(hechos) {
+  const cuentas = new Map();
+  for (const h of hechos) cuentas.set(h.etiqueta, (cuentas.get(h.etiqueta) || 0) + 1);
+  const partes = [...cuentas].map(([etiqueta, n]) => {
+    const [uno, varios] = ETIQUETA_ESENCIAL[etiqueta] || [etiqueta.toLowerCase(), etiqueta.toLowerCase()];
+    return plural(n, uno, varios);
+  });
+  $("seguimiento-esencial").textContent =
+    `Esta semana, el BOE y el Congreso registran ${plural(hechos.length, "novedad", "novedades")} sobre normas ya publicadas: ${partes.length > 1 ? `${partes.slice(0, -1).join(", ")} y ${partes.at(-1)}` : partes[0]}.`;
+}
+
 function pintarSeguimiento() {
   const hechos = edicionActual().seguimiento || [];
   $("seguimiento-seccion").hidden = hechos.length === 0;
+  if (hechos.length) pintarSeguimientoEsencial(hechos);
   const elementos = agruparSeguimiento(hechos).map((e) => ({ e, nodo: elementoSeguimiento(e) }));
   const lista = $("seguimiento");
   seguimientoEstado.todos = false;

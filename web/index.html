@@ -23,10 +23,10 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=efc5e8845b">
+  <link rel="stylesheet" href="estilos.css?v=33a47be6f5">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="app.js?v=a127b9ac4f" defer></script>
-  <script src="portada.js?v=0043bc755a" defer></script>
+  <script src="portada.js?v=49e02bb1ce" defer></script>
 </head>
 <body>
   <a class="saltar" href="#portada">Saltar a la portada</a>
@@ -84,6 +84,23 @@
       <p class="informes-transparencia">Todo sale del BOE, el Congreso, el Senado y Hacienda. Cada cifra enlaza a cómo se calcula ·
         <a href="como.html#correcciones">Correcciones publicadas</a> · <a href="https://github.com/hadadepie/boe-en-llano/issues">Avisar de un error</a></p>
     </nav>
+    <div id="informes-capas" class="capas-portada" hidden>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que estas cifras no dicen:</span> cuentan normas y votaciones publicadas, no su importancia, si se cumplen ni si funcionan.</p>
+      <details class="mas-detalle">
+        <summary>Más detalle: qué cuenta cada cifra</summary>
+        <ul class="lista-detalle">
+          <li><strong>Leyes, decretos-ley y reales decretos.</strong> Normas del Estado publicadas en la sección I del BOE durante la legislatura, según su rango; no incluye las órdenes y resoluciones de los ministerios. <a href="legislatura.html#informe">Quién decidió</a> · <a href="como.html#clasificacion">Cómo se calcula</a></li>
+          <li><strong>Decretos-ley convalidados y derogados.</strong> Lo que votó el Congreso, o su Diputación Permanente, sobre cada real decreto-ley del Gobierno; la tramitación como ley es otra votación posterior. <a href="legislatura.html#legislatura">Los decretos-ley</a> · <a href="como.html#votaciones">Cómo se calcula</a></li>
+          <li><strong>Ley de Presupuestos.</strong> Si el BOE publicó una ley de Presupuestos Generales del Estado; sin ella, siguen prorrogados los anteriores (artículo 134.4 de la Constitución). <a href="dinero.html">El dinero público</a> · <a href="como.html#presupuestos">Cómo se calcula</a></li>
+          <li><strong>Nulidades del Constitucional.</strong> Sentencias del Tribunal Constitucional sobre normas que publica el BOE, y en cuántas declara nula una parte o toda la norma juzgada. <a href="tribunales.html">Los tribunales</a> · <a href="como.html#votaciones">Cómo se calcula</a></li>
+        </ul>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a> y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, datos abiertos de votaciones</a>.</p>
+    </div>
+    <ul class="ideas-fijas" aria-label="Para leer las cifras">
+      <li><strong>Más normas no es mejor gobierno.</strong> Se cuenta lo publicado, no su calidad.</li>
+      <li><strong>Legislar no es aplicar.</strong> Una norma puede necesitar desarrollo, dinero o que otra administración la ejecute.</li>
+    </ul>
 
     <section id="portada" class="portada" aria-label="Portada">
       <div class="portada-noticias">
@@ -92,13 +109,25 @@
       </div>
       <aside class="en-cifras" aria-labelledby="t-decisiones">
         <h2 id="t-decisiones" class="titulillo">¿Quién decidió?</h2>
-        <div id="decisiones" class="decisiones"></div>
-        <p class="como-calcula"><a href="como.html#clasificacion">Cómo se calcula</a></p>
+        <div class="esencial"><p id="decisiones-esencial" class="esencial-texto"></p></div>
+        <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> cuenta normas, no su importancia: una ley y una resolución de trámite cuentan lo mismo.</p>
+        <details class="mas-detalle">
+          <summary>Más detalle: todas las vías</summary>
+          <div id="decisiones" class="decisiones"></div>
+          <p class="como-calcula"><a href="como.html#clasificacion">Cómo se calcula</a></p>
+        </details>
+        <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE</a> y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso</a>, datos abiertos.</p>
         <section id="seguimiento-seccion" class="seguimiento-seccion" aria-labelledby="t-seguimiento" hidden>
           <h2 id="t-seguimiento" class="titulillo">Qué ha pasado con normas anteriores</h2>
-          <p class="nota">Lo que pasó esta semana a normas ya publicadas (desde el 17 de agosto de 2023): votaciones del Congreso y cambios que registra el BOE.</p>
-          <ul id="seguimiento" class="seguimiento"></ul>
-          <p class="como-calcula"><a href="como.html#portada">Cómo se calcula</a></p>
+          <div class="esencial"><p id="seguimiento-esencial" class="esencial-texto"></p></div>
+          <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> que una norma se cambie no significa que estuviera mal; muchas se ajustan cada año o cuando cambian las circunstancias.</p>
+          <details class="mas-detalle">
+            <summary>Más detalle: la lista</summary>
+            <p class="nota">Lo que pasó esta semana a normas ya publicadas (desde el 17 de agosto de 2023): votaciones del Congreso y cambios que registra el BOE.</p>
+            <ul id="seguimiento" class="seguimiento"></ul>
+            <p class="como-calcula"><a href="como.html#portada">Cómo se calcula</a></p>
+          </details>
+          <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, legislación consolidada</a> y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, votaciones</a>, datos abiertos.</p>
         </section>
         <a class="enlace-datos" href="datos.html" data-pagina="datos.html">La semana en cifras, por tema y todas sus normas →</a>
       </aside>
