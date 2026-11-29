@@ -28,7 +28,8 @@ Según lo que toque el diff, lee solo la que aplique:
 | `web/*.html`, `web/*.js`, `web/estilos.css` | `references/web.md` |
 | Cifras o afirmaciones publicadas, textos explicativos (fichas, `como.html`, `guia.html`, notas de gráficos), votaciones | `references/contenido.md` |
 
-Un cambio solo de navegación, maquetación o estilos no necesita `contenido.md`.
+Un cambio solo de navegación, maquetación o estilos no necesita `contenido.md`. Si cambia una cifra, un gráfico
+o el texto que los acompaña, pasa siempre la lista fija «Contra las malinterpretaciones» de `contenido.md`.
 
 Un cambio de datos (`datos/*.json`) se revisa con `contenido.md`: que las cifras salgan de la fuente y que
 no se haya colado nada de `datos/crudo/`.

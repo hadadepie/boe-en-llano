@@ -199,6 +199,7 @@ function pintarInforme(I) {
     (sd.de ? `De los ${miles(sd.de)} reales decretos, ${miles(sd.n)} (${pct(sd.n, sd.de)} %) regulan la concesión directa de una subvención.` : "");
   $("informe-categorias").replaceChildren(...I.categorias.flatMap((c) => [
     el("dt", { texto: `${c.etiqueta}: ${miles(c.n)}` }), el("dd", { texto: c.explicacion })]));
+  pintarPocasFrases(I);
   pintarLeyes(I);
   pintarLecturas(I);
   pintarTramitados(I);
@@ -220,6 +221,70 @@ function pintarInforme(I) {
   pintarGraficoCorrecciones(I);
 }
 
+// «La legislatura en pocas frases»: una frase por apartado, con sus cifras y un enlace a él. Sin IA ni valoraciones:
+// cada frase sale solo si tiene sus datos.
+function frasesLegislatura(I, resumenDecretos) {
+  const cat = Object.fromEntries(I.categorias.map((c) => [c.clave, c]));
+  const frases = [];
+  const di = (texto, href) => frases.push({ texto, href });
+
+  if (cat.cortes.n)
+    di(`Las Cortes aprobaron ${plural(cat.cortes.n, "ley", "leyes")}; el Gobierno, ${plural(cat.rdl.n, "real decreto-ley", "reales decretos-ley")} ` +
+      `y ${plural(cat.rd.n, "real decreto", "reales decretos")}: ${unos(cat.rdl.n / cat.cortes.n)} decretos-ley por cada ley.`, "#informe");
+
+  const porAnio = {};
+  I.por_mes.meses.forEach((m, i) => { porAnio[m.slice(0, 4)] = (porAnio[m.slice(0, 4)] || 0) + I.por_mes.rdl[i]; });
+  const anios = Object.keys(porAnio);
+  if (anios.length > 1)
+    di(`Decretos-ley publicados cada año: ${lista(anios.map((a) => `${miles(porAnio[a])} en ${a}`))} ` +
+      `(${anios[0]}, desde el ${fechaMedia(I.desde)}; ${anios.at(-1)}, hasta el ${fechaMedia(I.hasta)}).`, "#informe-meses");
+
+  const t = I.ritmo && I.ritmo.tras_disolucion, g = I.ritmo && I.ritmo.con_gobierno;
+  if (t && t.dias)
+    di(`Desde la disolución de las Cortes, el ${fechaMedia(t.desde)}, se publicaron ${plural(t.rdl, "decreto-ley", "decretos-ley")} ` +
+      `y ${plural(t.rd, "real decreto", "reales decretos")} en ${miles(t.dias)} días: ${unos(t.rdl_cada_30_dias)} decretos-ley cada 30 días, ` +
+      `frente a ${unos(g.rdl_cada_30_dias)} antes, con el Gobierno ya formado. Con las Cortes disueltas, los convalida o deroga la Diputación Permanente del Congreso.`,
+    "#informe-meses");
+
+  const S = I.sin_presupuestos;
+  if (S && !S.leyes.length)
+    di(`No se publicó ninguna ley de Presupuestos Generales del Estado; ${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} decretos-ley conceden créditos de gasto.`,
+      "dinero.html#sin-presupuestos");
+
+  const T = I.tramitados_como_ley, R = resumenDecretos;
+  const derogados = R && R.derogado ? `El Congreso derogó ${plural(R.derogado, "decreto-ley", "decretos-ley")} al no convalidarlo${R.derogado === 1 ? "" : "s"}` : "";
+  const caducados = T && T.n && (T.resultados.Caducado || 0) === T.n
+    ? `de los ${miles(T.n)} que se tramitaron además como proyecto de ley, ninguno terminó: caducaron todos` : "";
+  if (derogados || caducados)
+    di(`${mayuscula([derogados, caducados].filter(Boolean).join("; "))}.`, "#legislatura");
+
+  const L = I.senado_leyes, C = I.senado;
+  if (L) {
+    const r = L.resultados;
+    const delSenado = C ? C.por_quien["el Senado"] || 0 : 0;
+    di(`El Senado enmendó ${miles(r.con_enmiendas)} de las ${miles(L.n)} leyes que le llegaron y vetó o rechazó ${miles(r.veto + r.veto_por_rechazo)}` +
+      (delSenado ? `; planteó ${miles(delSenado)} de los ${miles(C.n)} conflictos entre órganos constitucionales que admitió el Constitucional.` : "."), "#senado");
+  }
+
+  const v = I.vigencia.find((x) => x.grupo === "Reales decretos-ley");
+  if (v && v.total - v.sin_parrafo)
+    di(`${mayuscula(miles(v.tipos.mismo_dia + v.tipos.dia_siguiente))} de los ${miles(v.total - v.sin_parrafo)} decretos-ley entraron en vigor el mismo día de publicarse o al siguiente.`,
+      "#vigencia");
+
+  const D = I.cambios_despues;
+  if (D && D.consolidadas)
+    di(`De las ${miles(D.consolidadas)} normas de la legislatura que el BOE consolida, ${miles(D.cambiadas)} ya se han cambiado o derogado` +
+      (D.anteriores ? `; y la legislatura cambió ${miles(D.anteriores.normas)} normas anteriores.` : "."), "#despues");
+  return frases;
+}
+
+function pintarPocasFrases(I) {
+  const frases = frasesLegislatura(I, (estado.indice.legislatura || {}).resumen);
+  $("pocas-frases").hidden = !frases.length;
+  $("lista-pocas-frases").replaceChildren(...frases.map((f) =>
+    el("li", {}, el("span", { texto: `${f.texto} ` }), el("a", { href: f.href, texto: "Ver" }))));
+}
+
 function pintarLecturas(I) {
   const r = I.ritmo;
   const m = I.por_mes;
@@ -230,8 +295,8 @@ function pintarLecturas(I) {
       `(${unos(r.en_funciones.rd_cada_30_dias)} cada 30 días), ${r.en_funciones.rdl ? plural(r.en_funciones.rdl, "real decreto-ley", "reales decretos-ley") : "ningún real decreto-ley"} ` +
       `y ${r.en_funciones.cortes ? plural(r.en_funciones.cortes, "ley", "leyes") : "ninguna ley"}. ` +
       `Desde entonces y hasta ${I.disolucion ? `la disolución de las Cortes, el ${fechaMedia(I.disolucion)}` : "hoy"}: ${unos(r.con_gobierno.rd_cada_30_dias)} reales decretos cada 30 días. `
-    : "") + `El mes con más reales decretos fue ${nombreMes(m.meses[maxRd])} (${miles(m.rd[maxRd])})` +
-    (I.disolucion && m.meses[maxRd] >= I.disolucion.slice(0, 7) ? ", con las Cortes ya disueltas." : ".");
+    : "") + `El mes con más reales decretos fue ${nombreMes(m.meses[maxRd])} (${miles(m.rd[maxRd])}).`;
+  // (29/11/2026) Se quita «, con las Cortes ya disueltas»: junto a «el mes con más», se leía como una causa que los datos no dicen.
 
   const conVia = I.por_tema.filter((t) => t.cortes + t.rdl + t.rd >= 10)
     .map((t) => ({ ...t, total: t.cortes + t.rdl + t.rd, conLey: t.cortes + t.rdl }))
@@ -250,10 +315,12 @@ function pintarLecturas(I) {
   const rdl = g["Reales decretos-ley"];
   const masPlazo = I.vigencia.filter((x) => conParrafo(x) >= 10)
     .sort((a, b) => b.tipos.plazo / conParrafo(b) - a.tipos.plazo / conParrafo(a))[0];
+  const sinParrafo = I.vigencia.reduce((s, x) => s + x.sin_parrafo, 0);
   $("esencial-vigencia").textContent =
-    `El ${pct(enseguida, total)} % de las normas que dicen cuándo entran en vigor lo hacen el mismo día de publicarse o al siguiente. ` +
+    `De las ${miles(total)} normas que dicen cuándo entran en vigor, el ${pct(enseguida, total)} % lo hace el mismo día de publicarse o al siguiente. ` +
     (masPlazo && masPlazo.tipos.plazo ? `Las que más a menudo dejan un plazo antes de entrar en vigor son las ${masPlazo.grupo.toLowerCase()}: ` +
-      `${miles(masPlazo.tipos.plazo)} de ${miles(conParrafo(masPlazo))}.` : "");
+      `${miles(masPlazo.tipos.plazo)} de ${miles(conParrafo(masPlazo))}. ` : "") +
+    (sinParrafo ? `De otras ${miles(sinParrafo)} no se ha encontrado ese párrafo (sin dato).` : "");
   $("lectura-vigencia").textContent =
     `El ${pct(enseguida, total)} % de las normas que dicen cuándo entran en vigor lo hacen el mismo día de publicarse o al siguiente. ` +
     (rdl ? `Reales decretos-ley: ${miles(rdl.tipos.mismo_dia + rdl.tipos.dia_siguiente)} de ${miles(conParrafo(rdl))}, ${rdl.tipos.plazo ? `y ${miles(rdl.tipos.plazo)} con plazo de espera` : "y ninguno con plazo de espera"}. ` : "") +

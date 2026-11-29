@@ -23,12 +23,12 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=33a47be6f5">
+  <link rel="stylesheet" href="estilos.css?v=bdb66e7e02">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=a127b9ac4f" defer></script>
   <script src="informe.js?v=8bd9e34b96" defer></script>
-  <script src="legislatura.js?v=db0778e91a" defer></script>
+  <script src="legislatura.js?v=b99d638095" defer></script>
 </head>
 <body>
   <a class="saltar" href="#informe">Saltar a la legislatura</a>
@@ -58,7 +58,14 @@
       <li><strong>Más normas no es mejor gobierno.</strong> Se cuenta lo publicado, no su calidad.</li>
       <li><strong>Legislar no es aplicar.</strong> Una norma puede necesitar desarrollo, dinero o que otra administración la ejecute.</li>
     </ul>
+    <section id="pocas-frases" class="bloque-periodico" aria-labelledby="t-pocas-frases" hidden>
+      <h2 id="t-pocas-frases" class="titulillo">La legislatura en pocas frases</h2>
+      <ul id="lista-pocas-frases" class="pocas-frases"></ul>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que estas frases no dicen:</span> si las cifras son altas o bajas: todavía no se comparan con otras legislaturas. Se escriben solas con las cifras de esta página, sin IA; cada una lleva a su apartado.</p>
+    </section>
+
     <nav class="indice-pagina" aria-label="En esta página">
+      <a href="#pocas-frases">En pocas frases</a>
       <a href="#informe">Quién decidió</a>
       <a href="#vigencia">Cuándo entran en vigor</a>
       <a href="#legislatura">Los decretos-ley</a>
@@ -80,7 +87,7 @@
       <p id="informe-resumen" class="lectura"></p>
       <dl id="informe-categorias" class="categorias-informe"></dl>
 
-      <h3 class="subtitulo-grafico">Mes a mes</h3>
+      <h3 id="informe-meses" class="subtitulo-grafico">Mes a mes</h3>
       <p id="lectura-meses" class="lectura"></p>
       <p class="nota">Cada barra es un mes; cada tramo, una de las tres vías con rango de ley o de reglamento del Gobierno. Las órdenes y resoluciones de los ministerios no se incluyen.</p>
       <div class="grafico grafico-meses"><canvas id="grafico-meses" role="img" aria-label="Barras apiladas por mes con las leyes, los reales decretos-ley y los reales decretos publicados"></canvas></div>
