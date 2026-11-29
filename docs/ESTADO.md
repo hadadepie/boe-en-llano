@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 26/11/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude): se lee
+Última actualización: 29/11/2026 (noche). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude): se lee
 entero al empezar. El resto se consulta solo cuando hace falta, buscando por encabezado (`grep -n '^#' docs/…`):
 
 | Archivo | Qué tiene |
@@ -11,22 +11,35 @@ entero al empezar. El resto se consulta solo cuando hace falta, buscando por enc
 
 ## Dónde está todo
 
-Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 29/11/2026, nada). Web publicada en GitHub Pages con todo lo de `main`: la
-Action manual del 26/11 (19:20) publicó el Sankey, la reorganización, «Qué pasó después», los importes y las
-comunidades; la programada del 29/11 terminó bien (25 min; el paso de descargar y exportar, 24,5 min) y publicó la
-semana del 23 al 28/11. 296 pruebas (26/11/2026: 284 pasan; 12
-se saltan sin Node y en la Action sí corren).
+Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 29/11/2026 noche, nada:
+`origin/main` = `33ec6a8`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
+publicó la semana del 23 al 28/11, pero no lo subido después (el recorrido y su tira, las correcciones del BOE
+enlazadas, la entrada en vigor calculada, las dos capas, «La legislatura en pocas frases»). Se publica con la Action a
+mano en «Solo publicar» o con la del domingo 6/12. 333 pruebas (29/11/2026: 320 pasan; 13 se saltan sin Node y en la
+Action sí corren).
 
 La web tiene 7 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Cómo leer el BOE en llano
 y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en la web».
 
 ## Siguientes pasos (en este orden)
 
-0. **Web más sencilla sin perder el detalle (plan de 4 fases).** Fase 1 hecha (29/11/2026): portada y «La
-   legislatura» en dos capas (lo esencial, «Lo que este dato no dice», «Más detalle», fuente) y lista fija contra
-   las malinterpretaciones en la skill `revisar`. Siguen: fase 2, a quién obliga cada norma; fase 3, quién la
-   aplica y si se ha desarrollado; fase 4, evaluación. Pendiente también: el mismo patrón en `dinero.html` y
-   `tribunales.html`.
+0. **Web más sencilla sin perder el detalle (plan de 4 fases; ideas fijas: «Más normas no es mejor gobierno» y
+   «Legislar no es aplicar»).**
+   - Fase 1 hecha y subida (29/11/2026): portada y «La legislatura» en dos capas (lo esencial, «Lo que este dato no
+     dice», «Más detalle», fuente), las ideas fijas en la portada y la guía, y la lista contra las malinterpretaciones
+     en la skill `revisar`. Falta: que la autora revise las frases de «lo esencial» y «lo que no dice», y el mismo
+     patrón en `dinero.html` y `tribunales.html`.
+   - **Fase 2, a quién obliga y quién la aplica, más el explicador «¿Quién decide qué?» (backlog 2.5). Por aquí se
+     sigue.** La parte de datos está hecha: `boe/competencias.py` (`python -m boe.competencias`, ~2 min, solo lee
+     los XML y no escribe). Clasifica las 3.843 normas en «¿A quién obliga?» (`general` 42 %, `sin_dato` 9 %…) y
+     «¿Quién la aplica?» con el título competencial (149.1 CE) que cita la norma. **Bloqueado por la autora**: revisar
+     `docs/borrador-competencias.md`, la tabla del 149.1 (apartado 4) y las 8 decisiones del apartado 5. Después:
+     guardar los campos en `datos/normas` o en `exportar`, mostrarlos en la ficha con el patrón de dos capas (con
+     «lo que no dice»: es lo que afirma la norma, y el Tribunal Constitucional puede decir otra cosa) y escribir
+     el explicador en `guia.html`.
+   - Fase 3: «¿Se ha desarrollado?» (los plazos que pide la propia norma frente a lo que llegó después, y las
+     evaluaciones oficiales).
+   - Fase 4: la aplicación real (presupuestado frente a gastado, el punto 4; la Comunidad de Madrid, backlog 3.1).
 1. ~~Publicar la web y vigilar la Action del 29/11~~ Hecho: publicada y sin fallos (ver arriba). Falta, si interesa,
    el tiempo del paso 5/6 dentro del registro (solo se ve con sesión en GitHub).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (respondía 403 a todo; la espera automática se paró
@@ -46,7 +59,7 @@ y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en 
 4b. **Comparar con la XIV legislatura** (propuesta del 29/11/2026, a partir de «La legislatura en pocas frases»): el
    mismo `boe.informe` sobre 2019–2023, para que las cifras tengan con qué compararse. Sin empezar; antes, llamada de
    prueba a los sumarios de 2020 y medir cuánto ocupa la descarga.
-5. Después, por prioridades: «leyes escoba» (backlog 2.6, con el campo `cambia` de cada norma), «¿Quién decide qué?» (6, backlog 2.5, texto revisado por la autora), las iniciativas que
+5. Después, por prioridades: «leyes escoba» (backlog 2.6, con el campo `cambia` de cada norma), las iniciativas que
    nacen en el Senado (2.7) y medir si se acorta la ventana de las no consolidadas en la Action.
 
 ## Pendientes del backlog (índice)
@@ -70,7 +83,9 @@ y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en 
   (`.venv\Scripts\python.exe -m http.server 8000 --directory web`).
 - **Dos sesiones en la misma carpeta**: añadir al commit solo los archivos propios por ruta, nunca `git add -A` ni
   `git add` de carpetas que toque la otra, y no hacer commit con una prueba fallando. Un archivo que editan las dos
-  (p. ej. `web/como.html`) no se puede repartir con `git add`.
+  (p. ej. `web/como.html`) no se puede repartir con `git add`. El 29/11/2026, con tres sesiones a la vez, un commit
+  se llevó cambios de otra (en `web/legislatura.*`) y el commit retenido se subió sin querer (retirado con
+  `33ec6a8`). Antes de cada commit, `git diff --cached --stat`, y antes de cada subida, `git log origin/main..main`.
 - La autora da el visto bueno a cada subida a GitHub. La Action guarda datos en `main` cada domingo (y si se lanza a
   mano sin «Solo publicar»): antes de subir, `git fetch` y, si hay commits suyos, `git pull --rebase` (sus datos y los
   nuestros no suelen tocar los mismos archivos).

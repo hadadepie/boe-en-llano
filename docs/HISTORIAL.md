@@ -78,6 +78,15 @@ Arreglos de claridad tras la revisión de la web (sin cambiar ningún dato; nota
 - Ficha y portada: «Lo que dice la propia norma en su preámbulo»; la etiqueta de impacto lleva «(estimación)» y
   enlaza a `como.html#clasificacion`; `dinero.html` aclara que «presupuestado frente a gastado» pendiente es del Estado.
 
+Fase 2, parte de datos (sin conectar a la web; pendiente de la revisión de la autora): `boe/competencias.py`
+clasifica cada norma en «¿A quién obliga?» (con reglas sobre rango, epígrafe, título, tribunales y créditos, y el
+párrafo «Ámbito de aplicación» copiado tal cual en 477 normas) y «¿Quién la aplica?» (origen y título competencial
+del 149.1 CE que cita la norma, con sus apartados de «carácter básico»). Cifras, casos dudosos, tabla del 149.1 y
+decisiones en `docs/borrador-competencias.md`; pruebas en `tests/test_competencias.py`.
+
+El commit retenido de las reformas de la Constitución (`9b5e8cd`) se subió sin querer con la fase 1 y se retiró con
+`33ec6a8` antes de publicarse en la web: con las votaciones, `git revert 33ec6a8`.
+
 ## Hecho el 26/11/2026
 Importes de los créditos extraordinarios y suplementos (prioridad 5, pieza 2): `boe/importes_creditos.py` (importe
 con su unidad, a dónde va por la clasificación económica, avisos), página de revisión interna
