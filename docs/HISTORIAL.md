@@ -4,6 +4,15 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+«La legislatura en pocas frases» (`legislatura.js`, `frasesLegislatura`): bloque arriba de `legislatura.html`, una
+frase por apartado con enlace (`#informe-meses` es ahora el ancla de «Mes a mes»). Plantillas sobre `informe.json` e
+`indice.json` (`legislatura.resumen`), sin IA; una frase sin datos no sale. `boe.informe`: `ritmo.tras_disolucion` (de
+la disolución al último día publicado, incluido) y `rdl_cada_30_dias` en cada tramo. Cifras: 18 RDL y 142 RD en 54 días
+tras la disolución (10 RDL cada 30 días, frente a 1,7 con el Gobierno formado). Pasada por la lista «Contra las
+malinterpretaciones»: el «no dice» avisa de que no compara con otras legislaturas ni explica por qué cambian las cifras.
+Nació de una lectura de la legislatura con los datos de la web: falta sobre todo un punto de comparación (la XIV
+legislatura calculada igual).
+
 Fase 1 de 4 de «una web más sencilla sin perder el detalle»: bloques en dos capas. Patrón en `estilos.css`
 («Bloques en dos capas»: `.esencial`, `p.no-dice`, `details.mas-detalle`, `p.fuente`, `.ideas-fijas`), pensado
 para aplicarlo después a `dinero.html` y `tribunales.html`. Portada: «La legislatura en cifras», «¿Quién decidió?»

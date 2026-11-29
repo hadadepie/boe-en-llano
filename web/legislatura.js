@@ -252,7 +252,9 @@ function frasesLegislatura(I, resumenDecretos) {
       "dinero.html#sin-presupuestos");
 
   const T = I.tramitados_como_ley, R = resumenDecretos;
-  const derogados = R && R.derogado ? `El Congreso derogó ${plural(R.derogado, "decreto-ley", "decretos-ley")} al no convalidarlo${R.derogado === 1 ? "" : "s"}` : "";
+  const sinVotacion = R ? R["sin votación publicada"] || 0 : 0;
+  const derogados = R && R.derogado ? `El Congreso derogó ${plural(R.derogado, "decreto-ley", "decretos-ley")} al no convalidarlo${R.derogado === 1 ? "" : "s"}` +
+    (sinVotacion ? ` (de ${plural(sinVotacion, "decreto-ley", "decretos-ley")} no hay votación publicada todavía)` : "") : "";
   const caducados = T && T.n && (T.resultados.Caducado || 0) === T.n
     ? `de los ${miles(T.n)} que se tramitaron además como proyecto de ley, ninguno terminó: caducaron todos` : "";
   if (derogados || caducados)
@@ -273,7 +275,8 @@ function frasesLegislatura(I, resumenDecretos) {
 
   const D = I.cambios_despues;
   if (D && D.consolidadas)
-    di(`De las ${miles(D.consolidadas)} normas de la legislatura que el BOE consolida, ${miles(D.cambiadas)} ya se han cambiado o derogado` +
+    di(`De las ${miles(D.consolidadas)} normas de la legislatura que el BOE consolida, ${miles(D.cambiadas)} ya se han cambiado o derogado ` +
+      `(de las otras ${miles(D.no_consolidadas)} no se sabe)` +
       (D.anteriores ? `; y la legislatura cambió ${miles(D.anteriores.normas)} normas anteriores.` : "."), "#despues");
   return frases;
 }

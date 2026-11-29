@@ -44,6 +44,9 @@ y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en 
 4. **Presupuestado frente a gastado** (backlog 3.9, llamada de prueba hecha, va en `dinero.html`): `boe/ejecucion.py`
    con los cierres de la IGAE (hoja `GTOS 008`) y los PDF de la Seguridad Social; antes, aclarar por qué el inicial de
    2023 de la Seguridad Social no cuadra con Hacienda (~4.960 M€, parecen transferencias internas).
+4b. **Comparar con la XIV legislatura** (propuesta del 29/11/2026, a partir de «La legislatura en pocas frases»): el
+   mismo `boe.informe` sobre 2019–2023, para que las cifras tengan con qué compararse. Sin empezar; antes, llamada de
+   prueba a los sumarios de 2020 y medir cuánto ocupa la descarga.
 5. Después, por prioridades: «leyes escoba» (backlog 2.6, con el campo `cambia` de cada norma), «¿Quién decide qué?» (6, backlog 2.5, texto revisado por la autora), las iniciativas que
    nacen en el Senado (2.7) y medir si se acorta la ventana de las no consolidadas en la Action.
 
