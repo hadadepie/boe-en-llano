@@ -454,7 +454,7 @@ function pintarGruposDe(G, ids, cosa, cosas) {
     divididos.map((g) => `El ${g.nombre} se dividió en ${plural(g.posiciones.Dividido, "votación", "votaciones")}: sus diputados votaron distinto a partes iguales.`).join(" ");
   $(`nota-grupos${ids}`).textContent =
     `La posición de un grupo es lo que votó la mayoría de sus diputados en cada ${cosa}; los grupos van por número de diputados. ` +
-    (ids ? `Cuenta la votación final de cada ley en el Pleno: la de conjunto en las leyes orgánicas y en las reformas de la Constitución, y la del texto final (dictamen) en las demás. ` +
+    (ids ? `Cuenta la votación final de cada ley en el Pleno: la de conjunto en las leyes orgánicas y la del texto final (dictamen) en las demás. ` +
       `No incluye ${plural(G.solo_totales, "votación", "votaciones")} por llamamiento (el Congreso solo publica los totales)` +
       (G.sin_votacion_final ? ` ni ${plural(G.sin_votacion_final, "ley aprobada", "leyes aprobadas")} por una comisión con competencia legislativa plena, sin votación final en el Pleno` : "") + ". "
       : `No incluye ${plural(G.solo_totales, "votación", "votaciones")} por llamamiento (el Congreso solo publica los totales) ni lo que acordó la Diputación Permanente, que no publica sus votaciones. `) +

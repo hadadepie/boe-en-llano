@@ -11,8 +11,7 @@ entero al empezar. El resto se consulta solo cuando hace falta, buscando por enc
 
 ## Dónde está todo
 
-Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 29/11/2026, solo el commit
-retenido de las reformas de la Constitución, ver paso 2). Web publicada en GitHub Pages con todo lo de `main`: la
+Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 29/11/2026, nada). Web publicada en GitHub Pages con todo lo de `main`: la
 Action manual del 26/11 (19:20) publicó el Sankey, la reorganización, «Qué pasó después», los importes y las
 comunidades; la programada del 29/11 terminó bien (25 min; el paso de descargar y exportar, 24,5 min) y publicó la
 semana del 23 al 28/11. 296 pruebas (26/11/2026: 284 pasan; 12
@@ -33,8 +32,8 @@ y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en 
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (respondía 403 a todo; la espera automática se paró
    por decisión de la autora; no saltarse el bloqueo). Backlog 2.7. Queda:
    - votaciones de las 2 reformas de la Constitución: código en `c5e12e0`; cuando responda, `boe.votaciones_leyes`
-     (~10 min), `exportar` y revisar la ficha. Los textos de la web ya están en el commit **local** «Web: las reformas de la Constitución en los textos de votaciones», sin
-     subir: no subirlo hasta tener el dato (al subir otra cosa, ponerla por delante y empujar hasta ese commit);
+     (~10 min), `exportar` y revisar la ficha. Los textos de la web están hechos en `9b5e8cd` y retirados en el commit
+     siguiente (se subió sin querer el 29/11/2026): con el dato, `git revert` de esa retirada;
    - regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
 3. **«El dinero de las comunidades autónomas»** (backlog 3.10): hecho, con método (`como.html#comunidades`) y
    «Correcciones». Datos a mano, una vez al año: `python -m boe.autonomicas` (~10 min) y `exportar`.
