@@ -11,10 +11,11 @@ entero al empezar. El resto se consulta solo cuando hace falta, buscando por enc
 
 ## Dónde está todo
 
-Una sola rama, `main`, al día en GitHub (último commit subido: `21b2936`, 26/11/2026) salvo lo que diga
-`git log origin/main..main`. Web publicada en GitHub Pages con todo lo del 25/11/2026 **salvo el Sankey de los
-Presupuestos, la reorganización de la web, «Qué pasó después», el importe de cada crédito en la ficha y el arreglo de
-«Los tribunales» (26/11/2026)**, que están en `main` pero aún no publicados. 296 pruebas (26/11/2026: 284 pasan; 12
+Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 29/11/2026, solo el commit
+retenido de las reformas de la Constitución, ver paso 2). Web publicada en GitHub Pages con todo lo de `main`: la
+Action manual del 26/11 (19:20) publicó el Sankey, la reorganización, «Qué pasó después», los importes y las
+comunidades; la programada del 29/11 terminó bien (25 min; el paso de descargar y exportar, 24,5 min) y publicó la
+semana del 23 al 28/11. 296 pruebas (26/11/2026: 284 pasan; 12
 se saltan sin Node y en la Action sí corren).
 
 La web tiene 7 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Cómo leer el BOE en llano
@@ -22,10 +23,8 @@ y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en 
 
 ## Siguientes pasos (en este orden)
 
-1. **Publicar la web** con el Sankey, la reorganización, «Qué pasó después», los importes de los créditos y el arreglo
-   de «Los tribunales» (la autora: Action con «Solo publicar») y,
-   el domingo 29/11, mirar en el registro que la Action no falla y cuánto tarda el paso 5/6 (refresco por turnos,
-   Senado, votaciones de las leyes, sentencias, `boe.citadas`; primera que exporta `presupuestos.json`).
+1. ~~Publicar la web y vigilar la Action del 29/11~~ Hecho: publicada y sin fallos (ver arriba). Falta, si interesa,
+   el tiempo del paso 5/6 dentro del registro (solo se ve con sesión en GitHub).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (respondía 403 a todo; la espera automática se paró
    por decisión de la autora; no saltarse el bloqueo). Backlog 2.7. Queda:
    - votaciones de las 2 reformas de la Constitución: código en `c5e12e0`; cuando responda, `boe.votaciones_leyes`
