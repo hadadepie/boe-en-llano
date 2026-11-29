@@ -4,6 +4,12 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+Paso «Después» en el recorrido (`pasoDespues`, `GRUPOS_DESPUES`): Constitucional (con cuántas nulidades), derogación,
+recursos (solo si no hay sentencia, porque no se pueden casar uno a uno), cambios, desarrollo y correcciones, contando
+normas distintas; no cuenta la publicación de la convalidación ni «Se declara» sin sentencia. Un RDL derogado dice
+«el BOE publica su derogación por el Congreso». Sin versión consolidada, «sin dato» (omitido en la tira compacta).
+Solo 652 de 3.843 normas tienen versión consolidada. Visto de paso: en «¿Qué ha pasado después?» del RDL 7/2023,
+«Otra norma la deroga» es la publicación de su derogación por el Congreso (sin corregir).
 «El recorrido» de cada norma (`app.js`, `recorrido` y `pasosRecorrido`): tira de pasos en la ficha y en los titulares
 de portada (compacta en los secundarios; en columna en el móvil). Cinco estados (hecho, pendiente, en contra, neutro,
 sin dato), con icono y texto para lectores de pantalla, sin rojo. Solo datos ya publicados en la ficha (`congreso`,

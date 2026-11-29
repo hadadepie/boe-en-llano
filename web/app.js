@@ -1082,8 +1082,8 @@ function botonCompartir(n) {
 // dice «sin dato» y nunca se pinta como si no hubiera ocurrido. Estados: hecho, pendiente, no (derogado,
 // vetado), neutro (no aplica o terminó sin resultado, como una tramitación caducada) y sin-dato.
 
-const ICONO_PASO = { hecho: "✓", pendiente: "…", no: "✕", neutro: "–", "sin-dato": "?" };
-const ESTADO_PASO = { hecho: "hecho", pendiente: "pendiente", no: "resultado en contra", neutro: "sin votación o sin resultado", "sin-dato": "sin dato" };
+const ICONO_PASO = { hecho: "✓", pendiente: "…", no: "✕", neutro: "–", "sin-dato": "?", novedad: "•" };
+const ESTADO_PASO = { hecho: "hecho", pendiente: "pendiente", no: "resultado en contra", neutro: "sin votación o sin resultado", "sin-dato": "sin dato", novedad: "hay novedades" };
 
 const paso = (estadoPaso, nombre, detalle = "", ayuda = "", corto = nombre) => ({ estado: estadoPaso, nombre, detalle, ayuda, corto });
 const fechaPaso = (iso) => (iso ? `${fechaCorta(iso)} ${iso.slice(0, 4)}` : "");
@@ -1141,7 +1141,54 @@ function pasosLey(n) {
   return pasos;
 }
 
-function pasosRecorrido(n) {
+// «Después»: lo que el BOE (versión consolidada) y el Constitucional registran sobre la norma, agrupado y
+// contado, sin valorar. Es lo mismo que «¿Qué ha pasado después?», en una línea. «Se declara» sin sentencia y
+// la publicación de la convalidación (ya va en su paso) no se cuentan.
+const GRUPOS_DESPUES = [
+  { clave: "deroga", relaciones: ["Se deroga", "Se deja sin efecto"],
+    // Un decreto-ley derogado por el Congreso: lo que registra el BOE es esa derogación, no otra norma.
+    texto: (k, n) => (n.congreso && n.congreso.estado === "derogado" && k === 1 ? "el BOE publica su derogación por el Congreso" : "otra norma la deroga o deja sin efecto, en todo o en parte"),
+    corto: "derogación" },
+  { clave: "recurso", relaciones: ["Recurso", "Cuestión", "Conflicto"],
+    texto: (k) => `${k === 1 ? "llevada al Constitucional" : `llevada ${k} veces al Constitucional`}, sin sentencia en nuestros datos`,
+    corto: "ante el Constitucional" },
+  { clave: "cambia", relaciones: ["Se modifica", "Se añade", "Se sustituye", "Se suprime", "Se amplía", "Se actualiza", "Se prorroga"],
+    texto: (k) => k === 1 ? "la cambia otra norma" : `la cambian ${k} normas`, corto: "cambios" },
+  { clave: "desarrolla", relaciones: ["Se dicta de conformidad", "Se dicta en relación"], texto: (k) => k === 1 ? "otra norma la desarrolla o aplica" : `${k} normas la desarrollan o aplican`, corto: "desarrollo" },
+  { clave: "corrige", relaciones: ["Corrección de errores", "Se corrigen errores", "Corrección de erratas", "Se corrigen erratas"], texto: () => "se corrigen errores", corto: "correcciones" },
+];
+const MAX_PARTES_DESPUES = 3;
+
+function pasoDespues(n) {
+  const v = n.vida || {};
+  const sentencias = n.sentencias_tc || [];
+  const partes = [], cortos = [];
+  if (sentencias.length) {
+    const nulas = sentencias.filter((x) => x.resultado === "nulidad").length;
+    partes.push(nulas ? `el Constitucional declaró nula una parte o toda la norma${sentencias.length > 1 ? ` (en ${nulas} de sus ${sentencias.length} sentencias o autos)` : ""}`
+      : `${sentencias.length > 1 ? `${sentencias.length} sentencias o autos del Constitucional` : "sentencia del Constitucional"}: ${NOMBRE_RESULTADO_TC_FICHA[sentencias[0].resultado] || "ver la ficha"}${sentencias.length > 1 ? " y otros" : ""}`);
+    cortos.push("Constitucional");
+  }
+  if (v.consolidada) {
+    const conSentencia = new Set(sentencias.map((x) => x.id));
+    const hechos = (v.despues || []).filter((h) => !conSentencia.has(h.id));
+    for (const g of GRUPOS_DESPUES) {
+      // Con sentencia del Constitucional ya contada, sus recursos no se repiten (no se pueden casar uno a uno).
+      if (g.clave === "recurso" && sentencias.length) continue;
+      const ids = new Set(hechos.filter((h) => g.relaciones.includes(h.relacion)).map((h) => h.id || h.texto));
+      if (ids.size) { partes.push(g.texto(ids.size, n)); cortos.push(g.corto); }
+    }
+  }
+  const ayuda = v.consultado ? `Según la versión consolidada del BOE, consultada el ${fechaMedia(v.consultado)}. El detalle, en «¿Qué ha pasado después?».` : "";
+  if (partes.length) {
+    const mas = partes.length > MAX_PARTES_DESPUES ? "; y más en la ficha" : "";
+    return paso("novedad", "Después", partes.slice(0, MAX_PARTES_DESPUES).join("; ") + mas, ayuda, `Después: ${cortos.slice(0, 2).join(", ")}`);
+  }
+  if (v.consolidada) return paso("neutro", "Después", "nada por ahora, según el BOE", ayuda, "Después: nada aún");
+  return paso("sin-dato", "Después", "sin dato: el BOE aún no tiene su versión consolidada", "Sin versión consolidada del BOE no sabemos si otra norma la ha cambiado.", "Después: sin dato");
+}
+
+function pasosBase(n) {
   if (n.rango === "Real Decreto-ley") return pasosDecretoLey(n);
   if (n.ambito === "Estatal" && (n.rango === "Ley" || n.rango === "Ley Orgánica")) return pasosLey(n);
   if (n.decision === "autonomica") {
@@ -1154,9 +1201,16 @@ function pasosRecorrido(n) {
   return null; // tribunales, acuerdos internacionales, correcciones: la ficha lo explica con palabras
 }
 
+function pasosRecorrido(n) {
+  const pasos = pasosBase(n);
+  return pasos ? [...pasos, pasoDespues(n)] : null;
+}
+
 function recorrido(n, { compacto = false } = {}) {
-  const pasos = pasosRecorrido(n);
+  let pasos = pasosRecorrido(n);
   if (!pasos) return null;
+  // En la tira compacta, un «Después» sin dato ocuparía sitio sin decir nada: se deja para la ficha.
+  if (compacto) pasos = pasos.filter((p) => !(p.nombre === "Después" && p.estado === "sin-dato"));
   const lista = el("ol", { clase: `tira${compacto ? " tira-compacta" : ""}`, "aria-label": `Recorrido: ${n.rango || "norma"}` },
     ...pasos.map((p) => el("li", p.ayuda ? { clase: `paso paso-${p.estado}`, title: p.ayuda } : { clase: `paso paso-${p.estado}` },
       el("span", { clase: "paso-icono", "aria-hidden": "true", texto: ICONO_PASO[p.estado] }),
