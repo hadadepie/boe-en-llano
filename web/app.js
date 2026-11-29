@@ -1076,12 +1076,104 @@ function botonCompartir(n) {
   return el("p", { clase: "compartir" }, boton, aviso);
 }
 
+// ---------- El recorrido de la norma ----------
+// Una tira de pasos (quién la aprueba, el BOE, la entrada en vigor, el Congreso…) para ver de un vistazo
+// lo que la ficha cuenta con palabras. Solo hechos con fecha o estado de los datos; lo que no sabemos se
+// dice «sin dato» y nunca se pinta como si no hubiera ocurrido. Estados: hecho, pendiente, no (derogado,
+// vetado), neutro (no aplica o terminó sin resultado, como una tramitación caducada) y sin-dato.
+
+const ICONO_PASO = { hecho: "✓", pendiente: "…", no: "✕", neutro: "–", "sin-dato": "?" };
+const ESTADO_PASO = { hecho: "hecho", pendiente: "pendiente", no: "resultado en contra", neutro: "sin votación o sin resultado", "sin-dato": "sin dato" };
+
+const paso = (estadoPaso, nombre, detalle = "", ayuda = "", corto = nombre) => ({ estado: estadoPaso, nombre, detalle, ayuda, corto });
+const fechaPaso = (iso) => (iso ? `${fechaCorta(iso)} ${iso.slice(0, 4)}` : "");
+
+function pasoVigor(n) {
+  if (!n.fecha_vigencia) return paso("sin-dato", "Entra en vigor", "sin dato", "La fecha de entrada en vigor no está en nuestros datos: consulta el texto oficial.", "En vigor: sin dato");
+  const hoy = (estado.indice && estado.indice.generado || new Date().toISOString()).slice(0, 10);
+  return n.fecha_vigencia <= hoy ? paso("hecho", "En vigor", `desde el ${fechaPaso(n.fecha_vigencia)}`)
+    : paso("pendiente", "Entra en vigor", `el ${fechaPaso(n.fecha_vigencia)}`, "", `En vigor el ${fechaCorta(n.fecha_vigencia)}`);
+}
+const pasoBoe = (n) => paso("hecho", "Se publica en el BOE", fechaPaso(n.fecha), "", "BOE");
+
+function pasosDecretoLey(n) {
+  const c = n.congreso;
+  let congreso;
+  if (!c) congreso = paso("sin-dato", "El Congreso lo convalida o deroga", "sin dato", "", "Congreso: sin dato");
+  else if (c.estado === "pendiente de votación") congreso = paso("pendiente", "El Congreso lo convalida o deroga", "pendiente: tiene 30 días hábiles", "", "Congreso: pendiente");
+  else if (c.estado === "convalidado" || c.estado === "derogado") {
+    const quien = c.organo === "Diputación Permanente" ? "la Diputación Permanente" : "el Congreso";
+    const fecha = c.convalidacion && c.convalidacion.fecha;
+    congreso = paso(c.estado === "convalidado" ? "hecho" : "no", c.estado === "convalidado" ? "Convalidado" : "Derogado",
+      `por ${quien}${fecha ? `, ${fechaPaso(fecha)}` : ""}`);
+  } else congreso = paso("sin-dato", "El Congreso lo convalida o deroga", "sin dato", "", "Congreso: sin dato");
+  const pasos = [paso("hecho", "Lo aprueba el Gobierno", "por urgencia", "", "Gobierno"), pasoBoe(n), pasoVigor(n), congreso];
+  const t = n.tramitacion;
+  if (t) {
+    const caducado = /caducad/i.test(t.resultado || "");
+    pasos.push(caducado ? paso("neutro", "Se tramita también como ley", "caducó; el decreto-ley sigue valiendo", "La tramitación como ley caducó; el decreto-ley ya convalidado sigue valiendo.", "Como ley: caducó")
+      : paso("pendiente", "Se tramita también como ley", t.resultado || "en tramitación", "", "Como ley: en curso"));
+  }
+  return pasos;
+}
+
+function pasosLey(n) {
+  const s = n.senado, vl = n.votacion_ley || {};
+  const pasos = [];
+  if (vl.final) pasos.push(paso("hecho", "Aprobada en el Congreso", `${fechaPaso(vl.final.fecha)}: ${vl.final.totales.afavor} sí, ${vl.final.totales.enContra} no`));
+  else if (/competencia legislativa plena/i.test(vl.tramitacion || "")) pasos.push(paso("hecho", "Aprobada en el Congreso", "en comisión, sin votación final en el Pleno"));
+  else pasos.push(paso("hecho", "Aprobada en el Congreso", (vl.congreso || s) ? "votación no disponible" : ""));
+  if (s) {
+    const senado = {
+      sin_cambios: paso("hecho", "Senado", "no la cambió"),
+      con_enmiendas: paso("hecho", "Senado", "la cambió con enmiendas"),
+      veto: paso("no", "Senado", "la vetó"),
+      veto_por_rechazo: paso("no", "Senado", "rechazó el texto"),
+    }[s.resultado] || paso("sin-dato", "Senado", "sin dato");
+    pasos.push(senado);
+    const ultima = s.resultado === "con_enmiendas"
+      ? { todas: "aceptó todas las enmiendas", en_parte: "aceptó una parte de las enmiendas", ninguna: "rechazó las enmiendas" }[s.congreso]
+      : s.congreso === "veto_levantado" ? "levantó el veto" : null;
+    const fechaUltima = vl.tras_senado && vl.tras_senado.fecha;
+    if (ultima) pasos.push(paso("hecho", "El Congreso, última palabra", fechaUltima ? `${ultima}, ${fechaPaso(fechaUltima)}` : ultima));
+  } else pasos.push(paso("sin-dato", "Senado", "sin dato"));
+  pasos.push(pasoBoe(n), pasoVigor(n));
+  return pasos;
+}
+
+function pasosRecorrido(n) {
+  if (n.rango === "Real Decreto-ley") return pasosDecretoLey(n);
+  if (n.ambito === "Estatal" && (n.rango === "Ley" || n.rango === "Ley Orgánica")) return pasosLey(n);
+  if (n.decision === "autonomica") {
+    return [paso("sin-dato", `La aprueba ${n.rango === "Decreto-ley" ? "el gobierno" : "el parlamento"} de ${n.ambito}`, "votación no recogida"), pasoBoe(n), pasoVigor(n)];
+  }
+  if (n.decision === "gobierno") {
+    return [paso("hecho", "La aprueba", n.organo || "el Gobierno o la Administración", "", "Gobierno o Administración"),
+      paso("neutro", "No pasa por las Cortes", "la ley no exige votarla", NOTA_SE_VOTO, "Sin votación"), pasoBoe(n), pasoVigor(n)];
+  }
+  return null; // tribunales, acuerdos internacionales, correcciones: la ficha lo explica con palabras
+}
+
+function recorrido(n, { compacto = false } = {}) {
+  const pasos = pasosRecorrido(n);
+  if (!pasos) return null;
+  const lista = el("ol", { clase: `tira${compacto ? " tira-compacta" : ""}`, "aria-label": `Recorrido: ${n.rango || "norma"}` },
+    ...pasos.map((p) => el("li", p.ayuda ? { clase: `paso paso-${p.estado}`, title: p.ayuda } : { clase: `paso paso-${p.estado}` },
+      el("span", { clase: "paso-icono", "aria-hidden": "true", texto: ICONO_PASO[p.estado] }),
+      el("span", { clase: "paso-texto" },
+        el("span", { clase: "paso-nombre", texto: compacto ? p.corto : p.nombre }),
+        p.detalle && !compacto ? el("span", { clase: "paso-detalle", texto: p.detalle }) : null,
+        el("span", { clase: "solo-lectores", texto: ` (${ESTADO_PASO[p.estado]})` })))));
+  return el("div", { clase: "tira-caja" }, el("p", { clase: "tira-rango", texto: n.rango ? `${n.rango}: el recorrido` : "El recorrido" }), lista);
+}
+
 function pintarFicha(n) {
   const ficha = n.ficha || {};
   $("ficha").replaceChildren(
     etiquetas(n),
     el("h2", { id: "ficha-titulo", clase: "articulo-titular", texto: titularLargo(n) }),
     botonCompartir(n),
+    recorrido(n),
     el("div", { clase: "preguntas" }, preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienApoyo(n), preguntaDespues(n)),
     el("a", { clase: "enlace", href: ficha.enlace || n.url_html, target: "_blank", rel: "noopener", texto: "Leer el texto oficial en boe.es →" }),
     el("p", { clase: "aviso", texto: ficha.aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }),

@@ -4,6 +4,13 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+«El recorrido» de cada norma (`app.js`, `recorrido` y `pasosRecorrido`): tira de pasos en la ficha y en los titulares
+de portada (compacta en los secundarios; en columna en el móvil). Cinco estados (hecho, pendiente, en contra, neutro,
+sin dato), con icono y texto para lectores de pantalla, sin rojo. Solo datos ya publicados en la ficha (`congreso`,
+`tramitacion`, `senado`, `votacion_ley`, `fecha_vigencia`); sin tira para tribunales y acuerdos. Clase CSS `.tira`
+(`.recorrido` ya era de la Guía). Comprobado en el navegador con RDL 6/2023 (convalidado, tramitación caducada),
+7/2023 (derogado), 25/2026 (Diputación Permanente), la Ley Orgánica de amnistía (veto levantado) y una ley con
+enmiendas del Senado. Sin Node en el portátil: la lógica no tiene prueba automática.
 Portada que destaca los puntos fuertes (sin cambiar datos ni páginas): «La legislatura en cifras» en lugar de «Más
 allá de la semana» (`portada.js`, `pintarCifrasLegislatura`; datos en `indice.cifras_legislatura`, que
 `exportar.cifras_portada` saca de `informe.json` para no cargar sus ~100 KB en la portada; sin datos quedan los enlaces

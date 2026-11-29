@@ -33,7 +33,8 @@ function entradilla(n) {
     el("span", { clase: "entradilla-fuente", texto: "Por qué, según la propia norma (su preámbulo): " }), `«${primeraFrase(porque)}»`);
 }
 
-// Bajo cada titular, quién la decidió: lo que distingue esta web de un resumen del BOE.
+// Bajo cada titular, quién la decidió: lo que distingue esta web de un resumen del BOE. Si la norma
+// tiene recorrido (app.js), va la tira de pasos; esta línea queda para tribunales y otros tipos.
 const QUIEN_DECIDIO = {
   votada: "votada en las Cortes",
   gobierno: "del Gobierno o la Administración, sin votación en las Cortes",
@@ -61,14 +62,14 @@ function pintarPortada(portada) {
   $("principal").replaceChildren(...[
     etiquetas(principal),
     el("h2", { clase: "titular-principal" }, enlaceNorma(principal, "", [titular(principal)])),
-    lineaDecision(principal),
+    recorrido(principal) || lineaDecision(principal),
     entradilla(principal),
     enlaceNorma(principal, "leer-mas", ["Leer la ficha →"]),
   ].filter(Boolean));
   $("secundarios").replaceChildren(...secundarios.map((n) => el("article", { clase: `secundario ${claseTema(n)}` },
     etiquetas(n),
     el("h3", { clase: "titular-secundario" }, enlaceNorma(n, "", [titular(n)])),
-    lineaDecision(n))));
+    recorrido(n, { compacto: true }) || lineaDecision(n))));
 }
 
 // ---------- La legislatura en cifras ----------
