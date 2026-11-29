@@ -1015,6 +1015,12 @@ const RELACION_LEGIBLE = {
   "Conflicto": "Conflicto ante el Tribunal Constitucional",
 };
 
+// Un real decreto-ley derogado por el Congreso: el BOE consolidado lo anota como «Se deroga · por Resolución de…»
+// (la del Congreso que publica la derogación). No es otra norma que lo deroga después.
+const esDerogacionDelCongreso = (n, h) => n.rango === "Real Decreto-ley" && n.congreso && n.congreso.estado === "derogado" &&
+  h.relacion === "Se deroga" && /^por Resolución de/i.test(h.texto || "");
+const relacionLegible = (n, h) => (esDerogacionDelCongreso(n, h) ? "Se publica su derogación por el Congreso" : RELACION_LEGIBLE[h.relacion] || h.relacion);
+
 function preguntaDespues(n) {
   const v = n.vida;
   const t = n.tramitacion;
@@ -1025,7 +1031,7 @@ function preguntaDespues(n) {
     const conSentencia = new Set((n.sentencias_tc || []).map((s) => s.id));
     const despues = (v.despues || []).filter((h) => !conSentencia.has(h.id));
     if (despues.length || !(n.sentencias_tc || []).length) partes.push(despues.length
-      ? despues.map((h) => `${RELACION_LEGIBLE[h.relacion] || h.relacion}${h.fecha ? ` (${fechaCorta(h.fecha)} ${h.fecha.slice(0, 4)})` : ""}`).join(" · ") + "." // con año: hay normas de 2023 y 2024
+      ? despues.map((h) => `${relacionLegible(n, h)}${h.fecha ? ` (${fechaCorta(h.fecha)} ${h.fecha.slice(0, 4)})` : ""}`).join(" · ") + "." // con año: hay normas de 2023 y 2024
       : "Nada por ahora, según el BOE.");
     detalle.push(lineaTiempoVida(n));
   } else if (!t) {
@@ -1146,8 +1152,7 @@ function pasosLey(n) {
 // la publicación de la convalidación (ya va en su paso) no se cuentan.
 const GRUPOS_DESPUES = [
   { clave: "deroga", relaciones: ["Se deroga", "Se deja sin efecto"],
-    // Un decreto-ley derogado por el Congreso: lo que registra el BOE es esa derogación, no otra norma.
-    texto: (k, n) => (n.congreso && n.congreso.estado === "derogado" && k === 1 ? "el BOE publica su derogación por el Congreso" : "otra norma la deroga o deja sin efecto, en todo o en parte"),
+    texto: () => "otra norma la deroga o deja sin efecto, en todo o en parte",
     corto: "derogación" },
   { clave: "recurso", relaciones: ["Recurso", "Cuestión", "Conflicto"],
     texto: (k) => `${k === 1 ? "llevada al Constitucional" : `llevada ${k} veces al Constitucional`}, sin sentencia en nuestros datos`,
@@ -1171,7 +1176,8 @@ function pasoDespues(n) {
   }
   if (v.consolidada) {
     const conSentencia = new Set(sentencias.map((x) => x.id));
-    const hechos = (v.despues || []).filter((h) => !conSentencia.has(h.id));
+    const hechos = (v.despues || []).filter((h) => !conSentencia.has(h.id) && !esDerogacionDelCongreso(n, h));
+    if ((v.despues || []).some((h) => esDerogacionDelCongreso(n, h))) { partes.push("el BOE publica su derogación por el Congreso"); cortos.push("derogación"); }
     for (const g of GRUPOS_DESPUES) {
       // Con sentencia del Constitucional ya contada, sus recursos no se repiten (no se pueden casar uno a uno).
       if (g.clave === "recurso" && sentencias.length) continue;
