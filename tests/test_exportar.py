@@ -446,3 +446,20 @@ def test_enlazar_correcciones_une_correccion_y_norma_corregida():
     assert original["corregida_por"] == [{"id": "BOE-A-2023-2", "fecha": "2023-10-10", "relacion": "Corrección de errores"}]
     # La corregida de fuera de nuestros datos solo lleva lo que dice el BOE.
     assert "fecha" not in fuera["corrige"][0]
+
+
+def test_vigencia_desde_frase_solo_en_los_casos_sin_interpretacion():
+    boe = "de su publicación en el «Boletín Oficial del Estado»."
+    assert exportar.vigencia_desde_frase(f"Este real decreto entrará en vigor el día siguiente al {boe}", "2026-11-28")["fecha"] == "2026-11-29"
+    assert exportar.vigencia_desde_frase(f"La presente resolución entrará en vigor el mismo día {boe}", "2026-11-28")["fecha"] == "2026-11-28"
+    # Fecha escrita, con los espacios de no separación del BOE.
+    escrita = exportar.vigencia_desde_frase("La presente orden entrará en vigor el\xa01 de enero de\xa02025 y mantendrá su vigencia", "2024-12-20")
+    assert escrita == {"fecha": "2025-01-01", "regla": "fecha_escrita",
+                       "frase": "La presente orden entrará en vigor el 1 de enero de 2025 y mantendrá su vigencia"}
+    # No se calcula: excepciones, apartados, plazos, «efectos» o un diario autonómico.
+    for frase in (f"Entrará en vigor el día siguiente al {boe[:-1]}, salvo el artículo 3, que entrará en vigor el 1 de enero de 2027.",
+                  f"1. El presente decreto-ley entrará en vigor el día siguiente al {boe}",
+                  f"Esta resolución entrará en vigor a los ocho días hábiles contados a partir {boe}",
+                  "El real decreto entrará en vigor el 1 de enero de 2023, si bien surtirá efectos a partir de otra fecha.",
+                  "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón»."):
+        assert exportar.vigencia_desde_frase(frase, "2026-01-10") is None, frase

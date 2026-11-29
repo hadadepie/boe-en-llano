@@ -675,6 +675,43 @@ def enlazar_cambios_recibidos(normas, guardados):
                     "referencia": f"{destino['titulo'][:160]}"}]
 
 
+# Entrada en vigor calculada desde la frase copiada de la norma (textos_oficiales.entrada_en_vigor), solo cuando el
+# BOE no da la fecha y solo en los casos sin interpretación: «el mismo día de su publicación» o «el día siguiente al de
+# su publicación» en el BOE (no en un diario autonómico), o una fecha escrita tras «entrará en vigor el». Fuera: plazos
+# («a los veinte días», «días hábiles»), «surtirá efectos» (no es lo mismo) y cualquier otra redacción.
+_EN_BOE = r"de su publicaci[óo]n en el «Bolet[íi]n Oficial del Estado»"
+_VIGOR = r"entra(?:r[áa])? en vigor"
+_VIGOR_MISMO_DIA = re.compile(rf"{_VIGOR} (?:el mismo d[íi]a|el d[íi]a) {_EN_BOE}", re.I)
+_VIGOR_DIA_SIGUIENTE = re.compile(rf"{_VIGOR} el d[íi]a siguiente al {_EN_BOE}", re.I)
+_VIGOR_FECHA = re.compile(rf"{_VIGOR} el (?:d[íi]a )?(\d{{1,2}}) de ({'|'.join(MESES)}) de (\d{{4}})", re.I)
+
+
+_VIGOR_CON_SALVEDADES = re.compile(r"salvo|excep|si bien|no obstante|sin perjuicio|a excepción|con la salvedad|surtir|efectos", re.I)
+
+
+def vigencia_desde_frase(frase, fecha_publicacion):
+    """{"fecha", "regla", "frase"} o None. «regla»: mismo_dia, dia_siguiente o fecha_escrita."""
+    if not frase or not fecha_publicacion:
+        return None
+    publicada = date.fromisoformat(fecha_publicacion)
+    frase = re.sub(r"\s+", " ", frase).strip()  # el BOE usa espacios de no separación («el 1 de enero»)
+    # Con excepciones, apartados («1. …») o más de una entrada en vigor, la fecha depende de qué parte: no se calcula.
+    if _VIGOR_CON_SALVEDADES.search(frase) or re.match(r"\d+\.", frase) or len(re.findall(_VIGOR, frase, re.I)) > 1:
+        return None
+    if _VIGOR_MISMO_DIA.search(frase):
+        return {"fecha": publicada.isoformat(), "regla": "mismo_dia", "frase": frase}
+    if _VIGOR_DIA_SIGUIENTE.search(frase):
+        return {"fecha": date.fromordinal(publicada.toordinal() + 1).isoformat(), "regla": "dia_siguiente", "frase": frase}
+    fechas = _VIGOR_FECHA.findall(frase)
+    if len(fechas) == 1:
+        d, m, a = fechas[0]
+        try:
+            return {"fecha": date(int(a), MESES.index(m.lower()) + 1, int(d)).isoformat(), "regla": "fecha_escrita", "frase": frase}
+        except ValueError:
+            return None
+    return None
+
+
 def norma_para_web(n):
     return {
         "id": n["id"],
@@ -687,6 +724,8 @@ def norma_para_web(n):
         "url_html": n.get("url_html"),
         "url_pdf": n.get("url_pdf"),
         "fecha_vigencia": n.get("fecha_vigencia"),
+        "vigencia_calculada": None if n.get("fecha_vigencia") else vigencia_desde_frase(
+            ((n.get("textos_oficiales") or {}).get("entrada_en_vigor") or {}).get("texto"), n.get("fecha_publicacion")),
         "tema": n.get("tema"),
         "impacto": n.get("impacto"),
         "ambito": n.get("ambito"),

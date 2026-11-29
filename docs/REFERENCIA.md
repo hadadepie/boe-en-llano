@@ -104,6 +104,10 @@ Ver la web: `.venv\Scripts\python.exe -m http.server 8000 --directory web` → h
 - El plazo de 30 días para convalidar cuenta en días hábiles: un decreto-ley de finales de julio se vota en septiembre.
 - **Sumario BOE**: al menos 4 estructuras (dep>epígrafe>item, dep>item, dep>texto>item, dep>texto>epígrafe>item) → se recorre de forma genérica. Un elemento suelto llega como dict, no lista.
 - **Cifras en el BOE**: miles con espacio («1 286») y números con letra («ciento veinte»).
+- **Fecha de entrada en vigor**: el metadato `fecha_vigencia` llega vacío en las normas recientes (se rellena después)
+  y falta en casi todas las resoluciones, órdenes sin cláusula, correcciones y decisiones judiciales. Contrastada con la
+  frase de la norma, coincide en 1.512 de 1.516; los 4 restantes parecen erratas del BOE (p. ej. 14/04 por 14/06). El
+  texto del BOE usa espacios de no separación («el 1 de enero»).
 - **Congreso, votaciones**: el índice por fecha (`targetDate`) da un JSON por votación; los nombres de fichero llevan marcas de hora distintas por formato (no se adivinan). Votaciones **por llamamiento**: solo PNG → totales leídos del texto del índice. **Diputación Permanente**: no está en datos abiertos. Telemático = asiento «-1».
 - **Congreso, diputados**: con Cortes disueltas casi todos figuran «de baja»; la lista electoral (`FORMACIONELECTORAL`) no distingue partidos dentro de una coalición.
 - **Análisis de consolidada en JSON**: la lista de materias llega recortada (1 de 54 en el RDL 9/2024); en XML está completa.

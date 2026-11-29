@@ -4,6 +4,11 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+Entrada en vigor calculada (`exportar.vigencia_desde_frase`, campo `vigencia_calculada` solo si falta
+`fecha_vigencia`): mismo día, día siguiente (en el BOE) o fecha escrita; fuera excepciones, apartados, plazos,
+«efectos» y diarios autonómicos. Validada contra `fecha_vigencia`: 1.512 de 1.516 (los 4 distintos, erratas del BOE).
+14 fechas nuevas. De las 1.051 normas sin fecha, 1.022 no tienen frase de entrada en vigor (resoluciones, órdenes,
+correcciones, tribunales): no se les supone ninguna regla (p. ej. los 20 días del Código Civil).
 Tira con más protagonismo (recuadro «En resumen» en la ficha y el titular principal, `tiraEnLinea` en la lista de
 «Explorar») y para los acuerdos internacionales: campo `acuerdo` (`guardar.acuerdo_de_texto`: autorización del art.
 94.1 y la fórmula «expido el presente instrumento de…», no las cláusulas genéricas; `--acuerdos` completó los 328, 1

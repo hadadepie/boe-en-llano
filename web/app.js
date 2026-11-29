@@ -1104,7 +1104,17 @@ const ESTADO_PASO = { hecho: "hecho", pendiente: "pendiente", no: "resultado en 
 const paso = (estadoPaso, nombre, detalle = "", ayuda = "", corto = nombre, enlace = null) => ({ estado: estadoPaso, nombre, detalle, ayuda, corto, enlace });
 const fechaPaso = (iso) => (iso ? `${fechaCorta(iso)} ${iso.slice(0, 4)}` : "");
 
+// Sin fecha del BOE, la calculada desde la frase de la propia norma (exportar.vigencia_desde_frase), diciendo de dónde sale.
+const REGLA_VIGOR = { mismo_dia: "el mismo día de su publicación", dia_siguiente: "el día siguiente al de su publicación", fecha_escrita: "la fecha que fija" };
 function pasoVigor(n) {
+  const c = !n.fecha_vigencia && n.vigencia_calculada;
+  if (c) {
+    const hoy = (estado.indice && estado.indice.generado || new Date().toISOString()).slice(0, 10);
+    const ayuda = `Calculado con la frase de la norma: «${c.frase.replace(/\.$/, "")}». El BOE aún no da la fecha en sus datos.`;
+    const segun = `según la propia norma, ${REGLA_VIGOR[c.regla] || "su texto"}`;
+    return c.fecha <= hoy ? paso("hecho", "En vigor", `desde el ${fechaPaso(c.fecha)} (${segun})`, ayuda, "En vigor")
+      : paso("pendiente", "Entra en vigor", `el ${fechaPaso(c.fecha)} (${segun})`, ayuda, `En vigor el ${fechaCorta(c.fecha)}`);
+  }
   if (!n.fecha_vigencia) return paso("sin-dato", "Entra en vigor", "sin dato", "La fecha de entrada en vigor no está en nuestros datos: consulta el texto oficial.", "En vigor: sin dato");
   const hoy = (estado.indice && estado.indice.generado || new Date().toISOString()).slice(0, 10);
   return n.fecha_vigencia <= hoy ? paso("hecho", "En vigor", `desde el ${fechaPaso(n.fecha_vigencia)}`)
