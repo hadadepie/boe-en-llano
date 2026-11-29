@@ -4,6 +4,17 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 29/11/2026
+Fase 1 de 4 de «una web más sencilla sin perder el detalle»: bloques en dos capas. Patrón en `estilos.css`
+(«Bloques en dos capas»: `.esencial`, `p.no-dice`, `details.mas-detalle`, `p.fuente`, `.ideas-fijas`), pensado
+para aplicarlo después a `dinero.html` y `tribunales.html`. Portada: «La legislatura en cifras», «¿Quién decidió?»
+y «Qué ha pasado con normas anteriores». «La legislatura»: Quién decidió, Cuándo entran en vigor (bloque propio,
+`#vigencia` es ahora la sección), decretos-ley, leyes y Senado, Qué pasó después y correcciones. Lo esencial sale
+de cifras que ya estaban en `informe.json`/`indice.json`; nada se borra, pasa a «Más detalle». `informe.js` abre
+el `<details>` si un ancla cae dentro y ajusta los gráficos al desplegarlo. Las dos ideas fijas («Más normas no es
+mejor gobierno», «Legislar no es aplicar») en la portada, `legislatura.html` y `guia.html`. Lista fija «Contra las
+malinterpretaciones» en la skill `revisar` (`references/contenido.md`). Repaso: «se aplican» → «entran en vigor»
+en los textos de entrada en vigor y en la guía; fuera «con las Cortes ya disueltas» tras «el mes con más reales
+decretos» (se leía como causa); el porcentaje de entrada en vigor dice su total y cuántas quedan sin dato.
 Entrada en vigor calculada (`exportar.vigencia_desde_frase`, campo `vigencia_calculada` solo si falta
 `fecha_vigencia`): mismo día, día siguiente (en el BOE) o fecha escrita; fuera excepciones, apartados, plazos,
 «efectos» y diarios autonómicos. Validada contra `fecha_vigencia`: 1.512 de 1.516 (los 4 distintos, erratas del BOE).

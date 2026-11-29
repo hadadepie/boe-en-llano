@@ -23,6 +23,11 @@ y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en 
 
 ## Siguientes pasos (en este orden)
 
+0. **Web más sencilla sin perder el detalle (plan de 4 fases).** Fase 1 hecha (29/11/2026): portada y «La
+   legislatura» en dos capas (lo esencial, «Lo que este dato no dice», «Más detalle», fuente) y lista fija contra
+   las malinterpretaciones en la skill `revisar`. Siguen: fase 2, a quién obliga cada norma; fase 3, quién la
+   aplica y si se ha desarrollado; fase 4, evaluación. Pendiente también: el mismo patrón en `dinero.html` y
+   `tribunales.html`.
 1. ~~Publicar la web y vigilar la Action del 29/11~~ Hecho: publicada y sin fallos (ver arriba). Falta, si interesa,
    el tiempo del paso 5/6 dentro del registro (solo se ve con sesión en GitHub).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (respondía 403 a todo; la espera automática se paró
