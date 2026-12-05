@@ -96,8 +96,10 @@ function pintarCifrasLegislatura() {
     const t = C.tramitados;
     const tram = t.n ? ` ${plural(t.n, "se tramitó", "se tramitaron")} además como ley; ` +
       (t.caducados === t.n ? "esa tramitación caducó." : `${plural(t.caducados, "tramitación caducó", "tramitaciones caducaron")}.`) : "";
+    const sinVoto = decretosSinVotacion(estado.indice);
+    const pendientes = !sinVoto ? "" : sinVoto === 1 ? " De otro aún no hay votación publicada." : ` De otros ${miles(sinVoto)} aún no hay votación publicada.`;
     tarjetas.push(tarjetaCifra("legislatura.html#legislatura", `${miles(L.convalidado)} convalidados`,
-      `de los reales decretos-ley votados en el Congreso; ${miles(L.derogado)} derogados.${tram}`, "Los decretos-ley"));
+      `de los reales decretos-ley votados en el Congreso; ${miles(L.derogado)} derogados.${pendientes}${tram}`, "Los decretos-ley"));
   }
   if (C.leyes_presupuestos === 0) {
     tarjetas.push(tarjetaCifra("dinero.html", "Ninguna ley de Presupuestos",

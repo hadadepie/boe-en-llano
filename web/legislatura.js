@@ -27,7 +27,7 @@ function pintarLegislatura() {
   $("legislatura").hidden = !L;
   if (!L) return;
   const r = L.resumen;
-  const sinVotacion = r["sin votación publicada"];
+  const sinVotacion = decretosSinVotacion(estado.indice);
   $("esencial-legislatura").textContent =
     `De los reales decretos-ley del Gobierno, el Congreso convalidó ${miles(r.convalidado)} y derogó ${miles(r.derogado)}` +
     (sinVotacion ? `; de ${miles(sinVotacion)} no hay votación publicada todavía.` : ".");
@@ -35,7 +35,7 @@ function pintarLegislatura() {
     `En la ${L.legislatura} legislatura se han convalidado ${r.convalidado} reales decretos-ley y derogado ${r.derogado}` +
     (r.empates ? ` (${r.empates === 1 ? "uno de ellos" : `${r.empates} de ellos`} por empate)` : "") + `. ` +
     `El Pleno votó ${r.pleno}; la Diputación Permanente, ${r.diputacion_permanente} que constan en el BOE. ` +
-    `De otros ${r["sin votación publicada"]} no hay votación publicada todavía (pendientes o votados por la Diputación Permanente sin resolución en nuestros datos).`;
+    `De otros ${sinVotacion} no hay votación publicada todavía (pendientes, votados por la Diputación Permanente sin resolución en nuestros datos o publicados después de la última consulta al Congreso).`;
   const filas = L.decretos_ley.map((x) => el("tr", { clase: x.resultado === "derogado" ? "fila-derogado" : "" },
     el("td", { texto: x.rdl }),
     el("td", { clase: "celda-titular" }, x.titular ? enlaceBoe(x.id_boe, x.titular) : "—"),
@@ -252,7 +252,7 @@ function frasesLegislatura(I, resumenDecretos) {
       "dinero.html#sin-presupuestos");
 
   const T = I.tramitados_como_ley, R = resumenDecretos;
-  const sinVotacion = R ? R["sin votación publicada"] || 0 : 0;
+  const sinVotacion = R ? decretosSinVotacion(estado.indice) : 0;
   const derogados = R && R.derogado ? `El Congreso derogó ${plural(R.derogado, "decreto-ley", "decretos-ley")} al no convalidarlo${R.derogado === 1 ? "" : "s"}` +
     (sinVotacion ? ` (de ${plural(sinVotacion, "decreto-ley", "decretos-ley")} no hay votación publicada todavía)` : "") : "";
   const caducados = T && T.n && (T.resultados.Caducado || 0) === T.n

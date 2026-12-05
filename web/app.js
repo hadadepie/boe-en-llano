@@ -127,6 +127,28 @@ function el(etiqueta, props = {}, ...hijos) {
 
 const miles = (n) => n.toLocaleString("es-ES", { useGrouping: "always" });
 
+// Gráficos con el mismo formato que el texto: «1.071» y «2,5», no «1,071» y «2.5» (Chart.js usa «en-US» por
+// defecto). Los ejes y etiquetas que ya tienen su propio formato (porcentajes, millones) lo conservan.
+if (window.Chart) {
+  Chart.defaults.locale = "es-ES";
+  Chart.defaults.scales.linear.ticks.callback = (valor) => (typeof valor === "number" ? miles(valor) : valor);
+  Chart.defaults.plugins.tooltip.callbacks.label = (c) => {
+    const p = c.parsed;
+    const valor = typeof p === "number" ? p : (c.chart.options.indexAxis === "y" ? p.x : p.y);
+    const texto = typeof valor === "number" ? miles(valor) : c.formattedValue;
+    return c.dataset.label ? `${c.dataset.label}: ${texto}` : texto;
+  };
+}
+
+// Decretos-ley sin votación publicada: los que constan sin ella en los datos del Congreso más los publicados
+// después de la última consulta (p. ej., cuando congreso.es no responde). Así las cifras de cada tarjeta suman el total.
+function decretosSinVotacion(indice) {
+  const r = ((indice || {}).legislatura || {}).resumen || {};
+  const total = ((indice || {}).cifras_legislatura || {}).rdl || 0;
+  const conocidos = (r.convalidado || 0) + (r.derogado || 0);
+  return Math.max(r["sin votación publicada"] || 0, total - conocidos);
+}
+
 function aFecha(iso) {
   const [a, m, d] = iso.split("-").map(Number);
   return new Date(a, m - 1, d);

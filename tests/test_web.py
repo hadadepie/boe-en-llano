@@ -121,3 +121,14 @@ def test_cada_correccion_dice_su_tipo():
     assert entradas
     sin_tipo = [e for e in entradas if not re.search(r'data-tipo="(novedad|correccion|mejora)"', e)]
     assert not sin_tipo, f"Entradas de «Correcciones» sin data-tipo: {sin_tipo}"
+
+
+def test_los_graficos_usan_el_formato_espanol():
+    """Chart.js usa «en-US» por defecto («1,071»); el texto de la web usa «1.071» (miles() en app.js)."""
+    js = (WEB / "app.js").read_text(encoding="utf-8")
+    assert 'Chart.defaults.locale = "es-ES"' in js
+    assert "Chart.defaults.scales.linear.ticks.callback" in js
+    for pagina in PAGINAS:
+        html = pagina.read_text(encoding="utf-8")
+        if "chart-4.4.1.umd.js" in html:
+            assert html.index("chart-4.4.1.umd.js") < html.index("app.js"), f"{pagina.name}: Chart.js debe cargarse antes que app.js"

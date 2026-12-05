@@ -26,6 +26,16 @@ publican ni se versionan (`.gitignore`), porque las cifras por sección marcadas
 lecturas. Interior (infoelectoral) y el Ayuntamiento de Madrid (datos.madrid.es) pasan a contar como fuentes
 oficiales en `CLAUDE.md` y en la skill `revisar`.
 
+## Hecho el 30/11/2026 (aplicado el 05/12/2026)
+Formato español en los gráficos (`app.js`): `Chart.defaults.locale = "es-ES"`, ejes lineales y etiquetas de los
+tooltips con `miles()` («1.000», «2,5»); los ejes y tooltips con formato propio (porcentajes, millones) no cambian.
+Prueba nueva: `test_los_graficos_usan_el_formato_espanol`. Decretos-ley sin votación: `decretosSinVotacion()` en
+`app.js` suma a los que constan sin votación en `legislatura_xv.json` los publicados después de la última consulta al
+Congreso (total de `cifras_legislatura.rdl` menos convalidados y derogados): 9 en vez de 5. Al regenerar
+`boe.legislatura` vuelve sola al dato del Congreso. La portada lo dice en su tarjeta y «La legislatura» usa la misma
+cifra en sus tres frases; el resumen nombra también los publicados después de la consulta. Corrección y mejora
+anotadas en «Correcciones». Hecho en una sesión externa y entregado como parche.
+
 ## Hecho el 29/11/2026
 «La legislatura en pocas frases» (`legislatura.js`, `frasesLegislatura`): bloque arriba de `legislatura.html`, una
 frase por apartado con enlace (`#informe-meses` es ahora el ancla de «Mes a mes»). Plantillas sobre `informe.json` e
