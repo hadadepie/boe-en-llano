@@ -59,6 +59,17 @@ jobs:
       - name: Pruebas
         run: python -m pytest -q
 
+      - name: Recalcular «Con umbral fijo» (alerta/)
+        if: ${{ !inputs.solo_publicar }}
+        # Solo BOE y Congreso, con pausas de 1 s. Si una fuente falla, la web sigue con los datos de la semana anterior.
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          python -m alerta.decretos
+          python -m alerta.organos
+          python -m alerta.reglas
+          python -m alerta.indicadores
+
       - name: Descargar, clasificar, resumir y exportar
         if: ${{ !inputs.solo_publicar }}
         env:

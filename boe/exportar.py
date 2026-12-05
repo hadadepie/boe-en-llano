@@ -24,6 +24,8 @@ Para que la portada cargue poco, el resultado se parte en tres niveles:
   Sankey de «El dinero público».
 - web/datos/autonomicas.json: presupuestos y gasto de las comunidades autónomas (boe.autonomicas)
   para «El dinero público».
+- web/datos/umbrales.json: los indicadores con umbral fijo (alerta/, libro de códigos), para umbrales.html:
+  solo «por encima / por debajo del umbral», sin «alerta» ni estado general (decisión del 05/12/2026).
 - web/datos/feed.xml: canal RSS con las últimas normas, para seguir la web sin entrar.
 La carpeta web/datos/ es generada: no se versiona (está en .gitignore).
 """
@@ -460,6 +462,32 @@ def leer_autonomicas(carpeta_datos):
     return datos
 
 
+def leer_umbrales(carpeta_datos):
+    """Lo que necesita umbrales.html de datos/alerta/alerta.json (python -m alerta.indicadores), o None.
+
+    Cada indicador lleva `encima` (true si su estado es «rojo»): la web no usa «rojo», «alerta» ni «vigilancia».
+    """
+    archivo = Path(carpeta_datos) / "alerta" / "alerta.json"
+    if not archivo.exists():
+        return None
+    a = json.loads(archivo.read_text(encoding="utf-8"))
+    por = {i["id"]: i for i in a["indicadores"]}
+    d, o, r = por["decretos"], por["organos"], por["reglas"]
+    def votacion(v):
+        return {k: v[k] for k in ("a_favor", "en_contra", "abstenciones", "fuente")} if v else None
+    return {
+        "version": a["version"], "calculado": a["calculado"],
+        "decretos": {"encima": d["estado"] == "rojo", "umbral": d["umbral_valor"],
+                     "serie": [{k: f[k] for k in ("anio", "n", "faltan")} for f in d["serie"]]},
+        "organos": {"encima": o["estado"] == "rojo",
+                    "filas": [{k: f.get(k) for k in ("organo", "serie", "fin_mandato", "renovado", "dias_retraso",
+                                                     "pendiente", "ids")} for f in o["filas"]]},
+        "reglas": {"encima": r["estado"] == "rojo",
+                   "filas": [{**{k: f.get(k) for k in ("norma", "id", "vigor", "elecciones", "dias_antes", "cerca")},
+                              "votacion": votacion(f.get("votacion"))} for f in r["filas"]]},
+    }
+
+
 def leer_presupuestos(carpeta_datos):
     """Presupuestos Generales del Estado para el Sankey (boe.hacienda), o None."""
     archivo = Path(carpeta_datos) / "hacienda" / "presupuestos.json"
@@ -808,6 +836,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
                                      citadas.leer(carpeta_datos)),
         "presupuestos": leer_presupuestos(carpeta_datos),
         "autonomicas": leer_autonomicas(carpeta_datos),
+        "umbrales": leer_umbrales(carpeta_datos),
         "dias": dias,
         "normas": normas,
     }
@@ -889,7 +918,7 @@ def partir(datos):
         archivos[f"normas/{n['id']}.json"] = norma_detalle(n)
     # Sin «dias» ni el mapa norma → semana: la web deduce la semana de una norma por
     # su fecha (en buscar.json) y las fechas de cada edición.
-    indice = {k: v for k, v in datos.items() if k not in ("normas", "ediciones", "dias", "informe", "presupuestos", "autonomicas")}
+    indice = {k: v for k, v in datos.items() if k not in ("normas", "ediciones", "dias", "informe", "presupuestos", "autonomicas", "umbrales")}
     indice["ediciones"] = ediciones
     indice["num_normas"] = len(datos["normas"])
     if datos.get("informe"):
@@ -902,6 +931,8 @@ def partir(datos):
         archivos["presupuestos.json"] = datos["presupuestos"]
     if datos.get("autonomicas"):
         archivos["autonomicas.json"] = datos["autonomicas"]
+    if datos.get("umbrales"):
+        archivos["umbrales.json"] = datos["umbrales"]
     archivos["feed.xml"] = canal_rss(datos)
     return archivos
 

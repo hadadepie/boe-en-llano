@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- Seguridad: solo carga archivos de esta propia web (y el contador de visitas, sin cookies). Ver «Cómo se ha hecho». -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://boe-en-llano.goatcounter.com/count; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Con umbral fijo · El BOE en llano</title>
+  <meta name="description" content="Tres reglas del funcionamiento de las instituciones medidas con el BOE y el Congreso, cada una con un umbral fijo para cualquier gobierno y con toda la serie histórica: decretos-ley al año, renovación del CGPJ y del Constitucional, y cambios en la ley electoral cerca de unas elecciones.">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="El BOE en llano: últimas normas" href="datos/feed.xml">
+  <link rel="apple-touch-icon" href="icono-180.png">
+  <meta name="theme-color" content="#f9f9f7">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="El BOE en llano">
+  <meta property="og:title" content="Con umbral fijo · El BOE en llano">
+  <meta property="og:description" content="Tres reglas del funcionamiento de las instituciones medidas con el BOE y el Congreso, cada una con un umbral fijo para cualquier gobierno y con toda la serie histórica.">
+  <meta property="og:url" content="https://hadadepie.github.io/boe-en-llano/umbrales.html">
+  <meta property="og:image" content="https://hadadepie.github.io/boe-en-llano/imagen-compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="estilos.css?v=d15af0ae6b">
+  <script src="contador.js?v=d8a83b79f6" defer></script>
+  <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
+  <script src="app.js?v=f2a89d6f13" defer></script>
+  <script src="informe.js?v=8bd9e34b96" defer></script>
+  <script src="umbrales.js?v=e402d80fd3" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#umbrales">Saltar al contenido</a>
+
+  <header class="mancheta mancheta-pequena">
+    <div class="contenedor">
+      <p class="mancheta-titulo"><a href="index.html" data-pagina="index.html">El BOE en llano</a></p>
+      <nav class="navegacion" aria-label="Páginas">
+        <a href="index.html" data-pagina="index.html">Portada</a>
+        <a href="datos.html" data-pagina="datos.html">Explorar</a>
+        <a href="legislatura.html">La legislatura</a>
+        <a href="dinero.html">El dinero público</a>
+        <a href="tribunales.html">Los tribunales</a>
+        <a href="umbrales.html" aria-current="page">Con umbral fijo</a>
+        <a href="guia.html">Cómo leerla</a>
+      </nav>
+      <div class="mancheta-fecha">
+        <span id="legislatura-etiqueta">Cargando…</span>
+        <span id="datos-al" class="datos-al"></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="umbrales" class="contenedor">
+    <h1 class="titulo-pagina">Con umbral fijo</h1>
+    <p class="ayuda">Tres reglas del funcionamiento de las instituciones que se pueden medir con lo publicado en el BOE y
+      el Congreso. Cada una tiene un umbral fijado de antemano, el mismo para cualquier gobierno, y se mira con toda la
+      serie histórica: así se ve si lo de ahora es excepcional o habitual. No se nombran partidos ni personas. El
+      método, con su versión y sus cambios, en <a href="como.html#umbrales">«Cómo se ha hecho»</a>.</p>
+    <ul class="ideas-fijas" aria-label="Para leer los umbrales">
+      <li><strong>Un umbral superado no es un veredicto.</strong> Dice que una cifra pasó de una raya fijada antes, no
+        por qué ni si estuvo justificado.</li>
+      <li><strong>Lo habitual también cuenta.</strong> Cada bloque dice cuántas veces se ha superado su umbral en el pasado.</li>
+    </ul>
+
+    <div id="resumen-umbrales" class="resumen-umbrales" aria-label="Resumen de los tres umbrales"></div>
+    <p id="umbrales-sin-datos" class="nota" hidden>Todavía no hay datos de los umbrales.</p>
+
+    <section id="decretos" class="bloque-periodico" aria-labelledby="t-decretos" hidden>
+      <h2 id="t-decretos" class="titulillo">Decretos-ley al año <span id="marcador-decretos" class="marcador-umbral"></span></h2>
+      <div class="esencial">
+        <p id="esencial-decretos" class="esencial-texto"></p>
+        <p id="historia-decretos" class="base-historica"></p>
+        <div class="grafico grafico-umbral"><canvas id="grafico-umbral-decretos" role="img" aria-label="Barras con los reales decretos-ley de cada año desde 1977 y una línea con el umbral"></canvas></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> si cada decreto-ley era urgente,
+        si el Congreso lo convalidó ni qué pasó con él después (eso está en <a href="legislatura.html#legislatura">«La legislatura»</a>).</p>
+      <details class="mas-detalle">
+        <summary>Más detalle: año a año</summary>
+        <p class="nota">Umbral: el percentil 90 de 1983-2015, calculado con los mismos datos. Se cuentan los
+          decretos-ley con publicación propia en el BOE; los números que el buscador del BOE no encuentra se anotan y no se cuentan.</p>
+        <div class="desplazable"><table id="tabla-umbral-decretos" class="tabla-legislatura"></table></div>
+        <p class="como-calcula"><a href="como.html#umbrales">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/boe.php">BOE, buscador</a> (sección I).</p>
+    </section>
+
+    <section id="organos" class="bloque-periodico" aria-labelledby="t-organos" hidden>
+      <h2 id="t-organos" class="titulillo">Renovación del CGPJ y del Tribunal Constitucional <span id="marcador-organos" class="marcador-umbral"></span></h2>
+      <div class="esencial">
+        <p id="esencial-organos" class="esencial-texto"></p>
+        <p id="historia-organos" class="base-historica"></p>
+        <div class="grafico grafico-umbral-organos"><canvas id="grafico-umbral-organos" role="img" aria-label="Barras horizontales con los días de retraso de cada renovación y una línea con el umbral de un año"></canvas></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> por qué se retrasa una
+        renovación ni a quién corresponde: para elegir a estos cargos hace falta el acuerdo de varias fuerzas.</p>
+      <details class="mas-detalle">
+        <summary>Más detalle: cada renovación</summary>
+        <p class="nota">CGPJ: mandato de cinco años (Ley Orgánica del Poder Judicial, art. 568). Tribunal
+          Constitucional: nueve años, renovado por tercios cada tres (Constitución, art. 159.3); desde 2010, a quien
+          entra tarde se le resta el retraso del mandato (Ley Orgánica del Tribunal Constitucional, art. 16.5). Se mide
+          con la fecha del real decreto de nombramiento. Antes de 1995-1996 el BOE no trae el texto de los
+          nombramientos y no se puede saber quién propuso a cada cargo.</p>
+        <div class="desplazable"><table id="tabla-umbral-organos" class="tabla-legislatura"></table></div>
+        <p class="como-calcula"><a href="como.html#umbrales">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/boe.php">BOE</a>, reales decretos de nombramiento (sección II).</p>
+    </section>
+
+    <section id="reglas" class="bloque-periodico" aria-labelledby="t-reglas" hidden>
+      <h2 id="t-reglas" class="titulillo">Cambios en la ley electoral cerca de unas elecciones <span id="marcador-reglas" class="marcador-umbral"></span></h2>
+      <div class="esencial">
+        <p id="esencial-reglas" class="esencial-texto"></p>
+        <p id="historia-reglas" class="base-historica"></p>
+        <div class="grafico grafico-umbral"><canvas id="grafico-umbral-reglas" role="img" aria-label="Barras con los días entre cada reforma de la ley electoral y las elecciones generales siguientes, y una línea con el umbral de un año"></canvas></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> cuenta cualquier cambio de la
+        Ley Orgánica del Régimen Electoral General, también los técnicos, y no dice si afectó a esas elecciones. La
+        votación se da como contexto: una ley orgánica necesita 176 votos, y aprobarla con menos de tres quintos (210) no es irregular.</p>
+      <details class="mas-detalle">
+        <summary>Más detalle: las reformas y su votación</summary>
+        <p class="nota">La entrada en vigor es la que da el BOE de cada reforma; la fecha de las elecciones, el artículo
+          2 de cada real decreto de convocatoria. La votación final en el Congreso solo está para la XV legislatura.</p>
+        <div class="desplazable"><table id="tabla-umbral-reglas" class="tabla-legislatura"></table></div>
+        <p class="como-calcula"><a href="como.html#umbrales">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672">BOE, ley electoral consolidada</a>,
+        convocatorias de elecciones en el BOE y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, votaciones</a> (solo XV).</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie-enlaces"><a href="como.html">Cómo se ha hecho</a> · <a href="como.html#limitaciones">Limitaciones</a> · <a href="como.html#correcciones">Correcciones</a> · <a href="https://github.com/hadadepie/boe-en-llano/issues">Avisar de un error</a></p>
+      <p>Datos: <a href="https://www.boe.es/datosabiertos/">BOE</a>, <a href="https://www.congreso.es/es/datos-abiertos">Congreso</a> y <a href="https://www.senado.es/web/relacionesciudadanos/datosabiertos/catalogodatos/index.html">Senado</a>, datos abiertos; <a href="https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/DocumentacionEstadisticas/Estadisticas/Paginas/Estadisticas.aspx">Hacienda</a>, estadísticas de los Presupuestos. Proyecto de código abierto. Código con <a href="https://github.com/hadadepie/boe-en-llano/blob/main/LICENSE">licencia MIT</a>; textos y datos propios, <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Iconos de los temas: <a href="https://lucide.dev">Lucide</a> (licencia ISC). <a href="datos/feed.xml">Sigue las últimas normas por RSS</a>. <span id="generado"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

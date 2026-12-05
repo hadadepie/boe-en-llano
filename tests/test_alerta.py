@@ -1,5 +1,6 @@
 """Prueba de concepto de la alerta democrática: lectura del BOE, reglas legales y estados (sin red)."""
 
+import json
 from datetime import date
 
 from alerta import decretos, indicadores, organos, reglas
@@ -107,3 +108,24 @@ def test_regla_de_reformas_mira_las_de_los_ultimos_12_meses_y_la_votacion_no_cam
     assert i["filas"][1]["votacion"]["tres_quintos"] is False
     i = indicadores.indicador_reglas({"reformas": [reforma("2026-07-03", 149, 312)]}, date(2026, 12, 5))
     assert i["estado"] == "rojo" and i["filas"][0]["votacion"]["tres_quintos"] is True
+
+
+def test_la_web_recibe_por_encima_o_por_debajo_sin_estado_general(tmp_path):
+    from boe import exportar
+    assert exportar.leer_umbrales(tmp_path) is None
+    alerta = {"version": "0.2", "calculado": "2026-12-05", "estado_general": "alerta", "indicadores": [
+        {"id": "decretos", "estado": "rojo", "umbral_valor": 21.6, "serie": [{"anio": 2026, "n": 45, "faltan": [], "ids": ["x"]}]},
+        {"id": "organos", "estado": "sin alerta", "filas": [{"organo": "TC", "serie": "Senado", "fin_mandato": "2025-12-16",
+                                                             "renovado": None, "dias_retraso": 354, "pendiente": True, "ids": []}]},
+        {"id": "reglas", "estado": "rojo", "filas": [{"norma": "Ley Orgánica 2/2026", "id": "BOE-A-2026-14329", "vigor": "2026-07-03",
+                                                      "elecciones": "2026-11-29", "dias_antes": 149, "cerca": True,
+                                                      "votacion": {"a_favor": 312, "en_contra": 33, "abstenciones": 1,
+                                                                   "fuente": "https://www.congreso.es/x", "grupos": {"G": "sí"}}}]}]}
+    (tmp_path / "alerta").mkdir()
+    (tmp_path / "alerta" / "alerta.json").write_text(json.dumps(alerta), encoding="utf-8")
+    u = exportar.leer_umbrales(tmp_path)
+    assert (u["decretos"]["encima"], u["organos"]["encima"], u["reglas"]["encima"]) == (True, False, True)
+    assert u["decretos"]["serie"] == [{"anio": 2026, "n": 45, "faltan": []}]
+    assert "grupos" not in u["reglas"]["filas"][0]["votacion"]  # solo cifras agregadas
+    texto = json.dumps(u, ensure_ascii=False)
+    assert not any(p in texto for p in ("rojo", "alerta", "vigilancia"))

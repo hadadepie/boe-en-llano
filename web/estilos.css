@@ -836,3 +836,21 @@ html { scroll-padding-top: calc(var(--alto-cabecera, 0px) + 12px); }
 .capas-portada .mas-detalle > summary { padding: 4px 0; font-size: .9rem; }
 .capas-portada .fuente { margin: 0; }
 .en-cifras .esencial-texto { font-size: .98rem; }
+
+/* Con umbral fijo (umbrales.html): «por encima / por debajo del umbral», sin rojo ni estado general (05/12/2026). */
+.marcador-umbral { display: inline-block; vertical-align: middle; margin-left: 8px; font-size: .8rem; font-weight: 600;
+  padding: 2px 10px; border-radius: 999px; }
+.marcador-umbral:empty { display: none; }
+.marcador-umbral.encima { color: var(--pendiente); background: var(--pendiente-fondo); }
+.marcador-umbral.debajo { color: var(--ok); background: var(--ok-fondo); }
+.base-historica { font-size: .92rem; color: var(--tinta-2); margin: 4px 0 10px; }
+.resumen-umbrales { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 12px 0 4px; }
+.tarjeta-umbral { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; text-decoration: none; color: inherit;
+  background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 10px 12px; }
+.tarjeta-umbral:hover { border-color: var(--tinta-2); }
+.tarjeta-umbral strong { font-size: 1.05rem; }
+.tarjeta-umbral .marcador-umbral { margin-left: 0; }
+.tarjeta-umbral-titulo, .tarjeta-umbral-serie { font-size: .88rem; color: var(--tinta-2); }
+.grafico-umbral { height: 300px; }
+.grafico-umbral-organos { height: 460px; }
+@media (max-width: 700px) { .resumen-umbrales { grid-template-columns: 1fr; } .grafico-umbral { height: 260px; } }

@@ -23,7 +23,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=bdb66e7e02">
+  <link rel="stylesheet" href="estilos.css?v=d15af0ae6b">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="app.js?v=f2a89d6f13" defer></script>
   <script src="como.js?v=36c146372f" defer></script>
@@ -40,6 +40,7 @@
         <a href="legislatura.html">La legislatura</a>
         <a href="dinero.html">El dinero público</a>
         <a href="tribunales.html">Los tribunales</a>
+        <a href="umbrales.html">Con umbral fijo</a>
         <a href="guia.html">Cómo leerla</a>
       </nav>
       <div class="mancheta-fecha"><span id="legislatura-etiqueta">Fuentes, método, límites y correcciones</span> <span id="datos-al" class="datos-al"></span></div>
@@ -125,6 +126,14 @@
       <p><strong>A dónde va.</strong> Sale del código de la partida presupuestaria, su clasificación económica: a comunidades autónomas, a entidades locales, a empresas privadas, a familias, sueldos del personal público, inversiones… Cuando la partida es de otro organismo del Estado, como el FEGA, el dinero pasa por él antes de llegar a quien lo recibe.</p>
       <p><strong>Sin totales.</strong> Los importes de normas distintas no se suman: muchos decretos-ley se derogaron, otros repiten lo de uno anterior y algunos son préstamos que pueden devolverse, y un total los mezclaría. «Decretos-ley que aprueban gasto nuevo» cuenta, por año de publicación, los reales decretos-ley del Estado con al menos uno de esos párrafos. Son créditos concedidos, no gastados.</p>
       </details>
+      <details class="plegable" id="umbrales">
+      <summary>Cómo se calculan los umbrales de «Con umbral fijo»</summary>
+      <p>«<a href="umbrales.html">Con umbral fijo</a>» mide tres reglas del funcionamiento de las instituciones con lo publicado en el BOE y el Congreso. Cada una tiene un umbral fijado de antemano, el mismo para cualquier gobierno, y se mira con toda la serie histórica. No se nombran partidos ni personas, y no se comparan gobiernos. Las reglas son la versión 0.2 del libro de códigos (<a href="https://github.com/hadadepie/boe-en-llano/blob/main/alerta/LIBRO_DE_CODIGOS.md">alerta/LIBRO_DE_CODIGOS.md</a>): los umbrales se fijaron el 5 de diciembre de 2026 conociendo los valores de entonces, así que no son un prerregistro puro; desde esa versión quedan congelados y cualquier cambio sube la versión y se explica aquí.</p>
+      <p><strong>Decretos-ley al año.</strong> Se cuentan los reales decretos-ley de cada año con publicación propia en la sección I del BOE, buscados por su título en el buscador del BOE. El umbral es el percentil 90 de 1983-2015 con los mismos datos (el valor que solo superan uno de cada diez años de ese periodo). El año en curso se compara con el umbral anual con lo que lleva publicado. Los números que el buscador no encuentra (ocho, de 1977 a 1986) se anotan y no se cuentan.</p>
+      <p><strong>Renovación del CGPJ y del Tribunal Constitucional.</strong> Se leen los reales decretos de nombramiento del BOE. El CGPJ tiene un mandato de cinco años (Ley Orgánica del Poder Judicial, art. 568) y se cuenta su renovación cuando se nombran el mismo día los diez vocales del Congreso y los diez del Senado. El Tribunal Constitucional se renueva por tercios cada tres años, con mandatos de nueve (Constitución, art. 159.3); desde el 5 de noviembre de 2010, a quien entra tarde se le resta el retraso del mandato (Ley Orgánica del Tribunal Constitucional, art. 16.5). El retraso son los días entre el fin del mandato y el real decreto de nombramiento. El umbral es un mandato vencido hace más de un año sin renovar. Las series empiezan en 1995 (Constitucional) y 1996 (CGPJ): antes, el BOE no trae el texto de los nombramientos.</p>
+      <p><strong>Cambios en la ley electoral cerca de unas elecciones.</strong> Las normas que cambian la Ley Orgánica del Régimen Electoral General salen de su análisis en el BOE consolidado; la entrada en vigor, del BOE de cada reforma, y la fecha de las elecciones generales, del artículo 2 de cada real decreto de convocatoria. El umbral es una reforma que entró en vigor en los últimos doce meses y menos de un año antes de las siguientes generales; se inspira en el Código de buenas prácticas en materia electoral de la Comisión de Venecia, aplicado a cualquier cambio para no tener que valorar cuáles son importantes. Como contexto, y sin que cambie nada, se da la votación final en el Congreso (solo en la XV legislatura, con cifras agregadas) y si llegó a tres quintos (210 de 350). Desde 1985, 14 de las 26 reformas pasan del umbral: es una práctica habitual, no una excepción.</p>
+      <p><strong>Lo que no se usa.</strong> Índices de calidad democrática o de libertad de prensa de organismos privados (no son fuentes oficiales) y el discurso de los dirigentes (obligaría a interpretar). El registro de la Junta Electoral Central es oficial, pero su web no admite consultas automáticas y no se fuerza.</p>
+      </details>
       <details class="plegable" id="correcciones-errores">
       <summary>Cómo se cuentan las correcciones de errores</summary>
       <p>Son las correcciones de errores y de erratas de la sección I del BOE. Cada una se enlaza con la norma que corrige por su título oficial completo y su órgano, y no por el número: un mismo número («Ley 3/2025») lo tienen muchas leyes autonómicas. El órgano de la corrección es el mismo que el de la norma corregida.</p>
@@ -195,6 +204,7 @@
 
       <summary>Correcciones</summary>
       <ul>
+        <li data-tipo="novedad"><strong>5 de diciembre de 2026.</strong> Novedad: «<a href="umbrales.html">Con umbral fijo</a>», una página con tres reglas del funcionamiento de las instituciones medidas con el BOE y el Congreso: los decretos-ley de cada año, si el CGPJ y el Tribunal Constitucional se renuevan a tiempo y los cambios en la ley electoral a menos de un año de unas elecciones generales. Cada una dice si está por encima o por debajo de un umbral fijo, el mismo para cualquier gobierno, y cuántas veces se superó en toda la serie. El método, en <a href="#umbrales">«Cómo se calculan los umbrales»</a>.</li>
         <li data-tipo="correccion"><strong>30 de noviembre de 2026.</strong> Las cifras de los decretos-ley no sumaban el total. La portada daba 76 decretos-ley, 53 convalidados y 14 derogados, sin decir nada de los 9 restantes, y «La legislatura» hablaba de 5 sin votación publicada: faltaban los cuatro últimos (42 a 45/2026), publicados después de la última consulta al Congreso. Ahora las dos páginas dicen que de 9 aún no hay votación publicada.</li>
         <li data-tipo="mejora"><strong>30 de noviembre de 2026.</strong> Los gráficos escriben los números como el resto de la web: «1.000» y «2,5», en lugar del formato inglés «1,000» y «2.5».</li>
         <li data-tipo="novedad"><strong>29 de noviembre de 2026.</strong> «La legislatura» empieza con «La legislatura en pocas frases»: una frase por apartado (quién decidió, decretos-ley por año, lo publicado desde la disolución, Presupuestos, decretos-ley derogados y tramitados como ley, Senado, entrada en vigor y qué pasó después), cada una con un enlace a su apartado. Las frases se escriben solas con las mismas cifras de la página, sin IA, y una frase sin datos no sale. Es nuevo el tramo desde la disolución de las Cortes (el 6 de octubre de 2026) hasta el último día publicado: 18 decretos-ley y 142 reales decretos en 54 días. Las frases no comparan con otras legislaturas ni explican por qué cambian las cifras, y lo dicen.</li>

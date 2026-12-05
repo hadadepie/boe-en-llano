@@ -4,6 +4,15 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 05/12/2026
+**«Con umbral fijo», nueva página de la web** (`web/umbrales.html`, `umbrales.js`). Lleva a la web los tres
+indicadores de `alerta/` con el lenguaje que eligió la autora: cada uno dice «por encima» o «por debajo del umbral» y
+cuántas veces se superó en toda la serie, sin «alerta», «rojo» ni estado general. `boe.exportar.leer_umbrales` pasa
+de `datos/alerta/alerta.json` a `web/datos/umbrales.json` solo lo necesario (votaciones en cifras agregadas, sin el
+sentido de cada grupo). Enlace en el menú de todas las páginas, en la portada y en la Guía; método en «Cómo se ha
+hecho» y novedad en «Correcciones». La Action recalcula `alerta/` cada domingo antes de exportar; si falla una
+fuente, la web sigue con lo de la semana anterior. Estilos de la maqueta pasados a `estilos.css` (la CSP no admite
+estilos ni scripts en línea).
+
 **Alerta democrática, prueba de concepto** (`alerta/`, aparte de la web). Sale de la propuesta externa del 30/11
 (`CONTEXTO.md`), quedándose solo con lo que dicen las fuentes oficiales. Senado, Tribunal Constitucional, CGPJ/CENDOJ y
 Junta Electoral Central pasan a contar como fuentes oficiales en `CLAUDE.md` y en la skill `revisar`. Tres
