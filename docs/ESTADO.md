@@ -39,9 +39,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    es aplicar»).
    - Fase 1 hecha (29/11/2026). Falta: que la autora revise las frases de «lo esencial» y «lo que no dice», y el mismo
      patrón en `dinero.html` y `tribunales.html`.
-   - **Fase 2, a quién obliga y quién la aplica, más el explicador «¿Quién decide qué?» (backlog 2.5). Por aquí se
-     sigue.** Hecho (05/12/2026): decisiones de la autora (`docs/borrador-competencias.md`, apartado 5) y pregunta
-     «¿A quién obliga y quién la aplica?» en la ficha (subido; sale con la próxima publicación). Falta: el explicador en `guia.html`.
+   - Fase 2 hecha (05/12/2026): «¿A quién obliga y quién la aplica?» en la ficha y el explicador «¿Quién decide qué?»
+     (`guia.html#g-decide`, backlog 2.5). **Falta que la autora revise el explicador** (escrito a mano desde la
+     Constitución, la Ley de Bases del Régimen Local y la de Haciendas Locales). **Siguiente: fase 3.**
    - Fase 3: «¿Se ha desarrollado?» (plazos que pide la norma frente a lo que llegó, y evaluaciones oficiales).
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2

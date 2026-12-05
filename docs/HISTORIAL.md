@@ -4,6 +4,13 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 05/12/2026
+**Explicador «¿Quién decide qué?»** (`web/guia.html#g-decide`, backlog 2.5, pieza 2): qué hacen el Estado, las
+comunidades y los ayuntamientos en los 8 temas de la web, con el artículo de cada casilla (Constitución 81, 133, 148,
+149, 156, 161 y DA 1.ª; Ley de Bases del Régimen Local 7.4, 25.2 y 26.1; Haciendas Locales 59), comprobado contra el
+texto consolidado del BOE. Sorpresa: el 25.2 llega ya a la letra q) (Ley 4/2026, discapacidad). `revisor` quitó lo
+que iba más allá de la letra (p. ej. «el País Vasco y Navarra tienen un régimen propio», que la DA 1.ª no dice).
+Enlaces desde la ficha y la guía; novedad en «Correcciones». Pendiente de la revisión de la autora.
+
 **Fase 2 en la web: «¿A quién obliga y quién la aplica?»**, pregunta nueva de la ficha en dos capas (lo esencial;
 en el detalle, el motivo, el «Ámbito de aplicación» copiado, cada regla del 149 con su matiz, el aviso de «depende» y
 «Lo que este dato no dice»). `boe.guardar.derivados_de_texto` calcula el campo `competencias` (también en la Action)

@@ -433,6 +433,10 @@ a.antetitulo-impacto:hover, a.antetitulo-impacto:focus-visible { text-decoration
 .tabla-legislatura { border-collapse: collapse; font-size: .88rem; font-variant-numeric: tabular-nums; margin: 6px 0; }
 .tabla-legislatura th, .tabla-legislatura td { padding: 4px 10px; border-bottom: 1px solid var(--linea); text-align: left; white-space: nowrap; }
 .tabla-legislatura .fila-derogado td { color: var(--voto-no); }
+/* ¿Quién decide qué? (guia.html): textos largos en las casillas. */
+.tabla-decide th, .tabla-decide td { white-space: normal; vertical-align: top; line-height: 1.4; }
+.tabla-decide tbody th { min-width: 8em; }
+.tabla-decide td { min-width: 14em; }
 
 /* ======================================================================
    Versión ligera: navegación entre páginas, ficha en cuatro preguntas,

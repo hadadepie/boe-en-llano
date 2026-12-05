@@ -885,6 +885,7 @@ function preguntaQuienAplica(n) {
   if (q.aviso) detalle.push(el("p", { clase: "nota", texto: q.aviso }));
   detalle.push(el("p", { clase: "no-dice" }, el("span", { clase: "no-dice-etiqueta", texto: "Lo que este dato no dice: " }),
     "es lo que afirma la propia norma, leído con reglas fijas y sin IA. Una comunidad autónoma puede discutirlo y el Tribunal Constitucional puede decir otra cosa. No dice qué organismo concreto la gestiona en cada sitio ni el papel de los ayuntamientos. ",
+    el("a", { href: "guia.html#g-decide", texto: "Quién decide qué, por temas" }), " · ",
     el("a", { href: "como.html#competencias", texto: "Cómo se calcula" }), "."));
   return pregunta("¿A quién obliga y quién la aplica?", respuesta, detalle);
 }
