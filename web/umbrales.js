@@ -41,15 +41,20 @@ function graficoUmbral(clave, etiquetas, valores, umbral, serie, horizontal = fa
   });
 }
 
+// Una lista de años o casos: «: 1977, 1978.» o nada si está vacía (sin «: .»).
+const listaAnios = (xs) => (xs.length ? `: ${xs.join(", ")}.` : ".");
+
+// Cada bloque sin datos se queda oculto y no sale en el resumen (devuelve null).
 function pintarDecretos(D, hoy) {
+  if (!D || !D.serie || !D.serie.length) return null;
   const anio = Number(hoy.slice(0, 4));
   const actual = (D.serie.find((f) => f.anio === anio) || { n: 0 }).n;
   const encima = D.serie.filter((f) => f.n > D.umbral);
   marcador("marcador-decretos", D.encima);
   $("esencial-decretos").textContent = `En ${anio} el BOE ha publicado ${plural(actual, "real decreto-ley", "reales decretos-ley")} ` +
     `(hasta el ${fechaNumerica(hoy)}). El umbral es de ${decimalEs(D.umbral)} al año.`;
-  $("historia-decretos").textContent = `Desde ${D.serie[0].anio}, ${miles(encima.length)} de ${miles(D.serie.length)} años han pasado del umbral: ` +
-    `${encima.map((f) => f.anio).join(", ")}.`;
+  $("historia-decretos").textContent = `Desde ${D.serie[0].anio}, ${miles(encima.length)} de ${miles(D.serie.length)} años han pasado del umbral` +
+    listaAnios(encima.map((f) => f.anio));
   if (window.Chart) graficoUmbral("grafico-umbral-decretos", D.serie.map((f) => f.anio), D.serie.map((f) => f.n), D.umbral, "Decretos-ley");
   tablaUmbral("tabla-umbral-decretos", ["Año", "Decretos-ley", "Números sin encontrar en el BOE"],
     [...D.serie].reverse().map((f) => [String(f.anio), miles(f.n), f.faltan.join(", ")]));
@@ -62,16 +67,20 @@ const nombreOrgano = (f) => (f.organo === "CGPJ" ? "CGPJ" :
   `Tribunal Constitucional, tercio ${f.serie === "Gobierno y CGPJ" ? "del Gobierno y el CGPJ" : `del ${f.serie}`}`);
 
 function pintarOrganos(O) {
+  if (!O || !O.filas || !O.filas.length) return null;
   const pendiente = O.filas.filter((f) => f.pendiente).sort((a, b) => b.dias_retraso - a.dias_retraso)[0];
   const pasadas = O.filas.filter((f) => !f.pendiente);
   const largas = pasadas.filter((f) => f.dias_retraso > UMBRAL_DIAS);
-  const desde = Math.min(...pasadas.map((f) => Number(f.renovado.slice(0, 4))));
   marcador("marcador-organos", O.encima);
   $("esencial-organos").textContent = pendiente
     ? `${nombreOrgano(pendiente)}: el mandato venció el ${fechaNumerica(pendiente.fin_mandato)} y lleva ${plural(pendiente.dias_retraso, "día", "días")} sin renovarse. El umbral es de un año.`
     : "Ningún mandato del CGPJ ni del Tribunal Constitucional está vencido sin renovar. El umbral es de un año.";
-  $("historia-organos").textContent = `De las ${miles(pasadas.length)} renovaciones medidas desde ${desde}, ${miles(largas.length)} llegaron con más de un año de retraso; ` +
-    `la más larga, ${plural(Math.max(...pasadas.map((f) => f.dias_retraso)), "día", "días")}.`;
+  // Sin renovaciones pasadas, Math.min/max darían «Infinity»: se dice que aún no hay serie.
+  $("historia-organos").textContent = pasadas.length
+    ? `De las ${miles(pasadas.length)} renovaciones medidas desde ${Math.min(...pasadas.map((f) => Number(f.renovado.slice(0, 4))))}, ` +
+      `${miles(largas.length)} llegaron con más de un año de retraso; ` +
+      `la más larga, ${plural(Math.max(...pasadas.map((f) => f.dias_retraso)), "día", "días")}.`
+    : "Todavía no hay renovaciones pasadas medidas con las que comparar.";
   const etiqueta = (f) => `${f.organo === "CGPJ" ? "CGPJ" : `TC, ${f.serie}`} (${f.fin_mandato.slice(0, 4)})`;
   if (window.Chart) graficoUmbral("grafico-umbral-organos", O.filas.map(etiqueta), O.filas.map((f) => f.dias_retraso), UMBRAL_DIAS, "Días de retraso", true);
   tablaUmbral("tabla-umbral-organos", ["Órgano", "Fin del mandato", "Renovado", "Días de retraso", "BOE"],
@@ -84,13 +93,15 @@ function pintarOrganos(O) {
 }
 
 function pintarReglas(R) {
+  if (!R || !R.filas || !R.filas.length) return null;
   const filas = R.filas, cerca = filas.filter((f) => f.cerca), ultima = filas[filas.length - 1];
+  const desde = filas[0].vigor.slice(0, 4);
   const v = ultima.votacion;
   marcador("marcador-reglas", R.encima);
   $("esencial-reglas").textContent = `La última reforma de la ley electoral, la ${ultima.norma}, entró en vigor el ${fechaNumerica(ultima.vigor)}` +
     (ultima.elecciones ? `: ${plural(ultima.dias_antes, "día", "días")} antes de las elecciones generales del ${fechaNumerica(ultima.elecciones)}.` : ", y no ha habido elecciones generales después.") +
     " El umbral es de un año." + (v ? ` Se aprobó con ${miles(v.a_favor)} votos a favor de 350.` : "");
-  $("historia-reglas").textContent = `Desde 1985, ${miles(cerca.length)} de las ${miles(filas.length)} reformas de la ley electoral entraron en vigor a menos de un año de unas generales.`;
+  $("historia-reglas").textContent = `Desde ${desde}, ${miles(cerca.length)} de las ${miles(filas.length)} reformas de la ley electoral entraron en vigor a menos de un año de unas generales.`;
   const corta = (n) => n.replace(/^Ley Orgánica (\d+\/\d{4}).*/, "LO $1");
   if (window.Chart) graficoUmbral("grafico-umbral-reglas", filas.map((f) => corta(f.norma)), filas.map((f) => f.dias_antes ?? 0), UMBRAL_DIAS, "Días antes de las elecciones generales");
   tablaUmbral("tabla-umbral-reglas", ["Norma", "En vigor", "Elecciones siguientes", "Días antes", "Votación final (solo XV)"],
@@ -101,11 +112,11 @@ function pintarReglas(R) {
   $("reglas").hidden = false;
   return { id: "reglas", titulo: "Ley electoral y elecciones", encima: R.encima,
     cifra: ultima.elecciones ? `${plural(ultima.dias_antes, "día", "días")} antes de unas generales` : "Sin elecciones después",
-    serie: `${miles(cerca.length)} de ${miles(filas.length)} reformas desde 1985` };
+    serie: `${miles(cerca.length)} de ${miles(filas.length)} reformas desde ${desde}` };
 }
 
 function pintarResumen(tarjetas) {
-  $("resumen-umbrales").replaceChildren(...tarjetas.map((t) => el("a", { href: `#${t.id}`, clase: "tarjeta-umbral" },
+  $("resumen-umbrales").replaceChildren(...tarjetas.filter(Boolean).map((t) => el("a", { href: `#${t.id}`, clase: "tarjeta-umbral" },
     el("span", { clase: "tarjeta-umbral-titulo", texto: t.titulo }),
     el("strong", { texto: t.cifra }),
     el("span", { clase: `marcador-umbral ${t.encima ? "encima" : "debajo"}`, texto: textoMarcador(t.encima) }),
@@ -121,9 +132,9 @@ async function cargarUmbrales() {
 }
 
 function pintarPaginaUmbrales(U) {
-  $("umbrales-sin-datos").hidden = !!U;
-  if (!U) return;
-  pintarResumen([pintarDecretos(U.decretos, U.calculado), pintarOrganos(U.organos), pintarReglas(U.reglas)]);
+  const tarjetas = U ? [pintarDecretos(U.decretos, U.calculado), pintarOrganos(U.organos), pintarReglas(U.reglas)] : [];
+  $("umbrales-sin-datos").hidden = tarjetas.some(Boolean);
+  pintarResumen(tarjetas);
 }
 
 window.PAGINA = {
