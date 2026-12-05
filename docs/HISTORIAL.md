@@ -4,6 +4,10 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 05/12/2026
+**`docs/ESTADO.md` acortado** (9.666 → 5.205 caracteres) para que llegue entero al arrancar una sesión de Claude: antes se
+cortaba y no llegaba «Cuidado», que ahora va primero. Fuera los pasos ya hechos; el detalle (cálculos a mano anuales,
+recálculo de `alerta/` en la Action, decisiones de «Con umbral fijo» y `censo_madrid/`, dos rarezas), a `docs/REFERENCIA.md`.
+
 **«Con umbral fijo», nueva página de la web** (`web/umbrales.html`, `umbrales.js`). Lleva a la web los tres
 indicadores de `alerta/` con el lenguaje que eligió la autora: cada uno dice «por encima» o «por debajo del umbral» y
 cuántas veces se superó en toda la serie, sin «alerta», «rojo» ni estado general. `boe.exportar.leer_umbrales` pasa
