@@ -43,7 +43,7 @@ quedan congelados: cualquier cambio sube la versión y se anota abajo con su mot
   350), la mayoría que piden la reforma de la Constitución (art. 167) y la elección de magistrados del Constitucional
   y vocales del CGPJ.
 - **Base histórica**: desde 1985, 14 de las 26 reformas entraron en vigor menos de un año antes de unas generales,
-  con gobiernos de todo tipo. El rojo es, por tanto, frecuente: marca una práctica habitual, no una excepción.
+  con gobiernos de todo tipo. El rojo es, por tanto, frecuente: marca una práctica habitual, no una excepción. La autora decidió mantener la regla así (05/12/2026).
 - **Lo que no dice**: cuenta cualquier cambio, también los técnicos, y no dice si la reforma afectó a esas
   elecciones. Una ley orgánica solo necesita 176 votos, así que aprobarla con menos de 210 no es irregular.
 

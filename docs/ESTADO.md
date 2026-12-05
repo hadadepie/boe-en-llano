@@ -26,9 +26,9 @@ HISTORIAL y su README). Primer cruce hecho (generales 2023); sus resultados se q
 
 También aparte, `alerta/` es la prueba de concepto de la alerta democrática (05/12/2026): decretos-ley por año,
 renovación del CGPJ y del Constitucional, y reformas de la LOREG, solo con el BOE y el Congreso. Está en
-alerta (decretos-ley y reformas de la LOREG en rojo; libro de códigos 0.2). Página local, sin publicar. Pendiente de
-la autora: si el rojo de «Reglas del juego» sirve, dado que lo cumplen 14 de 26 reformas desde 1985; si se publica
-y dónde; y qué hacer con la propuesta externa (`CONTEXTO.md`, opciones 1 a 3).
+alerta (decretos-ley y reformas de la LOREG en rojo; libro de códigos 0.2). Página local, sin publicar. La regla de
+«Reglas del juego» se queda como está aunque la cumplan 14 de 26 reformas desde 1985 (decisión de la autora, 05/12/2026).
+Pendiente: si se publica y dónde, y qué hacer con la propuesta externa (`CONTEXTO.md`, opciones 1 a 3).
 
 ## Siguientes pasos (en este orden)
 
