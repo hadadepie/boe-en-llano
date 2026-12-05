@@ -12,7 +12,7 @@ entero al empezar. El resto se consulta solo cuando hace falta, buscando por enc
 ## Dónde está todo
 
 Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 05/12/2026,
-`origin/main` = `25a1361`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
+`origin/main` = `70f59e6`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
 publicó la semana del 23 al 28/11, pero no lo subido después (el recorrido y su tira, las correcciones del BOE
 enlazadas, la entrada en vigor calculada, las dos capas, «La legislatura en pocas frases»). Se publica con la Action a
 mano en «Solo publicar» o con la del domingo 6/12. 351 pruebas (05/12/2026: 338 pasan; 13 se saltan sin Node y en la
@@ -28,7 +28,11 @@ También aparte, `alerta/` es la prueba de concepto de la alerta democrática (0
 renovación del CGPJ y del Constitucional, y reformas de la LOREG, solo con el BOE y el Congreso. Está en
 alerta (decretos-ley y reformas de la LOREG en rojo; libro de códigos 0.2). Página local, sin publicar. La regla de
 «Reglas del juego» se queda como está aunque la cumplan 14 de 26 reformas desde 1985 (decisión de la autora, 05/12/2026).
-Pendiente: si se publica y dónde, y qué hacer con la propuesta externa (`CONTEXTO.md`, opciones 1 a 3).
+Maqueta para la web en `alerta/maqueta.html` (vista previa «maqueta», puerto 8011): página propia «Con umbral fijo»,
+aprobada por la autora (05/12/2026) con lenguaje neutral («Por encima / por debajo del umbral», sin «alerta», «rojo» ni
+estado general). Para publicarla falta: script en un `.js` propio (CSP), entradas en «Cómo se ha hecho» y
+«Correcciones», y que la Action regenere `datos/alerta/`. Pendiente también qué hacer con la propuesta externa
+(`CONTEXTO.md`, opciones 1 a 3).
 
 ## Siguientes pasos (en este orden)
 

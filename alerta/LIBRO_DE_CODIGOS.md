@@ -59,6 +59,10 @@ quedan congelados: cualquier cambio sube la versión y se anota abajo con su mot
 - **Vigilancia**: uno en rojo.
 - **Sin alerta**: ninguno en rojo.
 
+En la web (decisión de la autora, 05/12/2026) no se usan «alerta», «vigilancia» ni «rojo», y no hay estado general:
+cada indicador dice «Por encima del umbral» o «Por debajo del umbral» y cuántas veces se superó en toda la serie. La
+regla general queda solo aquí y en «Cómo se ha hecho».
+
 ## Cambios
 - 0.1 (05/12/2026): primera versión, sobre la propuesta del 30/11/2026.
 - 0.2 (05/12/2026): «Reglas del juego» pasa de la regla de la propuesta («sin ningún grupo de la oposición»), que
