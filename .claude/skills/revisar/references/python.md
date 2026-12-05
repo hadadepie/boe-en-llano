@@ -11,7 +11,8 @@ ruidoso para la Action. Lo segundo es preferible.
   nuevo, sin pausa ni reintento, es hallazgo: el BOE devuelve 502 en descargas largas y el Congreso corta
   conexiones.
 - `https://` y certificados verificados (nada de `verify=False`); solo dominios oficiales (BOE, Congreso, Senado,
-  Hacienda/IGAE). Lo comprueba `tests/test_seguridad.py`.
+  Hacienda/IGAE, Interior en `infoelectoral.interior.gob.es`, Ayuntamiento de Madrid en `datos.madrid.es`). Lo comprueba `tests/test_seguridad.py` para
+  `web/datos/`.
 - **No descargar dos veces**: lo crudo se guarda en `datos/crudo/…` y, si existe, se lee de ahí. Mira que el
   nuevo código compruebe el archivo antes de pedir y que un 404 «temporal» (consolidada reciente) no se guarde
   como definitivo.

@@ -53,7 +53,7 @@ DISTRITOS = {
 }
 
 _sesion = requests.Session()
-_sesion.headers["User-Agent"] = "boe-en-llano/censo-madrid (investigacion academica)"
+_sesion.headers["User-Agent"] = "boe-en-llano/0.1 (proyecto educativo)"
 
 
 def _get(url: str, timeout: int = 120) -> requests.Response:
@@ -112,8 +112,10 @@ def elegir_padron(anno: str, recursos: list[dict]) -> tuple[str, str]:
 CAMPOS_09 = {
     "provincia": (12, 13), "municipio": (14, 16), "distrito": (17, 18),
     "seccion": (19, 22), "mesa": (23, 23), "censo_ine": (24, 30),
-    "participacion_2": (59, 65),
+    "blancos": (66, 72), "nulos": (73, 79), "candidaturas": (80, 86),
 }
+# Las posiciones 52-65 son los avances de participación (votantes a media jornada),
+# no el total: los votantes finales son blancos + nulos + votos a candidaturas.
 
 
 def parsear_registro_09(texto: str) -> list[dict]:
@@ -122,8 +124,9 @@ def parsear_registro_09(texto: str) -> list[dict]:
         if len(linea) < 86:
             continue
         f = {k: linea[a - 1:b] for k, (a, b) in CAMPOS_09.items()}
-        for k in ("censo_ine", "participacion_2"):
+        for k in ("censo_ine", "blancos", "nulos", "candidaturas"):
             f[k] = int(f[k]) if f[k].strip().isdigit() else 0
+        f["votantes"] = f["blancos"] + f["nulos"] + f["candidaturas"]
         filas.append(f)
     return filas
 
@@ -146,7 +149,7 @@ def electores_madrid(mesas: list[dict]) -> dict[tuple[int, int], dict]:
             continue
         clave = (int(m["distrito"]), int(m["seccion"]))
         agg[clave]["electores_cer"] += m["censo_ine"]
-        agg[clave]["votantes"] += m["participacion_2"]
+        agg[clave]["votantes"] += m["votantes"]
         agg[clave]["mesas"] += 1
     if not agg:
         raise SystemExit("No hay mesas del municipio de Madrid en el fichero.")
@@ -275,9 +278,10 @@ def informe(por_distrito, secciones, sin_pareja, meta: dict) -> str:
         "|---|---:|---:|---:|---:|---:|",
     ]
     for d in por_distrito:
+        ratio = f"{d['ratio']:.4f}" if d["ratio"] is not None else "sin dato"
+        part = f"{d['participacion']:.1%}" if d["participacion"] is not None else "sin dato"
         lineas.append(f"| {d['distrito']:02d} {d['nombre']} | {_miles(d['electores_cer'])} | "
-                      f"{_miles(d['espanoles_18_mas'])} | {d['ratio']:.4f} | "
-                      f"{d['participacion']:.1%} | {d['secciones_atipicas']} |")
+                      f"{_miles(d['espanoles_18_mas'])} | {ratio} | {part} | {d['secciones_atipicas']} |")
     lineas += [
         "",
         "## Lo que este dato no dice",

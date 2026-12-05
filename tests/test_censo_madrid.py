@@ -5,8 +5,11 @@ from censo_madrid import validar as v
 
 
 def _linea_09(dist, secc, mesa, censo, votantes, mun="079"):
+    """Registro 09: los avances (52-65) llevan un valor distinto para comprobar que no se usan."""
+    blancos, nulos = 10, 5
     s = "02202307" + "1" + "12" + "28" + mun + f"{dist:02d}{secc:04d}" + mesa
-    s += f"{censo:07d}" + "0" * 28 + f"{votantes:07d}" + "0" * 21
+    s += f"{censo:07d}" + "0" * 21 + f"{votantes // 3:07d}" + f"{votantes // 2:07d}"
+    s += f"{blancos:07d}{nulos:07d}{votantes - blancos - nulos:07d}"
     return s.ljust(101)
 
 
@@ -33,6 +36,7 @@ def _padron_csv():
 def test_cruce_completo(tmp_path):
     electores = v.electores_madrid(v.leer_mesas(_zip_mesas(tmp_path)))
     assert sum(e["electores_cer"] for e in electores.values()) == 3700
+    assert electores[(1, 1)]["votantes"] == 820  # votantes finales, no el avance de las 18:00
     padron = v.espanoles_adultos(v.leer_padron(_padron_csv()))
     assert padron[(1, 1)] == 1200  # los menores no cuentan
     dist, secc, sin_pareja = v.indicadores(electores, padron)
@@ -50,6 +54,14 @@ def test_suprime_celdas_pequenas():
     _, secc, _ = v.indicadores(e, {(1, 1): 6, (1, 2): 910})
     assert secc[0]["electores_cer"] is None and secc[0]["ratio"] is None
     assert secc[1]["electores_cer"] == 900
+
+
+def test_informe_distrito_sin_electores():
+    dist = [{"distrito": 1, "nombre": "Centro", "secciones": 1, "electores_cer": 0, "espanoles_18_mas": 0,
+             "votantes": 0, "secciones_atipicas": 0, "ratio": None, "participacion": None}]
+    texto = v.informe(dist, [], [], {"eleccion": "generales", "anno": "2023", "mes": "07",
+                                     "padron": "prueba", "umbral_z": 3.5})
+    assert "sin dato" in texto
 
 
 def test_padron_utf8_y_columna_corta():
