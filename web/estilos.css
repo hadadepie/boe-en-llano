@@ -841,8 +841,9 @@ html { scroll-padding-top: calc(var(--alto-cabecera, 0px) + 12px); }
 .marcador-umbral { display: inline-block; vertical-align: middle; margin-left: 8px; font-size: .8rem; font-weight: 600;
   padding: 2px 10px; border-radius: 999px; }
 .marcador-umbral:empty { display: none; }
-.marcador-umbral.encima { color: var(--pendiente); background: var(--pendiente-fondo); }
-.marcador-umbral.debajo { color: var(--ok); background: var(--ok-fondo); }
+/* El mismo color neutro para «por encima» y «por debajo»: los distingue el texto, no un verde/ámbar de bueno/malo. */
+.marcador-umbral.encima, .marcador-umbral.debajo { color: var(--tinta); background: var(--superficie-2);
+  border: 1px solid var(--borde); }
 .base-historica { font-size: .92rem; color: var(--tinta-2); margin: 4px 0 10px; }
 .resumen-umbrales { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 12px 0 4px; }
 .tarjeta-umbral { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; text-decoration: none; color: inherit;
