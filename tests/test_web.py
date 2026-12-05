@@ -155,6 +155,8 @@ def test_vistazo_tiene_las_seis_tarjetas_con_indice():
     for i in ids:
         assert f'href="#{i}"' in html, i
     assert " style=" not in html and "<script>" not in html
+    # Las tarjetas 1 y 2 las pinta funciona.js (ver test_funciona_...).
+    assert 'class="funciona-elige"' in html and 'class="funciona-ley"' in html
     # El aviso de la tarjeta «quién decide qué» lo pinta decide.js (ver test_decide_...).
     assert 'Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.' in (WEB / "decide.js").read_text(encoding="utf-8")
 
@@ -172,3 +174,36 @@ def test_decide_selector_en_guia_y_vistazo():
     guia = (WEB / "guia.html").read_text(encoding="utf-8")
     m = re.search(r'<details class="mas-detalle">\s*<summary>Ver la tabla completa con artículos</summary>(.*?)</details>', guia, re.S)
     assert m and "tabla-decide" in m.group(1)
+
+
+def test_funciona_js_se_carga_en_guia_y_vistazo_antes_que_su_script():
+    """funciona.js pinta «¿Quién elige a quién?» y los carriles de ley/decreto-ley en guia.html y vistazo.html."""
+    js = (WEB / "funciona.js").read_text(encoding="utf-8")
+    for texto in ("¿Quién elige a quién?", "Ley o decreto-ley: ¿se vota antes o después?", "EN VIGOR", "VOTO", "Ver el esquema completo →"):
+        assert texto in js, texto
+    assert "En la legislatura" not in js  # la franja de cifras se queda en vistazo
+    for pagina, otro in (("guia.html", "guia.js"), ("vistazo.html", "vistazo.js")):
+        html = (WEB / pagina).read_text(encoding="utf-8")
+        assert re.search(r'src="funciona\.js\?v=\w+"', html), pagina
+        assert html.index("funciona.js") < html.index(otro), pagina
+        assert 'class="funciona-elige"' in html and 'class="funciona-ley"' in html, pagina
+    vistazo = (WEB / "vistazo.html").read_text(encoding="utf-8")
+    assert 'data-enlace="guia.html#g-actores"' in vistazo and 'id="vistazo-cifras"' in vistazo
+
+
+def test_guia_empieza_por_las_imagenes_y_pliega_los_esquemas():
+    """Orden de la guía: g-funciona, g-decide, g-actores, g-preguntas; los tres esquemas, dentro del details; la tabla, plegada."""
+    guia = (WEB / "guia.html").read_text(encoding="utf-8")
+    pos = [guia.index(f'<h2 id="{i}"') for i in ("g-funciona", "g-decide", "g-actores", "g-preguntas")]
+    assert pos == sorted(pos)
+    assert guia.index('href="#g-funciona"') < guia.index('href="#g-decide"') < guia.index('href="#g-preguntas"')
+    assert 'href="#g-actores">Quién es quién' not in guia
+    assert 'data-enlace="#g-actores"' in guia
+    m = re.search(r'<details class="mas-detalle" id="g-actores-detalle">(.*?)</details>\s*</section>', guia, re.S)
+    assert m, "falta #g-actores-detalle"
+    for titulo in ("1. Quién elige a quién", "2. Tres caminos para llegar al BOE", "3. Quién puede llevar una norma a los tribunales"):
+        assert titulo in m.group(1), titulo
+    assert "tabla-decide" not in m.group(1)
+    t = re.search(r'<details class="mas-detalle">\s*<summary>Ver la tabla completa con artículos</summary>(.*?)</details>', guia, re.S)
+    assert t and "tabla-decide" in t.group(1)
+    assert "abrirHasta" in (WEB / "guia.js").read_text(encoding="utf-8")

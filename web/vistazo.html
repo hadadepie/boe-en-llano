@@ -27,6 +27,7 @@
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="app.js?v=2319a2e1db" defer></script>
   <script src="informe.js?v=deccc6880f" defer></script>
+  <script src="funciona.js?v=699d5dc495" defer></script>
   <script src="decide.js?v=04f9ed0493" defer></script>
   <script src="vistazo.js?v=e2efabca28" defer></script>
 </head>
@@ -67,49 +68,11 @@
     </nav>
 
     <section id="v-elige" class="vistazo-tarjeta" aria-labelledby="v-quien">
-      <h2 id="v-quien" class="vistazo-pregunta">¿Quién elige a quién?</h2>
-      <p class="vistazo-idea">Tu voto elige las Cortes; el Congreso elige al presidente del Gobierno; lo que aprueban sale en el BOE, y los tribunales pueden anularlo.</p>
-      <div class="vistazo-dibujo" role="group" aria-label="Cadena de cinco pasos: tú votas en las elecciones generales; las Cortes (Congreso y Senado) votan las leyes; el Gobierno, que elige el Congreso, aprueba decretos y órdenes; el BOE publica todo, y sin publicarse ninguna norma se puede aplicar; los tribunales pueden anular una norma que no respete la Constitución o la ley.">
-        <ol class="vistazo-cadena">
-          <li class="vistazo-paso rol-ciudadania"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg><strong class="vistazo-palabra">Tú</strong><span class="vistazo-linea">Votas en las elecciones generales.</span></li>
-          <li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
-          <li class="vistazo-paso rol-cortes"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.5 7H3.5z"/></svg><strong class="vistazo-palabra">Las Cortes</strong><span class="vistazo-linea">Congreso y Senado votan las leyes.</span></li>
-          <li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
-          <li class="vistazo-paso rol-gobierno"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><strong class="vistazo-palabra">El Gobierno</strong><span class="vistazo-linea">El Congreso elige al presidente. El Gobierno aprueba decretos y órdenes.</span></li>
-          <li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
-          <li class="vistazo-paso rol-boe"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><strong class="vistazo-palabra">El BOE</strong><span class="vistazo-linea">Todo se publica aquí. Sin publicarse, ninguna norma se puede aplicar.</span></li>
-          <li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
-          <li class="vistazo-paso rol-justicia"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg><strong class="vistazo-palabra">Los tribunales</strong><span class="vistazo-linea">Pueden anular una norma que no respete la Constitución o la ley.</span></li>
-        </ol>
-      </div>
-      <p class="vistazo-nota">El Rey firma las leyes y los decretos, pero no decide lo que dicen. Las comunidades autónomas tienen su propia cadena.</p>
-      <p class="vistazo-enlace"><a href="guia.html#g-actores">Ver el esquema completo →</a></p>
+      <div class="funciona-elige" data-enlace="guia.html#g-actores"></div>
     </section>
 
     <section id="v-ley" class="vistazo-tarjeta" aria-labelledby="v-orden">
-      <h2 id="v-orden" class="vistazo-pregunta">Ley o decreto-ley: ¿se vota antes o después?</h2>
-      <p class="vistazo-idea">Una ley se vota antes de entrar en vigor. Un decreto-ley entra en vigor primero y se vota después.</p>
-      <div class="vistazo-dibujo vistazo-carriles">
-        <div class="vistazo-carril " role="group" aria-label="Ley: primero la propuesta del Gobierno o de los grupos, después el voto del Congreso y el Senado, con enmiendas, y por último la entrada en vigor al publicarse en el BOE.">
-          <p class="vistazo-carril-nombre">Ley</p>
-          <ol class="vistazo-fichas">
-            <li class="vistazo-ficha vistazo-neutra"><strong>Propuesta</strong><span>del Gobierno o de los grupos</span></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-voto"><strong>VOTO</strong><span>Congreso y Senado, con enmiendas</span></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-vigor"><strong>EN VIGOR</strong><span>se publica en el BOE</span></li>
-          </ol>
-        </div>
-        <div class="vistazo-carril " role="group" aria-label="Decreto-ley: primero el Gobierno, por urgencia; después la entrada en vigor al publicarse en el BOE; y al final el voto del Congreso, en 30 días hábiles: sí o no, sin cambiarlo.">
-          <p class="vistazo-carril-nombre">Decreto-ley</p>
-          <ol class="vistazo-fichas">
-            <li class="vistazo-ficha vistazo-neutra"><strong>Gobierno</strong><span>por urgencia</span></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-vigor"><strong>EN VIGOR</strong><span>se publica en el BOE</span></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-voto"><strong>VOTO</strong><span>el Congreso, en 30 días hábiles: sí o no, sin cambiarlo</span></li>
-          </ol>
-        </div>
-        <div class="vistazo-carril vistazo-carril-chico" role="group" aria-label="Real decreto u orden: el Gobierno o el ministerio lo aprueba y entra en vigor al publicarse en el BOE; sin votación.">
-          <p class="vistazo-carril-nombre">Real decreto u orden</p>
-          <ol class="vistazo-fichas">
-            <li class="vistazo-ficha vistazo-neutra"><strong>Gobierno o ministerio</strong></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-vigor"><strong>EN VIGOR</strong><span>se publica en el BOE</span></li>
-          </ol>
-          <p class="vistazo-etiqueta">sin votación</p>
-        </div>
-      </div>
+      <div class="funciona-ley"></div>
 
       <div id="vistazo-cifras" class="vistazo-cifras" hidden>
         <h3 id="vistazo-subtitulo" class="vistazo-subtitulo">En la legislatura</h3>

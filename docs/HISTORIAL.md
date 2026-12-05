@@ -21,7 +21,9 @@ lo que muestra.
 **Correcciones**: entrada nueva en «Correcciones» de `como.html` (06/12/2026). Revisión de `revisor`: sin hallazgos
 graves; «30 días hábiles» se mantiene (decisión del 24/11).
 
-Pruebas: 357 pasan, 16 se saltan.
+**Guía reordenada**: empieza por «Cómo funciona, en tres imágenes» (tarjetas «¿Quién elige a quién?» y «Ley o decreto-ley», ahora en `web/funciona.js`, compartido con vistazo), luego «¿Quién decide qué?» y «¿Quién es quién?» con los tres esquemas plegados (`#g-actores-detalle`; guia.js abre el plegable al llegar al ancla). Sin cambios de texto. Novedad añadida a la entrada del 6/12 de «Correcciones».
+
+Pruebas: 359 pasan, 17 se saltan.
 
 ## Hecho el 05/12/2026
 **Explicador «¿Quién decide qué?»** (`web/guia.html#g-decide`, backlog 2.5, pieza 2): qué hacen el Estado, las
