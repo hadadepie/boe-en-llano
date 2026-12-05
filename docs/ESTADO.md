@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 29/11/2026 (noche). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude): se lee
+Última actualización: 05/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude): se lee
 entero al empezar. El resto se consulta solo cuando hace falta, buscando por encabezado (`grep -n '^#' docs/…`):
 
 | Archivo | Qué tiene |
@@ -11,15 +11,18 @@ entero al empezar. El resto se consulta solo cuando hace falta, buscando por enc
 
 ## Dónde está todo
 
-Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 29/11/2026 noche, nada:
-`origin/main` = `33ec6a8`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
+Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 05/12/2026, nada:
+`origin/main` = `48e2d96`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
 publicó la semana del 23 al 28/11, pero no lo subido después (el recorrido y su tira, las correcciones del BOE
 enlazadas, la entrada en vigor calculada, las dos capas, «La legislatura en pocas frases»). Se publica con la Action a
-mano en «Solo publicar» o con la del domingo 6/12. 333 pruebas (29/11/2026: 320 pasan; 13 se saltan sin Node y en la
+mano en «Solo publicar» o con la del domingo 6/12. 339 pruebas (05/12/2026: 326 pasan; 13 se saltan sin Node y en la
 Action sí corren).
 
 La web tiene 7 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Cómo leer el BOE en llano
 y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en la web».
+
+Aparte de la web, `censo_madrid/` cruza el censo electoral de Madrid con el padrón por sección (05/12/2026, ver
+HISTORIAL y su README). Primer cruce hecho (generales 2023); sus resultados se quedan en local y no se publican.
 
 ## Siguientes pasos (en este orden)
 
@@ -89,6 +92,9 @@ y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en 
 - La autora da el visto bueno a cada subida a GitHub. La Action guarda datos en `main` cada domingo (y si se lanza a
   mano sin «Solo publicar»): antes de subir, `git fetch` y, si hay commits suyos, `git pull --rebase` (sus datos y los
   nuestros no suelen tocar los mismos archivos).
+- `censo_madrid`: infoelectoral (Interior) está tras Cloudflare y responde 403 a la descarga automática; el ZIP de
+  mesas lo baja la autora desde el navegador a `datos/crudo/censo_madrid/` (no saltarse el bloqueo).
+  `datos/censo_madrid/` está en `.gitignore` por decisión suya: no versionar ni publicar esos resultados.
 - En este portátil la consola Bash de Claude Code se colgó con un `ls` (25/11/2026): para procesos largos, PowerShell.
   Python tarda ~80 s en leer los 88 MB de índices de votaciones del Congreso (`datos/crudo/congreso/indices/`);
   `congreso._texto_visible` es demasiado lenta para recorrerlos todos: buscar en el HTML crudo.

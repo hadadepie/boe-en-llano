@@ -3,6 +3,29 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 05/12/2026
+**Censo electoral de Madrid frente al padrón** (`censo_madrid/`, herramienta aparte de la web; commits `4ad42ae` a
+`48e2d96`). Compara por distrito y sección los electores residentes (CER) del fichero de mesas de Interior con los
+españoles de 18 o más empadronados (datos.madrid.es). Solo agregados, supresión de celdas de menos de 10 personas y
+z-score robusto (mediana y MAD, umbral 3,5) para marcar secciones atípicas. Llegó como parche sin probar contra las
+fuentes reales; la revisión y la llamada de prueba encontraron:
+- La participación usaba el segundo avance (posiciones 59-65, las 18:00), no el total: ahora votantes = blancos +
+  nulos + candidaturas. Confirmado con el `FICHEROS.rtf` que va dentro del ZIP.
+- El CERA va al municipio 999, no al distrito 99 (el filtro por municipio ya lo excluía). La sección son tres dígitos
+  más un espacio o letra: se toman los tres dígitos.
+- El padrón trae la edad «100 o +», que se leía como 0 y dejaba fuera a 1.865 centenarios.
+- infoelectoral responde 403 (desafío de Cloudflare) a la descarga automática: el ZIP se baja a mano (README).
+- El padrón se publica mes a mes desde 2014; se usa el de enero del año de la elección.
+
+Primer cruce (generales del 23/07/2023): 2.367.120 electores CER frente a 2.352.243 españoles de 18 o más (ratio
+1,0063; por distrito, de 1,003 a 1,015); 2.450 secciones cruzan, 1 sin pareja; 20 atípicas, casi todas con más
+electores que padrón (hasta +10 %) en Vicálvaro, Hortaleza, Villaverde y Villa de Vallecas. Hipótesis sin comprobar:
+vivienda nueva y mudanzas entre el 1 de enero y el cierre del censo. Como las ratios están muy juntas, |z| > 3,5
+equivale a desviaciones de solo un 3-4 %. Decisión de la autora: los resultados (`datos/censo_madrid/`) no se
+publican ni se versionan (`.gitignore`), porque las cifras por sección marcadas como «atípicas» se prestan a malas
+lecturas. Interior (infoelectoral) y el Ayuntamiento de Madrid (datos.madrid.es) pasan a contar como fuentes
+oficiales en `CLAUDE.md` y en la skill `revisar`.
+
 ## Hecho el 29/11/2026
 «La legislatura en pocas frases» (`legislatura.js`, `frasesLegislatura`): bloque arriba de `legislatura.html`, una
 frase por apartado con enlace (`#informe-meses` es ahora el ancla de «Mes a mes»). Plantillas sobre `informe.json` e
