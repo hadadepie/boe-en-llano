@@ -4,6 +4,24 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 05/12/2026
+**Alerta democrática, prueba de concepto** (`alerta/`, aparte de la web). Sale de la propuesta externa del 30/11
+(`CONTEXTO.md`), quedándose solo con lo que dicen las fuentes oficiales. Senado, Tribunal Constitucional, CGPJ/CENDOJ y
+Junta Electoral Central pasan a contar como fuentes oficiales en `CLAUDE.md` y en la skill `revisar`. Tres
+indicadores con umbrales en `alerta/LIBRO_DE_CODIGOS.md` (v0.1):
+- **Decretos-ley por año** desde 1977, con el buscador del BOE. Las páginas ELI no sirven: en 1977 llegan solo a
+  junio. Coincide año a año con la serie de la propuesta salvo 2026 (45 frente a 41, dato antiguo) y ocho números
+  que el buscador no encuentra. Umbral, percentil 90 de 1983-2015: 21,6. **Rojo**: 45 en 2026.
+- **Renovación del CGPJ** (desde 1996, diez y diez vocales el mismo día) **y del Constitucional** (por tercios desde
+  1995, con la resta del retraso de la LOTC 16.5 desde la LO 8/2010). CGPJ: 2.064 días de retraso entre 2018 y 2024.
+  El tercio del Senado del Constitucional lleva 354 días vencido (16/12/2025), sin alerta hasta pasar de 365.
+- **Reformas de la LOREG** (26, según la consolidada) y, en la XV, su votación por grupos. La regla de la propuesta
+  exige etiquetar gobierno y oposición: sin aplicar.
+
+Estado general: vigilancia. Descartados: V-Dem y RSF (no oficiales) y el discurso de los dirigentes (por decisión
+de la autora, para no interpretar). Junta Electoral Central, CENDOJ y congreso.es responden 403 a las peticiones
+automáticas y no se salta el bloqueo. Los nombramientos se guardan sin nombres de personas. Página local
+`alerta/alerta.html` (vista previa «alerta», puerto 8010) y `tests/test_alerta.py`.
+
 **Censo electoral de Madrid frente al padrón** (`censo_madrid/`, herramienta aparte de la web; commits `4ad42ae` a
 `48e2d96`). Compara por distrito y sección los electores residentes (CER) del fichero de mesas de Interior con los
 españoles de 18 o más empadronados (datos.madrid.es). Solo agregados, supresión de celdas de menos de 10 personas y

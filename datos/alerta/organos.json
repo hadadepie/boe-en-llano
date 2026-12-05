@@ -1,0 +1,704 @@
+{
+ "consultado": "2026-12-05",
+ "fuente": "BOE, buscador de la sección II (reales decretos de nombramiento) y texto de cada nombramiento del TC",
+ "cgpj": {
+  "mandato_anios": 5,
+  "norma": "BOE-A-1985-12666",
+  "renovaciones": [
+   {
+    "fecha": "1996-07-23",
+    "ids": [
+     "BOE-A-1996-16860",
+     "BOE-A-1996-16861"
+    ]
+   },
+   {
+    "fecha": "2001-11-06",
+    "ids": [
+     "BOE-A-2001-20743",
+     "BOE-A-2001-20744"
+    ]
+   },
+   {
+    "fecha": "2008-09-22",
+    "ids": [
+     "BOE-A-2008-15369",
+     "BOE-A-2008-15370"
+    ]
+   },
+   {
+    "fecha": "2013-11-29",
+    "ids": [
+     "BOE-A-2013-12634",
+     "BOE-A-2013-12635"
+    ]
+   },
+   {
+    "fecha": "2024-07-24",
+    "ids": [
+     "BOE-A-2024-15351",
+     "BOE-A-2024-15352"
+    ]
+   }
+  ],
+  "retrasos": [
+   {
+    "serie": "",
+    "mandato_desde": "1996-07-23",
+    "fin_mandato": "2001-07-23",
+    "renovado": "2001-11-06",
+    "ids": [
+     "BOE-A-2001-20743",
+     "BOE-A-2001-20744"
+    ],
+    "dias_retraso": 106
+   },
+   {
+    "serie": "",
+    "mandato_desde": "2001-11-06",
+    "fin_mandato": "2006-11-06",
+    "renovado": "2008-09-22",
+    "ids": [
+     "BOE-A-2008-15369",
+     "BOE-A-2008-15370"
+    ],
+    "dias_retraso": 686
+   },
+   {
+    "serie": "",
+    "mandato_desde": "2008-09-22",
+    "fin_mandato": "2013-09-22",
+    "renovado": "2013-11-29",
+    "ids": [
+     "BOE-A-2013-12634",
+     "BOE-A-2013-12635"
+    ],
+    "dias_retraso": 68
+   },
+   {
+    "serie": "",
+    "mandato_desde": "2013-11-29",
+    "fin_mandato": "2018-11-29",
+    "renovado": "2024-07-24",
+    "ids": [
+     "BOE-A-2024-15351",
+     "BOE-A-2024-15352"
+    ],
+    "dias_retraso": 2064
+   }
+  ]
+ },
+ "tc": {
+  "mandato_anios": 9,
+  "norma": "BOE-A-1978-31229",
+  "nombramientos": [
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4113",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4114",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4115",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4116",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4117",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4118",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4119",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4120",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4121",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-02-14",
+    "id": "BOE-A-1980-4122",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-11-07",
+    "id": "BOE-A-1980-25299",
+    "proponente": null
+   },
+   {
+    "fecha": "1980-11-07",
+    "id": "BOE-A-1980-25300",
+    "proponente": null
+   },
+   {
+    "fecha": "1981-01-09",
+    "id": "BOE-A-1981-716",
+    "proponente": null
+   },
+   {
+    "fecha": "1983-01-15",
+    "id": "BOE-A-1983-1592",
+    "proponente": null
+   },
+   {
+    "fecha": "1983-10-24",
+    "id": "BOE-A-1983-28015",
+    "proponente": null
+   },
+   {
+    "fecha": "1983-10-24",
+    "id": "BOE-A-1983-28016",
+    "proponente": null
+   },
+   {
+    "fecha": "1983-10-24",
+    "id": "BOE-A-1983-28017",
+    "proponente": null
+   },
+   {
+    "fecha": "1983-10-24",
+    "id": "BOE-A-1983-28018",
+    "proponente": null
+   },
+   {
+    "fecha": "1986-02-21",
+    "id": "BOE-A-1986-4755",
+    "proponente": null
+   },
+   {
+    "fecha": "1986-02-21",
+    "id": "BOE-A-1986-4756",
+    "proponente": null
+   },
+   {
+    "fecha": "1986-02-21",
+    "id": "BOE-A-1986-4757",
+    "proponente": null
+   },
+   {
+    "fecha": "1986-02-21",
+    "id": "BOE-A-1986-4758",
+    "proponente": null
+   },
+   {
+    "fecha": "1986-02-21",
+    "id": "BOE-A-1986-4759",
+    "proponente": null
+   },
+   {
+    "fecha": "1986-02-21",
+    "id": "BOE-A-1986-4760",
+    "proponente": null
+   },
+   {
+    "fecha": "1989-02-21",
+    "id": "BOE-A-1989-4146",
+    "proponente": null
+   },
+   {
+    "fecha": "1989-02-21",
+    "id": "BOE-A-1989-4147",
+    "proponente": null
+   },
+   {
+    "fecha": "1989-02-21",
+    "id": "BOE-A-1989-4148",
+    "proponente": null
+   },
+   {
+    "fecha": "1989-02-21",
+    "id": "BOE-A-1989-4149",
+    "proponente": null
+   },
+   {
+    "fecha": "1990-06-28",
+    "id": "BOE-A-1990-15648",
+    "proponente": null
+   },
+   {
+    "fecha": "1992-07-02",
+    "id": "BOE-A-1992-15710",
+    "proponente": null
+   },
+   {
+    "fecha": "1992-07-02",
+    "id": "BOE-A-1992-15711",
+    "proponente": null
+   },
+   {
+    "fecha": "1992-07-02",
+    "id": "BOE-A-1992-15712",
+    "proponente": null
+   },
+   {
+    "fecha": "1992-07-02",
+    "id": "BOE-A-1992-15713",
+    "proponente": null
+   },
+   {
+    "fecha": "1992-07-02",
+    "id": "BOE-A-1992-15714",
+    "proponente": null
+   },
+   {
+    "fecha": "1995-04-07",
+    "id": "BOE-A-1995-8648",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "1995-04-07",
+    "id": "BOE-A-1995-8649",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "1995-04-07",
+    "id": "BOE-A-1995-8650",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "1995-04-07",
+    "id": "BOE-A-1995-8651",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "1996-09-13",
+    "id": "BOE-A-1996-20738",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "1998-10-06",
+    "id": "BOE-A-1998-23286",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "1998-12-16",
+    "id": "BOE-A-1998-29130",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "1998-12-16",
+    "id": "BOE-A-1998-29131",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "1998-12-16",
+    "id": "BOE-A-1998-29132",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "1998-12-16",
+    "id": "BOE-A-1998-29133",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2001-11-06",
+    "id": "BOE-A-2001-20739",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2001-11-06",
+    "id": "BOE-A-2001-20740",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2001-11-06",
+    "id": "BOE-A-2001-20741",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2001-11-06",
+    "id": "BOE-A-2001-20742",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2002-12-18",
+    "id": "BOE-A-2002-24716",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2004-06-08",
+    "id": "BOE-A-2004-10672",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "2004-06-08",
+    "id": "BOE-A-2004-10673",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "2004-06-08",
+    "id": "BOE-A-2004-10674",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "2004-06-08",
+    "id": "BOE-A-2004-10675",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "2010-12-29",
+    "id": "BOE-A-2011-476",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2010-12-29",
+    "id": "BOE-A-2011-477",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2010-12-29",
+    "id": "BOE-A-2011-478",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2010-12-29",
+    "id": "BOE-A-2011-479",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2012-07-20",
+    "id": "BOE-A-2012-9782",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2012-07-20",
+    "id": "BOE-A-2012-9783",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2012-07-20",
+    "id": "BOE-A-2012-9784",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2012-07-20",
+    "id": "BOE-A-2012-9785",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2013-06-12",
+    "id": "BOE-A-2013-6330",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "2013-06-12",
+    "id": "BOE-A-2013-6331",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "2013-06-12",
+    "id": "BOE-A-2013-6332",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "2013-06-12",
+    "id": "BOE-A-2013-6333",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "2014-03-17",
+    "id": "BOE-A-2014-2873",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2014-07-08",
+    "id": "BOE-A-2014-7198",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "2017-03-10",
+    "id": "BOE-A-2017-2632",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2017-03-10",
+    "id": "BOE-A-2017-2633",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2017-03-10",
+    "id": "BOE-A-2017-2634",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2017-03-10",
+    "id": "BOE-A-2017-2635",
+    "proponente": "Senado"
+   },
+   {
+    "fecha": "2021-11-17",
+    "id": "BOE-A-2021-18901",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2021-11-17",
+    "id": "BOE-A-2021-18902",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2021-11-17",
+    "id": "BOE-A-2021-18903",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2021-11-17",
+    "id": "BOE-A-2021-18904",
+    "proponente": "Congreso"
+   },
+   {
+    "fecha": "2022-12-30",
+    "id": "BOE-A-2022-24441",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "2022-12-30",
+    "id": "BOE-A-2022-24442",
+    "proponente": "Gobierno"
+   },
+   {
+    "fecha": "2022-12-30",
+    "id": "BOE-A-2022-24443",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "2022-12-30",
+    "id": "BOE-A-2022-24444",
+    "proponente": "CGPJ"
+   },
+   {
+    "fecha": "2024-07-29",
+    "id": "BOE-A-2024-15661",
+    "proponente": "Senado"
+   }
+  ],
+  "resta_retraso": {
+   "norma": "BOE-A-2010-16973",
+   "desde": "2010-11-05"
+  },
+  "renovaciones": [
+   {
+    "tercio": "Gobierno y CGPJ",
+    "fecha": "1995-04-07",
+    "ids": [
+     "BOE-A-1995-8648",
+     "BOE-A-1995-8649",
+     "BOE-A-1995-8650",
+     "BOE-A-1995-8651"
+    ]
+   },
+   {
+    "tercio": "Senado",
+    "fecha": "1998-12-16",
+    "ids": [
+     "BOE-A-1998-29130",
+     "BOE-A-1998-29131",
+     "BOE-A-1998-29132",
+     "BOE-A-1998-29133"
+    ]
+   },
+   {
+    "tercio": "Congreso",
+    "fecha": "2001-11-06",
+    "ids": [
+     "BOE-A-2001-20739",
+     "BOE-A-2001-20740",
+     "BOE-A-2001-20741",
+     "BOE-A-2001-20742"
+    ]
+   },
+   {
+    "tercio": "Gobierno y CGPJ",
+    "fecha": "2004-06-08",
+    "ids": [
+     "BOE-A-2004-10672",
+     "BOE-A-2004-10673",
+     "BOE-A-2004-10674",
+     "BOE-A-2004-10675"
+    ]
+   },
+   {
+    "tercio": "Senado",
+    "fecha": "2010-12-29",
+    "ids": [
+     "BOE-A-2011-476",
+     "BOE-A-2011-477",
+     "BOE-A-2011-478",
+     "BOE-A-2011-479"
+    ]
+   },
+   {
+    "tercio": "Congreso",
+    "fecha": "2012-07-20",
+    "ids": [
+     "BOE-A-2012-9782",
+     "BOE-A-2012-9783",
+     "BOE-A-2012-9784",
+     "BOE-A-2012-9785"
+    ]
+   },
+   {
+    "tercio": "Gobierno y CGPJ",
+    "fecha": "2013-06-12",
+    "ids": [
+     "BOE-A-2013-6330",
+     "BOE-A-2013-6331",
+     "BOE-A-2013-6332",
+     "BOE-A-2013-6333"
+    ]
+   },
+   {
+    "tercio": "Senado",
+    "fecha": "2017-03-10",
+    "ids": [
+     "BOE-A-2017-2632",
+     "BOE-A-2017-2633",
+     "BOE-A-2017-2634",
+     "BOE-A-2017-2635"
+    ]
+   },
+   {
+    "tercio": "Congreso",
+    "fecha": "2021-11-17",
+    "ids": [
+     "BOE-A-2021-18901",
+     "BOE-A-2021-18902",
+     "BOE-A-2021-18903",
+     "BOE-A-2021-18904"
+    ]
+   },
+   {
+    "tercio": "Gobierno y CGPJ",
+    "fecha": "2022-12-30",
+    "ids": [
+     "BOE-A-2022-24441",
+     "BOE-A-2022-24442",
+     "BOE-A-2022-24443",
+     "BOE-A-2022-24444"
+    ]
+   }
+  ],
+  "retrasos": [
+   {
+    "serie": "Gobierno y CGPJ",
+    "mandato_desde": "1995-04-07",
+    "fin_mandato": "2004-04-07",
+    "renovado": "2004-06-08",
+    "ids": [
+     "BOE-A-2004-10672",
+     "BOE-A-2004-10673",
+     "BOE-A-2004-10674",
+     "BOE-A-2004-10675"
+    ],
+    "dias_retraso": 62
+   },
+   {
+    "serie": "Senado",
+    "mandato_desde": "1998-12-16",
+    "fin_mandato": "2007-12-16",
+    "renovado": "2010-12-29",
+    "ids": [
+     "BOE-A-2011-476",
+     "BOE-A-2011-477",
+     "BOE-A-2011-478",
+     "BOE-A-2011-479"
+    ],
+    "dias_retraso": 1109
+   },
+   {
+    "serie": "Congreso",
+    "mandato_desde": "2001-11-06",
+    "fin_mandato": "2010-11-06",
+    "renovado": "2012-07-20",
+    "ids": [
+     "BOE-A-2012-9782",
+     "BOE-A-2012-9783",
+     "BOE-A-2012-9784",
+     "BOE-A-2012-9785"
+    ],
+    "dias_retraso": 622
+   },
+   {
+    "serie": "Gobierno y CGPJ",
+    "mandato_desde": "2004-06-08",
+    "fin_mandato": "2013-06-08",
+    "renovado": "2013-06-12",
+    "ids": [
+     "BOE-A-2013-6330",
+     "BOE-A-2013-6331",
+     "BOE-A-2013-6332",
+     "BOE-A-2013-6333"
+    ],
+    "dias_retraso": 4
+   },
+   {
+    "serie": "Senado",
+    "mandato_desde": "2010-12-29",
+    "fin_mandato": "2016-12-16",
+    "renovado": "2017-03-10",
+    "ids": [
+     "BOE-A-2017-2632",
+     "BOE-A-2017-2633",
+     "BOE-A-2017-2634",
+     "BOE-A-2017-2635"
+    ],
+    "dias_retraso": 84
+   },
+   {
+    "serie": "Congreso",
+    "mandato_desde": "2012-07-20",
+    "fin_mandato": "2019-11-06",
+    "renovado": "2021-11-17",
+    "ids": [
+     "BOE-A-2021-18901",
+     "BOE-A-2021-18902",
+     "BOE-A-2021-18903",
+     "BOE-A-2021-18904"
+    ],
+    "dias_retraso": 742
+   },
+   {
+    "serie": "Gobierno y CGPJ",
+    "mandato_desde": "2013-06-12",
+    "fin_mandato": "2022-06-08",
+    "renovado": "2022-12-30",
+    "ids": [
+     "BOE-A-2022-24441",
+     "BOE-A-2022-24442",
+     "BOE-A-2022-24443",
+     "BOE-A-2022-24444"
+    ],
+    "dias_retraso": 205
+   },
+   {
+    "serie": "Senado",
+    "mandato_desde": "2017-03-10",
+    "fin_mandato": "2025-12-16",
+    "renovado": null,
+    "pendiente": true,
+    "dias_retraso": 354
+   }
+  ]
+ }
+}

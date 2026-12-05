@@ -11,11 +11,11 @@ entero al empezar. El resto se consulta solo cuando hace falta, buscando por enc
 
 ## Dónde está todo
 
-Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 05/12/2026, nada:
-`origin/main` = `48e2d96`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
+Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 05/12/2026,
+`origin/main` = `25a1361`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
 publicó la semana del 23 al 28/11, pero no lo subido después (el recorrido y su tira, las correcciones del BOE
 enlazadas, la entrada en vigor calculada, las dos capas, «La legislatura en pocas frases»). Se publica con la Action a
-mano en «Solo publicar» o con la del domingo 6/12. 339 pruebas (05/12/2026: 326 pasan; 13 se saltan sin Node y en la
+mano en «Solo publicar» o con la del domingo 6/12. 348 pruebas (05/12/2026: 335 pasan; 13 se saltan sin Node y en la
 Action sí corren).
 
 La web tiene 7 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Cómo leer el BOE en llano
@@ -23,6 +23,11 @@ y Cómo se ha hecho (en el pie). Detalle en `docs/REFERENCIA.md`, «Qué hay en 
 
 Aparte de la web, `censo_madrid/` cruza el censo electoral de Madrid con el padrón por sección (05/12/2026, ver
 HISTORIAL y su README). Primer cruce hecho (generales 2023); sus resultados se quedan en local y no se publican.
+
+También aparte, `alerta/` es la prueba de concepto de la alerta democrática (05/12/2026): decretos-ley por año,
+renovación del CGPJ y del Constitucional, y reformas de la LOREG, solo con el BOE y el Congreso. Está en
+vigilancia. Página local, sin publicar. Pendiente de la autora: decidir una regla sin etiquetas para
+«Reglas del juego», si se publica y dónde, y qué hacer con la propuesta externa (`CONTEXTO.md`, opciones 1 a 3).
 
 ## Siguientes pasos (en este orden)
 

@@ -7,8 +7,10 @@ no leer entero): `docs/REFERENCIA.md` (web, datos, cadena, decisiones, rarezas d
 (lo hecho, correcciones) y `docs/BACKLOG.md` (propuestas; muy largo).
 
 ## Reglas de contenido (obligatorias)
-- Basarse SOLO en fuentes oficiales (BOE, Congreso, Ministerio del Interior en
-  infoelectoral.interior.gob.es, Ayuntamiento de Madrid en datos.madrid.es). Nunca inventar cifras, fechas
+- Basarse SOLO en fuentes oficiales (BOE, Congreso, Senado, Tribunal Constitucional en
+  tribunalconstitucional.es, CGPJ y CENDOJ en poderjudicial.es, Junta Electoral Central en
+  juntaelectoralcentral.es, Ministerio del Interior en infoelectoral.interior.gob.es, Ayuntamiento de Madrid en
+  datos.madrid.es). Nunca inventar cifras, fechas
   ni efectos. Sin resumen fiable, la ficha queda «pendiente».
 - Cada ficha lleva el aviso: «Resumen orientativo, no es asesoramiento jurídico.
   Consulta el texto oficial.» Lo generado por IA va marcado como experimental.
