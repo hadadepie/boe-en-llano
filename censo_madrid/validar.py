@@ -170,6 +170,16 @@ def _entero(valor) -> int:
     return int(valor) if valor.isdigit() else 0
 
 
+def _edad(valor) -> int | None:
+    """Edad del padrón: «33» o el tramo abierto «100 o +» (se toma 100)."""
+    digitos = ""
+    for c in (valor or "").strip():
+        if not c.isdigit():
+            break
+        digitos += c
+    return int(digitos) if digitos else None
+
+
 def leer_padron(contenido: bytes) -> list[dict]:
     for enc in ("utf-8-sig", "latin-1"):
         try:
@@ -196,7 +206,8 @@ def espanoles_adultos(filas: list[dict], edad_min: int = 18) -> dict[tuple[int, 
         d, s = f["COD_DISTRITO"].strip(), f["COD_SECCION"].strip()
         if not (d.isdigit() and s.isdigit()):
             continue
-        if _entero(f["COD_EDAD_INT"]) < edad_min:
+        edad = _edad(f["COD_EDAD_INT"])
+        if edad is None or edad < edad_min:
             continue
         agg[(int(d), int(s))] += _entero(f["ESPANOLESHOMBRES"]) + _entero(f["ESPANOLESMUJERES"])
     return dict(agg)

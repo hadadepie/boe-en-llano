@@ -24,12 +24,18 @@ python -m censo_madrid.validar --padron URL_O_RUTA     # si no encuentra solo el
 python -m censo_madrid.validar --eleccion municipales --mes 05
 ```
 
+**El ZIP de Interior hay que bajarlo a mano.** infoelectoral está tras Cloudflare y responde 403 a las
+descargas automáticas (comprobado el 05/12/2026). Se descarga desde el navegador (área de descargas →
+la elección → «Mesas»), se guarda en `datos/crudo/censo_madrid/02202307_MESA.zip` (el script lo usa si
+existe) o se pasa con `--mesas RUTA`. El padrón sí se descarga solo.
+
 Las descargas se guardan en `datos/crudo/censo_madrid/` (fuera de Git, no se descargan dos veces) y los resultados en `datos/censo_madrid/<eleccion>_<año>_<mes>/`: `informe.md`, `por_distrito.csv`, `por_seccion.csv`, `secciones_sin_pareja.csv` y `metadatos.json`.
 
 ## Método
 
 - **Generales mejor que municipales**: en generales el CER solo incluye españoles, igual que el denominador. En municipales votan también extranjeros con derecho a voto y la ratio sale algo por encima de 1 sin que sea un error.
-- **Fechas**: el padrón es a 1 de enero y el censo se cierra semanas antes de la elección; se usa el padrón del mismo año y se acepta ese pequeño desfase.
+- **Fechas**: datos.madrid.es publica el padrón mes a mes; se usa el de enero del año de la elección (para 2023, el archivo `209163-225`, con datos a 1 de enero) y se acepta el desfase con el cierre del censo. Comprobado: 3.352.448 empadronados y 2.352.243 españoles de 18 o más en 2.451 secciones de los 21 distritos.
+- **Edad**: el padrón trae la edad en un tramo abierto «100 o +», que cuenta como adulto.
 - **Secciones**: sus límites cambian entre años. Las que no cruzan van a `secciones_sin_pareja.csv`.
 - **Atípicas**: z-score robusto (mediana y MAD), umbral 3,5 (`--umbral-z`).
 - **Privacidad**: se suprimen las celdas con menos de 10 personas (`--min-celda`).

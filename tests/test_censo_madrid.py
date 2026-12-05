@@ -69,6 +69,13 @@ def test_padron_utf8_y_columna_corta():
     assert v.espanoles_adultos(v.leer_padron(csv.encode("utf-8"))) == {(1, 1): 7}
 
 
+def test_padron_edad_100_o_mas():
+    """Formato real de datos.madrid.es: edad con espacios y tramo abierto «100 o +»."""
+    csv = ('COD_DISTRITO;COD_SECCION;COD_EDAD_INT;ESPANOLESHOMBRES;ESPANOLESMUJERES\n'
+           '1;46;"        33";16;6\n1;46;"100 o +";1;2\n1;46;"        17";5;5\n')
+    assert v.espanoles_adultos(v.leer_padron(csv.encode("utf-8"))) == {(1, 46): 25}
+
+
 def test_elegir_padron_por_anno():
     recursos = [{"name": "Padrón enero 2022", "format": "CSV", "url": "a.csv"},
                 {"name": "Padrón enero 2023", "format": "CSV", "url": "b.csv"},
