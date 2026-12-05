@@ -14,6 +14,10 @@ exploracion/
 #     Se guardan en Git solo los datos extraídos (recuentos y normas).
 datos/crudo/
 
+# --- Resultados de la herramienta del censo de Madrid (se generan en local y
+#     no se publican: cifras por sección que se prestan a malas lecturas)
+datos/censo_madrid/
+
 # --- Claves y secretos (¡nunca subirlos!)
 .env
 

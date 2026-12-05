@@ -29,7 +29,7 @@ descargas automáticas (comprobado el 05/12/2026). Se descarga desde el navegado
 la elección → «Mesas»), se guarda en `datos/crudo/censo_madrid/02202307_MESA.zip` (el script lo usa si
 existe) o se pasa con `--mesas RUTA`. El padrón sí se descarga solo.
 
-Las descargas se guardan en `datos/crudo/censo_madrid/` (fuera de Git, no se descargan dos veces) y los resultados en `datos/censo_madrid/<eleccion>_<año>_<mes>/`: `informe.md`, `por_distrito.csv`, `por_seccion.csv`, `secciones_sin_pareja.csv` y `metadatos.json`.
+Las descargas se guardan en `datos/crudo/censo_madrid/` (fuera de Git, no se descargan dos veces) y los resultados en `datos/censo_madrid/<eleccion>_<año>_<mes>/`: `informe.md`, `por_distrito.csv`, `por_seccion.csv`, `secciones_sin_pareja.csv` y `metadatos.json`. Los resultados también quedan fuera de Git (`.gitignore`): se generan en local y no se publican, porque las cifras por sección marcadas como «atípicas» se prestan a malas lecturas fuera de contexto.
 
 ## Método
 
