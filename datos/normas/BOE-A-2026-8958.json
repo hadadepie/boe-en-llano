@@ -40,7 +40,10 @@
     },
     "competencia": {
       "parrafo": 10,
-      "texto": "El presente real decreto se dicta al amparo de lo dispuesto en el artículo 149, apartado 1, regla 15.ª, de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de fomento y coordinación general de la investigación científica y técnica. En el contexto del Plan de Recuperación, Transformación y Resiliencia y en relación con el Componente 16, esta competencia se justifica por la necesidad de impulsar la innovación, la digitalización, y el uso de la inteligencia artificial."
+      "texto": "El presente real decreto se dicta al amparo de lo dispuesto en el artículo 149, apartado 1, regla 15.ª, de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de fomento y coordinación general de la investigación científica y técnica. En el contexto del Plan de Recuperación, Transformación y Resiliencia y en relación con el Componente 16, esta competencia se justifica por la necesidad de impulsar la innovación, la digitalización, y el uso de la inteligencia artificial.",
+      "articulos": [
+        "149.1.15.ª"
+      ]
     }
   },
   "tema": "Instituciones, ayudas e internacional",

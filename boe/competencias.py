@@ -83,7 +83,12 @@ def a_quien_obliga(norma):
     if norma.get("tribunal"):
         decision = (norma["tribunal"].get("decision") or "").lower()
         if decision == "admite a trámite":
-            return _resultado("tribunal", "el tribunal admite a trámite un recurso: aún no decide nada")
+            if norma["tribunal"].get("suspension_161_2"):
+                return _resultado("tribunal", "el tribunal admite a trámite un recurso: aún no decide el fondo, pero el "
+                                              "Gobierno invoca el artículo 161.2 de la Constitución y la norma recurrida "
+                                              "queda suspendida; el tribunal debe ratificar o levantar la suspensión en "
+                                              "un plazo no superior a cinco meses")
+            return _resultado("tribunal", "el tribunal admite a trámite un recurso: aún no decide el fondo")
         return _resultado("tribunal", f"decisión de un tribunal sobre una norma ({decision or 'sin tipo'})")
     if rango == "Acuerdo Internacional":
         return _resultado("exterior", "acuerdo internacional: obliga a España ante los demás países y, "
@@ -103,7 +108,8 @@ def a_quien_obliga(norma):
     if rango in {"Reglamento", "Reforma"} and _REGLAMENTO_PARLAMENTO.search(titulo):
         return _resultado("administraciones", "funcionamiento interno de un parlamento")
     if epigrafe in EPIGRAFES_SECTOR:
-        return _resultado("sector", EPIGRAFES_SECTOR[epigrafe])
+        return _resultado("sector", f"{EPIGRAFES_SECTOR[epigrafe]} (lectura del epígrafe del BOE; quien compra "
+                                    "solo paga ese precio)")
     if rango == "Circular":
         return _resultado("sector", "circular de un supervisor: obliga a las entidades que supervisa")
     if rango == "Reforma":
@@ -135,50 +141,78 @@ def ambito_de_aplicacion(texto):
 QUIEN_APLICA = {
     "estado": "El Estado",
     "compartida": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+    "depende": "Depende de la parte de la norma o de la comunidad",
     "comunidad": "La comunidad autónoma",
     "sin_dato": "Sin dato",
 }
 
-# Regla del artículo 149.1 de la Constitución → quién la aplica según el propio artículo.
+# Regla del artículo 149 de la Constitución → (reparto, materia, matiz).
 # "estado": el artículo da al Estado toda la materia (legislación y ejecución).
 # "compartida": el artículo da al Estado solo las bases, la legislación básica o la legislación
 #   «sin perjuicio de su ejecución» por las comunidades.
-# Las marcadas «interpretación» en docs/borrador-competencias.md las debe revisar la autora.
+# "depende": el texto del artículo no basta para resumirla en una casilla (mezcla partes, o la
+#   práctica no coincide con la letra); el matiz dice por qué. Decisión de la autora del 05/12/2026,
+#   en docs/borrador-competencias.md (apartado 4).
 REGLAS_149 = {
-    "149.1.1.ª": ("compartida", "condiciones básicas de igualdad en los derechos"),
-    "149.1.2.ª": ("estado", "nacionalidad, inmigración, extranjería y asilo"),
-    "149.1.3.ª": ("estado", "relaciones internacionales"),
-    "149.1.4.ª": ("estado", "defensa y Fuerzas Armadas"),
-    "149.1.5.ª": ("estado", "Administración de Justicia"),
-    "149.1.6.ª": ("estado", "legislación mercantil, penal, penitenciaria y procesal"),
-    "149.1.7.ª": ("compartida", "legislación laboral, sin perjuicio de su ejecución por las comunidades"),
-    "149.1.8.ª": ("estado", "legislación civil (con los derechos civiles forales o especiales)"),
-    "149.1.9.ª": ("estado", "propiedad intelectual e industrial"),
-    "149.1.10.ª": ("estado", "aduanas, aranceles y comercio exterior"),
-    "149.1.11.ª": ("compartida", "sistema monetario; bases de la ordenación del crédito, la banca y los seguros"),
-    "149.1.12.ª": ("estado", "pesas y medidas y hora oficial"),
-    "149.1.13.ª": ("compartida", "bases y coordinación de la planificación general de la economía"),
-    "149.1.14.ª": ("estado", "Hacienda general y deuda del Estado"),
-    "149.1.15.ª": ("compartida", "fomento y coordinación general de la investigación"),
-    "149.1.16.ª": ("compartida", "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos"),
-    "149.1.17.ª": ("compartida", "legislación básica y régimen económico de la Seguridad Social"),
-    "149.1.18.ª": ("compartida", "bases del régimen jurídico de las administraciones, procedimiento y contratos"),
-    "149.1.19.ª": ("estado", "pesca marítima (la ordenación del sector, con las comunidades)"),
-    "149.1.20.ª": ("estado", "marina mercante, puertos y aeropuertos de interés general, espacio aéreo"),
-    "149.1.21.ª": ("estado", "transportes de más de una comunidad, tráfico, correos y telecomunicaciones"),
-    "149.1.22.ª": ("estado", "aguas y electricidad que pasan de una comunidad a otra"),
-    "149.1.23.ª": ("compartida", "legislación básica de medio ambiente, montes y vías pecuarias"),
-    "149.1.24.ª": ("estado", "obras públicas de interés general o de más de una comunidad"),
-    "149.1.25.ª": ("compartida", "bases del régimen minero y energético"),
-    "149.1.26.ª": ("estado", "armas y explosivos"),
-    "149.1.27.ª": ("compartida", "normas básicas de prensa, radio, televisión y medios de comunicación"),
-    "149.1.28.ª": ("estado", "patrimonio cultural frente a la exportación y el expolio; museos y archivos estatales"),
-    "149.1.29.ª": ("estado", "seguridad pública (con las policías autonómicas)"),
-    "149.1.30.ª": ("compartida", "títulos académicos y normas básicas de la educación"),
-    "149.1.31.ª": ("estado", "estadística para fines estatales"),
-    "149.1.32.ª": ("estado", "autorización de referendos"),
-    "149.2": ("compartida", "el servicio de la cultura (también de las comunidades)"),
+    "149.1.1.ª": ("depende", "condiciones básicas de igualdad en los derechos",
+                  "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga "
+                  "la competencia sobre ella"),
+    "149.1.2.ª": ("estado", "nacionalidad, inmigración, extranjería y asilo", None),
+    "149.1.3.ª": ("estado", "relaciones internacionales", None),
+    "149.1.4.ª": ("estado", "defensa y Fuerzas Armadas", None),
+    "149.1.5.ª": ("depende", "Administración de Justicia",
+                  "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios "
+                  "materiales y el personal de la justicia"),
+    "149.1.6.ª": ("depende", "legislación mercantil, penal, penitenciaria y procesal",
+                  "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan "
+                  "prisiones por traspaso del Estado"),
+    "149.1.7.ª": ("compartida", "legislación laboral, sin perjuicio de su ejecución por las comunidades", None),
+    "149.1.8.ª": ("depende", "legislación civil (con los derechos civiles forales o especiales)",
+                  "es del Estado, pero las comunidades con derecho civil propio legislan sobre él"),
+    "149.1.9.ª": ("estado", "propiedad intelectual e industrial", None),
+    "149.1.10.ª": ("estado", "aduanas, aranceles y comercio exterior", None),
+    "149.1.11.ª": ("depende", "sistema monetario; bases de la ordenación del crédito, la banca y los seguros",
+                   "lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas"),
+    "149.1.12.ª": ("estado", "pesas y medidas y hora oficial", None),
+    "149.1.13.ª": ("depende", "bases y coordinación de la planificación general de la economía",
+                   "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona "
+                   "él mismo"),
+    "149.1.14.ª": ("estado", "Hacienda general y deuda del Estado", None),
+    "149.1.15.ª": ("depende", "fomento y coordinación general de la investigación",
+                   "el Estado fomenta y coordina; en la práctica las comunidades también investigan y financian"),
+    "149.1.16.ª": ("depende", "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+                   "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las "
+                   "comunidades"),
+    "149.1.17.ª": ("depende", "legislación básica y régimen económico de la Seguridad Social",
+                   "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona "
+                   "el Estado"),
+    "149.1.18.ª": ("compartida", "bases del régimen jurídico de las administraciones, procedimiento y contratos", None),
+    "149.1.19.ª": ("depende", "pesca marítima (la ordenación del sector, con las comunidades)",
+                   "la pesca marítima es del Estado; la ordenación del sector pesquero, compartida"),
+    "149.1.20.ª": ("estado", "marina mercante, puertos y aeropuertos de interés general, espacio aéreo", None),
+    "149.1.21.ª": ("depende", "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+                   "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"),
+    "149.1.22.ª": ("estado", "aguas y electricidad que pasan de una comunidad a otra", None),
+    "149.1.23.ª": ("compartida", "legislación básica de medio ambiente, montes y vías pecuarias", None),
+    "149.1.24.ª": ("estado", "obras públicas de interés general o de más de una comunidad", None),
+    "149.1.25.ª": ("compartida", "bases del régimen minero y energético", None),
+    "149.1.26.ª": ("estado", "armas y explosivos", None),
+    "149.1.27.ª": ("compartida", "normas básicas de prensa, radio, televisión y medios de comunicación", None),
+    "149.1.28.ª": ("depende", "patrimonio cultural frente a la exportación y el expolio; museos y archivos estatales",
+                   "es del Estado, pero el artículo permite que las comunidades gestionen esos museos y archivos"),
+    "149.1.29.ª": ("depende", "seguridad pública (con las policías autonómicas)",
+                   "es del Estado, pero el artículo permite que las comunidades creen su propia policía según "
+                   "sus estatutos"),
+    "149.1.30.ª": ("compartida", "títulos académicos y normas básicas de la educación", None),
+    "149.1.31.ª": ("estado", "estadística para fines estatales", None),
+    "149.1.32.ª": ("estado", "autorización de referendos", None),
+    "149.2": ("depende", "el servicio de la cultura",
+              "el Estado y las comunidades tienen competencia sobre la cultura a la vez"),
 }
+
+# Aviso que acompaña a «depende»: es una lectura nuestra y puede haber matices.
+AVISO_DEPENDE = ("Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices "
+                 "que solo resuelve el Tribunal Constitucional.")
 
 # «Este real decreto tiene carácter básico», «constituye legislación básica», «normativa básica»…
 _CARACTER_BASICO = re.compile(
@@ -211,17 +245,21 @@ def bloque_competencial(norma, texto=None):
     return "\n".join(partes)
 
 
-# «149.1.21.º» (con º) y «artículo 149, apartado 1, numerales 15.ª y 16.ª»: `extractos.articulos_149` no las lee.
-_ORDINAL_MASCULINO = re.compile(r"(149\.\s*1\.?\s*\d{1,2}\.?\s*)º|(?<![\d.])(\d{1,2}\.?\s*)º")
-_APARTADO_1 = re.compile(r"art[íi]culo 149,? apartado 1,?", re.I)
 _AUTOORGANIZACION = re.compile(r"art[íi]culo (?:97|103(?:\.2)?) de la Constituci[óo]n|autoorganizaci[óo]n", re.I)
 
 
 def reglas_149(bloque):
-    """Reglas del artículo 149 que cita el bloque, como `extractos.articulos_149` y con dos formas más."""
-    normalizado = _ORDINAL_MASCULINO.sub(lambda m: (m.group(1) or m.group(2)) + "ª", bloque)
-    normalizado = _APARTADO_1.sub("artículo 149.1", normalizado)
-    return extractos.articulos_149(normalizado)
+    """Reglas del artículo 149 que cita el bloque (`extractos.articulos_149`)."""
+    return extractos.articulos_149(bloque)
+
+
+_REPARTO_CORTO = {"estado": "del Estado", "compartida": "compartida", "depende": "depende"}
+
+
+def _regla_en_motivo(regla):
+    reparto, materia, matiz = REGLAS_149[regla]
+    texto = f"{regla} ({materia}): {_REPARTO_CORTO[reparto]}"
+    return f"{texto}, porque {matiz}" if matiz else texto
 
 
 def caracter_basico(bloque):
@@ -254,9 +292,15 @@ def quien_la_aplica(norma, texto=None, a_quien=None):
                                              "y las comunidades lo desarrollan y lo aplican")
     elif reglas and all(r in REGLAS_149 for r in reglas):
         repartos = {REGLAS_149[r][0] for r in reglas}
-        valor = "compartida" if "compartida" in repartos else "estado"
-        materias = "; ".join(f"{r} ({REGLAS_149[r][1]})" for r in reglas)
-        resultado = _resultado(valor, f"según su título competencial: {materias}")
+        materias = "; ".join(_regla_en_motivo(r) for r in reglas)
+        if len(repartos) == 1 and "depende" not in repartos:
+            resultado = _resultado(repartos.pop(), f"según su título competencial: {materias}")
+        elif len(repartos) > 1:
+            # Mezcla: no se resume en una casilla; se muestran las partes (decisión 3).
+            resultado = _resultado("depende", f"su título competencial cita reglas con reparto distinto: {materias}. "
+                                              f"{AVISO_DEPENDE}")
+        else:
+            resultado = _resultado("depende", f"según su título competencial: {materias}. {AVISO_DEPENDE}")
     elif _AUTOORGANIZACION.search(bloque):
         return _resultado("estado", "se dicta con la potestad del Gobierno para organizar la Administración del Estado "
                                     "(artículos 97 o 103 de la Constitución)")

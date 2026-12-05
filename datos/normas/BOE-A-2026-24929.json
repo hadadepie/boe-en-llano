@@ -44,7 +44,11 @@
     },
     "competencia": {
       "parrafo": 327,
-      "texto": "Este real decreto se dicta al amparo de las competencias que el artículo 149.1.23.º de la Constitución Española atribuye al Estado sobre legislación básica en materia de protección del medioambiente, montes y aprovechamientos forestales, así como al amparo de lo previsto en el artículo 149.1.13.º sobre las bases y coordinación de la planificación general de la actividad económica."
+      "texto": "Este real decreto se dicta al amparo de las competencias que el artículo 149.1.23.º de la Constitución Española atribuye al Estado sobre legislación básica en materia de protección del medioambiente, montes y aprovechamientos forestales, así como al amparo de lo previsto en el artículo 149.1.13.º sobre las bases y coordinación de la planificación general de la actividad económica.",
+      "articulos": [
+        "149.1.23.ª",
+        "149.1.13.ª"
+      ]
     }
   },
   "tema": "Instituciones, ayudas e internacional",

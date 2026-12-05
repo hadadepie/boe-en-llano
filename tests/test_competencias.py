@@ -80,11 +80,27 @@ def test_quien_aplica_por_reglas_del_149():
                                  "atribuye al Estado la competencia exclusiva en materia de extranjería.")
     assert competencias.quien_la_aplica(exclusiva) == {
         "valor": "estado", "reglas": ["149.1.2.ª"],
-        "motivo": "según su título competencial: 149.1.2.ª (nacionalidad, inmigración, extranjería y asilo)"}
-    # Una sola regla de bases basta para que sea compartida.
-    mixta = _con_competencia("Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.2.ª y 7.ª "
-                             "de la Constitución.")
-    assert competencias.quien_la_aplica(mixta)["valor"] == "compartida"
+        "motivo": "según su título competencial: 149.1.2.ª (nacionalidad, inmigración, extranjería y asilo): del Estado"}
+    compartida = _con_competencia("Esta orden se dicta al amparo del artículo 149.1.7.ª y 23.ª de la Constitución.")
+    assert competencias.quien_la_aplica(compartida)["valor"] == "compartida"
+
+
+def test_mezclas_y_reglas_con_matices_dependen():
+    # Decisión 3: reglas de reparto distinto no se resumen en una casilla; se muestran las dos partes.
+    mixta = competencias.quien_la_aplica(_con_competencia(
+        "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.2.ª y 7.ª de la Constitución."))
+    assert mixta["valor"] == "depende"
+    assert "149.1.2.ª" in mixta["motivo"] and "del Estado" in mixta["motivo"] and "compartida" in mixta["motivo"]
+    assert competencias.AVISO_DEPENDE in mixta["motivo"]
+    # Apartado 4 y decisión 2: una regla marcada como interpretación (aquí la 13.ª) va a «depende», con su matiz.
+    sola = competencias.quien_la_aplica(_con_competencia("Se dicta al amparo del artículo 149.1.13.ª de la Constitución."))
+    assert sola["valor"] == "depende" and "ayudas que gestiona él mismo" in sola["motivo"]
+    assert competencias.AVISO_DEPENDE in sola["motivo"]
+    # Dos reglas «depende» (rama de reglas con matiz, no de mezcla) y «depende» con «estado» (mezcla).
+    dos = competencias.quien_la_aplica(_con_competencia("Se dicta al amparo del artículo 149.1.13.ª y 16.ª de la Constitución."))
+    assert dos["valor"] == "depende" and "reparto distinto" not in dos["motivo"]
+    con_estado = competencias.quien_la_aplica(_con_competencia("Se dicta al amparo del artículo 149.1.13.ª y 14.ª."))
+    assert con_estado["valor"] == "depende" and "reparto distinto" in con_estado["motivo"]
 
 
 def test_caracter_basico_en_el_apartado_siguiente():
@@ -94,7 +110,7 @@ def test_caracter_basico_en_el_apartado_siguiente():
              "Disposición final segunda. Entrada en vigor.\nEste real decreto entrará en vigor mañana.")
     norma = _con_competencia("1. Este real decreto se dicta al amparo del artículo 149.1.21.ª de la Constitución.",
                              parrafo=2)
-    assert competencias.quien_la_aplica(norma)["valor"] == "estado"  # sin el texto, solo el primer apartado
+    assert competencias.quien_la_aplica(norma)["valor"] == "depende"  # sin el texto, solo el primer apartado (21.ª)
     con_texto = competencias.quien_la_aplica(norma, texto)
     assert con_texto["valor"] == "compartida" and con_texto["reglas"] == ["149.1.21.ª"]
 
@@ -138,7 +154,23 @@ def test_concesion_directa_y_organizacion_las_aplica_el_estado():
 
 def test_todas_las_reglas_del_149_tienen_reparto():
     assert len(competencias.REGLAS_149) == 33
-    assert {valor for valor, _ in competencias.REGLAS_149.values()} == {"estado", "compartida"}
+    assert {reparto for reparto, _, _ in competencias.REGLAS_149.values()} == {"estado", "compartida", "depende"}
+    # Solo «depende» lleva matiz, y siempre lo lleva.
+    for regla, (reparto, _, matiz) in competencias.REGLAS_149.items():
+        assert bool(matiz) == (reparto == "depende"), regla
+
+
+def test_providencia_con_suspension_del_161_2():
+    sin = competencias.a_quien_obliga(_norma(rango="Providencia", tribunal={"decision": "Admite a trámite"}))
+    con = competencias.a_quien_obliga(_norma(rango="Providencia", tribunal={"decision": "Admite a trámite",
+                                                                             "suspension_161_2": True}))
+    assert sin["valor"] == con["valor"] == "tribunal"
+    assert "suspendida" not in sin["motivo"] and "161.2" in con["motivo"] and "suspendida" in con["motivo"]
+
+
+def test_sector_dice_que_es_lectura_del_epigrafe():
+    motivo = competencias.a_quien_obliga(_norma(rango="Resolución", epigrafe="Tabaco. Precios"))["motivo"]
+    assert "lectura del epígrafe" in motivo
 
 
 def test_competencias_junta_los_tres_datos():

@@ -42,7 +42,11 @@
     },
     "competencia": {
       "parrafo": 86,
-      "texto": "Esta orden se dicta al amparo de lo dispuesto en los artículos 149.1. 13.º y 149.1. 23.º de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre las bases y coordinación de la planificación general de la actividad económica y la competencia para dictar legislación básica sobre protección al medioambiente, sin perjuicio de las facultades de las comunidades autónomas y de las ciudades de Ceuta y Melilla de establecer normas adicionales de protección."
+      "texto": "Esta orden se dicta al amparo de lo dispuesto en los artículos 149.1. 13.º y 149.1. 23.º de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre las bases y coordinación de la planificación general de la actividad económica y la competencia para dictar legislación básica sobre protección al medioambiente, sin perjuicio de las facultades de las comunidades autónomas y de las ciudades de Ceuta y Melilla de establecer normas adicionales de protección.",
+      "articulos": [
+        "149.1.13.ª",
+        "149.1.23.ª"
+      ]
     }
   },
   "tema": "Instituciones, ayudas e internacional",

@@ -40,9 +40,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    - Fase 1 hecha (29/11/2026). Falta: que la autora revise las frases de «lo esencial» y «lo que no dice», y el mismo
      patrón en `dinero.html` y `tribunales.html`.
    - **Fase 2, a quién obliga y quién la aplica, más el explicador «¿Quién decide qué?» (backlog 2.5). Por aquí se
-     sigue.** Datos hechos en `boe/competencias.py`. **Bloqueado por la autora**: revisar
-     `docs/borrador-competencias.md` (tabla del 149.1, apartado 4; 8 decisiones, apartado 5). Después: guardar los
-     campos, mostrarlos en la ficha en dos capas (con «lo que no dice»: lo afirma la norma y el Tribunal Constitucional
+     sigue.** Datos hechos en `boe/competencias.py`; decisiones de la autora aplicadas el 05/12/2026
+     (`docs/borrador-competencias.md`, apartado 5; valor nuevo `depende`). Siguiente: guardar los campos, mostrarlos en la ficha en dos capas (con «lo que no dice»: lo afirma la norma y el Tribunal Constitucional
      puede decir otra cosa) y escribir el explicador en `guia.html`.
    - Fase 3: «¿Se ha desarrollado?» (plazos que pide la norma frente a lo que llegó, y evaluaciones oficiales).
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).

@@ -43,7 +43,10 @@
     },
     "competencia": {
       "parrafo": 127,
-      "texto": "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.2.º de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de nacionalidad, inmigración, emigración, extranjería y derecho de asilo."
+      "texto": "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.2.º de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de nacionalidad, inmigración, emigración, extranjería y derecho de asilo.",
+      "articulos": [
+        "149.1.2.ª"
+      ]
     }
   },
   "tema": "Instituciones, ayudas e internacional",

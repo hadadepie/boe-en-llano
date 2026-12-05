@@ -1,11 +1,12 @@
 # Borrador para revisar: «¿A quién obliga?» y «¿Quién la aplica?» (fase 2)
 
-Borrador del 29/11/2026, **pendiente de la revisión de la autora**. Código: `boe/competencias.py` (pruebas en
+Borrador del 29/11/2026, **revisado por la autora el 05/12/2026** (decisiones en el apartado 5; cifras de los
+apartados 3 y 4 ya recalculadas). Código: `boe/competencias.py` (pruebas en
 `tests/test_competencias.py`). Todavía no está conectado a `boe/exportar.py` ni a la web. Para repetir las cifras:
 `python -m boe.competencias` (lee los XML de `datos/crudo/normas/`, unos 2 minutos, no escribe nada).
 
-Marcas: **[CE]** = lo dice el texto del artículo 149 de la Constitución. **[interpretación]** = lo decidimos nosotros
-al resumir la regla en una sola casilla; es lo que hay que revisar.
+Marcas: **[CE]** = lo dice el texto del artículo 149 de la Constitución. **[interpretación]** = la letra del artículo
+no basta para resumir la regla en una casilla; desde el 05/12/2026 van a su propia categoría, «Depende».
 
 ## 1. De dónde sale cada dato
 
@@ -57,9 +58,12 @@ Casos dudosos vistos al revisar muestras:
 | Valor | Texto propuesto | Normas | Regla |
 |---|---|---:|---|
 | `comunidad` | La comunidad autónoma | 567 | origen «Autonómico» (la norma es de la propia comunidad) |
-| `estado` | El Estado | 821 | concesión directa de una ayuda (402); organización del Estado o su gasto (277); caso concreto (5); autoorganización, arts. 97 o 103 CE (4); título competencial solo con reglas «Estado» de la tabla (133) |
-| `compartida` | El Estado fija lo común; las comunidades lo desarrollan o lo aplican | 478 | la norma dice que es básica (25) o su título cita al menos una regla «compartida» de la tabla (453) |
+| `estado` | El Estado | 750 | concesión directa de una ayuda (402); organización del Estado o su gasto (277); caso concreto (5); autoorganización, arts. 97 o 103 CE (4); título competencial solo con reglas «Estado» de la tabla |
+| `compartida` | El Estado fija lo común; las comunidades lo desarrollan o lo aplican | 174 | la norma dice que es básica (25) o su título cita solo reglas «Compartida» de la tabla |
+| `depende` | Depende de la parte de la norma o de la comunidad | 375 | su título cita solo reglas «Depende» (203) o reglas de reparto distinto (172). El motivo dice cada regla con su reparto y su matiz, y lleva el aviso «Es nuestra lectura del artículo 149…» |
 | `sin_dato` | Sin dato | 1.977 | no es una norma que se aplique por sí misma: correcciones, tribunales, avisos, tratados (865); la norma no dice con qué competencia se dicta (1.108); cita solo una ley, no la Constitución (4) |
+
+Cifras del 05/12/2026; antes de las decisiones eran `estado` 821 y `compartida` 478, sin `depende`.
 
 De las 2.411 normas **estatales** que se aplican por sí mismas, 1.299 (54 %) tienen respuesta y 1.112 quedan sin dato,
 casi todas porque no traen título competencial: resoluciones (533), órdenes (354), reales decretos (177). El título
@@ -68,10 +72,10 @@ competencial lo traen casi todos los reales decretos-ley (75 de 76) y reales dec
 
 Casos dudosos:
 - **El 149.1.13.ª** (bases de la economía) es la regla más citada (357 normas) y la que el Estado usa para sus propias
-  ayudas. Con la tabla sale «compartida»; 31 normas son «compartida» solo por ella. P. ej. las bases reguladoras de
+  ayudas. Con la tabla del 29/11 salía «compartida»; desde el 05/12, «Depende» (decisión 2). 31 normas la citan como única regla. P. ej. las bases reguladoras de
   ayudas agrícolas (BOE-A-2024-14078): muchas las gestionan las comunidades, otras el ministerio. Las concesiones
   directas ya se marcan «estado» antes de mirar el título, así que no caen aquí.
-- **Mezclas**: 97 normas citan reglas de los dos tipos; basta una «compartida» para que salga «compartida» (p. ej. el
+- **Mezclas**: 97 normas citan reglas de los dos tipos; hasta el 05/12 bastaba una «compartida» para que saliera «compartida»; ahora salen «Depende» con las dos partes (decisión 3; p. ej. el
   reglamento de extranjería BOE-A-2024-24099: 149.1.2.ª, Estado, y 149.1.7.ª, laboral, que ejecutan las comunidades).
 - **Carácter básico** solo aparece de forma explícita en 26 títulos competenciales (25 aplicables). Las 316 que
   mencionan «básico» lo hacen al describir la regla («bases y coordinación…»), no al declararse básicas.
@@ -79,7 +83,7 @@ Casos dudosos:
   ellos; sus competencias salen de la Ley de Bases de Régimen Local, arts. 25 y 26). No se propone valor
   «ayuntamientos» automático: va al explicador «¿Quién decide qué?», escrito a mano.
 
-Fallos del extractor existente que se han visto (no se han tocado, son de `boe/extractos.py`): no lee «149.1.21.º» (con
+Fallos del extractor existente que se habían visto (corregidos el 05/12/2026, decisión 8): no lee «149.1.21.º» (con
 º en vez de ª) ni «artículo 149, apartado 1, numerales 15.ª y 16.ª». `competencias.reglas_149` sí los lee, pero el campo
 `textos_oficiales.competencia.articulos` de esas normas está incompleto (afecta al menos a BOE-A-2024-18617 y
 BOE-A-2025-15652).
@@ -88,56 +92,75 @@ BOE-A-2025-15652).
 
 Columna «Normas»: cuántas de las 1.075 con título competencial citan la regla (una norma puede citar varias).
 «Estado» = el artículo da al Estado la materia entera. «Compartida» = el artículo da al Estado solo las bases, la
-legislación básica o la legislación «sin perjuicio de su ejecución» por las comunidades.
+legislación básica o la legislación «sin perjuicio de su ejecución» por las comunidades. «Depende» = las filas
+[interpretación]: la regla mezcla partes o la práctica no coincide con la letra; la nota pasa a la ficha como matiz
+(decisión de la autora, 05/12/2026).
 
 | Regla | Materia (resumida del artículo) | Reparto | Normas | Nota |
 |---|---|---|---:|---|
-| 1.ª | Condiciones básicas que garanticen la igualdad en los derechos y deberes | Compartida | 119 | [interpretación] «condiciones básicas»: el resto de la materia es de quien la tenga |
+| 1.ª | Condiciones básicas que garanticen la igualdad en los derechos y deberes | Depende | 119 | [interpretación] «condiciones básicas»: el resto de la materia es de quien la tenga |
 | 2.ª | Nacionalidad, inmigración, emigración, extranjería y asilo | Estado | 19 | [CE] |
 | 3.ª | Relaciones internacionales | Estado | 44 | [CE] |
 | 4.ª | Defensa y Fuerzas Armadas | Estado | 11 | [CE] |
-| 5.ª | Administración de Justicia | Estado | 31 | [interpretación] la mayoría de las comunidades gestionan los medios materiales y el personal de la justicia |
-| 6.ª | Legislación mercantil, penal y penitenciaria; legislación procesal | Estado | 40 | [interpretación] es «legislación»: la aplican tribunales y registros; Cataluña y el País Vasco gestionan sus prisiones |
+| 5.ª | Administración de Justicia | Depende | 31 | [interpretación] la mayoría de las comunidades gestionan los medios materiales y el personal de la justicia |
+| 6.ª | Legislación mercantil, penal y penitenciaria; legislación procesal | Depende | 40 | [interpretación] es «legislación»: la aplican tribunales y registros; Cataluña y el País Vasco gestionan sus prisiones |
 | 7.ª | Legislación laboral, sin perjuicio de su ejecución por las comunidades | Compartida | 100 | [CE] el Estado legisla, las comunidades ejecutan |
-| 8.ª | Legislación civil, sin perjuicio de los derechos civiles forales o especiales | Estado | 30 | [interpretación] las comunidades con derecho civil propio legislan sobre él |
+| 8.ª | Legislación civil, sin perjuicio de los derechos civiles forales o especiales | Depende | 30 | [interpretación] las comunidades con derecho civil propio legislan sobre él |
 | 9.ª | Propiedad intelectual e industrial | Estado | 3 | [CE] |
 | 10.ª | Régimen aduanero y arancelario; comercio exterior | Estado | 15 | [CE] |
-| 11.ª | Sistema monetario; bases de la ordenación del crédito, la banca y los seguros | Compartida | 30 | [interpretación] mezcla: lo monetario es del Estado, las bases del crédito y los seguros, compartidas |
+| 11.ª | Sistema monetario; bases de la ordenación del crédito, la banca y los seguros | Depende | 30 | [interpretación] mezcla: lo monetario es del Estado, las bases del crédito y los seguros, compartidas |
 | 12.ª | Pesas y medidas; hora oficial | Estado | 4 | [CE] |
-| 13.ª | Bases y coordinación de la planificación general de la actividad económica | Compartida | 357 | [interpretación] el Estado la usa también para sus propias ayudas, que gestiona él (ver casos dudosos) |
+| 13.ª | Bases y coordinación de la planificación general de la actividad económica | Depende | 357 | [interpretación] el Estado la usa también para sus propias ayudas, que gestiona él (ver casos dudosos) |
 | 14.ª | Hacienda general y deuda del Estado | Estado | 59 | [CE] |
-| 15.ª | Fomento y coordinación general de la investigación científica y técnica | Compartida | 100 | [interpretación] el Estado fomenta y coordina; las comunidades también investigan y financian |
-| 16.ª | Sanidad exterior; bases y coordinación general de la sanidad; productos farmacéuticos | Compartida | 99 | [interpretación] mezcla: sanidad exterior y fármacos (legislación) del Estado; la sanidad la gestionan las comunidades |
-| 17.ª | Legislación básica y régimen económico de la Seguridad Social, sin perjuicio de la ejecución de sus servicios por las comunidades | Compartida | 76 | [interpretación] así lo dice el artículo, pero las pensiones y prestaciones las gestiona el Estado (INSS, TGSS) |
+| 15.ª | Fomento y coordinación general de la investigación científica y técnica | Depende | 100 | [interpretación] el Estado fomenta y coordina; las comunidades también investigan y financian |
+| 16.ª | Sanidad exterior; bases y coordinación general de la sanidad; productos farmacéuticos | Depende | 99 | [interpretación] mezcla: sanidad exterior y fármacos (legislación) del Estado; la sanidad la gestionan las comunidades |
+| 17.ª | Legislación básica y régimen económico de la Seguridad Social, sin perjuicio de la ejecución de sus servicios por las comunidades | Depende | 76 | [interpretación] así lo dice el artículo, pero las pensiones y prestaciones las gestiona el Estado (INSS, TGSS) |
 | 18.ª | Bases del régimen jurídico de las administraciones y de sus funcionarios; procedimiento común; expropiación; contratos; responsabilidad | Compartida | 84 | [CE] la aplican todas las administraciones |
-| 19.ª | Pesca marítima, sin perjuicio de la ordenación del sector por las comunidades | Estado | 14 | [interpretación] la ordenación del sector pesquero es compartida (las normas suelen decir «legislación básica de ordenación del sector pesquero» y entonces salen «compartida») |
+| 19.ª | Pesca marítima, sin perjuicio de la ordenación del sector por las comunidades | Depende | 14 | [interpretación] la ordenación del sector pesquero es compartida (las normas suelen decir «legislación básica de ordenación del sector pesquero» y entonces salen «compartida») |
 | 20.ª | Marina mercante, puertos y aeropuertos de interés general, espacio aéreo, meteorología | Estado | 31 | [CE] |
-| 21.ª | Ferrocarriles y transportes de más de una comunidad; comunicaciones; tráfico; correos y telecomunicaciones | Estado | 71 | [interpretación] el tráfico lo gestionan también Cataluña y el País Vasco |
+| 21.ª | Ferrocarriles y transportes de más de una comunidad; comunicaciones; tráfico; correos y telecomunicaciones | Depende | 71 | [interpretación] el tráfico lo gestionan también Cataluña y el País Vasco |
 | 22.ª | Aguas que pasan por más de una comunidad; instalaciones eléctricas que afectan a otra | Estado | 18 | [CE] |
 | 23.ª | Legislación básica de medio ambiente (las comunidades pueden proteger más); montes y vías pecuarias | Compartida | 97 | [CE] |
 | 24.ª | Obras públicas de interés general o de más de una comunidad | Estado | 18 | [CE] |
 | 25.ª | Bases del régimen minero y energético | Compartida | 75 | [CE] |
 | 26.ª | Armas y explosivos | Estado | 3 | [CE] |
 | 27.ª | Normas básicas de prensa, radio, televisión y medios de comunicación | Compartida | 5 | [CE] |
-| 28.ª | Patrimonio cultural frente a la exportación y el expolio; museos, bibliotecas y archivos del Estado | Estado | 7 | [interpretación] el artículo permite que las comunidades gestionen esos museos y archivos |
-| 29.ª | Seguridad pública, con las policías autonómicas | Estado | 48 | [interpretación] el País Vasco, Cataluña y Navarra tienen policía propia |
+| 28.ª | Patrimonio cultural frente a la exportación y el expolio; museos, bibliotecas y archivos del Estado | Depende | 7 | [interpretación] el artículo permite que las comunidades gestionen esos museos y archivos |
+| 29.ª | Seguridad pública, con las policías autonómicas | Depende | 48 | [interpretación] el País Vasco, Cataluña y Navarra tienen policía propia |
 | 30.ª | Títulos académicos y profesionales; normas básicas de la educación (art. 27) | Compartida | 150 | [CE] las comunidades gestionan la educación |
 | 31.ª | Estadística para fines estatales | Estado | 12 | [CE] |
 | 32.ª | Autorización de referendos | Estado | 0 | [CE] |
-| 149.2 | El servicio de la cultura | Compartida | 47 | [interpretación] competencia concurrente: Estado y comunidades |
+| 149.2 | El servicio de la cultura | Depende | 47 | [interpretación] competencia concurrente: Estado y comunidades |
 
-## 5. Decisiones para la autora
+## 5. Decisiones de la autora (05/12/2026)
 
-1. **Los textos de cada valor** (columna «Texto propuesto»). En especial «A quien esté en la situación que regula»
-   para `general`: es exacto pero poco concreto; la alternativa es mostrar siempre el párrafo «Ámbito de aplicación»
-   cuando exista y el texto genérico solo cuando no.
-2. **El 149.1.13.ª**: ¿«compartida» (lo que dice la Constitución) o «sin dato» cuando sea la única regla citada?
-   Afecta a 31 normas.
-3. **Las mezclas** (97): ¿basta una regla compartida para «compartida», o se muestran las dos partes?
-4. **Las reglas [interpretación] de la tabla**, sobre todo 5.ª, 17.ª, 21.ª y 29.ª, donde el texto del artículo y la
-   práctica no coinciden.
-5. **Providencias con suspensión del 161.2**: ¿un valor propio o una nota en la ficha del tribunal?
-6. **«sector» para tabaco y carburantes**: lectura del epígrafe; alternativa, dejarlo en «general».
-7. **Ayuntamientos**: confirmar que no se intenta automáticamente y va solo al explicador.
-8. **Corregir `boe/extractos.articulos_149`** con las dos formas que no lee (º y «apartado 1, numerales») y regenerar
-   `textos_oficiales`, o dejarlo dentro de `competencias.reglas_149`.
+Criterio de la autora: **la opción más neutra**, y que se vea que puede haber un mínimo de ambigüedad. Por eso cada
+respuesta lleva su motivo y, cuando es una lectura nuestra, lo dice («lectura del epígrafe», «Es nuestra lectura del
+artículo 149…»).
+
+1. **Texto de cada valor.** Se mantienen. Para `general`, la ficha enseña primero el párrafo «Ámbito de aplicación»
+   copiado de la norma cuando existe (356 de 1.614), y el texto genérico solo cuando no. Son las palabras de la propia
+   norma; el genérico es exacto pero no concreta a quién. *Margen de duda:* el párrafo puede ser largo o remitir a
+   otros artículos. Pendiente para cuando se conecte a la web.
+2. **El 149.1.13.ª** pasa a «Depende» (apartado 4), con el matiz: «son bases y coordinación, pero el Estado la usa
+   también para ayudas que gestiona él mismo». No se elige entre «compartida» y «sin dato»: se dice que depende y
+   por qué. 31 normas la tienen como única regla.
+3. **Mezclas**: no se resumen en una casilla. Si el título cita reglas de reparto distinto, sale «Depende» y el
+   motivo enumera cada regla con el suyo: 172 normas. Son más que las 97 mezclas del 29/11 porque ahora cuenta
+   también una regla «Depende» junto a otra «Estado» o «Compartida».
+4. **Reglas [interpretación]**: categoría propia, «Depende», con su nota como matiz en el motivo (las notas que hablaban de comunidades concretas, 5.ª, 6.ª, 21.ª y 29.ª, se
+   han dejado en lo que dicen la Constitución y los estatutos, sin nombres ni cifras sin fuente) y el aviso de
+   que es nuestra lectura y el Tribunal Constitucional puede matizarla (`AVISO_DEPENDE`). Son 14 de 33.
+5. **Providencias con suspensión del 161.2**: no es un valor nuevo. Siguen en `tribunal`, y el motivo dice que aún
+   no decide el fondo pero la norma recurrida queda suspendida, y que el tribunal debe ratificar o levantar la
+   suspensión en un plazo no superior a cinco meses (art. 161.2 CE). 23 normas. Sin suspensión: «aún no decide el
+   fondo» (antes, «aún no decide nada»).
+6. **Tabaco y carburantes**: siguen en «sector», pero el motivo dice que es una *lectura del epígrafe del BOE* y que
+   quien compra solo los paga. Pasarlos a «general» quitaría información sin ser más exacto.
+7. **Ayuntamientos**: confirmado; no se intenta automáticamente, va solo al explicador «¿Quién decide qué?».
+8. **Extractor**: se corrige en origen. `boe/extractos.articulos_149` lee ya «149.1.21.º» y «artículo 149,
+   apartado 1, numerales…», y `competencias.reglas_149` lo usa sin más. Se han regenerado los `textos_oficiales`
+   (`boe.guardar --textos`): 14 normas ganan o completan `competencia.articulos`, sin otros cambios.
+
+Siguiente paso: guardar los campos (`exportar`) y mostrarlos en la ficha en dos capas, con «lo que no dice»: lo
+afirma la norma y el Tribunal Constitucional puede decir otra cosa. Después, el explicador en `guia.html`.

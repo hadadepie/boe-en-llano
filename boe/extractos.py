@@ -40,6 +40,13 @@ _AMPARO = re.compile(rf"^{_NUMERACION}{_SUJETO}\s+se\s+dicta(?:n)?\s+(?:al\s+amp
 _ARTICULO_149 = re.compile(r"149\.\s*1\.?\s*(\d{1,2})\.?\s*[ªa]")
 # Otras formas: «regla 14.ª del artículo 149.1», «149.1 …, cláusula 19.ª», «149.1.6.ª y 18.ª».
 _ORDINAL_SUELTO = re.compile(r"(?<![\d.])(\d{1,2})\.?\s*ª")
+# Formas menos frecuentes: «149.1.21.º» (con º en vez de ª) y «artículo 149, apartado 1, numerales 15.ª y 16.ª».
+# «º» por «ª» solo en citas del 149 y en los ordinales enumerados tras ellas: «149.1.21.º y 24.º», «reglas 6.ª, 10.ª y
+# 14.º», «149.1, apartados 1.º y 25.º». Un «apartado 3.º» suelto no cuenta.
+_ORDINAL_MASCULINO = re.compile(
+    r"(?:149\.\s*1\.?\s*|149\.\s*1\s*,\s*(?:apartados?|numerales?)\s+|\breglas?\s+)"
+    r"\d{1,2}\.?\s*[ºª](?:\s*(?:,|y|e)\s*\d{1,2}\.?\s*[ºª])*", re.I)
+_APARTADO_1 = re.compile(r"art[íi]culo 149,? apartado 1,?", re.I)
 _APARTADO = re.compile(r"^(?:\d+\.|[a-z]\))\s")
 MAX_ENCABEZADO = 120  # «Disposición final quinta. Título competencial.»
 MIN_FRASE = 40
@@ -101,6 +108,8 @@ def articulos_149(texto):
     («regla 14.ª del artículo 149.1», «149.1.6.ª y 18.ª»).
     """
     texto = texto.replace("\xa0", " ")
+    texto = _ORDINAL_MASCULINO.sub(lambda m: m.group(0).replace("º", "ª"), texto)
+    texto = _APARTADO_1.sub("artículo 149.1", texto)
     numeros = _ARTICULO_149.findall(texto)
     if re.search(r"149\.\s*1\b", texto):
         numeros += _ORDINAL_SUELTO.findall(texto)

@@ -42,7 +42,11 @@
     },
     "competencia": {
       "parrafo": 51,
-      "texto": "Esta orden ministerial se dicta al amparo de lo dispuesto en el artículo 149.1.21.º y 24.º de la Constitución, que atribuyen al Estado las competencias exclusivas en materia de ferrocarriles y transportes terrestres que transcurran por más de una Comunidad Autónoma y de obras públicas de interés general, respectivamente."
+      "texto": "Esta orden ministerial se dicta al amparo de lo dispuesto en el artículo 149.1.21.º y 24.º de la Constitución, que atribuyen al Estado las competencias exclusivas en materia de ferrocarriles y transportes terrestres que transcurran por más de una Comunidad Autónoma y de obras públicas de interés general, respectivamente.",
+      "articulos": [
+        "149.1.21.ª",
+        "149.1.24.ª"
+      ]
     }
   },
   "tema": "Movilidad, energía y medio ambiente",

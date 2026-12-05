@@ -47,6 +47,16 @@ def test_articulos_149_en_sus_distintas_formas():
     assert extractos.articulos_149("la regla 14.ª del artículo 149.1") == ["149.1.14.ª"]
     assert extractos.articulos_149("el artículo 149.2 de la Constitución") == ["149.2"]
     assert extractos.articulos_149("el artículo 9.1.16 del Estatuto de Autonomía") == []
+    assert extractos.articulos_149("al amparo del artículo 149.1.21.º y 24.º de la Constitución") == ["149.1.21.ª", "149.1.24.ª"]
+    assert extractos.articulos_149("el artículo 149, apartado 1, numerales 15.ª y 16.ª de la Constitución") == [
+        "149.1.15.ª", "149.1.16.ª"]
+    assert extractos.articulos_149("las reglas 6.ª, 10.ª y 14.º del artículo 149.1") == [
+        "149.1.6.ª", "149.1.10.ª", "149.1.14.ª"]
+    assert extractos.articulos_149("el artículo 149.1, apartados 1.º y 25.º de la Constitución") == [
+        "149.1.1.ª", "149.1.25.ª"]
+    # Un «3.º» que no sigue a una cita del 149.1 no es una regla.
+    assert extractos.articulos_149("al amparo del artículo 149.1.2.ª de la Constitución, salvo el apartado 3.º") == [
+        "149.1.2.ª"]
 
 
 def test_competencia_sin_encabezado_solo_si_cita_constitucion_o_estatuto():

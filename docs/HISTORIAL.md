@@ -4,6 +4,17 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 05/12/2026
+**Fase 2, decisiones de la autora sobre competencias** (`docs/borrador-competencias.md`, apartado 5; aún sin
+conectar a la web). Criterio: la opción más neutra, dejando ver que puede haber ambigüedad. «¿Quién la aplica?» tiene
+un valor nuevo, `depende`, para las 14 reglas del 149 marcadas [interpretación] (con su matiz en el motivo y el aviso
+`AVISO_DEPENDE`: es nuestra lectura y el Tribunal Constitucional puede matizarla) y para títulos que mezclan
+repartos (se muestran las partes). Cifras: `estado` 821 → 750, `compartida` 478 → 174, `depende` 375. Los matices
+que nombraban comunidades concretas se han dejado en lo que dicen la Constitución y los estatutos. Providencias del
+Constitucional: «aún no decide el fondo» y, si se invoca el 161.2, que la norma queda suspendida (23). «sector» dice
+que es lectura del epígrafe. `boe.extractos.articulos_149` lee ahora «149.1.21.º y 24.º», «reglas 6.ª… y 14.º»,
+«149.1, apartados 1.º y 25.º» y «artículo 149, apartado 1, numerales»; regenerados los `textos_oficiales` (14 normas
+completan `competencia.articulos`). Al conectar la web, explicarlo en «Cómo se ha hecho».
+
 **`docs/ESTADO.md` acortado** (9.666 → 5.205 caracteres) para que llegue entero al arrancar una sesión de Claude: antes se
 cortaba y no llegaba «Cuidado», que ahora va primero. Fuera los pasos ya hechos; el detalle (cálculos a mano anuales,
 recálculo de `alerta/` en la Action, decisiones de «Con umbral fijo» y `censo_madrid/`, dos rarezas), a `docs/REFERENCIA.md`.

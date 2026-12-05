@@ -41,7 +41,11 @@
     },
     "competencia": {
       "parrafo": 45,
-      "texto": "La presente norma se dicta al amparo de lo dispuesto en el artículo 149.1.1.º y 31.º de la Constitución Española, que atribuye al Estado la competencia exclusiva para regular las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y el cumplimiento de los deberes constitucionales; y en materia de estadística para fines estatales."
+      "texto": "La presente norma se dicta al amparo de lo dispuesto en el artículo 149.1.1.º y 31.º de la Constitución Española, que atribuye al Estado la competencia exclusiva para regular las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y el cumplimiento de los deberes constitucionales; y en materia de estadística para fines estatales.",
+      "articulos": [
+        "149.1.1.ª",
+        "149.1.31.ª"
+      ]
     }
   },
   "tema": "Derechos e igualdad",

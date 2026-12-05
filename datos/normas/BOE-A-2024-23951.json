@@ -43,7 +43,10 @@
     },
     "competencia": {
       "parrafo": 179,
-      "texto": "Este real decreto se dicta al amparo de la competencia exclusiva del Estado en materia de fomento y coordinación general de la investigación científica y técnica, de acuerdo con la regla 15.ª del artículo 149, apartado 1, de la Constitución, por cuanto la actividad subvencionada se encuentra directamente relacionada con la digitalización de la economía española."
+      "texto": "Este real decreto se dicta al amparo de la competencia exclusiva del Estado en materia de fomento y coordinación general de la investigación científica y técnica, de acuerdo con la regla 15.ª del artículo 149, apartado 1, de la Constitución, por cuanto la actividad subvencionada se encuentra directamente relacionada con la digitalización de la economía española.",
+      "articulos": [
+        "149.1.15.ª"
+      ]
     }
   },
   "tema": "Instituciones, ayudas e internacional",
