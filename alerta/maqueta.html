@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- MAQUETA, no se publica: vive en alerta/ (la Action solo publica web/). Se ve con la vista previa «maqueta»
+       (puerto 8011, sirve la raíz del repositorio). En la versión real, el script iría en un .js propio por la CSP. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Con umbral fijo · El BOE en llano (maqueta)</title>
+  <link rel="icon" href="../web/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../web/estilos.css">
+  <script src="../web/chart-4.4.1.umd.js" defer></script>
+  <style>
+    .aviso-maqueta { margin: 12px 0; padding: 10px 12px; border-radius: 8px; border-left: 4px solid var(--pendiente);
+      background: var(--pendiente-fondo); font-size: .9rem; }
+    .marcador { display: inline-block; font-size: .8rem; font-weight: 600; padding: 2px 10px; border-radius: 999px;
+      margin-left: 8px; vertical-align: middle; border: 1px solid currentColor; }
+    .marcador.encima { color: var(--pendiente); background: var(--pendiente-fondo); }
+    .marcador.debajo { color: var(--ok); background: var(--ok-fondo); }
+    .base-historica { font-size: .92rem; color: var(--tinta-2); margin: 4px 0 10px; }
+    .resumen-umbrales { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 12px 0 4px; }
+    .resumen-umbrales a { display: block; text-decoration: none; color: inherit; background: var(--superficie);
+      border: 1px solid var(--borde); border-radius: var(--radio); padding: 12px 14px; }
+    .resumen-umbrales strong { display: block; font-size: 1.05rem; margin: 2px 0; }
+    .resumen-umbrales span { font-size: .88rem; color: var(--tinta-2); }
+    .grafico-umbral { height: 300px; }
+    @media (max-width: 700px) { .resumen-umbrales { grid-template-columns: 1fr; } .grafico-umbral { height: 260px; } }
+  </style>
+</head>
+<body>
+  <header class="mancheta mancheta-pequena">
+    <div class="contenedor">
+      <p class="mancheta-titulo"><a href="../web/index.html">El BOE en llano</a></p>
+      <nav class="navegacion" aria-label="Páginas">
+        <a href="../web/index.html">Portada</a>
+        <a href="../web/datos.html">Explorar</a>
+        <a href="../web/legislatura.html">La legislatura</a>
+        <a href="../web/dinero.html">El dinero público</a>
+        <a href="../web/tribunales.html">Los tribunales</a>
+        <a href="#" aria-current="page">Con umbral fijo</a>
+        <a href="../web/guia.html">Cómo leerla</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <p class="aviso-maqueta"><strong>Maqueta, no publicada.</strong> Datos reales de <code>datos/alerta/alerta.json</code>;
+      textos, nombre de la página y sitio en el menú, por decidir.</p>
+
+    <h1 class="titulo-pagina">Con umbral fijo</h1>
+    <p class="ayuda">Tres reglas del funcionamiento de las instituciones que se pueden medir con lo publicado en el BOE
+      y el Congreso. Cada una tiene un umbral fijado de antemano, el mismo para cualquier gobierno, y se mira con
+      toda la serie histórica: así se ve si lo de ahora es excepcional o habitual. No se nombran partidos ni personas.
+      El método, versión <span id="version"></span>, en «Cómo se ha hecho».</p>
+    <ul class="ideas-fijas" aria-label="Para leer los umbrales">
+      <li><strong>Un umbral superado no es un veredicto.</strong> Dice que una cifra pasó de una raya fijada antes, no
+        por qué ni si estuvo justificado.</li>
+      <li><strong>Lo habitual también cuenta.</strong> Cada bloque dice cuántas veces se ha superado su umbral en el pasado.</li>
+    </ul>
+
+    <div id="resumen" class="resumen-umbrales" aria-label="Resumen"></div>
+
+    <section id="decretos" class="bloque-periodico" aria-labelledby="t-decretos">
+      <h2 id="t-decretos" class="titulillo">Decretos-ley al año <span class="marcador"></span></h2>
+      <div class="esencial">
+        <p class="esencial-texto"></p>
+        <p class="base-historica"></p>
+        <div class="grafico grafico-umbral"><canvas id="g-decretos" role="img" aria-label="Barras con los reales decretos-ley de cada año desde 1977 y una línea con el umbral"></canvas></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> si cada decreto-ley era urgente,
+        si el Congreso lo convalidó ni qué pasó con él después (eso está en «La legislatura»).</p>
+      <details class="mas-detalle"><summary>Más detalle: año a año</summary>
+        <p class="nota">Umbral: el percentil 90 de 1983-2015, calculado con los mismos datos. Se cuentan los
+          decretos-ley con publicación propia en el BOE; los números que el buscador no encuentra se anotan aparte.</p>
+        <div class="desplazable"><table class="tabla-legislatura"></table></div>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/boe.php">BOE, buscador</a> (sección I).</p>
+    </section>
+
+    <section id="organos" class="bloque-periodico" aria-labelledby="t-organos">
+      <h2 id="t-organos" class="titulillo">Renovación del CGPJ y del Tribunal Constitucional <span class="marcador"></span></h2>
+      <div class="esencial">
+        <p class="esencial-texto"></p>
+        <p class="base-historica"></p>
+        <div class="grafico grafico-umbral"><canvas id="g-organos" role="img" aria-label="Barras horizontales con los días de retraso de cada renovación y una línea con el umbral de un año"></canvas></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> por qué se retrasa una
+        renovación ni a quién corresponde: para elegir a estos cargos hace falta el acuerdo de varias fuerzas.</p>
+      <details class="mas-detalle"><summary>Más detalle: cada renovación</summary>
+        <p class="nota">CGPJ: mandato de cinco años (LOPJ, art. 568). Tribunal Constitucional: nueve años, por tercios
+          cada tres (Constitución, art. 159.3); desde 2010, quien entra tarde ve su mandato acortado por el retraso
+          (LOTC, art. 16.5). Se mide con la fecha del real decreto de nombramiento.</p>
+        <div class="desplazable"><table class="tabla-legislatura"></table></div>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/boe.php">BOE</a>, reales decretos de nombramiento (sección II).</p>
+    </section>
+
+    <section id="reglas" class="bloque-periodico" aria-labelledby="t-reglas">
+      <h2 id="t-reglas" class="titulillo">Cambios en la ley electoral cerca de unas elecciones <span class="marcador"></span></h2>
+      <div class="esencial">
+        <p class="esencial-texto"></p>
+        <p class="base-historica"></p>
+        <div class="grafico grafico-umbral"><canvas id="g-reglas" role="img" aria-label="Barras con los días entre cada reforma de la ley electoral y las elecciones generales siguientes, y una línea con el umbral de un año"></canvas></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> cuenta cualquier cambio de la
+        LOREG, también los técnicos, y no dice si afectó a esas elecciones. La votación se da como contexto: una ley
+        orgánica necesita 176 votos, y aprobarla con menos de tres quintos (210) no es irregular.</p>
+      <details class="mas-detalle"><summary>Más detalle: las reformas y su votación</summary>
+        <div class="desplazable"><table class="tabla-legislatura"></table></div>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672">BOE, LOREG consolidada</a>,
+        convocatorias de elecciones en el BOE y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, votaciones</a> (solo XV).</p>
+    </section>
+  </main>
+
+  <script>
+  const miles = (n) => n.toLocaleString("es-ES", { useGrouping: "always" });
+  const decimal = (n) => n.toLocaleString("es-ES", { maximumFractionDigits: 1 });
+  const fecha = (iso) => (iso ? iso.split("-").reverse().join("/") : "");
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const doc = (id) => `https://www.boe.es/buscar/doc.php?id=${id}`;
+  const $ = (sel, raiz = document) => raiz.querySelector(sel);
+
+  function marcar(seccion, encima) {
+    const m = $(".marcador", seccion);
+    m.textContent = encima ? "Por encima del umbral" : "Por debajo del umbral";
+    m.classList.add(encima ? "encima" : "debajo");
+  }
+  function tabla(seccion, cabecera, filas) {
+    const t = $("table", seccion);
+    t.innerHTML = "<thead><tr>" + cabecera.map((c) => `<th>${c}</th>`).join("") + "</tr></thead><tbody>" +
+      filas.map((f) => "<tr>" + f.map((c) => `<td>${c}</td>`).join("") + "</tr>").join("") + "</tbody>";
+  }
+  function grafico(id, etiquetas, valores, umbral, opciones = {}) {
+    const color = (v) => (v > umbral ? css("--s2") : css("--s1"));
+    new Chart(document.getElementById(id), {
+      data: { labels: etiquetas, datasets: [
+        { type: "bar", label: opciones.serie, data: valores, backgroundColor: valores.map(color), order: 2 },
+        { type: "line", label: "Umbral", data: etiquetas.map(() => umbral), borderColor: css("--tinta-2"),
+          borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0, order: 1 } ] },
+      options: { indexAxis: opciones.horizontal ? "y" : "x", responsive: true, maintainAspectRatio: false, animation: false,
+        plugins: { legend: { labels: { color: css("--tinta-2"), boxWidth: 12 } },
+          tooltip: { callbacks: { label: (c) => `${c.dataset.label}: ${decimal(c.parsed[opciones.horizontal ? "x" : "y"])}` } } },
+        scales: (() => {
+          // El eje de valores lleva «1.000»; el de categorías, su formato por defecto (no se le pasa callback).
+          const valores = { ticks: { color: css("--tinta-2"), callback: (v) => miles(v) }, grid: { color: css("--linea") } };
+          const categorias = { ticks: { color: css("--tinta-2"), autoSkip: !opciones.horizontal, autoSkipPadding: 8 }, grid: { display: false } };
+          return opciones.horizontal ? { x: valores, y: categorias } : { x: categorias, y: valores };
+        })() },
+    });
+  }
+
+  function decretos(i, hoy) {
+    const s = $("#decretos"), umbral = i.umbral_valor, serie = i.serie;
+    const anio = Number(hoy.slice(0, 4)), actual = serie.find((f) => f.anio === anio).n;
+    const encima = serie.filter((f) => f.n > umbral);
+    marcar(s, actual > umbral);
+    $(".esencial-texto", s).textContent = `En ${anio} el BOE ha publicado ${actual} reales decretos-ley (hasta el ${fecha(hoy)}). ` +
+      `El umbral es de ${decimal(umbral)} al año.`;
+    $(".base-historica", s).textContent = `Desde 1977, ${encima.length} de ${serie.length} años han pasado del umbral: ` +
+      encima.map((f) => f.anio).join(", ") + ".";
+    grafico("g-decretos", serie.map((f) => f.anio), serie.map((f) => f.n), umbral, { serie: "Decretos-ley" });
+    tabla(s, ["Año", "Decretos-ley", "Números sin encontrar en el BOE"],
+      [...serie].reverse().map((f) => [f.anio, f.n, f.faltan.join(", ")]));
+    return { encima: actual > umbral, texto: `${actual} en ${anio}`, base: `${encima.length} de ${serie.length} años desde 1977` };
+  }
+
+  function organos(i) {
+    const s = $("#organos"), umbral = 365;
+    const nombre = (f) => f.organo === "CGPJ" ? "CGPJ" : `TC, tercio ${f.serie === "Gobierno y CGPJ" ? "Gobierno y CGPJ" : "del " + f.serie}`;
+    const pendiente = i.filas.filter((f) => f.pendiente).sort((a, b) => b.dias_retraso - a.dias_retraso)[0];
+    const pasadas = i.filas.filter((f) => !f.pendiente);
+    const largas = pasadas.filter((f) => f.dias_retraso > umbral);
+    marcar(s, pendiente && pendiente.dias_retraso > umbral);
+    $(".esencial-texto", s).textContent = pendiente
+      ? `${nombre(pendiente)}: el mandato venció el ${fecha(pendiente.fin_mandato)} y lleva ${miles(pendiente.dias_retraso)} días sin renovarse. El umbral es de un año.`
+      : "Ningún mandato vencido sin renovar.";
+    $(".base-historica", s).textContent = `De las ${pasadas.length} renovaciones medidas desde 2001, ${largas.length} llegaron con más de un año de retraso; la más larga, ${miles(Math.max(...pasadas.map((f) => f.dias_retraso)))} días.`;
+    const etiqueta = (f) => `${nombre(f)} (${f.fin_mandato.slice(0, 4)})`;
+    grafico("g-organos", i.filas.map(etiqueta), i.filas.map((f) => f.dias_retraso), umbral, { serie: "Días de retraso", horizontal: true });
+    tabla(s, ["Órgano", "Fin del mandato", "Renovado", "Días de retraso", "BOE"],
+      i.filas.map((f) => [nombre(f), fecha(f.fin_mandato), f.renovado ? fecha(f.renovado) : "sin renovar", miles(f.dias_retraso),
+        (f.ids || []).map((r) => `<a href="${doc(r)}">${r}</a>`).join(" ")]));
+    return { encima: !!(pendiente && pendiente.dias_retraso > umbral), texto: pendiente ? `${miles(pendiente.dias_retraso)} días sin renovar` : "al día",
+      base: `${largas.length} de ${pasadas.length} renovaciones con más de un año de retraso` };
+  }
+
+  function reglas(i, hoy) {
+    const s = $("#reglas"), umbral = 365, filas = i.filas;
+    const cerca = filas.filter((f) => f.cerca);
+    const ultima = filas[filas.length - 1];
+    const reciente = (new Date(hoy) - new Date(ultima.vigor)) / 864e5 <= 365;
+    const encima = reciente && ultima.cerca;
+    marcar(s, encima);
+    const v = ultima.votacion;
+    $(".esencial-texto", s).textContent = `La última reforma de la ley electoral, la ${ultima.norma}, entró en vigor el ${fecha(ultima.vigor)}: ` +
+      `${ultima.dias_antes} días antes de las elecciones generales del ${fecha(ultima.elecciones)}. El umbral es de un año.` +
+      (v ? ` Se aprobó con ${v.a_favor} votos a favor de 350.` : "");
+    $(".base-historica", s).textContent = `Desde 1985, ${cerca.length} de las ${filas.length} reformas de la ley electoral entraron en vigor a menos de un año de unas generales.`;
+    grafico("g-reglas", filas.map((f) => f.norma.replace(/^Ley Orgánica (\d+\/\d{4}).*/, "LO $1")), filas.map((f) => f.dias_antes ?? 0), umbral, { serie: "Días antes de las elecciones generales" });
+    tabla(s, ["Norma", "En vigor", "Elecciones siguientes", "Días antes", "Votación final (solo XV)"],
+      [...filas].reverse().map((f) => [`<a href="${doc(f.id)}">${f.norma}</a>`, fecha(f.vigor), fecha(f.elecciones), f.dias_antes ?? "",
+        f.votacion ? `${f.votacion.a_favor} sí, ${f.votacion.en_contra} no (${f.votacion.a_favor >= 210 ? "tres quintos o más" : "menos de tres quintos"})` : ""]));
+    return { encima, texto: `${ultima.dias_antes} días antes de unas generales`, base: `${cerca.length} de ${filas.length} reformas desde 1985` };
+  }
+
+  // Chart.js va con defer: se espera a que cargue la página entera.
+  window.addEventListener("DOMContentLoaded", () => fetch("../datos/alerta/alerta.json").then((r) => r.json()).then((d) => {
+    $("#version").textContent = d.version;
+    const por = Object.fromEntries(d.indicadores.map((i) => [i.id, i]));
+    const r = { decretos: decretos(por.decretos, d.calculado), organos: organos(por.organos), reglas: reglas(por.reglas, d.calculado) };
+    const titulos = { decretos: "Decretos-ley al año", organos: "Renovación de órganos", reglas: "Ley electoral y elecciones" };
+    $("#resumen").innerHTML = Object.entries(r).map(([id, x]) =>
+      `<a href="#${id}"><span>${titulos[id]}</span><strong>${x.texto}</strong>` +
+      `<span class="marcador ${x.encima ? "encima" : "debajo"}" style="margin-left:0">${x.encima ? "Por encima del umbral" : "Por debajo del umbral"}</span>` +
+      `<span style="display:block;margin-top:6px">En toda la serie: ${x.base}</span></a>`).join("");
+  }));
+  </script>
+</body>
+</html>
