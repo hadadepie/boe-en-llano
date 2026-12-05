@@ -14,10 +14,14 @@ indicadores con umbrales en `alerta/LIBRO_DE_CODIGOS.md` (v0.1):
 - **Renovación del CGPJ** (desde 1996, diez y diez vocales el mismo día) **y del Constitucional** (por tercios desde
   1995, con la resta del retraso de la LOTC 16.5 desde la LO 8/2010). CGPJ: 2.064 días de retraso entre 2018 y 2024.
   El tercio del Senado del Constitucional lleva 354 días vencido (16/12/2025), sin alerta hasta pasar de 365.
-- **Reformas de la LOREG** (26, según la consolidada) y, en la XV, su votación por grupos. La regla de la propuesta
-  exige etiquetar gobierno y oposición: sin aplicar.
+- **Reformas de la LOREG** (26, según la consolidada), comparadas con las 14 convocatorias de elecciones generales
+  desde 1986 (BOE, artículo 2 de cada real decreto). La regla de la propuesta exigía etiquetar a los grupos como
+  gobierno u oposición. La autora eligió otra (libro de códigos 0.2): rojo si una reforma entra en vigor menos de un
+  año antes de unas generales, con la votación de tres quintos (210) como contexto. **Rojo**: la LO 2/2026 entró en
+  vigor el 03/07/2026, 149 días antes de las del 29/11/2026, con 312 votos a favor. Base histórica: 14 de 26 reformas
+  cumplen la regla, con gobiernos de todo tipo.
 
-Estado general: vigilancia. Descartados: V-Dem y RSF (no oficiales) y el discurso de los dirigentes (por decisión
+Estado general: alerta (dos en rojo). Descartados: V-Dem y RSF (no oficiales) y el discurso de los dirigentes (por decisión
 de la autora, para no interpretar). Junta Electoral Central, CENDOJ y congreso.es responden 403 a las peticiones
 automáticas y no se salta el bloqueo. Los nombramientos se guardan sin nombres de personas. Página local
 `alerta/alerta.html` (vista previa «alerta», puerto 8010) y `tests/test_alerta.py`.

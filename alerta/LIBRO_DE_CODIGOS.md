@@ -1,6 +1,6 @@
 # Alerta democrática: libro de códigos
 
-**Versión 0.1, 05/12/2026.** Prueba de concepto, no se publica en la web. Los umbrales se fijaron conociendo los
+**Versión 0.2, 05/12/2026.** Prueba de concepto, no se publica en la web. Los umbrales se fijaron conociendo los
 valores actuales (vienen de la propuesta del 30/11/2026), así que no es un prerregistro puro. Desde esta versión
 quedan congelados: cualquier cambio sube la versión y se anota abajo con su motivo.
 
@@ -34,10 +34,18 @@ quedan congelados: cualquier cambio sube la versión y se anota abajo con su mot
 ### 3. Reglas del juego: reformas de la ley electoral
 - **Dato**: normas que cambian la LOREG, según su análisis consolidado en el BOE (`alerta/reglas.py`), y, en la XV,
   su votación final por grupos.
-- **Umbral (propuesta)**: «reforma electoral sin ningún grupo de la oposición». **Sin aplicar**: exige decidir qué
-  grupos son gobierno y cuáles oposición, y el proyecto no pone etiquetas. Queda pendiente una regla sin
-  etiquetas (por ejemplo, una mayoría mínima de la Cámara); hasta entonces solo se muestran los datos.
-- **Lo que no dice**: una reforma no es buena ni mala por cómo se votó.
+- **Umbral rojo**: una reforma de la LOREG que entró en vigor en los últimos 12 meses y menos de 365 días antes de
+  las siguientes elecciones generales. La entrada en vigor sale del metadato `fecha_vigencia` del BOE, y la fecha de
+  las elecciones, del artículo 2 del real decreto de convocatoria. La regla se inspira en el Código de buenas
+  prácticas en materia electoral de la Comisión de Venecia, aplicado a cualquier cambio y no solo a los «elementos
+  fundamentales», para no tener que interpretar.
+- **Contexto, no cambia el estado**: la votación final en el Congreso (solo la XV) y si llegó a tres quintos (210 de
+  350), la mayoría que piden la reforma de la Constitución (art. 167) y la elección de magistrados del Constitucional
+  y vocales del CGPJ.
+- **Base histórica**: desde 1985, 14 de las 26 reformas entraron en vigor menos de un año antes de unas generales,
+  con gobiernos de todo tipo. El rojo es, por tanto, frecuente: marca una práctica habitual, no una excepción.
+- **Lo que no dice**: cuenta cualquier cambio, también los técnicos, y no dice si la reforma afectó a esas
+  elecciones. Una ley orgánica solo necesita 176 votos, así que aprobarla con menos de 210 no es irregular.
 
 ## Descartados en esta versión, y por qué
 - **Calidad democrática (V-Dem) y libertad de prensa (RSF)**: no son fuentes oficiales.
@@ -53,3 +61,6 @@ quedan congelados: cualquier cambio sube la versión y se anota abajo con su mot
 
 ## Cambios
 - 0.1 (05/12/2026): primera versión, sobre la propuesta del 30/11/2026.
+- 0.2 (05/12/2026): «Reglas del juego» pasa de la regla de la propuesta («sin ningún grupo de la oposición»), que
+  exigía etiquetar a los grupos, a la de la reforma a menos de un año de unas elecciones generales, con la votación de
+  tres quintos como contexto. Decisión de la autora.

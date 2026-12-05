@@ -10,7 +10,7 @@ El método está en [`LIBRO_DE_CODIGOS.md`](LIBRO_DE_CODIGOS.md) (versión, umbr
 |---|---|---|
 | Gobernar por decreto: decretos-ley al año frente al percentil 90 de 1983-2015 | BOE, buscador de la sección I | 1977 |
 | Órganos de control: días con el mandato vencido (CGPJ y Tribunal Constitucional) | BOE, reales decretos de nombramiento | 1995-1996 |
-| Reglas del juego: reformas de la LOREG y, en la XV, su votación por grupos | BOE (consolidada) y Congreso (`datos/congreso/votaciones_leyes.json`) | 1985 |
+| Reglas del juego: reformas de la LOREG a menos de un año de unas generales; en la XV, su votación como contexto | BOE (consolidada y convocatorias de elecciones) y Congreso (`datos/congreso/votaciones_leyes.json`) | 1985 |
 
 ## Uso
 
@@ -35,5 +35,6 @@ recientes). La página se ve con la vista previa «alerta» de `.claude/launch.j
 - **Órganos de control**: antes de 1995-1996 el BOE no trae el texto de los nombramientos (solo el PDF), así que no se
   puede saber quién propuso a cada magistrado ni cuántos vocales nombra cada decreto. Se mide la fecha del real
   decreto, no la toma de posesión.
-- **Reglas del juego**: la regla de la propuesta («sin ningún grupo de la oposición») está sin aplicar, porque exige
-  etiquetar grupos como gobierno u oposición.
+- **Reglas del juego**: cuenta cualquier cambio de la LOREG, también los técnicos. Desde 1985, 14 de 26 reformas
+  entraron en vigor a menos de un año de unas generales, así que el rojo es frecuente. La votación solo existe para la
+  XV.

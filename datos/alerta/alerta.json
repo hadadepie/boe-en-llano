@@ -1,7 +1,7 @@
 {
- "version": "0.1",
+ "version": "0.2",
  "calculado": "2026-12-05",
- "estado": "vigilancia",
+ "estado": "alerta",
  "indicadores": [
   {
    "id": "decretos",
@@ -1444,154 +1444,297 @@
   {
    "id": "reglas",
    "nombre": "Reglas del juego: reformas de la ley electoral",
-   "estado": "sin regla",
-   "valor": "26 normas han cambiado la LOREG; 3 en la XV legislatura",
-   "umbral": "pendiente: la regla de la propuesta exige etiquetar grupos como gobierno u oposición",
-   "no_dice": "Una reforma no es buena ni mala por cómo se votó.",
+   "estado": "rojo",
+   "valor": "Ley Orgánica 2/2026, de 30 de junio entró en vigor el 03/07/2026, 149 días antes de las elecciones generales del 29/11/2026",
+   "umbral": "una reforma de la LOREG que entra en vigor menos de 365 días antes de unas elecciones generales. Desde 1985, 14 de 26 reformas lo cumplen",
+   "no_dice": "Cuenta cualquier cambio de la LOREG, también los técnicos, y no dice si la reforma afectó a esas elecciones. La votación (tres quintos son 210 votos) se da como contexto: una ley orgánica solo necesita 176, y aprobarla con menos de 210 no es irregular.",
    "filas": [
     {
      "id": "BOE-A-1987-8193",
      "norma": "Ley Orgánica 1/1987, de 2 de abril",
      "anio": 1987,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1987-04-04",
+     "vigor_segun": "BOE",
+     "elecciones": "1989-10-29",
+     "convocatoria_id": "BOE-A-1989-21483",
+     "dias_antes": 939,
+     "cerca": false
     },
     {
      "id": "BOE-A-1991-6824",
      "norma": "Ley Orgánica 8/1991, de 13 de marzo",
      "anio": 1991,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1991-03-15",
+     "vigor_segun": "BOE",
+     "elecciones": "1993-06-06",
+     "convocatoria_id": "BOE-A-1993-9513",
+     "dias_antes": 814,
+     "cerca": false
     },
     {
      "id": "BOE-A-1992-24305",
      "norma": "Ley Orgánica 6/1992, de 2 de noviembre",
      "anio": 1992,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1992-11-04",
+     "vigor_segun": "BOE",
+     "elecciones": "1993-06-06",
+     "convocatoria_id": "BOE-A-1993-9513",
+     "dias_antes": 214,
+     "cerca": true
     },
     {
      "id": "BOE-A-1994-7420",
      "norma": "Ley Orgánica 13/1994, de 30 de marzo",
      "anio": 1994,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1994-03-31",
+     "vigor_segun": "BOE",
+     "elecciones": "1996-03-03",
+     "convocatoria_id": "BOE-A-1996-508",
+     "dias_antes": 703,
+     "cerca": false
     },
     {
      "id": "BOE-A-1995-7239",
      "norma": "Ley Orgánica 3/1995, de 23 de marzo",
      "anio": 1995,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1995-03-24",
+     "vigor_segun": "BOE",
+     "elecciones": "1996-03-03",
+     "convocatoria_id": "BOE-A-1996-508",
+     "dias_antes": 345,
+     "cerca": true
     },
     {
      "id": "BOE-A-1995-25444",
      "norma": "Ley Orgánica 10/1995, de 23 de noviembre",
      "anio": 1995,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1996-05-24",
+     "vigor_segun": "BOE",
+     "elecciones": "2000-03-12",
+     "convocatoria_id": "BOE-A-2000-1001",
+     "dias_antes": 1388,
+     "cerca": false
     },
     {
      "id": "BOE-A-1997-11653",
-     "norma": null,
+     "norma": "Ley Orgánica 1/1997, de 30 de mayo",
      "anio": 1997,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1997-05-31",
+     "vigor_segun": "BOE",
+     "elecciones": "2000-03-12",
+     "convocatoria_id": "BOE-A-2000-1001",
+     "dias_antes": 1016,
+     "cerca": false
     },
     {
      "id": "BOE-A-1998-14063",
      "norma": "Ley Orgánica 3/1998, de 15 de junio",
      "anio": 1998,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1998-07-06",
+     "vigor_segun": "BOE",
+     "elecciones": "2000-03-12",
+     "convocatoria_id": "BOE-A-2000-1001",
+     "dias_antes": 615,
+     "cerca": false
     },
     {
      "id": "BOE-A-1999-8928",
      "norma": "Ley Orgánica 8/1999, de 21 de abril",
      "anio": 1999,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "1999-05-12",
+     "vigor_segun": "BOE",
+     "elecciones": "2000-03-12",
+     "convocatoria_id": "BOE-A-2000-1001",
+     "dias_antes": 305,
+     "cerca": true
     },
     {
      "id": "BOE-A-2002-12756",
      "norma": "Ley Orgánica 6/2002, de 27 de junio",
      "anio": 2002,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2002-06-29",
+     "vigor_segun": "BOE",
+     "elecciones": "2004-03-14",
+     "convocatoria_id": "BOE-A-2004-1063",
+     "dias_antes": 624,
+     "cerca": false
     },
     {
      "id": "BOE-A-2003-4923",
      "norma": "Ley Orgánica 1/2003, de 10 de marzo",
      "anio": 2003,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2003-03-12",
+     "vigor_segun": "BOE",
+     "elecciones": "2004-03-14",
+     "convocatoria_id": "BOE-A-2004-1063",
+     "dias_antes": 368,
+     "cerca": false
     },
     {
      "id": "BOE-A-2003-21840",
      "norma": "Ley Orgánica 16/2003, de 28 de noviembre",
      "anio": 2003,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2003-11-30",
+     "vigor_segun": "BOE",
+     "elecciones": "2004-03-14",
+     "convocatoria_id": "BOE-A-2004-1063",
+     "dias_antes": 105,
+     "cerca": true
     },
     {
      "id": "BOE-A-2007-6115",
      "norma": "Ley Orgánica 3/2007, de 22 de marzo",
      "anio": 2007,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2007-03-24",
+     "vigor_segun": "BOE",
+     "elecciones": "2008-03-09",
+     "convocatoria_id": "BOE-A-2008-641",
+     "dias_antes": 351,
+     "cerca": true
     },
     {
      "id": "BOE-A-2007-17633",
      "norma": "Ley Orgánica 9/2007, de 8 de octubre",
      "anio": 2007,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2007-10-10",
+     "vigor_segun": "BOE",
+     "elecciones": "2008-03-09",
+     "convocatoria_id": "BOE-A-2008-641",
+     "dias_antes": 151,
+     "cerca": true
     },
     {
      "id": "BOE-A-2010-16973",
      "norma": "Ley Orgánica 8/2010, de 4 de noviembre",
      "anio": 2010,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2010-11-05",
+     "vigor_segun": "BOE",
+     "elecciones": "2011-11-20",
+     "convocatoria_id": "BOE-A-2011-15160",
+     "dias_antes": 380,
+     "cerca": false
     },
     {
      "id": "BOE-A-2011-1639",
      "norma": "Ley Orgánica 2/2011, de 28 de enero",
      "anio": 2011,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2011-01-30",
+     "vigor_segun": "BOE",
+     "elecciones": "2011-11-20",
+     "convocatoria_id": "BOE-A-2011-15160",
+     "dias_antes": 294,
+     "cerca": true
     },
     {
      "id": "BOE-A-2011-1640",
      "norma": "Ley Orgánica 3/2011, de 28 de enero",
      "anio": 2011,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2011-01-30",
+     "vigor_segun": "BOE",
+     "elecciones": "2011-11-20",
+     "convocatoria_id": "BOE-A-2011-15160",
+     "dias_antes": 294,
+     "cerca": true
     },
     {
      "id": "BOE-A-2011-12266",
      "norma": "Ley Orgánica 7/2011, de 15 de julio",
      "anio": 2011,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2011-09-08",
+     "vigor_segun": "BOE",
+     "elecciones": "2011-11-20",
+     "convocatoria_id": "BOE-A-2011-15160",
+     "dias_antes": 73,
+     "cerca": true
     },
     {
      "id": "BOE-A-2015-3441",
      "norma": "Ley Orgánica 3/2015, de 30 de marzo",
      "anio": 2015,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2015-04-01",
+     "vigor_segun": "BOE",
+     "elecciones": "2015-12-20",
+     "convocatoria_id": "BOE-A-2015-11505",
+     "dias_antes": 263,
+     "cerca": true
     },
     {
      "id": "BOE-A-2016-10026",
      "norma": "Ley Orgánica 2/2016, de 31 de octubre",
      "anio": 2016,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2016-11-02",
+     "vigor_segun": "BOE",
+     "elecciones": "2019-04-28",
+     "convocatoria_id": "BOE-A-2019-3109",
+     "dias_antes": 907,
+     "cerca": false
     },
     {
      "id": "BOE-A-2018-16672",
      "norma": "Ley Orgánica 2/2018, de 5 de diciembre",
      "anio": 2018,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2018-12-07",
+     "vigor_segun": "BOE",
+     "elecciones": "2019-04-28",
+     "convocatoria_id": "BOE-A-2019-3109",
+     "dias_antes": 142,
+     "cerca": true
     },
     {
      "id": "BOE-A-2018-16673",
      "norma": "Ley Orgánica 3/2018, de 5 de diciembre",
      "anio": 2018,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2018-12-07",
+     "vigor_segun": "BOE",
+     "elecciones": "2019-04-28",
+     "convocatoria_id": "BOE-A-2019-3109",
+     "dias_antes": 142,
+     "cerca": true
     },
     {
      "id": "BOE-A-2022-16018",
      "norma": "Ley Orgánica 12/2022, de 30 de septiembre",
      "anio": 2022,
-     "cambios": 1
+     "cambios": 1,
+     "vigor": "2022-10-04",
+     "vigor_segun": "BOE",
+     "elecciones": "2023-07-23",
+     "convocatoria_id": "BOE-A-2023-12663",
+     "dias_antes": 292,
+     "cerca": true
     },
     {
      "id": "BOE-A-2024-15936",
      "norma": "Ley Orgánica 2/2024, de 1 de agosto",
      "anio": 2024,
      "cambios": 1,
+     "vigor": "2024-08-22",
+     "vigor_segun": "BOE",
+     "elecciones": "2026-11-29",
+     "convocatoria_id": "BOE-A-2026-20742",
+     "dias_antes": 829,
      "votacion": {
       "fecha": "2024-06-27",
       "fuente": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion052/20240627/Votacion044/VOT_20240627130417.json",
@@ -1601,14 +1744,21 @@
       "grupos": 9,
       "grupos_a_favor": 7,
       "grupos_en_contra": 2,
-      "grupos_abstencion": 0
-     }
+      "grupos_abstencion": 0,
+      "tres_quintos": false
+     },
+     "cerca": false
     },
     {
      "id": "BOE-A-2025-76",
      "norma": "Ley Orgánica 1/2025, de 2 de enero",
      "anio": 2025,
      "cambios": 1,
+     "vigor": "2025-04-03",
+     "vigor_segun": "BOE",
+     "elecciones": "2026-11-29",
+     "convocatoria_id": "BOE-A-2026-20742",
+     "dias_antes": 605,
      "votacion": {
       "fecha": "2024-11-14",
       "fuente": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion076/20241114/Votacion040/VOT_20241114151049.json",
@@ -1618,14 +1768,21 @@
       "grupos": 9,
       "grupos_a_favor": 7,
       "grupos_en_contra": 2,
-      "grupos_abstencion": 0
-     }
+      "grupos_abstencion": 0,
+      "tres_quintos": false
+     },
+     "cerca": false
     },
     {
      "id": "BOE-A-2026-14329",
      "norma": "Ley Orgánica 2/2026, de 30 de junio",
      "anio": 2026,
      "cambios": 1,
+     "vigor": "2026-07-03",
+     "vigor_segun": "BOE",
+     "elecciones": "2026-11-29",
+     "convocatoria_id": "BOE-A-2026-20742",
+     "dias_antes": 149,
      "votacion": {
       "fecha": "2026-06-18",
       "fuente": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion188/20260618/Votacion018/VOT_20260618162237.json",
@@ -1635,8 +1792,10 @@
       "grupos": 9,
       "grupos_a_favor": 8,
       "grupos_en_contra": 1,
-      "grupos_abstencion": 0
-     }
+      "grupos_abstencion": 0,
+      "tres_quintos": true
+     },
+     "cerca": true
     }
    ]
   }

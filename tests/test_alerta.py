@@ -78,3 +78,32 @@ def test_los_datos_de_la_alerta_no_guardan_nombres_de_personas():
     texto = Path("datos/alerta/organos.json").read_text(encoding="utf-8")
     assert " don " not in texto.lower() and " doña " not in texto.lower()
     assert all(set(n) == {"fecha", "id", "proponente"} for n in json.loads(texto)["tc"]["nombramientos"])
+
+
+def test_dia_de_la_eleccion_en_minusculas_en_mayusculas_y_sin_anio():
+    xml = ("<fecha_publicacion>20000118</fecha_publicacion><texto><p>2. Se convocan elecciones a ambas Cámaras, "
+           "que se celebrarán el domingo 12 de marzo del presente año.</p></texto>")
+    assert reglas.dia_de_la_eleccion(xml) == date(2000, 3, 12)
+    xml = ("<fecha_publicacion>19860423</fecha_publicacion><texto>ART. 2. SE CONVOCAN ELECCIONES A AMBAS CAMARAS QUE "
+           "SE CELEBRARAN EL DOMINGO 22 DE JUNIO DE 1986.</texto>")
+    assert reglas.dia_de_la_eleccion(xml) == date(1986, 6, 22)
+
+
+def test_reforma_cuenta_hasta_las_siguientes_elecciones():
+    elecciones = [{"id": "a", "elecciones": "2023-07-23"}, {"id": "b", "elecciones": "2026-11-29"}]
+    assert reglas.antes_de_elecciones(date(2026, 7, 3), elecciones) == (elecciones[1], 149)
+    assert reglas.antes_de_elecciones(date(2026, 12, 1), elecciones) == (None, None)
+
+
+def test_regla_de_reformas_mira_las_de_los_ultimos_12_meses_y_la_votacion_no_cambia_el_estado():
+    def reforma(vigor, dias, a_favor=None):
+        f = {"norma": "Ley Orgánica X", "id": "BOE-A-1", "vigor": vigor, "dias_antes": dias, "elecciones": "2026-11-29"}
+        if a_favor:
+            f["votacion"] = {"a_favor": a_favor}
+        return f
+    antigua = reforma("2018-12-07", 142)
+    i = indicadores.indicador_reglas({"reformas": [antigua, reforma("2025-04-03", 605, 179)]}, date(2026, 12, 5))
+    assert i["estado"] == "sin alerta" and "1 de 2" in i["umbral"]
+    assert i["filas"][1]["votacion"]["tres_quintos"] is False
+    i = indicadores.indicador_reglas({"reformas": [reforma("2026-07-03", 149, 312)]}, date(2026, 12, 5))
+    assert i["estado"] == "rojo" and i["filas"][0]["votacion"]["tres_quintos"] is True

@@ -15,7 +15,7 @@ Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main.
 `origin/main` = `25a1361`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
 publicó la semana del 23 al 28/11, pero no lo subido después (el recorrido y su tira, las correcciones del BOE
 enlazadas, la entrada en vigor calculada, las dos capas, «La legislatura en pocas frases»). Se publica con la Action a
-mano en «Solo publicar» o con la del domingo 6/12. 348 pruebas (05/12/2026: 335 pasan; 13 se saltan sin Node y en la
+mano en «Solo publicar» o con la del domingo 6/12. 351 pruebas (05/12/2026: 338 pasan; 13 se saltan sin Node y en la
 Action sí corren).
 
 La web tiene 7 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Cómo leer el BOE en llano
@@ -26,8 +26,9 @@ HISTORIAL y su README). Primer cruce hecho (generales 2023); sus resultados se q
 
 También aparte, `alerta/` es la prueba de concepto de la alerta democrática (05/12/2026): decretos-ley por año,
 renovación del CGPJ y del Constitucional, y reformas de la LOREG, solo con el BOE y el Congreso. Está en
-vigilancia. Página local, sin publicar. Pendiente de la autora: decidir una regla sin etiquetas para
-«Reglas del juego», si se publica y dónde, y qué hacer con la propuesta externa (`CONTEXTO.md`, opciones 1 a 3).
+alerta (decretos-ley y reformas de la LOREG en rojo; libro de códigos 0.2). Página local, sin publicar. Pendiente de
+la autora: si el rojo de «Reglas del juego» sirve, dado que lo cumplen 14 de 26 reformas desde 1985; si se publica
+y dónde; y qué hacer con la propuesta externa (`CONTEXTO.md`, opciones 1 a 3).
 
 ## Siguientes pasos (en este orden)
 

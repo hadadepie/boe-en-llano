@@ -13,9 +13,11 @@ from datetime import date
 from pathlib import Path
 
 CARPETA_DATOS = Path("datos")
-VERSION = "0.1"
+VERSION = "0.2"
 PERIODO_UMBRAL = (1983, 2015)
 DIAS_ROJO_ORGANOS = 365
+DIAS_ANTES_ELECCIONES = 365
+TRES_QUINTOS = 210
 URL_DOC = "https://www.boe.es/buscar/doc.php?id={id}"
 
 
@@ -64,15 +66,35 @@ def indicador_organos(organos):
     }
 
 
-def indicador_reglas(reglas):
-    xv = [r for r in reglas["reformas"] if r.get("votacion")]
+def indicador_reglas(reglas, hoy):
+    """Rojo si una reforma de la LOREG en vigor en los últimos 12 meses entró menos de 12 meses antes de unas generales.
+
+    La votación (tres quintos = 210 de 350) es contexto: no cambia el estado.
+    """
+    filas = reglas["reformas"]
+    for f in filas:
+        f["cerca"] = f["dias_antes"] is not None and f["dias_antes"] < DIAS_ANTES_ELECCIONES
+        v = f.get("votacion")
+        if v:
+            v["tres_quintos"] = v["a_favor"] >= TRES_QUINTOS
+    recientes = [f for f in filas if 0 <= (hoy - date.fromisoformat(f["vigor"])).days <= 365]
+    rojas = [f for f in recientes if f["cerca"]]
+    cerca = sum(f["cerca"] for f in filas)
+    if rojas:
+        f = rojas[-1]
+        valor = (f"{f['norma']} entró en vigor el {fecha_es(f['vigor'])}, {f['dias_antes']} días antes de las "
+                 f"elecciones generales del {fecha_es(f['elecciones'])}")
+    else:
+        valor = "Ninguna reforma de la LOREG en los últimos 12 meses a menos de un año de unas elecciones generales"
     return {
         "id": "reglas", "nombre": "Reglas del juego: reformas de la ley electoral",
-        "estado": "sin regla",
-        "valor": f"{len(reglas['reformas'])} normas han cambiado la LOREG; {len(xv)} en la XV legislatura",
-        "umbral": "pendiente: la regla de la propuesta exige etiquetar grupos como gobierno u oposición",
-        "no_dice": "Una reforma no es buena ni mala por cómo se votó.",
-        "filas": reglas["reformas"],
+        "estado": "rojo" if rojas else "sin alerta", "valor": valor,
+        "umbral": f"una reforma de la LOREG que entra en vigor menos de {DIAS_ANTES_ELECCIONES} días antes de unas "
+                  f"elecciones generales. Desde 1985, {cerca} de {len(filas)} reformas lo cumplen",
+        "no_dice": ("Cuenta cualquier cambio de la LOREG, también los técnicos, y no dice si la reforma afectó a "
+                    "esas elecciones. La votación (tres quintos son 210 votos) se da como contexto: una ley "
+                    "orgánica solo necesita 176, y aprobarla con menos de 210 no es irregular."),
+        "filas": filas,
     }
 
 
@@ -85,7 +107,7 @@ def calcular(carpeta_datos=CARPETA_DATOS, hoy=None):
     hoy = hoy or date.today()
     leer = lambda nombre: json.loads((Path(carpeta_datos) / "alerta" / nombre).read_text(encoding="utf-8"))
     indicadores = [indicador_decretos(leer("decretos_ley_por_anio.json"), hoy),
-                   indicador_organos(leer("organos.json")), indicador_reglas(leer("reglas.json"))]
+                   indicador_organos(leer("organos.json")), indicador_reglas(leer("reglas.json"), hoy)]
     return {"version": VERSION, "calculado": hoy.isoformat(), "estado": estado_general(indicadores),
             "indicadores": indicadores}
 
@@ -121,13 +143,20 @@ def _tabla_reglas(i):
     def votos(v):
         if not v:
             return ""
-        return (f'<a href="{_e(v["fuente"])}">{v["a_favor"]} sí, {v["en_contra"]} no, {v["abstenciones"]} abst.</a>; '
-                f"grupos: {v['grupos_a_favor']} a favor, {v['grupos_en_contra']} en contra, "
+        marca = "tres quintos o más" if v["tres_quintos"] else "menos de tres quintos"
+        return (f'<a href="{_e(v["fuente"])}">{v["a_favor"]} sí, {v["en_contra"]} no, {v["abstenciones"]} abst.</a> '
+                f"({marca}); grupos: {v['grupos_a_favor']} a favor, {v['grupos_en_contra']} en contra, "
                 f"{v['grupos_abstencion']} abst. (de {v['grupos']})")
-    filas = "".join(f"<tr><td>{f['anio']}</td><td>{_e(f['norma'] or '')}</td><td>{_enlace(f['id'])}</td>"
-                    f"<td>{votos(f.get('votacion'))}</td></tr>" for f in reversed(i["filas"]))
-    return ("<table><thead><tr><th>Año</th><th>Norma</th><th>BOE</th><th>Votación final en el Congreso (solo XV)</th>"
-            "</tr></thead><tbody>" + filas + "</tbody></table>")
+
+    def elecciones(f):
+        if not f["elecciones"]:
+            return "sin elecciones después"
+        texto = f"{f['dias_antes']} días antes de las del {fecha_es(f['elecciones'])}"
+        return f"<strong>{_e(texto)}</strong>" if f["cerca"] else _e(texto)
+    filas = "".join(f"<tr><td>{_e(f['norma'] or '')}</td><td>{_enlace(f['id'])}</td><td>{_e(fecha_es(f['vigor']))}</td>"
+                    f"<td>{elecciones(f)}</td><td>{votos(f.get('votacion'))}</td></tr>" for f in reversed(i["filas"]))
+    return ("<table><thead><tr><th>Norma</th><th>BOE</th><th>En vigor</th><th>Elecciones generales siguientes</th>"
+            "<th>Votación final en el Congreso (solo XV, contexto)</th></tr></thead><tbody>" + filas + "</tbody></table>")
 
 
 def pagina(datos):
