@@ -39,7 +39,8 @@ PADRON_HISTORICO = "209163-0-padron-municipal-historico"
 
 TIPOS = {"generales": "02", "municipales": "04", "europeas": "07"}
 PROV_MADRID, MUN_MADRID = "28", "079"
-DISTRITO_CERA = "99"  # el voto de residentes en el extranjero va a un distrito ficticio
+# El voto de residentes en el extranjero (CERA) va al municipio 999 (FICHEROS.rtf del ZIP),
+# así que el filtro por municipio ya lo deja fuera.
 
 CRUDO = Path("datos/crudo/censo_madrid")
 SALIDA = Path("datos/censo_madrid")
@@ -145,9 +146,8 @@ def electores_madrid(mesas: list[dict]) -> dict[tuple[int, int], dict]:
     for m in mesas:
         if m["provincia"] != PROV_MADRID or m["municipio"] != MUN_MADRID:
             continue
-        if m["distrito"] == DISTRITO_CERA:
-            continue
-        clave = (int(m["distrito"]), int(m["seccion"]))
+        # Sección: tres dígitos y un cuarto carácter (espacio, letra o dígito) que el padrón no tiene.
+        clave = (int(m["distrito"]), int(m["seccion"][:3]))
         agg[clave]["electores_cer"] += m["censo_ine"]
         agg[clave]["votantes"] += m["votantes"]
         agg[clave]["mesas"] += 1

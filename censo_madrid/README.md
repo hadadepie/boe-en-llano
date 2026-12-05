@@ -35,6 +35,7 @@ Las descargas se guardan en `datos/crudo/censo_madrid/` (fuera de Git, no se des
 
 - **Generales mejor que municipales**: en generales el CER solo incluye españoles, igual que el denominador. En municipales votan también extranjeros con derecho a voto y la ratio sale algo por encima de 1 sin que sea un error.
 - **Fechas**: datos.madrid.es publica el padrón mes a mes; se usa el de enero del año de la elección (para 2023, el archivo `209163-225`, con datos a 1 de enero) y se acepta el desfase con el cierre del censo. Comprobado: 3.352.448 empadronados y 2.352.243 españoles de 18 o más en 2.451 secciones de los 21 distritos.
+- **Fichero de mesas**: posiciones comprobadas con el `FICHEROS.rtf` que va dentro del ZIP. Votantes = blancos + nulos + candidaturas (las posiciones 52-65 son los avances de participación). El CERA va al municipio 999. La sección son tres dígitos más un cuarto carácter (espacio o letra) que se ignora.
 - **Edad**: el padrón trae la edad en un tramo abierto «100 o +», que cuenta como adulto.
 - **Secciones**: sus límites cambian entre años. Las que no cruzan van a `secciones_sin_pareja.csv`.
 - **Atípicas**: z-score robusto (mediana y MAD), umbral 3,5 (`--umbral-z`).

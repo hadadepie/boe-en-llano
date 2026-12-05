@@ -4,10 +4,11 @@ import zipfile
 from censo_madrid import validar as v
 
 
-def _linea_09(dist, secc, mesa, censo, votantes, mun="079"):
-    """Registro 09: los avances (52-65) llevan un valor distinto para comprobar que no se usan."""
+def _linea_09(dist, secc, mesa, censo, votantes, mun="079", sufijo=" "):
+    """Registro 09 (FICHEROS.rtf): sección = tres dígitos + espacio o letra. Los avances (52-65)
+    llevan un valor distinto para comprobar que no se usan."""
     blancos, nulos = 10, 5
-    s = "02202307" + "1" + "12" + "28" + mun + f"{dist:02d}{secc:04d}" + mesa
+    s = "02202307" + "1" + "12" + "28" + mun + f"{dist:02d}{secc:03d}{sufijo}" + mesa
     s += f"{censo:07d}" + "0" * 21 + f"{votantes // 3:07d}" + f"{votantes // 2:07d}"
     s += f"{blancos:07d}{nulos:07d}{votantes - blancos - nulos:07d}"
     return s.ljust(101)
@@ -15,8 +16,9 @@ def _linea_09(dist, secc, mesa, censo, votantes, mun="079"):
 
 def _zip_mesas(tmp_path):
     lineas = [_linea_09(1, 1, "A", 600, 400), _linea_09(1, 1, "B", 600, 420),
-              _linea_09(1, 2, "U", 1000, 700), _linea_09(2, 1, "U", 1500, 1000),
-              _linea_09(99, 1, "U", 50000, 3000),        # CERA: fuera
+              _linea_09(1, 2, "U", 1000, 700), _linea_09(2, 1, "U", 1400, 900),
+              _linea_09(2, 1, "U", 100, 100, sufijo="A"),  # sección con letra: misma sección
+              _linea_09(9, 0, "U", 0, 3000, mun="999"),  # CERA (municipio 999): fuera
               _linea_09(1, 1, "U", 999, 1, mun="005")]   # otro municipio: fuera
     p = tmp_path / "02202307_MESA.zip"
     with zipfile.ZipFile(p, "w") as z:
