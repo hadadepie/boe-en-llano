@@ -12,9 +12,9 @@ entero al empezar. El resto se consulta solo cuando hace falta, buscando por enc
 ## Dónde está todo
 
 Una sola rama, `main`, al día en GitHub salvo lo que diga `git log origin/main..main` (a 05/12/2026,
-`origin/main` = `70f59e6`). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
+no queda nada sin subir). **GitHub Pages va por detrás de `main`**: la Action programada del 29/11 (bien, 25 min)
 publicó la semana del 23 al 28/11, pero no lo subido después (el recorrido y su tira, las correcciones del BOE
-enlazadas, la entrada en vigor calculada, las dos capas, «La legislatura en pocas frases»). Se publica con la Action a
+enlazadas, la entrada en vigor calculada, las dos capas, «La legislatura en pocas frases», «Con umbral fijo»). Se publica con la Action a
 mano en «Solo publicar» o con la del domingo 6/12. 357 pruebas (05/12/2026: 343 pasan; 14 se saltan sin Node y en la
 Action sí corren).
 
@@ -32,7 +32,8 @@ Ya está en la web como página «Con umbral fijo» (`web/umbrales.html` y `umbr
 `web/datos/umbrales.json` vía `boe.exportar`), con lenguaje neutral aprobado por la autora («Por encima / por debajo del
 umbral», sin «alerta», «rojo» ni estado general), método en «Cómo se ha hecho» (`#umbrales`) y novedad en
 «Correcciones». La Action recalcula `datos/alerta/` cada domingo antes de exportar (paso con `continue-on-error`).
-Hecho en local, **sin subir**. La maqueta (`alerta/maqueta.html`) queda como referencia. Pendiente también qué hacer con la propuesta externa
+Subido a GitHub el 05/12/2026; **aún no publicado**: sale con la próxima Action (la del domingo 6/12 será la primera que
+recalcule `alerta/`: mirar cuánto tarda, descarga todo desde cero y tiene un límite de 30 min). La maqueta (`alerta/maqueta.html`) queda como referencia. Pendiente también qué hacer con la propuesta externa
 (`CONTEXTO.md`, opciones 1 a 3).
 
 ## Siguientes pasos (en este orden)
