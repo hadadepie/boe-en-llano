@@ -23,7 +23,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` en GitHub hasta `eaf67a0`; en local, sin subir, la fase 2 de competencias (05/12/2026). **GitHub Pages va por detrás**: lo subido desde el 29/11 (recorrido, correcciones
+- `main` al día en GitHub (05/12/2026, con la fase 2 de competencias). **GitHub Pages va por detrás**: lo subido desde el 29/11 (recorrido, correcciones
   enlazadas, entrada en vigor calculada, dos capas, «La legislatura en pocas frases», «Con umbral fijo») sale con la
   Action del domingo 6/12 o a mano con «Solo publicar». Será la primera que recalcule `alerta/`: mirar cuánto tarda.
 - 357 pruebas (343 pasan; 14 se saltan sin Node y corren en la Action).
@@ -41,7 +41,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
      patrón en `dinero.html` y `tribunales.html`.
    - **Fase 2, a quién obliga y quién la aplica, más el explicador «¿Quién decide qué?» (backlog 2.5). Por aquí se
      sigue.** Hecho (05/12/2026): decisiones de la autora (`docs/borrador-competencias.md`, apartado 5) y pregunta
-     «¿A quién obliga y quién la aplica?» en la ficha, sin subir. Falta: el explicador en `guia.html`.
+     «¿A quién obliga y quién la aplica?» en la ficha (subido; sale con la próxima publicación). Falta: el explicador en `guia.html`.
    - Fase 3: «¿Se ha desarrollado?» (plazos que pide la norma frente a lo que llegó, y evaluaciones oficiales).
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
