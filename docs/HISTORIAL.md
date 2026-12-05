@@ -3,6 +3,26 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 06/12/2026
+**Página «En un vistazo»** (`web/vistazo.html` + `vistazo.js`, maqueta): 6 infografías con cifras solo de `informe.json`,
+el índice y `umbrales.json`, con la misma lógica que las páginas de detalle: quién elige a quién; ley frente a
+decreto-ley (con pictograma de leyes y decretos-ley); ¿quién decide qué?; ¿hay Presupuestos nuevos?; ¿cuánto tarda el
+Constitucional?; ¿lo de ahora es excepcional? Fuera del menú y con `noindex`; la autora decidirá si entra.
+
+**«¿Quién decide qué?» por temas** (`web/decide.js`): 8 temas, con tres tarjetas cada uno (1-2 etiquetas de una leyenda
+de 10, frase corta y «De dónde sale»). Textos en `docs/borrador-quien-decide.md`, con las decisiones de la autora: dos
+etiquetas como máximo, «Hace la ley» en Instituciones, Vivienda «Por otras vías» con desplegable de las tres vías y los
+8 temas en vistazo. En la guía, la tabla anterior queda plegada; en vistazo sustituye al ejemplo fijo. En móvil, tira
+deslizable de temas.
+
+**Umbrales**: el cálculo de las tarjetas se ha movido de `umbrales.js` a `informe.js` (`tarjetasUmbral`), sin cambiar
+lo que muestra.
+
+**Correcciones**: entrada nueva en «Correcciones» de `como.html` (06/12/2026). Revisión de `revisor`: sin hallazgos
+graves; «30 días hábiles» se mantiene (decisión del 24/11).
+
+Pruebas: 357 pasan, 16 se saltan.
+
 ## Hecho el 05/12/2026
 **Explicador «¿Quién decide qué?»** (`web/guia.html#g-decide`, backlog 2.5, pieza 2): qué hacen el Estado, las
 comunidades y los ayuntamientos en los 8 temas de la web, con el artículo de cada casilla (Constitución 81, 133, 148,

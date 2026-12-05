@@ -1,16 +1,12 @@
 /* El BOE en llano — con umbral fijo (umbrales.html): tres reglas medidas con el BOE y el Congreso, cada una con un
    umbral fijo y toda la serie histórica, de datos/umbrales.json (alerta/ en el repositorio; boe.exportar).
    Decisión del 05/12/2026: solo «por encima / por debajo del umbral», sin «alerta», «rojo» ni estado general.
-   Usa lo común de app.js e informe.js. */
+   Usa lo común de app.js e informe.js (donde viven las tres tarjetas de resumen y la carga de umbrales.json). */
 
 "use strict";
 
-const UMBRAL_DIAS = 365;
 const TRES_QUINTOS = 210;
-const fechaNumerica = (iso) => (iso ? iso.split("-").reverse().join("/") : "");
-const decimalEs = (n) => n.toLocaleString("es-ES", { maximumFractionDigits: 1 });
 const enlaceBoeId = (id) => el("a", { href: `https://www.boe.es/buscar/doc.php?id=${id}`, texto: id });
-const textoMarcador = (encima) => (encima ? "Por encima del umbral" : "Por debajo del umbral");
 
 function marcador(id, encima) {
   const m = $(id);
@@ -59,12 +55,8 @@ function pintarDecretos(D, hoy) {
   tablaUmbral("tabla-umbral-decretos", ["Año", "Decretos-ley", "Números sin encontrar en el BOE"],
     [...D.serie].reverse().map((f) => [String(f.anio), miles(f.n), f.faltan.join(", ")]));
   $("decretos").hidden = false;
-  return { id: "decretos", titulo: "Decretos-ley al año", encima: D.encima, cifra: `${miles(actual)} en ${anio}`,
-    serie: `${miles(encima.length)} de ${miles(D.serie.length)} años desde ${D.serie[0].anio}` };
+  return tarjetaDecretos(D, hoy);
 }
-
-const nombreOrgano = (f) => (f.organo === "CGPJ" ? "CGPJ" :
-  `Tribunal Constitucional, tercio ${f.serie === "Gobierno y CGPJ" ? "del Gobierno y el CGPJ" : `del ${f.serie}`}`);
 
 function pintarOrganos(O) {
   if (!O || !O.filas || !O.filas.length) return null;
@@ -87,9 +79,7 @@ function pintarOrganos(O) {
     O.filas.map((f) => [nombreOrgano(f), fechaNumerica(f.fin_mandato), f.renovado ? fechaNumerica(f.renovado) : "sin renovar",
       miles(f.dias_retraso), el("span", {}, ...(f.ids || []).flatMap((r, k) => (k ? [" ", enlaceBoeId(r)] : [enlaceBoeId(r)])))]));
   $("organos").hidden = false;
-  return { id: "organos", titulo: "Renovación de órganos", encima: O.encima,
-    cifra: pendiente ? `${plural(pendiente.dias_retraso, "día", "días")} sin renovar` : "Sin mandatos vencidos",
-    serie: `${miles(largas.length)} de ${miles(pasadas.length)} renovaciones con más de un año de retraso` };
+  return tarjetaOrganos(O);
 }
 
 function pintarReglas(R) {
@@ -110,9 +100,7 @@ function pintarReglas(R) {
       f.votacion ? el("a", { href: f.votacion.fuente, texto: `${miles(f.votacion.a_favor)} sí, ${miles(f.votacion.en_contra)} no ` +
         `(${f.votacion.a_favor >= TRES_QUINTOS ? "tres quintos o más" : "menos de tres quintos"})` }) : ""]));
   $("reglas").hidden = false;
-  return { id: "reglas", titulo: "Ley electoral y elecciones", encima: R.encima,
-    cifra: ultima.elecciones ? `${plural(ultima.dias_antes, "día", "días")} antes de unas generales` : "Sin elecciones después",
-    serie: `${miles(cerca.length)} de ${miles(filas.length)} reformas desde ${desde}` };
+  return tarjetaReglas(R);
 }
 
 function pintarResumen(tarjetas) {
@@ -121,14 +109,6 @@ function pintarResumen(tarjetas) {
     el("strong", { texto: t.cifra }),
     el("span", { clase: `marcador-umbral ${t.encima ? "encima" : "debajo"}`, texto: textoMarcador(t.encima) }),
     el("span", { clase: "tarjeta-umbral-serie", texto: `En toda la serie: ${t.serie}` }))));
-}
-
-let umbralesCargados;
-async function cargarUmbrales() {
-  if (umbralesCargados === undefined) {
-    try { umbralesCargados = await cargarJson("umbrales.json"); } catch (e) { umbralesCargados = null; }
-  }
-  return umbralesCargados;
 }
 
 function pintarPaginaUmbrales(U) {

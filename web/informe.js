@@ -72,3 +72,49 @@ async function cargarInforme() {
   }
   return informeCargado;
 }
+
+// ---------- Con umbral fijo: lo común a umbrales.html y «En un vistazo» (datos/umbrales.json) ----------
+const UMBRAL_DIAS = 365;
+const fechaNumerica = (iso) => (iso ? iso.split("-").reverse().join("/") : "");
+const decimalEs = (n) => n.toLocaleString("es-ES", { maximumFractionDigits: 1 });
+const textoMarcador = (encima) => (encima ? "Por encima del umbral" : "Por debajo del umbral");
+const nombreOrgano = (f) => (f.organo === "CGPJ" ? "CGPJ" :
+  `Tribunal Constitucional, tercio ${f.serie === "Gobierno y CGPJ" ? "del Gobierno y el CGPJ" : `del ${f.serie}`}`);
+
+let umbralesCargados;
+async function cargarUmbrales() {
+  if (umbralesCargados === undefined) {
+    try { umbralesCargados = await cargarJson("umbrales.json"); } catch (e) { umbralesCargados = null; }
+  }
+  return umbralesCargados;
+}
+
+// Las tres tarjetas de resumen {id, titulo, encima, cifra, serie}; null si la regla no tiene datos.
+function tarjetaDecretos(D, hoy) {
+  if (!D || !D.serie || !D.serie.length) return null;
+  const anio = Number(hoy.slice(0, 4));
+  const actual = (D.serie.find((f) => f.anio === anio) || { n: 0 }).n;
+  const encima = D.serie.filter((f) => f.n > D.umbral);
+  return { id: "decretos", titulo: "Decretos-ley al año", encima: D.encima, cifra: `${miles(actual)} en ${anio}`,
+    serie: `${miles(encima.length)} de ${miles(D.serie.length)} años desde ${D.serie[0].anio}` };
+}
+
+function tarjetaOrganos(O) {
+  if (!O || !O.filas || !O.filas.length) return null;
+  const pendiente = O.filas.filter((f) => f.pendiente).sort((a, b) => b.dias_retraso - a.dias_retraso)[0];
+  const pasadas = O.filas.filter((f) => !f.pendiente);
+  const largas = pasadas.filter((f) => f.dias_retraso > UMBRAL_DIAS);
+  return { id: "organos", titulo: "Renovación de órganos", encima: O.encima,
+    cifra: pendiente ? `${plural(pendiente.dias_retraso, "día", "días")} sin renovar` : "Sin mandatos vencidos",
+    serie: `${miles(largas.length)} de ${miles(pasadas.length)} renovaciones con más de un año de retraso` };
+}
+
+function tarjetaReglas(R) {
+  if (!R || !R.filas || !R.filas.length) return null;
+  const filas = R.filas, cerca = filas.filter((f) => f.cerca), ultima = filas[filas.length - 1];
+  return { id: "reglas", titulo: "Ley electoral y elecciones", encima: R.encima,
+    cifra: ultima.elecciones ? `${plural(ultima.dias_antes, "día", "días")} antes de unas generales` : "Sin elecciones después",
+    serie: `${miles(cerca.length)} de ${miles(filas.length)} reformas desde ${filas[0].vigor.slice(0, 4)}` };
+}
+
+const tarjetasUmbral = (U) => (U ? [tarjetaDecretos(U.decretos, U.calculado), tarjetaOrganos(U.organos), tarjetaReglas(U.reglas)] : []).filter(Boolean);

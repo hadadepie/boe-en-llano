@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 05/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Llega
+Última actualización: 06/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Llega
 entero al arrancar solo si no pasa de ~6.000 caracteres: aquí, solo lo vivo. El resto, buscando por encabezado
 (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, seguridad, datos, repositorio, cadena de datos, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
@@ -26,7 +26,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - `main` al día en GitHub (05/12/2026, con la fase 2 de competencias). **GitHub Pages va por detrás**: lo subido desde el 29/11 (recorrido, correcciones
   enlazadas, entrada en vigor calculada, dos capas, «La legislatura en pocas frases», «Con umbral fijo») sale con la
   Action del domingo 6/12 o a mano con «Solo publicar». Será la primera que recalcule `alerta/`: mirar cuánto tarda.
-- 357 pruebas (343 pasan; 14 se saltan sin Node y corren en la Action).
+- 373 pruebas (357 pasan; 16 se saltan sin Node y corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo electoral frente a padrón; primer cruce, generales 2023) y
@@ -42,6 +42,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    - Fase 2 hecha (05/12/2026): «¿A quién obliga y quién la aplica?» en la ficha y el explicador «¿Quién decide qué?»
      (`guia.html#g-decide`, backlog 2.5). **Falta que la autora revise el explicador** (escrito a mano desde la
      Constitución, la Ley de Bases del Régimen Local y la de Haciendas Locales). **Siguiente: fase 3.**
+   - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Falta: que la autora revise los textos y decidir si «En un vistazo» entra en el menú.
    - Fase 3: «¿Se ha desarrollado?» (plazos que pide la norma frente a lo que llegó, y evaluaciones oficiales).
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2

@@ -859,3 +859,123 @@ html { scroll-padding-top: calc(var(--alto-cabecera, 0px) + 12px); }
 .grafico-umbral { height: 300px; }
 .grafico-umbral-organos { height: 460px; }
 @media (max-width: 700px) { .resumen-umbrales { grid-template-columns: 1fr; } .grafico-umbral { height: 260px; } }
+
+/* ---------- En un vistazo (vistazo.html, maqueta): dos infografías en tarjetas. Colores: --rol de la guía. ---------- */
+#vistazo { --sobre-rol: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #vistazo { --sobre-rol: #0b0b0b; } }
+:root[data-theme="dark"] #vistazo { --sobre-rol: #0b0b0b; }
+.vistazo-tarjeta { margin: 32px 0; padding: 32px 28px; background: var(--superficie); border: 1px solid var(--borde); border-radius: 16px; }
+.vistazo-pregunta { margin: 0 0 12px; font-size: 1.5rem; line-height: 1.25; }
+.vistazo-idea { margin: 0 0 32px; max-width: 46ch; font-size: 1.35rem; line-height: 1.4; font-weight: 600; }
+.vistazo-dibujo { margin: 0 0 28px; }
+.vistazo-nota { margin: 0 0 20px; max-width: 60ch; font-size: 1.05rem; color: var(--tinta-tenue); }
+.vistazo-enlace { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0 0 8px; font-size: 1.15rem; font-weight: 600; }
+.vistazo-fuente { margin: 16px 0 0; font-size: .85rem; color: var(--tinta-tenue); }
+.vistazo-icono { width: 44px; height: 44px; flex: none; }
+.vistazo-flecha { display: grid; place-items: center; flex: none; color: var(--tinta-tenue); list-style: none; }
+.vistazo-flecha-svg { width: 28px; height: 28px; }
+/* Tarjeta 1: cinco pasos en fila */
+.vistazo-cadena, .vistazo-fichas { display: flex; align-items: stretch; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.vistazo-paso { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 12px; text-align: center; color: var(--rol); background: color-mix(in srgb, var(--rol) 11%, var(--superficie)); border: 1px solid color-mix(in srgb, var(--rol) 45%, transparent); border-radius: 14px; }
+.vistazo-palabra { font-size: 1.4rem; line-height: 1.2; color: var(--tinta); }
+.vistazo-linea { font-size: 1rem; line-height: 1.4; color: var(--tinta); }
+/* Tarjeta 2: tres carriles */
+.vistazo-carriles { display: grid; gap: 20px; }
+.vistazo-carril-nombre { margin: 0 0 8px; font-size: 1.15rem; font-weight: 700; }
+.vistazo-ficha { flex: 1 1 0; display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 12px; line-height: 1.35; }
+.vistazo-ficha strong { font-size: 1.15rem; letter-spacing: .04em; }
+.vistazo-ficha span { font-size: .95rem; }
+.vistazo-neutra { border: 1px dashed var(--tinta-tenue); background: transparent; color: var(--tinta); }
+.vistazo-voto { background: var(--s7); color: var(--sobre-rol); }
+.vistazo-vigor { background: var(--s1); color: var(--sobre-rol); border-radius: 999px 12px 12px 999px; padding-left: 22px; }
+.vistazo-carril-chico { opacity: .85; }
+.vistazo-carril-chico .vistazo-ficha { padding: 8px 12px; }
+.vistazo-carril-chico .vistazo-ficha strong { font-size: 1rem; }
+.vistazo-carril-chico .vistazo-fichas { max-width: 460px; }
+.vistazo-etiqueta { display: inline-block; margin: 8px 0 0; padding: 2px 12px; border: 1px solid var(--tinta-tenue); border-radius: 999px; font-size: .9rem; color: var(--tinta-tenue); }
+.vistazo-cifras { margin: 0 0 28px; padding: 20px; background: color-mix(in srgb, var(--tinta-tenue) 8%, var(--superficie)); border-radius: 12px; }
+.vistazo-subtitulo { margin: 0 0 14px; font-size: 1.1rem; }
+.vistazo-fila { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.vistazo-fila-nombre { flex: none; width: 9.5em; font-weight: 600; }
+.vistazo-cuadros { display: flex; flex-wrap: wrap; gap: 3px; }
+.vistazo-cuadros i { width: 12px; height: 12px; border-radius: 2px; background: var(--s7); }
+.vistazo-cuadros-rdl i { background: var(--s3); }
+.vistazo-proporcion { margin: 8px 0 12px; font-size: 1.2rem; font-weight: 600; }
+.vistazo-lineas { margin: 0; padding-left: 1.2em; font-size: 1.05rem; line-height: 1.5; }
+@media (max-width: 640px) {
+  .vistazo-tarjeta { padding: 24px 16px; }
+  .vistazo-cadena, .vistazo-fichas { flex-direction: column; }
+  .vistazo-flecha-svg { transform: rotate(90deg); }
+  .vistazo-fila { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .vistazo-fila-nombre { width: auto; }
+}
+
+/* En un vistazo: índice y tarjetas 3 a 6 (quién decide qué, Presupuestos, Constitucional, umbrales). */
+.vistazo-indice ol { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 8px; padding: 0; list-style: none; font-size: 1.05rem; font-weight: 600; }
+.vistazo-tarjeta { scroll-margin-top: 16px; }
+.vistazo-ejercicios { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 20px; padding: 0; list-style: none; }
+.vistazo-ejercicio { flex: 1 1 200px; display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--borde); border-radius: 12px; background: color-mix(in srgb, var(--s1) 8%, var(--superficie)); line-height: 1.35; }
+.vistazo-ejercicio.sin-ley { border-style: dashed; border-color: var(--tinta-tenue); }
+.vistazo-ejercicio-anio { font-size: 1.9rem; line-height: 1.1; }
+.vistazo-ejercicio-linea { font-size: .95rem; }
+.vistazo-marca { font-weight: 700; }
+.vistazo-cuadros-creditos i { background: var(--s2); }
+.vistazo-cuadros i.sin { background: color-mix(in srgb, var(--tinta-tenue) 35%, var(--superficie)); }
+.vistazo-linea-suelta { margin: 0; font-size: 1.05rem; }
+.vistazo-cuadros-admisiones i { background: var(--rol); border: 2px solid var(--rol); }
+.vistazo-cuadros-admisiones i.vacia, .vistazo-muestra.vacia { background: transparent; }
+.vistazo-leyenda { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 12px 0 0; font-size: 1rem; }
+.vistazo-leyenda-item { display: inline-flex; align-items: center; gap: 8px; }
+.vistazo-muestra { width: 12px; height: 12px; border-radius: 2px; background: var(--rol); border: 2px solid var(--rol); box-sizing: border-box; }
+.vistazo-cuadros-admisiones i { box-sizing: border-box; }
+.vistazo-regla { position: relative; height: 112px; margin: 36px 0 0; color: var(--rol); }
+.vistazo-regla-linea { position: absolute; top: 52px; left: 0; right: 0; height: 4px; border-radius: 2px; background: color-mix(in srgb, var(--tinta-tenue) 45%, var(--superficie)); }
+.vistazo-tick { position: absolute; top: -6px; left: calc(var(--p) * 1%); width: 3px; height: 16px; margin-left: -1px; border-radius: 2px; background: var(--tinta-2); }
+.vistazo-tick.destacada { top: -10px; height: 24px; width: 5px; background: var(--rol); }
+.vistazo-rotulos { margin: 0; padding: 0; list-style: none; color: var(--tinta); font-size: 1rem; }
+.vistazo-rotulo { position: absolute; left: calc(var(--p) * 1%); top: 14px; white-space: nowrap; }
+.vistazo-rotulo.max { transform: translateX(-100%); }
+.vistazo-rotulo.mediana { top: 74px; transform: translateX(-50%); font-weight: 700; }
+.vistazo-umbrales { display: grid; gap: 12px; margin: 0 0 28px; padding: 0; list-style: none; }
+.vistazo-umbral-fila { display: grid; grid-template-columns: 1.2fr 1fr auto; align-items: center; gap: 4px 16px; padding: 14px 16px; border: 1px solid var(--borde); border-radius: 12px; background: color-mix(in srgb, var(--tinta-tenue) 8%, var(--superficie)); }
+.vistazo-umbral-titulo { font-size: 1.15rem; }
+.vistazo-umbral-cifra { font-size: 1.05rem; font-weight: 600; }
+.vistazo-umbral-fila .marcador-umbral { margin-left: 0; justify-self: start; }
+.vistazo-umbral-serie { grid-column: 1 / -1; font-size: .95rem; color: var(--tinta-2); }
+@media (max-width: 640px) {
+  .vistazo-regla { height: auto; margin-top: 12px; padding-top: 14px; }
+  .vistazo-regla-linea { position: relative; top: 0; margin-bottom: 14px; }
+  .vistazo-rotulos { display: grid; gap: 4px; }
+  .vistazo-rotulo, .vistazo-rotulo.mediana, .vistazo-rotulo.max { position: static; transform: none; white-space: normal; }
+  .vistazo-umbral-fila { grid-template-columns: 1fr; }
+}
+
+/* ---------- Quién decide qué: selector (guia.html#g-decide y vistazo.html#v-decide; decide.js) ---------- */
+.decide-selector { --sobre-rol: #fff; margin: 12px 0 20px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .decide-selector { --sobre-rol: #0b0b0b; } }
+:root[data-theme="dark"] .decide-selector { --sobre-rol: #0b0b0b; }
+.decide-temas { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.decide-tema { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; font: inherit; font-size: 1rem; color: var(--tinta); background: var(--superficie); border: 1px solid var(--borde); border-radius: 999px; cursor: pointer; }
+.decide-tema:hover { background: var(--acento-suave); }
+.decide-tema:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+.decide-tema[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: var(--sobre-rol); font-weight: 600; }
+.decide-tema-icono { width: 22px; height: 22px; flex: none; }
+.decide-tarjetas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 12px; }
+.decide-tarjeta { align-items: flex-start; text-align: left; }
+.decide-tarjeta .vistazo-palabra { margin: 0; font-size: 1.25rem; }
+.decide-chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; }
+.decide-chip { margin: 0; font-size: .9rem; font-weight: 600; color: var(--tinta); border-color: currentColor; }
+.decide-frase { margin: 0; font-size: 1.1rem; line-height: 1.45; }
+.decide-sale { margin: auto 0 0; color: var(--tinta-2); }
+.decide-vias summary { cursor: pointer; font-weight: 600; color: var(--acento); }
+.decide-vias summary:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+.decide-vias-lista { margin: 6px 0; padding-left: 18px; font-size: .95rem; line-height: 1.4; color: var(--tinta); }
+.decide-leyenda { margin-top: 8px; }
+.decide-choque { margin: 12px 0 0; }
+@media (max-width: 640px) {
+  .decide-tarjetas { grid-template-columns: 1fr; }
+  /* Los 8 temas, en una tira que se desliza en horizontal (asoma el siguiente para que se vea que hay más). */
+  .decide-temas { position: relative; flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity;
+    margin-right: -16px; padding: 2px 16px 8px 2px; scrollbar-width: thin; }
+  .decide-tema { flex: none; white-space: nowrap; scroll-snap-align: start; padding: 6px 12px; font-size: .95rem; }
+}

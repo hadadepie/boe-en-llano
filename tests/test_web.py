@@ -17,7 +17,7 @@ PAGINAS = sorted(WEB.glob("*.html"))
 # Cada script de página y el HTML que lo carga (app.js es común y se prueba con cada página).
 SCRIPT_DE = {"portada.js": "index.html", "explorar.js": "datos.html", "legislatura.js": "legislatura.html", "como.js": "como.html",
              "informe.js": "legislatura.html", "dinero.js": "dinero.html", "tribunales.js": "tribunales.html",
-             "umbrales.js": "umbrales.html"}
+             "umbrales.js": "umbrales.html", "vistazo.js": "vistazo.html"}
 
 
 def test_cada_html_lleva_la_version_de_su_contenido():
@@ -133,3 +133,42 @@ def test_los_graficos_usan_el_formato_espanol():
         html = pagina.read_text(encoding="utf-8")
         if "chart-4.4.1.umd.js" in html:
             assert html.index("chart-4.4.1.umd.js") < html.index("app.js"), f"{pagina.name}: Chart.js debe cargarse antes que app.js"
+
+
+def test_vistazo_es_una_maqueta_fuera_de_la_navegacion():
+    """En un vistazo: existe, carga su script, no está en el menú de ninguna página y no se indexa (maqueta)."""
+    html = (WEB / "vistazo.html").read_text(encoding="utf-8")
+    assert re.search(r'src="vistazo\.js\?v=\w+"', html)
+    assert '<meta name="robots" content="noindex">' in html
+    en_menu = [p.name for p in PAGINAS if p.name != "vistazo.html"
+               and 'href="vistazo.html"' in p.read_text(encoding="utf-8")]
+    assert not en_menu, en_menu
+    assert 'href="vistazo.html"' not in html
+
+
+def test_vistazo_tiene_las_seis_tarjetas_con_indice():
+    """Las seis tarjetas existen con su id, en este orden, y el índice enlaza a cada una; sin estilos ni scripts en línea."""
+    html = (WEB / "vistazo.html").read_text(encoding="utf-8")
+    ids = ["v-elige", "v-ley", "v-decide", "v-dinero", "v-tribunales", "v-umbral"]
+    posiciones = [html.index(f'<section id="{i}"') for i in ids]
+    assert posiciones == sorted(posiciones)
+    for i in ids:
+        assert f'href="#{i}"' in html, i
+    assert " style=" not in html and "<script>" not in html
+    # El aviso de la tarjeta «quién decide qué» lo pinta decide.js (ver test_decide_...).
+    assert 'Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.' in (WEB / "decide.js").read_text(encoding="utf-8")
+
+
+def test_decide_selector_en_guia_y_vistazo():
+    """decide.js existe, se carga antes que el script de cada página, y la guía conserva la tabla completa plegada."""
+    js = (WEB / "decide.js").read_text(encoding="utf-8")
+    assert "Si el Estado y una comunidad chocan, decide el Tribunal Constitucional." in js
+    assert js.count('et: [') >= 24  # 8 temas x 3 niveles
+    for pagina, otro in (("guia.html", "guia.js"), ("vistazo.html", "vistazo.js")):
+        html = (WEB / pagina).read_text(encoding="utf-8")
+        assert 'decide-selector' in html, pagina
+        assert re.search(r'src="decide\.js\?v=\w+"', html), pagina
+        assert html.index("decide.js") < html.index(otro), pagina
+    guia = (WEB / "guia.html").read_text(encoding="utf-8")
+    m = re.search(r'<details class="mas-detalle">\s*<summary>Ver la tabla completa con artículos</summary>(.*?)</details>', guia, re.S)
+    assert m and "tabla-decide" in m.group(1)

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- Seguridad: solo carga archivos de esta propia web (y el contador de visitas, sin cookies). Ver «Cómo se ha hecho». -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://boe-en-llano.goatcounter.com/count; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>En un vistazo · El BOE en llano</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Lo esencial, en una imagen: quién elige a quién, cómo se vota una norma, quién decide qué, el dinero, el Tribunal Constitucional y tres reglas con umbral fijo.">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="El BOE en llano: últimas normas" href="datos/feed.xml">
+  <link rel="apple-touch-icon" href="icono-180.png">
+  <meta name="theme-color" content="#f9f9f7">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="El BOE en llano">
+  <meta property="og:title" content="En un vistazo · El BOE en llano">
+  <meta property="og:url" content="https://hadadepie.github.io/boe-en-llano/vistazo.html">
+  <meta property="og:image" content="https://hadadepie.github.io/boe-en-llano/imagen-compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="estilos.css?v=347815162a">
+  <script src="contador.js?v=d8a83b79f6" defer></script>
+  <script src="app.js?v=2319a2e1db" defer></script>
+  <script src="informe.js?v=deccc6880f" defer></script>
+  <script src="decide.js?v=04f9ed0493" defer></script>
+  <script src="vistazo.js?v=e2efabca28" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#vistazo">Saltar al contenido</a>
+
+  <header class="mancheta mancheta-pequena">
+    <div class="contenedor">
+      <p class="mancheta-titulo"><a href="index.html" data-pagina="index.html">El BOE en llano</a></p>
+      <nav class="navegacion" aria-label="Páginas">
+        <a href="index.html" data-pagina="index.html">Portada</a>
+        <a href="datos.html" data-pagina="datos.html">Explorar</a>
+        <a href="legislatura.html">La legislatura</a>
+        <a href="dinero.html">El dinero público</a>
+        <a href="tribunales.html">Los tribunales</a>
+        <a href="umbrales.html">Con umbral fijo</a>
+        <a href="guia.html">Cómo leerla</a>
+      </nav>
+      <div class="mancheta-fecha">
+        <span id="legislatura-etiqueta">Cargando…</span>
+        <span id="datos-al" class="datos-al"></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="vistazo" class="contenedor">
+    <h1 class="titulo-pagina">En un vistazo</h1>
+    <p class="ayuda">Lo esencial, en una imagen. Cada tarjeta enlaza a los datos completos.</p>
+    <nav class="vistazo-indice" aria-label="Las seis tarjetas">
+      <ol>
+        <li><a href="#v-elige">¿Quién elige a quién?</a></li>
+        <li><a href="#v-ley">Ley o decreto-ley</a></li>
+        <li><a href="#v-decide">¿Quién decide qué?</a></li>
+        <li id="vi-dinero" hidden><a href="#v-dinero">¿Hay Presupuestos nuevos?</a></li>
+        <li id="vi-tribunales" hidden><a href="#v-tribunales">¿Cuánto tarda el Constitucional?</a></li>
+        <li id="vi-umbral" hidden><a href="#v-umbral">¿Lo de ahora es excepcional?</a></li>
+      </ol>
+    </nav>
+
+    <section id="v-elige" class="vistazo-tarjeta" aria-labelledby="v-quien">
+      <h2 id="v-quien" class="vistazo-pregunta">¿Quién elige a quién?</h2>
+      <p class="vistazo-idea">Tu voto elige las Cortes; el Congreso elige al presidente del Gobierno; lo que aprueban sale en el BOE, y los tribunales pueden anularlo.</p>
+      <div class="vistazo-dibujo" role="group" aria-label="Cadena de cinco pasos: tú votas en las elecciones generales; las Cortes (Congreso y Senado) votan las leyes; el Gobierno, que elige el Congreso, aprueba decretos y órdenes; el BOE publica todo, y sin publicarse ninguna norma se puede aplicar; los tribunales pueden anular una norma que no respete la Constitución o la ley.">
+        <ol class="vistazo-cadena">
+          <li class="vistazo-paso rol-ciudadania"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg><strong class="vistazo-palabra">Tú</strong><span class="vistazo-linea">Votas en las elecciones generales.</span></li>
+          <li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
+          <li class="vistazo-paso rol-cortes"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.5 7H3.5z"/></svg><strong class="vistazo-palabra">Las Cortes</strong><span class="vistazo-linea">Congreso y Senado votan las leyes.</span></li>
+          <li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
+          <li class="vistazo-paso rol-gobierno"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><strong class="vistazo-palabra">El Gobierno</strong><span class="vistazo-linea">El Congreso elige al presidente. El Gobierno aprueba decretos y órdenes.</span></li>
+          <li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
+          <li class="vistazo-paso rol-boe"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><strong class="vistazo-palabra">El BOE</strong><span class="vistazo-linea">Todo se publica aquí. Sin publicarse, ninguna norma se puede aplicar.</span></li>
+          <li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
+          <li class="vistazo-paso rol-justicia"><svg class="vistazo-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg><strong class="vistazo-palabra">Los tribunales</strong><span class="vistazo-linea">Pueden anular una norma que no respete la Constitución o la ley.</span></li>
+        </ol>
+      </div>
+      <p class="vistazo-nota">El Rey firma las leyes y los decretos, pero no decide lo que dicen. Las comunidades autónomas tienen su propia cadena.</p>
+      <p class="vistazo-enlace"><a href="guia.html#g-actores">Ver el esquema completo →</a></p>
+    </section>
+
+    <section id="v-ley" class="vistazo-tarjeta" aria-labelledby="v-orden">
+      <h2 id="v-orden" class="vistazo-pregunta">Ley o decreto-ley: ¿se vota antes o después?</h2>
+      <p class="vistazo-idea">Una ley se vota antes de entrar en vigor. Un decreto-ley entra en vigor primero y se vota después.</p>
+      <div class="vistazo-dibujo vistazo-carriles">
+        <div class="vistazo-carril " role="group" aria-label="Ley: primero la propuesta del Gobierno o de los grupos, después el voto del Congreso y el Senado, con enmiendas, y por último la entrada en vigor al publicarse en el BOE.">
+          <p class="vistazo-carril-nombre">Ley</p>
+          <ol class="vistazo-fichas">
+            <li class="vistazo-ficha vistazo-neutra"><strong>Propuesta</strong><span>del Gobierno o de los grupos</span></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-voto"><strong>VOTO</strong><span>Congreso y Senado, con enmiendas</span></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-vigor"><strong>EN VIGOR</strong><span>se publica en el BOE</span></li>
+          </ol>
+        </div>
+        <div class="vistazo-carril " role="group" aria-label="Decreto-ley: primero el Gobierno, por urgencia; después la entrada en vigor al publicarse en el BOE; y al final el voto del Congreso, en 30 días hábiles: sí o no, sin cambiarlo.">
+          <p class="vistazo-carril-nombre">Decreto-ley</p>
+          <ol class="vistazo-fichas">
+            <li class="vistazo-ficha vistazo-neutra"><strong>Gobierno</strong><span>por urgencia</span></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-vigor"><strong>EN VIGOR</strong><span>se publica en el BOE</span></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-voto"><strong>VOTO</strong><span>el Congreso, en 30 días hábiles: sí o no, sin cambiarlo</span></li>
+          </ol>
+        </div>
+        <div class="vistazo-carril vistazo-carril-chico" role="group" aria-label="Real decreto u orden: el Gobierno o el ministerio lo aprueba y entra en vigor al publicarse en el BOE; sin votación.">
+          <p class="vistazo-carril-nombre">Real decreto u orden</p>
+          <ol class="vistazo-fichas">
+            <li class="vistazo-ficha vistazo-neutra"><strong>Gobierno o ministerio</strong></li><li class="vistazo-flecha" aria-hidden="true"><svg class="vistazo-flecha-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li><li class="vistazo-ficha vistazo-vigor"><strong>EN VIGOR</strong><span>se publica en el BOE</span></li>
+          </ol>
+          <p class="vistazo-etiqueta">sin votación</p>
+        </div>
+      </div>
+
+      <div id="vistazo-cifras" class="vistazo-cifras" hidden>
+        <h3 id="vistazo-subtitulo" class="vistazo-subtitulo">En la legislatura</h3>
+        <div id="vistazo-pictograma" class="vistazo-pictograma" hidden>
+          <div class="vistazo-fila"><span id="vistazo-etiqueta-leyes" class="vistazo-fila-nombre"></span><span id="vistazo-cuadros-leyes" class="vistazo-cuadros vistazo-cuadros-leyes" aria-hidden="true"></span></div>
+          <div class="vistazo-fila"><span id="vistazo-etiqueta-rdl" class="vistazo-fila-nombre"></span><span id="vistazo-cuadros-rdl" class="vistazo-cuadros vistazo-cuadros-rdl" aria-hidden="true"></span></div>
+          <p id="vistazo-proporcion" class="vistazo-proporcion"></p>
+        </div>
+        <ul id="vistazo-lineas" class="vistazo-lineas"></ul>
+      </div>
+
+      <p class="vistazo-nota">Más normas no es mejor gobierno: contar normas no mide su calidad ni si se aplican.</p>
+      <p class="vistazo-enlace"><a href="legislatura.html#informe">Ver el detalle →</a> <a href="legislatura.html#legislatura">Qué pasó con los decretos-ley →</a></p>
+      <p class="vistazo-fuente">Fuente: BOE y Congreso, datos abiertos.</p>
+    </section>
+
+    <section id="v-decide" class="vistazo-tarjeta" aria-labelledby="v-decide-t">
+      <h2 id="v-decide-t" class="vistazo-pregunta">¿Quién decide qué?</h2>
+      <p class="vistazo-idea">Casi ningún tema es de una sola administración: la pregunta útil es qué parte hace cada uno.</p>
+      <div class="vistazo-dibujo decide-selector"></div>
+      <p class="vistazo-enlace"><a href="guia.html#g-decide">Ver la tabla completa →</a></p>
+      <p class="vistazo-fuente">Fuente: Constitución (arts. 148 y 149) y Ley de Bases del Régimen Local (arts. 25 y 26), en el BOE.</p>
+    </section>
+
+    <section id="v-dinero" class="vistazo-tarjeta" aria-labelledby="v-dinero-t" hidden>
+      <h2 id="v-dinero-t" class="vistazo-pregunta">¿Hay Presupuestos nuevos?</h2>
+      <p id="vd-idea" class="vistazo-idea"></p>
+      <div class="vistazo-dibujo">
+        <ol id="vd-ejercicios" class="vistazo-ejercicios" hidden></ol>
+        <div id="vd-creditos" class="vistazo-cifras" hidden>
+          <div id="vd-cuadros" class="vistazo-cuadros vistazo-cuadros-creditos" role="img"></div>
+          <p id="vd-proporcion" class="vistazo-proporcion"></p>
+          <p id="vd-anio" class="vistazo-linea-suelta"></p>
+        </div>
+      </div>
+      <p class="vistazo-nota">Contar normas no dice cuánto dinero suman ni si cada gasto estaba justificado.</p>
+      <p class="vistazo-enlace"><a href="dinero.html#sin-presupuestos">Gobernar sin Presupuestos →</a> <a href="dinero.html#presupuestos">De dónde sale y a dónde va el dinero →</a></p>
+      <p class="vistazo-fuente">Fuente: BOE, sección I.</p>
+    </section>
+
+    <section id="v-tribunales" class="vistazo-tarjeta" aria-labelledby="v-tribunales-t" hidden>
+      <h2 id="v-tribunales-t" class="vistazo-pregunta">¿Cuánto tarda el Constitucional?</h2>
+      <p id="vt-idea" class="vistazo-idea"></p>
+      <div class="vistazo-dibujo">
+        <div id="vt-admisiones" class="rol-justicia" hidden>
+          <div id="vt-cuadros" class="vistazo-cuadros vistazo-cuadros-admisiones" role="img"></div>
+          <p class="vistazo-leyenda"><span class="vistazo-leyenda-item"><i class="vistazo-muestra"></i><span id="vt-con"></span></span> <span class="vistazo-leyenda-item"><i class="vistazo-muestra vacia"></i><span id="vt-sin"></span></span></p>
+        </div>
+        <div id="vt-regla" class="vistazo-regla rol-justicia" role="group" hidden>
+          <div class="vistazo-regla-linea" aria-hidden="true"><i id="vt-tick-min" class="vistazo-tick"></i><i id="vt-tick-mediana" class="vistazo-tick destacada"></i><i id="vt-tick-max" class="vistazo-tick"></i></div>
+          <ul class="vistazo-rotulos">
+            <li id="vt-min" class="vistazo-rotulo min"></li>
+            <li id="vt-mediana" class="vistazo-rotulo mediana"></li>
+            <li id="vt-max" class="vistazo-rotulo max"></li>
+          </ul>
+        </div>
+      </div>
+      <p id="vt-nota" class="vistazo-nota"></p>
+      <p class="vistazo-enlace"><a href="tribunales.html#sentencias-tc">Qué decidió el Constitucional →</a></p>
+      <p class="vistazo-fuente">Fuente: BOE, secciones I y T.</p>
+    </section>
+
+    <section id="v-umbral" class="vistazo-tarjeta" aria-labelledby="v-umbral-t" hidden>
+      <h2 id="v-umbral-t" class="vistazo-pregunta">¿Lo de ahora es excepcional?</h2>
+      <p class="vistazo-idea">Tres reglas medidas con una raya fijada de antemano, la misma para cualquier gobierno.</p>
+      <ul id="vu-filas" class="vistazo-umbrales"></ul>
+      <p class="vistazo-nota">Un umbral superado no es un veredicto: dice que una cifra pasó de una raya fijada antes, no por qué ni si estuvo justificado.</p>
+      <p class="vistazo-enlace"><a href="umbrales.html">Ver las tres reglas →</a></p>
+      <p class="vistazo-fuente">Fuente: BOE y Congreso.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie-enlaces"><a href="como.html">Cómo se ha hecho</a> · <a href="como.html#limitaciones">Limitaciones</a> · <a href="como.html#correcciones">Correcciones</a> · <a href="https://github.com/hadadepie/boe-en-llano/issues">Avisar de un error</a></p>
+      <p>Datos: <a href="https://www.boe.es/datosabiertos/">BOE</a>, <a href="https://www.congreso.es/es/datos-abiertos">Congreso</a> y <a href="https://www.senado.es/web/relacionesciudadanos/datosabiertos/catalogodatos/index.html">Senado</a>, datos abiertos; <a href="https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/DocumentacionEstadisticas/Estadisticas/Paginas/Estadisticas.aspx">Hacienda</a>, estadísticas de los Presupuestos. Proyecto de código abierto. Código con <a href="https://github.com/hadadepie/boe-en-llano/blob/main/LICENSE">licencia MIT</a>; textos y datos propios, <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Iconos de los temas: <a href="https://lucide.dev">Lucide</a> (licencia ISC). <a href="datos/feed.xml">Sigue las últimas normas por RSS</a>. <span id="generado"></span></p>
+    </div>
+  </footer>
+</body>
+</html>
