@@ -82,5 +82,21 @@
       "id": "BOE-A-2015-13919",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 8,
+      "texto": "Las disposiciones contenidas en la presente Orden serán de aplicación a las federaciones deportivas españolas."
+    }
+  }
 }

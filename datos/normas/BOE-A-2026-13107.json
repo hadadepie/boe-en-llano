@@ -71,5 +71,27 @@
       "id": "BOE-A-2006-9958",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.27.ª (normas básicas de prensa, radio, televisión y medios de comunicación): compartida",
+      "reglas": [
+        "149.1.27.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.27.ª",
+          "materia": "normas básicas de prensa, radio, televisión y medios de comunicación",
+          "reparto": "compartida"
+        }
+      ]
+    }
+  }
 }

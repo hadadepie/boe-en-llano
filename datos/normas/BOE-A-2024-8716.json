@@ -74,5 +74,33 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.21.ª (transportes de más de una comunidad, tráfico, correos y telecomunicaciones): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.21.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.21.ª",
+          "materia": "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 43,
+      "texto": "1. Este real decreto resultará de aplicación a aquellos usuarios, ya sean personas físicas o jurídicas, de los servicios de intercambio de vídeos a través de plataforma que cumplan, de forma simultánea, los requisitos recogidos en el artículo 94.2 de la Ley 13/2022, de 7 de julio. Los requisitos previstos en las letras a) y c) de dicho precepto se concretan en los artículos 3 y 4 del capítulo II respectivamente.\n2. De conformidad con lo establecido en el artículo 94.3 de la Ley 13/2022, de 7 de julio, este real decreto no resultará de aplicación a los sujetos recogidos en dicho precepto en los términos establecidos en el mismo."
+    }
+  }
 }

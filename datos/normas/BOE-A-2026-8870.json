@@ -79,5 +79,27 @@
       "id": "BOE-A-2017-6586",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida",
+      "reglas": [
+        "149.1.30.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        }
+      ]
+    }
+  }
 }

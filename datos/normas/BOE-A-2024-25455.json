@@ -71,5 +71,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Andalucía)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 75,
+      "texto": "El objeto de la presente ley es establecer mecanismos para la efectiva igualdad de oportunidades entre mujeres y hombres en la actividad agraria, pesquera y agroalimentaria de Andalucía, profundizando en los principios recogidos en la Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía."
+    }
+  }
 }

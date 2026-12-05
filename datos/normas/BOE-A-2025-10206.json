@@ -67,5 +67,17 @@
       "relacion": "Corrección de errores",
       "texto": "del Real Decreto 1157/2024, de 19 de noviembre"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "corrige",
+      "motivo": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "texto": "Corrige otra norma"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

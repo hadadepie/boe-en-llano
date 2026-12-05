@@ -138,5 +138,21 @@
       "id": "BOE-A-2023-5961",
       "relacion": "Prorroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Canarias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 1985,
+      "texto": "1. En relación con los suministros de combustibles realizados desde el día 1 de febrero de 2025 hasta el día 31 de diciembre de 2025, se aprueba una bonificación extraordinaria y temporal en el precio de venta al público minorista, en los términos establecidos en esta disposición adicional, de los siguientes productos derivados del refino del petróleo, incluso mezclados con biodiésel, bioetanol o biometanol, tal y como se definen en los anexos de la Orden ITC/2308/2007, de 25 de julio, por la que se determina la forma de remisión de información al Ministerio de Industria, Turismo y Comercio sobre las actividades de suministro de productos petrolíferos, destinados para su utilización en vehículos terrestres, salvo los afectos a la actividad empresarial de arrendamiento, y marítimos, excluidos los suministros a los buques y embarcaciones de las listas sexta y séptima del Registro de…"
+    }
+  }
 }

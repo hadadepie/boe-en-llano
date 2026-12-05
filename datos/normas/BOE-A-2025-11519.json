@@ -70,5 +70,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 24,
+      "texto": "Lo dispuesto en esta orden se aplicará a las personas y entidades incluidas en el ámbito de aplicación de la Ley Orgánica 11/2021, de 28 de diciembre, de lucha contra el dopaje en el deporte, indicadas en los apartados a), c) y d) del artículo 3.2 de la citada ley."
+    }
+  }
 }

@@ -81,5 +81,29 @@
       "id": "BOE-A-2023-23051",
       "relacion": "Suprime"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    }
+  }
 }

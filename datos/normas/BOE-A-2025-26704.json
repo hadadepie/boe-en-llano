@@ -79,5 +79,31 @@
       "id": "BOE-A-2006-10289",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.20.ª (marina mercante, puertos y aeropuertos de interés general, espacio aéreo): del Estado",
+      "reglas": [
+        "149.1.20.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.20.ª",
+          "materia": "marina mercante, puertos y aeropuertos de interés general, espacio aéreo",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 32,
+      "texto": "1. Los procedimientos para la obtención, modificación, suspensión, limitación o revocación de certificados de proveedor civil de servicios meteorológicos de apoyo a la navegación aérea regulados en el artículo 1.2 serán de aplicación a los proveedores civiles de servicios meteorológicos de apoyo a la navegación aérea que tengan su principal domicilio de actividad o, si procede, su domicilio social, en territorio español, así como a aquellos otros proveedores civiles de servicios meteorológicos de apoyo a la navegación aérea cuya certificación corresponda a la ANSMET en virtud de lo previsto en la normativa nacional y de la Unión Europea de aplicación.\n2. La supervisión continuada del cumplimiento normativo se aplicará a:\na) Los proveedores civiles de servicios meteorológicos de apoyo a la navegación aérea certificados por la ANSMET,\nb) Aquellos proveedores civiles de servicios…"
+    }
+  }
 }

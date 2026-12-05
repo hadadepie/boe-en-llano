@@ -67,5 +67,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 10,
+      "texto": "1. El objeto del presente Tratado es regular la asistencia judicial mutua entre las Autoridades Competentes de ambas Partes en materia penal.\n2. De conformidad con las disposiciones del presente Tratado y las leyes y reglamentos nacionales, las Partes se comprometen a cooperar y prestarse asistencia judicial mutua de la forma más amplia para la prevención, investigación y persecución de delitos y cualesquiera actividades dentro del ámbito de competencia penal de las autoridades judiciales pertinentes de la Parte requirente en el momento en el que se solicite la asistencia.\n3. Asimismo, se prestará asistencia de conformidad con el presente Tratado en relación con delitos contra la legislación relativa a los impuestos, los derechos de aduana, el control de cambios y otras materias fiscales.\n4. El presente Tratado no será de aplicación a:\na) La detención de personas con fines de…"
+    }
   }
 }

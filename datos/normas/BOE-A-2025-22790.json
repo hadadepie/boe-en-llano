@@ -64,5 +64,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "organización interna de la Administración (según el título)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 7,
+      "texto": "Esta orden ministerial regula las operaciones de cierre del ejercicio 2025 relativas a la contabilidad del presupuesto de gastos y operaciones no presupuestarias de la Administración General del Estado, organismos autónomos del Estado y del resto de entidades con presupuesto limitativo a las que se refiere el artículo 1.a).4 de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el ejercicio 2023, que han sido prorrogados para el ejercicio 2025."
+    }
+  }
 }

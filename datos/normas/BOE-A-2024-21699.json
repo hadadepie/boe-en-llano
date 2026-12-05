@@ -98,5 +98,17 @@
       "id": "BOE-A-2006-9958",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  }
 }

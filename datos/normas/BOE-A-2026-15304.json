@@ -67,5 +67,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (País Vasco)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 16,
+      "texto": "1. La presente ley tiene por objeto regular en el ámbito territorial de Euskadi los festejos taurinos tradicionales de fomento.\n2. Quedan expresamente excluidos del ámbito de esta ley los espectáculos taurinos regulados en la normativa estatal y autonómica específica de corridas de toros, novilladas y otros espectáculos con reses mayores de 18 meses."
+    }
+  }
 }

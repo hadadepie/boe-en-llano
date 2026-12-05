@@ -59,5 +59,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cantabria)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 125,
+      "texto": "1. Esta ley se aplicará a todas aquellas personas cuya edad esté comprendida entre los catorce y los treinta años, ambos inclusive, que residan o se encuentren en la Comunidad Autónoma de Cantabria, con independencia de su procedencia.\n2. En el ámbito de sus competencias será de aplicación a los poderes públicos en la Comunidad Autónoma de Cantabria que desarrollen políticas de juventud y a las personas físicas y jurídicas que desarrollen actividades o prestan servicios a la juventud.\n3. Sin perjuicio de lo establecido en los números anteriores podrán establecerse otros límites máximos y mínimos de edad para aquellas políticas o programas que, de manera motivada, justifiquen su importancia para la población joven, especialmente si afectan a personas con discapacidad."
+    }
+  }
 }

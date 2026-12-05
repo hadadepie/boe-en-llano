@@ -72,5 +72,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 9,
+      "texto": "Esta resolución tiene como objeto determinar las condiciones de uso de firma electrónica no criptográfica en las relaciones de las personas interesadas con las entidades gestoras y servicios comunes de la Seguridad Social adscritos a la Secretaría de Estado de la Seguridad Social y Pensiones."
+    }
+  }
 }

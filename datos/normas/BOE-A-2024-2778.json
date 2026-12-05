@@ -101,5 +101,21 @@
       "id": "BOE-A-2005-6225",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 66,
+      "texto": "1. Esta ley se aplica a la totalidad de las actuaciones que se realicen en el territorio de la Comunidad Autónoma de Galicia en materia de calidad y conformidad de los procesos de producción, transformación, envasado, transporte, conservación y comercialización de productos alimenticios y de materias y elementos para la producción y comercialización alimentarias.\n2. Quedan excluidos del ámbito de aplicación de la presente ley:\na) Los aspectos relativos a la salud, la seguridad física de las personas o de los animales, la sanidad animal y vegetal, el bienestar animal y la legislación específica de los organismos modificados genéticamente y de la irradiación de productos alimenticios.\nb) Los aspectos regulados por la normativa sobre requisitos higiénico-sanitarios y seguridad alimentaria. Sin embargo, los requisitos higiénico-sanitarios que estén regulados en la normativa específica de…"
+    }
+  }
 }

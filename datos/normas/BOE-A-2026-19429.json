@@ -129,5 +129,21 @@
       "id": "BOE-A-2018-3001",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Extremadura)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 464,
+      "texto": "1. Como regla general quedan sujetos a los trámites de coordinación intersectorial los procedimientos siguientes:\na) La tramitación de planes generales municipales, sus revisiones y modificaciones de ordenación estructural.\nb) La tramitación, modificación y revisión de los planes territoriales.\nc) El procedimiento de modificación de las determinaciones de la ordenación estructural del planeamiento urbanístico general aprobado conforme al régimen jurídico anterior a la Ley 15/2001, de 14 de diciembre, del Suelo y Ordenación Territorial de Extremadura.\nd) El procedimiento de modificación de las determinaciones de la ordenación estructural de los proyectos de delimitación del suelo urbano."
+    }
+  }
 }

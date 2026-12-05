@@ -142,5 +142,21 @@
       "id": "BOE-A-2008-11587",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 355,
+      "texto": "A fin de contribuir a regular y preservar el ambiente, y especialmente velar por la gestión racional y sostenible del litoral, teniendo en cuenta sus extraordinarios valores ambientales, con carácter de ingreso compensatorio y naturaleza impositiva extrafiscal y real, se crea el canon a las infraestructuras necesarias para la evacuación de eólica marina aplicable al ámbito territorial de la Comunidad Autónoma de Galicia."
+    }
+  }
 }

@@ -86,5 +86,21 @@
       "id": "BOE-A-2018-5393",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cantabria)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 73,
+      "texto": "Las disposiciones contenidas en esta ley serán de aplicación a la Administración y sector público institucional de la Comunidad Autónoma de Cantabria, en el diseño, la planificación, la propuesta, la ejecución y la evaluación de las políticas y servicios públicos que tiene encomendados."
+    }
+  }
 }

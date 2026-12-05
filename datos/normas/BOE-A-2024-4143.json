@@ -88,5 +88,17 @@
       }
     ]
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (País Vasco)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

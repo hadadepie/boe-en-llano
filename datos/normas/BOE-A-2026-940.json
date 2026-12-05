@@ -67,5 +67,21 @@
       "id": "BOE-A-2013-2813",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 9,
+      "texto": "1. El Registro electrónico de la Autoridad Portuaria de Gijón estará habilitado para la recepción de los escritos, solicitudes, comunicaciones y documentos presentados ante la Autoridad Portuaria de Gijón, así como para la remisión de documentos que se dirijan a otros órganos administrativos o a las personas físicas o jurídicas interesadas en un procedimiento administrativo.\n2. Lo dispuesto en el apartado anterior se entiende sin perjuicio del derecho de la persona interesada a presentar sus escritos, solicitudes, comunicaciones y documentos en cualquiera de los registros y oficinas a que se refiere el artículo 16.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.\n3. Cualquier escrito, solicitud, comunicación o documentación presentado ante el registro electrónico no dirigido a la Autoridad Portuaria de Gijón será transmitido…"
+    }
+  }
 }

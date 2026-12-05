@@ -67,5 +67,21 @@
       "texto": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria»."
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cantabria)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 67,
+      "texto": "1. La presente ley será de aplicación en los centros educativos no universitarios sostenidos por fondos públicos de la Comunidad Autónoma de Cantabria, que impartan alguna de las enseñanzas contempladas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.\n2. Lo dispuesto en esta ley será de aplicación a las actividades desarrolladas en el interior del centro educativo y a las actividades que, realizadas fuera del recinto del centro, estén directamente relacionadas con actividades lectivas, complementarias o extraescolares, vinculadas a la función docente, incluidas las que se realicen a través de medios electrónicos, telemáticos o tecnológicos."
+    }
+  }
 }

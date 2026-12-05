@@ -71,5 +71,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Principado de Asturias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 39,
+      "texto": "1. El presente estatuto será de aplicación a las mujeres rurales del Principado de Asturias. Se entiende, a efectos de esta ley, que ostentan la condición de mujeres rurales las siguientes:\na) Mujeres que ejercen su actividad profesional principal en los sectores regulados por el presente estatuto.\nb) Mujeres que viven en las zonas rurales periurbanas, intermedias y naturalizadas, definidas en los artículos 25, 26, 27 y 28 de la Ley del Principado de Asturias 2/2024, de 30 de abril, de Impulso Demográfico.\n2. Corresponde a la Administración del Principado de Asturias y a los organismos, empresas y entes públicos bajo su dependencia o vinculación la aplicación y desarrollo de la presente ley."
+    }
+  }
 }

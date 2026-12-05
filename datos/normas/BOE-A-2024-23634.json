@@ -72,5 +72,17 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "tribunal",
+      "motivo": "decisión de un tribunal sobre una norma (suspende cautelarmente)",
+      "texto": "Es una decisión de un tribunal"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

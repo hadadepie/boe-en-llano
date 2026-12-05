@@ -60,5 +60,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 6,
+      "texto": "1. La presente resolución tiene por objeto determinar y actualizar el contenido de la sede electrónica del Comisionado para el Mercado de Tabacos, con el fin de dar cumplimiento a lo establecido en el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos.\n2. El ámbito de aplicación de la presente resolución se extiende a todos los órganos y unidades administrativas del Comisionado para el Mercado de Tabacos."
+    }
+  }
 }

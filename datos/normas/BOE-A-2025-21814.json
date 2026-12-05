@@ -79,5 +79,17 @@
       "relacion": "Corrección de errores",
       "texto": "de la Sentencia TS de 14 de julio de 2025"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "corrige",
+      "motivo": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "texto": "Corrige otra norma"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

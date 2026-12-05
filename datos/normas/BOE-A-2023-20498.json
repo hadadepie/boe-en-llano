@@ -78,5 +78,17 @@
     "consolidada": false,
     "consultado": "2026-11-24"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "tribunal",
+      "motivo": "el tribunal admite a trámite un recurso: aún no decide el fondo",
+      "texto": "Es una decisión de un tribunal"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

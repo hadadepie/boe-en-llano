@@ -71,5 +71,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 8,
+      "texto": "Las disposiciones contenidas en esta orden se aplicarán a los expedientes de solicitud de ayudas por las corporaciones de los municipios, provincias, comarcas y áreas metropolitanas afectadas por las emergencias de protección civil, en los términos establecidos en los artículos 5 y 6 del Real Decreto-ley 5/2026, de 17 de febrero, y en las siguientes disposiciones."
+    }
+  }
 }

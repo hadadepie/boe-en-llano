@@ -83,5 +83,33 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.21.ª (transportes de más de una comunidad, tráfico, correos y telecomunicaciones): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.21.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.21.ª",
+          "materia": "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 19,
+      "texto": "1. El objeto de la presente orden es establecer los criterios y regular el procedimiento para la determinación de los nombres de las nuevas estaciones y apeaderos previstos para el servicio de viajeros de la Red Ferroviaria de Interés General, así como para la modificación de la denominación de las estaciones y apeaderos existentes.\n2. A los efectos de la presente orden, las estaciones ferroviarias para el servicio de viajeros, ya se trate de estaciones o apeaderos, se denominan de manera genérica estaciones."
+    }
+  }
 }

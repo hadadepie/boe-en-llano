@@ -80,5 +80,31 @@
       "id": "BOE-A-1997-11145",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida",
+      "reglas": [
+        "149.1.7.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "1. El presente real decreto tiene por objeto, en el marco de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, la protección de los trabajadores contra los riesgos para su salud y su seguridad derivados o que puedan derivarse de la exposición a agentes cancerígenos, mutágenos o reprotóxicos durante el trabajo, así como la prevención de dichos riesgos.\n2. Mediante este real decreto se establecen las disposiciones mínimas aplicables a las actividades en las que los trabajadores estén o puedan estar expuestos a agentes cancerígenos, mutágenos o reprotóxicos como consecuencia de su trabajo, sin perjuicio de aquellas disposiciones específicas contenidas en la normativa vigente relativa a la protección sanitaria contra las radiaciones ionizantes."
+    }
+  }
 }

@@ -95,5 +95,21 @@
       "id": "BOE-A-1994-19704",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad de Madrid)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 131,
+      "texto": "1. Las disposiciones contenidas en este título serán de aplicación para la ejecución de los contratos que se tramiten por los órganos de contratación de:\na) La Administración de la Comunidad de Madrid, sus organismos autónomos, empresas públicas con forma de sociedad mercantil o de entidad de derecho público y demás entes públicos que deban someter su actividad contractual a la legislación sobre contratos públicos.\nb) Las Administraciones locales, sus organismos autónomos, y entidades vinculadas o dependientes que deban someter su actividad contractual a la legislación sobre contratos públicos.\n2. A los efectos de esta ley y de las disposiciones que se dicten para su desarrollo, se entenderá por legislación sobre contratos públicos, tanto aquella a la que están sometidos los contratos de los entes, organismos y entidades que forman parte del sector público de la Comunidad de Madrid,…"
+    }
+  }
 }

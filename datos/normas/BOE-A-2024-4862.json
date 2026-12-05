@@ -80,5 +80,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "el título competencial no cita reglas del artículo 149 de la Constitución",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 26,
+      "texto": "1. Este real decreto tiene por objeto establecer medidas para la agilización de los procedimientos de concesión de autorizaciones y de contratación pública transfronteriza para los proyectos de la Red Transeuropea de Transporte que entran dentro de su ámbito de aplicación, con el fin de avanzar en la realización de la citada red.\n2. Este real decreto se aplicará a los procedimientos de concesión de autorizaciones necesarios para permitir la ejecución de:\na) Proyectos que formen parte de las secciones predeterminadas de la red básica que son los siguientes:"
+    }
+  }
 }

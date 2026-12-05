@@ -293,5 +293,105 @@
       "id": "BOE-A-2015-10565",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.5.ª (Administración de Justicia): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios materiales y el personal de la justicia; 149.1.6.ª (legislación mercantil, penal, penitenciaria y procesal): depende, porque el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado; 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida; 149.1.8.ª (legislación civil (con los derechos civiles forales o especiales)): depende, porque es del Estado, pero las comunidades con derecho civil propio legislan sobre él; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.14.ª (Hacienda general y deuda del Estado): del Estado; 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades; 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida; 149.1.22.ª (aguas y electricidad que pasan de una comunidad a otra): del Estado; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida; 149.1.29.ª (seguridad pública (con las policías autonómicas)): depende, porque es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.5.ª",
+        "149.1.6.ª",
+        "149.1.7.ª",
+        "149.1.8.ª",
+        "149.1.13.ª",
+        "149.1.14.ª",
+        "149.1.16.ª",
+        "149.1.17.ª",
+        "149.1.18.ª",
+        "149.1.22.ª",
+        "149.1.23.ª",
+        "149.1.29.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.5.ª",
+          "materia": "Administración de Justicia",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios materiales y el personal de la justicia"
+        },
+        {
+          "regla": "149.1.6.ª",
+          "materia": "legislación mercantil, penal, penitenciaria y procesal",
+          "reparto": "depende",
+          "matiz": "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado"
+        },
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.8.ª",
+          "materia": "legislación civil (con los derechos civiles forales o especiales)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero las comunidades con derecho civil propio legislan sobre él"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.14.ª",
+          "materia": "Hacienda general y deuda del Estado",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        },
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.22.ª",
+          "materia": "aguas y electricidad que pasan de una comunidad a otra",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.29.ª",
+          "materia": "seguridad pública (con las policías autonómicas)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 346,
+      "texto": "La concurrencia de las circunstancias que determinan la condición de beneficiario en cada uno de los supuestos recogidos en el artículo 32 deberá ser acreditada:\na) En el caso de operaciones con garantía hipotecaria, con una mera solicitud.\nb) En el caso de operaciones sin garantía hipotecaria de personas físicas residentes en alguna de las localidades del anexo de este real decreto-ley, con un certificado de empadronamiento u otro documento que acredite la residencia del solicitante en estas localidades."
+    }
+  }
 }

@@ -488,5 +488,47 @@
       "id": "BOE-A-2007-6239",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.5.ª (Administración de Justicia): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios materiales y el personal de la justicia; 149.1.6.ª (legislación mercantil, penal, penitenciaria y procesal): depende, porque el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.5.ª",
+        "149.1.6.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.5.ª",
+          "materia": "Administración de Justicia",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios materiales y el personal de la justicia"
+        },
+        {
+          "regla": "149.1.6.ª",
+          "materia": "legislación mercantil, penal, penitenciaria y procesal",
+          "reparto": "depende",
+          "matiz": "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 112,
+      "texto": "1. Este reglamento surtirá efectos en todo el territorio español en los ámbitos a los que se refiere el artículo 5 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por Real Decreto Legislativo 1/2013, de 29 de noviembre.\n2. Las condiciones de utilización previstas en este reglamento se entienden sin perjuicio de lo establecido en el resto del ordenamiento jurídico respecto de cada ámbito o materia."
+    }
+  }
 }

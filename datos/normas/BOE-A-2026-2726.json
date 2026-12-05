@@ -82,5 +82,33 @@
       "id": "BOE-A-2005-3241",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.29.ª (seguridad pública (con las policías autonómicas)): depende, porque es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.29.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.29.ª",
+          "materia": "seguridad pública (con las policías autonómicas)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 71,
+      "texto": "1. Este real decreto será aplicable al personal de la Guardia Civil que ocupe puestos de trabajo de su catálogo, ya sea por asignación o en cualquiera de las modalidades de ocupación temporal que recoge la normativa sobre provisión de destinos.\n2. El alumnado de los centros docentes de formación de la Guardia Civil, que no tuviera adquirida la condición de guardia civil, se regirá por las normas dispuestas en este real decreto en los aspectos no regulados en sus normas de organización y funcionamiento.\n3. El personal de la Guardia Civil que preste servicio en el extranjero o en órganos ajenos a la estructura orgánica de la Guardia Civil, se regirá por las normas particulares vigentes en esos órganos y, en su defecto, por lo regulado en este real decreto."
+    }
+  }
 }

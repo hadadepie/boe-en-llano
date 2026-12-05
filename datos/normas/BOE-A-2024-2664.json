@@ -86,5 +86,21 @@
       "id": "BOE-A-1992-12035",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 36,
+      "texto": "1. La presente ley será de aplicación a las actividades artesanales, a las personas artesanas, a los talleres artesanos y a las asociaciones y federaciones profesionales y empresariales artesanales definidos en el artículo 3 de esta ley que desarrollen su actividad en el ámbito de la Comunidad Autónoma de Galicia.\n2. Quedan excluidas del ámbito de aplicación de la presente ley las producciones exclusivamente mecanizadas y la artesanía alimentaria, que se regirán por su propia normativa."
+    }
+  }
 }

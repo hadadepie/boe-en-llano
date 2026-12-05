@@ -122,5 +122,31 @@
       "id": "BOE-A-2001-10570",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.10.ª (aduanas, aranceles y comercio exterior): del Estado",
+      "reglas": [
+        "149.1.10.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.10.ª",
+          "materia": "aduanas, aranceles y comercio exterior",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "1. Esta orden se aplica a todas las declaraciones de inversiones exteriores que han de ser presentadas en el Registro de Inversiones de la Subdirección General de Inversiones Exteriores, dependiente de la Dirección General de Comercio Internacional e Inversiones de la Secretaría de Estado de Comercio, Ministerio de Economía, Comercio y Empresa.\n2. La adquisición por no residentes de inversiones extranjeras en España y la adquisición por residentes de inversiones españolas en el exterior, en los supuestos de transmisiones lucrativas, inter vivos o mortis causa, también se sujetarán a lo dispuesto en esta orden.\n3. Los cobros y pagos derivados de inversiones exteriores y su desinversión que se efectúen mediante aportación dineraria o se realicen por compensación se ajustarán a los requisitos y condiciones establecidas en el Real Decreto 1816/1991, de 20 de diciembre, sobre Transacciones…"
+    }
+  }
 }

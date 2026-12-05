@@ -83,5 +83,24 @@
       "id": "BOE-A-2022-17475",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "concesión directa: la da la Administración del Estado (según el título)",
+      "texto": "El Estado"
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto se dicta al amparo de lo dispuesto en la regla 13.ª del artículo 149.1 la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica.\nLas ayudas previstas en el artículo 4.1, letras f), g), h), i), j), q), r), u), y w) se dictan también al amparo del artículo 149.1.15.ª de la Constitución Española, que atribuye al Estado competencia exclusiva sobre el fomento y la coordinación general de la investigación científica y técnica.",
+      "reglas": [
+        "149.1.15.ª",
+        "149.1.13.ª"
+      ]
+    }
+  }
 }

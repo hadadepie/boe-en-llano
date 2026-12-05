@@ -79,5 +79,45 @@
       ]
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.16.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 32,
+      "texto": "1. El presente real decreto se aplicará a:\na) Perros, gatos, hurones y aves de compañía conforme a la Ley 7/2023, de 28 de marzo, de protección de los derechos y el bienestar de los animales.\nb) Los perros, gatos y hurones contemplados en las letras c) y e) del artículo 1.3 de la Ley 7/2023, conforme a la Ley 8/2003, de 24 de abril, de sanidad animal.\nc) Aquellos animales incluidos en el listado de especies domésticas de compañía o en el listado positivo de animales de compañía cuya identificación se determine como obligatoria, conforme a la Ley 7/2023, de 28 de marzo.\nd) Los animales de producción cuyo propietario decida inscribirlos como animales de compañía, conforme a la Ley 7/2023, de 28 de marzo, en el supuesto de que hayan perdido su fin productivo."
+    }
+  }
 }

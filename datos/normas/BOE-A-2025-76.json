@@ -484,5 +484,58 @@
       "id": "BOE-A-2015-8168",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Orgánica)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.5.ª (Administración de Justicia): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios materiales y el personal de la justicia; 149.1.6.ª (legislación mercantil, penal, penitenciaria y procesal): depende, porque el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado; 149.1.8.ª (legislación civil (con los derechos civiles forales o especiales)): depende, porque es del Estado, pero las comunidades con derecho civil propio legislan sobre él; 149.1.14.ª (Hacienda general y deuda del Estado): del Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.5.ª",
+        "149.1.6.ª",
+        "149.1.8.ª",
+        "149.1.14.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.5.ª",
+          "materia": "Administración de Justicia",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios materiales y el personal de la justicia"
+        },
+        {
+          "regla": "149.1.6.ª",
+          "materia": "legislación mercantil, penal, penitenciaria y procesal",
+          "reparto": "depende",
+          "matiz": "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado"
+        },
+        {
+          "regla": "149.1.8.ª",
+          "materia": "legislación civil (con los derechos civiles forales o especiales)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero las comunidades con derecho civil propio legislan sobre él"
+        },
+        {
+          "regla": "149.1.14.ª",
+          "materia": "Hacienda general y deuda del Estado",
+          "reparto": "estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "El título I de esta ley se dicta al amparo de lo dispuesto en el artículo 149.1. 5.ª y 6.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre Administración de Justicia y legislación procesal.\nLos capítulos I y II del título II se dictan al amparo de la competencia exclusiva del Estado que emana de los siguientes preceptos de la Constitución española: el artículo 149.1.5.ª, que atribuye al Estado la competencia exclusiva en materia de Administración de Justicia; el artículo 149.1.6.ª, que atribuye al Estado la competencia exclusiva en materia de legislación mercantil y legislación procesal, sin perjuicio de las necesarias especialidades que en este orden se deriven de las particularidades del derecho sustantivo de las Comunidades Autónomas; el artículo 149.1.8.ª, que determina que el Estado tiene competencia exclusiva en materia de legislación civil, sin perjuicio de la conservación, modificación y desarrollo por las Comunidades Autónomas de los derechos civiles, forales o especiales, allí donde existan; y el artículo 149.1.14.ª en materia de Hacienda general, respecto a la disposición final decimocuarta de la ley.",
+      "reglas": [
+        "149.1.5.ª",
+        "149.1.6.ª",
+        "149.1.8.ª",
+        "149.1.14.ª"
+      ]
+    }
+  }
 }

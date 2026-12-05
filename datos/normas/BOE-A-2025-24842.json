@@ -80,5 +80,31 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida",
+      "reglas": [
+        "149.1.23.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 35,
+      "texto": "Esta orden se aplica a todas las clases de vertederos señalados en el artículo 5 del Real Decreto 646/2020, de 7 de julio, que hayan completado el periodo de vigilancia postclausura señalado en el artículo 16.3 del mismo real decreto. No obstante, las autoridades ambientales competentes podrán establecer que los criterios que se regulan en esta orden se apliquen en cualquier momento del ciclo de vida de un vertedero."
+    }
+  }
 }

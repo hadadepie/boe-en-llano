@@ -291,5 +291,94 @@
       "id": "BOE-A-1960-1738",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida; 149.1.25.ª (bases del régimen minero y energético): compartida; 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida; 149.1.15.ª (fomento y coordinación general de la investigación): depende, porque el Estado fomenta y coordina; en la práctica las comunidades también investigan y financian; 149.1.20.ª (marina mercante, puertos y aeropuertos de interés general, espacio aéreo): del Estado; 149.1.21.ª (transportes de más de una comunidad, tráfico, correos y telecomunicaciones): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.13.ª",
+        "149.1.18.ª",
+        "149.1.23.ª",
+        "149.1.25.ª",
+        "149.1.7.ª",
+        "149.1.15.ª",
+        "149.1.20.ª",
+        "149.1.21.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.25.ª",
+          "materia": "bases del régimen minero y energético",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.15.ª",
+          "materia": "fomento y coordinación general de la investigación",
+          "reparto": "depende",
+          "matiz": "el Estado fomenta y coordina; en la práctica las comunidades también investigan y financian"
+        },
+        {
+          "regla": "149.1.20.ª",
+          "materia": "marina mercante, puertos y aeropuertos de interés general, espacio aéreo",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.21.ª",
+          "materia": "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "1. Esta ley se dicta conjuntamente al amparo de las competencias exclusivas del Estado previstas en el artículo 149.1. 1.ª de la Constitución Española, de regulación de las condiciones básicas que garantizan la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales; en el artículo 149.1.13.ª de la Constitución Española, en materia de bases y coordinación de la planificación general de la actividad económica; en el artículo 149.1.18.ª de la Constitución Española, relativa las bases del régimen jurídico de las Administraciones públicas y el procedimiento administrativo común; en el artículo 149.1.23.ª de la Constitución Española, de legislación básica sobre protección del medio ambiente, sin perjuicio de las facultades de las comunidades autónomas de establecer normas adicionales de protección; y en el artículo 149.1.25.ª de la Constitución Española, de bases del régimen minero y energético.\n2. Asimismo, esta ley se dicta también al amparo de las competencias exclusivas del Estado previstas en los artículos 149.1.7.ª de la Constitución Española, de legislación laboral, en relación con la disposición transitoria primera y la disposición final tercera: 149.1.15.ª de la Constitución Española, de fomento y coordinación general de la investigación científica y técnica, en relación con el título V (innovación y digitalización del transporte y la movilidad); 149.1.20.ª de la Constitución Española, de puertos y aeropuertos de interés general, en relación con la disposición adicional cuarta; 149.1.21.ª de la Constitución Española, de ferrocarriles y transportes terrestres que transcurran por el territorio de más de una comunidad autónoma, tráfico y circulación de vehículos a motor, en relación con el título III (planificación y gestión de infraestructuras para el transporte y los servicios de transporte), el título VI (mejora de la competitividad en el transporte de mercancías y la logística), así como la disposición adicional octava, y la disposición adicional novena.\n3. En los preceptos de esta ley dictados al amparo de la competencia estatal de legislación básica, su aplicación se entiende sin perjuicio de las competencias legislativas y ejecutivas de las comunidades autónomas en el desarrollo de dicha legislación básica, de acuerdo con sus estatutos de autonomía.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.13.ª",
+        "149.1.18.ª",
+        "149.1.23.ª",
+        "149.1.25.ª",
+        "149.1.7.ª",
+        "149.1.15.ª",
+        "149.1.20.ª",
+        "149.1.21.ª"
+      ]
+    }
+  }
 }

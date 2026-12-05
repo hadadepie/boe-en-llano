@@ -77,5 +77,41 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.31.ª (estadística para fines estatales): del Estado; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.31.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.31.ª",
+          "materia": "estadística para fines estatales",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.31.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre estadística para fines estatales.\nAdicionalmente, el artículo 4 de este real decreto se dicta de conformidad con la competencia estatal sobre «bases del régimen jurídico de las Administraciones públicas», prevista en el artículo 149.1.18.ª de la Constitución Española.\nDicha regulación prevista en el artículo 4 no tiene carácter de normativa básica.",
+      "reglas": [
+        "149.1.31.ª",
+        "149.1.18.ª"
+      ]
+    }
+  }
 }

@@ -54,5 +54,17 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "informa",
+      "motivo": "publica la votación del Congreso sobre un real decreto-ley",
+      "texto": "No obliga: solo informa"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

@@ -62,5 +62,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "organización interna de la Administración (según el título)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 93,
+      "texto": "La actuación de los órganos regulados en la presente orden se entiende sin perjuicio de las competencias que corresponden a la Agencia Estatal de Administración Tributaria, con lo que la orden solo se aplicará a la Agencia Estatal de Administración Tributaria en cuanto sea compatible con su normativa específica."
+    }
+  }
 }

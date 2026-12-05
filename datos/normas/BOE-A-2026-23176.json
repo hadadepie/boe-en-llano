@@ -103,5 +103,33 @@
       "id": "BOE-A-2011-13119",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.17.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 51,
+      "texto": "1. Este real decreto se aplicará a todos los regímenes del sistema de la Seguridad Social, sin más particularidades que las que expresamente se indican.\n2. No será de aplicación al personal funcionario incluido en el ámbito de aplicación del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, que se regirá por lo previsto en el artículo 49.e) de dicha ley, así como por el resto de las normas de Función Pública que se dicten en desarrollo de la misma."
+    }
+  }
 }

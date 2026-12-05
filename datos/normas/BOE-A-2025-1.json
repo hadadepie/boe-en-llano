@@ -709,5 +709,21 @@
       "bloques": [],
       "recortado": false
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 3577,
+      "texto": "1. El ámbito de aplicación del presente decreto comprende las siguientes instalaciones eléctricas, siempre que su ubicación no exceda del ámbito territorial de la Comunitat Valenciana ni de las aguas marítimas interiores adyacentes a este y al mar territorial, y estén sujetas a alguna de las autorizaciones previstas en la regulación del sector eléctrico:"
+    }
+  }
 }

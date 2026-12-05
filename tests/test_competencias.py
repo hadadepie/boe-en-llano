@@ -178,3 +178,24 @@ def test_competencias_junta_los_tres_datos():
     datos = competencias.competencias(_norma(rango="Orden"), texto)
     assert set(datos) == {"a_quien", "quien_aplica", "ambito_aplicacion"}
     assert set(competencias.competencias(_norma(rango="Orden"))) == {"a_quien", "quien_aplica"}
+
+
+def test_titulo_competencial_entero_solo_si_anade_algo():
+    texto = ("Disposición final primera. Título competencial.\n"
+             "1. El artículo 38 se dicta al amparo del artículo 149.1.4.ª de la Constitución.\n"
+             "2. El resto se dicta al amparo del artículo 149.1.20.ª de la Constitución.\n"
+             "Disposición final segunda. Entrada en vigor.")
+    norma = _con_competencia("1. El artículo 38 se dicta al amparo del artículo 149.1.4.ª de la Constitución.", parrafo=2)
+    datos = competencias.competencias(norma, texto)
+    assert datos["titulo_competencial"]["reglas"] == ["149.1.4.ª", "149.1.20.ª"]
+    assert datos["titulo_competencial"]["texto"].endswith("149.1.20.ª de la Constitución.")
+    solo_uno = "Disposición final primera. Título competencial.\n" + norma["textos_oficiales"]["competencia"]["texto"]
+    assert "titulo_competencial" not in competencias.competencias(norma, solo_uno)
+
+
+def test_el_bloque_no_sigue_por_el_preambulo():
+    texto = ("Este real decreto se dicta al amparo del artículo 149.1.13.ª de la Constitución.\n"
+             "En la elaboración de esta norma se han observado los principios de buena regulación.\n"
+             "CAPÍTULO I\nArtículo 1. Objeto.")
+    norma = _con_competencia("Este real decreto se dicta al amparo del artículo 149.1.13.ª de la Constitución.")
+    assert competencias.bloque_competencial(norma, texto) == norma["textos_oficiales"]["competencia"]["texto"]

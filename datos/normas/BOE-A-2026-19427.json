@@ -84,5 +84,21 @@
       "id": "BOE-A-2020-4266",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 26,
+      "texto": "Esta circular será de aplicación a las instalaciones definidas en el artículo 59.4 de la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos. Asimismo, se aplicará a las instalaciones de transporte secundario que a la fecha de entrada en vigor del Real Decreto-ley 8/2014, de 4 de julio, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia, no dispusieran de proyecto de ejecución aprobado."
+    }
+  }
 }

@@ -119,5 +119,34 @@
       "id": "BOE-A-1984-18430",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.10.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.10.ª",
+          "materia": "aduanas, aranceles y comercio exterior",
+          "reparto": "estado"
+        }
+      ]
+    }
+  }
 }

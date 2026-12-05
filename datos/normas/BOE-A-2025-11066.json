@@ -69,5 +69,27 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Orgánica)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.3.ª (relaciones internacionales): del Estado",
+      "reglas": [
+        "149.1.3.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.3.ª",
+          "materia": "relaciones internacionales",
+          "reparto": "estado"
+        }
+      ]
+    }
+  }
 }

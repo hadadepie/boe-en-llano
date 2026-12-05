@@ -77,5 +77,33 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.16.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "1. Este real decreto establece las condiciones de prescripción, elaboración, dispensación y uso de las fórmulas magistrales tipificadas de preparados estandarizados de cannabis. Asimismo, establece un registro para los preparados estandarizados de cannabis que se empleen en la elaboración de dichas fórmulas magistrales, al objeto de garantizar la calidad de los mismos.\n2. Quedan fuera del ámbito de aplicación de este real decreto los medicamentos autorizados de fabricación industrial y los medicamentos en investigación a base de cannabis, que se regirán por las normativas específicas respectivas. Quedan igualmente fuera del ámbito de aplicación de este real decreto los cannabinoides obtenidos por procedimientos sintéticos o de fuentes distintas al cannabis."
+    }
+  }
 }

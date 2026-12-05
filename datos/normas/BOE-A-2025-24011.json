@@ -111,5 +111,31 @@
       "id": "BOE-A-2012-13846",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida",
+      "reglas": [
+        "149.1.7.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 40,
+      "texto": "1. El objeto de este real decreto es el desarrollo del régimen del contrato formativo previsto en el artículo 11 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, en sus dos modalidades:\na) Contrato de formación en alternancia.\nb) Contrato para la obtención de práctica profesional.\n2. Asimismo, este real decreto desarrolla los aspectos formativos del contrato de formación en alternancia cuando tenga por objeto compatibilizar la actividad laboral retribuida con los procesos formativos en el ámbito del Catálogo de Especialidades Formativas del Sistema Nacional de Empleo.\n3. A los efectos de este real decreto se consideran servicios públicos de empleo competentes los servicios públicos de empleo de las comunidades autónomas en sus respectivos ámbitos territoriales en función del centro de trabajo donde la…"
+    }
+  }
 }

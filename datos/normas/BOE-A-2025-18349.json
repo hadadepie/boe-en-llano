@@ -79,5 +79,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "concesión directa: la da la Administración del Estado (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 37,
+      "texto": "1. Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, económico y social, la concesión directa de subvenciones para la financiación de iniciativas locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible del área de influencia del Espacio Natural de Doñana, en el ámbito de la inclusión social.\n2. El ámbito de aplicación de este real decreto es el área de influencia del Espacio Natural Doñana, integrado por los términos municipales de Almonte, Aznalcázar, Bollullos Par del Condado, Bonares, Hinojos, Isla Mayor, La Puebla del Río, Lucena del Puerto, Moguer, Palos de la Frontera, Pilas, Rociana del Condado, Sanlúcar de Barrameda y Villamanrique de la Condesa."
+    }
+  }
 }

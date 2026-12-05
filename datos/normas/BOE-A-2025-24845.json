@@ -70,5 +70,21 @@
       "id": "BOE-A-1994-19583",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Canarias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 72,
+      "texto": "1. Es objeto del presente Decreto-ley regular los procedimientos administrativos para reconocer a las personas con discapacidad, con plena igualdad de condiciones de género, el grado que les corresponda, a fin de que puedan acceder a los beneficios, derechos económicos y servicios que otorguen los distintos organismos públicos. Asimismo regula los Equipos de Valoración de la Discapacidad.\n2. El presente Decreto-ley será de aplicación a las solicitudes de reconocimiento del grado de discapacidad que se presenten por las personas físicas interesadas, que se encuentren empadronadas con residencia efectiva en cualquiera de los municipios de la Comunidad Autónoma de Canarias."
+    }
+  }
 }

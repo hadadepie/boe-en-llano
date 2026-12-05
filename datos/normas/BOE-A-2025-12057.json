@@ -53,5 +53,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 11,
+      "texto": "1. Constituye el objeto de esta orden la creación de la sede electrónica del Ministerio de Política Territorial y Memoria Democrática (SEMPTMD), como sede asociada al Punto de Acceso General electrónico (PAGe) de la Administración General del Estado, de acuerdo con lo establecido en el artículo 38 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público y los artículos 9 y 10 del Reglamento de actuación y funcionamiento del sector público por medios electrónicos, aprobado por el Real Decreto 203/2021, de 30 de marzo.\n2. El ámbito de aplicación de la SEMPTMD comprende los órganos pertenecientes al Ministerio de Política Territorial y Memoria Democrática."
+    }
+  }
 }

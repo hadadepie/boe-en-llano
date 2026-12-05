@@ -134,5 +134,21 @@
       "id": "BOE-A-2006-20764",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 95,
+      "texto": "1. Las medidas previstas en los capítulos IV y V de este real decreto-ley serán de aplicación a los municipios de la Comunitat Valenciana afectados por la DANA Adam los días 18 y 19 de octubre de 2026 que estén incluidos en la Resolución de 2 de noviembre de 2026, por la que se amplía la relación de municipios afectados por la DANA Adam de los días 18 y 19 de octubre de 2026, contenida en los anexos de los Decretos 168/2026, 169/2026, 173/2026 y 174/2026, del Consell, publicada en el «Diario Oficial de la Generalitat de Valencia» núm. 10484 de 2 de noviembre de 2026.\n2. La persona titular de la Delegación del Gobierno en la Comunitat Valenciana podrá ampliar, mediante resolución, el ámbito territorial de aplicación de estas medidas a otros municipios no incluidos en la resolución a que se refiere el apartado anterior en los que se hayan producido daños como consecuencia directa de la…"
+    }
+  }
 }

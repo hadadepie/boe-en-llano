@@ -77,5 +77,33 @@
       "id": "BOE-A-2008-4730",
       "relacion": "Sustituye"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.10.ª (aduanas, aranceles y comercio exterior): del Estado",
+      "reglas": [
+        "149.1.10.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.10.ª",
+          "materia": "aduanas, aranceles y comercio exterior",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "titulo_competencial": {
+      "texto": "Esta orden se dicta al amparo de lo dispuesto en el artículo 149.1.10.ª de la Constitución Española que atribuye al Estado competencia exclusiva sobre el régimen aduanero y arancelario; comercio exterior.\nEsta orden se dicta en uso de las atribuciones conferidas a la persona titular del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes en el artículo 24.1.f) de la Ley 50/1997, de 27 de noviembre, a propuesta de titulares del Ministerio de Economía, Comercio y Empresa, del Ministerio de Hacienda, del Ministerio de Industria y Turismo y del Ministerio de Derechos Sociales, Consumo y Agenda 2030.",
+      "reglas": [
+        "149.1.10.ª"
+      ]
+    }
+  }
 }

@@ -146,5 +146,21 @@
       "id": "BOE-A-2010-11491",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Andalucía)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 2262,
+      "texto": "1. Las disposiciones de este capítulo serán de aplicación a los vertidos que se realicen directa o indirectamente a las aguas continentales y litorales.\n2. Quedan exceptuados los vertidos que se realicen desde buques y aeronaves a las aguas litorales que se regularán por su legislación específica.»"
+    }
+  }
 }

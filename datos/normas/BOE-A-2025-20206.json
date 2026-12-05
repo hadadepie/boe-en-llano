@@ -102,5 +102,52 @@
       "id": "BOE-A-1994-20934",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.21.ª (transportes de más de una comunidad, tráfico, correos y telecomunicaciones): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.24.ª (obras públicas de interés general o de más de una comunidad): del Estado; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.21.ª",
+        "149.1.13.ª",
+        "149.1.24.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.21.ª",
+          "materia": "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.24.ª",
+          "materia": "obras públicas de interés general o de más de una comunidad",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 260,
+      "texto": "1. El ámbito de aplicación es el dominio público viario establecido en el artículo 1.3 de la Ley 37/2015, de 29 de septiembre, y está constituido por:\na) La Red de Carreteras del Estado, su Viario anexo y los terrenos ocupados por ambos.\nb) Sus elementos funcionales, así como las construcciones e instalaciones en ellos existentes.\nc) La zona contigua a las carreteras del Estado y a sus elementos funcionales definida como zona de dominio público en la Ley 37/2015, de 29 de septiembre, así como cualquier otra zona de titularidad del Estado afecta a dichas carreteras.\n2. El dominio público a que se refiere este artículo es el dominio público viario."
+    }
+  }
 }

@@ -78,5 +78,17 @@
       "texto": "1. Para atender los gastos del personal del sector público estatal, se concede un crédito extraordinario en el presupuesto vigente a 1 de enero de 2027 de la Sección 15 «Ministerio de Hacienda», Servicio 12 «Secretaría de Estado de Presupuestos y Gastos», Programa 931 N «Política Presupuestaria», Capítulo 1 «Gastos de personal», Artículo 12 «Funcionarios», Concepto 121 «Retribuciones complementarias», Subconcepto 121.82 «Cobertura presupuestaria retributiva correspondiente a 2027. Real Decreto-ley 37/2026, de 17 de noviembre», por importe de 4.965.219 miles de euros."
     }
   ],
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    }
+  }
 }

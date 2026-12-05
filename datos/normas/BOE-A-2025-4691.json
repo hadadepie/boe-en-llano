@@ -78,5 +78,45 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.29.ª (seguridad pública (con las policías autonómicas)): depende, porque es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos; 149.1.22.ª (aguas y electricidad que pasan de una comunidad a otra): del Estado; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.29.ª",
+        "149.1.22.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.29.ª",
+          "materia": "seguridad pública (con las policías autonómicas)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos"
+        },
+        {
+          "regla": "149.1.22.ª",
+          "materia": "aguas y electricidad que pasan de una comunidad a otra",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 36,
+      "texto": "1. En las cuencas hidrográficas intercomunitarias cuya gestión corresponde a la Administración General del Estado los procedimientos establecidos en los artículos siguientes se aplicarán a las relaciones entre dicha Administración pública y los titulares de presas vinculadas a una concesión administrativa otorgada por ésta. Del mismo modo, los procedimientos que establece esta orden se aplicarán, a la entrada en vigor de esta, a los titulares de presas que no se encuentren asociadas a un aprovechamiento del agua, con independencia de que dichos titulares sean particulares o tengan el carácter de Administración Local, Administración Autonómica o Administración Estatal distinta de la hidráulica.\n2. En las cuencas intracomunitarias, las Comunidades Autónomas que hayan asumido su gestión de modo efectivo, podrán desarrollar, regular y aprobar los procedimientos enumerados en las normas…"
+    }
+  }
 }

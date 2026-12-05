@@ -110,5 +110,45 @@
       "id": "BOE-A-2011-7703",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.2.ª (nacionalidad, inmigración, extranjería y asilo): del Estado; 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.2.ª",
+        "149.1.7.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.2.ª",
+          "materia": "nacionalidad, inmigración, extranjería y asilo",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "El presente real decreto se dicta al amparo de lo dispuesto en el artículo 149.1. 2.ª de la Constitución, que atribuye al Estado la competencia exclusiva en materia de nacionalidad, inmigración, extranjería y derecho de asilo.\nSe exceptúan de lo anterior las referencias al procedimiento sobre autorizaciones iniciales de trabajo por cuenta propia o ajena de las personas extranjeras en aquellas comunidades autónomas a las que haya sido traspasada esta competencia, que se dictan al amparo del artículo 149.1. 7.ª de la Constitución, que otorga al Estado la competencia exclusiva sobre legislación laboral, sin perjuicio de su ejecución por los órganos de las comunidades autónomas.",
+      "reglas": [
+        "149.1.2.ª",
+        "149.1.7.ª"
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 1501,
+      "texto": "1. Podrán solicitar una autorización de residencia temporal de familiar de una persona de nacionalidad española, siempre que convivan, quienes se encuentren en alguna de las siguientes situaciones:\na) El cónyuge mayor de dieciocho años, siempre y cuando no haya recaído acuerdo o declaración de nulidad del vínculo matrimonial o divorcio y no se haya celebrado en fraude de ley."
+    }
+  }
 }

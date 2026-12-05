@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from pathlib import Path
 
-from boe import consolidada, descargar, extractos, presupuestos, tribunales
+from boe import competencias, consolidada, descargar, extractos, presupuestos, tribunales
 from boe.descargar import como_lista
 
 CARPETA_DATOS = Path("datos")
@@ -242,7 +242,8 @@ def derivados_de_texto(norma, texto):
 
     - "textos_oficiales": objeto, entrada en vigor y competencia (`boe.extractos`);
     - "tribunal": si es una decisión de un tribunal sobre normas (`boe.tribunales`);
-    - "creditos": si concede créditos extraordinarios o suplementos de crédito (`boe.presupuestos`).
+    - "creditos": si concede créditos extraordinarios o suplementos de crédito (`boe.presupuestos`);
+    - "competencias": ¿a quién obliga? y ¿quién la aplica? (`boe.competencias`).
     """
     derivados = {"textos_oficiales": extractos.extractos_de_texto(texto)}
     tribunal = tribunales.clasificar(norma, texto)
@@ -253,6 +254,9 @@ def derivados_de_texto(norma, texto):
         derivados["creditos"] = creditos
     if norma.get("rango") == "Acuerdo Internacional":
         derivados["acuerdo"] = acuerdo_de_texto(texto)
+    # ¿A quién obliga? y ¿Quién la aplica? usan lo anterior (tribunal, créditos, título competencial).
+    sin_previos = {k: v for k, v in norma.items() if k not in ("tribunal", "creditos")}
+    derivados["competencias"] = competencias.competencias({**sin_previos, **derivados}, texto)
     return derivados
 
 
@@ -365,7 +369,9 @@ def completar_textos_oficiales(carpeta_datos=CARPETA_DATOS, rehacer=False):
             continue
         xml = descargar.descargar_norma_xml(norma["id"], carpeta=carpeta_datos / "crudo" / "normas")
         nuevos = derivados_de_texto(norma, texto_de_xml(xml))
-        actualizada = {k: v for k, v in norma.items() if k not in ("tribunal", "creditos")} | nuevos
+        # Se conserva el orden de las claves (diffs pequeños); «tribunal» y «creditos» se quitan si ya no salen.
+        actualizada = {k: v for k, v in norma.items() if k not in ("tribunal", "creditos") or k in nuevos}
+        actualizada.update(nuevos)
         if actualizada != norma:
             escribir_json(archivo, actualizada)
             cambiadas += 1

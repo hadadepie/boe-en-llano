@@ -76,5 +76,33 @@
       "id": "BOE-A-2008-5987",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.17.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 24,
+      "texto": "1. Lo dispuesto en este real decreto se aplicará a los trabajadores por cuenta ajena y empleados públicos, incluidos en el Régimen General de la Seguridad Social, que presten servicio como bomberos, en sus diferentes escalas, categorías o especialidades, en entidades locales, en comunidades autónomas, en el Ministerio de Defensa, en el Organismo Aeropuertos Españoles y Navegación Aérea, así como en los consorcios o agrupaciones que pudieran tener constituidos las expresadas administraciones.\n2. También se aplicará lo dispuesto en este real decreto a los bomberos forestales al servicio de las administraciones, organismos públicos y entidades de derecho público o privado vinculadas o dependientes de las administraciones públicas, siempre que se encuentren incluidos en el Régimen General de la Seguridad Social y que, con independencia de la naturaleza estatutaria o laboral de su relación…"
+    }
+  }
 }

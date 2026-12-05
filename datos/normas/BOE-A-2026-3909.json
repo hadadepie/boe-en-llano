@@ -72,5 +72,17 @@
       "id": "DOGC-f-1997-90001",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

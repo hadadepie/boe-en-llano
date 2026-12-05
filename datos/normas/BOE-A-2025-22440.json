@@ -65,5 +65,21 @@
       "id": "BOE-A-2010-13883",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 85,
+      "texto": "1.1 Este decreto ley regula el procedimiento de comprobación de la viabilidad de la gestión del riesgo de inundación de los campings existentes en Cataluña para garantizar la seguridad de las personas."
+    }
+  }
 }

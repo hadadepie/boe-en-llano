@@ -122,5 +122,31 @@
       "id": "BOE-A-2005-16420",
       "relacion": "Suprime"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida",
+      "reglas": [
+        "149.1.30.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 21,
+      "texto": "Los estándares de competencias profesionales actualizados en esta orden tienen validez y se aplican en todo el territorio nacional. Asimismo, no constituyen una regulación de profesión regulada alguna."
+    }
+  }
 }

@@ -199,5 +199,21 @@
       "id": "BOE-A-2018-806",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Illes Balears)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 284,
+      "texto": "2.1 Esta disposición es aplicable a las personas físicas o jurídicas que ejercen o tengan que ejercer como agentes inmobiliarios en el territorio de las Illes Balears. A efectos de esta disposición se considera agente inmobiliario toda persona física o jurídica que se dedica de manera habitual y retribuida, en el territorio de la comunidad autónoma de las Illes Balears, a la prestación de servicios de mediación en transacciones inmobiliarias, referentes a las operaciones de compraventa, opción de compra, alquiler, permuta o cesión de bienes inmuebles, así como a los derechos relativos a las operaciones mencionadas, incluida la constitución."
+    }
+  }
 }

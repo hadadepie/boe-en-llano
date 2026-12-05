@@ -85,5 +85,21 @@
       "id": "BOE-A-2023-10348",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Principado de Asturias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 36,
+      "texto": "1. La presente ley tiene por objeto establecer la ordenación, promoción y financiación del sistema de investigación científica y técnica, desarrollo tecnológico e innovación en el ámbito del Principado de Asturias sobre la base de criterios de excelencia, calidad y competitividad, en el marco de la normativa estatal y europea de referencia.\n2. El ámbito de aplicación de esta ley es el Principado de Asturias en el ejercicio de las competencias en materia de investigación científica y técnica, desarrollo tecnológico e innovación."
+    }
+  }
 }

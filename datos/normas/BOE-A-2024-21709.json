@@ -92,5 +92,39 @@
       }
     ]
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 66,
+      "texto": "1. Este real decreto se aplica a los productos del tabaco con filtros y a los filtros comercializados para utilizarse en combinación con productos del tabaco siempre que contengan plástico y sean de un solo uso y que se introduzcan en el mercado y a los residuos que se generen por el uso de estos productos.\n2. No obstante, este real decreto no se aplica a los residuos derivados de los productos que:\na) Hayan sido fabricados total o parcialmente con plástico y hayan sido concebidos, diseñados o introducidos en el mercado para ser rellenados o reutilizados con el mismo fin para el que fueron concebidos.\nb) Hayan sido fabricados con polímeros naturales no modificados químicamente, tal como se define en la Comunicación de la Comisión-Directrices de la Comisión relativas a los productos de plástico de un solo uso con arreglo a la Directiva (UE) 2019/904 del Parlamento Europeo y del Consejo,…"
+    }
+  }
 }

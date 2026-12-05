@@ -110,5 +110,31 @@
       "id": "BOE-A-2004-4219",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida",
+      "reglas": [
+        "149.1.30.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 13292,
+      "texto": "Cimentaciones superficiales o directas: tipología de zapatas y vigas de cimentación, losas y pozos de cimentación–; características resistentes; condiciones constructivas y de control; detalles de armado. Cimentaciones profundas: tipología –pilotes hormigonados in situ, pilotes prefabricados de hinca–; condiciones constructivas y de control; excavación al abrigo de entubaciones provisionales; ejecución de encepados; excentricidades del pilotaje. Tipología de elementos de contención de tierras empleados en la cimentación: muros –en ménsula o en sótano–, pantallas, tablestacados y entibaciones provisionales; condiciones constructivas y de control, detalles de armado. Tipología y función de las juntas en muros: juntas de hormigonado, juntas de dilatación, juntas de retracción y juntas de asiento. Tratamiento de juntas. Procedimientos de ejecución de cimentaciones y contenciones. Elementos…"
+    }
+  }
 }

@@ -171,5 +171,33 @@
       "id": "BOE-A-2002-5016",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.16.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "1. El presente real decreto tiene como objeto establecer las obligaciones de vigilancia de la persona titular de la explotación y el régimen de visitas zoosanitarias, de conformidad con lo establecido en la normativa de sanidad animal de la Unión Europea y determina las funciones asignadas al profesional veterinario, así como a la figura del profesional veterinario de explotación para aquellas explotaciones en las que sus personas titulares hayan decidido disponer voluntariamente de esta figura.\n2. Este real decreto se aplicará a las siguientes explotaciones ganaderas de las especies destinadas a la producción de alimentos o al aprovechamiento comercial de los mismos, con las excepciones enumeradas en el apartado 3:\na) Bovino.\nb) Porcino.\nc) Ovino."
+    }
+  }
 }

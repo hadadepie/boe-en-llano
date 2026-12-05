@@ -102,5 +102,33 @@
       "id": "BOE-A-2015-8647",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 19,
+      "texto": "1. El presente real decreto tiene por objeto:\na) Establecer determinadas excepciones temporales relativas al cumplimiento de la normativa básica del Estado que regula los regímenes de ayudas a los sectores de frutas y hortalizas y vitivinícola de la Política Agrícola Común, y\nb) Modificar diversos reales decretos relativos al sector de frutas y hortalizas y vitivinícola.\n2. Las disposiciones contenidas en los artículos 2 y 3 del presente real decreto serán de aplicación exclusiva a las explotaciones e instalaciones incluidas en los programas operativos de aquellas organizaciones o asociaciones de organizaciones de productores del sector de frutas y hortalizas que se hayan visto afectadas por los fenómenos meteorológicos adversos acaecidos en los meses de octubre y noviembre de 2024 en las zonas contempladas en el Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas…"
+    }
+  }
 }

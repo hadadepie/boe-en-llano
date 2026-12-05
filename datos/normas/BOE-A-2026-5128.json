@@ -82,5 +82,31 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.2.ª (nacionalidad, inmigración, extranjería y asilo): del Estado",
+      "reglas": [
+        "149.1.2.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.2.ª",
+          "materia": "nacionalidad, inmigración, extranjería y asilo",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 16,
+      "texto": "La presente orden afecta a los procedimientos en materia de extranjería regulados en la Ley Orgánica 4/2000, de 11 de enero, y en su reglamento de desarrollo, que pueda tramitar la persona extranjera o su familiar, siempre que el sujeto legitimado se encuentre en territorio nacional."
+    }
+  }
 }

@@ -69,5 +69,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Aragón)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "1. El presente decreto-ley se aplicará en todo el territorio de la Comunidad Autónoma de Aragón y afectará a los titulares de cotos de caza, cuadrillas y sociedades de cazadores, centros de recogida de carne de caza, empresas de recogida autorizadas para subproductos categoría 1 y 2, Agentes de Protección de la Naturaleza, Servicios Veterinarios Oficiales, gestores de comederos para aves necrófagas, entidades locales y titulares de terrenos y a todas aquellas otras personas o entidades que puedan entrar en contacto con jabalíes vivos o muertos.\n2. A los efectos del presente decreto-ley toda referencia a jabalíes se entenderá realizada también a suidos libres."
+    }
+  }
 }

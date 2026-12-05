@@ -68,5 +68,17 @@
       "relacion": "Corrección de errores",
       "texto": "del Real Decreto-ley 1/2026, de 27 de enero"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "corrige",
+      "motivo": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "texto": "Corrige otra norma"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

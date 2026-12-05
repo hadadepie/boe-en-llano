@@ -67,5 +67,17 @@
       "relacion": "Corrección de errores",
       "texto": "del Acuerdo de 1 de septiembre de 1970 (ATP)"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "corrige",
+      "motivo": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "texto": "Corrige otra norma"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

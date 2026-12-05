@@ -79,5 +79,40 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida",
+      "reglas": [
+        "149.1.30.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.30.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.\nAsimismo, el capítulo IV se dicta, además, al amparo de la competencia prevista en el artículo 149.1.18.ª de la Constitución, sobre las bases del régimen estatutario de los funcionarios.",
+      "reglas": [
+        "149.1.30.ª",
+        "149.1.18.ª"
+      ]
+    }
+  }
 }

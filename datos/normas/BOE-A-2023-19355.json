@@ -163,5 +163,21 @@
       "id": "BOE-A-2004-741",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 63,
+      "texto": "1. Se incluyen en el ámbito de aplicación de la presente ley:\na) La totalidad de los juegos incluidos en el Catálogo de juegos de la Comunidad Autónoma de Galicia.\nb) Las personas físicas y jurídicas que, de cualquier modo, intervengan en la gestión, explotación y práctica de los juegos a que se refiere la letra a), así como las dedicadas a la fabricación, comercialización, distribución, instalación y mantenimiento del material relacionado con dichos juegos.\nc) Los locales y establecimientos donde se lleven a cabo los juegos a que se refiere la letra a).\nd) Las personas que, en su condición de titulares de los locales y establecimientos regulados en la presente ley, permitan el desarrollo de los juegos a que se refiere la letra a)."
+    }
+  }
 }

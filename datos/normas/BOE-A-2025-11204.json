@@ -67,5 +67,17 @@
       "id": "BOE-A-2010-5430",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Principado de Asturias)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

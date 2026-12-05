@@ -100,5 +100,21 @@
       "id": "BOE-A-1998-15526",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (La Rioja)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 101,
+      "texto": "La presente ley tiene por objeto la regulación de la atención farmacéutica a la ciudadanía y la ordenación de los establecimientos, servicios y depósitos farmacéuticos en el ámbito de la Comunidad Autónoma de La Rioja."
+    }
+  }
 }

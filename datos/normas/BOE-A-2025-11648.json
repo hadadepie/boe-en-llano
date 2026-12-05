@@ -79,5 +79,21 @@
       "id": "BOE-A-2001-13536",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 82,
+      "texto": "1. Esta ley será de aplicación a las actividades de voluntariado, a las personas voluntarias, a las personas destinatarias de la acción voluntaria y a las entidades de voluntariado que participen, se beneficien o lleven a cabo programas de voluntariado, así como a aquellas entidades que sin tener la consideración de entidades de voluntariado realizan acciones de solidaridad.\n2. Las actividades de voluntariado y las acciones de solidaridad deberán realizarse en el territorio de la de la Comunitat Valenciana y en relación con las competencias propias de la misma.\n3. Las actividades desarrolladas fuera del territorio de la Comunitat Valenciana por entidades sujetas al ámbito de aplicación de esta ley se regularán por lo dispuesto en la normativa que resulte de aplicación."
+    }
+  }
 }

@@ -180,5 +180,68 @@
       "id": "BOE-A-2008-4730",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.4.ª (defensa y Fuerzas Armadas): del Estado; 149.1.29.ª (seguridad pública (con las policías autonómicas)): depende, porque es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.10.ª (aduanas, aranceles y comercio exterior): del Estado; 149.1.20.ª (marina mercante, puertos y aeropuertos de interés general, espacio aéreo): del Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.4.ª",
+        "149.1.29.ª",
+        "149.1.13.ª",
+        "149.1.10.ª",
+        "149.1.20.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.4.ª",
+          "materia": "defensa y Fuerzas Armadas",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.29.ª",
+          "materia": "seguridad pública (con las policías autonómicas)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.10.ª",
+          "materia": "aduanas, aranceles y comercio exterior",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.20.ª",
+          "materia": "marina mercante, puertos y aeropuertos de interés general, espacio aéreo",
+          "reparto": "estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "El artículo 38 y el artículo 41, en relación a los aeródromos y helipuertos militares, se dictan al amparo del artículo 149.1.4.ª de la Constitución, que atribuye al Estado la competencia exclusiva en materia de defensa.\nLos artículos 39, 40, 53 a 58, ambos inclusive, y 61, apartado 3, se dictan al amparo del artículo 149.1.29.ª de la Constitución, que atribuye al Estado la competencia exclusiva en materia de seguridad pública.\nEl artículo 59, apartados 1 a 3, ambos inclusive, se dicta en el ejercicio de la competencia exclusiva del Estado sobre bases y coordinación de la planificación general de la actividad económica, de conformidad con lo previsto en el artículo 149.1.13.ª de la Constitución.\nEl artículo 59, apartado 4, se dicta en el ejercicio de la competencia estatal exclusiva en materia de comercio exterior y régimen aduanero de conformidad con lo previsto en el artículo 149.1.10.ª de la Constitución.\nLa disposición final primera y la disposición final quinta se dictan al amparo de las competencias expresadas en la norma objeto de modificación.\nEl resto de este real decreto se dicta al amparo del artículo 149.1.20.ª de la Constitución que atribuye al Estado la competencia exclusiva en materia de aeropuertos de interés general, control del espacio aéreo, tránsito y transporte aéreo y matriculación de aeronaves.",
+      "reglas": [
+        "149.1.4.ª",
+        "149.1.29.ª",
+        "149.1.13.ª",
+        "149.1.10.ª",
+        "149.1.20.ª"
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 53,
+      "texto": "1. Este real decreto es aplicable en territorio y espacio aéreo de soberanía española a:\na) Los UAS civiles y a las aeronaves no tripuladas civiles y, en todo caso, a su personal y a las organizaciones que participen en sus actividades;\nb) Los proveedores de servicios de tránsito aéreo, (en lo sucesivo, «proveedores ATS», por sus siglas en inglés de «Air Traffic Service providers») y gestores de aeródromos o helipuertos, ya sean civiles o militares, en aquello que les afecte;\nc) Los proveedores de servicios de información aeronáutica, así como los proveedores de servicios U-Space y el proveedor único de servicios de información común, en aquello que les afecte.\n2. Este real decreto no se aplica a:"
+    }
+  }
 }

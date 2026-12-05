@@ -79,5 +79,17 @@
       "id": "BOE-A-2006-16212",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "organización interna de la Administración (según el título)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    }
+  }
 }

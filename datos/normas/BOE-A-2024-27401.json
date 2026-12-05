@@ -71,5 +71,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Foral)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 92,
+      "texto": "El objeto de esta ley foral es posibilitar la creación de Áreas de Promoción Económica en el ámbito territorial de la Comunidad Foral de Navarra, para dinamizar la economía, contribuir al desarrollo social y medioambientalmente sostenible de las actividades económicas, incrementar la competitividad de las empresas y mejorar el abastecimiento de bienes y servicios a la ciudadanía."
+    }
+  }
 }

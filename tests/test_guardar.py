@@ -239,3 +239,18 @@ def test_acuerdo_lee_cortes_e_instrumento_solo_con_la_formula_de_espana():
     # Las cláusulas del propio tratado sobre el «depósito del instrumento de adhesión» no son de España.
     generico = "entrará en vigor tres meses después del depósito del instrumento de adhesión en poder del Secretario General."
     assert guardar.acuerdo_de_texto(generico) == {"cortes_94_1": False, "instrumento": None}
+
+
+def test_derivados_de_texto_calcula_competencias():
+    from boe import guardar as g
+    texto = ("Artículo 2. Ámbito de aplicación.\nEste real decreto se aplica a los operadores de drones civiles.\n"
+             "Disposición final primera. Título competencial.\n"
+             "Este real decreto se dicta al amparo del artículo 149.1.2.ª de la Constitución.")
+    norma = {"id": "X", "rango": "Real Decreto", "titulo": "Real Decreto sobre drones", "epigrafe": "",
+             "origen_legislativo": "Estatal"}
+    c = g.derivados_de_texto(norma, texto)["competencias"]
+    assert c["a_quien"]["valor"] == "general" and c["a_quien"]["texto"]
+    assert c["quien_aplica"]["valor"] == "estado"
+    assert c["quien_aplica"]["detalle_reglas"] == [{"regla": "149.1.2.ª", "materia": "nacionalidad, inmigración, extranjería y asilo",
+                                                    "reparto": "estado"}]
+    assert "drones civiles" in c["ambito_aplicacion"]["texto"]

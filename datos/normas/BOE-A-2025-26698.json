@@ -153,5 +153,61 @@
       "id": "BOE-A-1991-628",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.6.ª (legislación mercantil, penal, penitenciaria y procesal): depende, porque el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado; 149.1.8.ª (legislación civil (con los derechos civiles forales o especiales)): depende, porque es del Estado, pero las comunidades con derecho civil propio legislan sobre él; 149.1.11.ª (sistema monetario; bases de la ordenación del crédito, la banca y los seguros): depende, porque lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.6.ª",
+        "149.1.8.ª",
+        "149.1.11.ª",
+        "149.1.13.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.6.ª",
+          "materia": "legislación mercantil, penal, penitenciaria y procesal",
+          "reparto": "depende",
+          "matiz": "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado"
+        },
+        {
+          "regla": "149.1.8.ª",
+          "materia": "legislación civil (con los derechos civiles forales o especiales)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero las comunidades con derecho civil propio legislan sobre él"
+        },
+        {
+          "regla": "149.1.11.ª",
+          "materia": "sistema monetario; bases de la ordenación del crédito, la banca y los seguros",
+          "reparto": "depende",
+          "matiz": "lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 66,
+      "texto": "1. Esta ley será de aplicación a todas las empresas, establecidas en España o en cualquier otro Estado, que lleven a cabo la ejecución efectiva de los siguientes servicios de carácter básico de interés general, ofrecidos o prestados en territorio español:\na) Servicios de suministro y distribución de agua, gas y electricidad;\nb) Servicios de transporte aéreo de pasajeros, de transporte de viajeros por ferrocarril, de transporte de pasajeros por mar o por vías navegables y de transporte de viajeros en autobús o autocar;\nc) Servicios postales;\nd) Servicios de comunicaciones electrónicas, incluidos los servicios telefónicos que se regirán por su normativa sectorial de aplicación y, en particular, por la Ley 11/2022, de 28 de junio, General de Telecomunicaciones; y"
+    }
+  }
 }

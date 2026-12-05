@@ -64,5 +64,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Principado de Asturias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 35,
+      "texto": "La presente ley tiene por objeto regular los colegios profesionales cuya actividad se desarrolle exclusivamente dentro del ámbito territorial del Principado de Asturias, sin perjuicio de lo dispuesto en la legislación estatal básica aplicable."
+    }
+  }
 }

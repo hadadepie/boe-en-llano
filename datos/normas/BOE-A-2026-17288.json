@@ -72,5 +72,17 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Aragón)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

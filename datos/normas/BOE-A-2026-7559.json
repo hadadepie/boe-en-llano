@@ -136,5 +136,21 @@
       "id": "BOE-A-1989-20636",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Andalucía)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 283,
+      "texto": "1. Las disposiciones de la presente ley serán de aplicación a todos los montes de la Comunidad Autónoma de Andalucía.\n2. La presente ley será de aplicación a los terrenos de condición mixta agrosilvopastoral, y en particular a los terrenos adehesados en lo relativo a sus características y aprovechamientos forestales, sin perjuicio de su sometimiento adicional a todos aquellos preceptos de la normativa que les corresponda por sus características agropecuarias que no contravengan esta ley.\n3. Los montes o partes de ellos que se encuentren incluidos en espacios naturales protegidos se rigen por las disposiciones de esta ley y por la legislación específica en materia de dichos espacios.\n4. Las vías pecuarias que atraviesen o linden con montes, y aquellas que reúnan las características de monte, se rigen por su legislación específica, así como por las disposiciones de esta ley, en lo que no…"
+    }
+  }
 }

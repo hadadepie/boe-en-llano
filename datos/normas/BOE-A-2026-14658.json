@@ -95,5 +95,21 @@
       "id": "BOE-A-2025-10270",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 57,
+      "texto": "Las determinaciones del capítulo II de este decreto-ley son de aplicación a los municipios rurales. A los efectos de esta disposición, la clasificación de un municipio como municipio rural es la que resulte, en cada momento, de la definición prevista en la normativa reguladora del Estatuto de los municipios rurales."
+    }
+  }
 }

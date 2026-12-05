@@ -69,5 +69,21 @@
       "id": "BOE-A-2022-19133",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 13,
+      "texto": "1. Se crea la sede electrónica del Ministerio de Derechos Sociales, Consumo y Agenda 2030, como sede asociada a la sede electrónica del Punto de Acceso General electrónico (PAGe) de la Administración General del Estado, de conformidad con el artículo 38 de la Ley 40/2015, de 1 de octubre, y los artículos 7, 9 y siguientes del Reglamento de actuación y funcionamiento del sector público por medios electrónicos, aprobado por el Real Decreto 203/2021, de 30 de marzo.\n2. El ámbito de aplicación de la sede electrónica asociada del Ministerio de Derechos Sociales, Consumo y Agenda 2030 abarca a los órganos pertenecientes a dicho Ministerio, excepto a la Dirección General de Ordenación del Juego. Los organismos públicos y entidades de derecho público vinculados o dependientes del Ministerio de Derechos Sociales, Consumo y Agenda 2030 podrán adherirse voluntariamente, mediante la formalización…"
+    }
+  }
 }

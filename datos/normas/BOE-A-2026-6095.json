@@ -559,5 +559,17 @@
       ],
       "recortado": false
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

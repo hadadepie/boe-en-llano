@@ -79,5 +79,45 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.22.ª (aguas y electricidad que pasan de una comunidad a otra): del Estado; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida; 149.1.29.ª (seguridad pública (con las policías autonómicas)): depende, porque es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.22.ª",
+        "149.1.23.ª",
+        "149.1.29.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.22.ª",
+          "materia": "aguas y electricidad que pasan de una comunidad a otra",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.29.ª",
+          "materia": "seguridad pública (con las policías autonómicas)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 16,
+      "texto": "1. Esta orden, de acuerdo con lo dispuesto en el artículo 8 del Real Decreto 264/2021, de 13 de abril, por el que se aprueban las normas técnicas de seguridad para las presas y sus embalses, tiene por objeto establecer las condiciones y el procedimiento para la obtención y renovación del título de entidad colaboradora de la Administración pública competente en materia de seguridad de presas y embalses, las actividades a las que pueden extender su colaboración, las facultades y competencias de su personal y su ámbito funcional de actuación.\n2. Las entidades colaboradoras en materia de seguridad de presas y embalses podrán intervenir en los protocolos regulados en los anexos I, II y III del Real Decreto 264/2021, de 13 de abril, por el que se aprueban las normas técnicas de seguridad para las presas y sus embalses (en adelante NTS1, NTS2 y NTS3).\n3. El ámbito de aplicación de esta orden…"
+    }
+  }
 }

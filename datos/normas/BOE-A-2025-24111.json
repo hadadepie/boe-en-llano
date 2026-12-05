@@ -93,5 +93,21 @@
       "id": "BOE-A-2022-15420",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "concesión directa: la da la Administración del Estado (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 21,
+      "texto": "1. Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de subvenciones a los ayuntamientos de los términos municipales que se regulan en el apartado 2 de este artículo, para la ejecución de actuaciones complementarias de saneamiento y depuración incluidas en el Marco de Actuaciones Prioritarias para recuperar el Mar Menor, de acuerdo con lo previsto en los artículos 22.2.c), 28.2 y 28.3 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.\n2. El ámbito de aplicación de este real decreto es la cuenca vertiente del Mar Menor de la Región de Murcia, de acuerdo con el artículo 1 de la Ley 19/2022, de 30 de septiembre, para el reconocimiento de personalidad jurídica a la laguna del Mar Menor y su cuenca, en los términos municipales de Los Alcázares, Cartagena, Fuente Álamo, Murcia, Torre Pacheco, San Javier,…"
+    }
+  }
 }

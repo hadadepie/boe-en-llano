@@ -83,5 +83,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "organización interna de la Administración (según el título)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 22,
+      "texto": "La presente orden es de aplicación a las unidades administrativas que se crean en el anexo, incardinadas en los siguientes ámbitos competenciales:\n1. En el caso de la Audiencia Nacional, se crea la Oficina de Asistencia a las Víctimas del Delito de la Audiencia Nacional, donde se atenderá a las víctimas de delitos, distintos al terrorismo, cuyo enjuiciamiento sea competencia de la Audiencia Nacional y la Oficina de Información y Asistencia a las Víctimas del Terrorismo de la Audiencia Nacional, donde se atenderá a las víctimas del terrorismo.\n2. En el caso de las Oficinas de Asistencia a las Víctimas del Delito de Mallorca, Ibiza, Menorca, Ávila, Burgos, León, Ponferrada, Palencia, Salamanca, Segovia, Soria, Valladolid, Zamora, Albacete, Ciudad Real, Cuenca, Guadalajara, Toledo, Cáceres, Plasencia, Badajoz, Mérida, Murcia, Cartagena, Ceuta y Melilla, se atenderá a las víctimas de…"
+    }
+  }
 }

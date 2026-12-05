@@ -87,5 +87,21 @@
       "id": "BOE-A-2017-5194",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (País Vasco)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 43,
+      "texto": "1. Es objeto de la presente ley ordenar la actividad de prevención y extinción de incendios y salvamento en la Comunidad Autónoma de Euskadi, así como regular los servicios de tal naturaleza de las administraciones públicas vascas y las singularidades del régimen estatutario de su personal.\n2. El ámbito de aplicación de la presente ley comprende a:\na) Los servicios de prevención y extinción de incendios y salvamento de las administraciones públicas vascas y su personal.\nb) Los servicios de bomberos y bomberas de empresa que operen en la Comunidad Autónoma de Euskadi."
+    }
+  }
 }

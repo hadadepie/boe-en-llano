@@ -237,5 +237,21 @@
       "id": "BOE-A-2007-20555",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 88,
+      "texto": "1. El presente capítulo tiene por objeto la adopción de medidas urgentes de respuesta para la atención a las víctimas ante los daños sufridos por el accidente ferroviario de Urda (Toledo), en el punto kilométrico 118 de la línea 14-010 Madrid-Puerta de Atocha Almudena Grandes-Sevilla-Santa Justa, de la Red Ferroviaria de Interés General, el día 28 de octubre de 2026.\n2. Las ayudas establecidas en este capítulo complementarán las indemnizaciones a las que tienen derecho las personas afectadas conforme a la normativa comunitaria y nacional en materia de derechos de los viajeros de ferrocarril y sobre asistencia a las víctimas de accidentes ferroviarios y sus familiares.\n3. Las ayudas establecidas en este capítulo se otorgarán, sin perjuicio del resto de indemnizaciones que correspondan a todos los pasajeros de los trenes siniestrados, tanto en materia de asistencia (comida, alojamiento y…"
+    }
+  }
 }

@@ -92,5 +92,21 @@
       "id": "BOE-A-1987-11921",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Canarias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 431,
+      "texto": "Lo previsto en este título segundo se aplicará al ámbito de la Administración General de la Comunidad Autónoma de Canarias, conforme a lo establecido en el artículo 2 de este decreto-ley."
+    }
+  }
 }

@@ -123,5 +123,58 @@
       "id": "BOE-A-1986-10638",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida; 149.1.22.ª (aguas y electricidad que pasan de una comunidad a otra): del Estado; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.16.ª",
+        "149.1.18.ª",
+        "149.1.22.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.22.ª",
+          "materia": "aguas y electricidad que pasan de una comunidad a otra",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 279,
+      "texto": "1. El presente reglamento se aplica a la producción y suministro, así como al uso de las aguas regeneradas antes de su devolución, en su caso, al DPH o al DPMT, conforme a los requisitos especificados en los anexos I y II de este reglamento.\n2. Con carácter general quedan excluidos del ámbito de aplicación de este reglamento:\na) la utilización de agua de lluvia y de las aguas grises tratadas en el ámbito privado antes de su recogida en los propios sistemas colectores;\nb) el aprovechamiento de escorrentía pluvial en sistemas urbanos de drenaje sostenible;\nc) el aprovechamiento de aguas freáticas procedentes de infraestructuras subterráneas urbanas;"
+    }
+  }
 }

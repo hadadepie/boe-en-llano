@@ -68,5 +68,17 @@
       "id": "BOE-A-1997-12054",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Principado de Asturias)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

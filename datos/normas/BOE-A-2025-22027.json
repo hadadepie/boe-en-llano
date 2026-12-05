@@ -70,5 +70,21 @@
       "id": "BOE-A-2019-6699",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Illes Balears)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 46,
+      "texto": "Esta ley es aplicable en las áreas de promoción industrial de las Illes Balears."
+    }
+  }
 }

@@ -66,5 +66,21 @@
   "acuerdo": {
     "cortes_94_1": true,
     "instrumento": "ratificación"
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 36,
+      "texto": "1. La presente Convención será aplicable a la venta judicial de un buque únicamente:\na) si la venta judicial se lleva a cabo en un Estado parte, y\nb) si el buque se encuentra físicamente dentro del territorio del Estado de la venta judicial en el momento de esa venta.\n2. La presente Convención no será aplicable a los buques de guerra ni a sus buques auxiliares, ni a otros buques de propiedad de un Estado o explotados por un Estado que, inmediatamente antes del momento de la venta judicial, fueran utilizados exclusivamente para un servicio público no comercial."
+    }
   }
 }

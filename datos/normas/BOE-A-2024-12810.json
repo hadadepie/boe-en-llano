@@ -71,5 +71,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "el título competencial no cita reglas del artículo 149 de la Constitución",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 57,
+      "texto": "1. Este Reglamento será de aplicación al personal de la Guardia Civil, de las Fuerzas Armadas y funcionariado civil que preste sus servicios en puestos de trabajo de las unidades, centros y órganos de la Guardia Civil, con las siguientes salvedades:\na) El alumnado del sistema de enseñanza de la Guardia Civil o de las Fuerzas Armadas, tengan o no la condición de guardia civil, se regirán por lo establecido en los correspondientes planes de estudios, en la normativa que regula el régimen del alumnado y el régimen interior de los centros docentes, así como en lo específicamente dispuesto en este Reglamento. En los periodos de prácticas en las unidades de la Guardia Civil les será de aplicación lo dispuesto en este Reglamento, con las salvedades que recoja la normativa que regula la enseñanza en la Guardia Civil.\nb) El personal que preste servicio en virtud de convenios u otros instrumentos…"
+    }
+  }
 }

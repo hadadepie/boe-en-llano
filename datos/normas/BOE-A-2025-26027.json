@@ -80,5 +80,25 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "concesión directa: la da la Administración del Estado (según el título)",
+      "texto": "El Estado"
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto se dicta conjuntamente al amparo de las competencias exclusivas del Estado previstas en el artículo 149.1.13.ª de la Constitución Española, que atribuye al Estado competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica, y en el artículo 149.1.23.ª de la Constitución, de legislación básica sobre protección del medio ambiente, sin perjuicio de las facultades de las Comunidades Autónomas de establecer normas adicionales de protección.\nAsimismo, se dicta al amparo de lo dispuesto en el artículo 149.2 de la Constitución Española, que establece que, sin perjuicio de las competencias que podrán asumir las comunidades autónomas, el Estado considerará el servicio de la cultura como deber y atribución esencial y facilitará la comunicación cultural entre las comunidades autónomas, de acuerdo con ellas.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.23.ª",
+        "149.2"
+      ]
+    }
+  }
 }

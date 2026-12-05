@@ -68,5 +68,21 @@
       "id": "BOE-A-2019-6607",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 23,
+      "texto": "1. Las normas de comercialización y el sistema de certificación se aplicarán a:\na) Los conos de lúpulo del código NC 1210 10 00, incluidos en el anexo I, parte VI, del Reglamento (UE) n.º 1308/2013 del Parlamento Europeo y del Consejo, de 17 de diciembre de 2013, cuando hayan sido recolectados en la Unión o importados de terceros países de conformidad con el artículo 190 de dicho reglamento.\nb) Los productos del lúpulo de los códigos NC 1210 20 y 1302 13 00, incluidos en el anexo I, parte VI, del Reglamento (UE) n.º 1308/2013 del Parlamento Europeo y del Consejo, de 17 de diciembre de 2013, cuando hayan sido preparados en la Unión o importados de terceros países de conformidad con el artículo 190 de dicho Reglamento."
+    }
+  }
 }

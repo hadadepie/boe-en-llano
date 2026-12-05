@@ -64,5 +64,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 11,
+      "texto": "Esta resolución es de aplicación exclusivamente a todos aquellos vehículos afectados por daños causados por la DANA que hubieran sido retirados, por orden de esta autoridad, de las vías interurbanas y travesías a fin de restablecer la movilidad, y que se encuentran almacenados en diversas zonas habilitadas en la Zona de Actividades Logísticas (ZAL) del Puerto de Valencia."
+    }
+  }
 }

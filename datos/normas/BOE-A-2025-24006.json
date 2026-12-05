@@ -69,5 +69,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 15,
+      "texto": "1. El presente Acuerdo es aplicable a las aguas y márgenes delimitadas conforme a lo dispuesto en los artículos 2 y 4 del Tratado entre el Reino de España y la República Portuguesa por el que se establece la línea de cierre de las desembocaduras de los ríos Miño y Guadiana y se delimitan los tramos internacionales de ambos ríos, firmado en Vila Real el 30 de mayo de 2017, en vigor en ambas Partes.\n2. Las embarcaciones estarán sujetas al derecho interno del Estado donde estén registradas en todo lo referente a su clasificación, arqueo, identificación, construcción, modificaciones, seguridad y equipamientos, registro de documentos a bordo, seguridad y máxima capacidad, habilitación legal y técnica para el patrón y tripulación."
+    }
   }
 }

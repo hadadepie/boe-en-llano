@@ -127,5 +127,26 @@
       "id": "BOE-A-2023-15135",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "titulo_competencial": {
+      "texto": "El presente real decreto-ley se dicta al amparo del artículo 149.1.13.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica.\nAdicionalmente, los capítulos I y II de este real decreto-ley se dictan al amparo de lo dispuesto en el artículo 149.1.21.ª de la Constitución, en el que se atribuye al Estado la competencia exclusiva en materia de ferrocarriles y transportes terrestres que transcurran por el territorio de más de una Comunidad Autónoma.\nLas disposiciones adicionales cuarta, quinta, séptima, octava y novena se dictan al amparo de lo dispuesto en el artículo 149.1.14.ª de la Constitución, que atribuye al Estado la competencia exclusiva en materia de Hacienda general.\nPor su parte, la disposición final primera se dicta al amparo de lo dispuesto en el artículo 149.1.20.ª de la Constitución, que atribuye al Estado la competencia exclusiva en materia de marina mercante.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.21.ª",
+        "149.1.14.ª",
+        "149.1.20.ª"
+      ]
+    }
+  }
 }

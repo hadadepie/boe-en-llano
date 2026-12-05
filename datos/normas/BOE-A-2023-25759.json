@@ -199,5 +199,48 @@
       "id": "BOE-A-2022-17040",
       "relacion": "Prorroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.7.ª",
+        "149.1.13.ª",
+        "149.1.17.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    }
+  }
 }

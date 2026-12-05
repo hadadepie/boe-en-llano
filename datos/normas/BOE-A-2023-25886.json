@@ -88,5 +88,39 @@
       "id": "BOE-A-2015-10394",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.21.ª (transportes de más de una comunidad, tráfico, correos y telecomunicaciones): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico; 149.1.27.ª (normas básicas de prensa, radio, televisión y medios de comunicación): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.21.ª",
+        "149.1.27.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.21.ª",
+          "materia": "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"
+        },
+        {
+          "regla": "149.1.27.ª",
+          "materia": "normas básicas de prensa, radio, televisión y medios de comunicación",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 91,
+      "texto": "1. Este real decreto será de aplicación a los siguientes prestadores previstos en la Ley 13/2022, de 7 de julio:\na) Prestadores del servicio de comunicación audiovisual televisivo de ámbito estatal.\nb) Prestadores del servicio público de comunicación audiovisual de ámbito estatal.\nc) Prestadores del servicio de agregación de servicios de comunicación audiovisual de ámbito estatal.\nd) Prestadores del servicio de intercambio de vídeos a través de plataforma."
+    }
+  }
 }

@@ -89,5 +89,31 @@
       "id": "BOE-A-2007-6820",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.14.ª (Hacienda general y deuda del Estado): del Estado",
+      "reglas": [
+        "149.1.14.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.14.ª",
+          "materia": "Hacienda general y deuda del Estado",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 90,
+      "texto": "1. Las personas físicas que adquieran su residencia fiscal en España como consecuencia de su desplazamiento a territorio español podrán optar por tributar por el Impuesto sobre la Renta de no Residentes, manteniendo la condición de contribuyentes por el Impuesto sobre la Renta de las Personas Físicas, cuando cumplan las condiciones previstas en el apartado 1 del artículo 93 de la Ley del Impuesto.\n2. A efectos de lo dispuesto en el artículo 93.1.b).3.º de la Ley del Impuesto, se calificará como actividad emprendedora aquella que sea innovadora y/o tenga especial interés económico para España y a tal efecto cuente con un informe favorable emitido por la Empresa Nacional de Innovación, SME (ENISA), en los términos establecidos en el artículo 70 de la Ley 14/2013, de 27 de septiembre, de apoyo a los emprendedores y su internacionalización, siendo necesario disponer de la autorización de…"
+    }
+  }
 }

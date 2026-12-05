@@ -158,5 +158,31 @@
       "id": "BOE-A-2019-4152",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida",
+      "reglas": [
+        "149.1.30.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 54,
+      "texto": "Uno. El presente real decreto tiene por objeto la modificación de determinados reales decretos por los que se establecen cursos de especialización de grado medio y superior y se fijan sus enseñanzas mínimas para su adaptación a lo establecido en el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional."
+    }
+  }
 }

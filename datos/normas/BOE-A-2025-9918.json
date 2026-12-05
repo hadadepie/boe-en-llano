@@ -74,5 +74,21 @@
       "id": "BOE-A-2013-6584",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Canarias)",
+      "texto": "La comunidad autónoma"
+    },
+    "titulo_competencial": {
+      "texto": "El presente Decreto-ley se dicta en ejercicio de las competencias de la Comunidad Autónoma de Canarias en materia de turismo. En concreto, el Estatuto de Autonomía de Canarias, reconoce a la Comunidad Autónoma competencia exclusiva sobre el turismo, que incluye, entre otros, la ordenación del sector turístico, que abarca la regulación de las empresas, actividades y establecimientos turísticos, la regulación de los derechos y deberes específicos de los usuarios y de los prestadores de servicios turísticos, la implantación, coordinación y seguimiento del sistema de información turística y la regulación del régimen de inspección y sanción, así como de los medios alternativos de resolución de conflictos, conforme a lo dispuesto en el apartado b) del citado artículo 129 del Estatuto de Autonomía.\nPor otra parte, en virtud del apartado 1 c) del artículo 106 del citado Estatuto de Autonomía, corresponde a la Comunidad Autónoma de Canarias la competencia en materia de régimen jurídico y procedimiento de las administraciones públicas canarias, sin perjuicio de lo dispuesto en el artículo 149.1.18 de la Constitución española.",
+      "reglas": []
+    }
+  }
 }

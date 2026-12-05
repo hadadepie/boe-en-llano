@@ -65,5 +65,17 @@
       "id": "BOE-A-2010-13313",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

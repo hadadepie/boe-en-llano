@@ -106,5 +106,21 @@
       "id": "BOE-A-2021-904",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 30,
+      "texto": "1. Esta circular es de aplicación a los sujetos que participan en la solicitud y otorgamiento de los permisos de acceso y conexión a las redes de transporte y distribución de energía eléctrica, asociada a la demanda de energía, siendo éstos los siguientes:\na) Los solicitantes de los permisos de acceso y conexión que podrán ser:\ni) Los consumidores de energía eléctrica que, en virtud del artículo 17.2 del Real Decreto 1183/2020, de 29 de diciembre, no están exentos de la obtención de permisos de acceso y conexión."
+    }
+  }
 }

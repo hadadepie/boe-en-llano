@@ -72,5 +72,21 @@
       "id": "BOE-A-2009-21183",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 51,
+      "texto": "1. La presente circular será de aplicación, con el alcance previsto en las siguientes normas, a los tipos de entidades que se indican a continuación:\na) Los bancos y las cooperativas de crédito, tal como se definen en el artículo 1 de la Ley 10/2014, de 26 de junio, de ordenación, supervisión y solvencia de entidades de crédito.\nb) Los establecimientos financieros de crédito, tal como se definen en el artículo 6 de la Ley 5/2015, de 27 de abril, de fomento de la financiación empresarial. Se incluyen, por tanto, los establecimientos financieros de crédito híbridos.\nc) Las entidades de pago definidas en el artículo 3.15 del Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera. Se incluyen las entidades de pago híbridas, de conformidad con lo establecido en el artículo 23 del Real Decreto 736/2019, de 20 de diciembre, de régimen…"
+    }
+  }
 }

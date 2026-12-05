@@ -171,5 +171,21 @@
       "id": "BOE-A-2001-15556",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Andalucía)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 609,
+      "texto": "1. Las prescripciones del régimen común de protección serán de aplicación a los bienes que integran el patrimonio cultural de Andalucía conforme a lo establecido en el artículo 2.\n2. Junto con este régimen común de protección, será de obligado cumplimiento el régimen legal de protección establecido para cada categoría de bien, de conformidad con el nivel de protección que se otorgue a los mismos y su naturaleza, y el que pueda incorporarse, en su caso, en la declaración de protección mediante las instrucciones particulares y el Plan de Salvaguardia, en su caso.\n3. El régimen previsto en este capítulo será objeto de desarrollo reglamentario."
+    }
+  }
 }

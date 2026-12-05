@@ -80,5 +80,31 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida",
+      "reglas": [
+        "149.1.23.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 27,
+      "texto": "1. Las siguientes sustancias y objetos se declaran como subproductos, siempre que se cumplan los requisitos establecidos en esta orden, que es aplicable en todo el territorio nacional:\na) hidróxido sódico saturado en aluminio, generado durante los procesos de anodizado y extrusionado del aluminio, para su utilización directa en la fabricación de aluminato de sodio,\nb) yeso artificial, obtenido en las instalaciones de producción de cobre electrolítico para su utilización directa como regulador de fraguado en la fabricación de cemento,\nc) solución de ácido nítrico al 60 %, generada en la fabricación de ácido oxálico para su utilización directa en la fabricación de productos fertilizantes nitrogenados, de acuerdo con lo dispuesto en la normativa nacional,\nd) sustrato vegetal, para su uso como sustrato de cultivo,"
+    }
+  }
 }

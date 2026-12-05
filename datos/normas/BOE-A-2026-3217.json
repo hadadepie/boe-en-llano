@@ -128,5 +128,21 @@
       "id": "BOE-A-1984-5399",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad de Madrid)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 1198,
+      "texto": "1. El control financiero de subvenciones se ejercerá respecto de los beneficiarios y entidades colaboradoras por razón de las subvenciones, créditos, avales y demás ayudas concedidas con cargo a los presupuestos generales de la Comunidad de Madrid o a fondos de la Unión Europea que sean gestionados por la Comunidad de Madrid.\n2. El control al que se refiere el apartado anterior podrá extenderse a las personas físicas o jurídicas vinculadas con los beneficiarios de subvenciones, así como a las personas o entidades proveedoras, clientes, y demás relacionadas directa o indirectamente con las operaciones financiadas con las mismas."
+    }
+  }
 }

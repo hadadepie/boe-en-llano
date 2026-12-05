@@ -117,5 +117,21 @@
       "id": "BOE-A-2017-13900",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (País Vasco)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 519,
+      "texto": "1. El presente título será aplicable a las empresas, con centro de trabajo en el territorio de la Comunidad Autónoma de Euskadi, beneficiarias de subvenciones contempladas en la presente ley y que se encuentren en alguno de los supuestos a que se refiere el artículo siguiente. Asimismo, será de aplicación a las fundaciones y asociaciones que desarrollen su actividad en el ámbito empresarial.\n2. Quedan excluidas del ámbito de aplicación de este título las subvenciones destinadas a la promoción del uso del euskera en las empresas y a la formación de las personas trabajadoras."
+    }
+  }
 }

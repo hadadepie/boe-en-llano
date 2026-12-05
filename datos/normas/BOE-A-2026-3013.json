@@ -73,5 +73,21 @@
       "id": "BOE-A-2003-11271",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Canarias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 57,
+      "texto": "1. La presente ley tiene por objeto regular en la Comunidad Autónoma de Canarias la creación, desarrollo, seguimiento, evaluación y financiación de las universidades populares como proyectos formativos y culturales de carácter municipal de desarrollo específico de la normativa en materia de educación y formación permanente de personas adultas y de la normativa en materia de educación no universitaria en las islas en el marco del aprendizaje a lo largo de la vida.\n2. El ámbito de aplicación de la presente ley viene referido a la educación y formación no reglada, no formal, el aprendizaje en contextos informales de personas adultas desarrollada en las universidades populares."
+    }
+  }
 }

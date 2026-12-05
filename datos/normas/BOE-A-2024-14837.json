@@ -62,5 +62,17 @@
       "id": "BOE-A-1996-11844",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  }
 }

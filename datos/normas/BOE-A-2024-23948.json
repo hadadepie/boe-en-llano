@@ -85,5 +85,39 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida; 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.7.ª",
+        "149.1.17.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 56,
+      "texto": "1. En el Registro Electrónico de Apoderamientos del Organismo Estatal Inspección de Trabajo y Seguridad Social (REA-ITSS), se inscribirán los poderes otorgados «apud acta» a favor de representante, por quien ostente la condición de persona denunciante, de persona inspeccionada o de persona interesada, para actuar en su nombre ante el organismo autónomo Organismo Estatal Inspección de Trabajo y Seguridad Social en una actuación inspectora o un procedimiento administrativo.\n2. El organismo autónomo Organismo Estatal Inspección de Trabajo y Seguridad Social es el responsable de la gestión, el funcionamiento y el mantenimiento del REA-ITSS."
+    }
+  }
 }

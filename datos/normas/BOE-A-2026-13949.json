@@ -68,5 +68,21 @@
       "id": "BOE-A-2011-18187",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 18,
+      "texto": "1. De acuerdo con lo previsto en el artículo 12.3 del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, en adelante ENS, el objeto de esta orden es aprobar la Política de Seguridad de la Información, en adelante PSI, en el ámbito de la Administración electrónica y de la protección de datos personales del Ministerio de Política Territorial y Memoria Democrática, en adelante MPTMD, así como el marco organizativo y tecnológico de la misma.\n2. De acuerdo con lo previsto en los artículos 12.2, 12.3 y 13.1 del ENS y el Real Decreto 273/2024, de 19 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Política Territorial y Memoria Democrática, el ámbito subjetivo de esta PSI comprende todos los órganos centrales y servicios territoriales integrados en el Departamento.\n3. Esta PSI será de obligado cumplimiento para todo el…"
+    }
+  }
 }

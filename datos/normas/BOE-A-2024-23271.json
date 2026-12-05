@@ -100,5 +100,53 @@
       "id": "BOE-A-1986-9865",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida; 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.23.ª",
+        "149.1.18.ª",
+        "149.1.17.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Esta ley se dicta al amparo del artículo 149.1.23.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en la legislación básica sobre protección del medio ambiente, y sobre montes y aprovechamientos forestales y vías pecuarias. También se dicta sobre la base del artículo 149.1.18.ª de la Constitución Española que recoge la competencia exclusiva del Estado en las bases del régimen jurídico de las Administraciones Públicas y del régimen estatutario de sus funcionarios y del artículo 149.1.17.ª de la Constitución Española, que atribuye al Estado la competencia en materia para dictar legislación básica y régimen económico de la Seguridad Social.\nTodo ello conforme a lo delimitado y precisado por el Tribunal Constitucional en sus respectivas sentencias SSTC 103/2013 (fundamento jurídico 4) y 143/2013 (fundamento jurídico 3), reiterando la doctrina constitucional anterior, donde declara que el régimen local se ampara en el artículo 149.1.18.ª de la Constitución Española, a cuyo tenor corresponde al Estado la definición de «las bases del régimen jurídico de las Administraciones Públicas» y tienen el cometido de (1) fijar los principios o bases relativos a los aspectos institucionales (organizativos y funcionales) y a las competencias de los entes locales; (2) por una parte, concretar «la autonomía local constitucionalmente garantizada para establecer el marco definitorio del autogobierno de los entes locales» y, por otra, establecer «los restantes aspectos del régimen jurídico básico de todos los entes locales que son, en definitiva, administraciones públicas». (STC 161/2013, fundamento jurídico 3).",
+      "reglas": [
+        "149.1.23.ª",
+        "149.1.18.ª",
+        "149.1.17.ª"
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 34,
+      "texto": "1. Esta ley tiene por objeto establecer el régimen jurídico básico de las personas funcionarias que tengan la condición de agentes forestales y medioambientales, sin perjuicio de su dependencia, adscripción y denominación corporativa específica que establezcan las respectivas administraciones de las que dependan.\n2. Asimismo, esta ley establece el marco jurídico para el desempeño de las siguientes funciones:\na) Policía, custodia y vigilancia de los bienes jurídicos de naturaleza forestal y ambiental y, en particular, las que prevé la presente ley, la Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad, la Ley 41/2010, de 29 de diciembre, de Protección del Medio Marino, el texto refundido de la Ley de Aguas, aprobado por el Real Decreto Legislativo 1/2001, de 20 de julio, la Ley 22/1988, de 28 de julio, de Costas y el resto de normativa sectorial relacionada con…"
+    }
+  }
 }

@@ -92,5 +92,39 @@
       "id": "BOE-A-2019-11128",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "Se autoriza el establecimiento de tarifas para la gestión del área española del Registro de la Unión que constan en el anexo de esta orden, de conformidad con lo previsto en el artículo 81 del Reglamento Delegado (UE) 2019/1122 de la Comisión, de 12 de marzo de 2019, que completa la Directiva 2003/87/CE del Parlamento Europeo y del Consejo en lo que respecta al funcionamiento del Registro de la Unión, así como de conformidad con el artículo 111 del Reglamento (UE) n.º 389/2013 de la Comisión, de 2 de mayo, por el que se establece un Registro de la Unión de conformidad con la Directiva 2003/87/CE del Parlamento Europeo y del Consejo y las Decisiones n.º 280/2004/CE y n.º 406/2009/CE del Parlamento Europeo y del Consejo, y por el que se derogan los Reglamentos (UE) n.º 920/2010 y n.º 1193/2011 de la Comisión."
+    }
+  }
 }

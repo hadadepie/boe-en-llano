@@ -85,5 +85,21 @@
       "id": "BOE-A-2014-6431",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 44,
+      "texto": "El currículo y aspectos organizativos establecidos en esta orden serán de aplicación en el ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes."
+    }
+  }
 }

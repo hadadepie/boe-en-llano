@@ -66,5 +66,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 558,
+      "texto": "Lo dispuesto en el presente título será de aplicación, en los términos y con el alcance previsto en cada caso, a los siguientes sujetos:\na) Las Instituciones de Autogobierno de la Comunitat Valenciana, enumeradas en el artículo 20.2 del Estatuto de Autonomía de la Comunitat Valenciana, sin perjuicio de lo establecido en los artículos 21 y siguientes del mismo.\nb) Las instituciones a que se refiere el artículo 20.3 del Estatuto de Autonomía de la Comunitat.\nc) La Administración de la Generalitat y sus organismos autónomos.\nd) Las sociedades mercantiles de la Generalitat."
+    }
+  }
 }

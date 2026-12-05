@@ -154,5 +154,37 @@
       "id": "BOE-A-1998-19580",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida",
+      "reglas": [
+        "149.1.7.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 30,
+      "texto": "1. El presente real decreto será de aplicación a todas las empresas y personas trabajadoras incluidas en el artículo 1 del texto refundido de la Ley del Estatuto de los Trabajadores, sin perjuicio de lo establecido en los siguientes apartados.\n2. El capítulo II solo será de aplicación a las relaciones laborales cuya duración sea superior a cuatro semanas.\n3. A los contratos de trabajo de los pescadores que presten servicios a bordo de buques pesqueros abanderados en España o registrados bajo plena jurisdicción española, con independencia de la duración de aquellos, les será de aplicación este real decreto en los términos previstos en el capítulo III.\n4. A los contratos de trabajo de la gente de mar que preste servicios a bordo de buques abanderados en España o registrados bajo plena jurisdicción española, con independencia de la duración de aquellos, les será de aplicación este real…"
+    }
+  }
 }

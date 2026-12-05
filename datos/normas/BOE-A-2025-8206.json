@@ -93,5 +93,21 @@
       "id": "BOE-A-2009-19770",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 485,
+      "texto": "La presente Circular será de aplicación a las siguientes entidades, cuando estén autorizadas para prestar servicios y actividades de inversión y servicios auxiliares o para prestar servicios de criptoactivos:\na) Las empresas de servicios de inversión mencionadas en el número 1 del artículo 128 de la Ley 6/2023, de 17 de marzo, de los Mercados de Valores, o en el apartado 3 del artículo 60 del Reglamento (UE) 2023/1114, del Parlamento Europeo y del Consejo, de 31 de mayo de 2023.\nb) Las entidades de crédito mencionadas en el número 3 del artículo 128 de la Ley 6/2023, de 17 de marzo, de los Mercados de Valores, o en el apartado 1 del artículo 60 del Reglamento (UE) 2023/1114, del Parlamento Europeo y del Consejo, de 31 de mayo de 2023.\nc) Las sociedades gestoras de instituciones de inversión colectiva reguladas en la Ley 35/2003, de 4 de noviembre, de Instituciones de Inversión Colectiva…"
+    }
+  }
 }

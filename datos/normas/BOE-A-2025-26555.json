@@ -87,5 +87,21 @@
       "id": "BOE-A-2010-3608",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Acuerdo) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 30,
+      "texto": "1. Las disposiciones del presente reglamento son de aplicación a la provisión de las siguientes plazas:\na) Presidencias de Sala y Magistrados y Magistradas del Tribunal Supremo.\nb) Presidencia de la Audiencia Nacional y Presidencias de sus Salas.\nc) Presidencias de Tribunales Superiores de Justicia y Presidencias de sus Salas.\nd) Magistrados y Magistradas de las Salas de lo Civil y Penal de los Tribunales Superiores de Justicia propuestos por las Asambleas legislativas de las comunidades autónomas."
+    }
+  }
 }

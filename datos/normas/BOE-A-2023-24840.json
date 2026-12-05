@@ -348,5 +348,31 @@
       ],
       "recortado": false
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.14.ª (Hacienda general y deuda del Estado): del Estado",
+      "reglas": [
+        "149.1.14.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.14.ª",
+          "materia": "Hacienda general y deuda del Estado",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 110,
+      "texto": "1. El presente Reglamento se aplicará a los obligados tributarios que se indican a continuación, que utilicen sistemas informáticos de facturación, aunque solo los usen para una parte de su actividad:\na) Los contribuyentes del Impuesto sobre Sociedades."
+    }
+  }
 }

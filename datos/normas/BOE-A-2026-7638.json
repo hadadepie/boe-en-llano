@@ -58,5 +58,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 47,
+      "texto": "1. Formarán parte del colegio creado todas aquellas personas que pertenecieran a los respectivos colegios fusionados en el momento de la entrada en vigor de la presente ley.\n2. Asimismo, podrán pertenecer al colegio creado quienes, sin estar colegiados en el momento de la constitución del nuevo colegio, cumplan los requisitos siguientes:\na) Ostenten una titulación de carácter oficial que faculte para el ejercicio de las profesiones de economista o de titular mercantil.\nb) Soliciten su admisión en el nuevo colegio."
+    }
+  }
 }

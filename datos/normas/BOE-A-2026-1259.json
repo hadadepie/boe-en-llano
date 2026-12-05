@@ -84,5 +84,21 @@
       "id": "BOE-A-2010-14848",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Castilla y León)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 50,
+      "texto": "1. Lo establecido en esta ley será de aplicación a los centros e instituciones sanitarias del Servicio de Salud de Castilla y León.\n2. Asimismo, esta ley será de aplicación al personal estatutario sanitario licenciado con título de especialista en ciencias de la salud, así como al diplomado con título de especialista en ciencias de la salud y diplomado sanitario de enfermería, de conformidad con lo previsto en el artículo 18 de la Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León."
+    }
+  }
 }

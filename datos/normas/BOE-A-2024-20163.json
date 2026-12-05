@@ -103,5 +103,21 @@
       "id": "BOE-A-2017-15371",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 23,
+      "texto": "1. La Comunitat Valenciana reconoce a todas las víctimas de la violencia social, política, del terrorismo o la persecución ideológica y religiosa acaecidas en el territorio de la Comunitat Valenciana durante el periodo histórico comprendido entre 1931 y nuestros días.\n2. Las disposiciones contenidas en esta ley serán de aplicación en el territorio de la Comunitat Valenciana por las Administraciones públicas en el ejercicio de sus competencias.\n3. Se reconoce el mismo régimen de protección y reconocimiento a las víctimas de la Segunda República y del terrorismo que a las víctimas a las que hace referencia la Ley 20/2022, de 19 de octubre, de Memoria Democrática.\n4. Se reconoce expresamente a las víctimas del terrorismo como víctimas de violencia social y política efectuada por grupos terroristas. Su régimen de protección se regirá por lo dispuesto en esta ley y en la Ley 1/2004, de 24 de…"
+    }
+  }
 }

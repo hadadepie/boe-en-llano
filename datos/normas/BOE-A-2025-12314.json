@@ -90,5 +90,43 @@
       "id": "BOE-A-2024-7258",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.15.ª (fomento y coordinación general de la investigación): depende, porque el Estado fomenta y coordina; en la práctica las comunidades también investigan y financian. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.15.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.15.ª",
+          "materia": "fomento y coordinación general de la investigación",
+          "reparto": "depende",
+          "matiz": "el Estado fomenta y coordina; en la práctica las comunidades también investigan y financian"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "El artículo primero de este real decreto se dicta de acuerdo con lo establecido en el artículo 149.1.13.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica.\nLos artículos primero y segundo se dictan al amparo de los apartados 13.ª y 15.ª del artículo 149.1 de la Constitución Española, que atribuyen al Estado, respectivamente, la competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica y fomento y coordinación general de la investigación científica y técnica.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.15.ª"
+      ]
+    }
+  }
 }

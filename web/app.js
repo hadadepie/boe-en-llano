@@ -815,8 +815,12 @@ function preguntaPorQue(n) {
 
 function preguntaCompetencia(n) {
   // Solo si la norma dice con qué competencia se dicta (disposición «Título competencial»).
-  const c = textosOficiales(n).competencia;
-  if (!c) return null;
+  const primero = textosOficiales(n).competencia;
+  if (!primero) return null;
+  // Si la disposición sigue en otros apartados («El resto de este real decreto se dicta al amparo…»), se usa entera
+  // (boe/competencias.py): así cita las mismas reglas que «¿Quién la aplica?».
+  const entero = (n.competencias || {}).titulo_competencial;
+  const c = entero ? { texto: entero.texto, articulos: entero.reglas } : primero;
   const articulos = c.articulos || [];
   const lista = articulos.length > 1 ? `los artículos ${articulos.slice(0, -1).join(", ")} y ${articulos.at(-1)}` : `el artículo ${articulos[0]}`;
   // Con muchos artículos, el resumen plegado dice cuántos y qué es el 149.1; la lista va en el detalle.
@@ -829,11 +833,60 @@ function preguntaCompetencia(n) {
       : muchos ? `Según la propia norma, ${articulos.length} artículos de la Constitución.` : `Según la propia norma, ${lista} de la Constitución.`;
   const detalle = [
     ...(muchos ? [el("p", { clase: "dato-clave" }, el("strong", { texto: "Artículos que cita: " }), `${lista} de la Constitución.`)] : []),
-    el("p", { clase: "nota" }, "Párrafo copiado literalmente de la norma, donde dice qué ", termino("competencia", "competencia"), " usa para aprobarla."),
+    el("p", { clase: "nota" }, entero ? "Disposición copiada literalmente de la norma, con todos sus apartados, donde dice qué " : "Párrafo copiado literalmente de la norma, donde dice qué ",
+      termino("competencia", "competencia"), " usa para aprobarla."),
     ...c.texto.split("\n").map((t) => el("blockquote", { texto: t })),
     el("p", { clase: "nota", texto: "Es la competencia que la norma dice usar. Si una comunidad autónoma (o el Estado, en una norma autonómica) cree que invade la suya, puede llevarla al Tribunal Constitucional." }),
   ];
   return pregunta("¿Con qué competencia?", respuesta, detalle);
+}
+
+// ¿A quién obliga? y ¿Quién la aplica? (boe/competencias.py): reglas fijas sobre los metadatos del BOE y el título
+// competencial, sin IA. Arriba lo esencial; en el detalle, el motivo, el párrafo «Ámbito de aplicación» copiado y lo
+// que el dato no dice.
+const REPARTO_LEGIBLE = { estado: "del Estado", compartida: "compartida", depende: "depende" };
+
+function preguntaQuienAplica(n) {
+  const c = n.competencias;
+  if (!c || !c.a_quien || !c.quien_aplica) return null;
+  const a = c.a_quien;
+  const q = c.quien_aplica;
+  const ambito = c.ambito_aplicacion;
+  if (a.valor === "sin_dato" && q.valor === "sin_dato" && !ambito) return null;
+  const conMayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+  const motivoA = a.motivo || "";
+  const motivoQ = q.motivo || "";
+  // Con párrafo «Ámbito de aplicación», arriba van las palabras de la propia norma en lugar del texto genérico.
+  const obliga = ambito && a.valor === "general"
+    ? [el("span", { clase: "fuente-respuesta", texto: "según la propia norma, " }), `«${primeraFrase(sinNumeracion(ambito.texto), 160)}»`]
+    : [a.texto];
+  // Correcciones, tribunales, avisos y tratados no se aplican por sí mismos: arriba no se dice «Quién la aplica: Sin dato».
+  const noSeAplica = q.valor === "sin_dato" && ["tribunal", "corrige", "informa", "exterior"].includes(a.valor);
+  const respuesta = [el("strong", { texto: "A quién obliga: " }), ...obliga, ". ",
+    ...(noSeAplica ? [] : [el("strong", { texto: "Quién la aplica: " }), `${q.texto}.`]),
+    // Providencia con el artículo 161.2: la suspensión es lo que cambia algo ya, y va arriba.
+    ...(a.valor === "tribunal" && /161\.2/.test(motivoA) ? [" La norma recurrida queda suspendida (artículo 161.2 de la Constitución)."] : [])];
+
+  const detalle = [el("p", { clase: "dato-clave" }, el("strong", { texto: "A quién obliga: " }), `${a.texto}.`, motivoA ? ` ${conMayuscula(motivoA)}.` : "")];
+  if (ambito) {
+    detalle.push(el("p", { clase: "nota", texto: "Párrafo «Ámbito de aplicación» copiado literalmente de la norma:" }),
+      ...ambito.texto.split("\n").map((t) => el("blockquote", { texto: t })));
+    if (/:\s*$/.test(ambito.texto)) detalle.push(el("p", { clase: "nota", texto: "El párrafo sigue en el texto oficial." }));
+  }
+  detalle.push(el("p", { clase: "dato-clave" }, el("strong", { texto: "Quién la aplica: " }), `${q.texto}.`));
+  const reglas = q.detalle_reglas || [];
+  if (reglas.length && q.valor !== "comunidad") {
+    detalle.push(el("p", { clase: "nota" }, "Según su ", termino("título competencial", "competencia"), ", leído con el artículo 149 de la Constitución:"),
+      el("ul", {}, ...reglas.map((r) => el("li", {}, el("strong", { texto: `${r.regla}, ` }), `${r.materia}: ${REPARTO_LEGIBLE[r.reparto] || r.reparto}`,
+        r.matiz ? `, porque ${r.matiz}.` : "."))));
+  } else if (motivoQ) {
+    detalle.push(el("p", { clase: "nota", texto: `${conMayuscula(motivoQ)}.` }));
+  }
+  if (q.aviso) detalle.push(el("p", { clase: "nota", texto: q.aviso }));
+  detalle.push(el("p", { clase: "no-dice" }, el("span", { clase: "no-dice-etiqueta", texto: "Lo que este dato no dice: " }),
+    "es lo que afirma la propia norma, leído con reglas fijas y sin IA. Una comunidad autónoma puede discutirlo y el Tribunal Constitucional puede decir otra cosa. No dice qué organismo concreto la gestiona en cada sitio ni el papel de los ayuntamientos. ",
+    el("a", { href: "como.html#competencias", texto: "Cómo se calcula" }), "."));
+  return pregunta("¿A quién obliga y quién la aplica?", respuesta, detalle);
 }
 
 const RANGOS_DE_GOBIERNO = ["Real Decreto", "Decreto", "Orden", "Resolución", "Circular", "Instrucción", "Corrección (errores o erratas)"];
@@ -1353,7 +1406,7 @@ function pintarFicha(n) {
     recorrido(n, { destacado: true }),
     botonCompartir(n),
     el("p", { clase: "detalle-rotulo", texto: "El detalle: cada pregunta se despliega con el texto oficial y las fuentes" }),
-    el("div", { clase: "preguntas" }, preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienApoyo(n), preguntaDespues(n)),
+    el("div", { clase: "preguntas" }, preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n)),
     el("a", { clase: "enlace", href: ficha.enlace || n.url_html, target: "_blank", rel: "noopener", texto: "Leer el texto oficial en boe.es →" }),
     el("p", { clase: "aviso", texto: ficha.aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }),
   );

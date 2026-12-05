@@ -82,5 +82,21 @@
       "id": "BOE-A-2013-6279",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 9,
+      "texto": "Se regirán por la presente norma las solicitudes de exención por razones de defensa realizadas por los fabricantes, importadores o usuarios intermedios de sustancias, mezclas o artículos que las contengan, justificadas en el cumplimiento de alguno de los supuestos relacionados en el artículo 3 del Real Decreto 312/2023, de 25 de abril."
+    }
+  }
 }

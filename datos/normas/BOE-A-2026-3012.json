@@ -67,5 +67,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Canarias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "1. Esta ley resultará de aplicación tanto al arbolado urbano como al arbolado de especial protección que se encuentre en los municipios de la Comunidad Autónoma de Canarias, en los términos en los que se definen en el artículo 3 de la presente ley.\n2. El régimen de protección que establece esta ley no será de aplicación a aquellos árboles que sean catalogados como especies invasoras, tóxicas, con riesgo o similares, de acuerdo con la normativa estatal o autonómica.\n3. Cuando otra norma establezca disposiciones de protección y conservación específicas por razón de la especie arbórea, se aplicará la norma especial con preferencia a esta ley.\n4. Quedan excluidos de las medidas de la presente ley los jardines botánicos o de aclimatación, sus hijuelas y los centros de investigación agraria o botánica situados en suelo urbano."
+    }
+  }
 }

@@ -340,5 +340,31 @@
       "id": "BOE-A-2007-19884",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.14.ª (Hacienda general y deuda del Estado): del Estado",
+      "reglas": [
+        "149.1.14.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.14.ª",
+          "materia": "Hacienda general y deuda del Estado",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 1858,
+      "texto": "1. El Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras se aplicará en todo el territorio español.\n2. Lo dispuesto en el número anterior se entenderá sin perjuicio de los regímenes tributarios forales de Concierto y Convenio económico en vigor, respectivamente, en los Territorios Históricos del País Vasco y en la Comunidad Foral de Navarra."
+    }
+  }
 }

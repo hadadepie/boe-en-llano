@@ -764,6 +764,8 @@ def norma_para_web(n):
         "numero_oficial": n.get("numero_oficial"),
         "preambulo": n.get("preambulo"),
         "textos_oficiales": n.get("textos_oficiales") or {},
+        # ¿A quién obliga? y ¿Quién la aplica? (boe.competencias, calculado en boe.guardar).
+        "competencias": n.get("competencias") or None,
         "creditos": n.get("creditos") or [],
         "vida": n.get("vida"),
         "corrige": n.get("corrige") or None,
@@ -844,7 +846,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
 
 # ---------- Partir en archivos pequeños ----------
 # Lo que solo hace falta al abrir la ficha: se quita del archivo de la semana.
-CAMPOS_DETALLE = ("cambios", "cambios_recibidos", "textos_oficiales", "creditos")
+CAMPOS_DETALLE = ("cambios", "cambios_recibidos", "textos_oficiales", "creditos", "competencias")
 
 
 def resumen_cambios(n):
@@ -881,8 +883,9 @@ def norma_ligera(n):
 
 
 def norma_detalle(n):
-    listas = {k: n.get(k) or [] for k in CAMPOS_DETALLE if k != "textos_oficiales"}
-    return {"id": n["id"], "preambulo": n.get("preambulo"), **listas, "textos_oficiales": n.get("textos_oficiales") or {}}
+    listas = {k: n.get(k) or [] for k in CAMPOS_DETALLE if k not in ("textos_oficiales", "competencias")}
+    return {"id": n["id"], "preambulo": n.get("preambulo"), **listas, "textos_oficiales": n.get("textos_oficiales") or {},
+            "competencias": n.get("competencias")}
 
 
 def indice_busqueda(datos):

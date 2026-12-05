@@ -63,5 +63,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 13,
+      "texto": "El ámbito de aplicación de la sede electrónica se extiende a todos los órganos y unidades del Organismo Autónomo Organismo Estatal de Inspección de Trabajo y Seguridad Social."
+    }
+  }
 }

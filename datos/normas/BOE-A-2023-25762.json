@@ -70,5 +70,42 @@
       "id": "BOE-A-2006-6243",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.14.ª (Hacienda general y deuda del Estado): del Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.14.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.14.ª",
+          "materia": "Hacienda general y deuda del Estado",
+          "reparto": "estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto se dicta en ejercicio de la habilitación legal contenida en el artículo 51 del Convenio Económico entre el Estado y la Comunidad Foral de Navarra, aprobado por la Ley 28/1990, de 26 de diciembre, así como en virtud de la potestad reglamentaria general del Gobierno conforme a lo establecido en el artículo 97 de la Constitución y en el artículo 22 de la Ley 50/1997, de 27 de noviembre, del Gobierno.\nPor último, el real decreto se fundamenta en los títulos competenciales previstos en los artículos 149.1.13.ª y 14.ª de la Constitución, en materia de bases y coordinación de la planificación general de la actividad económica, y Hacienda general.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.14.ª"
+      ]
+    }
+  }
 }

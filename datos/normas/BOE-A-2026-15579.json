@@ -1116,5 +1116,21 @@
       "id": "BOE-A-2003-9336",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Illes Balears)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 1314,
+      "texto": "Esta disposición es aplicable a los agentes inmobiliarios que soliciten la inscripción en el Registro oficial de agentes inmobiliarios de las Illes Balears."
+    }
+  }
 }

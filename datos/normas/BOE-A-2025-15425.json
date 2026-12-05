@@ -93,5 +93,53 @@
       "id": "BOE-A-2014-7576",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida; 149.1.19.ª (pesca marítima (la ordenación del sector, con las comunidades)): depende, porque la pesca marítima es del Estado; la ordenación del sector pesquero, compartida; 149.1.20.ª (marina mercante, puertos y aeropuertos de interés general, espacio aéreo): del Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.23.ª",
+        "149.1.19.ª",
+        "149.1.20.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.19.ª",
+          "materia": "pesca marítima (la ordenación del sector, con las comunidades)",
+          "reparto": "depende",
+          "matiz": "la pesca marítima es del Estado; la ordenación del sector pesquero, compartida"
+        },
+        {
+          "regla": "149.1.20.ª",
+          "materia": "marina mercante, puertos y aeropuertos de interés general, espacio aéreo",
+          "reparto": "estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.23.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de legislación básica sobre protección del medio ambiente, sin perjuicio de las facultades de las comunidades autónomas de establecer normas adicionales de protección.\nLas medidas que afectan a la actividad pesquera en aguas interiores se dictan al amparo del artículo 149.1.19.ª de la Constitución Española que atribuye al Estado la competencia para dictar la legislación básica en materia de pesca marítima, y sin perjuicio de las competencias que en la ordenación del sector pesquero se atribuyan a las comunidades autónomas. En base al mismo título competencial se dictan las medidas de gestión pesquera en aguas exteriores.\nAsimismo, las medidas relativas a marina mercante, puertos de interés general y señalización marítima contenidas en este real decreto, incluidos sus anexos, se dictan al amparo del artículo 149.1.20.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de marina mercante, señales marítimas y puertos de interés general.",
+      "reglas": [
+        "149.1.23.ª",
+        "149.1.19.ª",
+        "149.1.20.ª"
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 41,
+      "texto": "1. Los espacios protegidos Red Natura 2000 objeto de la norma se encuentran localizados frente a las costas de la Comunidad Valenciana, y comprenden la totalidad del espacio marino, incluido el lecho, el subsuelo, la columna de agua y la columna de aire suprayacente, así como los recursos naturales existentes dentro de los límites que se muestran en los correspondientes apéndices de los planes de gestión del anexo II y cuya cartografía se irá actualizando y publicando en el portal de Internet del Ministerio para la Transición Ecológica y el Reto Demográfico, conforme a la mejor información disponible.\n2. La delimitación geográfica de estos espacios protegidos de la Red Natura 2000, se encuentra publicada en el portal de internet del Ministerio para la Transición Ecológica y el Reto Demográfico en formato digital y su descarga será libre y gratuita."
+    }
+  }
 }

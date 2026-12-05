@@ -227,5 +227,39 @@
       "id": "BOE-A-2023-19027",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.30.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 45,
+      "texto": "1. Este real decreto tiene por objeto regular el procedimiento para la obtención de la acreditación a Profesorado Permanente Laboral por el Organismo Autónomo Agencia Nacional de Evaluación de la Calidad y Acreditación (en adelante, ANECA), a los efectos de poder ser contratado como personal docente e investigador por universidades del ámbito de competencia estatal o, cuando así lo prevea la normativa autonómica aplicable, por universidades de sistemas universitarios autonómicos, de conformidad con lo dispuesto por el artículo 85.2 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario.\n2. ANECA será la agencia encargada de realizar, de acuerdo con lo establecido en el apartado 1, la evaluación de los méritos necesarios para la acreditación a Profesorado Permanente Laboral, entendiendo como tal al personal docente e investigador contratado en régimen laboral mediante un…"
+    }
+  }
 }

@@ -107,5 +107,31 @@
       "id": "BOE-A-1993-6203",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida",
+      "reglas": [
+        "149.1.30.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 23,
+      "texto": "1. Corresponde al CIDEAD la atención educativa a distancia en todo el territorio nacional, la atención educativa a distancia a la ciudadanía de nacionalidad española que reside en el exterior y a la ciudadanía de nacionalidad no española residente en el exterior que haya cursado previamente estudios reglados del sistema educativo español, a excepción de la actividad desarrollada, dentro del ámbito del deporte de alto nivel y la regulación del deporte federado estatal, por los centros de titularidad estatal que impartan las enseñanzas deportivas de grado superior a distancia en todo el territorio nacional, según la disposición adicional cuadragésima tercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.\n2. El régimen de admisión en el CIDEAD será diferenciado para cada etapa, atendiendo a la normativa vigente, y al principio de cooperación y colaboración entre las…"
+    }
+  }
 }

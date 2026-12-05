@@ -62,5 +62,17 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "precios de venta al público que deben aplicar los expendedores de tabaco (lectura del epígrafe del BOE; quien compra solo paga ese precio)",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  }
 }

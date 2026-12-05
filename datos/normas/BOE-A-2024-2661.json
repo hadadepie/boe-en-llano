@@ -62,5 +62,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 11,
+      "texto": "La presente orden será de aplicación a los gastos incurridos en la ejecución de las operaciones, entendidas como un proyecto, contrato, acción o grupo de proyectos seleccionados en el marco de los programas cofinanciados por el FSE+ en el Reino de España, durante el período de programación 2021-2027."
+    }
+  }
 }

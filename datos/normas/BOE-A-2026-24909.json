@@ -91,5 +91,40 @@
       }
     ],
     "despues": []
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.16.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 26,
+      "texto": "1. Este real decreto será de aplicación, en el ámbito de sus respectivas competencias, a las administraciones sanitarias, a los centros públicos y privados acreditados y al personal sanitario que intervenga en la información previa al consentimiento en la interrupción voluntaria del embarazo, de acuerdo con la Ley Orgánica 2/2010, de 3 de marzo, y en las actuaciones del comité clínico previsto en el artículo 16 de la citada ley orgánica.\n2. Lo dispuesto en este real decreto se entiende sin perjuicio de las competencias de las comunidades autónomas en materia de organización y gestión de sus servicios sanitarios y de las facultades de desarrollo y ejecución que les correspondan de acuerdo con el orden constitucional de distribución de competencias.\n3. Todas las referencias efectuadas en este real decreto a las mujeres gestantes serán aplicables a personas trans gestantes."
+    }
   }
 }

@@ -66,5 +66,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 43,
+      "texto": "1. Esta norma será de aplicación a los ingresos y beneficios obtenidos en la F.S.P. CNIO por la explotación de resultados de investigación obtenidos por su personal de investigación, como consecuencia de las funciones que les son propias. Se considerará personal de investigación de la F.S.P. CNIO al personal que se define en el artículo 2.j).\n2. El autor deberá informar a los órganos competentes de la F.S.P. CNIO de la obtención de un resultado de investigación susceptible de generar un activo, abriéndose a continuación en el sistema de gestión y registro de la información económico-financiera que esté implantado en la entidad, el proyecto correspondiente para su gestión, mejor seguimiento y trazabilidad durante la duración de este."
+    }
+  }
 }

@@ -88,5 +88,21 @@
       "id": "BOE-A-2019-18261",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 20,
+      "texto": "Esta circular es de aplicación a todas aquellas sociedades mercantiles o sociedades cooperativas de consumidores y usuarios que desarrollen la actividad de distribución."
+    }
+  }
 }

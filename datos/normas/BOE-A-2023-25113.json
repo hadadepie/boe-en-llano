@@ -76,5 +76,33 @@
       "id": "BOE-A-1994-24230",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 16,
+      "texto": "La presente orden no se aplicará a los materiales de multiplicación ni a los plantones de hortalizas, cuando se demuestre que están destinados a la exportación a países que no pertenezcan a la Unión Europea, siempre que se hallen correctamente identificados y adecuadamente aislados, sin perjuicio de las normas fitosanitarias fijadas en el Reglamento (UE) 2016/2031 del Parlamento Europeo y del Consejo, de 26 de octubre de 2016, relativo a las medidas de protección contra las plagas de los vegetales, y en los actos de ejecución adoptados con arreglo a dicho Reglamento, incluyendo el Reglamento de Ejecución (UE) 2019/2072 de la Comisión, de 28 de noviembre de 2019, por el que se establecen condiciones uniformes para la ejecución del Reglamento (UE) 2016/2031 del Parlamento Europeo y del Consejo en lo que se refiere a las medidas de protección contra las plagas de los vegetales, se deroga…"
+    }
+  }
 }

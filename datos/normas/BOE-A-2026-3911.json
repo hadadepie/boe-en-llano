@@ -102,5 +102,21 @@
       "id": "BOE-A-2001-3494",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Foral)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 133,
+      "texto": "1. El Impuesto Complementario se aplicará en todo el territorio español."
+    }
+  }
 }

@@ -277,5 +277,21 @@
       "id": "BOE-A-2011-6874",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 4051,
+      "texto": "1. El presente capítulo se aplicará a los juegos hinchables que se instalen, con carácter no permanente, puntual e itinerante, en establecimientos públicos, al aire libre o en vía pública.\n2. Los juegos hinchables que se ubiquen en atracciones feriales se regirán por el capítulo III de este título.\n3. Quedan excluidos de esta regulación los juegos hinchables que se instalen o ubiquen en recintos o domicilios privados, en establecimientos de alojamiento incluidos en la normativa de turismo, para uso exclusivo de sus clientes o en el marco de actividades formativas o escolares sin perjuicio, en todo caso, del cumplimiento de las condiciones de seguridad exigibles por la normativa vigente."
+    }
+  }
 }

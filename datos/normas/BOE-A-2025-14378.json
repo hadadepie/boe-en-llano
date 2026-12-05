@@ -84,5 +84,21 @@
       "id": "BOE-A-2024-2665",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (La Rioja)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 81,
+      "texto": "1. Las disposiciones y medidas de esta ley se aplicarán al conjunto del territorio de la Comunidad Autónoma de La Rioja que afecten a los espacios naturales, rurales, urbanos y periurbanos. Alcanzarán tanto a espacios terrestres como a las masas de agua superficiales, teniendo en cuenta las competencias de los organismos de cuenca.\n2. Los diferentes proyectos, usos, actuaciones y actividades, sujetos a intervención administrativa, promovidos por las Administraciones públicas y operadores estarán sujetos a lo establecido en la presente ley, sin perjuicio de las competencias específicas y exclusivas del Estado, que se respetarán en todo caso."
+    }
+  }
 }

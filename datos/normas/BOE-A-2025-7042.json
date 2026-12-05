@@ -67,5 +67,17 @@
       "id": "BOE-A-2014-1283",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "organización interna de la Administración (según el título)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

@@ -113,5 +113,31 @@
       "id": "BOE-A-2022-16402",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.20.ª (marina mercante, puertos y aeropuertos de interés general, espacio aéreo): del Estado",
+      "reglas": [
+        "149.1.20.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.20.ª",
+          "materia": "marina mercante, puertos y aeropuertos de interés general, espacio aéreo",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 119,
+      "texto": "1. Este reglamento se aplica a las aeronaves civiles que sean inscribibles, de conformidad con lo dispuesto en el artículo dieciocho de la Ley 48/1960, de 21 de julio, sobre Navegación Aérea, ya sea su inscripción obligatoria o voluntaria.\n2. Este reglamento no se aplicará:\na) A las aeronaves militares, considerándose como tales las establecidas en el artículo catorce, apartado primero, de la Ley 48/1960, de 21 de julio, las cuales están sujetas a su regulación específica.\nb) A las siguientes aeronaves civiles, de conformidad con lo dispuesto en el artículo ciento cincuenta y uno de la Ley 48/1960, de 21 de julio."
+    }
+  }
 }

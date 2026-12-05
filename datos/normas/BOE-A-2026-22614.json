@@ -129,5 +129,31 @@
       "id": "BOE-A-2008-14855",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida",
+      "reglas": [
+        "149.1.23.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 41,
+      "texto": "Este real decreto será de aplicación a todas aquellas vías pecuarias integradas en la Red Nacional."
+    }
+  }
 }

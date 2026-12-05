@@ -58,5 +58,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "precios máximos que deben aplicar quienes venden estos productos (lectura del epígrafe del BOE; quien compra solo paga ese precio)",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 6,
+      "texto": "1. La presente resolución será de aplicación en todo el territorio español, a los suministros de los gases licuados del petróleo pendientes de ejecución el día 17 de septiembre de 2024, sin perjuicio de que los pedidos correspondientes tengan fecha anterior. A estos efectos, se entienden por suministros pendientes de ejecución, aquellos que a las cero horas del día 17 de septiembre de 2024, aún no se hayan realizado o se encuentren en fase de realización.\n2. Las autoridades competentes de la Comunidad Autónoma de Canarias y las ciudades de Ceuta y Melilla podrán establecer variaciones en más o en menos sobre los costes de comercialización de acuerdo con lo dispuesto en el artículo 4.3 de la Orden IET/389/2015, de 5 de marzo, por la que se actualiza el sistema de determinación automática de precios máximos de venta, antes de impuestos, de los gases licuados del petróleo envasados.\n3. En…"
+    }
+  }
 }

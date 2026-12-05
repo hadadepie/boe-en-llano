@@ -88,5 +88,21 @@
       "id": "BOE-A-2009-4089",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 14,
+      "texto": "La presente orden será de aplicación a las entidades del sistema de la Seguridad Social (en adelante entidades), integradas por las entidades gestoras y servicios comunes de la Seguridad Social y las Mutuas colaboradoras con la Seguridad Social y sus centros mancomunados."
+    }
+  }
 }

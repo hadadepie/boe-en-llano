@@ -117,5 +117,31 @@
       "id": "BOE-A-2023-7410",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.20.ª (marina mercante, puertos y aeropuertos de interés general, espacio aéreo): del Estado",
+      "reglas": [
+        "149.1.20.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.20.ª",
+          "materia": "marina mercante, puertos y aeropuertos de interés general, espacio aéreo",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 54,
+      "texto": "1. Este real decreto se aplicará a todo buque de pasaje de transbordo rodado que realice servicios regulares con origen o destino en puertos españoles, con independencia del pabellón que enarbole, cuando realice viajes internacionales.\n2. La Dirección General de la Marina Mercante garantizará que los buques de pasaje de transbordo rodado que enarbolen el pabellón de un Estado que no sea un Estado miembro cumplan plenamente con lo dispuesto en este real decreto antes de permitirles realizar viajes en servicio regular hacia o desde los puertos españoles."
+    }
+  }
 }

@@ -74,5 +74,21 @@
       "id": "BOE-A-2010-14628",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Principado de Asturias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 27,
+      "texto": "1. La presente ley será de aplicación a las sociedades cooperativas que desarrollen su actividad cooperativizada con las personas socias, con carácter principal en el territorio del Principado de Asturias, sin perjuicio de las actividades que realicen con terceros no socios, así como de cualesquiera otras de naturaleza instrumental, accesoria o complementaria que pudieran ser llevadas a cabo fuera de dicho territorio.\n2. Se entenderá que la sociedad cooperativa desarrolla principalmente su actividad en el territorio del Principado de Asturias cuando la actividad desarrollada en dicho ámbito territorial sea superior en su conjunto a la desarrollada fuera del mismo, tomando en consideración su volumen en cada ejercicio económico o la ubicación de los centros de trabajo o de las explotaciones de las personas socias.\n3. Asimismo, esta ley será aplicable a todas las uniones, federaciones y…"
+    }
+  }
 }

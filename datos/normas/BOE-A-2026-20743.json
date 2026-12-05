@@ -66,5 +66,21 @@
       "id": "BOE-A-2026-17375",
       "relacion": "Prorroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 9,
+      "texto": "1. Esta prórroga surtirá efectos desde las 00:00 horas del día 8 de octubre de 2026 hasta las 24:00 horas del día 22 de octubre de 2026.\n2. La prórroga será objeto de evaluación permanente y quedará sin efecto antes de la fecha prevista cuando desaparezcan las amenazas que motivaron su adopción o cuando puedan ser afrontadas eficazmente mediante medidas menos restrictivas.\n3. La finalización del período establecido en el apartado 1 determinará el levantamiento automático de los controles, sin necesidad de resolución expresa.\n4. La medida no podrá ser prorrogada automáticamente. Cualquier prolongación deberá acordarse mediante una nueva decisión motivada, previa evaluación actualizada de su necesidad y proporcionalidad y con cumplimiento de los requisitos y procedimientos establecidos en el Código de fronteras Schengen."
+    }
+  }
 }

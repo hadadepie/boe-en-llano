@@ -62,5 +62,17 @@
   "acuerdo": {
     "cortes_94_1": true,
     "instrumento": "adhesión"
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
   }
 }

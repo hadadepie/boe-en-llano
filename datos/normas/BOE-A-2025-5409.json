@@ -106,5 +106,31 @@
       "id": "BOE-A-2014-4829",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.24.ª (obras públicas de interés general o de más de una comunidad): del Estado",
+      "reglas": [
+        "149.1.24.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.24.ª",
+          "materia": "obras públicas de interés general o de más de una comunidad",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 96,
+      "texto": "1. El presente real decreto se refiere a los peajes a aplicar a los vehículos definidos en el artículo 2, letra p), en sus recorridos por las autopistas en régimen de concesión de la Red de Carreteras del Estado, y por las autopistas a las que se refiere la disposición adicional séptima de la Ley 37/2015, de 29 de septiembre, de carreteras.\n2. En todo caso, cualquier peaje evitará el trato discriminatorio al tráfico internacional y las distorsiones de la competencia entre operadores.\n3. Sin perjuicio de otras disposiciones del presente real decreto, los peajes aplicables a diferentes categorías de vehículos, tales como vehículos pesados, vehículos pesados de transporte de mercancías, autocares y autobuses, vehículos ligeros, vehículos comerciales ligeros, minibuses y turismos, podrán establecerse o mantenerse de manera independiente entre sí."
+    }
+  }
 }

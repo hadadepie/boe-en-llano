@@ -6511,5 +6511,43 @@
       "id": "BOE-A-1985-12534",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.6.ª (legislación mercantil, penal, penitenciaria y procesal): depende, porque el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.6.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.6.ª",
+          "materia": "legislación mercantil, penal, penitenciaria y procesal",
+          "reparto": "depende",
+          "matiz": "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Esta ley se dicta al amparo de la competencia exclusiva del Estado para regular las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y el cumplimiento de los deberes constitucionales, conforme al artículo 149.1.1.ª de la Constitución.\nLa disposición final segunda se ampara en el artículo 149.1.6.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de legislación mercantil.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.6.ª"
+      ]
+    }
+  }
 }

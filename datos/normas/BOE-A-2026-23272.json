@@ -106,5 +106,21 @@
       "id": "BOE-A-1984-15211",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Principado de Asturias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 79,
+      "texto": "1. Esta ley se aplica a todas las personas menores de dieciocho años, a las que se refiere esta ley como niñas, niños y adolescentes, que residan o se encuentren transitoriamente en el territorio de la Comunidad Autónoma, con independencia de cuál sea su situación administrativa.\n2. En caso de que, por la aplicación de la ley personal, la persona menor de edad llegue a la mayoría de edad antes de lo que prevé la legislación española, esté emancipada o haya obtenido el beneficio de la mayor edad conforme a la legislación civil española antes de cumplir dieciocho años, le serán de aplicación los preceptos de esta ley, en todo aquello que le sea favorable, hasta que cumpla dieciocho años.\n3. Excepcionalmente, las disposiciones de esta ley podrán ser de aplicación a personas mayores de edad cuando así se prevea expresamente o cuando, en el marco de los programas de transición a la vida…"
+    }
+  }
 }

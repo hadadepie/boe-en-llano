@@ -119,5 +119,17 @@
       "id": "BOE-A-1994-22255",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Región de Murcia)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

@@ -66,5 +66,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Aragón)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 14,
+      "texto": "El ámbito de aplicación de este decreto se extiende a todas las Oficinas Judiciales que sirven de soporte y apoyo a los Tribunales de Instancia del territorio de la Comunidad Autónoma de Aragón, que han de constituirse con fecha 1 de julio de 2025, conforme a las previsiones de la Ley Orgánica 1/2025: Barbastro, Boltaña, Fraga, Jaca, Monzón, Alcañiz, Calamocha, Calatayud, Caspe, Daroca, Ejea de los Caballeros, La Almunia de Doña Godina y Tarazona."
+    }
+  }
 }

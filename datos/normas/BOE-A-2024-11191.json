@@ -98,5 +98,21 @@
       "id": "BOE-A-2021-13685",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Principado de Asturias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 54,
+      "texto": "1. La presente ley será de aplicación a la Administración del Principado de Asturias y al sector público autonómico.\n2. Las disposiciones de esta ley serán también aplicables a las entidades locales y al sector público dependiente de las mismas en los términos indicados en el artículo 5."
+    }
+  }
 }

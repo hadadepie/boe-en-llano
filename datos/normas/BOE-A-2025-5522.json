@@ -215,5 +215,21 @@
       "bloques": [],
       "recortado": false
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad de Madrid)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 694,
+      "texto": "1. Constituye el objeto de la presente ley el fomento y protección del arbolado urbano como parte integrante del patrimonio natural de la Comunidad de Madrid."
+    }
+  }
 }

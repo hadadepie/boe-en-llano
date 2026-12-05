@@ -63,5 +63,17 @@
     "consolidada": false,
     "consultado": "2026-11-24"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Castilla y León)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

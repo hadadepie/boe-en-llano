@@ -87,5 +87,21 @@
       "id": "BOE-A-2011-18548",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (País Vasco)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 26,
+      "texto": "La presente ley es de aplicación a la movilidad sostenible en el transporte, en cualquiera de sus modalidades, en el ámbito territorial de la Comunidad Autónoma del País Vasco."
+    }
+  }
 }

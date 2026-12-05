@@ -67,5 +67,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "organización interna de la Administración (según el título)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 11,
+      "texto": "Las disposiciones de esta orden son de aplicación a las entidades del sistema de la Seguridad Social comprendidas en el artículo 2.2.h) de la Ley 47/2003, de 26 de noviembre, General Presupuestaria y tienen por objeto regular las actuaciones que deben realizar los servicios gestores de las citadas entidades para proceder al cierre de la contabilidad presupuestaria y no presupuestaria del ejercicio 2024."
+    }
+  }
 }

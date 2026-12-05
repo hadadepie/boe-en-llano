@@ -78,5 +78,17 @@
       "id": "BOE-A-2023-16191",
       "relacion": "Suspende"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "tribunal",
+      "motivo": "decisión de un tribunal sobre una norma (suspende cautelarmente)",
+      "texto": "Es una decisión de un tribunal"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

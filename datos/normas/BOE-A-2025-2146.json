@@ -84,5 +84,21 @@
       "id": "BOE-A-1988-22860",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 274,
+      "texto": "1. No quedarán amparados por el secreto estadístico:\na) Los datos de conocimiento público, que comprenden los individuales procedentes de fuentes públicas y puestos legalmente a disposición del público y los publicados lícitamente.\nb) Las enumeraciones de establecimientos, naves, empresas, explotaciones u organismos de cualquier clase, cuando aludan a su denominación, emplazamiento, actividad, dirección electrónica y teléfono corporativos. Las personas interesadas tendrán derecho de acceso a estos datos no protegidos por el secreto estadístico y a obtener la rectificación de los errores que puedan contener. El indicador de tamaño podrá difundirse, salvo manifestación en contra de la correspondiente unidad.\nc) El colectivo del apartado anterior incluirá las personas físicas solamente en lo que respecta a su actividad empresarial o profesional y cuando tal actividad sea objeto de…"
+    }
+  }
 }

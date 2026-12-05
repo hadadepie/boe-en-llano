@@ -59,5 +59,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "precios máximos que deben aplicar quienes venden estos productos (lectura del epígrafe del BOE; quien compra solo paga ese precio)",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 7,
+      "texto": "1. Esta resolución se aplicará al butano comercial en envases de carga igual o superior a 8 kg e inferior a 20 kg de contenido, a excepción de los envases de mezcla para usos como carburante. No será de aplicación al butano comercial en envases con una tara inferior o igual a los 9 kg, excepto para aquellos operadores al por mayor de GLP, con obligación de suministro domiciliario en el correspondiente ámbito territorial, que no dispongan de envases cuya tara sea igual o superior a 9 kg, de conformidad con la disposición adicional trigésima tercera de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.\n2. La resolución tampoco será de aplicación al propano comercial envasado de conformidad con el artículo 1 de la Orden IET/389/2015, de 5 de marzo, por la que se actualiza el sistema de determinación automática de precios máximos de venta, antes de impuestos, de los gases…"
+    }
+  }
 }

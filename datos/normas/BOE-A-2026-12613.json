@@ -94,5 +94,21 @@
       "id": "BOE-A-2005-20981",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Foral)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 81,
+      "texto": "La presente ley foral es de aplicación a todas las personas y entidades titulares de archivos, así como de documentos que formen o puedan formar parte del Patrimonio Documental de Navarra y, en especial, a:\na) La Administración de la Comunidad Foral de Navarra y el sector público institucional foral.\nb) Las entidades locales de Navarra y sus sectores públicos institucionales.\nc) El Parlamento de Navarra, la Cámara de Comptos y el Defensor del Pueblo de Navarra, en todo aquello que resulte compatible con su normativa específica.\nd) Las personas físicas y jurídicas privadas que presten servicios públicos o contribuyan al ejercicio de funciones públicas en Navarra."
+    }
+  }
 }

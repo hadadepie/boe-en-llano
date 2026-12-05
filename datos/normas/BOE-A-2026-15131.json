@@ -69,5 +69,17 @@
       "id": "BOE-A-2022-21019",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Extremadura)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

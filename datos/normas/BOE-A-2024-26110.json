@@ -68,5 +68,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 33,
+      "texto": "1. Salvo disposición expresa en otro sentido, el presente capítulo se aplica a los buques de carga y a las naves de carga de gran velocidad de arqueo bruto igual o superior a 500 que se hayan construido el 1 de julio de 2024 o posteriormente y que transporten más de 12 miembros del personal industrial.\n2. Los buques de carga construidos antes del 1 de julio de 2024, autorizados por la Administración para transportar más de 12 miembros del personal industrial de conformidad con las recomendaciones elaboradas por la Organización, cumplirán las reglas III/1, III/2 (excepto el párrafo 2.1.7), IV/7 y IV/8 del Código IP a más tardar en el primer reconocimiento intermedio o en el reconocimiento de renovación, si este es anterior, con posterioridad al 1 de julio de 2024.\n3. Las naves de carga de gran velocidad construidas antes del 1 de julio de 2024, autorizadas por la Administración para…"
+    }
   }
 }

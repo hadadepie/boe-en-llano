@@ -107,5 +107,21 @@
       "id": "BOE-A-2014-1510",
       "relacion": "Deja sin efecto"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Aragón)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 41,
+      "texto": "1. Las actuaciones en materia de protección civil van destinadas a la anticipación, prevención, planificación, intervención y protección de las personas, los animales y los bienes ante situaciones de riesgos colectivos graves, catástrofes y calamidades públicas, la recuperación y rehabilitación de los servicios esenciales, así como en los casos de urgencia o emergencias ordinarias que pudieran requerir de la participación o coordinación de distintos servicios y operativos.\n2. Las acciones a desarrollar dentro de este ámbito de aplicación serán consecuencia de una efectiva coordinación, dirección y control de las actuaciones necesarias, basadas en la colaboración entre los sectores públicos implicados y, en su caso, con entidades privadas y la ciudadanía en general.\n3. Esta ley es de aplicación a todas las situaciones de riesgo, emergencia, catástrofe o calamidad pública que se produzcan…"
+    }
+  }
 }

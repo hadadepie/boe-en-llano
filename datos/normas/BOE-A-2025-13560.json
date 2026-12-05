@@ -74,5 +74,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (La Rioja)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 36,
+      "texto": "La presente ley es de aplicación a todas aquellas personas que presenten una enfermedad incurable avanzada y que deban tomar decisiones relacionadas con dicho proceso, bien sea en el domicilio o en un centro sanitario o social, público o privado, en el ámbito territorial de La Rioja."
+    }
+  }
 }

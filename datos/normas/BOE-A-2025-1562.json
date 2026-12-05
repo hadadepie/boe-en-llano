@@ -77,5 +77,31 @@
       "id": "BOE-A-1993-24317",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.31.ª (estadística para fines estatales): del Estado",
+      "reglas": [
+        "149.1.31.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.31.ª",
+          "materia": "estadística para fines estatales",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 39,
+      "texto": "1. Las disposiciones de este reglamento se aplicarán a las unidades informantes que deban suministrar la información necesaria para la elaboración de las estadísticas del comercio internacional de bienes dentro de la Unión Europea (INTRASTAT), a que se refiere el anexo V, capítulo I, sección 7, del Reglamento de Ejecución (UE) 2020/1197 de la Comisión, de 30 de julio de 2020, por el que se establecen especificaciones técnicas y modalidades con arreglo al Reglamento (UE) 2019/2152 del Parlamento Europeo y del Consejo relativo a las estadísticas empresariales europeas que deroga diez actos jurídicos en el ámbito de las estadísticas empresariales.\n2. A estos efectos y de acuerdo con lo establecido en el citado Reglamento de Ejecución (UE) 2020/1197, se considerarán unidades informantes a los sujetos pasivos del Impuesto sobre el Valor Añadido y a las personas y entidades que, sin serlo, se…"
+    }
+  }
 }

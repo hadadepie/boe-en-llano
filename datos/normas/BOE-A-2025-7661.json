@@ -92,5 +92,21 @@
       "id": "BOE-A-2019-18397",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 23,
+      "texto": "1. Quedan incluidas en el ámbito de aplicación de esta circular las instalaciones sujetas al acceso de terceros conforme con lo dispuesto en el artículo 60 de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.\n2. En relación con los mecanismos de asignación de capacidad, quedan excluidas del ámbito de aplicación de esta circular las conexiones internacionales por gasoducto con Europa, las instalaciones que hayan obtenido una exención del acceso y aquella capacidad de almacenamiento subterráneo que sea asignada mediante el procedimiento de asignación primaria conforme a lo dispuesto en la normativa vigente."
+    }
+  }
 }

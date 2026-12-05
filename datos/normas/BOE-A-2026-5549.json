@@ -81,5 +81,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 91,
+      "texto": "1. La presente ley es de aplicación a las administraciones públicas de Galicia, en el ámbito de sus respectivas competencias, y a las personas físicas y jurídicas de naturaleza privada, con relación a las actividades que desarrollan en el ámbito de la Comunidad Autónoma de Galicia.\n2. A efectos de esta ley, se entenderá por administraciones públicas de Galicia:\na) La Administración general de la Comunidad Autónoma de Galicia y el resto de entidades del sector público autonómico, con arreglo a la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, así como las corporaciones de derecho público.\nb) En el ámbito de sus respectivas competencias, las entidades locales de Galicia, conforme a la Ley 5/1997, de 22 de julio, de Administración local de Galicia.\nc) Las universidades públicas del Sistema…"
+    }
+  }
 }

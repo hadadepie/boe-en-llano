@@ -68,5 +68,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 39,
+      "texto": "1. Salvo disposición expresa en otro sentido, el presente capítulo se aplica a todos los buques regidos por las presentes reglas y a los buques de carga de arqueo bruto igual o superior a 300.\n2. El presente capítulo no se aplica a los buques para los que de otro modo regirían las presentes reglas, mientras naveguen por los Grandes Lagos de América del Norte y las aguas que comunican a estos entre sí y las que les son tributarias, hasta el límite este que marca la salida inferior de la esclusa de St. Lambert en Montreal, provincia de Quebec (Canadá).\n3. Ninguna disposición del presente capítulo impedirá que un buque, una embarcación de supervivencia o una persona en peligro emplee todos los medios de que dispongan para lograr que se le preste atención, señalar su situación y obtener ayuda."
+    }
   }
 }

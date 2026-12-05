@@ -74,5 +74,39 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.21.ª (transportes de más de una comunidad, tráfico, correos y telecomunicaciones): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico; 149.1.24.ª (obras públicas de interés general o de más de una comunidad): del Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.21.ª",
+        "149.1.24.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.21.ª",
+          "materia": "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"
+        },
+        {
+          "regla": "149.1.24.ª",
+          "materia": "obras públicas de interés general o de más de una comunidad",
+          "reparto": "estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 96,
+      "texto": "1. La presente orden tiene por objeto regular los servicios ferroviarios prestados por trenes históricos en lo relativo a:\na) sus condiciones de circulación sobre la Red Ferroviaria de Interés General,\nb) la autorización, modificación y mantenimiento de los vehículos históricos que los compongan,\nc) régimen de personal y de las entidades que presten dichos servicios, así como de las dedicadas al mantenimiento de los vehículos.\n2. Esta orden es de aplicación a los trenes históricos que circulen sobre la Red Ferroviaria de Interés General, tal y como se definen en la disposición adicional sexta de la Ley 38/2015, de 29 de septiembre, del sector ferroviario. Estos servicios tendrán la consideración de no comerciales, de carácter ocasional o circularán solo durante determinadas temporadas al año. El propio desplazamiento de los citados vehículos constituye un medio para la correcta…"
+    }
+  }
 }

@@ -77,5 +77,21 @@
       ]
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "concesión directa: la da la Administración del Estado (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 44,
+      "texto": "1. Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, para la financiación de actividades locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible del área de influencia del Espacio Natural de Doñana.\n2. El ámbito de aplicación de este real decreto son los términos municipales de Moguer y Palos de la Frontera, municipios del área de influencia del Espacio Natural de Doñana que cuentan con asentamientos de personas temporeras agrícolas."
+    }
+  }
 }

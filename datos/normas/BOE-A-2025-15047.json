@@ -92,5 +92,21 @@
       "id": "BOE-A-2007-8713",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Illes Balears)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 101,
+      "texto": "Esta ley será aplicable, con el alcance que se prevé, tanto en el ámbito del sector público de la comunidad autónoma de las Illes Balears como en el ámbito del sector privado, y tendrá por destinatarios finales los ciudadanos y las ciudadanas de la comunidad autónoma de las Illes Balears."
+    }
+  }
 }

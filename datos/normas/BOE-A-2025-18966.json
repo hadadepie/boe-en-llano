@@ -197,5 +197,21 @@
       "bloques": [],
       "recortado": false
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Castilla-La Mancha)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 577,
+      "texto": "El presente título tiene por objeto regular el régimen jurídico sancionador derivado del incumplimiento de las obligaciones contenidas en el capítulo II del título III, relativo a las declaraciones responsables y a las comunicaciones, así como a las previstas en el título IV por parte de las entidades colaboradoras de la Administración regional."
+    }
+  }
 }

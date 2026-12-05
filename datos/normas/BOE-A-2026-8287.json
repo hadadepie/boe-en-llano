@@ -79,5 +79,21 @@
       "id": "BOE-A-2019-2861",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 19,
+      "texto": "1.1 Las instrucciones contenidas en esta resolución son de aplicación a todos los empleados y empleadas públicos al servicio de:"
+    }
+  }
 }

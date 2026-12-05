@@ -88,5 +88,37 @@
       "id": "BOE-A-2014-11494",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.30.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 17,
+      "texto": "Lo previsto en este real decreto será de aplicación a los programas de formación a los que se refiere el artículo 135.6 de la Ley Orgánica 2/2006, de 3 de mayo, así como a los programas de formación sobre el desarrollo de la función directiva establecidos en el artículo 135.1 de dicha ley, con validez en todo el territorio nacional cuya superación deberá ser tenida en cuenta como mérito en los procesos de selección de los directores o directoras o podrá considerarse como requisito para la participación en el concurso de méritos para ser persona candidata a director o directora, de acuerdo con lo dispuesto en el artículo siguiente y en el artículo 134.1.c) de la Ley Orgánica 2/2006, de 3 de mayo."
+    }
+  }
 }

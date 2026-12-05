@@ -74,5 +74,31 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida",
+      "reglas": [
+        "149.1.30.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 18,
+      "texto": "El programa formativo, los criterios de evaluación de sus especialistas en formación, así como los requisitos de acreditación de las unidades docentes serán de aplicación a las personas especialistas en formación de la especialidad de Medicina Intensiva que se incorporen a su plaza en formación en unidades docentes de dicha especialidad a partir de la entrada en vigor de la presente orden."
+    }
+  }
 }

@@ -50,5 +50,17 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "caso_concreto",
+      "motivo": "decisión sobre una persona o entidad con nombre (según el título)",
+      "texto": "A una persona o entidad concreta"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "la decide un órgano del Estado sobre un caso concreto",
+      "texto": "El Estado"
+    }
+  }
 }

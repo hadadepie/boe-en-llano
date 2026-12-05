@@ -67,5 +67,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 23,
+      "texto": "1. La presente resolución resulta de aplicación a las diligencias de embargo de créditos derivados del cobro mediante TPV, emitidas por medios informáticos y telemáticos por la Agencia Tributaria."
+    }
+  }
 }

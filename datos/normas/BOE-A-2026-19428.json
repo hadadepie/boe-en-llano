@@ -73,5 +73,23 @@
       "id": "BOE-A-2018-3361",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Extremadura)",
+      "texto": "La comunidad autónoma"
+    },
+    "titulo_competencial": {
+      "texto": "1. Este decreto-ley se dicta al amparo de lo dispuesto en el artículo 9.1.16 del Estatuto de Autonomía de Extremadura que atribuye a la Comunidad Autónoma, la competencia exclusiva en materia de comercio interior, dentro de la unidad de mercado y de conformidad con la legislación mercantil, incluyendo la regulación y el régimen de control administrativo de las actividades y equipamientos comerciales, en particular de las grandes superficies, así como de las ferias y mercados no internacionales.\nAsimismo, el artículo 9.1.18 del citado Estatuto reconoce a la Comunidad Autónoma la competencia exclusiva en materia de consumo, así como en la regulación de las medidas de prevención, protección y defensa de los consumidores y usuarios, todo ello en los términos de lo dispuesto en los artículos 38, 131 y 149.1.13.ª de la Constitución Española, sin perjuicio de la política general de precios y de la legislación sobre defensa de la competencia.",
+      "reglas": [
+        "149.1.13.ª"
+      ]
+    }
+  }
 }

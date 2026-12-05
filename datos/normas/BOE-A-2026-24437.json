@@ -1878,5 +1878,21 @@
       "texto": "Desde 1 de enero de 2027 hasta la aprobación de la Ley de Presupuestos Generales del Estado para el año 2027 al objeto de reforzar el Sistema Español de Ciencia Tecnología e Innovación, se concede un crédito extraordinario en el presupuesto de 2027 de la sección 28 «Ministerio de Ciencia, Innovación y Universidades», Servicio 06 «Secretaría General de Investigación», Programa 463B «Fomento y coordinación de la investigación científica y técnica», capítulo 6 «inversiones reales», concepto 640 «Gastos en inversiones de carácter inmaterial», que se financiará de conformidad con lo establecido en el artículo 59 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria por importe de 1.200 millones de euros."
     }
   ],
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 372,
+      "texto": "1. La contratación indefinida, por empresas dedicadas a actividades de investigación y desarrollo e innovación tecnológica, entendiendo como tales las actividades descritas respectivamente en el artículo 35.1.a) y 35.2.a) de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades, de personal para la realización con carácter exclusivo y por la totalidad de su tiempo de trabajo dará lugar, durante un máximo de cinco años, a una bonificación del 40 por ciento de la aportación empresarial a la cotización a la Seguridad Social por contingencias comunes."
+    }
+  }
 }

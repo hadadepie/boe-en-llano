@@ -5190,5 +5190,53 @@
       "bloques": [],
       "recortado": false
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida; 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.30.ª",
+        "149.1.7.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "1. El presente real decreto se dicta al amparo de las competencias que corresponden al Estado conforme al artículo 149.1.1.ª de la Constitución Española, que atribuye al Estado la regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales, y al artículo 149.1.30.ª de la Constitución Española, en relación con la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y con las normas básicas para el desarrollo del artículo 27 de la Constitución Española.\n2. Asimismo, las previsiones relativas a la formación vinculada a personas trabajadoras, a la cualificación y recualificación de las personas trabajadoras, a la formación en empresa u organismo equiparado, a los centros asociados para la impartición de ofertas de grados A, B y C vinculadas a la población activa, a los Centros de Referencia Nacional y a la conexión del Sistema de Formación Profesional con el tejido productivo, se dictan al amparo del artículo 149.1.7.ª de la Constitución Española, que atribuye al Estado la competencia en materia de legislación laboral, sin perjuicio de su ejecución por los órganos de las comunidades autónomas.\n3. Las modificaciones introducidas por las disposiciones finales primera, segunda y tercera se amparan en los títulos competenciales que corresponden a las normas objeto de modificación, en los términos expresados en dichas disposiciones y en la normativa básica estatal aplicable.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.30.ª",
+        "149.1.7.ª"
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 593,
+      "texto": "1. Este real decreto tiene por objeto regular los Centros de Referencia Nacional en el ámbito de la formación profesional y la Red de Centros de Referencia Nacional, de conformidad con lo previsto en la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional.\n2. La colaboración entre la Administración General del Estado y las administraciones autonómicas o locales titulares de centros que puedan ser calificados como Centros de Referencia Nacional se articulará mediante los correspondientes convenios. Cuando se trate de centros de titularidad de la Administración General del Estado, dicha colaboración se formalizará mediante el acuerdo o instrumento que proceda de acuerdo con la normativa aplicable.»"
+    }
+  }
 }

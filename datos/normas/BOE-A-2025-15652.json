@@ -141,5 +141,50 @@
       "id": "BOE-A-1991-628",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.15.ª (fomento y coordinación general de la investigación): depende, porque el Estado fomenta y coordina; en la práctica las comunidades también investigan y financian; 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.15.ª",
+        "149.1.16.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.15.ª",
+          "materia": "fomento y coordinación general de la investigación",
+          "reparto": "depende",
+          "matiz": "el Estado fomenta y coordina; en la práctica las comunidades también investigan y financian"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "La presente ley se dicta al amparo de lo establecido en el artículo 149, apartado 1, numerales 15.ª y 16.ª de la Constitución Española, que atribuyen al Estado, respectivamente, la competencia exclusiva en materia de fomento y coordinación general de la investigación científica y técnica y las bases y coordinación general de la sanidad.\nLa disposición adicional primera se dicta de acuerdo con lo establecido en el artículo 149, apartado 1, numerales 16.ª y 23.ª de la Constitución Española, que atribuyen al Estado, respectivamente, la competencia exclusiva sobre las bases y coordinación general de la sanidad y sobre la legislación básica sobre protección del medio ambiente.",
+      "reglas": [
+        "149.1.15.ª",
+        "149.1.16.ª",
+        "149.1.23.ª"
+      ]
+    }
+  }
 }

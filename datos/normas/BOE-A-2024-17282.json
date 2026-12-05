@@ -82,5 +82,31 @@
       "id": "BOE-A-2018-9031",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida",
+      "reglas": [
+        "149.1.7.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 14,
+      "texto": "Esta orden tiene por objeto el desarrollo reglamentario del Real Decreto 292/2018, de 18 de mayo, por el que se regula el procedimiento de acceso y el régimen de prestación de la formación profesional marítima y sanitaria del Instituto Social de la Marina, en relación con la emisión de diplomas, las solicitudes para acceder a la formación y el reembolso de los gastos por desplazamiento, alojamiento y manutención de alumnos."
+    }
+  }
 }

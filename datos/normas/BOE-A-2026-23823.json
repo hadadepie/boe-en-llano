@@ -61,5 +61,17 @@
       "texto": "La presente resolución entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado»."
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "precios de venta al público que deben aplicar los expendedores de tabaco (lectura del epígrafe del BOE; quien compra solo paga ese precio)",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  }
 }

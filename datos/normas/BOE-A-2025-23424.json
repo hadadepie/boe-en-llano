@@ -63,5 +63,17 @@
       "id": "BOE-A-1985-18952",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Aragón)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

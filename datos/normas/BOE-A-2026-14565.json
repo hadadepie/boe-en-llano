@@ -70,5 +70,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Extremadura)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 67,
+      "texto": "El presente decreto-ley será de aplicación a las personas que tengan fijada su residencia administrativa en el ámbito territorial de la Comunidad Autónoma de Extremadura y que, conforme a la normativa vigente, tengan reconocida la situación de dependencia en Grado III (Gran Dependencia)."
+    }
+  }
 }

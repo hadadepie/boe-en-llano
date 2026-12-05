@@ -61,5 +61,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Illes Balears)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 22,
+      "texto": "Tienen derecho a formar parte del Colegio Oficial de Economistas de las Illes Balears todas las personas que, reuniendo los requisitos para ello, formaban parte de los correspondientes colegios fusionados en el momento de la entrada en vigor de esta ley, así como las personas que con posterioridad se incorporen al colegio en cumplimiento de los requisitos exigidos para la colegiación."
+    }
+  }
 }

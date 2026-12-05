@@ -67,5 +67,21 @@
       "id": "BOE-A-2023-10876",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Aragón)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 74,
+      "texto": "Esta ley será de aplicación, en los términos y con el alcance que en la misma se determina, a los entes del sector público autonómico y local de la Comunidad Autónoma de Aragón que tengan la condición de poder adjudicador.»"
+    }
+  }
 }

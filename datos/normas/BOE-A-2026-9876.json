@@ -62,5 +62,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 23,
+      "texto": "1. El presente acuerdo establece las normas y procedimientos para la protección de la información clasificada que se proporcione o se divulgue, en un contexto de seguridad industrial o de defensa, por una Parte a la otra Parte, o por una Parte a un contratista de la otra Parte, o bien por un contratista de una Parte a un contratista de la otra Parte.\n2. El presente acuerdo no puede interpretarse en el sentido de que obliga a una Parte a proporcionar o divulgar información clasificada."
+    }
   }
 }

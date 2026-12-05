@@ -144,5 +144,53 @@
       "id": "BOE-A-1882-6036",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Orgánica)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.5.ª (Administración de Justicia): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios materiales y el personal de la justicia; 149.1.6.ª (legislación mercantil, penal, penitenciaria y procesal): depende, porque el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.5.ª",
+        "149.1.6.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.5.ª",
+          "materia": "Administración de Justicia",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar los medios materiales y el personal de la justicia"
+        },
+        {
+          "regla": "149.1.6.ª",
+          "materia": "legislación mercantil, penal, penitenciaria y procesal",
+          "reparto": "depende",
+          "matiz": "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 43,
+      "texto": "El derecho de defensa comprende el conjunto de facultades y garantías, reconocidas en el ordenamiento jurídico, que permiten a todas las personas, físicas y jurídicas, proteger y hacer valer, con arreglo a un procedimiento previamente establecido, sus derechos, libertades e intereses legítimos en cualquier tipo de controversia ante los tribunales y administraciones públicas, incluidas las diligencias de investigación del Ministerio Fiscal, o en los medios adecuados de solución de controversias regulados en la normativa de aplicación."
+    }
+  }
 }

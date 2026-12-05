@@ -77,5 +77,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "concesión directa: la da la Administración del Estado (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 32,
+      "texto": "1. El ámbito de aplicación de este real decreto se extiende a los municipios de las comunidades autónomas de Andalucía y Extremadura que figuran en el anexo I, conforme a la determinación realizada por la Comisión de Evaluación prevista en el artículo 7.2 del Real Decreto-ley 5/2026, de 17 de febrero, en función de la magnitud de daños provocados por la catástrofe sobre las infraestructuras, equipamientos o instalaciones y servicios de las entidades locales afectadas; la existencia de una situación financiera que ponga en riesgo su capacidad para hacer frente a su reconstrucción; o que se haya producido su evacuación.\n2. Respecto a su ámbito temporal, darán derecho a las subvenciones previstas en este real decreto los contratos que se inicien dentro de los doce meses siguientes a la fecha de resolución de concesión de las subvenciones."
+    }
+  }
 }

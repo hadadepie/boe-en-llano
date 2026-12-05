@@ -107,5 +107,44 @@
       "id": "BOE-A-2009-8731",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida; 149.1.22.ª (aguas y electricidad que pasan de una comunidad a otra): del Estado; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.18.ª",
+        "149.1.22.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.22.ª",
+          "materia": "aguas y electricidad que pasan de una comunidad a otra",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 36,
+      "texto": "El ámbito de aplicación de la orden corresponde a las cuencas hidrográficas cuya gestión compete a la Administración General del Estado, a todas las captaciones de aprovechamientos, retornos y vertidos, cualquiera que sea su título jurídico habilitante, sus características técnicas, su tamaño y la finalidad."
+    }
+  }
 }

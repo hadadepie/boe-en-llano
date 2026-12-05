@@ -70,5 +70,21 @@
       "id": "BOE-A-2020-15876",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 38,
+      "texto": "1. Este real decreto es aplicable durante el periodo de comercio 2021-2030 a las instalaciones fijas ubicadas en España incluidas en el régimen de comercio de derechos de emisión de la Unión Europea de conformidad con la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero y su normativa de desarrollo, así como en la normativa de la Unión Europea, excepto aquéllas que se encuentren excluidas de conformidad con la disposición adicional cuarta de la citada ley, con el Real Decreto 18/2019, de 25 de enero, por el que se desarrollan aspectos relativos a la aplicación del régimen de comercio de derechos de emisión de gases de efecto invernadero en el periodo 2021-2030 y con el Real Decreto 203/2024, de 27 de febrero, por el que se desarrollan aspectos relativos a la asignación gratuita de derechos de emisión para los…"
+    }
+  }
 }

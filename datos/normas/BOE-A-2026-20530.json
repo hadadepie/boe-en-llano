@@ -79,5 +79,31 @@
       ]
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida",
+      "reglas": [
+        "149.1.23.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 32,
+      "texto": "Esta orden tiene por objeto determinar la información del Registro de producción y gestión de residuos que puede hacerse pública de conformidad con lo dispuesto en el artículo 63.1 de la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular, y su normativa de desarrollo, garantizándose la confidencialidad de los datos proporcionados que puedan considerarse secreto comercial conforme a la normativa de aplicación."
+    }
+  }
 }

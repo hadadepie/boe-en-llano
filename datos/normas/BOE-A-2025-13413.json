@@ -90,5 +90,31 @@
       "id": "BOE-A-2018-15734",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida",
+      "reglas": [
+        "149.1.23.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 34,
+      "texto": "Este real decreto se aplica a las cinco demarcaciones marinas españolas: noratlántica, sudatlántica, Estrecho y Alborán, levantino-balear y canaria, definidas en el artículo 6.2 de la Ley 41/2010, de 29 de diciembre, y en los términos estipulados en el artículo 2 de dicha Ley."
+    }
+  }
 }

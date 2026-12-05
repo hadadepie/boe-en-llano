@@ -107,5 +107,33 @@
       "id": "BOE-A-2003-19281",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.17.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 20,
+      "texto": "1. El ámbito de aplicación de esta orden se extiende a las personas que, con anterioridad a las fechas indicadas en el apartado 2 de este artículo, hubieran realizado las prácticas formativas que se determinan en el apartado 1 de la disposición adicional quincuagésima segunda del texto refundido de la Ley General de la Seguridad Social:\na) Como alumnos universitarios, tanto para la obtención de las titulaciones oficiales correspondientes como para la obtención de títulos propios de las universidades, ya sea un máster de formación permanente, un diploma de especialización o un diploma de experto.\nb) Como alumnos de formación profesional, salvo cuando las prácticas se hubieran prestado en el régimen de formación profesional intensiva.\nc) Como alumnos de enseñanzas artísticas superiores, enseñanzas artísticas profesionales y enseñanzas deportivas del sistema educativo.\n2. En el caso de…"
+    }
+  }
 }

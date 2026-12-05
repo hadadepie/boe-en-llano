@@ -58,14 +58,15 @@ Casos dudosos vistos al revisar muestras:
 | Valor | Texto propuesto | Normas | Regla |
 |---|---|---:|---|
 | `comunidad` | La comunidad autónoma | 567 | origen «Autonómico» (la norma es de la propia comunidad) |
-| `estado` | El Estado | 750 | concesión directa de una ayuda (402); organización del Estado o su gasto (277); caso concreto (5); autoorganización, arts. 97 o 103 CE (4); título competencial solo con reglas «Estado» de la tabla |
+| `estado` | El Estado | 751 | concesión directa de una ayuda (402); organización del Estado o su gasto (277); caso concreto (5); autoorganización, arts. 97 o 103 CE (4); título competencial solo con reglas «Estado» de la tabla |
 | `compartida` | El Estado fija lo común; las comunidades lo desarrollan o lo aplican | 174 | la norma dice que es básica (25) o su título cita solo reglas «Compartida» de la tabla |
-| `depende` | Depende de la parte de la norma o de la comunidad | 375 | su título cita solo reglas «Depende» (203) o reglas de reparto distinto (172). El motivo dice cada regla con su reparto y su matiz, y lleva el aviso «Es nuestra lectura del artículo 149…» |
-| `sin_dato` | Sin dato | 1.977 | no es una norma que se aplique por sí misma: correcciones, tribunales, avisos, tratados (865); la norma no dice con qué competencia se dicta (1.108); cita solo una ley, no la Constitución (4) |
+| `depende` | Depende de la parte de la norma o de la comunidad | 373 | su título cita solo reglas «Depende» (203) o reglas de reparto distinto (170). El motivo dice cada regla con su reparto y su matiz, y lleva el aviso «Es nuestra lectura del artículo 149…» |
+| `sin_dato` | Sin dato | 1.978 | no es una norma que se aplique por sí misma: correcciones, tribunales, avisos, tratados (865); la norma no dice con qué competencia se dicta (1.108); cita solo una ley, no la Constitución (4) |
 
-Cifras del 05/12/2026; antes de las decisiones eran `estado` 821 y `compartida` 478, sin `depende`.
+Cifras del 05/12/2026, al conectar la web (el bloque competencial ya no sigue por el preámbulo: 3 normas cambian); antes
+de las decisiones eran `estado` 821 y `compartida` 478, sin `depende`.
 
-De las 2.411 normas **estatales** que se aplican por sí mismas, 1.299 (54 %) tienen respuesta y 1.112 quedan sin dato,
+De las 2.411 normas **estatales** que se aplican por sí mismas, 1.298 (54 %) tienen respuesta y 1.113 quedan sin dato,
 casi todas porque no traen título competencial: resoluciones (533), órdenes (354), reales decretos (177). El título
 competencial lo traen casi todos los reales decretos-ley (75 de 76) y reales decretos (766 de 1.071), pocas órdenes
 (180 de 641) y casi ninguna resolución (2 de 621). De las 21 leyes estatales ordinarias del periodo, 16 lo traen.
@@ -82,6 +83,11 @@ Casos dudosos:
 - **Ayuntamientos**: no hay ninguna señal fiable en los metadatos ni en el título competencial (el 149.1 no habla de
   ellos; sus competencias salen de la Ley de Bases de Régimen Local, arts. 25 y 26). No se propone valor
   «ayuntamientos» automático: va al explicador «¿Quién decide qué?», escrito a mano.
+
+Límite conocido (05/12/2026): la disposición del título competencial se lee entera solo mientras sus apartados siguen
+hablando de la competencia («amparo», «149.», «se dicta», «básica»); un apartado intermedio sin esas palabras («2. Lo
+dispuesto en el apartado anterior no afecta a…») la corta. Se hace así para no seguir por el preámbulo cuando la frase
+está allí (`competencias._CONTINUA`).
 
 Fallos del extractor existente que se habían visto (corregidos el 05/12/2026, decisión 8): no lee «149.1.21.º» (con
 º en vez de ª) ni «artículo 149, apartado 1, numerales 15.ª y 16.ª». `competencias.reglas_149` sí los lee, pero el campo
@@ -146,7 +152,7 @@ artículo 149…»).
    también para ayudas que gestiona él mismo». No se elige entre «compartida» y «sin dato»: se dice que depende y
    por qué. 31 normas la tienen como única regla.
 3. **Mezclas**: no se resumen en una casilla. Si el título cita reglas de reparto distinto, sale «Depende» y el
-   motivo enumera cada regla con el suyo: 172 normas. Son más que las 97 mezclas del 29/11 porque ahora cuenta
+   motivo enumera cada regla con el suyo: 170 normas. Son más que las 97 mezclas del 29/11 porque ahora cuenta
    también una regla «Depende» junto a otra «Estado» o «Compartida».
 4. **Reglas [interpretación]**: categoría propia, «Depende», con su nota como matiz en el motivo (las notas que hablaban de comunidades concretas, 5.ª, 6.ª, 21.ª y 29.ª, se
    han dejado en lo que dicen la Constitución y los estatutos, sin nombres ni cifras sin fuente) y el aviso de

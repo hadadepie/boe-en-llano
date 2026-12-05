@@ -4,6 +4,14 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 05/12/2026
+**Fase 2 en la web: «¿A quién obliga y quién la aplica?»**, pregunta nueva de la ficha en dos capas (lo esencial;
+en el detalle, el motivo, el «Ámbito de aplicación» copiado, cada regla del 149 con su matiz, el aviso de «depende» y
+«Lo que este dato no dice»). `boe.guardar.derivados_de_texto` calcula el campo `competencias` (también en la Action)
+y `exportar` lo lleva al detalle de cada ficha. «¿Con qué competencia?» copia la disposición entera cuando sigue en
+más apartados (60 normas; antes solo el primero). El bloque competencial ya no sigue por el preámbulo (3 normas
+cambian: `estado` 751, `depende` 373, `sin_dato` 1.978). `completar_textos_oficiales` conserva el orden de las claves.
+Método en «Cómo se ha hecho» (`#competencias`) y novedad en «Correcciones».
+
 **Fase 2, decisiones de la autora sobre competencias** (`docs/borrador-competencias.md`, apartado 5; aún sin
 conectar a la web). Criterio: la opción más neutra, dejando ver que puede haber ambigüedad. «¿Quién la aplica?» tiene
 un valor nuevo, `depende`, para las 14 reglas del 149 marcadas [interpretación] (con su matiz en el motivo y el aviso

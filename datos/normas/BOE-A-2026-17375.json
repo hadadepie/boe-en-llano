@@ -67,5 +67,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 26,
+      "texto": "1. Los controles fronterizos se aplicarán en los aeropuertos y puertos españoles respecto de:\na) Los vuelos de pasajeros cuyo último aeropuerto de salida antes de su llegada a territorio español se encuentre situado en la República Italiana.\nb) Los buques, transbordadores y demás servicios de transporte marítimo de pasajeros cuyo último puerto de salida antes de su llegada a territorio español se encuentre situado en la República Italiana.\n2. Los controles se practicarán respecto de todas las personas que crucen las fronteras interiores aéreas o marítimas afectadas, con independencia de su nacionalidad, aplicándose a cada una de ellas el régimen de comprobación correspondiente a su estatuto jurídico y, en particular, a su condición de persona beneficiaria o no del derecho a la libre circulación con arreglo al Derecho de la Unión Europea.\n3. Quedan excluidos del ámbito de aplicación de…"
+    }
+  }
 }

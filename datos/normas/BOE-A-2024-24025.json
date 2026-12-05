@@ -72,5 +72,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 2113,
+      "texto": "1. Salvo que expresamente se disponga lo contrario en este Acuerdo, las disposiciones de este Título se aplicarán a cualquier controversia relativa a la interpretación y aplicación de este Acuerdo, en particular cuando una Parte considere que una medida adoptada por otra Parte es o podría ser incompatible con las obligaciones de este Acuerdo.\n2. Este Título no se aplicará a controversias entre los Países Andinos signatarios."
+    }
   }
 }

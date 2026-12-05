@@ -108,5 +108,53 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.3.ª (relaciones internacionales): del Estado; 149.1.4.ª (defensa y Fuerzas Armadas): del Estado; 149.1.10.ª (aduanas, aranceles y comercio exterior): del Estado; 149.1.27.ª (normas básicas de prensa, radio, televisión y medios de comunicación): compartida; 149.1.29.ª (seguridad pública (con las policías autonómicas)): depende, porque es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.3.ª",
+        "149.1.4.ª",
+        "149.1.10.ª",
+        "149.1.27.ª",
+        "149.1.29.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.3.ª",
+          "materia": "relaciones internacionales",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.4.ª",
+          "materia": "defensa y Fuerzas Armadas",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.10.ª",
+          "materia": "aduanas, aranceles y comercio exterior",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.27.ª",
+          "materia": "normas básicas de prensa, radio, televisión y medios de comunicación",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.29.ª",
+          "materia": "seguridad pública (con las policías autonómicas)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    }
+  }
 }

@@ -78,5 +78,21 @@
       "id": "BOE-A-2003-10296",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 103,
+      "texto": "1. Esta ley es de aplicación a las personas usuarias de los perros de asistencia definidos en el artículo 3, en cualquiera de las modalidades previstas en el artículo 4, que se encuentren en el ámbito territorial de la Comunitat Valenciana.\n2. También resultará de aplicación a las entidades de adiestramiento que ejercen su actividad en la Comunitat Valenciana, así como a las personas instructoras de perros de asistencia, adiestradoras y educadoras de cachorros definidos en el artículo 3, dentro del ámbito territorial de la misma.\n3. Esta ley no será aplicable a los supuestos que a continuación se indican:\na) La utilización de perros en actividades de terapia asistida con animales.\nb) La utilización de perros en proyectos de atención o tratamiento a personas víctimas de violencia sobre la mujer o de otros delitos, personas en situación de riesgo o exclusión social o personas mayores."
+    }
+  }
 }

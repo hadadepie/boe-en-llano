@@ -98,5 +98,21 @@
       "id": "BOE-A-1993-13993",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Foral)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 52,
+      "texto": "1. La presente ley foral tiene por objeto proteger, conservar, fomentar y ordenar el aprovechamiento de los recursos piscícolas, así como la conservación y recuperación de los ecosistemas asociados a dichos recursos de la Comunidad Foral de Navarra, de acuerdo con criterios de sostenibilidad.\n2. La presente ley foral no será de aplicación a la producción comercial pesquera."
+    }
+  }
 }

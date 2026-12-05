@@ -87,5 +87,37 @@
       "id": "BOE-A-2010-20147",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.30.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "titulo_competencial": {
+      "texto": "El presente real decreto tiene carácter de normativa básica y se dicta al amparo de lo dispuesto en el artículo 149.1.30.ª de la Constitución Española, que atribuye al Estado la competencia para dictar normas básicas para el desarrollo del artículo 27 de la misma, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.\nQueda exceptuada del carácter básico la regulación prevista en el capítulo XII del Estatuto que se aprueba.",
+      "reglas": [
+        "149.1.30.ª"
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 62,
+      "texto": "1. El objeto del presente Estatuto del Estudiantado Universitario es el desarrollo de los derechos y deberes del estudiantado universitario establecidos en el título VIII y en el artículo 17, así como en los artículos 31 a 34 y en el 36 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario.\n2. El presente Estatuto del Estudiantado Universitario se aplica en todo el sistema universitario español, es decir, a todo el estudiantado de las universidades públicas y privadas españolas, tanto de los centros propios como de los centros adscritos y de los centros de formación permanente dependientes de aquellas, indistintamente de la modalidad de impartición de la docencia. También se aplica en centros propios o adscritos de universidades españolas ubicados en el extranjero."
+    }
+  }
 }

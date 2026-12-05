@@ -252,5 +252,21 @@
       "id": "BOE-A-2008-11587",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 1824,
+      "texto": "1. Las previsiones contenidas en este capítulo serán de aplicación:\na) A La Administración general de la Comunidad Autónoma de Galicia y a las entidades instrumentales de su sector público.\nb) A las entidades que integran la Administración local en el ámbito territorial de la Comunidad Autónoma de Galicia.\nc) A las universidades del Sistema Universitario de Galicia y a las entidades vinculadas o dependientes de ellas.\nd) Al Parlamento de Galicia, al Consejo Consultivo, al Valedor del Pueblo, al Consejo de Cuentas, al Consejo Económico y Social, al Consejo Gallego de Relaciones Laborales y al Consejo de la Cultura Gallega."
+    }
+  }
 }

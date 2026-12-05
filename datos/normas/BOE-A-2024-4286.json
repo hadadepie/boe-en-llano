@@ -76,5 +76,21 @@
     ],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 38,
+      "texto": "Estas normas serán de aplicación a los procesos de aseguramiento de la calidad de la enseñanza en las Fuerzas Armadas y a los procesos de evaluación de las competencias profesionales adquiridas. Los modelos relacionados con estos procesos y sus guías, serán definidos en la correspondiente instrucción."
+    }
+  }
 }

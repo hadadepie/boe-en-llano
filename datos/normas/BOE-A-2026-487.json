@@ -200,5 +200,21 @@
       "id": "BOE-A-2019-5577",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Illes Balears)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 367,
+      "texto": "1. Este título es de aplicación a las infraestructuras o los equipamientos públicos que sean promovidos, financiados o desarrollados por la Administración de la Comunidad Autónoma de las Illes Balears o los entes del sector público autonómico, así como los consejos insulares o el sector público insular.\n2. Dado el régimen jurídico especial de los municipios de Palma e Ibiza establecido por la Ley 23/2006, de 20 de diciembre, de capitalidad de Palma, y por la Ley 16/2019, de 8 de abril, del estatuto especial de capitalidad de la ciudad de Ibiza, los ayuntamientos respectivos, mediante un acuerdo de la junta de gobierno local, pueden solicitar directamente al Gobierno de las Illes Balears a través de la consejería competente por razón de la materia, que una inversión que el ayuntamiento o un ente del sector público que dependa de ellos pretenda llevar a cabo en terrenos, infraestructuras…"
+    }
+  }
 }

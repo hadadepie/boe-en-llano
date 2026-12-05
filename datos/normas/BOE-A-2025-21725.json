@@ -155,5 +155,134 @@
       "id": "BOE-A-2015-7730",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.6.ª (legislación mercantil, penal, penitenciaria y procesal): depende, porque el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado; 149.1.8.ª (legislación civil (con los derechos civiles forales o especiales)): depende, porque es del Estado, pero las comunidades con derecho civil propio legislan sobre él; 149.1.11.ª (sistema monetario; bases de la ordenación del crédito, la banca y los seguros): depende, porque lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.14.ª (Hacienda general y deuda del Estado): del Estado; 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida; 149.1.21.ª (transportes de más de una comunidad, tráfico, correos y telecomunicaciones): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida; 149.1.24.ª (obras públicas de interés general o de más de una comunidad): del Estado; 149.1.29.ª (seguridad pública (con las policías autonómicas)): depende, porque es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos; 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida; 149.2 (el servicio de la cultura): depende, porque el Estado y las comunidades tienen competencia sobre la cultura a la vez. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.6.ª",
+        "149.1.8.ª",
+        "149.1.11.ª",
+        "149.1.13.ª",
+        "149.1.14.ª",
+        "149.1.17.ª",
+        "149.1.18.ª",
+        "149.1.21.ª",
+        "149.1.23.ª",
+        "149.1.24.ª",
+        "149.1.29.ª",
+        "149.1.30.ª",
+        "149.2"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.6.ª",
+          "materia": "legislación mercantil, penal, penitenciaria y procesal",
+          "reparto": "depende",
+          "matiz": "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado"
+        },
+        {
+          "regla": "149.1.8.ª",
+          "materia": "legislación civil (con los derechos civiles forales o especiales)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero las comunidades con derecho civil propio legislan sobre él"
+        },
+        {
+          "regla": "149.1.11.ª",
+          "materia": "sistema monetario; bases de la ordenación del crédito, la banca y los seguros",
+          "reparto": "depende",
+          "matiz": "lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.14.ª",
+          "materia": "Hacienda general y deuda del Estado",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.21.ª",
+          "materia": "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.24.ª",
+          "materia": "obras públicas de interés general o de más de una comunidad",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.29.ª",
+          "materia": "seguridad pública (con las policías autonómicas)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos"
+        },
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.2",
+          "materia": "el servicio de la cultura",
+          "reparto": "depende",
+          "matiz": "el Estado y las comunidades tienen competencia sobre la cultura a la vez"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto-ley se dicta al amparo de lo establecido en las reglas 1.ª, 6.ª, 8.ª, 11.ª 13.ª, 14.ª, 17.ª, 18.ª, 21.ª, 23.ª, 24.ª 29. ª y 30.ª del artículo 149.1 de la Constitución Española, que atribuyen al Estado, respectivamente, las competencias exclusivas en materia de regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales; legislación mercantil; legislación civil, sin perjuicio de la conservación, modificación y desarrollo por las Comunidades Autónomas de los derechos civiles, forales o especiales, allí donde existan; bases de la ordenación de crédito, banca y seguros; bases y coordinación de la planificación general de la actividad económica; hacienda general y Deuda del Estado; legislación básica y régimen económico de la Seguridad Social, sin perjuicio de la ejecución de sus servicios por las Comunidades Autónomas; las bases del régimen jurídico de las Administraciones públicas y del régimen estatutario de sus funcionarios que, en todo caso, garantizarán a los administrados un tratamiento común ante ellas; el procedimiento administrativo común, sin perjuicio de las especialidades derivadas de la organización propia de las Comunidades Autónomas; el tráfico y circulación de vehículos a motor; legislación básica sobre protección del medio ambiente, sin perjuicio de las facultades de las Comunidades Autónomas de establecer normas adicionales de protección; obras públicas de interés general; seguridad pública, sin perjuicio de la posibilidad de creación de policías por las Comunidades Autónomas en la forma que se establezca en los respectivos Estatutos en el marco de lo que disponga una ley orgánica; y la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.\nEl capítulo V de este real decreto-ley se dicta al amparo del artículo 149.2 de la Constitución Española, que establece que sin perjuicio de las competencias que podrán asumir las Comunidades Autónomas, el Estado considerará el servicio de la cultura como deber y atribución esencial y facilitará la comunicación cultural entre las Comunidades Autónomas, de acuerdo con ellas.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.6.ª",
+        "149.1.8.ª",
+        "149.1.11.ª",
+        "149.1.13.ª",
+        "149.1.14.ª",
+        "149.1.17.ª",
+        "149.1.18.ª",
+        "149.1.21.ª",
+        "149.1.23.ª",
+        "149.1.24.ª",
+        "149.1.29.ª",
+        "149.1.30.ª",
+        "149.2"
+      ]
+    }
+  }
 }

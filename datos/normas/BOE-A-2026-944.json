@@ -149,5 +149,21 @@
       "id": "BOE-A-1999-21488",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Andalucía)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 358,
+      "texto": "1. La presente ley será de aplicación a:\na) La Administración de la Junta de Andalucía.\nb) Las agencias administrativas, públicas empresariales y de régimen especial.\nc) Las instituciones de autogobierno de la comunidad autónoma a que se refiere el artículo 99 del Estatuto de Autonomía para Andalucía.\nd) Las entidades con régimen de independencia funcional o de especial autonomía referidas en la disposición adicional segunda de la Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía."
+    }
+  }
 }

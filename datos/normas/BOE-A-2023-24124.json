@@ -132,5 +132,21 @@
       "id": "BOE-A-1999-23410",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 88,
+      "texto": "1. La presente ley tiene por objeto establecer el régimen jurídico de los bienes y derechos que integran el patrimonio de la Comunidad Autónoma de Galicia.\n2. Esta ley será de aplicación a:\na) La Administración general de la Comunidad Autónoma de Galicia.\nb) Las entidades públicas instrumentales integrantes del sector público autonómico.\nc) Las sociedades mercantiles públicas autonómicas y las sociedades reguladas en el artículo 102.2 de la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, en lo establecido en su título IV. También será aplicable a las sociedades autonómicas del sector público lo dispuesto en la disposición adicional séptima."
+    }
+  }
 }

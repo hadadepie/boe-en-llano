@@ -101,5 +101,46 @@
       "id": "BOE-A-2003-6488",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.31.ª (estadística para fines estatales): del Estado; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.31.ª",
+        "149.1.13.ª",
+        "149.1.16.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.31.ª",
+          "materia": "estadística para fines estatales",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 32,
+      "texto": "1. Este real decreto tiene por objeto establecer disposiciones específicas para la aplicación en el Reino de España de las normas de comercialización de los huevos establecidas por el Reglamento Delegado (UE) 2023/2464 de la Comisión, de 17 de agosto de 2023, por el que se modifica el Reglamento (UE) n.º 1308/2013, del Parlamento Europeo y del Consejo, en lo que se refiere a las normas de comercialización de los huevos, el Reglamento Delegado (UE) 2023/2465 de la Comisión, de 17 de agosto de 2023, por el que se completa el Reglamento (UE) n.º 1308/2013, del Parlamento Europeo y del Consejo, en lo que se refiere a las normas de comercialización de los huevos y por el que se deroga el Reglamento (CE) n.º 589/2008 de la Comisión, y el Reglamento de Ejecución (UE) 2023/2466 de la Comisión, de 17 de agosto de 2023, por el que se establecen disposiciones de aplicación del Reglamento (UE) n.º…"
+    }
+  }
 }

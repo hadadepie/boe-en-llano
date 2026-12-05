@@ -62,5 +62,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 7,
+      "texto": "1. Esta orden tiene por objeto la creación de la Junta de contratación y de la Mesa única de contratación del Ministerio de Sanidad, así como la regulación de sus respectivos ámbitos de actuación, composiciones, funciones y regímenes de funcionamiento.\n2. Queda excluida del ámbito de actuación de dichos órganos la actividad de contratación de los organismos públicos vinculados o dependientes del Ministerio de Sanidad."
+    }
+  }
 }

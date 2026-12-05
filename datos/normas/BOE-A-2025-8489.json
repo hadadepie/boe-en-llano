@@ -98,5 +98,21 @@
       "id": "BOPV-p-2007-90050",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Decreto Legislativo)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (País Vasco)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 48,
+      "texto": "1. Esta ley tiene por objeto la regulación del régimen jurídico de las tasas y los precios públicos que se exijan por la Administración general e institucional de la Comunidad Autónoma del País Vasco.\n2. Quedan excluidos de la aplicación de esta ley los ingresos derivados de las actividades que realicen y de los servicios que presten las entidades pertenecientes al sector público de la Comunidad Autónoma del País Vasco cuando actúen según normas de derecho privado.\n3. Quedan excluidas de la aplicación de esta ley las tarifas que abonen las personas usuarias por la utilización de la obra o por la prestación del servicio a las concesionarias de obras y de servicios conforme a la legislación de contratos del sector público, que son prestaciones patrimoniales de carácter público no tributarias."
+    }
+  }
 }

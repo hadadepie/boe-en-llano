@@ -68,5 +68,60 @@
       ]
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.20.ª (marina mercante, puertos y aeropuertos de interés general, espacio aéreo): del Estado; 149.1.25.ª (bases del régimen minero y energético): compartida; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.20.ª",
+        "149.1.25.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.20.ª",
+          "materia": "marina mercante, puertos y aeropuertos de interés general, espacio aéreo",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.25.ª",
+          "materia": "bases del régimen minero y energético",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto-ley se dicta al amparo de las competencias exclusivas del Estado previstas en el artículo 149.1.13.ª y 23.ª de la Constitución, en materia de bases y coordinación de la planificación general de la actividad económica y de legislación básica sobre protección del medio ambiente, sin perjuicio de las facultades que ostentan las comunidades autónomas para establecer normas adicionales de protección y de gestión en materia de protección del medio ambiente.\nNo obstante lo anterior, aquellas materias relacionadas con el transporte marítimo y la aviación se dictan también al amparo de la competencia exclusiva del Estado prevista en el artículo 149.1.20.ª de la Constitución en materia de marina mercante y abanderamiento de buques, control del espacio aéreo, tránsito y transporte aéreo. Aquellas materias relacionadas con las entidades reguladas se dictan también al amparo de la competencia exclusiva del Estado prevista en el artículo 149.1. 25.ª de la Constitución en materia de bases de régimen minero y energético. Se exceptúa de la aplicación del título competencial de medio ambiente la disposición adicional segunda por la que se crea una comisión que ejercerá como Autoridad Nacional Designada para los enfoques de cooperación voluntaria establecidos en el artículo 6 del Acuerdo de París.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.20.ª",
+        "149.1.25.ª",
+        "149.1.23.ª"
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 487,
+      "texto": "Este capítulo será de aplicación a las emisiones, las autorizaciones de emisión de gases de efecto invernadero, la expedición y entrega de derechos de emisión, el seguimiento, la notificación y la verificación en relación con las actividades a que se refiere el anexo II bis."
+    }
+  }
 }

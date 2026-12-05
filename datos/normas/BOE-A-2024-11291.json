@@ -485,5 +485,39 @@
       "id": "BOE-A-2020-15689",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.25.ª (bases del régimen minero y energético): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.25.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.25.ª",
+          "materia": "bases del régimen minero y energético",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 35,
+      "texto": "Esta orden será de aplicación a aquellas instalaciones tipo cuyos costes de explotación dependan esencialmente del precio del combustible que se correspondan con los siguientes colectivos:\na) Instalaciones tipo del grupo a.1 definido en el artículo 2 del Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos.\nb) Instalaciones tipo correspondientes a instalaciones acogidas a la disposición transitoria primera del Real Decreto 413/2014, de 6 de junio, que hubieran estado acogidas a la disposición transitoria segunda del Real Decreto 661/2007, de 25 de mayo, por el que se regula la actividad de producción de energía eléctrica en régimen especial.\nc) Instalaciones tipo de los grupos b.6 y b.8 definidos en el artículo 2 del Real Decreto 413/2014, de 6 de junio."
+    }
+  }
 }

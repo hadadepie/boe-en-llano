@@ -77,5 +77,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 37,
+      "texto": "1. Forman parte del tercer sector social las entidades que, con independencia de su naturaleza jurídica y de acuerdo con los principios rectores del artículo 4, cumplen los siguientes requisitos:\na) Tener personalidad jurídica propia.\nb) Ser de naturaleza jurídica privada.\nc) No tener ánimo de lucro, condición que debe constar expresamente en sus estatutos, y destinar íntegramente los excedentes, si los hay, a sus fines sociales.\nd) Tener el domicilio o una sede permanente y llevar a cabo actividad en Cataluña."
+    }
+  }
 }

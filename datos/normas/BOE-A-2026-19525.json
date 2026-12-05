@@ -68,5 +68,21 @@
       "texto": "Esta resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 11,
+      "texto": "La presente resolución será de aplicación al Cuerpo Superior Jurídico de Letrados de la Administración de Justicia, personal directivo de la Administración de Justicia, quien ejerce, junto a la fe pública judicial, las funciones de organización, gestión y dirección técnico-procesal que le atribuye la Ley Orgánica del Poder Judicial."
+    }
+  }
 }

@@ -287,5 +287,40 @@
       "id": "BOE-A-1979-24394",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.16.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 24,
+      "texto": "1. Este real decreto tiene por objeto establecer la normativa básica en relación con la utilización de coadyuvantes tecnológicos, los criterios de identidad y pureza que son de aplicación a dichos coadyuvantes tecnológicos, sus condiciones de uso y las menciones que deberán figurar en el etiquetado de los mismos.\n2. La presente disposición se aplica a los coadyuvantes tecnológicos que figuran en la lista establecida en la parte B del anexo I utilizados en los procesos de obtención y elaboración de los alimentos identificados en la parte A del anexo I del mismo, tanto si se utilizan por empresas alimentarias, como en el ámbito de las colectividades o doméstico, sin perjuicio de otras normas que pudiesen resultar de aplicación sobre las condiciones para su empleo o etiquetado.\n3. Los coadyuvantes tecnológicos que no figuren en el anexo I, y que no estén contemplados en los apartados 2 y 3…"
+    }
+  }
 }

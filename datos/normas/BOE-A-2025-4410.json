@@ -82,5 +82,39 @@
       "id": "BOE-A-2015-2495",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "precios máximos que deben aplicar quienes venden estos productos (lectura del epígrafe del BOE; quien compra solo paga ese precio)",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.25.ª (bases del régimen minero y energético): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.25.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.25.ª",
+          "materia": "bases del régimen minero y energético",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 24,
+      "texto": "1. El sistema de determinación de los precios máximos de venta al público, antes de impuestos, establecido en esta orden, será de aplicación al butano comercial envasado, en envases con carga igual o superior a 8 kg e inferior a 20 kg, cuya tara sea igual o superior a 9 kg.\n2. El precio de venta al público del butano comercial envasado, en envases de tara inferior a 9 kg queda excluido del ámbito de aplicación de la presente orden, excepto para aquellos operadores al por mayor de GLP con obligación de suministro domiciliario, que no dispongan de envases con tara superior a la citada, en el correspondiente ámbito territorial, de acuerdo con lo previsto en la disposición adicional trigésima tercera de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.»"
+    }
+  }
 }

@@ -115,5 +115,42 @@
       "id": "BOE-A-2002-4919",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.20.ª (marina mercante, puertos y aeropuertos de interés general, espacio aéreo): del Estado; 149.1.29.ª (seguridad pública (con las policías autonómicas)): depende, porque es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.20.ª",
+        "149.1.29.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.20.ª",
+          "materia": "marina mercante, puertos y aeropuertos de interés general, espacio aéreo",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.29.ª",
+          "materia": "seguridad pública (con las policías autonómicas)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero el artículo permite que las comunidades creen su propia policía según sus estatutos"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.20.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de marina mercante y abanderamiento de buques.\nEl artículo tercero se ampara, además, en lo dispuesto en el artículo 149.1.29.ª de la Constitución Española, que establece la competencia exclusiva del Estado sobre seguridad pública.\nEl artículo séptimo se dicta, adicionalmente, de acuerdo con la competencia que el Estado ostenta sobre tránsito y transporte aéreo, de conformidad con el artículo 149.1.20.ª de la Constitución Española.",
+      "reglas": [
+        "149.1.20.ª",
+        "149.1.29.ª"
+      ]
+    }
+  }
 }

@@ -62,5 +62,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 7,
+      "texto": "1. La presente resolución tiene por objeto la creación de la sede electrónica de la Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte (en lo sucesivo, CELAD) de acuerdo con lo dispuesto en el artículo 38 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.\n2. El ámbito de aplicación de la sede electrónica se extiende exclusivamente a los departamentos pertenecientes a la CELAD y a la totalidad de unidades en que se estructura la CELAD para la prestación de sus servicios."
+    }
+  }
 }

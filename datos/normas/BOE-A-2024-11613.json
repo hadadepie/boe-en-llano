@@ -147,5 +147,37 @@
       "id": "BOE-A-2006-7899",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.30.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 55,
+      "texto": "1. Lo previsto en el título I de esta ley será de aplicación a las enseñanzas artísticas superiores.\n2. Lo previsto en el título II será de aplicación a las enseñanzas artísticas profesionales.\n3. Lo previsto en el título III será de aplicación tanto a las enseñanzas artísticas superiores como a las profesionales.\n4. Quedan excluidas del ámbito de aplicación de esta ley las enseñanzas de carácter artístico impartidas en el marco de la enseñanza universitaria, así como las no conducentes a titulación o acreditación académica oficial."
+    }
+  }
 }

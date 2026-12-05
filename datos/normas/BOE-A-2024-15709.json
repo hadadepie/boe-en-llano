@@ -126,5 +126,21 @@
       "id": "BOE-A-2022-4979",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Canarias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 356,
+      "texto": "1. El presente decreto-ley es aplicable a la transmisión onerosa o gratuita de las parcelas situadas en cualquier municipio de La Palma a que se refiere el artículo 4 del Decreto-ley 1/2022, de 20 de enero, de medidas urgentes en materia urbanística y económica para la construcción o reconstrucción de edificaciones destinadas a uso residencial afectadas por la erupción volcánica en la isla de La Palma."
+    }
+  }
 }

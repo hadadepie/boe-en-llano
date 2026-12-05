@@ -69,5 +69,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 192,
+      "texto": "1. Estos acuerdos administrativos establecen las modalidades prácticas de las visitas conjuntas a las que hace referencia el artículo 1, apartado 3, del anexo 22, y el artículo 265 del acuerdo entre la Unión Europea y el Reino Unido con respecto a Gibraltar."
+    }
   }
 }

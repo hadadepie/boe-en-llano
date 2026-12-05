@@ -63,5 +63,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 30,
+      "texto": "Estos perfiles serán de aplicación tanto al personal del Ministerio de Defensa y Ministerio del Interior, como al personal de otros ámbitos de las Administraciones Públicas y de la sociedad que realicen el CAEID."
+    }
+  }
 }

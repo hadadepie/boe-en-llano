@@ -106,5 +106,21 @@
       "id": "BOE-A-2015-1956",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad de Madrid)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 1440,
+      "texto": "3. Son aprobados previo informe a la Sección de Caza y Pesca Fluvial del Consejo de Medio Ambiente.\n4. En la orden de aprobación de estos planes se establecerá cuáles de sus determinaciones tendrán carácter estratégico y orientador y cuáles otras serán de obligado cumplimiento."
+    }
+  }
 }

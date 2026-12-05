@@ -92,5 +92,21 @@
       "id": "BOE-A-2012-9664",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (País Vasco)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "Esta ley será de aplicación a todas las personas con residencia efectiva en cualquiera de los municipios de la Comunidad Autónoma de Euskadi que tengan la condición de transexuales, transgénero o intersexuales de conformidad con lo dispuesto en el artículo siguiente."
+    }
+  }
 }

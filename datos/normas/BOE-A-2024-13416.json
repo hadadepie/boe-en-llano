@@ -68,5 +68,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 15,
+      "texto": "Las Partes han convenido en reconocer la educación y formación marítima, los títulos de aptitud, los refrendos, las pruebas documentales de la formación y los certificados de aptitud física para gente de mar (en lo sucesivo, los «títulos») expedidos por la otra Parte de conformidad con las disposiciones de la regla I/10 del Convenio STCW, y en cooperar en el ámbito de la formación, certificación y gestión en lo relativo a la gente de mar."
+    }
   }
 }

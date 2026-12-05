@@ -85,5 +85,38 @@
     "notas": [],
     "modifica": [],
     "despues": []
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.25.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.25.ª",
+          "materia": "bases del régimen minero y energético",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 42,
+      "texto": "1. Lo dispuesto en el presente real decreto será de aplicación a:\na) El operador del sistema.\nb) El transportista único y a los distribuidores que excepcionalmente sean titulares de instalaciones de transporte.\nc) Los distribuidores, en calidad de titulares y gestores de la red de distribución, así como los titulares de las redes de distribución cerradas previstas en el Real Decreto 314/2023, de 25 de abril, por el que se desarrolla el procedimiento y los requisitos para el otorgamiento de la autorización administrativa de las redes de distribución de energía eléctrica cerradas.\n2. Asimismo, lo dispuesto en el presente real decreto será de aplicación a las siguientes instalaciones tanto del Sistema Eléctrico Peninsular Español como del Sistema Eléctrico No Peninsular que, de conformidad con el apartado 3, tengan la consideración de nuevas instalaciones:"
+    }
   }
 }

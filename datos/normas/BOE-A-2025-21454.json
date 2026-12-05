@@ -91,5 +91,21 @@
       "id": "BOE-A-2019-1936",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Extremadura)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 45,
+      "texto": "1. Las disposiciones contenidas en esta ley serán de aplicación en Extremadura por las Administraciones públicas en el ejercicio de sus competencias.\n2. Las disposiciones de la presente ley serán de aplicación a los hechos que se hubieran cometido durante el periodo histórico comprendido entre 1931 y nuestros días."
+    }
+  }
 }

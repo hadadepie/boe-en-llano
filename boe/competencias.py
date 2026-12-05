@@ -223,6 +223,8 @@ _NO_BASICO = re.compile(r"\bno tiene(?:n)? (?:el )?car[áa]cter (?:de )?(?:legis
 # Fin del bloque de la disposición: el siguiente encabezado.
 _ENCABEZADO = re.compile(r"^(?:Disposici[óo]n|Art[íi]culo|Cap[íi]tulo|T[íi]tulo|Anexo|ANEXO)\b")
 MAX_BLOQUE = 8
+_CONTINUA = re.compile(r"amparo|149\.|t[íi]tulo competencial|se dictan? |car[áa]cter (?:de )?(?:legislaci[óo]n |norma(?:tiva)? )?b[áa]sic"
+                      r"|(?:legislaci[óo]n|normativa|norma) b[áa]sica", re.I)
 
 
 def bloque_competencial(norma, texto=None):
@@ -239,7 +241,9 @@ def bloque_competencial(norma, texto=None):
         return competencia["texto"]
     partes = [lista[i]]
     for p in lista[i + 1:i + 1 + MAX_BLOQUE]:
-        if _ENCABEZADO.match(p):
+        # Solo apartados seguidos que siguen hablando de la competencia: si la frase estaba en el preámbulo, lo
+        # siguiente es otra cosa (principios de buena regulación, «CAPÍTULO I»…).
+        if _ENCABEZADO.match(p) or not _CONTINUA.search(p):
             break
         partes.append(p)
     return "\n".join(partes)
@@ -312,9 +316,27 @@ def quien_la_aplica(norma, texto=None, a_quien=None):
 
 
 def competencias(norma, texto=None):
-    """Los tres datos juntos, para la ficha: {"a_quien", "quien_aplica"[, "ambito_aplicacion"]}."""
+    """Para la ficha: {"a_quien", "quien_aplica"[, "ambito_aplicacion", "titulo_competencial"]}.
+
+    Para la web, cada respuesta lleva además "texto" (la frase de `A_QUIEN` o `QUIEN_APLICA`) y, si cita
+    reglas del 149, "detalle_reglas" con el reparto y el matiz de cada una; con «depende», "aviso"."""
     a_quien = a_quien_obliga(norma)
-    datos = {"a_quien": a_quien, "quien_aplica": quien_la_aplica(norma, texto, a_quien)}
+    quien = quien_la_aplica(norma, texto, a_quien)
+    a_quien = {**a_quien, "texto": A_QUIEN[a_quien["valor"]]}
+    quien = {**quien, "texto": QUIEN_APLICA[quien["valor"]]}
+    if quien.get("reglas"):
+        quien["detalle_reglas"] = [{"regla": r, "materia": REGLAS_149[r][1], "reparto": REGLAS_149[r][0],
+                                    **({"matiz": REGLAS_149[r][2]} if REGLAS_149[r][2] else {})}
+                                   for r in quien["reglas"] if r in REGLAS_149]
+    if quien["valor"] == "depende":
+        quien["aviso"] = AVISO_DEPENDE
+    datos = {"a_quien": a_quien, "quien_aplica": quien}
+    # La disposición del título competencial entera (con los apartados que siguen al primero), si añade algo:
+    # para que «¿Con qué competencia?» cite lo mismo que lee «¿Quién la aplica?».
+    competencia = (norma.get("textos_oficiales") or {}).get("competencia")
+    bloque = bloque_competencial(norma, texto) if texto else ""
+    if competencia and bloque.count("\n") > competencia["texto"].count("\n"):
+        datos["titulo_competencial"] = {"texto": bloque, "reglas": reglas_149(bloque)}
     ambito = ambito_de_aplicacion(texto) if texto else None
     if ambito:
         datos["ambito_aplicacion"] = ambito

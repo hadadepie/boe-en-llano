@@ -72,5 +72,21 @@
       "id": "BOE-A-2008-18635",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 13,
+      "texto": "1. La presente circular será de aplicación a los compartimentos o IIC, en el caso de que éstas carezcan de compartimentos, a que se refiere el título III de la Ley 35/2003, de 4 de noviembre, de Instituciones de Inversión Colectiva, inscritos en los registros de la CNMV, que no estén autorizados como fondos del mercado monetario (FMM) de conformidad con el Reglamento (UE) 2017/1131del Parlamento Europeo y del Consejo, de 14 de junio de 2017, sobre fondos del mercado monetario, ni cuya política de inversión o vocación sea la de invertir en compartimentos o IIC que sean FMM, ni en los incluidos en la lista de instituciones financieras monetarias (IFM) publicada por el BCE, excepto –en estos últimos casos– para la información sobre partícipes que les será de aplicación, contenido en el apartado 1.c) de la Norma 2.ª\n2. Asimismo, será de aplicación a las entidades de inversión colectiva…"
+    }
+  }
 }

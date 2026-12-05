@@ -118,5 +118,21 @@
       "id": "BOE-A-2008-14134",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 73,
+      "texto": "Las disposiciones contenidas en la presente ley serán de aplicación a las diferentes actuaciones previstas en la misma, tanto individuales como colectivas, públicas o privadas, que se realicen en el territorio de la Comunidad Autónoma de Galicia y en el marco de sus competencias."
+    }
+  }
 }

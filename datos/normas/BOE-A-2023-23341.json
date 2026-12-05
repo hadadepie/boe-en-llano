@@ -61,5 +61,17 @@
     "consolidada": false,
     "consultado": "2026-11-24"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "informa",
+      "motivo": "aviso sobre un tratado (entrada en vigor, aplicación, terminación…)",
+      "texto": "No obliga: solo informa"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

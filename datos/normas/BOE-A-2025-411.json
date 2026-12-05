@@ -68,5 +68,21 @@
       "id": "BOE-A-2021-6467",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 19,
+      "texto": "1. Esta orden tiene por objeto la creación de los siguientes órganos colegiados en el Ministerio de Economía, Comercio y Empresa, así como el establecimiento de sus respectivas composiciones, sus funciones y sus regímenes de funcionamiento:\na) La Junta de contratación.\nb) La Mesa única de contratación.\n2. La Junta de contratación y la Mesa única de contratación quedan adscritas a la Subsecretaría de Economía, Comercio y Empresa.\n3. Queda excluida del ámbito de actuación de dichos órganos la contratación de los organismos públicos adscritos al Ministerio de Economía, Comercio y Empresa."
+    }
+  }
 }

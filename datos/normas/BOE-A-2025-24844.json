@@ -72,5 +72,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Canarias)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 26,
+      "texto": "Tendrán la condición de personas afectadas las personas físicas, las personas jurídicas y entidades públicas o privadas cuyo patrimonio, en todo o en parte, se haya visto perjudicado a raíz de la erupción volcánica o sus consecuencias. A los efectos de esta ley el perjuicio comprende tanto la destrucción de cualquier inmueble, edificación, construcción, o instalación que haya visto imposibilitado su destino a los usos que viniera desarrollando, como la grave afectación que impida en todo o en parte el uso o la realización de actividades vinculadas al mismo."
+    }
+  }
 }

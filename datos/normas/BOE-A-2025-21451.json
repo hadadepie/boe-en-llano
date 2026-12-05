@@ -63,5 +63,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cantabria)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 90,
+      "texto": "Esta ley será de aplicación a las personas voluntarias, a las destinatarias de la actividad voluntaria y a las entidades de voluntariado que desarrollen su actividad en la Comunidad Autónoma de Cantabria, con independencia del lugar en donde la entidad tenga su domicilio social."
+    }
+  }
 }

@@ -65,5 +65,21 @@
       "id": "BOE-A-2022-5980",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 17,
+      "texto": "1. Constituye el objeto de la presente orden la creación, en el Ministerio de Industria y Turismo, de la Junta de Contratación y de la Mesa Única de Contratación de los servicios centrales del Departamento, adscritas a la Subsecretaria, y la regulación de sus funciones, composición y régimen de funcionamiento.\n2. Queda excluida del ámbito de aplicación de esta orden la contratación de los organismos públicos adscritos a dicho Ministerio."
+    }
+  }
 }

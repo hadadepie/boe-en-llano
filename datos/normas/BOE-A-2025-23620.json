@@ -53,5 +53,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 8,
+      "texto": "1. Se crea la Sede electrónica del organismo autónomo Instituto de la Juventud (INJUVE) de acuerdo con el artículo 38 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y en los artículos 9 y 10 del Reglamento de actuación y funcionamiento del sector público por medios electrónicos, aprobado por Real Decreto 203/2021, de 30 de marzo.\n2. Su ámbito de aplicación se extiende exclusivamente a los órganos y unidades pertenecientes al INJUVE."
+    }
+  }
 }

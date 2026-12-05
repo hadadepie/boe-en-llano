@@ -2065,5 +2065,21 @@
       "id": "BOE-A-2003-10295",
       "relacion": "Suprime"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 4436,
+      "texto": "Lo dispuesto en esta disposición será de aplicación, sin perjuicio de la normativa urbanística aplicable en suelo urbano, a:\na) Los procedimientos que tramite la Generalitat relativos a líneas eléctricas en media y alta tensión, de transporte o distribución, así como a las líneas principales de evacuación vinculadas a instalaciones de generación, en cuya tramitación se aplicarán los criterios de esta disposición adicional.\nb) Los informes, pronunciamientos y condicionados técnicos que emita la Generalitat en el marco de procedimientos competencia de la administración general del Estado que afecten a las líneas a que se refiere la letra a, que se emitirán conforme a los criterios de esta disposición adicional.\n2. Regla general."
+    }
+  }
 }

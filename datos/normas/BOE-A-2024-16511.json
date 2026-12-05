@@ -101,5 +101,21 @@
       "id": "BOE-A-2018-3441",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 32,
+      "texto": "1. La presente ley se aplicará en los centros docentes públicos y privados concertados de la Comunitat Valenciana que impartan enseñanzas no universitarias reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de educación.\n2. Los centros privados no concertados podrán acogerse a lo que dispone esta ley, en virtud de la autonomía que les confiere el artículo 25 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación."
+    }
+  }
 }

@@ -167,5 +167,46 @@
       ],
       "recortado": false
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida; 149.1.21.ª (transportes de más de una comunidad, tráfico, correos y telecomunicaciones): depende, porque es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.18.ª",
+        "149.1.21.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.21.ª",
+          "materia": "transportes de más de una comunidad, tráfico, correos y telecomunicaciones",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero los estatutos de algunas comunidades les permiten gestionar el tráfico"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 60,
+      "texto": "1. El presente real decreto-ley tiene por objeto la adopción de medidas urgentes de respuesta para la atención a las víctimas ante los daños sufridos por el accidente ferroviario de Adamuz (Córdoba), en la línea 14-010 Madrid-Puerta de Atocha Almudena Grandes-Sevilla-Santa Justa, de la Red Ferroviaria de Interés General, el día 18 de enero de 2026, y por el accidente ferroviario de Gelida (Barcelona), en la línea 02-240 Sant Vicenç de Calders-L’Hospitalet de Llobregat, de la Red Ferroviaria de Interés General, el día 20 de enero de 2026.\n2. Las ayudas establecidas en este real decreto-ley complementarán las indemnizaciones a las que tienen derecho las personas afectadas conforme a la normativa comunitaria y nacional en materia de derechos de los viajeros de ferrocarril y sobre asistencia a las víctimas de accidentes ferroviarios y sus familiares. Sin perjuicio de lo anterior y de…"
+    }
+  }
 }

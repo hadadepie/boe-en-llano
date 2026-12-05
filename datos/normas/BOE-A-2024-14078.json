@@ -75,5 +75,33 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 39,
+      "texto": "1. Constituye el objeto de este real decreto el establecimiento de las bases reguladoras para la concesión, en régimen de concurrencia competitiva, conforme al artículo 22.1 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y al capítulo II del título I de su Reglamento, aprobado por Real Decreto 887/2006, de 21 de julio, de ayudas en forma de subvención destinadas a entidades que realicen proyectos aplicables a una actividad industrial de transformación en el sector de los productos de la pesca y de la acuicultura.\n2. Las actividades incluidas en el ámbito de este real decreto son las de procesado y conservación de pescados, crustáceos y moluscos encuadradas en la sección C - División 10.2 de la Clasificación Nacional de Actividades Económicas (CNAE 2009), aprobada por Real Decreto 475/2007, de 13 de abril."
+    }
+  }
 }

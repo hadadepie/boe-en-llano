@@ -6201,5 +6201,28 @@
       "id": "BOE-A-2007-15984",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "titulo_competencial": {
+      "texto": "El real decreto-ley se dicta al amparo de los siguientes títulos competenciales:\n1. El artículo 1 y el artículo 4 al amparo del artículo 149.1.1.ª, 8.ª y 13.ª de la Constitución Española, que atribuye al Estado competencia exclusiva sobre la regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales, legislación civil y bases y coordinación de la planificación general de la actividad económica, respectivamente.\n2. Los artículos 3 y 15, la disposición transitoria primera y las disposiciones finales quinta y sexta, al amparo del artículo 149.1.8.ª de la Constitución Española, que atribuye al Estado competencia exclusiva en materia de legislación civil.\n3. Los artículos 13, 14, 16, 17, 18 y 19 y final segunda, al amparo del artículo 149.1.1.ª y 13.ª de la Constitución Española, que atribuye al Estado competencia exclusiva sobre la regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales y sobre las bases y coordinación de la planificación general de la actividad económica, respectivamente.\n4. Los artículos 2 y 5 y la disposición transitoria segunda, al amparo del artículo 149.1.6.ª de la Constitución Española, que atribuye al Estado competencia exclusiva en materia de legislación procesal, sin perjuicio de las necesarias especialidades que en este orden se deriven de las particularidades del derecho sustantivo de las comunidades autónomas.\n5. El título II y las disposiciones finales tercera y cuarta, al amparo del artículo 149.1.14.ª de la Constitución Española, que atribuye al Estado competencia exclusiva en materia de hacienda general.\n6. El título III, al amparo de la competencia del Estado para regular su propia organización.\n7. El título VI y la disposición final primera, al amparo del artículo 149.1.11.ª y 13.ª de la Constitución Española, que atribuye al Estado competencia exclusiva sobre las bases de la ordenación del crédito, banca y seguros y sobre las bases y coordinación de la planificación general de la actividad económica, respectivamente.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.8.ª",
+        "149.1.6.ª",
+        "149.1.14.ª",
+        "149.1.11.ª",
+        "149.1.13.ª"
+      ]
+    }
+  }
 }

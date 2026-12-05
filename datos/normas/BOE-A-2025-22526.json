@@ -59,5 +59,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 12,
+      "texto": "La sede electrónica asociada de la Autoridad comprende los órganos y unidades pertenecientes a la misma de acuerdo con lo establecido en su Estatuto, aprobado por el Real Decreto 1101/2024, de 29 de octubre."
+    }
+  }
 }

@@ -77,5 +77,35 @@
       "id": "BOE-A-2024-25207",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "El presente real decreto se dicta al amparo del artículo 149.1.13.ª de la Constitución que atribuye al Estado la competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica y de conformidad con lo dispuesto en los artículos 17 y concordantes de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y en el título I del Reglamento de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, aprobado por Real Decreto 887/2006, de 21 de julio.\nEn la elaboración de esta norma se han observado los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. De acuerdo con los principios de necesidad y eficacia, se justifica el proyecto en la necesidad de una mejor implantación de la planificación estratégica de la política agrícola común en España, siendo esta norma el instrumento más adecuado para garantizar su consecución, al ser preceptivo que la regulación se contemple en una norma básica que centralice la gestión de estas ayudas que fomentarán la integración de los primeros eslabones de la cadena alimentaria reforzando su posición negociadora y excelencia empresarial que redunde en el beneficio de todos los integrantes de la cadena alimentaria. Asimismo, se cumple con el principio de proporcionalidad y con el objetivo de limitar la regulación al mínimo imprescindible para reducir la intensidad normativa, al tiempo que contiene toda la información necesaria para permitir su aplicabilidad eficaz por parte de la Administración y facilita la accesibilidad para los potenciales beneficiarios. Por su parte, el principio de seguridad jurídica queda garantizado al establecerse en una disposición general las nuevas previsiones en coherencia con el resto del ordenamiento jurídico, así como con los compromisos españoles con la Unión Europea al establecerse en el marco de las ayudas contenidas en el Plan Estratégico de la PAC (2023-2027). A su vez, en aplicación del principio de transparencia han sido consultadas durante la tramitación de la norma las comunidades autónomas, las entidades representativas de los sectores afectados, y se ha sustanciado el trámite de audiencia e información pública. Finalmente, el principio de eficiencia se considera cumplido toda vez que las cargas administrativas no varían frente a la regulación actual.",
+      "reglas": [
+        "149.1.13.ª"
+      ]
+    }
+  }
 }

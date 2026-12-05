@@ -73,5 +73,33 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.17.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 65,
+      "texto": "1. Lo establecido en este título se aplicará a las pensiones de incapacidad permanente, jubilación, viudedad, orfandad y en favor de familiares del sistema de la Seguridad Social en su modalidad contributiva y del Régimen de Clases Pasivas del Estado, siempre que se hayan causado con anterioridad al 1 de enero del año 2025.\n2. Las pensiones del extinguido Seguro Obligatorio de Vejez e Invalidez se regirán por las normas específicas contenidas en los artículos 11 y 17.\n3. Las pensiones reguladas en el título II del Real Decreto 851/1992, de 10 de julio, se adaptarán a los importes que correspondan conforme a su legislación propia.\n4. Quedan excluidos de lo dispuesto en el apartado 1 los Regímenes Especiales de las Fuerzas Armadas, de Funcionarios Civiles de la Administración del Estado y de los Funcionarios al Servicio de la Administración de Justicia."
+    }
+  }
 }

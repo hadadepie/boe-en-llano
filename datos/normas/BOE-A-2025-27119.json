@@ -77,5 +77,17 @@
       "id": "BOE-A-2018-5001",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "el título competencial no cita reglas del artículo 149 de la Constitución",
+      "texto": "Sin dato"
+    }
+  }
 }

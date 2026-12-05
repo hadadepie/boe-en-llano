@@ -132,5 +132,17 @@
       "id": "BON-n-1993-90004",
       "relacion": "Añade"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Foral)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
+      "texto": "La comunidad autónoma"
+    }
+  }
 }

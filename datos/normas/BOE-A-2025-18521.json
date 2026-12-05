@@ -56,5 +56,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Andalucía)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 22,
+      "texto": "Podrán integrarse en el Colegio Oficial de Criminología de Andalucía las personas que lo soliciten y ostenten el título oficial universitario de Licenciatura en Criminología, Grado en Criminología o título extranjero equivalente debidamente homologado por la autoridad competente."
+    }
+  }
 }

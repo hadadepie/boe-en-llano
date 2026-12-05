@@ -66,5 +66,21 @@
       "id": "BOE-A-2004-13273",
       "relacion": "Deja sin efecto"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 28,
+      "texto": "Esta resolución es aplicable a las aeronaves excluidas de la aplicación del Reglamento (UE) n.º 2018/1139, del Parlamento Europeo y del Consejo de 4 de julio de 2018, conforme a su artículo 2.3 a)."
+    }
+  }
 }

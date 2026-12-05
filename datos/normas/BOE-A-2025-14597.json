@@ -72,5 +72,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 9,
+      "texto": "1. El presente acuerdo tiene por objeto establecer reglas y procedimientos para la seguridad de la Información Clasificada intercambiada entre las Partes, sus personas físicas, órganos o entidades acreditadas.\n2. Ambas Partes deberán adoptar todas las medidas que sean necesarias para asegurar la protección de la Información Clasificada transmitida o generada al amparo del presente Acuerdo, en conformidad con sus leyes y reglamentos nacionales.\n3. La Información Clasificada proporcionada con arreglo al presente Acuerdo no será revelada a Terceros sin la previa aprobación por escrito de la Parte de Origen.\n4. Ninguna de las Partes podrá invocar el presente Acuerdo con el fin de obtener Información Clasificada que la otra Parte haya recibido de una Tercera Parte."
+    }
   }
 }

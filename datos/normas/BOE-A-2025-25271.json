@@ -108,5 +108,54 @@
       "id": "BOE-A-2004-4535",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.30.ª (títulos académicos y normas básicas de la educación): compartida; 149.1.16.ª (sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos): depende, porque la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades; 149.1.17.ª (legislación básica y régimen económico de la Seguridad Social): depende, porque el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.30.ª",
+        "149.1.16.ª",
+        "149.1.17.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.30.ª",
+          "materia": "títulos académicos y normas básicas de la educación",
+          "reparto": "compartida"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        },
+        {
+          "regla": "149.1.17.ª",
+          "materia": "legislación básica y régimen económico de la Seguridad Social",
+          "reparto": "depende",
+          "matiz": "el artículo deja la ejecución a las comunidades, pero las pensiones y prestaciones las gestiona el Estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "titulo_competencial": {
+      "texto": "Esta orden se dicta con carácter prevalente, al amparo del artículo 149.1.30.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales.\nAdicionalmente, se dicta al amparo del artículo 149.1.16.ª y 17.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de sanidad exterior y legislación básica de la Seguridad Social, respectivamente.",
+      "reglas": [
+        "149.1.30.ª",
+        "149.1.16.ª",
+        "149.1.17.ª"
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 15,
+      "texto": "1. Las medidas que se dictan en esta orden se aplican a todos los tripulantes enrolados que requieran para el ejercicio de su profesión una formación profesional marítima y que no estén en posesión del Grado en Medicina o Enfermería o equivalentes, en cualquier buque debidamente registrado o abanderado en España, de acuerdo con lo dispuesto en el texto refundido de la Ley de Puertos del Estado y de la Marina Mercante, aprobado mediante el Real Decreto Legislativo 2/2011, de 5 de septiembre, que realicen navegación marítima."
+    }
+  }
 }

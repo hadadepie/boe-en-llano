@@ -84,5 +84,31 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.23.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 30,
+      "texto": "1. Este real decreto tiene por objeto garantizar la conservación de las praderas de fanerógamas marinas de Posidonia oceanica y Cymodocea nodosa y las comunidades biológicas asociadas, mediante la regulación de aquellos usos y actividades con impacto potencial sobre estas especies y su hábitat; con el fin de promover acciones que contribuyan al mantenimiento y la consecución de su estado favorable de conservación y, cuando resulte posible, y en base al conocimiento y asesoramiento científicos, a la restauración de las praderas degradadas o destruidas en el pasado por la acción humana, cuando las presiones que hayan causado su degradación hayan desaparecido.\n2. Este real decreto, y en particular las medidas recogidas en los artículos 4, 5, 6 y 7, se aplicará en el medio marino del Mediterráneo bajo soberanía o jurisdicción nacional. En el caso de los espacios marinos protegidos en los…"
+    }
+  }
 }

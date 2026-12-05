@@ -86,5 +86,17 @@
       "id": "BOE-A-1995-1741",
       "relacion": "Deja sin efecto"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "informa",
+      "motivo": "publica la votación del Congreso sobre un real decreto-ley",
+      "texto": "No obliga: solo informa"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  }
 }

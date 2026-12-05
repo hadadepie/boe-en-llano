@@ -98,5 +98,21 @@
       "id": "BOE-A-2005-10458",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (La Rioja)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 342,
+      "texto": "1. El presente título tiene por objeto tipificar las infracciones y sanciones derivadas del incumplimiento de las obligaciones derivadas del régimen de declaraciones responsables y comunicaciones, así como de las actuaciones de las entidades colaboradoras de certificación, que no se encuentren recogidas en la normativa sectorial aplicable en cada supuesto.\n2. No se impondrá sanción alguna por infracciones de los preceptos de esta ley sino en virtud de procedimiento instruido con arreglo a las normas previstas en la legislación de procedimiento administrativo."
+    }
+  }
 }

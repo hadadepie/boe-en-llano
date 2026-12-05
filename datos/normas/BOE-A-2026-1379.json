@@ -77,5 +77,21 @@
       "id": "BOE-A-2018-585",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 20,
+      "texto": "1. Esta orden ministerial será de aplicación a todos los miembros de las Fuerzas Armadas que adquieren la condición militar desde su incorporación a las mismas y que se encuentren en la situación de servicio activo, así como a los que ingresen como alumnos en centros docentes militares de formación. Asimismo, será de aplicación a los procesos selectivos previos que, en su caso, sea necesario superar para acceder a dichos centros.\n2. Igualmente, se establecen las pruebas físicas y marcas exigibles, para las fases selectivas del procedimiento de acceso de los militares de complemento de la Ley 17/1999, de 18 de mayo, y de los militares de tropa y marinería, a una relación de servicios de carácter permanente."
+    }
+  }
 }

@@ -65,5 +65,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Foral)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 19,
+      "texto": "El ámbito de aplicación de esta ley foral se determinará de conformidad con los criterios establecidos en el artículo 27 ter del Convenio Económico entre el Estado y la Comunidad Foral de Navarra."
+    }
+  }
 }

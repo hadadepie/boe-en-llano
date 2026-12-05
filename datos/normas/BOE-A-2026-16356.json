@@ -95,5 +95,21 @@
       "id": "BOE-A-2010-8618",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley Foral)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 24,
+      "texto": "La presente ley foral será de aplicación a los contratos de arrendamiento y otras formas de cesión de uso de viviendas ubicadas en Navarra."
+    }
+  }
 }

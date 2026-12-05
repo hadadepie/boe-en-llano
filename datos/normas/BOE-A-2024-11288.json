@@ -72,5 +72,21 @@
   "acuerdo": {
     "cortes_94_1": false,
     "instrumento": null
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "exterior",
+      "motivo": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "texto": "Al Estado ante otros países"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 8,
+      "texto": "1. El presente convenio tiene por finalidad regular la entrada y permanencia del Personal Cooperante y sus familias.\n2. Se pretende por este medio garantizar la seguridad jurídica migratoria relativa a su entrada y permanencia en el país, así como la necesaria agilidad de los trámites respectivos con arreglo a las normas de economía, celeridad y eficacia, de manera que se permita la ejecución en tiempo y forma de la Cooperación.\n3. Se excluye del ámbito de aplicación del presente convenio a los cooperantes titulares de pasaportes oficiales o diplomáticos y a los «expertos-coordinadores» y «expertos-cooperantes» que envía el Gobierno de España, regulados en el Convenio Básico de Cooperación Científica y Técnica entre el Gobierno de España y el Gobierno de la República de Honduras y Protocolo anejo al mismo, sobre el Estatuto de Expertos en la Cooperación Técnica, hechos el 8 de diciembre…"
+    }
   }
 }

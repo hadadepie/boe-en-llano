@@ -78,5 +78,39 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.7.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 38,
+      "texto": "1. De conformidad con lo establecido en el artículo 15.1 de la Ley 4/2023, de 28 de febrero, este reglamento se aplicará a todas aquellas empresas comprendidas en el artículo 1.2 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, que cuenten con más de cincuenta personas trabajadoras en su plantilla.\n2. La negociación de las medidas planificadas será voluntaria en las empresas de cincuenta o menos personas trabajadoras.\n3. Las medidas planificadas de la empresa usuaria serán aplicables a las personas trabajadoras cedidas por empresas de trabajo temporal durante los períodos de prestación de servicios, de acuerdo con lo establecido en el párrafo cuarto del artículo 11.1 de la Ley 14/1994, de 1 de junio, por la que se regulan las empresas de trabajo temporal.\n4. El protocolo de actuación frente al acoso y la…"
+    }
+  }
 }

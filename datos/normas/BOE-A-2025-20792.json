@@ -77,5 +77,40 @@
       "id": "BOE-A-2019-4357",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.26.ª (armas y explosivos): del Estado; 149.1.10.ª (aduanas, aranceles y comercio exterior): del Estado",
+      "reglas": [
+        "149.1.26.ª",
+        "149.1.10.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.26.ª",
+          "materia": "armas y explosivos",
+          "reparto": "estado"
+        },
+        {
+          "regla": "149.1.10.ª",
+          "materia": "aduanas, aranceles y comercio exterior",
+          "reparto": "estado"
+        }
+      ]
+    },
+    "titulo_competencial": {
+      "texto": "Esta orden se dicta al amparo de lo dispuesto en los artículos 149.1.26.ª de la Constitución Española, que atribuye al Estado competencia exclusiva sobre el régimen de producción, comercio, tenencia y uso de armas y explosivos; y 149.1.10.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de comercio exterior.\nA su vez, esta orden se dicta en virtud de la habilitación otorgada a la persona titular del Ministerio de Industria y Turismo en el apartado 2 de la disposición final segunda del Real Decreto 78/2019, de 22 de febrero, por el que se aprueba el Reglamento que desarrolla la Ley 49/1999, de 20 de diciembre.",
+      "reglas": [
+        "149.1.26.ª",
+        "149.1.10.ª"
+      ]
+    }
+  }
 }

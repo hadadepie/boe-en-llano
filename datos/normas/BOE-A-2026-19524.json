@@ -68,5 +68,21 @@
       "texto": "Esta resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 11,
+      "texto": "La presente resolución será de aplicación al personal al servicio de la Administración de Justicia que se regula en el artículo 470 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial."
+    }
+  }
 }

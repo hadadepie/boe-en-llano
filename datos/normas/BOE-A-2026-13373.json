@@ -75,5 +75,21 @@
     "modifica": [],
     "despues": []
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Región de Murcia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 25,
+      "texto": "La presente ley se aplicará a la Red sanitaria de utilización pública en la que se integran los centros y establecimientos sanitarios de titularidad pública y aquellos de titularidad privada que, mediante los instrumentos jurídicos establecidos legalmente, establezcan vinculación con el Servicio Murciano de Salud para la prestación de la asistencia sanitaria pública."
+    }
+  }
 }

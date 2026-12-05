@@ -94,5 +94,32 @@
       }
     ],
     "despues": []
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.16.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 90,
+      "texto": "1. Lo establecido en el presente Plan Estatal será de aplicación en el conjunto del sector público, de acuerdo con el artículo 2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público y a los sujetos privados, sean personas físicas o jurídicas, cuya actividad tenga o pueda tener implicaciones en la preparación y respuesta ante amenazas para la salud pública o situaciones de crisis donde se vean sobrepasadas las capacidades asistenciales del Sistema Nacional de Salud (en adelante, SNS).\n2. En particular, lo establecido en este Plan Estatal será de aplicación a todos los centros, servicios y establecimientos sanitarios y de otros ámbitos u organismos, tanto del sector público como del privado, así como al personal que trabaje en ellos, de conformidad con lo previsto en el artículo 41 de la Ley 33/2011, de 4 de octubre, General de Salud Pública y en el Real Decreto…"
+    }
   }
 }

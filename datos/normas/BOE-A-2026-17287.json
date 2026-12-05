@@ -121,5 +121,21 @@
       "id": "BOE-A-1999-652",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cantabria)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 199,
+      "texto": "Esta ley será de aplicación a los planes, programas, proyectos, instalaciones y actividades, de titularidad pública o privada, realizados por personas físicas o jurídicas, uniones y entidades sin personalidad jurídica y los patrimonios independientes o autónomos, desarrollados en el ámbito territorial de la Comunidad Autónoma de Cantabria, susceptibles de producir efectos en el medio ambiente, seguridad de las personas o la salud; sin perjuicio de las competencias que correspondan a la Administración General del Estado en las materias que requieran de su intervención ambiental, de conformidad con lo previsto en la legislación básica de prevención y control integrados de la contaminación y de evaluación ambiental."
+    }
+  }
 }

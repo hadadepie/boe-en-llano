@@ -78,5 +78,21 @@
       "id": "BOE-A-2015-9726",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 57,
+      "texto": "1. Esta ley se aplica a las administraciones públicas en función de sus ámbitos competenciales.\n2. Los destinatarios de las medidas de fomento establecidas por esta ley son las asociaciones y, en los casos que determina esta ley, las fundaciones, las plataformas ciudadanas y los grupos sociales que cumplan los requisitos y las condiciones que fija."
+    }
+  }
 }

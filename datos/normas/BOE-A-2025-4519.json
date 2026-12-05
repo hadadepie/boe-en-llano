@@ -71,5 +71,31 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida",
+      "reglas": [
+        "149.1.18.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 19,
+      "texto": "El ámbito de la presente orden se extiende a los Traductores-Intérpretes Jurados, Traductores Jurados e Intérpretes Jurados que cuenten con el título profesional correspondiente otorgado por el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación."
+    }
+  }
 }

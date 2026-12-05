@@ -384,5 +384,53 @@
       "id": "BOE-A-1993-25359",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.6.ª (legislación mercantil, penal, penitenciaria y procesal): depende, porque el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado; 149.1.11.ª (sistema monetario; bases de la ordenación del crédito, la banca y los seguros): depende, porque lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.6.ª",
+        "149.1.11.ª",
+        "149.1.13.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.6.ª",
+          "materia": "legislación mercantil, penal, penitenciaria y procesal",
+          "reparto": "depende",
+          "matiz": "el Estado hace la ley; la aplican tribunales y registros, y algunas comunidades gestionan prisiones por traspaso del Estado"
+        },
+        {
+          "regla": "149.1.11.ª",
+          "materia": "sistema monetario; bases de la ordenación del crédito, la banca y los seguros",
+          "reparto": "depende",
+          "matiz": "lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 1955,
+      "texto": "1. Lo dispuesto en esta ley será de aplicación a la contratación de los consumidores con aquellas personas físicas o jurídicas (en adelante, las empresas) que:\na) Sean prestamistas que, de manera profesional, concedan préstamos o créditos hipotecarios, distintos a los previstos en el artículo 2.1 de la Ley 5/2019, de 15 de marzo, reguladora de los contratos de crédito inmobiliario, bajo la forma de pago aplazado, apertura de crédito o cualquier otro medio equivalente de financiación.\nb) En el transcurso del ejercicio de su actividad comercial, empresarial o profesional, y a cambio de una remuneración que puede ser de índole pecuniaria o revestir cualquier otra forma de beneficio económico acordado, lleven a cabo la actividad de intermediación de crédito, salvo la prevista en el artículo 2.2 de la Ley 5/2019, de 15 de marzo, siempre que no actúen como prestamista ni notario, ni tampoco…"
+    }
+  }
 }

@@ -81,5 +81,21 @@
       }
     ]
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 33,
+      "texto": "Para el curso académico 2024-2025 y, con cargo a los créditos correspondientes de los Presupuestos Generales del Estado, se realizarán las siguientes convocatorias de becas y ayudas al estudio, sin número determinado de personas beneficiarias:\n1. Convocatoria de becas y ayudas al estudio de carácter general, dirigidas a las siguientes enseñanzas del sistema educativo español:\na) Bachillerato.\nb) Ciclos de Formación Profesional de Grado Medio y de Grado Superior, incluidos los estudios de Formación Profesional realizados en los centros docentes militares.\nc) Enseñanzas Artísticas Profesionales."
+    }
+  }
 }

@@ -76,5 +76,21 @@
       "texto": "La presente orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado»."
     }
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 10,
+      "texto": "Lo dispuesto en esta orden será de aplicación en los centros pertenecientes al ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes."
+    }
+  }
 }

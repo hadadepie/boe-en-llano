@@ -61,5 +61,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Acuerdo) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Cataluña)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 773,
+      "texto": "1. La dedicación del personal docente e investigador comprende la actividad de docencia, investigación, transferencia y gestión que le encargue la Universidad de acuerdo con la normativa aprobada por el Consejo de Gobierno y la legislación vigente.\n2. A efectos académicos, el personal docente e investigador vinculado a instituciones sanitarias que lleve a cabo tareas asistenciales exclusivamente en una institución sanitaria universitaria o concertada se considerará personal a tiempo completo."
+    }
+  }
 }

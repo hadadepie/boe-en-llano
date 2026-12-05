@@ -77,5 +77,21 @@
       "id": "BOE-A-2021-13680",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "organización interna de la Administración (según el título)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 149,
+      "texto": "Lo previsto en esta orden se entiende sin perjuicio de las competencias que corresponden a la Agencia Estatal de Administración Tributaria, con lo que la orden solo se aplicará a la Agencia Estatal de Administración Tributaria en cuanto sea compatible con su normativa específica."
+    }
+  }
 }

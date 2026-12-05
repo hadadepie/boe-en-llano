@@ -78,5 +78,21 @@
       "id": "BOE-A-2023-9290",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 21,
+      "texto": "1. De acuerdo con lo previsto en los artículos 12.2, 12.3 y 13.1 del Real Decreto 311/2022, de 3 de mayo y el Real Decreto 502/2024, de 21 de mayo, por el que se desarrolla la estructura orgánica básica del Ministerio de Trabajo y Economía Social, y se modifica el Real Decreto 1052/2015, de 20 de noviembre, por el que se establece la estructura de las Consejerías de Empleo y Seguridad Social en el exterior y se regula su organización, funciones y provisión de puestos de trabajo, el ámbito subjetivo de esta PSI comprende todos los órganos del departamento y se aplicará, asimismo, a los organismos públicos y entidades de derecho público vinculados, dependientes o adscritos al mismo que no hayan aprobado formalmente su propia PSI.\n2. La PSI es de obligado cumplimiento para todo el personal que desempeña sus funciones en el Ministerio de Trabajo y Economía Social, independientemente de su…"
+    }
+  }
 }

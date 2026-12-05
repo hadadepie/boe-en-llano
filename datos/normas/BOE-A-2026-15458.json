@@ -77,5 +77,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "ayuda",
+      "motivo": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "texto": "Reparte dinero público: obliga a quien lo recibe"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "concesión directa: la da la Administración del Estado (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 46,
+      "texto": "1. Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de subvenciones para el desarrollo de las actuaciones de adaptación al riesgo de inundación en los municipios afectados por la DANA incluidos en el anexo del Real Decreto-ley 6/2024, de 5 de noviembre, y asociados a áreas con riesgo potencial significativo de inundación de acuerdo con lo previsto en los artículos 22.2.c), 28.2 y 28.3 de la Ley 38/2003, de 17 de noviembre, todo ello en desarrollo del artículo 11 del Real Decreto-ley 12/2025, de 28 de octubre.\n2. El ámbito de aplicación de este real decreto son los términos municipales incluidos en el anexo I de este real decreto.\n3. Las subvenciones objeto de este real decreto se otorgan al amparo de lo dispuesto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, dado que la virulencia de las…"
+    }
+  }
 }

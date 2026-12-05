@@ -116,5 +116,21 @@
       "id": "BOE-A-2010-18559",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 312,
+      "texto": "b) El establecimiento de un modelo territorial que identifique y caracterice las distintas áreas que conforman el litoral, según la zonificación del espacio establecido en esta ley.\nc) Los mecanismos de gestión que han de impulsarse en cada una de las áreas litorales y las medidas de protección específicas que garanticen la preservación de sus funciones ambientales.\nd) La definición de aquellos espacios litorales que todavía están libres de ocupación y que deben quedar excluidos del proceso urbanizador, atendiendo a criterios urbanísticos, paisajísticos y ambientales, así como la delimitación de aquellos otros sobre los cuales se propone intervenir para la reordenación del litoral.\ne) La delimitación de los corredores ecológicos que permitan asegurar la conectividad ecosistémica entre espacios protegidos litorales y entre espacios protegidos del interior hacia el mar, así como las…"
+    }
+  }
 }

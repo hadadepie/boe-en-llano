@@ -67,5 +67,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 22,
+      "texto": "1. Quedan sometidas al ámbito de aplicación de la Instrucción las Administraciones de las Comunidades Autónomas sin OCEX –actualmente Cantabria, Extremadura, Región de Murcia y La Rioja–, y su sector público institucional, conforme a la delimitación establecida en la normativa autonómica de aplicación.\n2. En todo caso, quedan incluidas en el ámbito de aplicación de la presente Instrucción los organismos y entidades de derecho público y privado vinculadas o dependientes y las universidades públicas de esas Comunidades."
+    }
+  }
 }

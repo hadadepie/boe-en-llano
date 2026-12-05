@@ -64,5 +64,21 @@
     "consolidada": false,
     "consultado": "2026-11-24"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 27,
+      "texto": "Esta circular resulta de aplicación a los mediadores de seguros, a los mediadores de reaseguros y únicamente a aquellos mediadores de seguros complementarios que no estén excluidos del ámbito de aplicación del título I del libro II del Real Decreto-ley 3/2020, de 4 de febrero, de acuerdo con lo dispuesto en su artículo 130.2, ya sean persona física o persona jurídica, sometidos al ámbito competencial de supervisión de la Dirección General de Seguros y Fondos de Pensiones."
+    }
+  }
 }

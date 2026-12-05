@@ -106,5 +106,21 @@
       "id": "BOE-A-1998-17524",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunitat Valenciana)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 174,
+      "texto": "1. El ámbito de aplicación de esta ley viene constituido por el litoral de la Comunitat Valenciana, entendido como la franja geográfica de anchura variable, en la que se produce la transición entre los sistemas terrestre y marino, con interacción de la naturaleza y las actividades humanas.\n2. A los efectos de la presente ley, el litoral valenciano abarca la franja de anchura variable, que abarca desde la primera línea de tierra no bañada por el mar y oscilará entre 500 y 2000 metros, medidos en proyección horizontal. Con carácter general, su anchura, será de 500 metros, salvo cuando exista una clara continuidad con terrenos situados más allá de dicha franja, donde así mismo se aprecie la interacción entre las actividades humanas y el mar."
+    }
+  }
 }

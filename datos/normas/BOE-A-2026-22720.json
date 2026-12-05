@@ -88,5 +88,21 @@
       "id": "BOE-A-2013-5720",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 41,
+      "texto": "1. La obligación de declarar al servicio público de la CIR alcanza a los siguientes sujetos (en adelante, entidades declarantes):\na) Entidades de crédito (Instituto de Crédito Oficial, bancos, cajas de ahorros y cooperativas de crédito), incluidas las sucursales en España de entidades de crédito extranjeras y las que operen en España en régimen de libre prestación de servicios.\nb) Establecimientos financieros de crédito.\nc) Entidades de pago, incluidas las que operen en España, en el ejercicio del derecho de libertad de establecimiento y en régimen de libre prestación de servicios, que realicen la actividad de crédito señalada en el artículo 20.3 del Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera.\nd) Entidades de dinero electrónico, incluidas las que operen en España, en el ejercicio del derecho de libertad de…"
+    }
+  }
 }

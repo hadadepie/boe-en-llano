@@ -512,5 +512,31 @@
       "id": "BOE-A-1995-1741",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.18.ª (bases del régimen jurídico de las administraciones, procedimiento y contratos): compartida",
+      "reglas": [
+        "149.1.18.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 65,
+      "texto": "El presente real decreto-ley tiene por objeto regular, en el ámbito de la Administración General del Estado y de su sector público institucional, la relación entre los grupos de interés y las personas titulares de puestos públicos susceptibles de recibir influencia, en los términos previstos en el artículo 4, en aras de garantizar la transparencia, la responsabilidad, la integridad, la trazabilidad y la igualdad de oportunidades en la actividad de influencia legítima de los grupos de interés en los procesos de toma de decisiones públicas y prevenir situaciones de conflictos de intereses."
+    }
+  }
 }

@@ -91,5 +91,21 @@
       "id": "BOE-A-2010-13465",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Andalucía)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 224,
+      "texto": "1. Esta ley se aplica a los espacios productivos situados dentro del ámbito territorial de la Comunidad Autónoma de Andalucía, excluidos aquellos que sean de competencia estatal, tanto a los polígonos industriales localizados bajo un modelo de asentamiento ordenado y concentrado como a los que se desarrollan bajo un modelo de industria dispersa.\n2. En el ámbito de las competencias de la Administración de la Junta de Andalucía, los espacios productivos ubicados dentro de las zonas aeroportuarias o áreas logísticas, así como los parques científico-tecnológicos de la Comunidad Autónoma de Andalucía, y en particular las actividades servindustriales ubicadas en estos últimos, se regirán por la normativa estatal y autonómica que les sea de aplicación, y supletoriamente por lo dispuesto en los capítulos II, IV, V, VI y VII del título III, «Fomento y mejora de la implantación de la industria en…"
+    }
+  }
 }

@@ -91,5 +91,21 @@
       }
     ]
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 16,
+      "texto": "El sistema de carrera profesional regulado en la presente ley foral será de aplicación al personal adscrito al Departamento de Salud y sus organismos autónomos incluido en alguno de los estamentos sanitarios comprendidos, o que se incorporen en el futuro, en el apartado A del anexo de la Ley Foral 11/1992, de 20 de octubre, reguladora del régimen específico del personal adscrito al Servicio Navarro de Salud-Osasunbidea, con excepción del personal incluido en los estamentos «Facultativos Especialistas», «Otros Facultativos» y «Diplomados Sanitarios»."
+    }
+  }
 }

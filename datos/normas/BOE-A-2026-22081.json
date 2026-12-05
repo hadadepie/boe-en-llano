@@ -95,5 +95,31 @@
       "id": "BOE-A-2006-6474",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.7.ª (legislación laboral, sin perjuicio de su ejecución por las comunidades): compartida",
+      "reglas": [
+        "149.1.7.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.7.ª",
+          "materia": "legislación laboral, sin perjuicio de su ejecución por las comunidades",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 57,
+      "texto": "1. Este real decreto es aplicable a las operaciones y actividades en las que las personas trabajadoras estén expuestas o sean susceptibles de estar expuestas a fibras de amianto o de materiales que lo contengan, y especialmente en:\na) Trabajos de demolición de construcciones donde exista amianto o materiales que lo contengan.\nb) Trabajos de desmantelamiento de elementos, maquinaria o utillaje donde exista amianto o materiales que lo contengan.\nc) Trabajos y operaciones destinadas a la retirada de amianto, o de materiales que lo contengan, de equipos, unidades (tales como buques, vehículos, trenes), instalaciones, estructuras o edificios.\nd) Trabajos de mantenimiento y reparación de los materiales con amianto existentes en equipos, unidades (tales como buques, vehículos, trenes), instalaciones, estructuras o edificios."
+    }
+  }
 }

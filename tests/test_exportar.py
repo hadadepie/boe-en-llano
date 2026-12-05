@@ -256,7 +256,7 @@ def test_detalle_lleva_preambulo_completo_y_cambios():
     assert archivos["normas/A.json"]["preambulo"]["parrafos"] == ["uno", "dos", "tres"]
     assert archivos["normas/B.json"] == {"id": "B", "preambulo": None, "cambios": [],
                                          "cambios_recibidos": [{"por": "A", "bloques": [{"titulo": "Art. 1"}]}],
-                                         "textos_oficiales": {}, "creditos": []}
+                                         "textos_oficiales": {}, "creditos": [], "competencias": None}
 
 
 def test_textos_oficiales_van_en_el_detalle_no_en_la_semana():
@@ -463,3 +463,11 @@ def test_vigencia_desde_frase_solo_en_los_casos_sin_interpretacion():
                   "El real decreto entrará en vigor el 1 de enero de 2023, si bien surtirá efectos a partir de otra fecha.",
                   "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón»."):
         assert exportar.vigencia_desde_frase(frase, "2026-01-10") is None, frase
+
+
+def test_competencias_van_en_el_detalle_y_no_en_la_semana():
+    competencias = {"a_quien": {"valor": "general", "texto": "A quien esté en la situación que regula", "motivo": "m"},
+                    "quien_aplica": {"valor": "estado", "texto": "El Estado", "motivo": "m"}}
+    n = {"id": "A", "competencias": competencias, "preambulo": None}
+    assert "competencias" not in exportar.norma_ligera(n)
+    assert exportar.norma_detalle(n)["competencias"] == competencias

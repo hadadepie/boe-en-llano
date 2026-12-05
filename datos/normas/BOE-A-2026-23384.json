@@ -142,5 +142,39 @@
       "id": "BOE-A-2008-1264",
       "relacion": "Deroga"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.1.ª (condiciones básicas de igualdad en los derechos): depende, porque el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella; 149.1.2.ª (nacionalidad, inmigración, extranjería y asilo): del Estado. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.1.ª",
+        "149.1.2.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.1.ª",
+          "materia": "condiciones básicas de igualdad en los derechos",
+          "reparto": "depende",
+          "matiz": "el Estado fija las condiciones básicas de igualdad; el resto de la materia es de quien tenga la competencia sobre ella"
+        },
+        {
+          "regla": "149.1.2.ª",
+          "materia": "nacionalidad, inmigración, extranjería y asilo",
+          "reparto": "estado"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 268,
+      "texto": "El presente reglamento será de aplicación:\na) A quienes ostenten la nacionalidad española y residan fuera del territorio nacional.\nb) A la ciudadanía española que se desplace temporalmente al exterior, incluyendo a quienes lo hagan en el ejercicio del derecho a la libre circulación.\nc) A los españoles de origen que retornen a España para fijar su residencia, siempre que ostenten la nacionalidad española antes del regreso.\nd) A los y las familiares de los anteriormente mencionados, entendiendo por tales la persona cónyuge no separado o separada legalmente o la pareja con la que mantenga una unión análoga a la conyugal, en los términos que se determinen reglamentariamente, y las personas descendientes hasta el primer grado, que tengan la condición de personas con discapacidad o sean menores de 21 años o mayores de dicha edad que estén a su cargo y que dependan de ellos económicamente."
+    }
+  }
 }

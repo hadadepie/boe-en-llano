@@ -75,5 +75,21 @@
       "id": "BOE-A-2016-3190",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Galicia)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 91,
+      "texto": "1. Las disposiciones contenidas en la presente ley serán de aplicación a:\na) El sector público autonómico, integrado, de conformidad con el artículo 3 de la Ley 16/2010, de 17 de diciembre, de ordenación y funcionamiento de la Administración general y del sector público autonómico de Galicia, por la Administración general y las entidades instrumentales.\nb) La ciudadanía y los operadores de sistemas de inteligencia artificial en sus relaciones con la Administración general y el sector público autonómico de Galicia."
+    }
+  }
 }

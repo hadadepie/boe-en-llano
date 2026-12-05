@@ -148,5 +148,21 @@
       "id": "BOE-A-2002-24540",
       "relacion": "Modifica"
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Castilla-La Mancha)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 147,
+      "texto": "1. Esta ley será aplicable a los servicios y productos de contenido cultural derivados de las siguientes actividades:\na) La cinematografía, las artes audiovisuales y las artes multimedia.\nb) Las artes escénicas, la música, la danza, el teatro y el circo.\nc) Las artes visuales, las artes plásticas o bellas artes, la fotografía y el diseño.\nd) El libro y la lectura, las ediciones literarias, fonográficas y cinematográficas, en cualquier soporte o formato."
+    }
+  }
 }

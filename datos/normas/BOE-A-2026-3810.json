@@ -407,5 +407,21 @@
       ],
       "recortado": false
     }
-  ]
+  ],
+  "competencias": {
+    "a_quien": {
+      "valor": "administraciones",
+      "motivo": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "texto": "A las administraciones o instituciones públicas"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
+      "texto": "El Estado"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 162,
+      "texto": "El presente real decreto-ley tiene por objeto la adopción de medidas urgentes de respuesta y adaptación ante los daños causados por las inundaciones y otros sucesos acaecidos en diferentes municipios de las comunidades autónomas de Andalucía y Extremadura."
+    }
+  }
 }

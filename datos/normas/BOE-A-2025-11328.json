@@ -58,5 +58,21 @@
     "consolidada": false,
     "consultado": "2026-11-25"
   },
-  "cambia": []
+  "cambia": [],
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (País Vasco)",
+      "texto": "La comunidad autónoma"
+    },
+    "ambito_aplicacion": {
+      "parrafo": 18,
+      "texto": "Podrán integrarse de forma voluntaria en el Colegio Oficial de Criminología de Euskadi-Kriminologiaren Euskadiko Elkargo Ofiziala las personas profesionales que lo soliciten y que se encuentren en posesión de alguno de los siguientes títulos universitarios:\na) Licenciatura en Criminología, obtenida de conformidad con lo dispuesto en el Real Decreto 858/2003, de 4 de julio, por el que se establece el título universitario oficial de Licenciado en Criminología y las directrices generales propias de los planes de estudios conducentes a su obtención, o título equivalente debidamente homologado por la autoridad competente.\nb) Grado en Criminología, obtenido de acuerdo con lo previsto en el Real Decreto 1393/2007, de 29 de octubre, por el que se establece la ordenación de las enseñanzas universitarias oficiales, o título equivalente debidamente homologado por la autoridad competente."
+    }
+  }
 }
