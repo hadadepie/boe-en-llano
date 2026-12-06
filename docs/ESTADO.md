@@ -23,7 +23,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` al día en GitHub (05/12/2026, con la fase 2 de competencias). **GitHub Pages va por detrás**: lo subido desde el 29/11 (recorrido, correcciones
+- `main` al día en GitHub (06/12/2026, hasta «lo esencial» en tribunales). **GitHub Pages va por detrás**: lo subido desde el 29/11 (recorrido, correcciones
   enlazadas, entrada en vigor calculada, dos capas, «La legislatura en pocas frases», «Con umbral fijo») sale con la
   Action del domingo 6/12 o a mano con «Solo publicar». Será la primera que recalcule `alerta/`: mirar cuánto tarda.
 - 378 pruebas (361 pasan; 17 se saltan sin Node y corren en la Action).
@@ -37,11 +37,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 1. **Web más sencilla sin perder el detalle** (4 fases; ideas fijas: «Más normas no es mejor gobierno» y «Legislar no
    es aplicar»).
-   - Fase 1 hecha (29/11/2026). Falta: que la autora revise las frases de «lo esencial» y «lo que no dice» (también las de `dinero.html` y `tribunales.html`).
+   - Fase 1 hecha (29/11/2026). Falta: que la autora revise las frases de «lo esencial» y «lo que no dice» de `legislatura.html` y `dinero.html` (las de `tribunales.html`, aprobadas el 06/12/2026).
    - Fase 2 hecha (05/12/2026): «¿A quién obliga y quién la aplica?» en la ficha y el explicador «¿Quién decide qué?»
      (`guia.html#g-decide`, backlog 2.5). **Falta que la autora revise el explicador** (escrito a mano desde la
      Constitución, la Ley de Bases del Régimen Local y la de Haciendas Locales). **Siguiente: fase 3.**
-   - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Falta: que la autora revise los textos y decidir si «En un vistazo» entra en el menú. Guía reordenada con «Cómo funciona» arriba. dinero.html y tribunales.html con «lo esencial» (06/12/2026). Siguiente: miniaturas en la portada. Pruebas: 361 pasan, 17 se saltan.
+   - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Textos de las tarjetas aprobados por la autora (06/12/2026). Falta decidir si «En un vistazo» entra en el menú. Guía reordenada con «Cómo funciona» arriba. dinero.html y tribunales.html con «lo esencial» (06/12/2026). Siguiente: miniaturas en la portada. Pruebas: 361 pasan, 17 se saltan.
    - Fase 3: «¿Se ha desarrollado?» (plazos que pide la norma frente a lo que llegó, y evaluaciones oficiales).
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
