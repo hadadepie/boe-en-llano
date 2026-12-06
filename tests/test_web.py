@@ -228,3 +228,27 @@ def test_dinero_publico_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
     assert "pintarImagenSinPresupuestos(" in vistazo and "vistazo-ejercicio-linea" not in vistazo
     assert "pintarImagenSinPresupuestos(" in (WEB / "dinero.js").read_text(encoding="utf-8")
     assert "pintarBarraEsencial(" in (WEB / "comunidades.js").read_text(encoding="utf-8")
+
+
+def test_tribunales_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
+    """«Los tribunales»: cada sección lleva lo esencial, «lo que no dice», «Más detalle» y la fuente; el dibujo de
+    «¿Cuánto tarda el Constitucional?» está en informe.js y vistazo.js ya no lo duplica."""
+    html = (WEB / "tribunales.html").read_text(encoding="utf-8")
+    for sec in ("tribunales", "bloque-sentencias-tc"):
+        m = re.search(rf'<section id="{sec}".*?</section>', html, re.S)
+        assert m, sec
+        bloque = m.group(0)
+        assert 'class="esencial"' in bloque and 'class="no-dice"' in bloque, sec
+        assert '<details class="mas-detalle"' in bloque and 'class="fuente"' in bloque, sec
+        assert bloque.index('class="esencial"') < bloque.index('class="no-dice"') < bloque.index('<details class="mas-detalle"') < bloque.index('class="fuente"'), sec
+        assert "style=" not in bloque
+    detalle = re.search(r'<details class="mas-detalle" id="mas-detalle-tribunales".*?</details>\s*<p class="fuente"', html, re.S).group(0)
+    assert 'id="grafico-promotores"' in detalle and 'id="tabla-recurridas"' in detalle
+    detalle_tc = re.search(r'<details class="mas-detalle" id="mas-detalle-sentencias-tc".*?</details>\s*<p class="fuente"', html, re.S).group(0)
+    assert 'id="tabla-sentencias-tc"' in detalle_tc
+    assert 'id="sentencias-tc"' in html
+    informe = (WEB / "informe.js").read_text(encoding="utf-8")
+    assert "function pintarImagenTribunales(" in informe
+    vistazo = (WEB / "vistazo.js").read_text(encoding="utf-8")
+    assert "pintarImagenTribunales(" in vistazo and "vistazo-tick" not in vistazo and 'setProperty("--p"' not in vistazo
+    assert "pintarImagenTribunales(" in (WEB / "tribunales.js").read_text(encoding="utf-8")

@@ -1,8 +1,25 @@
 /* El BOE en llano — los tribunales (tribunales.html): qué publicó el BOE de los tribunales sobre
    normas (sección I) y qué decidió el Tribunal Constitucional (sección T), de datos/informe.json.
-   Estaba en «La legislatura» hasta el 25/11/2026. Usa lo común de app.js e informe.js. */
+   Estaba en «La legislatura» hasta el 25/11/2026. Cada bloque va en dos capas: «lo esencial» (frase, barra o dibujo,
+   este último común con vistazo.js en informe.js) y «Más detalle». Usa lo común de app.js e informe.js. */
 
 "use strict";
+
+// Lo esencial de «Qué dijeron los tribunales»: una frase con quién más acude y una barra Constitucional / Supremo.
+function pintarEsencialTribunales(T) {
+  const visibles = T.promotores.filter((p) => p.categoria !== "No consta en el BOE");
+  const nombre = (p) => `«${p.categoria}»${p.categoria === "Un órgano judicial" ? ", un juez que duda de una ley que tiene que aplicar" : ""}`;
+  $("esencial-tribunales").textContent =
+    `En la legislatura, la sección I del BOE publicó ${miles(T.total)} decisiones de tribunales sobre normas: ${miles(T.constitucional)} del Tribunal Constitucional y ${miles(T.supremo)} del Tribunal Supremo.` +
+    (visibles.length >= 2 ? ` Quienes más acuden a los tribunales son ${nombre(visibles[0])} (${plural(visibles[0].n, "asunto", "asuntos")}) y ${nombre(visibles[1])} (${miles(visibles[1].n)}).` : "");
+  const caja = $("barra-tribunales");
+  const ok = T.total > 0 && [T.constitucional, T.supremo].every((n) => Number.isFinite(n) && n >= 0);
+  caja.hidden = !ok;
+  if (!ok) return;
+  const tramo = (nombre, n, tono) => ({ nombre, valor: n, tono, cifra: plural(n, "decisión", "decisiones"), porcentaje: `${pct(n, T.total)} %` });
+  pintarBarraEsencial(caja, [tramo("Constitucional", T.constitucional, "--s2"), tramo("Supremo", T.supremo, "--s1")], T.total,
+    `Decisiones de tribunales sobre normas: ${plural(T.constitucional, "decisión", "decisiones")} del Constitucional y ${plural(T.supremo, "decisión", "decisiones")} del Supremo.`);
+}
 
 function pintarTribunales(I) {
   const T = I.tribunales;
@@ -16,6 +33,7 @@ function pintarTribunales(I) {
     (T.suspension_161_2 ? `; en ${miles(T.suspension_161_2)}, el Gobierno de España invocó el artículo 161.2 de la Constitución, que suspende la norma autonómica recurrida hasta que el Tribunal ratifique o levante la suspensión (en un plazo de cinco meses). ` : ". ") +
     (estima ? `Del Supremo, ${miles(estima)} sentencias dan la razón, en todo o en parte, a quien recurrió una norma.` : "") +
     (T.mas_recurridas.length ? ` La norma más citada: ${recortar(T.mas_recurridas[0].norma, 90)} (${plural(T.mas_recurridas[0].n, "publicación", "publicaciones")}).` : "");
+  pintarEsencialTribunales(T);
   $("tabla-recurridas").replaceChildren(
     el("thead", {}, el("tr", {}, el("th", { texto: "Norma" }), el("th", { texto: "Publicaciones" }))),
     el("tbody", {}, ...T.mas_recurridas.map((x) => el("tr", {},
@@ -53,6 +71,14 @@ function pintarSentenciasTc(I) {
     `De los ${miles(S.admisiones)} recursos y cuestiones de inconstitucionalidad que el BOE publicó como admitidos en la legislatura, ${miles(S.admisiones_resueltas)} tienen ya sentencia` +
     (d.n ? `: la mitad tardó ${plural(d.mediana, "día", "días")} o menos entre la admisión y la sentencia (el más rápido, ${miles(d.min)}; el más lento, ${miles(d.max)})` : "") +
     `; ${miles(S.admisiones - S.admisiones_resueltas)} siguen sin sentencia publicada. Solo ${plural(S.normas_juzgadas.length, "norma publicada", "normas publicadas")} en la legislatura tiene${S.normas_juzgadas.length === 1 ? "" : "n"} ya sentencia; las demás sentencias juzgan normas anteriores.`;
+  const esencial = $("esencial-sentencias-tc");
+  esencial.parentElement.hidden = !S.admisiones;
+  $("no-dice-sentencias-tc").hidden = !S.admisiones;
+  esencial.textContent = `De los ${miles(S.admisiones)} recursos y cuestiones de inconstitucionalidad que el BOE publicó como admitidos en la legislatura, ${miles(S.admisiones_resueltas)} tienen ya sentencia.` +
+    (d.n ? ` La mitad tardó ${plural(d.mediana, "día", "días")} o menos entre la admisión y la sentencia.` : "");
+  pintarImagenTribunales(S, { admisiones: $("et-admisiones"), cuadros: $("et-cuadros"), con: $("et-con"), sin: $("et-sin"), regla: $("et-regla"),
+    tick: { min: $("et-tick-min"), mediana: $("et-tick-mediana"), max: $("et-tick-max") },
+    rotulo: { min: $("et-min"), mediana: $("et-mediana"), max: $("et-max") } });
   $("resumen-sentencias-tc").textContent = `Ver las ${plural(S.normas_juzgadas.length, "norma", "normas")} de la legislatura con sentencia`;
   $("tabla-sentencias-tc").replaceChildren(
     el("thead", {}, el("tr", {}, ...["Norma", "Sentencias", "Qué decidieron"].map((x) => el("th", { texto: x })))),

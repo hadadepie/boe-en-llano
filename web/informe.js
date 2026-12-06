@@ -40,7 +40,7 @@ document.addEventListener("toggle", (e) => {
   Object.values(Chart.instances).forEach((g) => { if (e.target.contains(g.canvas)) g.resize(); });
 }, true);
 
-// ---------- Imágenes sencillas de «lo esencial» (las usan vistazo.html y dinero.html) ----------
+// ---------- Imágenes sencillas de «lo esencial» (las usan vistazo.html, dinero.html y tribunales.html) ----------
 const cuadradosEn = (caja, total, conClase) =>
   caja.replaceChildren(...Array.from({ length: total }, (_, k) => el("i", conClase(k) ? { clase: conClase(k) } : {})));
 
@@ -89,6 +89,31 @@ function pintarBarraEsencial(caja, tramos, total, aria) {
   caja.setAttribute("role", "img");
   caja.setAttribute("aria-label", aria);
   caja.replaceChildren(pista, leyenda);
+}
+
+// «¿Cuánto tarda el Constitucional?»: un cuadrado por recurso o cuestión admitido (los que ya tienen sentencia, de
+// color) y una regla con lo más rápido, la mediana y lo más lento. S = informe.sentencias_tc; e = { admisiones, cuadros,
+// con, sin, regla, tick: {min, mediana, max}, rotulo: {min, mediana, max} } (los elementos donde pintar).
+function pintarImagenTribunales(S, e) {
+  if (!S || !S.admisiones) { e.admisiones.hidden = true; e.regla.hidden = true; return; }
+  const sin = S.admisiones - S.admisiones_resueltas, d = S.dias;
+  e.admisiones.hidden = false;
+  cuadradosEn(e.cuadros, S.admisiones, (k) => (k < S.admisiones_resueltas ? "" : "vacia"));
+  e.cuadros.setAttribute("aria-label", `${S.admisiones} recursos y cuestiones admitidos: ${S.admisiones_resueltas} con sentencia y ${sin} sin sentencia publicada.`);
+  e.con.textContent = `con sentencia (${miles(S.admisiones_resueltas)})`;
+  e.sin.textContent = `sin sentencia publicada (${miles(sin)})`;
+
+  e.regla.hidden = !(d && d.n && d.max);
+  if (e.regla.hidden) return;
+  const poner = (clave, valor, texto) => {
+    e.tick[clave].style.setProperty("--p", (100 * valor) / d.max);
+    e.rotulo[clave].style.setProperty("--p", (100 * valor) / d.max);
+    e.rotulo[clave].textContent = texto;
+  };
+  poner("min", d.min, `el más rápido: ${plural(d.min, "día", "días")}`);
+  poner("mediana", d.mediana, `la mitad, ${plural(d.mediana, "día", "días")} o menos`);
+  poner("max", d.max, `el más lento: ${plural(d.max, "día", "días")}`);
+  e.regla.setAttribute("aria-label", `Días entre la admisión y la sentencia: el más rápido, ${d.min}; la mitad, ${d.mediana} o menos; el más lento, ${d.max}.`);
 }
 
 const graficosInforme = {};

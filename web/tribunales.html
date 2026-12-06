@@ -27,8 +27,8 @@
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=2319a2e1db" defer></script>
-  <script src="informe.js?v=0cc5e9560a" defer></script>
-  <script src="tribunales.js?v=0b7fcac163" defer></script>
+  <script src="informe.js?v=08da6ef7a9" defer></script>
+  <script src="tribunales.js?v=605641a897" defer></script>
 </head>
 <body>
   <a class="saltar" href="#tribunales">Saltar al contenido</a>
@@ -62,27 +62,58 @@
 
     <section id="tribunales" class="bloque-periodico" aria-labelledby="t-tribunales" hidden>
       <h2 id="t-tribunales" class="titulillo">Qué dijeron los tribunales</h2>
-      <p id="lectura-tribunales" class="lectura"></p>
+      <div class="esencial"><p id="esencial-tribunales" class="esencial-texto"></p><div id="barra-tribunales" class="barra-esencial"></div></div>
+      <p class="no-dice" id="no-dice-tribunales"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> si las normas recurridas eran contrarias a la Constitución o a la ley (del Constitucional se publican sobre todo admisiones a trámite, no decisiones de fondo), ni todo lo que deciden los tribunales: el BOE solo publica una parte.</p>
+      <details class="mas-detalle" id="mas-detalle-tribunales">
+        <summary>Más detalle: quién acude a los tribunales y las normas más recurridas</summary>
+        <p id="lectura-tribunales" class="lectura"></p>
 
-      <h3 class="subtitulo-grafico">Quién acude a los tribunales</h3>
-      <p class="nota">Quién promueve cada asunto, agrupado por tipo de institución; las personas particulares no se nombran. «Un órgano judicial» es un juzgado o tribunal que duda de una ley que tiene que aplicar y plantea una <span data-termino="cuestión de inconstitucionalidad">cuestión de inconstitucionalidad</span>. Gobiernos, parlamentos, 50 diputados o 50 senadores y el Defensor del Pueblo presentan <span data-termino="recurso de inconstitucionalidad">recursos de inconstitucionalidad</span>; los <span data-termino="conflicto entre órganos constitucionales">conflictos entre órganos constitucionales</span> enfrentan al Gobierno, el Congreso, el Senado o el Consejo General del Poder Judicial.</p>
-      <div class="grafico grafico-promotores"><canvas id="grafico-promotores" role="img" aria-label="Barras horizontales con cuántos asuntos promovió cada tipo de institución"></canvas></div>
+        <h3 class="subtitulo-grafico">Quién acude a los tribunales</h3>
+        <p class="nota">Quién promueve cada asunto, agrupado por tipo de institución; las personas particulares no se nombran. «Un órgano judicial» es un juzgado o tribunal que duda de una ley que tiene que aplicar y plantea una <span data-termino="cuestión de inconstitucionalidad">cuestión de inconstitucionalidad</span>. Gobiernos, parlamentos, 50 diputados o 50 senadores y el Defensor del Pueblo presentan <span data-termino="recurso de inconstitucionalidad">recursos de inconstitucionalidad</span>; los <span data-termino="conflicto entre órganos constitucionales">conflictos entre órganos constitucionales</span> enfrentan al Gobierno, el Congreso, el Senado o el Consejo General del Poder Judicial.</p>
+        <div class="grafico grafico-promotores"><canvas id="grafico-promotores" role="img" aria-label="Barras horizontales con cuántos asuntos promovió cada tipo de institución"></canvas></div>
 
-      <h3 class="subtitulo-grafico">Las normas más recurridas</h3>
-      <p class="nota">Cuántas publicaciones de tribunales citan cada norma (admisiones, autos y sentencias; varias pueden ser del mismo asunto). Incluye normas anteriores a la legislatura y normas autonómicas.</p>
-      <div class="desplazable"><table id="tabla-recurridas" class="tabla-legislatura"></table></div>
+        <h3 class="subtitulo-grafico">Las normas más recurridas</h3>
+        <p class="nota">Cuántas publicaciones de tribunales citan cada norma (admisiones, autos y sentencias; varias pueden ser del mismo asunto). Incluye normas anteriores a la legislatura y normas autonómicas.</p>
+        <div class="desplazable"><table id="tabla-recurridas" class="tabla-legislatura"></table></div>
 
-      <div id="bloque-sentencias-tc" hidden>
-        <h3 id="sentencias-tc" class="subtitulo-grafico">Qué decidió el Tribunal Constitucional</h3>
-        <p id="lectura-sentencias-tc" class="lectura"></p>
-        <p class="nota">Las sentencias del Tribunal Constitucional se publican en su propia sección del BOE («T»). Cada una dice qué recurso o cuestión resuelve y qué decide sobre cada norma: anularla en todo o en parte, declararla inconstitucional sin anularla, desestimar el recurso o darlo por terminado sin entrar en el fondo (pérdida de objeto, extinción, inadmisión). No se recogen los recursos de amparo, que son casos de personas y no tratan sobre normas. Lo que tarda se cuenta entre la publicación en el BOE de la admisión y la de la sentencia, y solo para los asuntos admitidos desde el 17 de agosto de 2023: los anteriores, que son los que más tiempo llevan esperando, no entran, así que el tiempo real suele ser mayor. Los que no tienen sentencia siguen pendientes o terminaron sin ella (por ejemplo, con un auto).</p>
-        <details class="tabla-datos">
-          <summary id="resumen-sentencias-tc">Ver las normas de la legislatura con sentencia</summary>
-          <div class="desplazable"><table id="tabla-sentencias-tc" class="tabla-legislatura"></table></div>
-        </details>
+        <p id="tribunales-nota" class="nota"></p>
+        <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, sección I</a>.</p>
+    </section>
+
+    <section id="bloque-sentencias-tc" class="bloque-periodico" aria-labelledby="sentencias-tc" hidden>
+      <h2 id="sentencias-tc" class="titulillo">Qué decidió el Tribunal Constitucional</h2>
+      <div class="esencial">
+        <p id="esencial-sentencias-tc" class="esencial-texto"></p>
+        <div class="esencial-imagen">
+          <div id="et-admisiones" class="rol-justicia" hidden>
+            <div id="et-cuadros" class="vistazo-cuadros vistazo-cuadros-admisiones" role="img"></div>
+            <p class="vistazo-leyenda"><span class="vistazo-leyenda-item"><i class="vistazo-muestra"></i><span id="et-con"></span></span> <span class="vistazo-leyenda-item"><i class="vistazo-muestra vacia"></i><span id="et-sin"></span></span></p>
+          </div>
+          <div id="et-regla" class="vistazo-regla rol-justicia" role="group" hidden>
+            <div class="vistazo-regla-linea" aria-hidden="true"><i id="et-tick-min" class="vistazo-tick"></i><i id="et-tick-mediana" class="vistazo-tick destacada"></i><i id="et-tick-max" class="vistazo-tick"></i></div>
+            <ul class="vistazo-rotulos">
+              <li id="et-min" class="vistazo-rotulo min"></li>
+              <li id="et-mediana" class="vistazo-rotulo mediana"></li>
+              <li id="et-max" class="vistazo-rotulo max"></li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <p id="tribunales-nota" class="nota"></p>
-      <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a></p>
+      <p class="no-dice" id="no-dice-sentencias-tc"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> cuánto tardan los asuntos admitidos antes del 17 de agosto de 2023, que son los que más llevan esperando (no entran en la cuenta), ni qué decidió cada sentencia: eso está en el detalle.</p>
+      <details class="mas-detalle" id="mas-detalle-sentencias-tc">
+        <summary>Más detalle: qué decidió en cada sentencia y las normas de la legislatura con sentencia</summary>
+
+          <p id="lectura-sentencias-tc" class="lectura"></p>
+          <p class="nota">Las sentencias del Tribunal Constitucional se publican en su propia sección del BOE («T»). Cada una dice qué recurso o cuestión resuelve y qué decide sobre cada norma: anularla en todo o en parte, declararla inconstitucional sin anularla, desestimar el recurso o darlo por terminado sin entrar en el fondo (pérdida de objeto, extinción, inadmisión). No se recogen los recursos de amparo, que son casos de personas y no tratan sobre normas. Lo que tarda se cuenta entre la publicación en el BOE de la admisión y la de la sentencia, y solo para los asuntos admitidos desde el 17 de agosto de 2023: los anteriores, que son los que más tiempo llevan esperando, no entran, así que el tiempo real suele ser mayor. Los que no tienen sentencia siguen pendientes o terminaron sin ella (por ejemplo, con un auto).</p>
+          <details class="tabla-datos">
+            <summary id="resumen-sentencias-tc">Ver las normas de la legislatura con sentencia</summary>
+            <div class="desplazable"><table id="tabla-sentencias-tc" class="tabla-legislatura"></table></div>
+          </details>
+        <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, secciones I y T</a>.</p>
     </section>
   </main>
 

@@ -25,6 +25,8 @@ graves; «30 días hábiles» se mantiene (decisión del 24/11).
 
 **El dinero público con «lo esencial»**: cada sección de `dinero.html` empieza por una o dos frases, una imagen sencilla (casillas por ejercicio y pictograma de créditos; barra ingresos/deuda; barra sanidad/educación/resto) y «lo que no dice»; todo lo anterior, sin cambios de texto, en «Más detalle». Funciones comunes en `informe.js` (`pintarImagenSinPresupuestos`, compartida con vistazo; `pintarBarraEsencial`). El Sankey se repinta al abrir su desplegable. Revisor: el tramo de «lo que no dice» sobre la deuda solo sale si hay dato. Página de unos 6.700 px a 1.900. Pruebas: 360 pasan, 17 se saltan.
 
+**Los tribunales: lo esencial primero**: `tribunales.html` en dos bloques («Qué dijeron los tribunales»; «Qué decidió el Tribunal Constitucional», ahora bloque propio con ancla `#sentencias-tc` en su h2). Cada uno empieza por una o dos frases, una imagen sencilla (barra Constitucional/Supremo; pictograma de admisiones con sentencia y regla de días), «lo que no dice», y «Más detalle» con todo lo anterior y la fuente. Dibujo del Constitucional movido a `informe.js` (`pintarImagenTribunales`), compartido con vistazo. Prueba `test_tribunales_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo`. Pruebas: 361 pasan, 17 se saltan.
+
 ## Hecho el 05/12/2026
 **Explicador «¿Quién decide qué?»** (`web/guia.html#g-decide`, backlog 2.5, pieza 2): qué hacen el Estado, las
 comunidades y los ayuntamientos en los 8 temas de la web, con el artículo de cada casilla (Constitución 81, 133, 148,

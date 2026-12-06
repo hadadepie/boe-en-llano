@@ -1,7 +1,8 @@
 /* El BOE en llano — «En un vistazo» (vistazo.html, maqueta): seis infografías. La 1.ª y la 3.ª son texto fijo
    en el HTML; en las demás las cifras salen de los datos y, si falta uno, esa línea o ese dibujo no sale:
    la 2.ª, de datos/informe.json (las cuentas de «La legislatura en pocas frases» de legislatura.js); la 4.ª
-   (sin_presupuestos) y la 5.ª (sentencias_tc), del mismo informe, con las condiciones de dinero.js y tribunales.js;
+   (sin_presupuestos) y la 5.ª (sentencias_tc), del mismo informe, con las condiciones de dinero.js y tribunales.js
+   y los dibujos comunes en informe.js;
    la 6.ª, de datos/umbrales.json (las tres tarjetas de umbrales.html, calculadas en informe.js).
    Usa lo común de app.js e informe.js. */
 
@@ -48,9 +49,6 @@ function mostrarTarjeta(id, indice, visible) {
   $(indice).hidden = !visible;
 }
 
-const cuadrados = (id, total, conClase) =>
-  $(id).replaceChildren(...Array.from({ length: total }, (_, k) => el("i", conClase(k) ? { clase: conClase(k) } : {})));
-
 // Tarjeta 4 · ¿Hay Presupuestos nuevos? (informe.sin_presupuestos; las mismas cuentas que dinero.js)
 function pintarDinero(I) {
   const S = I && I.sin_presupuestos;
@@ -70,27 +68,11 @@ function pintarTribunalesVistazo(I) {
   const S = I && I.sentencias_tc;
   mostrarTarjeta("v-tribunales", "vi-tribunales", !!S && !!S.admisiones);
   if (!S || !S.admisiones) return;
-  const sin = S.admisiones - S.admisiones_resueltas, d = S.dias;
   $("vt-idea").textContent = `De los ${miles(S.admisiones)} recursos y cuestiones de inconstitucionalidad admitidos en la legislatura, ${miles(S.admisiones_resueltas)} tienen ya sentencia.`;
-  $("vt-admisiones").hidden = false;
-  cuadrados("vt-cuadros", S.admisiones, (k) => (k < S.admisiones_resueltas ? "" : "vacia"));
-  $("vt-cuadros").setAttribute("aria-label", `${S.admisiones} recursos y cuestiones admitidos: ${S.admisiones_resueltas} con sentencia y ${sin} sin sentencia publicada.`);
-  $("vt-con").textContent = `con sentencia (${miles(S.admisiones_resueltas)})`;
-  $("vt-sin").textContent = `sin sentencia publicada (${miles(sin)})`;
-
-  const regla = $("vt-regla");
-  regla.hidden = !(d && d.n && d.max);
-  if (!regla.hidden) {
-    const poner = (clave, valor, texto) => {
-      $(`vt-tick-${clave}`).style.setProperty("--p", (100 * valor) / d.max);
-      $(`vt-${clave}`).style.setProperty("--p", (100 * valor) / d.max);
-      $(`vt-${clave}`).textContent = texto;
-    };
-    poner("min", d.min, `el más rápido: ${plural(d.min, "día", "días")}`);
-    poner("mediana", d.mediana, `la mitad, ${plural(d.mediana, "día", "días")} o menos`);
-    poner("max", d.max, `el más lento: ${plural(d.max, "día", "días")}`);
-    regla.setAttribute("aria-label", `Días entre la admisión y la sentencia: el más rápido, ${d.min}; la mitad, ${d.mediana} o menos; el más lento, ${d.max}.`);
-  }
+  // El dibujo (cuadrados y regla de días) es común con tribunales.html: está en informe.js.
+  pintarImagenTribunales(S, { admisiones: $("vt-admisiones"), cuadros: $("vt-cuadros"), con: $("vt-con"), sin: $("vt-sin"), regla: $("vt-regla"),
+    tick: { min: $("vt-tick-min"), mediana: $("vt-tick-mediana"), max: $("vt-tick-max") },
+    rotulo: { min: $("vt-min"), mediana: $("vt-mediana"), max: $("vt-max") } });
   $("vt-nota").textContent = `Solo cuenta lo admitido desde el ${fechaMedia(I.desde)}: los asuntos anteriores, que llevan más tiempo esperando, no entran.`;
 }
 
