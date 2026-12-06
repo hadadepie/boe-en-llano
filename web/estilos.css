@@ -979,3 +979,24 @@ html { scroll-padding-top: calc(var(--alto-cabecera, 0px) + 12px); }
     margin-right: -16px; padding: 2px 16px 8px 2px; scrollbar-width: thin; }
   .decide-tema { flex: none; white-space: nowrap; scroll-snap-align: start; padding: 6px 12px; font-size: .95rem; }
 }
+
+/* Lo esencial: barras sencillas (dinero.html, 06/12/2026). Una barra horizontal al 100 % partida en tramos; el ancho de
+   cada tramo llega por la propiedad --ancho (en %) y su color por --tono, puestas desde JS (la CSP no admite «style=»).
+   La cifra y el porcentaje van en la leyenda de debajo, no dentro del tramo: así se leen también los tramos finos. */
+:root { --neutro-barra: #a3a199; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --neutro-barra: #6f6d68; } }
+:root[data-theme="dark"] { --neutro-barra: #6f6d68; }
+.barra-esencial { margin: 4px 0 8px; max-width: 75ch; }
+.barra-esencial-pista { display: flex; height: 26px; border-radius: 6px; overflow: hidden; background: var(--superficie-2); border: 1px solid var(--borde); }
+.barra-esencial-tramo { flex: 0 0 calc(var(--ancho) * 1%); min-width: 2px; background: var(--tono); border-right: 2px solid var(--superficie); }
+.barra-esencial-tramo:last-child { border-right: 0; }
+.barra-esencial-leyenda { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 8px 0 0; padding: 0; list-style: none; font-size: .95rem; line-height: 1.35; }
+.barra-esencial-leyenda li { display: inline-flex; align-items: baseline; gap: 6px; }
+.barra-esencial-muestra { flex: none; width: 12px; height: 12px; border-radius: 2px; background: var(--tono); transform: translateY(1px); }
+/* La imagen de «Gobernar sin Presupuestos» es la de «En un vistazo»: aquí, sin el espacio de la tarjeta. */
+.esencial-imagen .vistazo-ejercicios { margin: 0 0 12px; }
+.esencial-imagen .vistazo-cifras { margin: 0 0 8px; padding: 14px 16px; }
+@media (max-width: 640px) {
+  .barra-esencial-leyenda { flex-direction: column; }
+  .esencial-imagen .vistazo-ejercicio { flex-basis: 100%; }
+}

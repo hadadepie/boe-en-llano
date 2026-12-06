@@ -18,6 +18,12 @@ function pintarSinPresupuestos(I) {
     (conflicto ? `El ${fechaMedia(conflicto.fecha)}, el BOE publicó que el Tribunal Constitucional admitía a trámite el conflicto que el Senado planteó frente al Gobierno por lo que considera un incumplimiento del deber de presentar los Presupuestos de 2024, 2025 y 2026. ` : "") +
     `Sin Presupuestos nuevos, el gasto no previsto se aprueba norma a norma: ${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} reales decretos-ley conceden créditos extraordinarios o suplementos de crédito` +
     (ultimo ? `; en ${ultimo.anio}, ${miles(ultimo.con_creditos)} de ${miles(ultimo.rdl)}.` : ".");
+  // Lo esencial (a la vista): la misma primera frase y la misma cifra de decretos-ley, y la imagen de «En un vistazo».
+  $("esencial-sin-presupuestos").textContent =
+    (S.leyes.length ? `En la legislatura se publicaron ${plural(S.leyes.length, "ley", "leyes")} de Presupuestos Generales del Estado.`
+      : "En toda la legislatura no se publicó ninguna ley de Presupuestos Generales del Estado: siguieron prorrogados los de 2023.") +
+    (S.rdl ? ` Sin Presupuestos nuevos, el gasto no previsto se aprueba norma a norma: ${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} reales decretos-ley conceden créditos extraordinarios o suplementos de crédito.` : "");
+  pintarImagenSinPresupuestos(S, { ejercicios: $("esencial-ejercicios"), creditos: $("esencial-creditos"), cuadros: $("esencial-cuadros") });
   $("resumen-creditos").textContent = `Ver las ${miles(S.creditos.length)} normas que conceden créditos`;
   $("tabla-creditos").replaceChildren(
     el("thead", {}, el("tr", {}, ...["Norma", "Publicada", "Tema", "Concede"].map((t) => el("th", { texto: t })))),
@@ -155,12 +161,28 @@ function pintarPresupuestos(P) {
   if (!P) return;
   const A = P.edicion, N = nodosPresupuestos(P), derecha = vistaPresupuestos === "quien" ? N.quien : N.politicas;
   const ingresos = N.origen.slice(0, -1).reduce((s, n) => s + n[1], 0);
-  const familias = N.quien[0];
+  const familias = N.quien[0], deuda = P.deuda_calculada[A];
   $("lectura-presupuestos").textContent =
     `Siguen vigentes los Presupuestos de 2023, prorrogados. En la prórroga para ${A.slice(0, 4)} (las cifras más recientes que publica Hacienda) se prevé gastar ${millones(N.total)} millones de euros. ` +
-    `Los ingresos previstos cubren ${millones(ingresos)}; el resto, ${millones(P.deuda_calculada[A])}, se cubre con deuda. ` +
+    `Los ingresos previstos cubren ${millones(ingresos)}; el resto, ${millones(deuda)}, se cubre con deuda. ` +
     aclaracionDeuda(P) +
     `${familias[0]} reciben el ${porCiento(familias[1], N.total)} del gasto, sobre todo en pensiones.`;
+  // Lo esencial: la barra del gasto previsto partida en ingresos previstos y deuda (solo si las tres cifras están y cuadran).
+  const hayBarra = [N.total, ingresos, deuda].every(Number.isFinite) && N.total > 0 && ingresos >= 0 && deuda >= 0;
+  $("esencial-presupuestos").closest(".esencial").hidden = !hayBarra;
+  $("no-dice-presupuestos").hidden = !hayBarra;
+  $("no-dice-deuda").hidden = aclaracionDeuda(P) === "";
+  if (hayBarra) {
+    $("esencial-presupuestos").textContent =
+      `Siguen vigentes los Presupuestos de 2023, prorrogados. En la prórroga para ${A.slice(0, 4)} se prevé gastar ${millones(N.total)} millones de euros: ` +
+      `los ingresos previstos cubren ${millones(ingresos)} y el resto, ${millones(deuda)}, se cubre con deuda.`;
+    const tramos = [
+      { nombre: "Ingresos previstos", valor: ingresos, tono: "--s1" },
+      { nombre: "Con deuda", valor: deuda, tono: "--s4" },
+    ].map((t) => ({ ...t, cifra: `${millones(t.valor)} millones`, porcentaje: porCiento(t.valor, N.total) }));
+    pintarBarraEsencial($("barra-presupuestos"), tramos, N.total,
+      `Gasto previsto: ${millones(N.total)} millones de euros. ${tramos.map((t) => `${t.nombre}: ${t.cifra} (${t.porcentaje})`).join("; ")}.`);
+  }
   for (const [id, vista] of [["vista-quien", "quien"], ["vista-politicas", "politicas"]]) {
     $(id).setAttribute("aria-pressed", String(vista === vistaPresupuestos));
     $(id).onclick = () => { vistaPresupuestos = vista; pintarPresupuestos(P); };
@@ -195,6 +217,10 @@ window.PAGINA = {
     repintarAlCambiar(() => { cargarInforme().then(pintarDinero); cargarPresupuestos().then(pintarPresupuestos); cargarAutonomicas().then(pintarComunidades); });
     // El Sankey se dibuja al ancho real de su caja: se vuelve a dibujar si cambia.
     let espera;
+    // El Sankey está dentro de «Más detalle»: plegado mide 0, así que se vuelve a dibujar al abrirlo.
+    document.addEventListener("toggle", (e) => {
+      if (e.target.id === "mas-detalle-presupuestos" && e.target.open) cargarPresupuestos().then(pintarPresupuestos);
+    }, true);
     window.addEventListener("resize", () => { clearTimeout(espera); espera = setTimeout(() => cargarPresupuestos().then(pintarPresupuestos), 200); });
   },
   pintar() {

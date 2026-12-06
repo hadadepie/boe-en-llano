@@ -207,3 +207,24 @@ def test_guia_empieza_por_las_imagenes_y_pliega_los_esquemas():
     t = re.search(r'<details class="mas-detalle">\s*<summary>Ver la tabla completa con artículos</summary>(.*?)</details>', guia, re.S)
     assert t and "tabla-decide" in t.group(1)
     assert "abrirHasta" in (WEB / "guia.js").read_text(encoding="utf-8")
+
+
+def test_dinero_publico_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
+    """«El dinero público»: cada sección lleva lo esencial, «lo que no dice», «Más detalle» y la fuente; el dibujo
+    de «¿Hay Presupuestos nuevos?» está en informe.js y vistazo.js ya no lo duplica."""
+    html = (WEB / "dinero.html").read_text(encoding="utf-8")
+    for sec in ("sin-presupuestos", "presupuestos", "comunidades"):
+        m = re.search(rf'<section id="{sec}".*?</section>', html, re.S)
+        assert m, sec
+        bloque = m.group(0)
+        assert 'class="esencial"' in bloque and 'class="no-dice"' in bloque, sec
+        assert '<details class="mas-detalle"' in bloque and 'class="fuente"' in bloque, sec
+        assert bloque.index('class="esencial"') < bloque.index('class="no-dice"') < bloque.index('<details class="mas-detalle"') < bloque.index('class="fuente"'), sec
+        assert "style=" not in bloque
+    assert re.search(r'id="sankey-presupuestos"', re.search(r'<details class="mas-detalle" id="mas-detalle-presupuestos".*?</details>\s*<p class="fuente"', html, re.S).group(0))
+    informe = (WEB / "informe.js").read_text(encoding="utf-8")
+    assert "function pintarImagenSinPresupuestos(" in informe and "function pintarBarraEsencial(" in informe
+    vistazo = (WEB / "vistazo.js").read_text(encoding="utf-8")
+    assert "pintarImagenSinPresupuestos(" in vistazo and "vistazo-ejercicio-linea" not in vistazo
+    assert "pintarImagenSinPresupuestos(" in (WEB / "dinero.js").read_text(encoding="utf-8")
+    assert "pintarBarraEsencial(" in (WEB / "comunidades.js").read_text(encoding="utf-8")

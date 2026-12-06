@@ -23,13 +23,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=347815162a">
+  <link rel="stylesheet" href="estilos.css?v=037b1ff2d6">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=2319a2e1db" defer></script>
-  <script src="informe.js?v=deccc6880f" defer></script>
-  <script src="comunidades.js?v=dbcd8a453a" defer></script>
-  <script src="dinero.js?v=2ba5832a88" defer></script>
+  <script src="informe.js?v=0cc5e9560a" defer></script>
+  <script src="comunidades.js?v=d961203e83" defer></script>
+  <script src="dinero.js?v=7420dbd7f6" defer></script>
 </head>
 <body>
   <a class="saltar" href="#sin-presupuestos">Saltar al contenido</a>
@@ -64,6 +64,19 @@
 
     <section id="sin-presupuestos" class="bloque-periodico" aria-labelledby="t-sin-presupuestos" hidden>
       <h2 id="t-sin-presupuestos" class="titulillo">Gobernar sin Presupuestos</h2>
+      <div class="esencial">
+        <p id="esencial-sin-presupuestos" class="esencial-texto"></p>
+        <div class="esencial-imagen">
+          <ol id="esencial-ejercicios" class="vistazo-ejercicios" hidden></ol>
+          <div id="esencial-creditos" class="vistazo-cifras" hidden>
+            <div id="esencial-cuadros" class="vistazo-cuadros vistazo-cuadros-creditos" role="img"></div>
+            <p class="nota">Un cuadrado por decreto-ley: en color, los que conceden créditos; en gris, el resto.</p>
+          </div>
+        </div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> cuánto dinero suman esos créditos (no se suman normas distintas: muchas se derogaron o repiten otra anterior) ni si cada gasto estaba justificado.</p>
+      <details class="mas-detalle" id="mas-detalle-sin-presupuestos">
+      <summary>Más detalle: año a año, las normas y el conflicto ante el Constitucional</summary>
       <p id="lectura-sin-presupuestos" class="lectura"></p>
       <p class="nota">Si la ley de Presupuestos de un año no se aprueba a tiempo, se <span data-termino="prórroga presupuestaria">prorrogan solos</span> los del año anterior (artículo 134.4 de la Constitución). Para gastar en algo que el presupuesto no prevé se aprueba un <span data-termino="crédito extraordinario"><em>crédito extraordinario</em></span>; si lo previsto no basta, un <span data-termino="suplemento de crédito"><em>suplemento de crédito</em></span>.</p>
       <h3 class="subtitulo-grafico">Decretos-ley que aprueban gasto nuevo, por año</h3>
@@ -74,10 +87,19 @@
       </details>
       <p id="sin-presupuestos-nota" class="nota"></p>
       <p class="como-calcula"><a href="como.html#creditos">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, sección I</a>.</p>
     </section>
 
     <section id="presupuestos" class="bloque-periodico" aria-labelledby="t-presupuestos" hidden>
       <h2 id="t-presupuestos" class="titulillo">El dinero de los Presupuestos</h2>
+      <div class="esencial">
+        <p id="esencial-presupuestos" class="esencial-texto"></p>
+        <div id="barra-presupuestos" class="barra-esencial"></div>
+      </div>
+      <p class="no-dice" id="no-dice-presupuestos"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> lo que se gastó de verdad (son cifras presupuestadas)<span id="no-dice-deuda">, ni el déficit: lo que se cubre con deuda incluye dinero que el Estado presta o invierte en participaciones</span>.</p>
+      <details class="mas-detalle" id="mas-detalle-presupuestos">
+      <summary>Más detalle: de dónde sale y a dónde va el dinero (gráfico de flujo)</summary>
       <p id="lectura-presupuestos" class="lectura"></p>
       <div class="botones-vista" role="group" aria-label="Qué mostrar a la derecha del gráfico">
         <button type="button" id="vista-quien" aria-pressed="true">¿A quién llega?</button>
@@ -91,10 +113,19 @@
       </details>
       <p id="presupuestos-nota" class="nota"></p>
       <p class="como-calcula"><a href="como.html#presupuestos">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/DocumentacionEstadisticas/Estadisticas/Paginas/Estadisticas.aspx">Ministerio de Hacienda, Estadísticas de los Presupuestos Generales del Estado</a>.</p>
     </section>
 
     <section id="comunidades" class="bloque-periodico" aria-labelledby="t-comunidades" hidden>
       <h2 id="t-comunidades" class="titulillo">El dinero de las comunidades autónomas</h2>
+      <div class="esencial">
+        <p id="esencial-comunidades" class="esencial-texto"></p>
+        <div id="barra-comunidades" class="barra-esencial"></div>
+      </div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> si el dinero se gasta bien ni quién presta el servicio. Lo que cada comunidad incluye en una política no es idéntico en todas.</p>
+      <details class="mas-detalle" id="mas-detalle-comunidades">
+      <summary>Más detalle: comunidad a comunidad, lo gastado de verdad y quién presta el servicio</summary>
       <p id="lectura-comunidades" class="lectura"></p>
       <p><label for="elegir-comunidad">Comunidad: </label><span class="selector-edicion"><select id="elegir-comunidad"></select></span></p>
       <h3>¿De cuánto dispone?</h3>
@@ -145,6 +176,8 @@
       <p id="comunidades-nota" class="nota"></p>
       <p class="nota">Fuentes: <a href="https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionPresupuestos/aspx/inicio.aspx">presupuestos</a> y <a href="https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionLiquidaciones/aspx/menuInicio.aspx">liquidaciones</a> de las comunidades autónomas (Ministerio de Hacienda) y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=56940">población</a> (INE).</p>
       <p class="como-calcula"><a href="como.html#comunidades">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionPresupuestos/aspx/inicio.aspx">Ministerio de Hacienda (presupuestos y liquidaciones de las comunidades)</a> e <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=56940">INE</a>.</p>
     </section>
 
     <p class="nota">Más adelante, para el Estado: lo presupuestado en los Presupuestos Generales frente a lo que se gastó de verdad (el de las comunidades autónomas ya está arriba, en «¿Cuánto gastó de verdad?») y las subvenciones directas, con datos oficiales.</p>

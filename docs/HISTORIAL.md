@@ -23,7 +23,7 @@ graves; «30 días hábiles» se mantiene (decisión del 24/11).
 
 **Guía reordenada**: empieza por «Cómo funciona, en tres imágenes» (tarjetas «¿Quién elige a quién?» y «Ley o decreto-ley», ahora en `web/funciona.js`, compartido con vistazo), luego «¿Quién decide qué?» y «¿Quién es quién?» con los tres esquemas plegados (`#g-actores-detalle`; guia.js abre el plegable al llegar al ancla). Sin cambios de texto. Novedad añadida a la entrada del 6/12 de «Correcciones».
 
-Pruebas: 359 pasan, 17 se saltan.
+**El dinero público con «lo esencial»**: cada sección de `dinero.html` empieza por una o dos frases, una imagen sencilla (casillas por ejercicio y pictograma de créditos; barra ingresos/deuda; barra sanidad/educación/resto) y «lo que no dice»; todo lo anterior, sin cambios de texto, en «Más detalle». Funciones comunes en `informe.js` (`pintarImagenSinPresupuestos`, compartida con vistazo; `pintarBarraEsencial`). El Sankey se repinta al abrir su desplegable. Revisor: el tramo de «lo que no dice» sobre la deuda solo sale si hay dato. Página de unos 6.700 px a 1.900. Pruebas: 360 pasan, 17 se saltan.
 
 ## Hecho el 05/12/2026
 **Explicador «¿Quién decide qué?»** (`web/guia.html#g-decide`, backlog 2.5, pieza 2): qué hacen el Estado, las

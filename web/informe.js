@@ -40,6 +40,57 @@ document.addEventListener("toggle", (e) => {
   Object.values(Chart.instances).forEach((g) => { if (e.target.contains(g.canvas)) g.resize(); });
 }, true);
 
+// ---------- Imágenes sencillas de «lo esencial» (las usan vistazo.html y dinero.html) ----------
+const cuadradosEn = (caja, total, conClase) =>
+  caja.replaceChildren(...Array.from({ length: total }, (_, k) => el("i", conClase(k) ? { clase: conClase(k) } : {})));
+
+// «¿Hay Presupuestos nuevos?»: una casilla por ejercicio (orden para elaborarlos / ley de Presupuestos) y un
+// pictograma con los reales decretos-ley (un cuadrado cada uno; los que conceden créditos, de color).
+// S = informe.sin_presupuestos; e = { ejercicios, creditos, cuadros, proporcion?, anio? } (los elementos donde pintar).
+// Devuelve false si no hay decretos-ley que dibujar (las casillas por ejercicio se pintan igualmente).
+function pintarImagenSinPresupuestos(S, e) {
+  const ordenes = S.ordenes_elaboracion;
+  e.ejercicios.hidden = !ordenes.length;
+  e.ejercicios.replaceChildren(...ordenes.map((o) => {
+    const ley = S.leyes.find((l) => String(l.ejercicio) === String(o.ejercicio));
+    const linea = (marca, texto) => el("span", { clase: "vistazo-ejercicio-linea" }, el("span", { clase: "vistazo-marca", texto: marca, "aria-hidden": "true" }), ` ${texto}`);
+    const lineas = [linea("✓", `Orden para elaborarlos · ${fechaMedia(o.fecha)}`)];
+    if (ley) lineas.push(linea("✓", `Ley de Presupuestos: publicada${ley.fecha ? ` · ${fechaMedia(ley.fecha)}` : ""}`));
+    else if (!S.leyes.length) lineas.push(linea("✗", "Ley de Presupuestos: no publicada"));
+    return el("li", { clase: `vistazo-ejercicio${ley || S.leyes.length ? "" : " sin-ley"}` }, el("strong", { clase: "vistazo-ejercicio-anio", texto: o.ejercicio }), ...lineas);
+  }));
+
+  e.creditos.hidden = !S.rdl;
+  if (!S.rdl) return false;
+  const ultimo = S.por_anio[S.por_anio.length - 1];
+  cuadradosEn(e.cuadros, S.rdl, (k) => (k < S.rdl_con_creditos ? "" : "sin"));
+  if (e.proporcion) e.proporcion.textContent = `${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} decretos-ley conceden créditos extraordinarios o suplementos de crédito: el gasto no previsto se aprueba norma a norma.`;
+  if (e.anio) e.anio.textContent = ultimo ? `En ${ultimo.anio}, ${miles(ultimo.con_creditos)} de ${miles(ultimo.rdl)}.` : "";
+  e.cuadros.setAttribute("aria-label", `${S.rdl} decretos-ley, ${S.rdl_con_creditos} con créditos.`);
+  return true;
+}
+
+// Barra horizontal partida en tramos (dinero.html, «lo esencial»): cada tramo mide su parte del total, con su
+// cifra y su porcentaje en la leyenda. tramos = [{ nombre, valor, tono (variable CSS, p. ej. "--s1"), cifra, porcentaje }].
+// El ancho va en una propiedad CSS (--ancho) puesta desde aquí: la CSP no admite «style=» en el HTML.
+function pintarBarraEsencial(caja, tramos, total, aria) {
+  const visibles = tramos.filter((t) => t.valor > 0);
+  const pista = el("div", { clase: "barra-esencial-pista", "aria-hidden": "true" }, ...visibles.map((t) => {
+    const s = el("span", { clase: "barra-esencial-tramo" });
+    s.style.setProperty("--ancho", (100 * t.valor) / total);
+    s.style.setProperty("--tono", `var(${t.tono})`);
+    return s;
+  }));
+  const leyenda = el("ul", { clase: "barra-esencial-leyenda", "aria-hidden": "true" }, ...visibles.map((t) => {
+    const muestra = el("i", { clase: "barra-esencial-muestra" });
+    muestra.style.setProperty("--tono", `var(${t.tono})`);
+    return el("li", {}, muestra, el("strong", { texto: t.nombre }), ` ${t.cifra} · ${t.porcentaje}`);
+  }));
+  caja.setAttribute("role", "img");
+  caja.setAttribute("aria-label", aria);
+  caja.replaceChildren(pista, leyenda);
+}
+
 const graficosInforme = {};
 const pct = (parte, total) => (total ? Math.round((100 * parte) / total) : 0);
 const nombreMes = (m) => aFecha(`${m}-01`).toLocaleDateString("es-ES", { month: "long", year: "numeric" });

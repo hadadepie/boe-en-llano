@@ -60,25 +60,9 @@ function pintarDinero(I) {
     ? `En la legislatura se publicaron ${plural(S.leyes.length, "ley", "leyes")} de Presupuestos.`
     : "En toda la legislatura no se publicó ninguna ley de Presupuestos: siguieron prorrogados los de 2023.";
 
-  const ordenes = S.ordenes_elaboracion;
-  $("vd-ejercicios").hidden = !ordenes.length;
-  $("vd-ejercicios").replaceChildren(...ordenes.map((o) => {
-    const ley = S.leyes.find((l) => String(l.ejercicio) === String(o.ejercicio));
-    const linea = (marca, texto) => el("span", { clase: "vistazo-ejercicio-linea" }, el("span", { clase: "vistazo-marca", texto: marca, "aria-hidden": "true" }), ` ${texto}`);
-    const lineas = [linea("✓", `Orden para elaborarlos · ${fechaMedia(o.fecha)}`)];
-    if (ley) lineas.push(linea("✓", `Ley de Presupuestos: publicada${ley.fecha ? ` · ${fechaMedia(ley.fecha)}` : ""}`));
-    else if (!S.leyes.length) lineas.push(linea("✗", "Ley de Presupuestos: no publicada"));
-    return el("li", { clase: `vistazo-ejercicio${ley || S.leyes.length ? "" : " sin-ley"}` }, el("strong", { clase: "vistazo-ejercicio-anio", texto: o.ejercicio }), ...lineas);
-  }));
-
-  const ultimo = S.por_anio[S.por_anio.length - 1];
-  $("vd-creditos").hidden = !S.rdl;
-  if (!S.rdl) return;
-  cuadrados("vd-cuadros", S.rdl, (k) => (k < S.rdl_con_creditos ? "" : "sin"));
-  const texto = `${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} decretos-ley conceden créditos extraordinarios o suplementos de crédito: el gasto no previsto se aprueba norma a norma.`;
-  $("vd-proporcion").textContent = texto;
-  $("vd-anio").textContent = ultimo ? `En ${ultimo.anio}, ${miles(ultimo.con_creditos)} de ${miles(ultimo.rdl)}.` : "";
-  $("vd-cuadros").setAttribute("aria-label", `${S.rdl} decretos-ley, ${S.rdl_con_creditos} con créditos.`);
+  // El dibujo (casillas por ejercicio y pictograma de decretos-ley) es común con dinero.html: está en informe.js.
+  pintarImagenSinPresupuestos(S, { ejercicios: $("vd-ejercicios"), creditos: $("vd-creditos"), cuadros: $("vd-cuadros"),
+    proporcion: $("vd-proporcion"), anio: $("vd-anio") });
 }
 
 // Tarjeta 5 · ¿Cuánto tarda el Constitucional? (informe.sentencias_tc; la lectura de tribunales.js)

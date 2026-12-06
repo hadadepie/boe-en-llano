@@ -42,7 +42,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    - Fase 2 hecha (05/12/2026): «¿A quién obliga y quién la aplica?» en la ficha y el explicador «¿Quién decide qué?»
      (`guia.html#g-decide`, backlog 2.5). **Falta que la autora revise el explicador** (escrito a mano desde la
      Constitución, la Ley de Bases del Régimen Local y la de Haciendas Locales). **Siguiente: fase 3.**
-   - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Falta: que la autora revise los textos y decidir si «En un vistazo» entra en el menú. Guía reordenada con «Cómo funciona» arriba. Siguiente: «lo esencial» con infografía en dinero.html y tribunales.html, y miniaturas en la portada. Pruebas: 359 pasan, 17 se saltan.
+   - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Falta: que la autora revise los textos y decidir si «En un vistazo» entra en el menú. Guía reordenada con «Cómo funciona» arriba. dinero.html con «lo esencial» (06/12/2026). Siguiente: tribunales.html y miniaturas en la portada. Pruebas: 360 pasan, 17 se saltan.
    - Fase 3: «¿Se ha desarrollado?» (plazos que pide la norma frente a lo que llegó, y evaluaciones oficiales).
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2

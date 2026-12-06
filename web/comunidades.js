@@ -38,6 +38,24 @@ function pintarComunidades(D) {
     `Lo gastado de verdad se conoce con unos dos años de retraso: en ${AL} gastaron ${ccMill(tg.total)} millones, el ${ccPct(tg.total, tl.total)} de lo presupuestado al empezar el año. ` +
     `En sanidad gastaron el ${ccPct(tg.politicas["31"], tl.politicas["31"])} de lo presupuestado; en inversiones, el ${ccPct(inv[2], inv[0])}.`;
 
+  // Lo esencial: las dos primeras frases de la lectura y una barra al 100 % (solo si están el total y las dos políticas).
+  const sanidad = tp.politicas["31"], educacion = tp.politicas["32"], resto = tp.total - sanidad - educacion;
+  const hayBarra = [tp.total, sanidad, educacion].every(Number.isFinite) && tp.total > 0 && resto >= 0;
+  $("esencial-comunidades").closest(".esencial").hidden = !hayBarra;
+  const noDiceCc = $("esencial-comunidades").closest(".esencial").nextElementSibling;
+  if (noDiceCc && noDiceCc.classList.contains("no-dice")) noDiceCc.hidden = !hayBarra;
+  if (hayBarra) {
+    $("esencial-comunidades").textContent =
+      `Las 17 comunidades autónomas presupuestan para ${AP} ${ccMill(tp.total)} millones de euros. Lo que más: sanidad, ${ccMill(sanidad)} millones (${ccPct(sanidad, tp.total)}), y educación, ${ccMill(educacion)} (${ccPct(educacion, tp.total)}).`;
+    const tramos = [
+      { nombre: "Sanidad", valor: sanidad, tono: "--s1" },
+      { nombre: "Educación", valor: educacion, tono: "--s2" },
+      { nombre: "El resto", valor: resto, tono: "--neutro-barra" },
+    ].map((t) => ({ ...t, cifra: `${ccMill(t.valor)} millones`, porcentaje: ccPct(t.valor, tp.total) }));
+    pintarBarraEsencial($("barra-comunidades"), tramos, tp.total,
+      `Presupuesto de las 17 comunidades para ${AP}: ${ccMill(tp.total)} millones de euros. ${tramos.map((t) => `${t.nombre}: ${t.cifra} (${t.porcentaje})`).join("; ")}.`);
+  }
+
   const sel = $("elegir-comunidad");
   if (!sel.options.length) {
     for (const [c, x] of ordenComunidades(D)) sel.append(el("option", { value: c, texto: x.nombre }));
