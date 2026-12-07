@@ -96,7 +96,9 @@ jobs:
             echo "No hay datos nuevos."
           else
             git commit -m "Datos del BOE: actualización del $(date -u +%F)"
-            git pull --rebase
+            # --autostash: alerta.indicadores reescribe alerta/alerta.html (versionado, fuera de datos/);
+            # sin él, el pull se niega por cambios sin guardar (fallo del 06/12/2026).
+            git pull --rebase --autostash
             git push
           fi
 
