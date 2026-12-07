@@ -24,8 +24,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` al día en GitHub y GitHub Pages ya al día (07/12/2026), incluidas las miniaturas de la portada.
-- 416 pruebas (399 pasan; 17 se saltan sin Node y corren en la Action).
+- `main` al día en GitHub y GitHub Pages (07/12/2026), incluidas las miniaturas. Commits de encargos (pasos 1 a 3) en local, sin subir.
+- 426 pruebas (409 pasan; 17 se saltan sin Node y corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo electoral frente a padrón; primer cruce, generales 2023) y
@@ -41,11 +41,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
      (`guia.html#g-decide`, backlog 2.5). **Falta que la autora revise el explicador** (escrito a mano desde la
      Constitución, la Ley de Bases del Régimen Local y la de Haciendas Locales).
    - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Textos de las tarjetas aprobados por la autora (06/12/2026). Falta decidir si «En un vistazo» entra en el menú y si se quita el `noindex` de `vistazo.html` (ahora la enlaza la portada). Guía reordenada con «Cómo funciona» arriba. dinero.html y tribunales.html con «lo esencial» (06/12/2026). Miniaturas en la portada hechas (07/12/2026). Pruebas: 362 pasan, 17 se saltan.
-   - Fase 3 «Lo que la norma encarga» (antes «¿Se ha desarrollado?»): pasos 1 y 2 hechos (07/12/2026). `boe/encargos.py`
-     (`python -m boe.encargos`) saca candidatas; la autora revisó: 74 encargos «sí», 5 «no», 57 habilitaciones aceptadas
-     (`datos/encargos_revisados.json`); 40 de 79 plazos tienen fecha y 21 están vencidos a 07/12/2026. Sin veredictos
-     de cumplido/incumplido. **Siguiente: paso 3**, exportar y «¿Qué encarga y qué ha llegado?» en la ficha; frase sin
-     resultados propuesta, pendiente de visto bueno de la autora. Paso 4: bloque en `legislatura.html` y Correcciones.
+   - Fase 3 «Lo que la norma encarga» (antes «¿Se ha desarrollado?»): pasos 1 a 3 hechos (07/12/2026). `boe/encargos.py`
+     (`python -m boe.encargos`); la autora revisó 74 encargos «sí», 5 «no» y 57 habilitaciones; 40 de 79 plazos tienen
+     fecha y 21 están vencidos a 07/12/2026. Sin veredictos de cumplido/incumplido. Paso 3 en la ficha: «¿Qué encarga y
+     qué ha llegado?». **Pendiente de la autora:** la frase «Entre las normas… ningún título dice desarrollar esta norma…»
+     y el texto de Correcciones. **Siguiente: paso 4**, bloque en `legislatura.html` y su entrada de Correcciones.
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
    reformas de la Constitución (`boe.votaciones_leyes`, `exportar`, y `git revert 33ec6a8` para recuperar los textos)
