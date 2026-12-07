@@ -263,3 +263,27 @@ def test_tribunales_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
     vistazo = (WEB / "vistazo.js").read_text(encoding="utf-8")
     assert "pintarImagenTribunales(" in vistazo and "vistazo-tick" not in vistazo and 'setProperty("--p"' not in vistazo
     assert "pintarImagenTribunales(" in (WEB / "tribunales.js").read_text(encoding="utf-8")
+
+
+def test_quien_aprueba_una_norma_autonomica_depende_de_su_rango():
+    """Las listas y la regex de pasosAutonomicos() se leen de app.js (sin Node en el portátil)."""
+    js = (WEB / "app.js").read_text(encoding="utf-8")
+
+    def lista(nombre):
+        return re.findall(r'"([^"]+)"', re.search(rf"^const {nombre} = \[(.*?)\];", js, re.M).group(1))
+
+    assert lista("AUTONOMICAS_DEL_PARLAMENTO") == ["Ley", "Ley Foral", "Reglamento"]
+    assert lista("AUTONOMICAS_DECRETO_LEY") == ["Decreto-ley", "Decreto-ley Foral"]
+    assert lista("AUTONOMICAS_DELEGADAS") == ["Decreto Legislativo", "Decreto Foral Legislativo"]
+    assert lista("AUTONOMICAS_ADMINISTRATIVAS") == ["Decreto", "Resolución", "Acuerdo"]
+
+    patron = re.compile(re.search(r"^const REGLAMENTO_PARLAMENTARIO = /(.+)/i;", js, re.M).group(1), re.I)
+    # Títulos reales de acuerdos autonómicos.
+    assert patron.search("Acuerdo de 17 de diciembre de 2025, del Pleno, por el que se aprueba la reforma del "
+                         "Reglamento de Les Corts Valencianes.")
+    assert patron.search("reforma del Reglamento del Parlamento de Andalucía")
+    assert patron.search("reforma del Reglamento de la Asamblea de Madrid")
+    assert not patron.search("Acuerdo GOV/62/2025, de 11 de marzo, por el que se aprueban los Estatutos de la "
+                             "Universitat Autònoma de Barcelona.")
+    assert not patron.search("Acuerdo de 28 de noviembre de 2025, del Consejo de Gobierno, por el que se fija el "
+                             "calendario de días inhábiles para el año 2026 a efectos del cómputo administrativo.")

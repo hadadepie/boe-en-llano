@@ -1443,19 +1443,42 @@ function pasosAcuerdo(n) {
   return pasos;
 }
 
+// Quién aprueba una norma autonómica, según su rango. Un acuerdo solo es del parlamento si trata de su reglamento.
+const AUTONOMICAS_DEL_PARLAMENTO = ["Ley", "Ley Foral", "Reglamento"];
+const AUTONOMICAS_DECRETO_LEY = ["Decreto-ley", "Decreto-ley Foral"];
+const AUTONOMICAS_DELEGADAS = ["Decreto Legislativo", "Decreto Foral Legislativo"];
+const AUTONOMICAS_ADMINISTRATIVAS = ["Decreto", "Resolución", "Acuerdo"];
+const REGLAMENTO_PARLAMENTARIO = /Reglamento (?:de|del) (?:(?:las|les|la) )?(?:Cortes|Corts|Asamblea|Parlamento)(?![a-záéíóú])/i;
+
+function pasosAutonomicos(n) {
+  const rango = n.rango || "";
+  const delReglamento = rango === "Acuerdo" && REGLAMENTO_PARLAMENTARIO.test(n.titulo || "");
+  if (AUTONOMICAS_DEL_PARLAMENTO.includes(rango) || delReglamento) {
+    // Una ley autonómica publicada la aprobó su parlamento (lo que no recogemos es la votación).
+    return [paso("hecho", `La aprueba el parlamento de ${n.ambito}`, "no recogemos sus votaciones", "", `Parlamento de ${n.ambito}`)];
+  }
+  if (AUTONOMICAS_DECRETO_LEY.includes(rango)) {
+    // Lo aprueba su gobierno y lo convalida después el parlamento, que tampoco recogemos.
+    return [paso("hecho", `Lo aprueba el gobierno de ${n.ambito}`, "", "", `Gobierno de ${n.ambito}`),
+      paso("sin-dato", "El parlamento lo convalida o deroga", "no recogemos las votaciones autonómicas", "", "Convalidación: sin dato")];
+  }
+  if (AUTONOMICAS_DELEGADAS.includes(rango)) {
+    return [paso("hecho", `Lo aprueba el gobierno de ${n.ambito}`, "por delegación de su parlamento", "", `Gobierno de ${n.ambito}`)];
+  }
+  if (AUTONOMICAS_ADMINISTRATIVAS.includes(rango)) {
+    return [paso("hecho", `La aprueba el gobierno o la administración de ${n.ambito}`, "", "", `Administración de ${n.ambito}`)];
+  }
+  return null;
+}
+
 function pasosBase(n) {
   if ((n.rango || "").startsWith("Corrección")) return pasosCorreccion(n);
   if (n.rango === "Acuerdo Internacional") return pasosAcuerdo(n);
   if (n.rango === "Real Decreto-ley") return pasosDecretoLey(n);
   if (n.ambito === "Estatal" && (n.rango === "Ley" || n.rango === "Ley Orgánica")) return pasosLey(n);
   if (n.decision === "autonomica") {
-    // Una ley autonómica publicada la aprobó su parlamento (lo que no recogemos es la votación); un decreto-ley
-    // autonómico lo aprueba su gobierno y lo convalida después el parlamento, que tampoco recogemos.
-    const pasos = /decreto-ley/i.test(n.rango || "")
-      ? [paso("hecho", `Lo aprueba el gobierno de ${n.ambito}`, "", "", `Gobierno de ${n.ambito}`),
-        paso("sin-dato", "El parlamento lo convalida o deroga", "no recogemos las votaciones autonómicas", "", "Convalidación: sin dato")]
-      : [paso("hecho", `La aprueba el parlamento de ${n.ambito}`, "no recogemos sus votaciones", "", `Parlamento de ${n.ambito}`)];
-    return [...pasos, pasoBoe(n), pasoVigor(n)];
+    const pasos = pasosAutonomicos(n);
+    return pasos && [...pasos, pasoBoe(n), pasoVigor(n)];
   }
   if (n.decision === "gobierno") {
     return [paso("hecho", "La aprueba", n.organo || "el Gobierno o la Administración", "", "Gobierno o Administración"),
@@ -1504,7 +1527,7 @@ function pintarFicha(n) {
   $("ficha").replaceChildren(
     etiquetas(n),
     el("h2", { id: "ficha-titulo", clase: "articulo-titular", texto: titularLargo(n) }),
-    recorrido(n, { destacado: true }),
+    recorrido(n, { destacado: true }) || "", // replaceChildren escribiría «null» si no hay recorrido
     botonCompartir(n),
     el("p", { clase: "detalle-rotulo", texto: "El detalle: cada pregunta se despliega con el texto oficial y las fuentes" }),
     el("div", { clase: "preguntas" }, preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n), preguntaEncargos(n)),

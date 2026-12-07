@@ -43,6 +43,19 @@ def _mayuscula(texto):
     return texto[:1].upper() + texto[1:] if texto else texto
 
 
+# Cabecera de la propia norma: rango, número y fecha. Detrás solo puede venir el órgano.
+_CABECERA = re.compile(rf"^(?:Real Decreto|Decreto|Ley|Orden|Resolución|Circular|Instrucción|Reglamento|Acuerdo|Sentencia|Auto)"
+                       rf"\b[^,]{{0,60}}?,? de \d{{1,2}} de (?:{MESES})(?: (?:de )?\d{{4}})?(?=,|$)")
+# Si tras la cabecera aparece algo de esto, ya se está hablando de otra norma o de un asunto.
+_CITA = re.compile(rf"\d{{1,2}} de (?:{MESES})|\d+/\d{{4}}|;| sobre | contra | en relación ")
+
+
+def _en_cabecera_propia(antes):
+    """¿El texto `antes` de un conector es solo la cabecera (rango, número, fecha y órgano) de la propia norma?"""
+    cabecera = _CABECERA.match(antes)
+    return bool(cabecera) and not _CITA.search(antes[cabecera.end():])
+
+
 def titulo_simplificado(titulo):
     """Quita del título oficial la "cabecera" jurídica (rango, número, fecha y órgano).
 
@@ -50,8 +63,13 @@ def titulo_simplificado(titulo):
         "Real Decreto 1013/2026, de 18 de noviembre, por el que se fija el salario
          mínimo interprofesional para 2027."  ->  "Se fija el salario mínimo
          interprofesional para 2027."
+    Si el «por el que» (o el «que estima…») es de una norma citada, se deja el título oficial.
     """
     t = (titulo or "").strip()
+
+    # Lo que se cuenta en un recurso, cuestión o conflicto es de la norma recurrida: no se recorta.
+    if re.match(r"(?:Recurso|Cuestión|Conflicto)\b", t):
+        return t
 
     convalidacion = re.search(r"acuerdo de convalidación del (.+)", t, re.IGNORECASE)
     if convalidacion:
@@ -63,25 +81,30 @@ def titulo_simplificado(titulo):
 
     # La acción principal es el PRIMER conector del título; los siguientes suelen
     # pertenecer a normas citadas ("..., que estima el recurso contra el Real
-    # Decreto X, por el que se modifica...").
-    candidatos = []
+    # Decreto X, por el que se modifica..."). Y el primero solo vale si sigue a la
+    # cabecera de la propia norma: en "Recurso..., contra el Real Decreto-ley X,
+    # por el que se aprueban..." no se está aprobando nada.
+    candidatos = []  # (posición, texto, es_conector)
     por_que = re.search(r", por (?:el|la|los|las) que (.+)", t)
     if por_que:
-        candidatos.append((por_que.start(), _mayuscula(por_que.group(1))))
+        candidatos.append((por_que.start(), _mayuscula(por_que.group(1)), True))
     sentencia = re.search(r", que (estima|desestima|anula|declara|inadmite)(.+)", t)
     if sentencia:
         tribunal = re.search(r"del? (Tribunal [A-ZÁÉÍÓÚ]\w+(?: de [A-ZÁÉÍÓÚ][\w ]+?)?|Audiencia Nacional)\b",
                              t[: sentencia.start()])
         sujeto = f"El {tribunal.group(1)}" if tribunal else "La sentencia"
-        candidatos.append((sentencia.start(), f"{sujeto} {sentencia.group(1)}{sentencia.group(2)}"))
+        candidatos.append((sentencia.start(), f"{sujeto} {sentencia.group(1)}{sentencia.group(2)}", True))
     tras_fecha = re.match(rf"^[^,]+, {_FECHA}, (.+)$", t)
     if tras_fecha:
         resto = re.sub(r"^(?:de|del)\s+", "", tras_fecha.group(1))  # "Ley 5/2026, de 16 de julio, de X" -> "X"
-        candidatos.append((tras_fecha.start(1), _mayuscula(resto)))
+        candidatos.append((tras_fecha.start(1), _mayuscula(resto), False))
 
     if not candidatos:
         return t
-    return min(candidatos)[1]
+    posicion, simplificado, es_conector = min(candidatos)
+    if es_conector and not _en_cabecera_propia(t[:posicion]):
+        return t
+    return simplificado
 
 
 # ---------- Titular corto (sin IA) ----------

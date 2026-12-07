@@ -37,6 +37,38 @@ def test_titulo_simplificado(oficial, esperado):
     assert resumir.titulo_simplificado(oficial) == esperado
 
 
+# El «por el que» (o la convalidación) es de una norma citada: se conserva el título oficial entero.
+@pytest.mark.parametrize("oficial", [
+    # BOE-A-2026-25356
+    "Acuerdo de 25 de noviembre de 2026, del Pleno del Consejo General del Poder Judicial, sobre adaptación del derecho a la reducción de jornada de los miembros de la Carrera Judicial, como consecuencia de las modificaciones introducidas al artículo 49, letra e) del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+    # BOE-A-2023-19117
+    "Acuerdo de 29 de junio de 2023, del Pleno del Consejo General del Poder Judicial, sobre la adaptación de la regulación de la reducción de jornada, como consecuencia de la actual redacción del artículo 49 e) del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, dada en virtud de reforma operada por la disposición final 4 del Real Decreto-ley 2/2023, de 16 de marzo.",
+    # BOE-A-2023-19354
+    "Prórroga de la aplicación de las disposiciones del Acuerdo de Asociación entre los Estados de África, del Caribe y del Pacífico, por una parte, y la Comunidad Europea y sus Estados Miembros, por otra, hecho en Cotonú el 23 de junio de 2000 (Acuerdo de asociación ACP-UE). Decisión n.º 1/2023 del Comité de Embajadores ACP-UE, de 30 de junio de 2023, por la que se modifica la Decisión n.º 3/2019 del Comité de Embajadores ACP/UE, de adopción de medidas transitorias de conformidad con el artículo 95, apartado 4, del Acuerdo de Asociación ACP-UE.",
+    # BOE-A-2024-8474
+    "Recurso de inconstitucionalidad n.º 1863-2024, contra el Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo.",
+    # BOE-A-2025-11200
+    "Recurso de inconstitucionalidad n.º 3318-2025, contra el Real Decreto-ley 2/2025, de 18 de marzo, por el que se aprueban medidas urgentes para la garantía del interés superior de la infancia y la adolescencia ante situaciones de contingencias migratorias extraordinarias, y Acuerdo de convalidación del citado Real Decreto-ley, adoptado por el Pleno del Congreso de los Diputados en su sesión de 10 de abril de 2025.",
+    # BOE-A-2024-18531
+    "Corrección de errores en la Orden ISM/812/2024, de 26 de julio, por la que se modifica la Orden ISM/386/2024, de 29 de abril, por la que se regula la suscripción de convenio especial con la Seguridad Social a efectos del cómputo de la cotización por los períodos de prácticas formativas y de prácticas académicas externas reguladas en la disposición adicional quincuagésima segunda del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, realizadas con anterioridad a su fecha de entrada en vigor.",
+])
+def test_titulo_simplificado_no_toma_la_accion_de_una_norma_citada(oficial):
+    assert resumir.titulo_simplificado(oficial) == oficial
+
+
+# Cabeceras propias que se siguen recortando: número con letras, órgano con comas, año sin «de».
+@pytest.mark.parametrize("oficial, esperado", [
+    ("Acuerdo GOV/62/2025, de 11 de marzo, por el que se aprueban los Estatutos de la Universitat Autònoma de Barcelona.",
+     "Se aprueban los Estatutos de la Universitat Autònoma de Barcelona."),
+    ("Resolución de 5 de febrero de 2024, de la Secretaría de Estado de Inclusión, Seguridad Social y Migraciones, "
+     "por la que se publica el Convenio.", "Se publica el Convenio."),
+    ("Resolución de 27 de junio 2024, de la Secretaría de Estado de Presupuestos y Gastos, por la que se dictan "
+     "instrucciones.", "Se dictan instrucciones."),
+])
+def test_titulo_simplificado_recorta_la_cabecera_propia(oficial, esperado):
+    assert resumir.titulo_simplificado(oficial) == esperado
+
+
 def test_titulo_simplificado_no_anade_palabras_nuevas_salvo_las_fijas():
     oficial = ("Orden PJC/1225/2026, de 16 de noviembre, por la que se determina el importe "
                "económico de las actuaciones de asistencia jurídica gratuita.")
