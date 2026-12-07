@@ -39,9 +39,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil** (encargo en «Encargo implementacion BOE en llano.md», bloques R1–R3). R1 hecho en `r1-movil`, sin
-   subir. Pendiente de R1:
-   - Visto bueno de los textos nuevos.
+1. **Rediseño móvil** (encargo en «Encargo implementacion BOE en llano.md», bloques R1–R3). R1 en la rama `r1-movil`, subida
+   (08/12/2026), PR sin abrir. Pendiente de R1:
+   - Abrir y fusionar el PR (texto en `capturas-r1/PR-R1.md`) y publicar con la Action.
    - Luego R2 y R3. Sigue abierto el panel de bienvenida y las definiciones del glosario.
 2. **Web más sencilla sin perder el detalle** (4 fases; ideas fijas: «Más normas no es mejor gobierno» y «Legislar no
    es aplicar»).
