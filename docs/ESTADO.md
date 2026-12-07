@@ -44,7 +44,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
      `boe/exportar.py` (normas hasta 25/11/2026): 110 analizadas; 24 con plazo; 66 encargos; 39 con fecha de plazo máximo;
      20 pasados, en 9 normas; 49 habilitaciones. Sin veredictos de cumplido/incumplido.
      Corrección (07/12): de los 74 aceptados, 41 tienen fecha y 20 plazos máximos han pasado (no «40 de 79» ni «21»).
-     **Pendiente de la autora**: (a) aprobar «Cómo se calcula» de encargos en `como.html` (el enlace va sin ancla); (b)
+     Método en `como.html#encargos-metodo` (texto aprobado el 07/12).
+     **Pendiente de la autora** (opcional a-c): (a) aclarar «sin contar los derogados» (hay 14 entre las 110); (b)
      renombrar «Con fecha calculada» (solo cuenta plazos máximos); (c) marcar los RDL pendientes de votación; (d) subir y
      lanzar la Action. Al repasar encargos nuevos, actualizar a mano «analizadas» en `datos/encargos_revisados.json`.
    - Fase 4: la aplicación real (paso 3 y Comunidad de Madrid, backlog 3.1).
