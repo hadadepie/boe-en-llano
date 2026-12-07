@@ -227,12 +227,12 @@ def test_entrada_en_vigor_con_salvedades_no_se_puede_fechar():
     n = dict(NORMA, textos_oficiales={"entrada_en_vigor": {
         "texto": "1. Entra en vigor el día siguiente al de su publicación.\n2. El libro primero entra el 1 de enero de 2025."}})
     v = vencimiento(_plazo("seis meses", "la entrada en vigor de esta ley"), n)
-    assert v["vence"] is None and v["vence_motivo"] == "la entrada en vigor no se puede fechar"
+    assert v["vence"] is None and v["vence_motivo"] == "la entrada en vigor tiene varias fechas"
 
 
 def test_respaldo_fecha_vigencia_del_boe():
     n = dict(NORMA, fecha_vigencia="2025-12-10", textos_oficiales={"entrada_en_vigor": {
-        "texto": "1. Entra en vigor el día siguiente al de su publicación.\n2. El libro primero entra el 1 de enero de 2025."}})
+        "texto": "Esta ley entrará en vigor a los seis días de su publicación."}})
     v = vencimiento(_plazo("seis meses", "la entrada en vigor de esta ley"), n)
     assert (v["inicio"], v["inicio_fuente"], v["vence"], v["vence_aprox"]) == ("2025-12-10", "fecha_vigencia_boe", "2026-06-10", True)
     assert v["inicio_regla"] == "entrada en vigor según el BOE (fecha de vigencia)"
@@ -249,3 +249,29 @@ def test_a_partir_de_guarda_desde_fecha_y_no_vence():
     assert (v["desde_fecha"], v["vence"], v["vence_motivo"], v["vence_aprox"]) == ("2028-12-03", None, "a partir de", True)
     m = _frases("Artículo 1. X.\nEl Gobierno aprobará en el plazo de seis meses el reglamento.", "plazo")[0]
     assert m["sentido"] == "maximo"
+
+
+def test_en_texto_modificado_cuenta_desde_la_norma_modificada():
+    c = dict(_plazo("un año", "la entrada en vigor de esta ley"), en_texto_modificado=True)
+    v = vencimiento(c, NORMA)
+    assert v["vence"] is None and v["vence_motivo"] == "cuenta desde la norma modificada"
+
+
+def test_frase_escalonada_no_usa_respaldo():
+    n = dict(NORMA, fecha_vigencia="2025-12-10", textos_oficiales={"entrada_en_vigor": {
+        "texto": "La ley entra en vigor el día siguiente al de su publicación, salvo el título II, que lo hará a los seis meses."}})
+    v = vencimiento(_plazo("seis meses", "la entrada en vigor de esta ley"), n)
+    assert v["vence"] is None and v["vence_motivo"] == "la entrada en vigor tiene varias fechas"
+
+
+def test_frase_no_entendida_mantiene_respaldo():
+    n = dict(NORMA, fecha_vigencia="2025-12-24", textos_oficiales={"entrada_en_vigor": {
+        "texto": "Esta ley entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado»."}})
+    assert vencimiento(_plazo("seis meses", "la entrada en vigor de esta ley"), n)["inicio_fuente"] == "fecha_vigencia_boe"
+
+
+def test_semanas_cruce_de_ano_y_cantidad_ilegible():
+    assert sumar_plazo("2025-01-01", "dos semanas") == ("2025-01-15", None)
+    assert sumar_plazo("2025-11-30", "tres meses") == ("2026-02-28", None)
+    assert sumar_plazo("2025-01-01", "ciento veinte días naturales") == ("2025-05-01", None)
+    assert sumar_plazo("2025-01-01", "cuatrocientos días naturales")[0] is None

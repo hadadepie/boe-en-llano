@@ -308,6 +308,18 @@ def sumar_plazo(inicio, plazo_texto):
     return date(anio, mes, dia).isoformat(), None
 
 
+def _varias_fechas(frase):
+    """True si la frase de entrada en vigor tiene salvedades, apartados o varias fechas/plazos distintos."""
+    from boe.exportar import _VIGOR_CON_SALVEDADES, MESES
+    if not frase:
+        return False
+    frase = re.sub(r"\s+", " ", frase).strip()
+    momentos = (len(re.findall(rf"\d{{1,2}} de (?:{'|'.join(MESES)}) de \d{{4}}", frase, re.I))
+                + len(re.findall(r"a\s+los\s+\S+\s+(?:d[íi]as|meses)|d[íi]a\s+siguiente|mismo\s+d[íi]a", frase, re.I)))
+    return bool(_VIGOR_CON_SALVEDADES.search(frase) or len(re.findall(r"(?:^|\s)\d+\.\s", frase)) >= 2
+                or re.match(r"\d+\.", frase) or momentos >= 2)
+
+
 def vencimiento(c, norma):
     """{inicio, inicio_regla, vence, vence_motivo} de una candidata de plazo, según el texto y los datos de la norma."""
     from boe.exportar import vigencia_desde_frase
@@ -330,11 +342,16 @@ def vencimiento(c, norma):
     if not desde:
         return res(motivo="el plazo no dice desde cuándo cuenta")
     publicada = norma.get("fecha_publicacion")
+    if c.get("en_texto_modificado") and (_INI_VIGOR.match(desde) or _INI_PUBLICACION.match(desde)
+                                         or _INI_APROBACION.match(desde)):
+        return res(motivo="cuenta desde la norma modificada")  # «esta ley» es la ley que se modifica
     if _INI_VIGOR.match(desde):
         frase = ((norma.get("textos_oficiales") or {}).get("entrada_en_vigor") or {}).get("texto")
         v = vigencia_desde_frase(frase, publicada)
         if v:
             return res(v["fecha"], f"entrada en vigor: {v['fecha']}", fuente="frase")
+        if _varias_fechas(frase):
+            return res(motivo="la entrada en vigor tiene varias fechas")
         if norma.get("fecha_vigencia") and not re.search(r"esta\s+disposici", desde, re.IGNORECASE):
             return res(norma["fecha_vigencia"], "entrada en vigor según el BOE (fecha de vigencia)",
                        fuente="fecha_vigencia_boe")
