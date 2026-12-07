@@ -4,17 +4,21 @@
   "rango": "Real Decreto-ley",
   "numero": "6/2023",
   "titulo_corto": "Real Decreto-ley 6/2023, de 19 de diciembre",
-  "lugar": null,
-  "frase": "La disposición adicional decimosexta prevé que en el plazo de tres años desde la aprobación de las medidas recogidas en el libro cuarto, el Gobierno, previa consulta a las Comunidades Autónomas, deberá evaluar los efectos de su aplicación y presentar un informe al Congreso de los Diputados para evaluar el impacto de las medidas contempladas, con la finalidad de mantenerlas o modificarlas.",
+  "lugar": "Disposición adicional decimosexta",
+  "frase": "Transcurridos tres años desde la aprobación del presente real decreto-ley, el Gobierno deberá presentar un informe en el Congreso de los Diputados evaluando el impacto de las medidas contempladas en el libro cuarto y valorando la oportunidad de mantenerlas o modificarlas.",
   "tipo": "plazo",
   "plazo_texto": "tres años",
-  "desde_texto": "la aprobación de las medidas recogidas en el libro cuarto",
+  "desde_texto": "la aprobación del presente real decreto-ley",
   "desde_tipo": "otro",
   "alcance": null,
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
-  "clave": "a6c31e4821"
+  "inicio": "2023-12-19",
+  "inicio_regla": "aprobación de la ley (fecha de la disposición)",
+  "vence": "2026-12-19",
+  "vence_motivo": null,
+  "clave": "ea812d5294"
  },
  {
   "id_norma": "BOE-A-2023-25759",
@@ -31,7 +35,32 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "7106736982"
+ },
+ {
+  "id_norma": "BOE-A-2023-25759",
+  "rango": "Real Decreto-ley",
+  "numero": "7/2023",
+  "titulo_corto": "Real Decreto-ley 7/2023, de 19 de diciembre",
+  "lugar": "Disposición adicional cuarta",
+  "frase": "Una vez transcurridos dos años desde la entrada en vigor de este real decreto-ley, el Gobierno creará una comisión interministerial con el objetivo de evaluar los efectos de la reforma del nivel asistencial de desempleo contemplado en esta norma, así como estudiar la armonización de las prestaciones económicas de naturaleza asistencial del sistema de la Seguridad Social.",
+  "tipo": "plazo",
+  "plazo_texto": "dos años",
+  "desde_texto": "la entrada en vigor de este real decreto-ley",
+  "desde_tipo": "entrada_en_vigor",
+  "alcance": null,
+  "condicional": false,
+  "en_texto_modificado": false,
+  "norma_modificada": null,
+  "inicio": "2023-12-21",
+  "inicio_regla": "entrada en vigor: 2023-12-21",
+  "vence": "2025-12-21",
+  "vence_motivo": null,
+  "clave": "c1315422b6"
  },
  {
   "id_norma": "BOE-A-2023-26452",
@@ -99,7 +128,32 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "1f3c22bbea"
+ },
+ {
+  "id_norma": "BOE-A-2024-10235",
+  "rango": "Real Decreto-ley",
+  "numero": "2/2024",
+  "titulo_corto": "Real Decreto-ley 2/2024, de 21 de mayo",
+  "lugar": "Disposición adicional segunda",
+  "frase": "Una vez transcurridos dos años desde la entrada en vigor de este real decreto-ley, el Gobierno creará una comisión interministerial con el objetivo de evaluar los efectos de la reforma del nivel asistencial de desempleo contemplado en esta norma, así como estudiar la armonización de las prestaciones económicas de naturaleza asistencial del sistema de la Seguridad Social.",
+  "tipo": "plazo",
+  "plazo_texto": "dos años",
+  "desde_texto": "la entrada en vigor de este real decreto-ley",
+  "desde_tipo": "entrada_en_vigor",
+  "alcance": null,
+  "condicional": false,
+  "en_texto_modificado": false,
+  "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
+  "clave": "de6bbb3055"
  },
  {
   "id_norma": "BOE-A-2024-10235",
@@ -116,6 +170,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "cuenta desde otro hecho: la publicación de la modificación del Reglamento anterior",
   "clave": "6f01194e3f"
  },
  {
@@ -133,24 +191,11 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "cuenta desde otro hecho: su entrada en vigor el calendario de implantación de esta ley",
   "clave": "f881ce4e76"
- },
- {
-  "id_norma": "BOE-A-2024-12944",
-  "rango": "Real Decreto-ley",
-  "numero": "4/2024",
-  "titulo_corto": "Real Decreto-ley 4/2024, de 26 de junio",
-  "lugar": null,
-  "frase": "En línea con la previsión incluida en la disposición transitoria quinta de la Ley 12/2007, de 2 de julio, por la que se modifica la Ley 34/1998, de 7 de octubre, con el fin de adaptarla a lo dispuesto en la Directiva 2003/55/CE del Parlamento Europeo y del Consejo, de 26 de junio de 2003, sobre normas comunes para el mercado interior del gas natural, se habilita al Gobierno para modificar los requisitos de aplicación de esta tarifa si las condiciones del mercado así lo recomiendan.",
-  "tipo": "habilitacion",
-  "plazo_texto": null,
-  "desde_texto": null,
-  "desde_tipo": null,
-  "alcance": "concreta",
-  "condicional": false,
-  "en_texto_modificado": false,
-  "norma_modificada": null,
-  "clave": "f0b356a4fe"
  },
  {
   "id_norma": "BOE-A-2024-12944",
@@ -218,6 +263,10 @@
   "condicional": true,
   "en_texto_modificado": true,
   "norma_modificada": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "40a7acb5fe"
  },
  {
@@ -235,6 +284,10 @@
   "condicional": false,
   "en_texto_modificado": true,
   "norma_modificada": "Ley Orgánica 3/2007, de 22 de marzo",
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "5b2e676099"
  },
  {
@@ -269,6 +322,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2024-11-01",
+  "inicio_regla": "entrada en vigor: 2024-11-01",
+  "vence": "2025-11-01",
+  "vence_motivo": null,
   "clave": "4115d54a5b"
  },
  {
@@ -286,6 +343,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2024-10-31",
+  "inicio_regla": "publicación en el BOE",
+  "vence": "2026-10-31",
+  "vence_motivo": null,
   "clave": "dfe17b0490"
  },
  {
@@ -320,6 +381,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2024-10-31",
+  "inicio_regla": "publicación en el BOE",
+  "vence": "2025-10-31",
+  "vence_motivo": null,
   "clave": "7e2213fccc"
  },
  {
@@ -354,6 +419,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "b96d39a4de"
  },
  {
@@ -371,6 +440,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2024-11-10",
+  "inicio_regla": "entrada en vigor: 2024-11-10",
+  "vence": "2025-11-10",
+  "vence_motivo": null,
   "clave": "0737c4860a"
  },
  {
@@ -388,6 +461,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2024-11-10",
+  "inicio_regla": "entrada en vigor: 2024-11-10",
+  "vence": "2025-11-10",
+  "vence_motivo": null,
   "clave": "4e8fca56d6"
  },
  {
@@ -405,6 +482,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "cuenta desde otro hecho: su entrada en vigor",
   "clave": "01d975c8a9"
  },
  {
@@ -422,6 +503,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2024-11-10",
+  "inicio_regla": "entrada en vigor: 2024-11-10",
+  "vence": "2025-11-10",
+  "vence_motivo": null,
   "clave": "cb5d4de0d1"
  },
  {
@@ -643,6 +728,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "1af1fb2926"
  },
  {
@@ -660,6 +749,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "bb997f2d49"
  },
  {
@@ -728,6 +821,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2024-12-24",
+  "inicio_regla": "publicación en el BOE",
+  "vence": "2025-06-24",
+  "vence_motivo": null,
   "clave": "0e2819bfdc"
  },
  {
@@ -745,6 +842,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "0bd0f3ae6a"
  },
  {
@@ -762,6 +863,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "296d9bbc2d"
  },
  {
@@ -780,23 +885,6 @@
   "en_texto_modificado": false,
   "norma_modificada": null,
   "clave": "326a1fe048"
- },
- {
-  "id_norma": "BOE-A-2025-15424",
-  "rango": "Ley",
-  "numero": "5/2025",
-  "titulo_corto": "Ley 5/2025, de 24 de julio",
-  "lugar": null,
-  "frase": "Si los importes indicados en las letras a) y b) llegaran a ser inferiores a los nuevos importes mínimos modificados por la Comisión Europea, se faculta a la persona titular del Ministerio de Economía, Comercio y Empresa para modificar por orden ministerial los citados importes hasta el nivel de los nuevos mínimos fijados.»",
-  "tipo": "habilitacion",
-  "plazo_texto": null,
-  "desde_texto": null,
-  "desde_tipo": null,
-  "alcance": "concreta",
-  "condicional": true,
-  "en_texto_modificado": true,
-  "norma_modificada": null,
-  "clave": "488f596f0f"
  },
  {
   "id_norma": "BOE-A-2025-1560",
@@ -830,6 +918,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-07-30",
+  "inicio_regla": "entrada en vigor: 2025-07-30",
+  "vence": "2026-01-30",
+  "vence_motivo": null,
   "clave": "3185b3ddf3"
  },
  {
@@ -864,6 +956,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2027-12-05",
+  "vence_motivo": null,
   "clave": "83287c9193"
  },
  {
@@ -881,6 +977,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "86e2a08783"
  },
  {
@@ -898,6 +998,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2026-12-05",
+  "vence_motivo": null,
   "clave": "e7ae056c48"
  },
  {
@@ -915,6 +1019,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "8edab546a2"
  },
  {
@@ -932,6 +1040,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2026-12-05",
+  "vence_motivo": null,
   "clave": "9f21184db7"
  },
  {
@@ -949,6 +1061,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2027-12-05",
+  "vence_motivo": null,
   "clave": "bb1002c52d"
  },
  {
@@ -966,6 +1082,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2026-06-05",
+  "vence_motivo": null,
   "clave": "5b71383d52"
  },
  {
@@ -983,6 +1103,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-03",
+  "inicio_regla": "aprobación de la ley (fecha de la disposición)",
+  "vence": "2026-03-03",
+  "vence_motivo": null,
   "clave": "639d5cf508"
  },
  {
@@ -1000,6 +1124,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2026-06-05",
+  "vence_motivo": null,
   "clave": "2042df2464"
  },
  {
@@ -1017,6 +1145,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2026-02-05",
+  "vence_motivo": null,
   "clave": "85e59fe920"
  },
  {
@@ -1034,6 +1166,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2026-02-05",
+  "vence_motivo": null,
   "clave": "2e42a77461"
  },
  {
@@ -1051,6 +1187,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2026-06-05",
+  "vence_motivo": null,
   "clave": "7b79735c6c"
  },
  {
@@ -1068,6 +1208,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2025-12-05",
+  "inicio_regla": "entrada en vigor: 2025-12-05",
+  "vence": "2026-06-05",
+  "vence_motivo": null,
   "clave": "7ee49b0af3"
  },
  {
@@ -1119,6 +1263,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "d6759af763"
  },
  {
@@ -1153,6 +1301,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "20cfeaefd1"
  },
  {
@@ -1170,6 +1322,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "9034df943f"
  },
  {
@@ -1187,6 +1343,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "522014261e"
  },
  {
@@ -1204,41 +1364,11 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "e283df3fbe"
- },
- {
-  "id_norma": "BOE-A-2025-8567",
-  "rango": "Ley",
-  "numero": "2/2025",
-  "titulo_corto": "Ley 2/2025, de 29 de abril",
-  "lugar": null,
-  "frase": "A tales fines, el Gobierno deberá presentar una propuesta de modificación normativa en materia de Seguridad Social sobre incapacidad permanente y su compatibilidad con el trabajo, en el plazo de seis meses, siguiendo el espíritu y las recomendaciones del Pacto de Toledo, que será presentada como Proyecto de Ley.",
-  "tipo": "plazo",
-  "plazo_texto": "seis meses",
-  "desde_texto": null,
-  "desde_tipo": null,
-  "alcance": null,
-  "condicional": false,
-  "en_texto_modificado": false,
-  "norma_modificada": null,
-  "clave": "e2a006ebc6"
- },
- {
-  "id_norma": "BOE-A-2025-8567",
-  "rango": "Ley",
-  "numero": "2/2025",
-  "titulo_corto": "Ley 2/2025, de 29 de abril",
-  "lugar": null,
-  "frase": "En particular, en virtud de la disposición final tercera, el Gobierno deberá presentar una propuesta de modificación normativa sobre compatibilidad entre trabajo e incapacidad permanente en el plazo de seis meses, siguiendo el espíritu y las recomendaciones del Pacto de Toledo, que será presentada como Proyecto de Ley.",
-  "tipo": "plazo",
-  "plazo_texto": "seis meses",
-  "desde_texto": null,
-  "desde_tipo": null,
-  "alcance": null,
-  "condicional": false,
-  "en_texto_modificado": false,
-  "norma_modificada": null,
-  "clave": "a099db8228"
  },
  {
   "id_norma": "BOE-A-2025-8567",
@@ -1272,6 +1402,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "26bc92838d"
  },
  {
@@ -1289,6 +1423,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "50a610b334"
  },
  {
@@ -1323,6 +1461,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2026-07-01",
+  "inicio_regla": "entrada en vigor: 2026-07-01",
+  "vence": "2026-10-01",
+  "vence_motivo": null,
   "clave": "233e9a6d8a"
  },
  {
@@ -1340,6 +1482,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "1abb15afeb"
  },
  {
@@ -1374,24 +1520,11 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "affc835d1c"
- },
- {
-  "id_norma": "BOE-A-2026-16654",
-  "rango": "Ley",
-  "numero": "3/2026",
-  "titulo_corto": "Ley 3/2026, de 29 de julio, de modificación de normas",
-  "lugar": null,
-  "frase": "La disposición adicional primera establece que el Gobierno, en el plazo de doce meses desde la entrada en vigor de esta Ley, actualizará el Documento Marco de Cribado Poblacional, de tal manera que desarrolle el procedimiento, los criterios y los requisitos de evaluación a verificar, así como los mecanismos de participación de sociedades científicas, expertos externos y asociaciones de pacientes y familiares en la evaluación del programa de cribado neonatal de enfermedades congénitas en prueba del talón, de acuerdo con lo establecido en el nuevo apartado del artículo 21 de la Ley 16/2003, de 28 de mayo, introducido por esta norma.",
-  "tipo": "plazo",
-  "plazo_texto": "doce meses",
-  "desde_texto": "la entrada en vigor de esta Ley",
-  "desde_tipo": "entrada_en_vigor",
-  "alcance": null,
-  "condicional": false,
-  "en_texto_modificado": false,
-  "norma_modificada": null,
-  "clave": "903fdf9681"
  },
  {
   "id_norma": "BOE-A-2026-16654",
@@ -1408,6 +1541,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "79bd49bfb6"
  },
  {
@@ -1432,23 +1569,6 @@
   "rango": "Real Decreto-ley",
   "numero": "22/2026",
   "titulo_corto": "Real Decreto-ley 22/2026, de 1 de septiembre",
-  "lugar": null,
-  "frase": "Las condiciones aplicables se establecerán mediante Acuerdo del Consejo de Ministros, a propuesta de la persona titular del Ministerio de Economía, Comercio y Empresa, en el plazo máximo de un mes desde la entrada en vigor de este real decreto-ley y sin necesidad de desarrollo normativo posterior, correspondiendo la gestión de la línea al Instituto de Crédito Oficial, que formalizará con las entidades financieras participantes los oportunos contratos marco.",
-  "tipo": "plazo",
-  "plazo_texto": "un mes",
-  "desde_texto": "la entrada en vigor de este real decreto-ley",
-  "desde_tipo": "entrada_en_vigor",
-  "alcance": null,
-  "condicional": false,
-  "en_texto_modificado": false,
-  "norma_modificada": null,
-  "clave": "34b1572146"
- },
- {
-  "id_norma": "BOE-A-2026-18429",
-  "rango": "Real Decreto-ley",
-  "numero": "22/2026",
-  "titulo_corto": "Real Decreto-ley 22/2026, de 1 de septiembre",
   "lugar": "Artículo 17",
   "frase": "En el plazo máximo de un mes desde la entrada en vigor de este real decreto-ley, mediante Acuerdo del Consejo de Ministros, a propuesta de la persona titular del Ministerio de Economía, Comercio y Empresa, se establecerán las condiciones aplicables a la línea de avales.",
   "tipo": "plazo",
@@ -1459,6 +1579,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "1cdf31ede5"
  },
  {
@@ -1476,6 +1600,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2026-09-03",
+  "inicio_regla": "día siguiente a la publicación",
+  "vence": "2026-10-03",
+  "vence_motivo": null,
   "clave": "02484983ae"
  },
  {
@@ -1551,23 +1679,6 @@
   "rango": "Real Decreto-ley",
   "numero": "26/2026",
   "titulo_corto": "Real Decreto-ley 26/2026, de 29 de septiembre",
-  "lugar": null,
-  "frase": "Se establece igualmente que, en un plazo máximo de seis meses, el Ministerio de Vivienda y Agenda Urbana regulará reglamentariamente la definición y procedimiento de certificación o reconocimiento de la figura de los proveedores sociales de vivienda asequible.",
-  "tipo": "plazo",
-  "plazo_texto": "seis meses",
-  "desde_texto": null,
-  "desde_tipo": null,
-  "alcance": null,
-  "condicional": false,
-  "en_texto_modificado": false,
-  "norma_modificada": null,
-  "clave": "ddb076ba35"
- },
- {
-  "id_norma": "BOE-A-2026-20266",
-  "rango": "Real Decreto-ley",
-  "numero": "26/2026",
-  "titulo_corto": "Real Decreto-ley 26/2026, de 29 de septiembre",
   "lugar": "Disposición adicional primera",
   "frase": "El Gobierno, a propuesta del Ministerio de Vivienda y Agenda Urbana, en el plazo de 6 meses regulará reglamentariamente la definición y procedimiento de certificación o reconocimiento de la figura de los proveedores sociales de vivienda asequible, incluidas las cooperativas, con el referente de las Housing Associations, y a los efectos de viabilizar y fomentar regulatoria y fiscalmente su actividad.",
   "tipo": "plazo",
@@ -1578,6 +1689,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "da567d9992"
  },
  {
@@ -1602,23 +1717,6 @@
   "rango": "Ley",
   "numero": "4/2026",
   "titulo_corto": "Ley 4/2026, de 1 de octubre",
-  "lugar": null,
-  "frase": "La disposición final decimonovena establece que el Gobierno remitirá, en el plazo de un año, un proyecto de Ley Orgánica para reformar el artículo 763 de la Ley de Enjuiciamiento Civil, a fin de adaptarlo al artículo 49 de la Constitución y a las recomendaciones de Naciones Unidas.",
-  "tipo": "plazo",
-  "plazo_texto": "un año",
-  "desde_texto": null,
-  "desde_tipo": null,
-  "alcance": null,
-  "condicional": false,
-  "en_texto_modificado": false,
-  "norma_modificada": null,
-  "clave": "15975f8bcd"
- },
- {
-  "id_norma": "BOE-A-2026-20528",
-  "rango": "Ley",
-  "numero": "4/2026",
-  "titulo_corto": "Ley 4/2026, de 1 de octubre",
   "lugar": "Disposición adicional decimocuarta",
   "frase": "En el plazo máximo de un año desde la entrada en vigor de la presente ley, el Gobierno elaborará y aprobará un plan de trabajo, con un horizonte temporal de cinco años, destinado al desarrollo de instrumentos estadísticos y metodológicos para la medición de la aportación de los trabajos no remunerados a la economía española.",
   "tipo": "plazo",
@@ -1629,6 +1727,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "fc7919307a"
  },
  {
@@ -1646,6 +1748,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "1e5e08e3b3"
  },
  {
@@ -1663,6 +1769,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "2708dccdb8"
  },
  {
@@ -1680,6 +1790,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "62faf055f7"
  },
  {
@@ -1697,6 +1811,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "73fd829191"
  },
  {
@@ -1714,6 +1832,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "e96ca6b64e"
  },
  {
@@ -1731,6 +1853,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "5921504273"
  },
  {
@@ -1748,6 +1874,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2026-10-03",
+  "inicio_regla": "publicación en el BOE",
+  "vence": "2027-10-03",
+  "vence_motivo": null,
   "clave": "4931a4a68e"
  },
  {
@@ -1765,6 +1895,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "05c5b80008"
  },
  {
@@ -1782,6 +1916,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "f671911dcd"
  },
  {
@@ -1799,6 +1937,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "a511be7102"
  },
  {
@@ -1816,6 +1958,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "d6e7ae73a7"
  },
  {
@@ -1833,6 +1979,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "a3a0f977e7"
  },
  {
@@ -1850,6 +2000,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "8c0ba894be"
  },
  {
@@ -1867,6 +2021,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "ca1ef83d4b"
  },
  {
@@ -1884,6 +2042,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "ea1e0f1e25"
  },
  {
@@ -1908,23 +2070,6 @@
   "rango": "Real Decreto-ley",
   "numero": "29/2026",
   "titulo_corto": "Real Decreto-ley 29/2026, de 6 de octubre",
-  "lugar": null,
-  "frase": "Se establece igualmente que el Gobierno, a propuesta del Ministerio de Vivienda y Agenda Urbana, regulará en el plazo de seis meses la definición y el procedimiento de certificación o reconocimiento de los proveedores sociales de vivienda asequible, incluidas las cooperativas, con el referente de las Housing Associations.",
-  "tipo": "plazo",
-  "plazo_texto": "seis meses",
-  "desde_texto": null,
-  "desde_tipo": null,
-  "alcance": null,
-  "condicional": false,
-  "en_texto_modificado": false,
-  "norma_modificada": null,
-  "clave": "36c5aba7b9"
- },
- {
-  "id_norma": "BOE-A-2026-20823",
-  "rango": "Real Decreto-ley",
-  "numero": "29/2026",
-  "titulo_corto": "Real Decreto-ley 29/2026, de 6 de octubre",
   "lugar": "Disposición adicional primera",
   "frase": "El Gobierno, a propuesta del Ministerio de Vivienda y Agenda Urbana, en el plazo de seis meses regulará reglamentariamente la definición y procedimiento de certificación o reconocimiento de la figura de los proveedores sociales de vivienda asequible, incluidas las cooperativas, con el referente de las Housing Associations, y a los efectos de viabilizar y fomentar regulatoria y fiscalmente su actividad.",
   "tipo": "plazo",
@@ -1935,6 +2080,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "fcbe87a954"
  },
  {
@@ -2003,6 +2152,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2026-11-12",
+  "inicio_regla": "entrada en vigor: 2026-11-12",
+  "vence": null,
+  "vence_motivo": "plazo en días hábiles",
   "clave": "d6ced7fb17"
  },
  {
@@ -2020,6 +2173,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2026-11-12",
+  "inicio_regla": "entrada en vigor: 2026-11-12",
+  "vence": "2027-11-12",
+  "vence_motivo": null,
   "clave": "94d512bb16"
  },
  {
@@ -2071,6 +2228,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "cuenta desde otro hecho: su entrada en vigor",
   "clave": "aa64d8c3c0"
  },
  {
@@ -2088,6 +2249,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "clave": "e41dddf883"
  },
  {
@@ -2156,6 +2321,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2026-02-20",
+  "inicio_regla": "entrada en vigor: 2026-02-20",
+  "vence": "2026-04-20",
+  "vence_motivo": null,
   "clave": "076a6602e3"
  },
  {
@@ -2224,6 +2393,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "b133b49416"
  },
  {
@@ -2241,6 +2414,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "c08783a14d"
  },
  {
@@ -2258,6 +2435,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": "2026-03-20",
+  "inicio_regla": "aprobación de la ley (fecha de la disposición)",
+  "vence": "2026-06-20",
+  "vence_motivo": null,
   "clave": "fd72f1be65"
  },
  {
@@ -2360,6 +2541,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "cuenta desde otro hecho: el fin del periodo elegible",
   "clave": "83be4531ad"
  },
  {
@@ -2377,6 +2562,10 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "fefde8c5af"
  },
  {
@@ -2394,6 +2583,10 @@
   "condicional": false,
   "en_texto_modificado": true,
   "norma_modificada": null,
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "8d72918a0f"
  },
  {
@@ -2411,6 +2604,10 @@
   "condicional": false,
   "en_texto_modificado": true,
   "norma_modificada": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+  "inicio": null,
+  "inicio_regla": null,
+  "vence": null,
+  "vence_motivo": "la entrada en vigor no se puede fechar",
   "clave": "4af05cc5b3"
  },
  {

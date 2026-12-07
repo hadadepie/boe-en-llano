@@ -10,9 +10,11 @@ Son candidatas, no hechos: hay que revisarlas antes de publicarlas.
 Uso: python -m boe.encargos   (escribe datos/encargos_candidatos.json)
 """
 
+import calendar
 import hashlib
 import json
 import re
+from datetime import date, timedelta
 from collections import Counter
 from pathlib import Path
 
@@ -31,6 +33,9 @@ _NUM = (r"(?:\d+(?:\s*\([^)]{1,25}\))?|(?:un|una|dos|tres|cuatro|cinco|seis|siet
 _PLAZO = re.compile(
     rf"(?:en|dentro\s+d(?:el|e))\s+(?:el|un)\s+(?:plazo|t[ée]rmino)\s+(?:m[áa]ximo\s+)?de\s+({_NUM}\s+"
     r"(?:d[íi]as?|semanas?|mes(?:es)?|a[ñn]os?)(?:\s+(?:naturales|h[áa]biles))?)", re.IGNORECASE)
+_PLAZO_TRANSCURRIDO = re.compile(
+    rf"\btranscurrid[oa]s\s+({_NUM}\s+(?:d[íi]as?|semanas?|mes(?:es)?|a[ñn]os?)(?:\s+(?:naturales|h[áa]biles))?)(?=\s+desde\b)",
+    re.IGNORECASE)
 _DESDE = re.compile(r"\b(?:a\s+partir\s+d(?:e|el)|desde|contados?\s+(?:a\s+partir\s+de|desde))\s+(.+)", re.IGNORECASE)
 _RESPONSABLE = re.compile(
     r"\bGobierno\b|Consejo\s+de\s+Ministros|\bMinisterio\b|\bMinistr[oa]s?\b|persona\s+titular\s+d(?:el|e\s+los)\s+"
@@ -57,6 +62,7 @@ _HABILITACION = re.compile(
 _ENCABEZADO = re.compile(
     r"^(Art[íi]culo\s+[^\s.]+(?:\s+(?:bis|ter|quater))?|Disposici[óo]n\s+(?:adicional|transitoria|final|derogatoria)\s+"
     r"[^\s.]+(?:\s+(?:bis|ter))?)\s*\.", re.IGNORECASE)
+_ENCABEZADO_PARTE = re.compile(r"^(?:T[ÍI]TULO|CAP[ÍI]TULO|LIBRO|SECCI[ÓO]N)\s+\S")
 _CORTE = re.compile(r"(?<=[.;])\s+(?=[A-ZÁÉÍÓÚÑ«(])")
 _NO_CORTE = re.compile(r"(?:\bart|\bapdo|\bn[úu]m|\bn|\bpág|\bdisp|\bEx[cm]|\bSr|\bSra|\bm[áa]x|\bmín)\.$", re.IGNORECASE)
 
@@ -171,7 +177,7 @@ def _desde(frase, fin_plazo):
 
 def _candidata(frase):
     """('plazo'|'habilitacion', plazo_texto, desde_texto, desde_tipo, alcance) o None."""
-    plazo = _PLAZO.search(frase)
+    plazo = _PLAZO.search(frase) or _PLAZO_TRANSCURRIDO.search(frase)
     if plazo:
         if _RESPONSABLE.search(frase) and _sujeto_valido(frase):
             desde, tipo = _desde(frase, plazo.end())
@@ -180,6 +186,11 @@ def _candidata(frase):
     if _HABILITACION.search(frase):
         return "habilitacion", None, None, None, "generica" if _GENERICA.search(frase) else "concreta"
     return None
+
+
+def _es_encabezado(parrafo):
+    """True si el párrafo abre una parte dispositiva (Artículo, Disposición…, TÍTULO, CAPÍTULO, LIBRO)."""
+    return len(parrafo) <= 200 and bool(_ENCABEZADO.match(parrafo) or _ENCABEZADO_PARTE.match(parrafo))
 
 
 def candidatas_de_texto(texto):
@@ -191,8 +202,11 @@ def candidatas_de_texto(texto):
     lugar, resultado = None, []
     en_cita, parrafos_cita, cabecera_idx, norma_mod, norma_idx = False, 0, None, None, None
     cita_en_curso = False
-    for i, parrafo in enumerate(texto.split("\n")):
-        parrafo = re.sub(r"\s+", " ", parrafo).strip()
+    parrafos = [re.sub(r"\s+", " ", p).strip() for p in texto.split("\n")]
+    # Preámbulo: lo anterior al primer encabezado de la parte dispositiva (si no hay ninguno, todo vale).
+    hay_parte_dispositiva = any(_es_encabezado(p) for p in parrafos if p and not _CITA_ABRE.match(p))
+    en_preambulo = hay_parte_dispositiva
+    for i, parrafo in enumerate(parrafos):
         if not parrafo:
             continue
         sola = False  # cita de un solo párrafo (tras una cabecera sin comillas)
@@ -206,7 +220,9 @@ def candidatas_de_texto(texto):
         encabezado = _ENCABEZADO.match(parrafo) if len(parrafo) <= 200 and not cita else None
         if encabezado:
             lugar = encabezado.group(1)
-        for frase in _frases(parrafo):
+        if en_preambulo and not cita and _es_encabezado(parrafo):
+            en_preambulo = False
+        for frase in ([] if en_preambulo else _frases(parrafo)):
             hallada = _candidata(frase)
             if hallada:
                 tipo, plazo, desde, desde_tipo, alcance = hallada
@@ -242,6 +258,85 @@ def normas_madre():
     return sorted(normas, key=lambda d: d["id"])
 
 
+_UNIDADES = {"un": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8,
+             "nueve": 9, "diez": 10, "once": 11, "doce": 12, "quince": 15, "dieciocho": 18, "veinte": 20,
+             "veintiuno": 21, "veintiuna": 21, "veinticuatro": 24, "treinta": 30, "cuarenta": 40, "cincuenta": 50,
+             "sesenta": 60, "noventa": 90, "ciento veinte": 120, "ciento ochenta": 180}
+_REF_PRESENTE = r"(?:de\s+(?:la\s+presente|esta|este)|del\s+presente)\s+(?:ley\s+org[áa]nica|ley|real\s+decreto-ley|norma)"
+_INI_VIGOR = re.compile(rf"^(?:la\s+entrada\s+en\s+vigor(?:\s+{_REF_PRESENTE}|\s+esta\s+ley)|la\s+entrada\s+en\s+vigor\s+de\s+esta\s+disposici[óo]n)$",
+                        re.IGNORECASE)
+_INI_PUBLICACION = re.compile(
+    rf"^(el\s+d[íi]a\s+siguiente\s+al\s+de\s+)?la\s+publicaci[óo]n\s+(?:en\s+el\s+[“\"«]?Bolet[íi]n\s+Oficial\s+del\s+Estado[”\"»]?|"
+    rf"{_REF_PRESENTE})$", re.IGNORECASE)
+_INI_APROBACION = re.compile(rf"^la\s+aprobaci[óo]n\s+{_REF_PRESENTE}$", re.IGNORECASE)
+
+
+def _cantidad(texto):
+    """Número de un plazo escrito en cifra o letra («seis», «3», «cuarenta y cinco») o None."""
+    t = re.sub(r"\([^)]*\)", "", texto).strip().lower()
+    if t.isdigit():
+        return int(t)
+    total = 0
+    for parte in re.split(r"\s+y\s+", t):
+        if parte not in _UNIDADES:
+            return None
+        total += _UNIDADES[parte]
+    return total
+
+
+def sumar_plazo(inicio, plazo_texto):
+    """(fecha ISO, None) o (None, motivo). Cómputo de fecha a fecha (art. 5 del Código Civil)."""
+    m = re.match(rf"({_NUM})\s+(d[íi]as?|semanas?|mes(?:es)?|a[ñn]os?)(?:\s+(naturales|h[áa]biles))?$", plazo_texto.strip(), re.IGNORECASE)
+    n = _cantidad(m.group(1)) if m else None
+    if n is None:
+        return None, "el plazo no se puede leer"
+    unidad, calif = m.group(2).lower(), (m.group(3) or "").lower()
+    base = date.fromisoformat(inicio)
+    if unidad.startswith(("d", "sem")):
+        if calif.startswith("h"):
+            return None, "plazo en días hábiles"
+        if unidad.startswith("d") and not calif:
+            return None, "plazo en días sin decir si son hábiles o naturales"
+        return (base + timedelta(days=n * (7 if unidad.startswith("sem") else 1))).isoformat(), None
+    meses = n if unidad.startswith("mes") else 12 * n
+    k = base.year * 12 + base.month - 1 + meses
+    anio, mes = divmod(k, 12)
+    mes += 1
+    dia = min(base.day, calendar.monthrange(anio, mes)[1])
+    return date(anio, mes, dia).isoformat(), None
+
+
+def vencimiento(c, norma):
+    """{inicio, inicio_regla, vence, vence_motivo} de una candidata de plazo, según el texto y los datos de la norma."""
+    from boe.exportar import vigencia_desde_frase
+
+    def res(inicio=None, regla=None, motivo=None):
+        vence = None
+        if inicio:
+            vence, motivo = sumar_plazo(inicio, c["plazo_texto"])
+        return {"inicio": inicio, "inicio_regla": regla if inicio else None, "vence": vence,
+                "vence_motivo": motivo if vence is None else None}
+
+    desde = re.sub(r"\s+", " ", c.get("desde_texto") or "").strip()
+    if not desde:
+        return res(motivo="el plazo no dice desde cuándo cuenta")
+    publicada = norma.get("fecha_publicacion")
+    if _INI_VIGOR.match(desde):
+        frase = ((norma.get("textos_oficiales") or {}).get("entrada_en_vigor") or {}).get("texto")
+        v = vigencia_desde_frase(frase, publicada)
+        if v:
+            return res(v["fecha"], f"entrada en vigor: {v['fecha']}")
+        return res(motivo="la entrada en vigor no se puede fechar")
+    m = _INI_PUBLICACION.match(desde)
+    if m and publicada:
+        if m.group(1):
+            return res((date.fromisoformat(publicada) + timedelta(days=1)).isoformat(), "día siguiente a la publicación")
+        return res(publicada, "publicación en el BOE")
+    if _INI_APROBACION.match(desde) and norma.get("fecha_disposicion"):
+        return res(norma["fecha_disposicion"], "aprobación de la ley (fecha de la disposición)")
+    return res(motivo=f"cuenta desde otro hecho: {desde}")
+
+
 def generar():
     """(candidatas, normas_con_texto, ids_sin_xml)."""
     candidatas, con_texto, sin_xml = [], 0, []
@@ -253,8 +348,9 @@ def generar():
         con_texto += 1
         texto = guardar.texto_de_xml(xml.read_text(encoding="utf-8"))
         for c in candidatas_de_texto(texto):
+            extra = vencimiento(c, d) if c["tipo"] == "plazo" else {}
             candidatas.append({"id_norma": d["id"], "rango": d["rango"], "numero": d.get("numero_oficial"),
-                               "titulo_corto": _titulo_corto(d["titulo"]), **c,
+                               "titulo_corto": _titulo_corto(d["titulo"]), **c, **extra,
                                "clave": clave(d["id"], c["lugar"], c["frase"])})
     return candidatas, con_texto, sin_xml
 
@@ -283,6 +379,12 @@ def main():
     print("desde_tipo (plazo): " + ", ".join(f"{k}={v}" for k, v in Counter(c["desde_tipo"] for c in plazos).most_common()))
     print("alcance (habilitacion): " + ", ".join(
         f"{k}={v}" for k, v in Counter(c["alcance"] for c in candidatas if c["tipo"] == "habilitacion").most_common()))
+    hoy = date.today().isoformat()
+    con_vence = [c for c in plazos if c["vence"]]
+    print(f"Plazos con fecha de vencimiento: {len(con_vence)} de {len(plazos)}; "
+          f"vencidos a {hoy}: {sum(c['vence'] < hoy for c in con_vence)}")
+    print("vence_motivo (sin fecha): " + "; ".join(
+        f"{k}={v}" for k, v in Counter(c["vence_motivo"] for c in plazos if not c["vence"]).most_common()))
     claves = Counter(c["clave"] for c in candidatas)
     print(f"Claves repetidas: {sum(1 for v in claves.values() if v > 1)}")
     huerfanas, sin_decision = avisos_revision(candidatas)

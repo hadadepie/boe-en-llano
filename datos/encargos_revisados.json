@@ -2,16 +2,6 @@
  "nota": "Revisión de datos/encargos_candidatos.json. 'decision' (si/no) aprobada por la autora el 07/12/2026; solo se publica lo marcado 'si'.",
  "revision": [
   {
-   "clave": "a6c31e4821",
-   "id_norma": "BOE-A-2023-25758",
-   "tipo": "plazo",
-   "propuesta": "no",
-   "motivo": "preámbulo; ojo: la disposición adicional decimosexta que resume no sale como candidata (falso negativo del patrón)",
-   "decision": "no",
-   "frase": "La disposición adicional decimosexta prevé que en el plazo de tres años desde la aprobación de las medidas recogidas en el libro cuarto, el Gobierno, previa con",
-   "revisada": true
-  },
-  {
    "clave": "7106736982",
    "id_norma": "BOE-A-2023-25759",
    "tipo": "plazo",
@@ -80,16 +70,6 @@
    "decision": "si",
    "frase": "El Gobierno, previa consulta a las comunidades autónomas, aprobará en un plazo máximo de un año desde su entrada en vigor el calendario de implantación de esta ",
    "revisada": true
-  },
-  {
-   "clave": "f0b356a4fe",
-   "id_norma": "BOE-A-2024-12944",
-   "tipo": "habilitacion",
-   "propuesta": "si",
-   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
-   "decision": "si",
-   "frase": "En línea con la previsión incluida en la disposición transitoria quinta de la Ley 12/2007, de 2 de julio, por la que se modifica la Ley 34/1998, de 7 de octubre",
-   "revisada": false
   },
   {
    "clave": "9319e052bc",
@@ -462,16 +442,6 @@
    "revisada": false
   },
   {
-   "clave": "488f596f0f",
-   "id_norma": "BOE-A-2025-15424",
-   "tipo": "habilitacion",
-   "propuesta": "si",
-   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
-   "decision": "si",
-   "frase": "Si los importes indicados en las letras a) y b) llegaran a ser inferiores a los nuevos importes mínimos modificados por la Comisión Europea, se faculta a la per",
-   "revisada": false
-  },
-  {
    "clave": "f708a351a9",
    "id_norma": "BOE-A-2025-1560",
    "tipo": "habilitacion",
@@ -712,26 +682,6 @@
    "revisada": true
   },
   {
-   "clave": "e2a006ebc6",
-   "id_norma": "BOE-A-2025-8567",
-   "tipo": "plazo",
-   "propuesta": "no",
-   "motivo": "preámbulo: resume una disposición que ya sale aparte",
-   "decision": "no",
-   "frase": "A tales fines, el Gobierno deberá presentar una propuesta de modificación normativa en materia de Seguridad Social sobre incapacidad permanente y su compatibili",
-   "revisada": true
-  },
-  {
-   "clave": "a099db8228",
-   "id_norma": "BOE-A-2025-8567",
-   "tipo": "plazo",
-   "propuesta": "no",
-   "motivo": "preámbulo: resume una disposición que ya sale aparte",
-   "decision": "no",
-   "frase": "En particular, en virtud de la disposición final tercera, el Gobierno deberá presentar una propuesta de modificación normativa sobre compatibilidad entre trabaj",
-   "revisada": true
-  },
-  {
    "clave": "7c8fc5d57d",
    "id_norma": "BOE-A-2025-8567",
    "tipo": "habilitacion",
@@ -812,16 +762,6 @@
    "revisada": true
   },
   {
-   "clave": "903fdf9681",
-   "id_norma": "BOE-A-2026-16654",
-   "tipo": "plazo",
-   "propuesta": "no",
-   "motivo": "preámbulo: resume una disposición que ya sale aparte",
-   "decision": "no",
-   "frase": "La disposición adicional primera establece que el Gobierno, en el plazo de doce meses desde la entrada en vigor de esta Ley, actualizará el Documento Marco de C",
-   "revisada": true
-  },
-  {
    "clave": "79bd49bfb6",
    "id_norma": "BOE-A-2026-16654",
    "tipo": "plazo",
@@ -840,16 +780,6 @@
    "decision": "si",
    "frase": "Se habilita al Gobierno para dictar cuantas disposiciones reglamentarias sean precisas para el desarrollo y ejecución de lo dispuesto en la presente Ley.",
    "revisada": false
-  },
-  {
-   "clave": "34b1572146",
-   "id_norma": "BOE-A-2026-18429",
-   "tipo": "plazo",
-   "propuesta": "no",
-   "motivo": "preámbulo: resume una disposición que ya sale aparte",
-   "decision": "no",
-   "frase": "Las condiciones aplicables se establecerán mediante Acuerdo del Consejo de Ministros, a propuesta de la persona titular del Ministerio de Economía, Comercio y E",
-   "revisada": true
   },
   {
    "clave": "1cdf31ede5",
@@ -912,16 +842,6 @@
    "revisada": false
   },
   {
-   "clave": "ddb076ba35",
-   "id_norma": "BOE-A-2026-20266",
-   "tipo": "plazo",
-   "propuesta": "no",
-   "motivo": "preámbulo: resume una disposición que ya sale aparte",
-   "decision": "no",
-   "frase": "Se establece igualmente que, en un plazo máximo de seis meses, el Ministerio de Vivienda y Agenda Urbana regulará reglamentariamente la definición y procedimien",
-   "revisada": true
-  },
-  {
    "clave": "da567d9992",
    "id_norma": "BOE-A-2026-20266",
    "tipo": "plazo",
@@ -940,16 +860,6 @@
    "decision": "si",
    "frase": "Se habilita al Gobierno para dictar cuantas disposiciones sean necesarias para el desarrollo y ejecución de esta ley.",
    "revisada": false
-  },
-  {
-   "clave": "15975f8bcd",
-   "id_norma": "BOE-A-2026-20528",
-   "tipo": "plazo",
-   "propuesta": "no",
-   "motivo": "preámbulo: resume una disposición que ya sale aparte",
-   "decision": "no",
-   "frase": "La disposición final decimonovena establece que el Gobierno remitirá, en el plazo de un año, un proyecto de Ley Orgánica para reformar el artículo 763 de la Ley",
-   "revisada": true
   },
   {
    "clave": "fc7919307a",
@@ -1120,16 +1030,6 @@
    "decision": "si",
    "frase": "Se habilita al Gobierno para dictar, mediante real decreto, las disposiciones necesarias para la aplicación y desarrollo de esta ley, dentro del ámbito de sus c",
    "revisada": false
-  },
-  {
-   "clave": "36c5aba7b9",
-   "id_norma": "BOE-A-2026-20823",
-   "tipo": "plazo",
-   "propuesta": "no",
-   "motivo": "preámbulo: resume una disposición que ya sale aparte",
-   "decision": "no",
-   "frase": "Se establece igualmente que el Gobierno, a propuesta del Ministerio de Vivienda y Agenda Urbana, regulará en el plazo de seis meses la definición y el procedimi",
-   "revisada": true
   },
   {
    "clave": "fcbe87a954",

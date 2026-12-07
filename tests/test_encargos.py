@@ -1,6 +1,6 @@
 import json
 
-from boe.encargos import RAIZ, _desde, candidatas_de_texto, clave
+from boe.encargos import RAIZ, _desde, candidatas_de_texto, clave, sumar_plazo, vencimiento
 
 
 def _frases(texto, tipo=None):
@@ -155,5 +155,77 @@ def test_revisados_coinciden_con_candidatos():
     rev = json.loads((RAIZ / "datos" / "encargos_revisados.json").read_text(encoding="utf-8"))["revision"]
     kc, kr = [c["clave"] for c in cand], [r["clave"] for r in rev]
     assert len(kc) == len(set(kc)) and len(kr) == len(set(kr))
-    assert set(kc) == set(kr)
+    assert set(kr) <= set(kc)  # sin revisados huérfanos
+    # Candidatas nuevas pendientes de decisión de la autora (quitar de aquí al decidirlas).
+    assert set(kc) - set(kr) <= {"ea812d5294", "c1315422b6", "de6bbb3055"}
     assert all(isinstance(r["revisada"], bool) for r in rev)
+
+
+def test_preambulo_no_genera_candidatas():
+    texto = ("Preámbulo del texto.\nEn el plazo de seis meses, el Gobierno aprobará un plan, según el preámbulo.\n"
+             "Artículo 1. Objeto.\nEl Gobierno aprobará en el plazo de un mes el reglamento.")
+    c = _frases(texto, "plazo")
+    assert len(c) == 1 and c[0]["lugar"] == "Artículo 1"
+
+
+def test_texto_citado_con_articulo_no_es_preambulo():
+    texto = ("Artículo único. Modificación.\nSe modifica la Ley 39/2015, de 1 de octubre, que queda redactada como sigue:\n"
+             "“Artículo 5. Plazos.\nEl Gobierno aprobará en el plazo de seis meses el reglamento.”")
+    assert len(_frases(texto, "plazo")) == 1
+
+
+def test_transcurridos_tres_anos_desde_la_aprobacion():
+    texto = ("Artículo 1. Objeto.\nDisposición adicional decimosexta. Informe.\n"
+             "Transcurridos tres años desde la aprobación del presente real decreto-ley, el Gobierno deberá presentar "
+             "un informe en el Congreso de los Diputados.")
+    c = _frases(texto, "plazo")
+    assert len(c) == 1 and c[0]["plazo_texto"].lower() == "tres años"
+    assert c[0]["desde_texto"] == "la aprobación del presente real decreto-ley"
+
+
+NORMA = {"fecha_publicacion": "2025-12-04", "fecha_disposicion": "2025-12-03", "textos_oficiales": {
+    "entrada_en_vigor": {"texto": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."}}}
+
+
+def _plazo(plazo, desde):
+    return {"plazo_texto": plazo, "desde_texto": desde}
+
+
+def test_vence_dos_meses_desde_entrada_en_vigor_ley_9_2025():
+    v = vencimiento(_plazo("dos meses", "la entrada en vigor de la presente ley"), NORMA)
+    assert (v["inicio"], v["vence"], v["vence_motivo"]) == ("2025-12-05", "2026-02-05", None)
+
+
+def test_vence_tres_meses_desde_aprobacion():
+    v = vencimiento(_plazo("tres meses", "la aprobación de la presente ley"), NORMA)
+    assert (v["inicio"], v["vence"]) == ("2025-12-03", "2026-03-03")
+
+
+def test_vence_desde_publicacion_y_dia_siguiente():
+    assert vencimiento(_plazo("seis meses", "la publicación en el «Boletín Oficial del Estado»"), NORMA)["vence"] == "2026-06-04"
+    v = vencimiento(_plazo("un mes", "el día siguiente al de la publicación de este real decreto-ley"), NORMA)
+    assert v["inicio"] == "2025-12-05" and v["vence"] == "2026-01-05"
+
+
+def test_fin_de_mes_y_anos_bisiestos():
+    assert sumar_plazo("2026-01-31", "un mes") == ("2026-02-28", None)
+    assert sumar_plazo("2024-01-31", "un mes") == ("2024-02-29", None)
+    assert sumar_plazo("2024-02-29", "un año") == ("2025-02-28", None)
+    assert sumar_plazo("2025-11-15", "tres meses") == ("2026-02-15", None)
+    assert sumar_plazo("2025-01-01", "treinta días naturales") == ("2025-01-31", None)
+    assert sumar_plazo("2025-01-01", "cuarenta y cinco días naturales") == ("2025-02-15", None)
+
+
+def test_dias_habiles_sin_desde_u_otro_hecho_no_vencen():
+    v = vencimiento(_plazo("cinco días hábiles", "la publicación en el «Boletín Oficial del Estado»"), NORMA)
+    assert v["vence"] is None and v["vence_motivo"] == "plazo en días hábiles"
+    assert vencimiento(_plazo("seis meses", None), NORMA)["vence_motivo"] == "el plazo no dice desde cuándo cuenta"
+    v = vencimiento(_plazo("seis meses", "el fin del periodo elegible"), NORMA)
+    assert v["vence"] is None and v["vence_motivo"].startswith("cuenta desde otro hecho")
+
+
+def test_entrada_en_vigor_con_salvedades_no_se_puede_fechar():
+    n = dict(NORMA, textos_oficiales={"entrada_en_vigor": {
+        "texto": "1. Entra en vigor el día siguiente al de su publicación.\n2. El libro primero entra el 1 de enero de 2025."}})
+    v = vencimiento(_plazo("seis meses", "la entrada en vigor de esta ley"), n)
+    assert v["vence"] is None and v["vence_motivo"] == "la entrada en vigor no se puede fechar"
