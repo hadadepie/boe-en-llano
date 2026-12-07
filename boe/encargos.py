@@ -95,6 +95,8 @@ _NORMA_CITADA = re.compile(
 _CIERRE_DESDE = re.compile(
     r"^(.*?(?:\bde\s+(?:la\s+presente|esta|este|la|el\s+presente)\s+(?:ley\s+org[áa]nica|ley|real\s+decreto-ley|"
     r"real\s+decreto|norma)|\ben\s+el\s+[“\"«]?\s*Bolet[íi]n\s+Oficial\s+del\s+Estado\s*[”\"»]?))", re.IGNORECASE)
+# «desde su entrada en vigor el calendario…»: lo que sigue es ya el objeto del encargo (no una fecha, «el 1 de enero»).
+_TRAS_VIGOR = re.compile(r"^((?:su|la)\s+entrada\s+en\s+vigor)\s+(?:el|la|los|las|un|una)\s+(?!\d)", re.IGNORECASE)
 _GENERICA = re.compile(
     r"cuantas\s+disposiciones\s+[^.]{0,60}?necesarias\s+para\s+(?:el|la)\s+(?:desarrollo|aplicaci[óo]n|ejecuci[óo]n)"
     r"[^.]{0,120}?\b(?:esta|este|presente)\s+(?:ley|real\s+decreto-ley|norma)", re.IGNORECASE)
@@ -167,6 +169,9 @@ def _desde(frase, fin_plazo):
     cierre = _CIERRE_DESDE.match(m.group(1))
     if cierre and len(cierre.group(1)) < len(texto):
         texto = cierre.group(1).strip()
+    objeto = _TRAS_VIGOR.match(texto)
+    if objeto:
+        texto = objeto.group(1)
     texto = texto[:150]
     if not texto:
         return None, None

@@ -1136,6 +1136,97 @@ function preguntaDespues(n) {
   return pregunta("¿Qué ha pasado después?", partes.join(" "), detalle);
 }
 
+// Lo que la norma encarga (boe.encargos): frases literales y, aparte, las normas posteriores que dicen
+// desarrollarla. Sin veredictos y sin asociar ninguna norma a un encargo concreto.
+function plazoEncargo(e, conFecha) {
+  const aPartir = e.sentido === "a_partir_de";
+  const fecha = aPartir ? e.desde_fecha : e.vence;
+  const desde = e.desde_texto ? ` desde ${e.desde_texto}` : "";
+  const cuando = conFecha && fecha ? ` (${e.vence_aprox ? "hacia el" : "el"} ${fechaMedia(fecha)})` : "";
+  return `${aPartir ? "A partir de" : "Como máximo"} ${e.plazo_texto}${desde}${cuando}.`;
+}
+
+function listaEncargos(encargos, conFecha = true) {
+  return el("ul", { clase: "lista-sentencias" }, ...encargos.map((e) => el("li", {},
+    e.lugar ? el("strong", { texto: `${e.lugar}. ` }) : null,
+    e.tipo === "plazo" ? plazoEncargo(e, conFecha) : null,
+    el("blockquote", { texto: sinNumeracion(e.frase) }))));
+}
+
+function normasEnlazadas(normas, campo) {
+  return el("ul", { clase: "lista-sentencias" }, ...normas.map((x) => el("li", {},
+    `${fechaMedia(x.fecha)}: `, el("a", { href: `#${x.id}`, texto: x[campo] }))));
+}
+
+function preguntaEncargos(n) {
+  const encargos = n.encargos || [];
+  if (!encargos.length) return null;
+  const propios = encargos.filter((e) => !e.en_texto_modificado);
+  const plazos = propios.filter((e) => e.tipo === "plazo");
+  const habilitaciones = propios.filter((e) => e.tipo === "habilitacion");
+  const concretas = habilitaciones.filter((e) => e.alcance !== "generica");
+  const generales = habilitaciones.filter((e) => e.alcance === "generica");
+  const ajenos = encargos.filter((e) => e.en_texto_modificado);
+  // Derogado: se conservan las frases, sin fechas calculadas ni «Qué ha llegado».
+  const c = n.rango === "Real Decreto-ley" ? n.congreso : null;
+  const derogado = c && c.estado === "derogado";
+  const derogacion = derogado ? `${c.organo === "Diputación Permanente" ? "La Diputación Permanente del Congreso" : "El Congreso"} derogó este real decreto-ley.` : "";
+
+  const aviso = ["Frases copiadas de la norma y localizadas con reglas automáticas, no con IA: puede faltar alguna."];
+  if (encargos.some((e) => e.tipo === "habilitacion" && !e.revisada)) aviso.push("Las habilitaciones no se han revisado una a una.");
+  if (!derogado && plazos.some((e) => e.vence || e.desde_fecha)) aviso.push("Las fechas son un cálculo aproximado a partir del plazo.");
+  const detalle = [el("p", { clase: "nota", texto: aviso.join(" ") })];
+  if (derogado) detalle.unshift(el("p", {}, el("strong", { texto: derogacion })));
+  else if (c && c.estado === "pendiente de votación") detalle.unshift(el("p", {}, el("strong", { texto: "Pendiente de votación en el Congreso." })));
+
+  if (plazos.length) detalle.push(el("h4", { texto: "Con plazo" }), listaEncargos(plazos, !derogado));
+  if (habilitaciones.length) detalle.push(el("h4", { texto: "Habilitaciones, sin plazo" }));
+  if (concretas.length) detalle.push(listaEncargos(concretas, !derogado));
+  if (generales.length) {
+    const lugares = generales.map((e) => e.lugar).filter(Boolean).join("; ");
+    detalle.push(el("p", { clase: "nota", texto: `${plural(generales.length, "habilitación general", "habilitaciones generales")} para el desarrollo o la aplicación de la propia norma${lugares ? ` (${lugares})` : ""}.` }),
+      el("details", { clase: "cita" }, el("summary", { texto: generales.length === 1 ? "Ver la frase" : "Ver las frases" }),
+        ...generales.map((e) => el("blockquote", { texto: sinNumeracion(e.frase) }))));
+  }
+  if (ajenos.length) {
+    detalle.push(el("h4", { texto: "En el texto de otras normas que modifica" }),
+      el("p", { clase: "nota", texto: "No son encargos propios de esta norma: están en la redacción que da a otra. Van sin fecha." }));
+    for (const norma of new Set(ajenos.map((e) => e.norma_modificada || null))) {
+      const titulo = norma ? `En el texto que modifica ${/^real/i.test(norma) ? "del" : "de la"} ${norma}` : "En el texto de otra norma que modifica";
+      detalle.push(el("p", {}, el("strong", { texto: titulo })),
+        listaEncargos(ajenos.filter((e) => (e.norma_modificada || null) === norma), false));
+    }
+  }
+
+  const desarrollos = derogado ? null : n.desarrollos;
+  const citas = n.citas_preambulo || [];
+  if (desarrollos) {
+    detalle.push(el("h4", { texto: "Qué ha llegado" }));
+    if (desarrollos.length) {
+      detalle.push(el("p", { texto: `Normas publicadas después, hasta el ${fechaMedia(n.encargos_corte)}, que dicen en su título desarrollarla:` }),
+        normasEnlazadas(desarrollos, "titulo"));
+    } else {
+      detalle.push(el("p", { texto: `Entre las normas de la sección I del BOE que recoge esta web, publicadas hasta el ${fechaMedia(n.encargos_corte)}, ningún título dice desarrollar esta norma. Esto no indica si los encargos se han cumplido.` }));
+    }
+    detalle.push(el("p", { clase: "nota", texto: "Para esto solo se mira el título de cada norma: puede haberlas que la desarrollen sin decirlo en él. Ninguna se asocia a un encargo concreto." }));
+    if (citas.length) {
+      detalle.push(el("details", { clase: "cita" },
+        el("summary", { texto: `${plural(citas.length, "norma posterior la cita", "normas posteriores la citan")} en su preámbulo` }),
+        el("p", { clase: "nota", texto: "Citarla no es desarrollarla. Solo se mira el extracto del preámbulo que guarda esta web." }),
+        normasEnlazadas(citas, "titular")));
+    }
+  }
+
+  const resumen = [];
+  if (plazos.length) resumen.push(plural(plazos.length, "encargo con plazo", "encargos con plazo"));
+  if (habilitaciones.length) resumen.push(plural(habilitaciones.length, "habilitación", "habilitaciones"));
+  const respuesta = [resumen.length ? `${resumen.join(" y ")}.`
+    : `${plural(ajenos.length, "frase", "frases")} en el texto de otras normas que modifica.`];
+  if ((desarrollos || []).length) respuesta.push(` ${plural(desarrollos.length, "norma posterior dice", "normas posteriores dicen")} en su título desarrollarla.`);
+  if (derogado) respuesta.unshift(`${derogacion} `);
+  return pregunta(derogado ? "¿Qué encargaba?" : "¿Qué encarga y qué ha llegado?", respuesta.join(""), detalle);
+}
+
 // ---------- Compartir ----------
 
 function enlaceFicha(id) {
@@ -1407,7 +1498,7 @@ function pintarFicha(n) {
     recorrido(n, { destacado: true }),
     botonCompartir(n),
     el("p", { clase: "detalle-rotulo", texto: "El detalle: cada pregunta se despliega con el texto oficial y las fuentes" }),
-    el("div", { clase: "preguntas" }, preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n)),
+    el("div", { clase: "preguntas" }, preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n), preguntaEncargos(n)),
     el("a", { clase: "enlace", href: ficha.enlace || n.url_html, target: "_blank", rel: "noopener", texto: "Leer el texto oficial en boe.es →" }),
     el("p", { clase: "aviso", texto: ficha.aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }),
   );

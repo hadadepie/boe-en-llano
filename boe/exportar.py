@@ -15,7 +15,9 @@ Para que la portada cargue poco, el resultado se parte en tres niveles:
   datos», votaciones y seguimiento («edicion»), sus recuentos por día («dias») y
   sus normas, sin el antes y el después y solo con el primer párrafo del preámbulo.
 - web/datos/normas/<id>.json: lo que se lee al abrir la ficha (preámbulo
-  completo, «cambios» y «cambios_recibidos»).
+  completo, «cambios» y «cambios_recibidos»). Las leyes con encargos aceptados (boe.encargos) llevan además
+  «encargos», «desarrollos» (normas posteriores cuyo título dice desarrollarlas), «citas_preambulo» y
+  «encargos_corte» (fecha de la norma más reciente de los datos).
 - web/datos/buscar.json: una línea por norma (id, fecha, titular, tema, impacto)
   para el buscador; la web lo descarga solo cuando alguien busca.
 - web/datos/informe.json: las cifras del informe de la legislatura (boe.informe), que
@@ -794,6 +796,110 @@ def enlazar_correcciones(normas):
             n["corregida_por"].sort(key=lambda c: (c["fecha"], c["id"]))
 
 
+# ---------- Lo que la norma encarga ----------
+CAMPOS_ENCARGO = ("tipo", "alcance", "sentido", "lugar", "frase", "plazo_texto", "desde_texto", "vence",
+                  "vence_aprox", "desde_fecha", "en_texto_modificado", "norma_modificada")
+# Arranque del título de una ley o decreto-ley: rango, número, día, mes y descripción.
+_TITULO_LEY = re.compile(r"(Real Decreto-ley|Ley Orgánica|Ley) (\d+/\d{4}), de (\d{1,2}) de ([a-z]+)(?: de \d{4})?,? *(.*)",
+                         re.IGNORECASE)
+# El verbo tiene que regir la cita: «se desarrolla la Ley…», «desarrollo parcial del artículo 5 de la Ley…».
+# Entre medias solo cabe una parte de esa misma norma, sin nombrar otra.
+_DICE_DESARROLLAR = (
+    r"(?:\bse desarrollan?(?: parcialmente)?|\bdesarrollo(?: parcial)? de(?:l\b)?)"
+    r"(?: (?:(?:la|el|los|las) )?(?:disposici(?:ón|ones)|artículos?|capítulos?|títulos?)\b"
+    r"(?:(?!\b(?:ley|decreto|orden|reglamento|texto)\b)[^;/]){0,100}? del?\b)?"
+    r"(?: (?:la|el))? ")
+# Cómo empiezan las descripciones de muchas leyes: esto solo no distingue una de otra.
+_ARRANQUE_COMUN = re.compile(r"(?:(?:por (?:la|el) que(?: se)?|reguladora de|de|del|para|sobre) )?", re.IGNORECASE)
+
+
+def leer_encargos(carpeta_datos):
+    """{id de la ley: encargos aceptados} uniendo por «clave» las candidatas de boe.encargos con las
+    decisiones «si» de la revisión, o {} si falta alguno de los dos archivos."""
+    carpeta = Path(carpeta_datos)
+    archivos = [carpeta / "encargos_candidatos.json", carpeta / "encargos_revisados.json"]
+    if not all(a.exists() for a in archivos):
+        return {}
+    candidatas, revision = (json.loads(a.read_text(encoding="utf-8")) for a in archivos)
+    aceptadas = {r["clave"]: r for r in revision["revision"] if r.get("decision") == "si"}
+    for clave in sorted(set(aceptadas) - {c["clave"] for c in candidatas}):
+        print(f"Aviso: encargo aceptado que no está entre las candidatas (clave {clave}): no se exporta.")
+    encargos = {}
+    for c in candidatas:
+        if c["clave"] in aceptadas:
+            encargos.setdefault(c["id_norma"], []).append(
+                {**{k: c.get(k) for k in CAMPOS_ENCARGO}, "revisada": bool(aceptadas[c["clave"]].get("revisada"))})
+    return encargos
+
+
+def _en_una_linea(texto):
+    return " ".join((texto or "").split())  # también quita los espacios duros
+
+
+def _clave_de_titulo(titulo):
+    """(rango, número, día, mes) y descripción, si el título empieza como el de una ley o decreto-ley."""
+    m = _TITULO_LEY.match(_en_una_linea(titulo))
+    return ((m[1].lower(), m[2], int(m[3]), m[4].lower()), m[5]) if m else (None, None)
+
+
+def patron_cita(titulo, otros_titulos=()):
+    """Expresión que reconoce la cita exacta (rango, número y «de D de mes») de la ley con este título, o None.
+
+    Número y fecha no bastan: hay leyes autonómicas con los mismos que una estatal. Si alguno de
+    `otros_titulos` es de una «Ley» así, se exige además que tras la fecha siga el principio de la descripción."""
+    clave, descripcion = _clave_de_titulo(titulo)
+    if not clave:
+        return None
+    rango, numero, dia, mes = clave
+    nombre = {"real decreto-ley": "real decreto[- ]ley", "ley orgánica": "ley orgánica",
+              "ley": "(?<!decreto )ley"}[rango]  # «Decreto ley 6/2023» es otra cosa
+    cita = rf"(?<![\w-]){nombre} {numero},? de {dia} de {mes}(?![a-z])(?: de \d{{4}})?"
+    homonima = rango == "ley" and any(c == clave and d != descripcion for c, d in map(_clave_de_titulo, otros_titulos))
+    if homonima:
+        comun = _ARRANQUE_COMUN.match(descripcion).end()
+        propias = descripcion[comun:].split()[:3]
+        inicio = re.escape(descripcion[:comun] + " ".join(propias).rstrip(".,;:"))
+        if "que" in descripcion[:comun]:  # se cita como «se establece» o «se establecen»
+            verbo = re.escape(propias[0])
+            inicio = inicio.replace(verbo, re.escape(propias[0].removesuffix("n")) + "n?", 1)
+        cita += ",? " + inicio
+    return cita
+
+
+def enlazar_encargos(normas, encargos):
+    """A cada ley con encargos le añade su lista y las normas publicadas después que citan la ley: las que en el
+    título dicen desarrollarla y, aparte, las que solo la citan en el extracto del preámbulo. Ninguna se asocia
+    a un encargo concreto."""
+    if not encargos:
+        return
+    por_id = {n["id"]: n for n in normas}
+    corte = max(n["fecha"] for n in normas) if normas else None
+    textos = [(n, _en_una_linea(n["titulo"]), _en_una_linea(" ".join((n.get("preambulo") or {}).get("parrafos") or [])))
+              for n in sorted(normas, key=lambda n: (n["fecha"], n["id"]))]
+    for id_ley, lista in encargos.items():
+        ley = por_id.get(id_ley)
+        if not ley:
+            continue
+        ley["encargos"], ley["encargos_corte"] = lista, corte
+        cita = patron_cita(ley["titulo"], [t for n, t, _ in textos if n is not ley])
+        if not cita:
+            continue  # sin «desarrollos», la web no dice que no haya ninguno
+        numero = _clave_de_titulo(ley["titulo"])[0][1]
+        busca_cita = re.compile(cita, re.IGNORECASE)
+        busca_desarrollo = re.compile(_DICE_DESARROLLAR + cita, re.IGNORECASE)
+        su_correccion = re.compile(r"corrección de (?:errores|erratas) (?:de la|del) " + cita, re.IGNORECASE)
+        ley["desarrollos"], ley["citas_preambulo"] = [], []
+        for n, titulo, preambulo in textos:
+            if n["fecha"] <= ley["fecha"] or (numero not in titulo and numero not in preambulo):
+                continue
+            if any(c.get("id") == id_ley for c in n.get("corrige") or []) or su_correccion.match(titulo):
+                continue
+            if busca_desarrollo.search(titulo):
+                ley["desarrollos"].append({"id": n["id"], "fecha": n["fecha"], "titulo": n["titulo"]})
+            elif busca_cita.search(preambulo):
+                ley["citas_preambulo"].append({"id": n["id"], "fecha": n["fecha"], "titular": n.get("titular") or n["titulo"]})
+
+
 def construir(carpeta_datos=CARPETA_DATOS):
     carpeta_datos = Path(carpeta_datos)
     archivo_recuentos = carpeta_datos / "recuentos.json"
@@ -819,6 +925,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
     enlazar_votaciones_leyes(normas, votaciones_leyes)
     enlazar_importes_creditos(normas, leer_importes_creditos(carpeta_datos))
     enlazar_correcciones(normas)
+    enlazar_encargos(normas, leer_encargos(carpeta_datos))
 
     lista_ediciones = ediciones(dias, normas, convalidaciones=convalidaciones)
     seguimiento = seguimiento_semanas(normas, legislatura)
@@ -846,7 +953,8 @@ def construir(carpeta_datos=CARPETA_DATOS):
 
 # ---------- Partir en archivos pequeños ----------
 # Lo que solo hace falta al abrir la ficha: se quita del archivo de la semana.
-CAMPOS_DETALLE = ("cambios", "cambios_recibidos", "textos_oficiales", "creditos", "competencias")
+CAMPOS_ENCARGOS = ("encargos", "encargos_corte", "desarrollos", "citas_preambulo")  # solo en las leyes con encargos
+CAMPOS_DETALLE = ("cambios", "cambios_recibidos", "textos_oficiales", "creditos", "competencias", *CAMPOS_ENCARGOS)
 
 
 def resumen_cambios(n):
@@ -883,9 +991,10 @@ def norma_ligera(n):
 
 
 def norma_detalle(n):
-    listas = {k: n.get(k) or [] for k in CAMPOS_DETALLE if k not in ("textos_oficiales", "competencias")}
+    listas = {k: n.get(k) or [] for k in CAMPOS_DETALLE
+              if k not in ("textos_oficiales", "competencias", *CAMPOS_ENCARGOS)}
     return {"id": n["id"], "preambulo": n.get("preambulo"), **listas, "textos_oficiales": n.get("textos_oficiales") or {},
-            "competencias": n.get("competencias")}
+            "competencias": n.get("competencias"), **{k: n[k] for k in CAMPOS_ENCARGOS if k in n}}
 
 
 def indice_busqueda(datos):

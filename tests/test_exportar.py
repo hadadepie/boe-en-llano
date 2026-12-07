@@ -471,3 +471,127 @@ def test_competencias_van_en_el_detalle_y_no_en_la_semana():
     n = {"id": "A", "competencias": competencias, "preambulo": None}
     assert "competencias" not in exportar.norma_ligera(n)
     assert exportar.norma_detalle(n)["competencias"] == competencias
+
+
+# ---------- Lo que la norma encarga ----------
+
+def _escribir_encargos(carpeta, candidatas, revision):
+    (carpeta / "encargos_candidatos.json").write_text(json.dumps(candidatas), encoding="utf-8")
+    (carpeta / "encargos_revisados.json").write_text(json.dumps({"revision": revision}), encoding="utf-8")
+
+
+def _candidata(clave, id_norma="L"):
+    return {"clave": clave, "id_norma": id_norma, "tipo": "plazo", "lugar": "Disposición final primera", "frase": clave}
+
+
+def test_leer_encargos_une_por_clave_solo_los_aceptados(tmp_path, capsys):
+    _escribir_encargos(tmp_path, [_candidata("a"), _candidata("b"), _candidata("c", "M")],
+                       [{"clave": "a", "decision": "si"}, {"clave": "b", "decision": "no"},
+                        {"clave": "c", "decision": "si", "revisada": False}, {"clave": "perdida", "decision": "si"}])
+    encargos = exportar.leer_encargos(tmp_path)
+    assert [e["frase"] for e in encargos["L"]] == ["a"] and [e["frase"] for e in encargos["M"]] == ["c"]
+    assert encargos["L"][0]["lugar"] == "Disposición final primera" and "clave" not in encargos["L"][0]
+    salida = capsys.readouterr().out
+    assert "clave perdida" in salida and salida.count("Aviso") == 1
+
+
+def test_leer_encargos_sin_archivos_no_falla_ni_escribe(tmp_path):
+    assert exportar.leer_encargos(tmp_path) == {}
+    (tmp_path / "encargos_candidatos.json").write_text("[]", encoding="utf-8")
+    assert exportar.leer_encargos(tmp_path) == {}  # falta la revisión
+    n = {"id": "L", "fecha": "2024-01-01", "titulo": "Ley 1/2024, de 1 de enero, de algo."}
+    exportar.enlazar_encargos([n], {})
+    assert set(n) == {"id", "fecha", "titulo"}
+
+
+def _cita(titulo_ley, texto, otros=()):
+    return bool(exportar.re.search(exportar.patron_cita(titulo_ley, otros), texto, exportar.re.IGNORECASE))
+
+
+def test_la_cita_no_confunde_rango_numero_ni_fecha():
+    ley = "Ley 1/2026, de 3 de febrero, de algo."
+    assert _cita(ley, "conforme a la Ley 1/2026, de 3 de febrero, de algo")
+    assert not _cita(ley, "el Real Decreto-ley 1/2026, de 3 de febrero")
+    assert not _cita(ley, "el Real Decreto ley 1/2026, de 3 de febrero")
+    assert not _cita(ley, "el Decreto ley 1/2026, de 3 de febrero")  # autonómico, sin guion
+    assert not _cita(ley, "la Ley Orgánica 1/2026, de 3 de febrero")
+    assert not _cita(ley, "la Ley 11/2026, de 3 de febrero")
+    assert not _cita(ley, "la Ley 1/2026, de 13 de febrero")
+    assert not _cita(ley, "la Ley 1/2026, de 3 de marzo")
+    assert _cita("Real Decreto-ley 1/2026, de 3 de febrero, de algo.", "el real decreto-ley 1/2026, de 3 de febrero")
+    assert _cita("Ley Orgánica 1/2026, de\xa03 de febrero, de algo.", "la Ley Orgánica 1/2026, de 3 de febrero")
+    assert exportar.patron_cita("Real Decreto 5/2026, de 3 de febrero, por el que algo.") is None
+
+
+_LEY_7_2024 = ("Ley 7/2024, de 20 de diciembre, por la que se establecen un Impuesto Complementario para garantizar "
+               "un nivel mínimo global de imposición, y se modifican otras normas tributarias.")
+_ASTURIAS_7_2024 = "Ley 7/2024, de 20 de diciembre, de Proyectos de Interés Estratégico."
+
+
+def test_la_cita_distingue_leyes_con_el_mismo_numero_y_fecha():
+    otros = [_ASTURIAS_7_2024]
+    for verbo in ("establecen", "establece"):
+        assert _cita(_LEY_7_2024, f"la Ley 7/2024, de 20 de diciembre, por la que se {verbo} un Impuesto Complementario", otros)
+    assert not _cita(_LEY_7_2024, "la Ley 7/2024, de 20 de diciembre, de Proyectos de Interés Estratégico", otros)
+    assert not _cita(_LEY_7_2024, "la Ley 7/2024, de 20 de diciembre, de Adaptación Normativa de la Comunidad", otros)
+    # Sin otra ley homónima en los datos basta con el número y la fecha.
+    assert _cita(_LEY_7_2024, "la Ley 7/2024, de 20 de diciembre.")
+
+
+def _con_titulo(id_norma, fecha, titulo, preambulo=None, **otros):
+    return {"id": id_norma, "fecha": fecha, "titulo": titulo,
+            "preambulo": {"parrafos": [preambulo], "recortado": False} if preambulo else None, **otros}
+
+
+def test_enlazar_encargos_separa_desarrollo_y_cita_en_el_preambulo():
+    cita = "Ley 7/2024, de 20 de diciembre"
+    ley = _con_titulo("L", "2024-12-21", _LEY_7_2024)
+    normas = [
+        ley,
+        _con_titulo("antes", "2024-01-01", f"Orden por la que se desarrolla la {cita}."),
+        _con_titulo("mismo-dia", "2024-12-21", f"Orden por la que se desarrolla la {cita}."),
+        _con_titulo("orden", "2025-03-14", "Orden HAC/242/2025, de 13 de marzo, por la que se aprueban los modelos y se desarrolla la "
+               "disposición final décima sexta de la Ley 7/2024, de\xa020 de diciembre, por la que se establecen un Impuesto "
+               "Complementario.", preambulo=f"La {cita}, por la que se establecen un Impuesto Complementario."),
+        _con_titulo("preambulo", "2025-04-11", "Decreto Foral por el que algo.", titular="Algo foral",
+               preambulo="La Ley 7/2024, de 20 de diciembre, por la que se establece un Impuesto Complementario, dispone."),
+        _con_titulo("homonima", "2025-02-01", _ASTURIAS_7_2024),
+        _con_titulo("de-la-homonima", "2025-05-01", "Providencia sobre un recurso.",
+               preambulo="contra la Ley 7/2024, de 20 de diciembre, de Proyectos de Interés Estratégico"),
+        _con_titulo("su-correccion", "2025-01-15", "Corrección de errores de la Ley 7/2024, de 20 de diciembre, por la que se "
+               "establecen un Impuesto Complementario.", preambulo=f"En la {cita}, por la que se establecen un Impuesto Complementario."),
+        _con_titulo("corrige", "2025-01-16", "Corrección.", corrige=[{"id": "L"}],
+               preambulo=f"La {cita}, por la que se establecen un Impuesto Complementario."),
+    ]
+    exportar.enlazar_encargos(normas, {"L": [{"tipo": "plazo"}]})
+    assert ley["encargos"] == [{"tipo": "plazo"}] and ley["encargos_corte"] == "2025-05-01"
+    assert [d["id"] for d in ley["desarrollos"]] == ["orden"]
+    assert ley["citas_preambulo"] == [{"id": "preambulo", "fecha": "2025-04-11", "titular": "Algo foral"}]
+    assert all("desarrollos" not in n for n in normas if n is not ley)
+
+
+def test_desarrollo_de_otra_cosa_no_cuenta_como_desarrollar_la_ley():
+    ley = _con_titulo("L", "2024-11-06", "Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes.")
+    subvenciones = _con_titulo("S", "2026-07-16", "Real Decreto 590/2026, de 15 de julio, por el que se regula la concesión directa de "
+                          "subvenciones para el desarrollo de las actuaciones de adaptación al riesgo de inundación en los "
+                          "municipios incluidos en el anexo del Real Decreto-ley 6/2024, de 5 de noviembre.")
+    otra = _con_titulo("O", "2025-01-01", "Real Decreto por el que se desarrolla el Reglamento previsto en el Real Decreto-ley 6/2024, de 5 de noviembre.")
+    parcial = _con_titulo("P", "2025-02-01", "Orden de desarrollo parcial del artículo 5 del Real Decreto-ley 6/2024, de 5 de noviembre.")
+    exportar.enlazar_encargos([ley, subvenciones, otra, parcial], {"L": [{"tipo": "habilitacion"}]})
+    assert [d["id"] for d in ley["desarrollos"]] == ["P"] and ley["citas_preambulo"] == []
+
+
+def test_encargos_van_en_el_detalle_y_solo_si_los_hay():
+    n = {"id": "L", "preambulo": None, "encargos": [{"tipo": "plazo"}], "encargos_corte": "2026-12-07",
+         "desarrollos": [], "citas_preambulo": []}
+    assert not set(exportar.CAMPOS_ENCARGOS) & set(exportar.norma_ligera(n))
+    detalle = exportar.norma_detalle(n)
+    assert detalle["encargos"] == [{"tipo": "plazo"}] and detalle["desarrollos"] == []
+    assert not set(exportar.CAMPOS_ENCARGOS) & set(exportar.norma_detalle({"id": "M"}))
+
+
+def test_la_ficha_de_un_decreto_ley_recibe_su_estado_en_el_congreso_y_sus_encargos():
+    # preguntaEncargos (app.js) junta la norma de la semana con su detalle para saber si se derogó.
+    n = {"id": "R", "rango": "Real Decreto-ley", "preambulo": None, "congreso": {"estado": "derogado"}, "encargos": [{"tipo": "plazo"}]}
+    ficha = {**exportar.norma_ligera(n), **exportar.norma_detalle(n)}
+    assert ficha["rango"] == "Real Decreto-ley" and ficha["congreso"]["estado"] == "derogado" and ficha["encargos"] == [{"tipo": "plazo"}]

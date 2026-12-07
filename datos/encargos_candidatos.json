@@ -205,7 +205,7 @@
   "frase": "El Gobierno, previa consulta a las comunidades autónomas, aprobará en un plazo máximo de un año desde su entrada en vigor el calendario de implantación de esta ley.",
   "tipo": "plazo",
   "plazo_texto": "un año",
-  "desde_texto": "su entrada en vigor el calendario de implantación de esta ley",
+  "desde_texto": "su entrada en vigor",
   "desde_tipo": "entrada_en_vigor",
   "alcance": null,
   "sentido": "maximo",
@@ -216,7 +216,7 @@
   "inicio_regla": null,
   "inicio_fuente": null,
   "vence": null,
-  "vence_motivo": "cuenta desde otro hecho: su entrada en vigor el calendario de implantación de esta ley",
+  "vence_motivo": "cuenta desde otro hecho: su entrada en vigor",
   "vence_aprox": false,
   "clave": "f881ce4e76"
  },

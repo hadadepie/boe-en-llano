@@ -1,6 +1,6 @@
 import json
 
-from boe.encargos import RAIZ, _desde, candidatas_de_texto, clave, sumar_plazo, vencimiento
+from boe.encargos import RAIZ, _TRAS_VIGOR, _desde, candidatas_de_texto, clave, sumar_plazo, vencimiento
 
 
 def _frases(texto, tipo=None):
@@ -275,3 +275,14 @@ def test_semanas_cruce_de_ano_y_cantidad_ilegible():
     assert sumar_plazo("2025-11-30", "tres meses") == ("2026-02-28", None)
     assert sumar_plazo("2025-01-01", "ciento veinte días naturales") == ("2025-05-01", None)
     assert sumar_plazo("2025-01-01", "cuatrocientos días naturales")[0] is None
+
+
+def test_desde_no_arrastra_el_objeto_del_encargo():
+    frase = "aprobará en un plazo máximo de un año desde su entrada en vigor el calendario de implantación de esta ley."
+    assert _desde(frase, frase.index("un año") + 6) == ("su entrada en vigor", "entrada_en_vigor")
+
+
+def test_desde_con_fecha_tras_entrada_en_vigor_no_se_recorta():
+    frase = "aprobará en un plazo máximo de un año desde su entrada en vigor el 1 de enero de 2026."
+    assert not _TRAS_VIGOR.match("su entrada en vigor el 1 de enero de 2026")
+    assert _desde(frase, frase.index("un año") + 6) == ("su entrada en vigor el 1 de enero de 2026", "entrada_en_vigor")
