@@ -4,6 +4,11 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 07/12/2026
+
+**Fase 3, paso 4: «Lo que la norma encarga» en la legislatura** (cc55b2c9, sin subir): apartado en `legislatura.html` con las cifras de `boe/exportar.py` (hasta 25/11/2026). Textos aprobados por la autora. Pruebas: 419 pasan, 17 se saltan.
+
+**Correcciones (ESTADO)**: la frase «40 de 79 plazos tienen fecha y 21 están vencidos» era errónea; de los 74 aceptados, 41 tienen fecha y 20 de plazo máximo han pasado.
+
 **Action del 06/12 fallida y arreglada**: la ejecución programada falló (exit 128) en «Guardar los datos nuevos»: `alerta.indicadores` reescribe `alerta/alerta.html` (versionado, fuera de `datos/`) y `git pull --rebase` se negaba por cambios sin guardar. Arreglo: `git pull --rebase --autostash` en `.github/workflows/diario.yml` (7a370cb1). Relanzada a mano con «publicar»: éxito en ~30 min (`alerta/` ~5 min), commit de datos d5b5f1aa (50 ficheros) y GitHub Pages publicado con todo lo subido, incluidas las miniaturas (comprobado en la web publicada).
 
 **Portada: «En un vistazo» con miniaturas** (85bdbe68): franja con 6 miniaturas esquemáticas, sin cifras, que enlazan a cada tarjeta de `vistazo.html`. `vistazo.js` salta a la tarjeta del hash cuando aparece tras cargar los datos. Entrada del 7/12 en «Correcciones» de `como.html` (ea0676ef). Pruebas: 362 pasan, 17 se saltan.
