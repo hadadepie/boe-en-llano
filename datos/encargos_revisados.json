@@ -1,0 +1,1292 @@
+{
+ "nota": "Revisión de datos/encargos_candidatos.json. 'decision' (si/no) aprobada por la autora el 07/12/2026; solo se publica lo marcado 'si'.",
+ "revision": [
+  {
+   "clave": "95c71d2224",
+   "id_norma": "BOE-A-2023-25758",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "preámbulo; ojo: la disposición adicional decimosexta que resume no sale como candidata (falso negativo del patrón)",
+   "decision": "no",
+   "frase": "La disposición adicional decimosexta prevé que en el plazo de tres años desde la aprobación de las medidas recogidas en el libro cuarto, el Gobierno, previa con"
+  },
+  {
+   "clave": "68a258a099",
+   "id_norma": "BOE-A-2023-25759",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de seis meses, el Gobierno elaborará en el marco del diálogo social una Estrategia global para el empleo de personas trabajadoras en desempleo de la"
+  },
+  {
+   "clave": "6498b2ba77",
+   "id_norma": "BOE-A-2023-26452",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la Ministra de Economía, Comercio y Empresa para dictar los actos necesarios y para firmar los acuerdos con el Banco Europeo de Inversiones y el F"
+  },
+  {
+   "clave": "31fd237663",
+   "id_norma": "BOE-A-2023-26452",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular del Ministerio de Economía, Comercio y Empresa para dictar los actos necesarios y para firmar los acuerdos con la Comisión Euro"
+  },
+  {
+   "clave": "dac36e27e8",
+   "id_norma": "BOE-A-2023-26452",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para aprobar cuantas disposiciones sean necesarias para el desarrollo, aplicación y ejecución de lo establecido en este real decreto-ley"
+  },
+  {
+   "clave": "f05ce9fae8",
+   "id_norma": "BOE-A-2024-10235",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de seis meses, el Gobierno elaborará en el marco del diálogo social una Estrategia global para el empleo de personas trabajadoras en desempleo de la"
+  },
+  {
+   "clave": "8cbfa8b680",
+   "id_norma": "BOE-A-2024-10235",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de tres meses a partir de la publicación de la modificación del Reglamento anterior, el Gobierno procederá a nombrar, mediante real decreto, a los m"
+  },
+  {
+   "clave": "b1720be0e2",
+   "id_norma": "BOE-A-2024-11613",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, previa consulta a las comunidades autónomas, aprobará en un plazo máximo de un año desde su entrada en vigor el calendario de implantación de esta "
+  },
+  {
+   "clave": "1ede78a24d",
+   "id_norma": "BOE-A-2024-12944",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "En línea con la previsión incluida en la disposición transitoria quinta de la Ley 12/2007, de 2 de julio, por la que se modifica la Ley 34/1998, de 7 de octubre"
+  },
+  {
+   "clave": "7e6775fcd1",
+   "id_norma": "BOE-A-2024-12944",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para aprobar cuantas disposiciones sean necesarias para el desarrollo, aplicación y ejecución de lo establecido en este real decreto-ley"
+  },
+  {
+   "clave": "cfbe273456",
+   "id_norma": "BOE-A-2024-12944",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular del Ministerio para la Transición Ecológica y el Reto Demográfico para modificar mediante orden la fecha establecida en el apar"
+  },
+  {
+   "clave": "313a04dc8f",
+   "id_norma": "BOE-A-2024-12944",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular de la Secretaría de Estado de Transportes y Movilidad Sostenible para dictar las resoluciones necesarias para la aplicación del "
+  },
+  {
+   "clave": "664980059d",
+   "id_norma": "BOE-A-2024-15936",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "trámite condicional («Si son rechazados…»), no un encargo",
+   "decision": "no",
+   "frase": "Si son rechazados, el Gobierno, en el plazo máximo de un mes, remitirá un nuevo acuerdo que se someterá al mismo procedimiento.»"
+  },
+  {
+   "clave": "5d27ea372e",
+   "id_norma": "BOE-A-2024-15936",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de seis meses, el Gobierno, a propuesta del Ministerio de Ciencia, Innovación y Universidades, aprobará la propuesta para establecer el carácter ofi"
+  },
+  {
+   "clave": "a00d4922ee",
+   "id_norma": "BOE-A-2024-15937",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta al Consejo de Ministros para dictar cuantas disposiciones reglamentarias sean necesarias para el desarrollo de la presente ley, así como para acordar"
+  },
+  {
+   "clave": "348b504f26",
+   "id_norma": "BOE-A-2024-22438",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo de doce meses desde la entrada en vigor de esta ley, adoptará las siguientes medidas:"
+  },
+  {
+   "clave": "95dbae023a",
+   "id_norma": "BOE-A-2024-22438",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de dos años desde la publicación en el «Boletín Oficial del Estado» de esta ley, el Gobierno convocará a los ministerios competentes, las comunidade"
+  },
+  {
+   "clave": "dbc4688e27",
+   "id_norma": "BOE-A-2024-22438",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno y a las personas titulares de los departamentos ministeriales, en el ámbito de sus respectivas competencias, para aprobar cuantas dispos"
+  },
+  {
+   "clave": "d7c67b80d5",
+   "id_norma": "BOE-A-2024-22438",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de un año desde la publicación en el «Boletín Oficial del Estado» de esta norma, el Gobierno aprobará un reglamento que definirá los criterios a los"
+  },
+  {
+   "clave": "aab6e7b27c",
+   "id_norma": "BOE-A-2024-22928",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Política Territorial y Memoria Democrática para establecer, en caso de que fuera necesario, el procedimiento y"
+  },
+  {
+   "clave": "ece6deb5d9",
+   "id_norma": "BOE-A-2024-23271",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "A tal efecto, se habilita al Gobierno para dictar un Real Decreto en el plazo de tres meses que regule el régimen específico sobre coeficientes reductores de ju"
+  },
+  {
+   "clave": "fe23ea2d87",
+   "id_norma": "BOE-A-2024-23271",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el marco de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales y de acuerdo con la normativa europea, el Gobierno, a través del Instituto "
+  },
+  {
+   "clave": "3b2fee27e4",
+   "id_norma": "BOE-A-2024-23272",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de un año, desde la entrada en vigor de esta ley, el Gobierno creará una comisión para impulsar la evaluación y el reconocimiento como enfermedades "
+  },
+  {
+   "clave": "d629d31283",
+   "id_norma": "BOE-A-2024-23272",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "1.En el plazo máximo de un año desde su entrada en vigor, el Gobierno, previo acuerdo con las administraciones competentes y elaborado conjuntamente con ellas, "
+  },
+  {
+   "clave": "343376079c",
+   "id_norma": "BOE-A-2024-23272",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo máximo de un año desde la entrada en vigor de esta ley, el Gobierno modificará el Real Decreto 1561/1995, de 21 de septiembre, sobre jornadas especi"
+  },
+  {
+   "clave": "a7167a7300",
+   "id_norma": "BOE-A-2024-23422",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Agricultura, Pesca y Alimentación para aprobar, mediante orden ministerial, las modificaciones, adaptaciones y"
+  },
+  {
+   "clave": "46d333291d",
+   "id_norma": "BOE-A-2024-23422",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se autoriza al Gobierno para aprobar un real decreto para la concesión directa de subvenciones para financiar los costes salariales por todos los conceptos deri"
+  },
+  {
+   "clave": "1b80df6694",
+   "id_norma": "BOE-A-2024-23422",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio para la Transición Ecológica y el Reto Demográfico para modificar los requisitos, fechas y condiciones establecid"
+  },
+  {
+   "clave": "131674764e",
+   "id_norma": "BOE-A-2024-23422",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Juventud e Infancia para establecer, en caso de que fuera necesario, las especialidades del procedimiento y la"
+  },
+  {
+   "clave": "4c38edc382",
+   "id_norma": "BOE-A-2024-23422",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Derechos Sociales, Consumo y Agenda 2030 para modificar los requisitos, fechas y condiciones establecidos en e"
+  },
+  {
+   "clave": "71c3b8f384",
+   "id_norma": "BOE-A-2024-23422",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular de la Secretaría de Estado de Igualdad y para la Erradicación de la Violencia contra las Mujeres para dictar resolución modific"
+  },
+  {
+   "clave": "2055390479",
+   "id_norma": "BOE-A-2024-23422",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular de la Dirección General de Transporte por Carretera y Ferrocarril, en el marco de sus competencias, para modificar los contrato"
+  },
+  {
+   "clave": "78b95e93fd",
+   "id_norma": "BOE-A-2024-23422",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular de la Dirección General de Transporte por Carretera y Ferrocarril, en el marco de sus competencias, para modificar los contrato"
+  },
+  {
+   "clave": "f7995ff240",
+   "id_norma": "BOE-A-2024-23630",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Consejo de Ministros y a la persona titular del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, en el ámbito de sus competenc"
+  },
+  {
+   "clave": "c7f5be9ca9",
+   "id_norma": "BOE-A-2024-24840",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Educación, Formación Profesional y Deportes para modificar los requisitos, fechas y condiciones establecidos e"
+  },
+  {
+   "clave": "66cca33558",
+   "id_norma": "BOE-A-2024-24840",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Ciencia, Innovación y Universidades para aprobar, mediante orden ministerial, las modificaciones en los requis"
+  },
+  {
+   "clave": "e90274ba49",
+   "id_norma": "BOE-A-2024-24840",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Vivienda y Agenda Urbana para establecer el procedimiento y las condiciones para la concesión directa de las s"
+  },
+  {
+   "clave": "8d154f4f19",
+   "id_norma": "BOE-A-2024-24840",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de doce meses, el Gobierno aprobará, a propuesta de la persona titular del Ministerio de Trabajo y Economía Social, un reglamento sobre la protecció"
+  },
+  {
+   "clave": "b9ef7693da",
+   "id_norma": "BOE-A-2024-26693",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de dos años desde la entrada en vigor de esta norma, el Gobierno deberá evaluar si los efectos de su aplicación han resultado en un incremento tangi"
+  },
+  {
+   "clave": "cf41c6a431",
+   "id_norma": "BOE-A-2024-26693",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta al Gobierno para aprobar las normas de aplicación y desarrollo de la presente ley."
+  },
+  {
+   "clave": "040ca8efd7",
+   "id_norma": "BOE-A-2024-26694",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular de la Dirección General de Tributos del Ministerio de Hacienda para dictar, conforme al artículo 12.3 de la Ley 58/2003, de 17 "
+  },
+  {
+   "clave": "a424a73d9b",
+   "id_norma": "BOE-A-2024-26915",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Salvo lo ya dispuesto en este real decreto-ley respecto a otras autoridades, se faculta a la persona titular de la Secretaría de Estado de Transportes y Movilid"
+  },
+  {
+   "clave": "83299cb284",
+   "id_norma": "BOE-A-2024-26917",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de seis meses desde la publicación del presente real decreto-ley, el Gobierno deberá modificar el Real Decreto 371/2023, de 16 de mayo, por el que s"
+  },
+  {
+   "clave": "b7b9d4b9df",
+   "id_norma": "BOE-A-2025-12857",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de doce meses desde la entrada en vigor de este real decreto-ley el Gobierno modificará por real decreto la definición de potencia instalada de una "
+  },
+  {
+   "clave": "aedfbea576",
+   "id_norma": "BOE-A-2025-12857",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de doce meses desde la entrada en vigor de este real decreto-ley, el Gobierno aprobará un real decreto que desarrolle un mecanismo para la alimentac"
+  },
+  {
+   "clave": "7963519f71",
+   "id_norma": "BOE-A-2025-12857",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para aprobar cuantas disposiciones sean necesarias para el desarrollo, aplicación y ejecución de lo establecido en este real decreto-ley"
+  },
+  {
+   "clave": "03af868add",
+   "id_norma": "BOE-A-2025-15424",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Si los importes indicados en las letras a) y b) llegaran a ser inferiores a los nuevos importes mínimos modificados por la Comisión Europea, se faculta a la per"
+  },
+  {
+   "clave": "bc17dcfbbd",
+   "id_norma": "BOE-A-2025-1560",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Salvo lo ya dispuesto en este real decreto-ley respecto a otras autoridades, se faculta a la persona titular de la Secretaría de Estado de Transportes y Movilid"
+  },
+  {
+   "clave": "b5874cc9eb",
+   "id_norma": "BOE-A-2025-15652",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno aprobará en el plazo de seis meses a partir de la entrada en vigor de esta ley, mediante real decreto, el Estatuto de la Agencia Estatal de Salud Pú"
+  },
+  {
+   "clave": "3f1d56e69f",
+   "id_norma": "BOE-A-2025-15652",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta al Gobierno para dictar cuantas disposiciones sean necesarias para el desarrollo y ejecución de la presente ley."
+  },
+  {
+   "clave": "944496ab8e",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de dos años desde la entrada en vigor de esta ley, el Ministerio de Transportes y Movilidad Sostenible aprobará por orden ministerial una metodologí"
+  },
+  {
+   "clave": "5c50087d8c",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de doce meses tras la entrada en vigor de esta ley, el Gobierno, a propuesta del Ministerio de Transportes y Movilidad Sostenible, desarrollará regl"
+  },
+  {
+   "clave": "fbb079890f",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de doce meses desde la entrada en vigor de esta ley, el Gobierno, a propuesta del Ministerio de Transportes y Movilidad Sostenible, desarrollará reg"
+  },
+  {
+   "clave": "519363ab12",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de dieciocho meses tras la entrada en vigor de esta ley, el Consejo de Ministros aprobará el primer DOMOS."
+  },
+  {
+   "clave": "9b41d5e349",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de un año desde la entrada en vigor esta ley, el Gobierno aprobará los objetivos estimados de reducción de Gases de Efecto Invernadero (GEI) hasta 2"
+  },
+  {
+   "clave": "ad88e61f70",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno elaborará, en el plazo máximo de dos años desde la entrada en vigor de esta ley, una Estrategia Estatal contra la Pobreza de Transporte dirigida a a"
+  },
+  {
+   "clave": "55b2bb8dd5",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de seis meses desde la entrada en vigor de esta ley, el Ministerio de Transportes y Movilidad Sostenible presentará el estudio al que hace referenci"
+  },
+  {
+   "clave": "096864ed5d",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "el Gobierno desarrollará reglamentariamente un plan de renovación; plazo desde la aprobación de la ley",
+   "decision": "si",
+   "frase": "Con el fin de reducir las emisiones de contaminantes atmosféricos y gases de efecto invernadero, mejorar la eficiencia energética, contribuir a la seguridad via"
+  },
+  {
+   "clave": "1d68989b78",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de seis meses desde la entrada en vigor de la presente ley, el Ministerio para la Transición Ecológica y el Reto Demográfico publicará un mapa nacio"
+  },
+  {
+   "clave": "7445263ac9",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno aprobará en el plazo máximo de dos meses desde la entrada en vigor de la presente ley un plan de atención urgente a los pasajeros en caso de inciden"
+  },
+  {
+   "clave": "54a41cdd02",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno aprobará en el plazo máximo de dos meses desde la entrada en vigor de la presente ley, un protocolo de análisis de incidencias en la red ferroviaria"
+  },
+  {
+   "clave": "4393b09494",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno elaborará, en el plazo máximo de seis meses desde la entrada en vigor de la presente ley, un informe diagnóstico sobre la situación jurídica y opera"
+  },
+  {
+   "clave": "cc609c020e",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de seis meses desde la entrada en vigor de esta ley, el Gobierno aprobará un real decreto que desarrolle un mecanismo para la alimentación de demand"
+  },
+  {
+   "clave": "715aac0124",
+   "id_norma": "BOE-A-2025-24545",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se autoriza al Gobierno para dictar las disposiciones necesarias para la ejecución y desarrollo de lo dispuesto en esta ley."
+  },
+  {
+   "clave": "94a1528a9a",
+   "id_norma": "BOE-A-2025-26459",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Salvo lo ya dispuesto en este real decreto-ley respecto a otras autoridades, se faculta a la persona titular de la Secretaría de Estado de Transportes y Movilid"
+  },
+  {
+   "clave": "901f1b33af",
+   "id_norma": "BOE-A-2025-6597",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno establecerá en un plazo máximo de dos meses una ayuda excepcional a las explotaciones agrarias en los sectores de olivar y viñedo, en compensación p"
+  },
+  {
+   "clave": "4bf1da69cd",
+   "id_norma": "BOE-A-2025-6597",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta al Gobierno de la Nación para dictar, en el ámbito de sus competencias, las disposiciones reglamentarias necesarias para el desarrollo y aplicación d"
+  },
+  {
+   "clave": "0072284c36",
+   "id_norma": "BOE-A-2025-76",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "A propuesta del Ministerio de Justicia, el Gobierno remitirá a las Cortes Generales, en el plazo de un año desde la entrada en vigor de esta ley, un proyecto de"
+  },
+  {
+   "clave": "d2c325c473",
+   "id_norma": "BOE-A-2025-76",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo de un año desde la entrada en vigor de esta ley, procederá a adaptar el Real Decreto 1281/2002, de 5 de diciembre, por el que se aprueb"
+  },
+  {
+   "clave": "97c0a16a05",
+   "id_norma": "BOE-A-2025-76",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "Con el fin de acabar con la temporalidad, aumentar el número de efectivos y fortalecer la Carreras judicial y fiscal, el Gobierno presentará a las Cortes Genera"
+  },
+  {
+   "clave": "c673835dcb",
+   "id_norma": "BOE-A-2025-76",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo de seis meses a partir de la entrada en vigor de esta ley, deberá aprobar las modificaciones reglamentarias necesarias para la efectiva"
+  },
+  {
+   "clave": "d456d36fea",
+   "id_norma": "BOE-A-2025-8567",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "preámbulo: resume una disposición que ya sale aparte",
+   "decision": "no",
+   "frase": "A tales fines, el Gobierno deberá presentar una propuesta de modificación normativa en materia de Seguridad Social sobre incapacidad permanente y su compatibili"
+  },
+  {
+   "clave": "fda3fea558",
+   "id_norma": "BOE-A-2025-8567",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "preámbulo: resume una disposición que ya sale aparte",
+   "decision": "no",
+   "frase": "En particular, en virtud de la disposición final tercera, el Gobierno deberá presentar una propuesta de modificación normativa sobre compatibilidad entre trabaj"
+  },
+  {
+   "clave": "43d9dfe68f",
+   "id_norma": "BOE-A-2025-8567",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para dictar cuantas disposiciones sean necesarias para el desarrollo de esta ley."
+  },
+  {
+   "clave": "e7b5bdf310",
+   "id_norma": "BOE-A-2025-8567",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de seis meses y en el marco del diálogo social, el Gobierno presentará una propuesta de modificación de la normativa en materia de Seguridad Social "
+  },
+  {
+   "clave": "d0a8723278",
+   "id_norma": "BOE-A-2025-8567",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "Con el objetivo de avanzar en los principios de igualdad y no discriminación en el acceso y consolidación del empleo de las personas con discapacidad, en el pla"
+  },
+  {
+   "clave": "e7aada602c",
+   "id_norma": "BOE-A-2026-14112",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Transportes y Movilidad Sostenible para desarrollar los requisitos y condiciones de este artículo."
+  },
+  {
+   "clave": "25960e0820",
+   "id_norma": "BOE-A-2026-14112",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de 3 meses desde la entrada en vigor de este real decreto-ley se actualizarán, mediante orden ministerial y previo acuerdo de la Comisión Delegada d"
+  },
+  {
+   "clave": "39cee71d60",
+   "id_norma": "BOE-A-2026-14113",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno revisará en el plazo de seis meses las cuantías de las indemnizaciones por residencia del personal del sector público estatal destinado en la Comuni"
+  },
+  {
+   "clave": "a30620b925",
+   "id_norma": "BOE-A-2026-16543",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular de la Dirección General del Servicio Público de Empleo Estatal a dictar las resoluciones que resulten necesarias para establece"
+  },
+  {
+   "clave": "e8467638f9",
+   "id_norma": "BOE-A-2026-16653",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo de un año, aprobará las reformas normativas precisas para dotar a nuestro sistema de mayores garantías de transparencia en la informaci"
+  },
+  {
+   "clave": "259d9cfb61",
+   "id_norma": "BOE-A-2026-16654",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "preámbulo: resume una disposición que ya sale aparte",
+   "decision": "no",
+   "frase": "La disposición adicional primera establece que el Gobierno, en el plazo de doce meses desde la entrada en vigor de esta Ley, actualizará el Documento Marco de C"
+  },
+  {
+   "clave": "7e0ce58296",
+   "id_norma": "BOE-A-2026-16654",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo de doce meses desde la entrada en vigor de esta Ley, actualizará el Documento Marco de Cribado Poblacional, en el marco del Consejo Int"
+  },
+  {
+   "clave": "8a953aadb4",
+   "id_norma": "BOE-A-2026-16654",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para dictar cuantas disposiciones reglamentarias sean precisas para el desarrollo y ejecución de lo dispuesto en la presente Ley."
+  },
+  {
+   "clave": "67a60c8562",
+   "id_norma": "BOE-A-2026-18429",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "preámbulo: resume una disposición que ya sale aparte",
+   "decision": "no",
+   "frase": "Las condiciones aplicables se establecerán mediante Acuerdo del Consejo de Ministros, a propuesta de la persona titular del Ministerio de Economía, Comercio y E"
+  },
+  {
+   "clave": "da73eab6d1",
+   "id_norma": "BOE-A-2026-18429",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo máximo de un mes desde la entrada en vigor de este real decreto-ley, mediante Acuerdo del Consejo de Ministros, a propuesta de la persona titular de"
+  },
+  {
+   "clave": "6c29667453",
+   "id_norma": "BOE-A-2026-18429",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo máximo de un mes, contado desde el día siguiente al de la publicación de este real decreto-ley en el «Boletín Oficial del Estado», deberá publicarse"
+  },
+  {
+   "clave": "75c55675cc",
+   "id_norma": "BOE-A-2026-20265",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular del Ministerio para la Transición Ecológica y el Reto Demográfico para dictar las órdenes necesarias para desarrollar lo dispue"
+  },
+  {
+   "clave": "da4732055b",
+   "id_norma": "BOE-A-2026-20265",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para desarrollar reglamentariamente el procedimiento para materializar el cumplimiento de la obligación de pago de la prestación patrimo"
+  },
+  {
+   "clave": "aa501a39c1",
+   "id_norma": "BOE-A-2026-20265",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Transportes y Movilidad Sostenible para desarrollar los requisitos y condiciones de este artículo."
+  },
+  {
+   "clave": "c44a9732ef",
+   "id_norma": "BOE-A-2026-20265",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Para afrontar las labores de reconstrucción de las zonas dañadas en municipios cuyos habitantes hayan sido total o parcialmente desalojados o evacuados o en aqu"
+  },
+  {
+   "clave": "45a66b1dff",
+   "id_norma": "BOE-A-2026-20266",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "preámbulo: resume una disposición que ya sale aparte",
+   "decision": "no",
+   "frase": "Se establece igualmente que, en un plazo máximo de seis meses, el Ministerio de Vivienda y Agenda Urbana regulará reglamentariamente la definición y procedimien"
+  },
+  {
+   "clave": "681390bc79",
+   "id_norma": "BOE-A-2026-20266",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, a propuesta del Ministerio de Vivienda y Agenda Urbana, en el plazo de 6 meses regulará reglamentariamente la definición y procedimiento de certifi"
+  },
+  {
+   "clave": "322440392c",
+   "id_norma": "BOE-A-2026-20266",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para dictar cuantas disposiciones sean necesarias para el desarrollo y ejecución de esta ley."
+  },
+  {
+   "clave": "8146e3578c",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "preámbulo: resume una disposición que ya sale aparte",
+   "decision": "no",
+   "frase": "La disposición final decimonovena establece que el Gobierno remitirá, en el plazo de un año, un proyecto de Ley Orgánica para reformar el artículo 763 de la Ley"
+  },
+  {
+   "clave": "f09160915d",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo máximo de un año desde la entrada en vigor de la presente ley, el Gobierno elaborará y aprobará un plan de trabajo, con un horizonte temporal de cin"
+  },
+  {
+   "clave": "4f1916bae2",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo máximo de doce meses desde la entrada en vigor de esta ley, constituirá un grupo de trabajo en el seno del Consejo Territorial de Servi"
+  },
+  {
+   "clave": "01eee6e2f4",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno revisará, en el plazo de seis meses desde la entrada en vigor de esta ley, el régimen aplicable a los trabajadores autónomos beneficiarios de la pre"
+  },
+  {
+   "clave": "f7863be0af",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "Se autoriza al Gobierno para aprobar, en el plazo de doce meses a partir de la entrada en vigor de esta ley y previa consulta al Consejo Nacional de la Discapac"
+  },
+  {
+   "clave": "dddb182258",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo máximo de un año desde la entrada en vigor de esta ley, remitirá a las Cortes Generales un proyecto de Ley Orgánica de reforma del artí"
+  },
+  {
+   "clave": "a21bc33af8",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo de dieciocho meses desde la entrada en vigor de esta disposición, remitirá a las Cortes Generales un proyecto de Ley de modificación de"
+  },
+  {
+   "clave": "22a94a0689",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno español remitirá, en el plazo de doce meses desde la entrada en vigor de esta disposición, un proyecto de Ley que tenga por objeto el reconocimiento"
+  },
+  {
+   "clave": "018925b95a",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de doce meses a partir de la publicación de esta ley, el Ministerio de Trabajo y Economía Social regulará a través de Real Decreto el contenido de l"
+  },
+  {
+   "clave": "deb660992a",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo de seis meses desde la entrada en vigor de la presente ley, aprobará las modificaciones necesarias en el Real Decreto 1148/2011, de 29 "
+  },
+  {
+   "clave": "18f78b2c63",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, previo acuerdo del Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia, en el plazo máximo de un "
+  },
+  {
+   "clave": "1c9519c5ac",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo máximo de un año desde la entrada en vigor de la presente ley, promoverá la fijación de criterios comunes de acreditación de calidad de"
+  },
+  {
+   "clave": "71d78da1d5",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de un año desde la entrada en vigor de esta ley, el Gobierno remitirá a las Cortes Generales un Proyecto de Ley de Profesiones de la Intervención So"
+  },
+  {
+   "clave": "a15bfe7657",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo máximo de un año desde la entrada en vigor de la presente ley, aprobará un nuevo real decreto por el que se regule la relación laboral "
+  },
+  {
+   "clave": "b2138533d9",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo máximo de un año desde la entrada en vigor de la presente ley, aprobará mediante real decreto un nuevo reglamento orgánico de las empre"
+  },
+  {
+   "clave": "39203d0c60",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, en el plazo máximo de un año desde la entrada en vigor de la presente ley, aprobará un real decreto por el que se desarrollarán las medidas alterna"
+  },
+  {
+   "clave": "1b282dddb7",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de un año desde la entrada en vigor de esta ley, el Ministerio de Derechos Sociales, Consumo y Agenda 2030 aprobará, mediante orden ministerial, un "
+  },
+  {
+   "clave": "f13bc10e6a",
+   "id_norma": "BOE-A-2026-20528",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para dictar, mediante real decreto, las disposiciones necesarias para la aplicación y desarrollo de esta ley, dentro del ámbito de sus c"
+  },
+  {
+   "clave": "bd81f02cdf",
+   "id_norma": "BOE-A-2026-20823",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "preámbulo: resume una disposición que ya sale aparte",
+   "decision": "no",
+   "frase": "Se establece igualmente que el Gobierno, a propuesta del Ministerio de Vivienda y Agenda Urbana, regulará en el plazo de seis meses la definición y el procedimi"
+  },
+  {
+   "clave": "df44c2d439",
+   "id_norma": "BOE-A-2026-20823",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno, a propuesta del Ministerio de Vivienda y Agenda Urbana, en el plazo de seis meses regulará reglamentariamente la definición y procedimiento de cert"
+  },
+  {
+   "clave": "0e90a824c2",
+   "id_norma": "BOE-A-2026-20823",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para dictar cuantas disposiciones sean necesarias para el desarrollo y ejecución de esta ley."
+  },
+  {
+   "clave": "30b617cb63",
+   "id_norma": "BOE-A-2026-21872",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta al Gobierno y a la persona titular del Ministerio de Inclusión, Seguridad Social y Migraciones para dictar cuantas disposiciones sean necesarias para"
+  },
+  {
+   "clave": "51ea81b066",
+   "id_norma": "BOE-A-2026-23602",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Agricultura, Pesca y Alimentación para aprobar, mediante orden ministerial, las modificaciones, adaptaciones y"
+  },
+  {
+   "clave": "6caefb15c5",
+   "id_norma": "BOE-A-2026-23602",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "acto de gestión (publicar una relación de parcelas), no desarrollo normativo",
+   "decision": "no",
+   "frase": "a) La Subsecretaría de Agricultura, Pesca y Alimentación publicará en el tablón de anuncios de la sede electrónica asociada del Departamento, en el plazo de cin"
+  },
+  {
+   "clave": "869a1e8228",
+   "id_norma": "BOE-A-2026-23602",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de doce meses desde la entrada en vigor del presente real decreto-ley, el Gobierno aprobará las disposiciones reglamentarias necesarias para el desa"
+  },
+  {
+   "clave": "c5dff744a0",
+   "id_norma": "BOE-A-2026-24121",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta al Gobierno, a propuesta de las personas titulares de los Ministerios de Trabajo y Economía Social y de Igualdad, para dictar, conjunta o separadamen"
+  },
+  {
+   "clave": "0473672f2e",
+   "id_norma": "BOE-A-2026-24700",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para dictar cuantas disposiciones sean necesarias para el desarrollo y ejecución de este real decreto-ley."
+  },
+  {
+   "clave": "122740ae78",
+   "id_norma": "BOE-A-2026-24702",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para desarrollar el contenido de este real decreto-ley en un plazo de seis meses desde su entrada en vigor."
+  },
+  {
+   "clave": "de06438bcc",
+   "id_norma": "BOE-A-2026-24702",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular del Ministerio de Economía, Comercio y Empresa para dictar disposiciones mediante orden ministerial, en un plazo de doce meses,"
+  },
+  {
+   "clave": "d326ee3f1c",
+   "id_norma": "BOE-A-2026-24703",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Salvo lo ya dispuesto en este real decreto-ley respecto a otras autoridades, se faculta a la persona titular de la Secretaría de Estado de Transportes y Movilid"
+  },
+  {
+   "clave": "c270aca55e",
+   "id_norma": "BOE-A-2026-3810",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita a la persona titular del Ministerio del Interior para regular, mediante orden, las especialidades derivadas de las modalidades de pagos a cuenta par"
+  },
+  {
+   "clave": "01eb3183a6",
+   "id_norma": "BOE-A-2026-3810",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Agricultura, Pesca y Alimentación para aprobar, mediante orden ministerial, las modificaciones, adaptaciones y"
+  },
+  {
+   "clave": "030307f0f5",
+   "id_norma": "BOE-A-2026-3810",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "acto de gestión (publicar la relación de armadores)",
+   "decision": "no",
+   "frase": "a) La Dirección General de Ordenación Pesquera y Acuicultura publicará en la sede electrónica asociada del Ministerio (https://www.sede.mapa.gob.es/), en el pla"
+  },
+  {
+   "clave": "01eb3183a6",
+   "id_norma": "BOE-A-2026-3810",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Agricultura, Pesca y Alimentación para aprobar, mediante orden ministerial, las modificaciones, adaptaciones y"
+  },
+  {
+   "clave": "a218ef62df",
+   "id_norma": "BOE-A-2026-3810",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Para afrontar las labores de reconstrucción de las zonas dañadas en municipios cuyos habitantes hayan sido total o parcialmente desalojados o evacuados o en aqu"
+  },
+  {
+   "clave": "d1c8ae464e",
+   "id_norma": "BOE-A-2026-5060",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para dictar cuantas disposiciones sean necesarias para el desarrollo y aplicación de lo establecido en este real decreto-ley."
+  },
+  {
+   "clave": "4a6738424f",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "comunicación entre dos direcciones generales, no un encargo de desarrollo",
+   "decision": "no",
+   "frase": "Al objeto de garantizar el cumplimiento de lo establecido en los apartados anteriores, en el plazo de diez días desde la entrada en vigor de este real decreto-l"
+  },
+  {
+   "clave": "90cc6e46c2",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Gobierno aprobará en el plazo de un mes desde la entrada en vigor de este real decreto-ley, coeficientes de corrección, en el marco de lo establecido en el R"
+  },
+  {
+   "clave": "b2b66c3494",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "A tal efecto, y en el plazo de tres meses desde la aprobación de este real decreto-ley, el Gobierno someterá a audiencia e información pública una propuesta de "
+  },
+  {
+   "clave": "e96cc7ba79",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para aprobar, mediante real decreto, las disposiciones necesarias para el desarrollo y aplicación del presente artículo, incluyendo:"
+  },
+  {
+   "clave": "a980ff5909",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Para proyectos de generación de energía y almacenamiento y de instalaciones de transporte y distribución, se habilita al Gobierno para aprobar, mediante real de"
+  },
+  {
+   "clave": "10d078eb0b",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para desarrollar reglamentariamente lo dispuesto en este artículo y, en particular, la estructura, organización y funciones del Comité d"
+  },
+  {
+   "clave": "da832ce54a",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se habilita al Gobierno para dictar las disposiciones de desarrollo y para adoptar las medidas de ejecución necesarias para la implementación del Programa Auto+"
+  },
+  {
+   "clave": "0231fa10f4",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Agricultura, Pesca y Alimentación para aprobar, mediante orden ministerial, las modificaciones, adaptaciones y"
+  },
+  {
+   "clave": "e88986c2f5",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "plazo",
+   "propuesta": "no",
+   "motivo": "acto de gestión (publicar la relación de armadores); el plazo cuenta desde el fin del periodo elegible",
+   "decision": "no",
+   "frase": "a) La Dirección General de Ordenación Pesquera y Acuicultura publicará en la sede electrónica asociada del Ministerio (https://www.sede.mapa.gob.es/), en el pla"
+  },
+  {
+   "clave": "6fdd473fdb",
+   "id_norma": "BOE-A-2026-6544",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "En el plazo de tres meses desde la entrada en vigor de este real decreto-ley, el Gobierno aprobará un real decreto que desarrolle reglamentariamente las Comunid"
+  },
+  {
+   "clave": "19c4592828",
+   "id_norma": "BOE-A-2026-7967",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El Ministerio de Trabajo y Economía Social, en el plazo de seis meses desde la entrada en vigor de la presente ley, presentará una propuesta normativa para esta"
+  },
+  {
+   "clave": "bdc4a599ba",
+   "id_norma": "BOE-A-2026-7967",
+   "tipo": "plazo",
+   "propuesta": "si",
+   "motivo": "",
+   "decision": "si",
+   "frase": "El acuerdo de Consejo de Ministros a que se refiere este apartado deberá adoptarse en el plazo máximo de un año a contar desde la entrada en vigor de esta ley."
+  },
+  {
+   "clave": "912dd4d931",
+   "id_norma": "BOE-A-2026-8283",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada en bloque, sin revisar una a una",
+   "decision": "si",
+   "frase": "Se faculta a la persona titular del Ministerio de Transportes y Movilidad Sostenible para desarrollar los requisitos y condiciones de este capítulo."
+  }
+ ]
+}
