@@ -334,52 +334,46 @@ function enlaceImpacto(impacto) {
     nombreImpacto(impacto), el("span", { clase: "estimacion", texto: " (estimación)" }));
 }
 
+// ---------- Mosaico: un cuadrado por norma, agrupadas por tema (portada y «Explorar») ----------
+
+const ORDEN_IMPACTO = { Directo: 0, Colectivos: 1, Técnico: 2 };
+
+// Pinta en los nodos que le pasa cada página: la leyenda de alcance, un bloque por tema (de más a menos
+// normas) y, si hay «pista», la descripción del cuadrado con el ratón o el foco encima.
+function pintarMosaicoPorTema(normas, { contenedor, leyenda, pista = null, nivel = "h3" }) {
+  leyenda.replaceChildren(...estado.indice.impactos.map((i) =>
+    el("li", {}, el("span", { clase: `muestra tesela-${i}` }), nombreImpacto(i))));
+  const temas = estado.indice.temas
+    .map((tema) => ({ tema, normas: normas.filter((n) => n.tema === tema) }))
+    .filter((t) => t.normas.length)
+    .sort((a, b) => b.normas.length - a.normas.length);
+  contenedor.replaceChildren(...temas.map(({ tema, normas: delTema }) => {
+    const teselas = [...delTema]
+      .sort((a, b) => ORDEN_IMPACTO[a.impacto] - ORDEN_IMPACTO[b.impacto] || porRelevancia(a, b))
+      .map((n) => {
+        const a = enlaceNorma(n, `tesela tesela-${n.impacto}`, []);
+        const descripcion = `${nombreImpacto(n.impacto)}${n.ambito !== "Estatal" ? ` · ${n.ambito}` : ""}: ${titular(n)}`;
+        a.setAttribute("aria-label", descripcion);
+        a.setAttribute("title", titular(n));
+        if (pista) {
+          const mostrar = () => { pista.textContent = descripcion; };
+          a.addEventListener("mouseenter", mostrar);
+          a.addEventListener("focus", mostrar);
+        }
+        return a;
+      });
+    return el("section", { clase: "mosaico-tema" },
+      el(nivel, { clase: "mosaico-titulo" }, iconoTema(tema), tema, el("span", { clase: "mosaico-cuenta", texto: ` ${delTema.length}` })),
+      el("div", { clase: "mosaico-teselas" }, ...teselas));
+  }));
+}
+
 // ---------- Cabecera ----------
 
 function claseTema(n) {
   // «tema-1»…«tema-8»: color del tema (variables --tema-N en estilos.css); vacío si el tema no está en el índice.
   const i = estado.indice.temas.indexOf(n.tema);
   return i >= 0 ? `tema-${i + 1}` : "";
-}
-
-function prepararCabeceraFija() {
-  // La cabecera se queda fija al bajar, pero solo con lo útil (navegación y semana): el lema y
-  // el título grande salen de la pantalla. La cabecera sube justo lo que miden esos dos elementos.
-  const cabecera = document.querySelector(".mancheta");
-  const nav = cabecera && cabecera.querySelector(".navegacion");
-  if (!nav) return;
-  const ajustar = () => {
-    const oculto = Math.max(0, nav.offsetTop - 6);
-    cabecera.style.top = `-${oculto}px`;
-    // Altura que queda a la vista al bajar: para que los enlaces a #ancla no queden tapados.
-    document.documentElement.style.setProperty("--alto-cabecera", `${cabecera.offsetHeight - oculto}px`);
-  };
-  ajustar();
-  window.addEventListener("resize", ajustar);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustar);
-  if (window.ResizeObserver) new ResizeObserver(ajustar).observe(cabecera);
-  moverAvisoEdicion(cabecera);
-}
-
-function moverAvisoEdicion(cabecera) {
-  // En el móvil, el aviso de la edición («Última semana completa…») ocupaba una línea más de la
-  // cabecera fija: se pone justo debajo de ella, donde se lee al llegar y no estorba al bajar.
-  const aviso = $("edicion-estado");
-  const fecha = cabecera.querySelector(".mancheta-fecha");
-  if (!aviso || !fecha) return;
-  const debajo = el("div", { clase: "contenedor aviso-edicion" });
-  const estrecha = window.matchMedia("(max-width: 600px)");
-  const colocar = () => {
-    if (estrecha.matches) {
-      if (!debajo.isConnected) cabecera.after(debajo);
-      debajo.append(aviso);
-    } else {
-      fecha.append(aviso);
-      debajo.remove();
-    }
-  };
-  colocar();
-  estrecha.addEventListener("change", colocar);
 }
 
 function etiquetaCorta(e) {
@@ -389,11 +383,25 @@ function etiquetaCorta(e) {
   return e.desde === e.hasta ? `${dia(e.desde)} ${anio}` : `${dia(e.desde)} – ${dia(e.hasta)} ${anio}`;
 }
 
+// Lo que dice la pastilla de la cabecera: «1–5 dic» o «30 nov–5 dic», con el año si no es el de la
+// edición más reciente.
+function semanaCorta(e) {
+  const mes = (iso) => aFecha(iso).toLocaleDateString("es-ES", { month: "short" }).replace(".", "");
+  const dia = (iso) => Number(iso.slice(8));
+  const anio = e.hasta.slice(0, 4) === estado.indice.ediciones[0].hasta.slice(0, 4) ? "" : ` ${e.hasta.slice(0, 4)}`;
+  const fin = `${dia(e.hasta)} ${mes(e.hasta)}${anio}`;
+  if (e.desde === e.hasta) return fin;
+  const inicio = e.desde.slice(0, 7) === e.hasta.slice(0, 7) ? dia(e.desde) : `${dia(e.desde)} ${mes(e.desde)}`;
+  return `${inicio}–${fin}`;
+}
+
 function pintarMancheta() {
   const e = edicionActual();
   const ediciones = estado.indice.ediciones; // de la más reciente a la más antigua
   const varias = ediciones.length > 1;
   // Con varias ediciones, el propio selector hace de título; si no, se muestra el texto.
+  // En curso se dice en la pastilla cerrada; el espacio de «en curso» es de no separación para que no se parta.
+  $("semana-corta").replaceChildren(el("span", { clase: "solo-lectores", texto: "Semana: " }), `${semanaCorta(e)}${e.en_curso ? " · en curso" : ""}`);
   $("edicion-etiqueta").textContent = e.etiqueta;
   $("edicion-etiqueta").hidden = varias;
   $("navegador-semanas").hidden = !varias;
@@ -1605,11 +1613,21 @@ function prepararArticulo() {
 
 // ---------- Arranque ----------
 
+// En portada y «Explorar» la etiqueta de la semana está dentro de la pastilla plegada: se abre para que se lea.
+function avisarError(texto) {
+  const nodo = $("edicion-etiqueta") || $("legislatura-etiqueta");
+  if (!nodo) return;
+  nodo.textContent = texto;
+  nodo.hidden = false;
+  const plegado = nodo.closest("details");
+  if (plegado) plegado.open = true;
+}
+
 async function iniciar() {
   try {
     estado.indice = await cargarJson("indice.json");
   } catch (error) {
-    ($("edicion-etiqueta") || $("legislatura-etiqueta")).textContent = "No se han podido cargar los datos. Genera web/datos/ con «python -m boe.exportar» y abre la página con un servidor local.";
+    avisarError("No se han podido cargar los datos. Genera web/datos/ con «python -m boe.exportar» y abre la página con un servidor local.");
     return;
   }
   // Páginas que no dependen de la edición semanal (p. ej. la legislatura).
@@ -1620,7 +1638,7 @@ async function iniciar() {
     return;
   }
   if (!estado.indice.ediciones || !estado.indice.ediciones.length) {
-    $("edicion-etiqueta").textContent = "Todavía no hay ninguna edición.";
+    avisarError("Todavía no hay ninguna edición.");
     return;
   }
   // Edición: la de ?e=, la de la norma enlazada (#BOE-…) o la más reciente.
@@ -1650,7 +1668,7 @@ async function iniciar() {
     await cambiarEdicion(pedida || edicionPorDefecto().id);
   } catch (error) {
     console.warn(error);
-    $("edicion-etiqueta").textContent = "No se ha podido cargar esta edición.";
+    avisarError("No se ha podido cargar esta edición.");
     return;
   }
   prepararArticulo();
@@ -1665,4 +1683,4 @@ function activarTerminos(raiz = document) {
   }
 }
 
-document.addEventListener("DOMContentLoaded", () => { prepararCabeceraFija(); activarTerminos(); iniciar(); });
+document.addEventListener("DOMContentLoaded", () => { activarTerminos(); iniciar(); });

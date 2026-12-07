@@ -23,60 +23,71 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=233923beb5">
+  <link rel="stylesheet" href="estilos.css?v=ba22c67054">
   <script src="contador.js?v=d8a83b79f6" defer></script>
+  <script src="menu.js?v=b3d60fa705" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
-  <script src="app.js?v=660b31840f" defer></script>
+  <script src="app.js?v=5c61bc3774" defer></script>
   <script src="informe.js?v=08da6ef7a9" defer></script>
-  <script src="legislatura.js?v=8bd27c955a" defer></script>
+  <script src="legislatura.js?v=f3ecebf1a6" defer></script>
 </head>
 <body>
   <a class="saltar" href="#informe">Saltar a la legislatura</a>
 
-  <header class="mancheta mancheta-pequena">
-    <div class="contenedor">
-      <p class="mancheta-titulo"><a href="index.html" data-pagina="index.html">El BOE en llano</a></p>
-      <nav class="navegacion" aria-label="Páginas">
-        <a href="index.html" data-pagina="index.html">Portada</a>
-        <a href="datos.html" data-pagina="datos.html">Explorar</a>
-        <a href="legislatura.html" aria-current="page">La legislatura</a>
-        <a href="dinero.html">El dinero público</a>
-        <a href="tribunales.html">Los tribunales</a>
-        <a href="umbrales.html">Con umbral fijo</a>
-        <a href="guia.html">Cómo leerla</a>
-      </nav>
-      <div class="mancheta-fecha">
-        <span id="legislatura-etiqueta">Cargando…</span>
-        <span id="datos-al" class="datos-al"></span>
-      </div>
+  <header class="mancheta">
+    <div class="contenedor mancheta-fila">
+      <a class="mancheta-nombre" href="index.html" data-pagina="index.html">El BOE en llano</a>
+      <span class="pastilla">XV legislatura</span>
+      <details class="desplegable menu" name="cabecera">
+        <summary>Menú</summary>
+        <div class="cab-panel panel-menu">
+          <form class="menu-buscador" action="index.html" method="get" role="search">
+            <label class="oculto" for="menu-q">Buscar una norma por palabras de su titular</label>
+            <input id="menu-q" name="q" type="search" placeholder="Buscar una norma" autocomplete="off" spellcheck="false">
+            <button type="submit">Buscar</button>
+          </form>
+          <nav class="navegacion" aria-label="Páginas">
+            <p class="menu-grupo">Semana</p>
+            <ul>
+              <li><a href="index.html" data-pagina="index.html">Portada</a></li>
+              <li><a href="datos.html" data-pagina="datos.html">Explorar</a></li>
+            </ul>
+            <p class="menu-grupo">Legislatura</p>
+            <ul>
+              <li><a href="legislatura.html" aria-current="page">La legislatura</a></li>
+              <li><a href="dinero.html">El dinero público</a></li>
+              <li><a href="tribunales.html">Los tribunales</a></li>
+              <li><a href="umbrales.html">Con umbral fijo</a></li>
+            </ul>
+            <p class="menu-grupo">Entender</p>
+            <ul>
+              <li><a href="guia.html">Cómo leerla</a></li>
+            </ul>
+            <p class="menu-grupo">Método</p>
+            <ul>
+              <li><a href="como.html">Cómo se ha hecho</a></li>
+            </ul>
+          </nav>
+        </div>
+      </details>
     </div>
   </header>
+  <div class="contenedor bajo-cabecera"><span id="legislatura-etiqueta">Cargando…</span> <span id="datos-al" class="datos-al"></span></div>
 
   <main class="contenedor">
     <h1 class="titulo-pagina">La legislatura</h1>
     <p class="ayuda">Toda la legislatura, no una semana: quién aprobó cada norma, qué hicieron con ellas el Congreso y el Senado, y qué pasó después. Se cuenta lo publicado, sin valorar las normas. El dinero y los tribunales tienen página propia (<a href="dinero.html">«El dinero público»</a> y <a href="tribunales.html">«Los tribunales»</a>); el método, en <a href="como.html">«Cómo se ha hecho»</a>.</p>
-    <ul class="ideas-fijas" aria-label="Para leer las cifras">
-      <li><strong>Más normas no es mejor gobierno.</strong> Se cuenta lo publicado, no su calidad.</li>
-      <li><strong>Legislar no es aplicar.</strong> Una norma puede necesitar desarrollo, dinero o que otra administración la ejecute.</li>
-    </ul>
     <section id="pocas-frases" class="bloque-periodico" aria-labelledby="t-pocas-frases" hidden>
       <h2 id="t-pocas-frases" class="titulillo">La legislatura en pocas frases</h2>
       <ul id="lista-pocas-frases" class="pocas-frases"></ul>
       <p class="no-dice"><span class="no-dice-etiqueta">Lo que estas frases no dicen:</span> si las cifras son altas o bajas (todavía no se comparan con otras legislaturas) ni por qué cambian de un periodo a otro. Se escriben solas con las cifras de esta página, sin IA; cada una lleva a su apartado.</p>
+      <p class="tambien-aqui">También en esta página:
+        <a href="#encargos">Lo que las normas encargan</a>
+        <a href="#senado-conflictos">El Senado frente al Gobierno y al Congreso</a>
+        <a href="#correcciones">Cuántas veces se corrige lo publicado</a>
+      </p>
       <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a>, <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, datos abiertos de votaciones</a> y <a href="https://www.senado.es/web/relacionesciudadanos/datosabiertos/catalogodatos/index.html">Senado, datos abiertos</a>. Cómo se calcula cada cifra: <a href="como.html">«Cómo se ha hecho»</a>.</p>
     </section>
-
-    <nav class="indice-pagina" aria-label="En esta página">
-      <a href="#pocas-frases">En pocas frases</a>
-      <a href="#informe">Quién decidió</a>
-      <a href="#vigencia">Cuándo entran en vigor</a>
-      <a href="#encargos">Lo que encargan</a>
-      <a href="#legislatura">Los decretos-ley</a>
-      <a href="#senado">Las leyes: votación y Senado</a>
-      <a href="#senado-conflictos">Conflictos del Senado</a>
-      <a href="#despues">Qué pasó después</a>
-      <a href="#correcciones">Las correcciones</a>
-    </nav>
 
     <section id="informe" class="bloque-periodico" aria-labelledby="t-informe" hidden>
       <h2 id="t-informe" class="titulillo">Quién decidió</h2>
@@ -289,6 +300,7 @@
 
   <footer class="pie">
     <div class="contenedor">
+      <p class="pie-principio">Contamos lo publicado, no su calidad ni si se aplica. <a href="como.html#principios">Método →</a></p>
       <p class="pie-enlaces"><a href="como.html">Cómo se ha hecho</a> · <a href="como.html#limitaciones">Limitaciones</a> · <a href="como.html#correcciones">Correcciones</a> · <a href="https://github.com/hadadepie/boe-en-llano/issues">Avisar de un error</a></p>
       <p>Datos: <a href="https://www.boe.es/datosabiertos/">BOE</a>, <a href="https://www.congreso.es/es/datos-abiertos">Congreso</a> y <a href="https://www.senado.es/web/relacionesciudadanos/datosabiertos/catalogodatos/index.html">Senado</a>, datos abiertos; <a href="https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/DocumentacionEstadisticas/Estadisticas/Paginas/Estadisticas.aspx">Hacienda</a>, estadísticas de los Presupuestos. Proyecto de código abierto. Código con <a href="https://github.com/hadadepie/boe-en-llano/blob/main/LICENSE">licencia MIT</a>; textos y datos propios, <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Iconos de los temas: <a href="https://lucide.dev">Lucide</a> (licencia ISC). <a href="datos/feed.xml">Sigue las últimas normas por RSS</a>. <span id="generado"></span></p>
     </div>

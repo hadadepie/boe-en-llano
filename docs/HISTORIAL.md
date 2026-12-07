@@ -5,6 +5,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 ## Hecho el 07/12/2026
 
+**Rediseño móvil, R1 (rama `r1-movil`, sin subir)**: cabecera de una fila con botón «Menú» (`web/menu.js`); portada centrada en la semana; principios en `como.html` y línea al pie; Explorar por alcance con 10 resultados y «Ver las N». Pendiente: la portada mide 3,1 pantallas a 390 px (objetivo 2,5), decisión sobre acortar las cifras de la legislatura, «Esta semana» fijo en semanas antiguas y visto bueno de los textos nuevos. Pruebas: 443 pasan, 18 se saltan.
+
 **Fase 3, paso 4: «Lo que la norma encarga» en la legislatura** (cc55b2c9 y 9000dd0e, publicado el 07/12; método en `como.html#encargos-metodo`): apartado en `legislatura.html` con las cifras de `boe/exportar.py` (hasta 25/11/2026). Textos aprobados por la autora. Pruebas: 419 pasan, 17 se saltan.
 
 **Correcciones (ESTADO)**: la frase «40 de 79 plazos tienen fecha y 21 están vencidos» era errónea; de los 74 aceptados, 41 tienen fecha y 20 de plazo máximo han pasado.

@@ -1,40 +1,25 @@
-/* El BOE en llano — portada (index.html): titulares, «¿Quién decidió?», qué ha pasado con
-   normas anteriores y enlaces a los informes. El embudo, el mosaico por tema y «La semana en
-   datos» están en «Explorar» (explorar.js) desde el 25/11/2026. Usa lo común de app.js. */
+/* El BOE en llano — portada (index.html): primero la semana (cifra, cuadrados por tema y las normas
+   destacadas), «¿Quién decidió?», qué ha pasado con normas anteriores y, al final, enlaces a lo de
+   toda la legislatura. El embudo y «La semana en datos» están en «Explorar». Usa lo común de app.js. */
 
 "use strict";
 
-const NUM_SECUNDARIOS = 3;
+const NUM_DESTACADAS = 3;
 
-function elegirPortada(normas) {
+// Hasta tres que afectan a mucha gente; si no llegan, se completa con las siguientes por relevancia
+// (nunca las de gestión interna) y el título lo dice.
+function elegirDestacadas(normas) {
   const candidatas = normas.filter((n) => n.impacto !== "Técnico").sort(porRelevancia);
-  if (!candidatas.length) return { principal: null, secundarios: [] };
-  const [principal, ...resto] = candidatas;
-  // Secundarios: los más relevantes, procurando no repetir tema.
-  const secundarios = [];
-  const temasUsados = new Set([principal.tema]);
-  for (const n of resto) {
-    if (secundarios.length === NUM_SECUNDARIOS) break;
-    if (!temasUsados.has(n.tema)) { secundarios.push(n); temasUsados.add(n.tema); }
-  }
-  for (const n of resto) {
-    if (secundarios.length === NUM_SECUNDARIOS) break;
-    if (!secundarios.includes(n)) secundarios.push(n);
-  }
-  return { principal, secundarios };
-}
-
-function entradilla(n) {
-  const f = n.ficha || {};
-  if (f.estado === "ok") return el("p", { clase: "entradilla", texto: f.que_cambia });
-  const porque = n.preambulo && n.preambulo.parrafos && n.preambulo.parrafos[0];
-  if (!porque) return null;
-  return el("p", { clase: "entradilla" },
-    el("span", { clase: "entradilla-fuente", texto: "Por qué, según la propia norma (su preámbulo): " }), `«${primeraFrase(porque)}»`);
+  const directas = candidatas.filter((n) => n.impacto === "Directo").slice(0, NUM_DESTACADAS);
+  const resto = candidatas.filter((n) => !directas.includes(n)).slice(0, NUM_DESTACADAS - directas.length);
+  return {
+    destacadas: [...directas, ...resto],
+    titulo: directas.length === NUM_DESTACADAS ? "Las que afectan a mucha gente" : "Lo más destacado",
+  };
 }
 
 // Bajo cada titular, quién la decidió: lo que distingue esta web de un resumen del BOE. Si la norma
-// tiene recorrido (app.js), va la tira de pasos; esta línea queda para tribunales y otros tipos.
+// tiene recorrido (app.js), va en una línea; esta frase queda para tribunales y otros tipos.
 const QUIEN_DECIDIO = {
   votada: "votada en las Cortes",
   gobierno: "del Gobierno o la Administración, sin votación en las Cortes",
@@ -51,25 +36,65 @@ function lineaDecision(n) {
   return el("p", { clase: "titular-decision" }, n.rango ? `${n.rango} · ` : "", texto);
 }
 
-function pintarPortada(portada) {
-  const { principal, secundarios } = portada;
-  if (!principal) {
-    $("principal").replaceChildren(el("p", { clase: "ayuda", texto: "Esta semana no hay normas que afecten a la ciudadanía o a grupos concretos: todo es gestión interna." }));
-    $("secundarios").replaceChildren();
-    return;
-  }
-  $("principal").className = `principal ${claseTema(principal)}`;
-  $("principal").replaceChildren(...[
-    etiquetas(principal),
-    el("h2", { clase: "titular-principal" }, enlaceNorma(principal, "", [titular(principal)])),
-    recorrido(principal, { destacado: true }) || lineaDecision(principal),
-    entradilla(principal),
-    enlaceNorma(principal, "leer-mas", ["Leer la ficha →"]),
-  ].filter(Boolean));
-  $("secundarios").replaceChildren(...secundarios.map((n) => el("article", { clase: `secundario ${claseTema(n)}` },
+// ---------- La semana: titular, cuadrados y normas destacadas ----------
+
+// «del 1 al 5 de diciembre», «del 30 de noviembre al 5 de diciembre» o «el 5 de diciembre»; con el año si
+// no es el de la edición más reciente o si la semana va de un año a otro.
+function fechasDeLaSemana({ desde, hasta }) {
+  const conAnio = desde.slice(0, 4) !== hasta.slice(0, 4) || hasta.slice(0, 4) !== estado.indice.ediciones[0].hasta.slice(0, 4);
+  const dia = (iso) => Number(iso.slice(8));
+  const mes = (iso) => ` de ${MESES[Number(iso.slice(5, 7)) - 1]}`;
+  const anio = (iso) => (conAnio ? ` de ${iso.slice(0, 4)}` : "");
+  const fin = `${dia(hasta)}${mes(hasta)}${anio(hasta)}`;
+  if (desde === hasta) return `el ${fin}`;
+  const inicio = desde.slice(0, 7) === hasta.slice(0, 7) ? dia(desde)
+    : `${dia(desde)}${mes(desde)}${desde.slice(0, 4) !== hasta.slice(0, 4) ? anio(desde) : ""}`;
+  return `del ${inicio} al ${fin}`;
+}
+
+function pintarSemana() {
+  const e = edicionActual();
+  const normas = estado.normas;
+  const total = e.resumen.total_publicaciones;
+  const directas = normas.filter((n) => n.impacto === "Directo").length;
+  const cuando = e.id === estado.indice.ediciones[0].id ? "esta semana" : fechasDeLaSemana(e);
+  $("titular-semana").textContent = `${plural(normas.length, "norma", "normas")} ${cuando}. ` +
+    `${directas ? plural(directas, "afecta", "afectan") : "Ninguna afecta"} a mucha gente`;
+  $("semana-resumen").textContent = `De ${plural(total, "publicación", "publicaciones")} del BOE.` +
+    (normas.length ? " Toca un cuadrado para leer su ficha." : "") + " «A quién afecta» es una estimación.";
+  $("mosaico-seccion").hidden = !normas.length;
+  pintarMosaicoPorTema(normas, { contenedor: $("mosaico"), leyenda: $("mosaico-leyenda"), nivel: "h2" });
+}
+
+// Tarjeta compacta: solo el titular es enlace a la ficha (su zona de toque cubre la tarjeta, estilos.css);
+// «(estimación)» sigue enlazando a cómo se calcula.
+function tarjetaNorma(n) {
+  return el("article", { clase: `tarjeta-norma ${claseTema(n)}` }, ...[
     etiquetas(n),
-    el("h3", { clase: "titular-secundario" }, enlaceNorma(n, "", [titular(n)])),
-    recorrido(n, { compacto: true }) || lineaDecision(n))));
+    el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [titular(n)])),
+    tiraEnLinea(n) || lineaDecision(n),
+  ].filter(Boolean));
+}
+
+function urlExplorar(filtro, valor) {
+  const url = new URL(urlPagina("datos.html"), location.href);
+  if (filtro) url.searchParams.set(filtro, valor);
+  url.hash = "normas";
+  return `${url.pathname.split("/").pop()}${url.search}${url.hash}`;
+}
+
+function pintarDestacadas() {
+  const normas = estado.normas;
+  const { destacadas, titulo } = elegirDestacadas(normas);
+  const directas = normas.filter((n) => n.impacto === "Directo").length;
+  $("t-destacadas").textContent = titulo;
+  $("t-destacadas").hidden = !destacadas.length;
+  $("destacadas").replaceChildren(...(destacadas.length ? destacadas.map(tarjetaNorma)
+    : [el("p", { clase: "ayuda", texto: "Esta semana no hay normas que afecten a la ciudadanía o a grupos concretos: todo es gestión interna." })]));
+  $("destacadas-enlaces").replaceChildren(...[
+    directas > NUM_DESTACADAS ? el("a", { href: urlExplorar("impacto", "Directo"), texto: `Ver las ${miles(directas)} que afectan a mucha gente →` }) : null,
+    normas.length ? el("a", { href: urlExplorar(), texto: normas.length === 1 ? "Ver la norma con filtros →" : `Ver las ${miles(normas.length)} con filtros →` }) : null,
+  ].filter(Boolean));
 }
 
 // ---------- La legislatura en cifras ----------
@@ -124,10 +149,7 @@ function pintarCifrasLegislatura() {
 // con una línea que explica por qué están entre las normas generales (sección I del BOE).
 
 function enlaceDecision(d, texto) {
-  const url = new URL(urlPagina("datos.html"), location.href);
-  url.searchParams.set("decision", d);
-  url.hash = "normas";
-  return el("a", { href: `${url.pathname.split("/").pop()}${url.search}${url.hash}`, texto });
+  return el("a", { href: urlExplorar("decision", d), texto });
 }
 
 function textoDecision(d, delGrupo) {
@@ -347,6 +369,17 @@ function prepararBuscador() {
   $("buscador").addEventListener("submit", (e) => e.preventDefault());
 }
 
+// El buscador de la portada solo se ve si se llega con ?q= (el del menú, en cualquier página, o el de
+// «Explorar»): se rellena el campo y se busca; sin palabras, se deja el cursor en él.
+function buscarDesdeUrl() {
+  const consulta = new URLSearchParams(location.search).get("q");
+  if (consulta === null) return;
+  $("buscador").hidden = false;
+  $("q").value = consulta;
+  if (consulta) $("q").dispatchEvent(new Event("input"));
+  else $("q").focus();
+}
+
 // ---------- Bienvenida ----------
 // Una línea para quien llega por primera vez; al cerrarla no vuelve (preferencia en el navegador).
 
@@ -364,12 +397,12 @@ function prepararBienvenida() {
 }
 
 window.PAGINA = {
-  preparar() { prepararBienvenida(); prepararBuscador(); },
+  preparar() { prepararBienvenida(); prepararBuscador(); buscarDesdeUrl(); },
   pintar() {
-    const portada = elegirPortada(estado.normas);
-    pintarPortada(portada);
-    pintarCifrasLegislatura();
+    pintarSemana();
+    pintarDestacadas();
     pintarDecisiones();
     pintarSeguimiento();
+    pintarCifrasLegislatura();
   },
 };

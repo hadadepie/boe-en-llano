@@ -168,7 +168,6 @@ function pintarTamanoRdl(L) {
 function pintarEncargos() {
   const E = estado.indice.encargos;
   $("encargos").hidden = !E;
-  document.querySelector('.indice-pagina a[href="#encargos"]').hidden = !E;
   if (!E) return;
   const uno = (k, singular, varios) => (k === 1 ? singular : varios);
   $("esencial-encargos").textContent =

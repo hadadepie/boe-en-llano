@@ -1,5 +1,5 @@
-/* El BOE en llano — Explorar (datos.html): la semana de un vistazo (embudo en dos niveles),
-   mosaico de las normas por tema, «La semana en datos», gráfico por día por sección y lista
+/* El BOE en llano — Explorar (datos.html): la semana de un vistazo (embudo en cifras),
+   mosaico de las normas por tema (app.js), «La semana en datos», gráfico por día por sección y lista
    filtrable. Los tres primeros estaban en la portada hasta el 25/11/2026. Usa lo común de app.js.
    Las votaciones están en la ficha de cada decreto-ley y en «La legislatura»; el método, en como.html. */
 
@@ -12,16 +12,13 @@ const explorar = {
   filtros: { fecha: "", tema: "", impacto: "", ambito: "", decision: "" },
   grafico: null,
   piezaAbierta: null,
+  verTodas: false, // la lista enseña NORMAS_A_LA_VISTA hasta que se pide ver todas
 };
+const NORMAS_A_LA_VISTA = 10;
 
-// ---------- La semana de un vistazo: embudo en dos niveles ----------
-// 1) Una barra con todo lo publicado en la semana, con la astilla de las normas
-//    generales iluminada. 2) Esa astilla ampliada: un cuadrado por norma general,
-//    coloreado por a quién afecta. Las dos proporciones son exactas; el zoom solo
-//    evita que las normas que afectan a mucha gente se pierdan entre las 1.500 publicaciones.
-
-const SVG = "http://www.w3.org/2000/svg";
-const ORDEN_IMPACTO = { Directo: 0, Colectivos: 1, Técnico: 2 };
+// ---------- La semana de un vistazo: embudo en cifras ----------
+// Una barra con todo lo publicado en la semana, con la astilla de las normas generales iluminada, y
+// cuántas de ellas afectan a quién. Un cuadrado por norma solo hay en «Por tema», debajo.
 
 function porcentaje(parte, total) {
   const v = (100 * parte) / (total || 1);
@@ -44,23 +41,6 @@ function pintarEmbudo() {
   astilla.style.width = `${proporcion}%`;
   barra.append(astilla);
 
-  // Conector: de la astilla al ancho completo, para que se lea como una ampliación.
-  const conector = document.createElementNS(SVG, "svg");
-  conector.setAttribute("class", "embudo-conector");
-  conector.setAttribute("viewBox", "0 0 100 24");
-  conector.setAttribute("preserveAspectRatio", "none");
-  conector.setAttribute("aria-hidden", "true");
-  const forma = document.createElementNS(SVG, "polygon");
-  forma.setAttribute("points", `0,0 ${Math.max(proporcion, 1.2)},0 100,24 0,24`);
-  conector.append(forma);
-
-  // Nivel 2: las normas generales, una a una.
-  const ordenadas = [...normas].sort((a, b) => ORDEN_IMPACTO[a.impacto] - ORDEN_IMPACTO[b.impacto]);
-  const cuadros = el("div", { clase: "embudo-zoom", role: "img",
-    "aria-label": `De las ${miles(normas.length)} normas generales: ` +
-      estado.indice.impactos.map((i) => `${miles(cuenta(i))} ${nombreImpacto(i).toLowerCase()}`).join(", ") + "." },
-    ...ordenadas.map((n) => el("span", { clase: `embudo-cuadro tesela-${n.impacto}` })));
-
   // Cada fila de la leyenda filtra la lista de abajo por «A quién afecta».
   const fila = (impacto, cifra, texto) => el("li", {}, el("span", { clase: `muestra tesela-${impacto}` }),
     el("strong", { texto: miles(cifra) }), " ",
@@ -73,9 +53,7 @@ function pintarEmbudo() {
     el("p", { clase: "embudo-pie-barra" },
       el("span", { clase: "embudo-pie-normas", texto: `${miles(normas.length)} normas generales (${porcentaje(normas.length, total)})` }),
       el("span", { texto: `${miles(resto)} nombramientos, oposiciones, justicia y anuncios` })),
-    conector,
-    el("p", { clase: "embudo-etiqueta" }, "Ampliadas, las ", el("strong", { texto: miles(normas.length) }), " normas generales:"),
-    cuadros,
+    el("p", { clase: "embudo-etiqueta" }, "De las ", el("strong", { texto: miles(normas.length) }), " normas generales:"),
     el("ul", { clase: "embudo-leyenda" },
       fila("Directo", afectan, afectan === 1 ? "afecta a mucha gente" : "afectan a mucha gente"),
       fila("Colectivos", cuenta("Colectivos"), "afectan a ciertos grupos"),
@@ -89,32 +67,8 @@ function pintarEmbudo() {
 function pintarMosaico(normas) {
   $("mosaico-seccion").hidden = normas.length === 0;
   $("t-mosaico").textContent = `Las ${normas.length} normas de la semana, por tema`;
-  $("mosaico-leyenda").replaceChildren(...estado.indice.impactos.map((i) =>
-    el("li", {}, el("span", { clase: `muestra tesela-${i}` }), nombreImpacto(i))));
-  const pista = $("mosaico-pista");
-  const textoPista = "Pasa el ratón o el foco por un cuadrado para ver de qué trata.";
-  pista.textContent = textoPista;
-  const temas = estado.indice.temas
-    .map((tema) => ({ tema, normas: normas.filter((n) => n.tema === tema) }))
-    .filter((t) => t.normas.length)
-    .sort((a, b) => b.normas.length - a.normas.length);
-  $("mosaico").replaceChildren(...temas.map(({ tema, normas: delTema }) => {
-    const teselas = [...delTema]
-      .sort((a, b) => ORDEN_IMPACTO[a.impacto] - ORDEN_IMPACTO[b.impacto] || porRelevancia(a, b))
-      .map((n) => {
-        const a = enlaceNorma(n, `tesela tesela-${n.impacto}`, []);
-        const descripcion = `${nombreImpacto(n.impacto)}${n.ambito !== "Estatal" ? ` · ${n.ambito}` : ""}: ${titular(n)}`;
-        a.setAttribute("aria-label", descripcion);
-        a.setAttribute("title", titular(n));
-        const mostrar = () => { pista.textContent = descripcion; };
-        a.addEventListener("mouseenter", mostrar);
-        a.addEventListener("focus", mostrar);
-        return a;
-      });
-    return el("section", { clase: "mosaico-tema" },
-      el("h3", { clase: "mosaico-titulo" }, iconoTema(tema), tema, el("span", { clase: "mosaico-cuenta", texto: ` ${delTema.length}` })),
-      el("div", { clase: "mosaico-teselas" }, ...teselas));
-  }));
+  $("mosaico-pista").textContent = "Toca un cuadrado para ver de qué trata.";
+  pintarMosaicoPorTema(normas, { contenedor: $("mosaico"), leyenda: $("mosaico-leyenda"), pista: $("mosaico-pista") });
 }
 
 // ---------- La semana en datos ----------
@@ -271,6 +225,7 @@ function filtrarLista(clave, valor) {
 }
 
 function actualizar() {
+  explorar.verTodas = false;
   for (const [clave, valor] of Object.entries(explorar.filtros)) $(`f-${clave}`).value = valor;
   pintarLista();
 }
@@ -278,17 +233,24 @@ function actualizar() {
 // ---------- Lista ----------
 
 function pintarLista() {
-  const normas = normasFiltradas().sort((a, b) => b.fecha.localeCompare(a.fecha) || porRelevancia(a, b));
+  // Por alcance (mucha gente, ciertos grupos, gestión) y, dentro, de la más reciente a la más antigua.
+  const normas = normasFiltradas().sort((a, b) =>
+    ORDEN_IMPACTO[a.impacto] - ORDEN_IMPACTO[b.impacto] || b.fecha.localeCompare(a.fecha) || porRelevancia(a, b));
   const total = estado.normas.length;
   $("contador").textContent = normas.length === total
     ? `${total} normas generales esta semana.`
     : `${normas.length} de ${total} normas con estos filtros.`;
   const lista = $("lista");
+  const boton = $("ver-normas");
+  boton.hidden = normas.length <= NORMAS_A_LA_VISTA;
+  boton.textContent = explorar.verTodas ? "Ver menos" : `Ver las ${miles(normas.length)}`;
+  boton.setAttribute("aria-expanded", String(explorar.verTodas));
   if (normas.length === 0) {
     lista.replaceChildren(el("li", {}, el("p", { clase: "ayuda", texto: "No hay normas con estos filtros." })));
     return;
   }
-  lista.replaceChildren(...normas.map((n) => el("li", {}, el("button", { type: "button", onclick: () => abrirArticulo(n.id) },
+  const aLaVista = explorar.verTodas ? normas : normas.slice(0, NORMAS_A_LA_VISTA);
+  lista.replaceChildren(...aLaVista.map((n) => el("li", {}, el("button", { type: "button", onclick: () => abrirArticulo(n.id) },
     el("span", { clase: "t", texto: titular(n) }),
     el("span", { clase: "m", texto: `${fechaCorta(n.fecha)} · ${n.rango || ""} · ${n.ambito}` }),
     el("span", { clase: "m", texto: `${n.tema} · ${nombreImpacto(n.impacto)}${n.ficha && n.ficha.estado === "ok" ? " · resumen automático" : ""}` }),
@@ -304,6 +266,7 @@ window.PAGINA = {
     $("filtros").addEventListener("reset", () => {
       setTimeout(() => { for (const k of Object.keys(explorar.filtros)) explorar.filtros[k] = ""; actualizar(); });
     });
+    $("ver-normas").addEventListener("click", () => { explorar.verTodas = !explorar.verTodas; pintarLista(); });
     // Repintar con los colores del modo claro/oscuro cuando cambie.
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => pintarGrafico());
   },
@@ -324,5 +287,10 @@ window.PAGINA = {
     pintarTablaDias();
     rellenarFiltros();
     actualizar();
+    // Quien llega a «#normas» (desde la portada) llegó antes de que se pintara lo de arriba: se vuelve a colocar.
+    if (!explorar.anclaColocada) {
+      explorar.anclaColocada = true;
+      if (location.hash === "#normas") $("normas").scrollIntoView();
+    }
   },
 };

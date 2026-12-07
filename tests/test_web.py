@@ -287,3 +287,97 @@ def test_quien_aprueba_una_norma_autonomica_depende_de_su_rango():
                              "Universitat Autònoma de Barcelona.")
     assert not patron.search("Acuerdo de 28 de noviembre de 2025, del Consejo de Gobierno, por el que se fija el "
                              "calendario de días inhábiles para el año 2026 a efectos del cómputo administrativo.")
+
+
+def cabecera(pagina):
+    return re.search(r"<header.*?</header>", (WEB / pagina).read_text(encoding="utf-8"), re.S).group(0)
+
+
+def test_la_cabecera_es_igual_en_todas_las_paginas_salvo_pastilla_y_pagina_actual():
+    """Los nueve HTML repiten la cabecera: solo cambian la pastilla (selector de semana o texto fijo) y aria-current."""
+    assert len(PAGINAS) == 9
+    pastilla = re.compile(r' *<(details|span) class="(?:desplegable )?pastilla"(?: name="cabecera")?>.*?</\1>\n(?= *<details class="desplegable menu" name="cabecera">)', re.S)
+    comunes = {}
+    for p in PAGINAS:
+        html = cabecera(p.name)
+        sin_pastilla, n = pastilla.subn("", html)
+        assert n == 1, p.name
+        # Mismo name: al abrir un panel se cierra el otro, también sin JavaScript.
+        assert all('name="cabecera"' in d for d in re.findall(r"<details[^>]*>", html)), p.name
+        comunes[p.name] = sin_pastilla.replace(' aria-current="page"', "")
+        # La página actual es la marcada en el menú; «En un vistazo» no está en él.
+        actual = re.findall(r'<a href="([\w.-]+)"[^>]*aria-current="page"', html)
+        assert actual == ([] if p.name == "vistazo.html" else [p.name]), p.name
+    distintas = [n for n, c in comunes.items() if c != comunes["index.html"]]
+    assert not distintas, distintas
+    menu = comunes["index.html"]
+    assert re.findall(r'class="menu-grupo">([^<]+)<', menu) == ["Semana", "Legislatura", "Entender", "Método"]
+    assert '<form class="menu-buscador" action="index.html" method="get" role="search">' in menu and 'name="q"' in menu
+    for p in PAGINAS:
+        assert re.search(r'src="menu\.js\?v=\w+" defer', p.read_text(encoding="utf-8")), p.name
+
+
+def test_solo_las_paginas_de_la_semana_tienen_selector_y_conserva_sus_ids():
+    for p in PAGINAS:
+        html = cabecera(p.name)
+        if p.name in ("index.html", "datos.html"):
+            for i in ("semana-corta", "f-edicion", "semana-anterior", "semana-siguiente", "edicion-etiqueta", "datos-al", "edicion-estado"):
+                assert f'id="{i}"' in html, (p.name, i)
+        else:
+            assert "f-edicion" not in html and '<span class="pastilla">' in html, p.name
+            assert 'id="datos-al"' in p.read_text(encoding="utf-8"), p.name
+
+
+def test_cada_pagina_tiene_un_solo_h1_y_la_linea_de_principios():
+    """La línea del pie lleva a los dos principios, que viven en «Cómo se ha hecho»."""
+    for p in PAGINAS:
+        html = p.read_text(encoding="utf-8")
+        assert len(re.findall(r"<h1[ >]", html)) == 1, p.name
+        assert ('href="como.html#principios">Método →</a>' in html) == (p.name != "como.html"), p.name
+    como = (WEB / "como.html").read_text(encoding="utf-8")
+    bloque = re.search(r'id="principios".*?</ul>', como, re.S).group(0)
+    assert "Más normas no es mejor gobierno." in bloque and "Legislar no es aplicar." in bloque
+
+
+def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
+    """Rediseño móvil: cifra de la semana, cuadrados, destacadas, bienvenida, «¿Quién decidió?», seguimiento y, al
+    final, lo que va más allá de la semana. El buscador solo se ve si se llega con ?q= y ningún aviso se pierde."""
+    html = (WEB / "index.html").read_text(encoding="utf-8")
+    orden = ['id="titular-semana"', 'id="semana-resumen"', 'id="mosaico"', 'id="destacadas"', 'id="bienvenida"', 'id="t-decisiones"',
+             'id="t-seguimiento"', 'id="t-mas-alla"', 'id="informes-lista"', 'id="informes-capas"', 'class="vistazo-miniaturas"']
+    posiciones = [html.index(x) for x in orden]
+    assert posiciones == sorted(posiciones)
+    assert re.search(r'<form id="buscador"[^>]*\shidden>', html)
+    salto = re.search(r'class="saltar" href="#([\w-]+)"', html).group(1)
+    assert f'id="{salto}"' in html
+    assert html.count('class="no-dice"') == 3
+    assert "<svg" not in re.search(r'<nav class="vistazo-miniaturas".*?</nav>', html, re.S).group(0)
+    js = (WEB / "portada.js").read_text(encoding="utf-8")
+    assert '$("buscador").hidden = false' in js and "tiraEnLinea(n) || lineaDecision(n)" in js and "etiquetas(n)" in js
+
+
+def test_el_mosaico_es_uno_solo_y_explorar_no_repite_los_cuadrados():
+    app = (WEB / "app.js").read_text(encoding="utf-8")
+    explorar = (WEB / "explorar.js").read_text(encoding="utf-8")
+    assert "function pintarMosaicoPorTema(" in app
+    for script in ("explorar.js", "portada.js"):
+        js = (WEB / script).read_text(encoding="utf-8")
+        assert "pintarMosaicoPorTema(" in js and "mosaico-teselas" not in js, script
+    assert "embudo-cuadro" not in explorar and "Pasa el ratón" not in explorar
+    assert "Toca un cuadrado para ver de qué trata." in explorar
+    datos = (WEB / "datos.html").read_text(encoding="utf-8")
+    assert re.search(r'<form class="menu-buscador buscador-lista" action="index.html" method="get"', datos)
+    assert 'id="ver-normas"' in datos and "const NORMAS_A_LA_VISTA = 10;" in explorar
+
+
+@pytest.mark.parametrize("pagina", [p.name for p in PAGINAS])
+def test_dos_scripts_de_una_pagina_no_declaran_el_mismo_nombre(pagina):
+    """Comparten el ámbito global: un `const` repetido deja sin ejecutar el segundo archivo (`node --check` no lo ve)
+    y una función repetida pisa a la otra sin avisar."""
+    html = (WEB / pagina).read_text(encoding="utf-8")
+    nombres = []
+    for script in re.findall(r'<script src="([\w-]+\.js)\?', html):
+        js = (WEB / script).read_text(encoding="utf-8")
+        nombres += re.findall(r"^(?:const|let|(?:async )?function) (\w+)", js, re.M)
+    repetidos = sorted({n for n in nombres if nombres.count(n) > 1})
+    assert not repetidos, f"{pagina}: {repetidos}"

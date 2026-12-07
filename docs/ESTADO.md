@@ -22,7 +22,10 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 - `main` y GitHub Pages al día con encargos (pasos 1 a 4, 07/12/2026). El push no publica: hay que lanzar la Action.
 - Correcciones de recorrido y titulares (07/12/2026): subidas (`b7a6c6fe`), **falta lanzar la Action** para publicarlas (HISTORIAL, «Correcciones»).
-- 446 pruebas (429 pasan el 07/12/2026; 17 se saltan sin Node y corren en la Action).
+- Rediseño móvil R1 hecho en la rama `r1-movil`, **sin subir** (07/12/2026): cabecera de una fila con «Menú»
+  (`web/menu.js`), portada centrada en la semana, principios en `como.html` y línea al pie, Explorar por alcance con 10
+  y «Ver las N».
+- Pruebas (07/12/2026): 443 pasan y 18 se saltan sin Node (corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -36,8 +39,13 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil** (analizado; encargo en «Encargo implementacion BOE en llano.md», bloques R1–R3). Pendiente de
-   decisiones de la autora: principios al pie, panel de bienvenida y definiciones del glosario.
+1. **Rediseño móvil** (encargo en «Encargo implementacion BOE en llano.md», bloques R1–R3). R1 hecho en `r1-movil`, sin
+   subir. Pendiente de R1:
+   - La portada mide 3,1 pantallas a 390 px (objetivo 2,5).
+   - Decisión de la autora: acortar las cifras de la legislatura.
+   - «Esta semana» queda fijo en `portada.js` en semanas antiguas.
+   - Visto bueno de los textos nuevos.
+   - Luego R2 y R3. Sigue abierto el panel de bienvenida y las definiciones del glosario.
 2. **Web más sencilla sin perder el detalle** (4 fases; ideas fijas: «Más normas no es mejor gobierno» y «Legislar no
    es aplicar»).
    - Fase 1 hecha (29/11/2026). Falta: que la autora revise «lo esencial» y «lo que no dice» de `legislatura.html` y

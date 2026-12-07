@@ -23,37 +23,64 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=233923beb5">
+  <link rel="stylesheet" href="estilos.css?v=ba22c67054">
   <script src="contador.js?v=d8a83b79f6" defer></script>
+  <script src="menu.js?v=b3d60fa705" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
-  <script src="app.js?v=660b31840f" defer></script>
-  <script src="explorar.js?v=724863efc6" defer></script>
+  <script src="app.js?v=5c61bc3774" defer></script>
+  <script src="explorar.js?v=f59791c77e" defer></script>
 </head>
 <body>
   <a class="saltar" href="#datos">Saltar a los datos</a>
 
-  <header class="mancheta mancheta-pequena">
-    <div class="contenedor">
-      <p class="mancheta-titulo"><a href="index.html" data-pagina="index.html">El BOE en llano</a></p>
-      <nav class="navegacion" aria-label="Páginas">
-        <a href="index.html" data-pagina="index.html">Portada</a>
-        <a href="datos.html" data-pagina="datos.html" aria-current="page">Explorar</a>
-        <a href="legislatura.html">La legislatura</a>
-        <a href="dinero.html">El dinero público</a>
-        <a href="tribunales.html">Los tribunales</a>
-        <a href="umbrales.html">Con umbral fijo</a>
-        <a href="guia.html">Cómo leerla</a>
-      </nav>
-      <div class="mancheta-fecha">
-        <span id="edicion-etiqueta">Cargando la edición…</span>
-        <span id="datos-al" class="datos-al"></span>
-        <div class="navegador-semanas" id="navegador-semanas" hidden>
-          <button type="button" id="semana-anterior" class="boton-semana" aria-label="Semana anterior" title="Semana anterior">‹</button>
-          <label class="selector-edicion"><span class="oculto">Elegir semana</span><select id="f-edicion"></select></label>
-          <button type="button" id="semana-siguiente" class="boton-semana" aria-label="Semana siguiente" title="Semana siguiente">›</button>
+  <header class="mancheta">
+    <div class="contenedor mancheta-fila">
+      <a class="mancheta-nombre" href="index.html" data-pagina="index.html">El BOE en llano</a>
+      <details class="desplegable pastilla" name="cabecera">
+        <summary><span id="semana-corta">Semana</span></summary>
+        <div class="cab-panel panel-semana">
+          <span id="edicion-etiqueta">Cargando la edición…</span>
+          <div class="navegador-semanas" id="navegador-semanas" hidden>
+            <button type="button" id="semana-anterior" class="boton-semana" aria-label="Semana anterior" title="Semana anterior">‹</button>
+            <label class="selector-edicion"><span class="oculto">Elegir semana</span><select id="f-edicion"></select></label>
+            <button type="button" id="semana-siguiente" class="boton-semana" aria-label="Semana siguiente" title="Semana siguiente">›</button>
+          </div>
+          <span id="edicion-estado" class="edicion-estado" hidden></span>
+          <span id="datos-al" class="datos-al"></span>
         </div>
-        <span id="edicion-estado" class="edicion-estado" hidden></span>
-      </div>
+      </details>
+      <details class="desplegable menu" name="cabecera">
+        <summary>Menú</summary>
+        <div class="cab-panel panel-menu">
+          <form class="menu-buscador" action="index.html" method="get" role="search">
+            <label class="oculto" for="menu-q">Buscar una norma por palabras de su titular</label>
+            <input id="menu-q" name="q" type="search" placeholder="Buscar una norma" autocomplete="off" spellcheck="false">
+            <button type="submit">Buscar</button>
+          </form>
+          <nav class="navegacion" aria-label="Páginas">
+            <p class="menu-grupo">Semana</p>
+            <ul>
+              <li><a href="index.html" data-pagina="index.html">Portada</a></li>
+              <li><a href="datos.html" data-pagina="datos.html" aria-current="page">Explorar</a></li>
+            </ul>
+            <p class="menu-grupo">Legislatura</p>
+            <ul>
+              <li><a href="legislatura.html">La legislatura</a></li>
+              <li><a href="dinero.html">El dinero público</a></li>
+              <li><a href="tribunales.html">Los tribunales</a></li>
+              <li><a href="umbrales.html">Con umbral fijo</a></li>
+            </ul>
+            <p class="menu-grupo">Entender</p>
+            <ul>
+              <li><a href="guia.html">Cómo leerla</a></li>
+            </ul>
+            <p class="menu-grupo">Método</p>
+            <ul>
+              <li><a href="como.html">Cómo se ha hecho</a></li>
+            </ul>
+          </nav>
+        </div>
+      </details>
     </div>
   </header>
 
@@ -104,6 +131,11 @@
 
     <section class="bloque-periodico" aria-labelledby="normas">
       <h2 id="normas" class="titulillo">Todas las normas de la semana</h2>
+      <form class="menu-buscador buscador-lista" action="index.html" method="get" role="search" aria-label="Buscar en todas las semanas">
+        <label class="oculto" for="lista-q">Buscar una norma por palabras de su titular</label>
+        <input id="lista-q" name="q" type="search" placeholder="Buscar en todas las semanas" autocomplete="off" spellcheck="false">
+        <button type="submit">Buscar</button>
+      </form>
       <form class="filtros" id="filtros" aria-label="Filtros de la lista">
         <label>Día <select id="f-fecha"></select></label>
         <label>Tema <select id="f-tema"></select></label>
@@ -115,6 +147,7 @@
       <p class="nota">«¿Se votó?» dice si la norma pasó por una votación de las Cortes, no si es válida: un real decreto, una orden o una resolución valen sin votarse, porque la ley permite al Gobierno y a los ministerios aprobarlos. Solo las leyes y la convalidación de los reales decretos-ley se votan. Las fechas de cada norma (aprobación, publicación y entrada en vigor) están en su ficha.</p>
       <p id="contador" class="contador" aria-live="polite"></p>
       <ol id="lista" class="lista"></ol>
+      <button type="button" id="ver-normas" class="ver-todos ver-normas" aria-controls="lista" hidden></button>
       <p class="como-calcula"><a href="como.html#clasificacion">Cómo se calcula</a></p>
     </section>
   </main>
@@ -126,6 +159,7 @@
 
   <footer class="pie">
     <div class="contenedor">
+      <p class="pie-principio">Contamos lo publicado, no su calidad ni si se aplica. <a href="como.html#principios">Método →</a></p>
       <p class="pie-enlaces"><a href="como.html">Cómo se ha hecho</a> · <a href="como.html#limitaciones">Limitaciones</a> · <a href="como.html#correcciones">Correcciones</a> · <a href="https://github.com/hadadepie/boe-en-llano/issues">Avisar de un error</a></p>
       <p>Datos: <a href="https://www.boe.es/datosabiertos/">BOE</a>, <a href="https://www.congreso.es/es/datos-abiertos">Congreso</a> y <a href="https://www.senado.es/web/relacionesciudadanos/datosabiertos/catalogodatos/index.html">Senado</a>, datos abiertos; <a href="https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/DocumentacionEstadisticas/Estadisticas/Paginas/Estadisticas.aspx">Hacienda</a>, estadísticas de los Presupuestos. Proyecto de código abierto. Código con <a href="https://github.com/hadadepie/boe-en-llano/blob/main/LICENSE">licencia MIT</a>; textos y datos propios, <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Iconos de los temas: <a href="https://lucide.dev">Lucide</a> (licencia ISC). <a href="datos/feed.xml">Sigue las últimas normas por RSS</a>. <span id="generado"></span></p>
     </div>
