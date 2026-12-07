@@ -10,6 +10,7 @@ Son candidatas, no hechos: hay que revisarlas antes de publicarlas.
 Uso: python -m boe.encargos   (escribe datos/encargos_candidatos.json)
 """
 
+import hashlib
 import json
 import re
 from collections import Counter
@@ -53,6 +54,72 @@ _ENCABEZADO = re.compile(
 _CORTE = re.compile(r"(?<=[.;])\s+(?=[A-ZÁÉÍÓÚÑ«(])")
 _NO_CORTE = re.compile(r"(?:\bart|\bapdo|\bn[úu]m|\bn|\bpág|\bdisp|\bEx[cm]|\bSr|\bSra|\bm[áa]x|\bmín)\.$", re.IGNORECASE)
 
+# Sujetos que NO son el responsable estatal: si ellos son quienes ejecutan el verbo, no es un encargo al Estado.
+OTROS_SUJETOS = re.compile(
+    r"\b(?:interesad[oa]s?|personas?\s+(?:solicitantes?|beneficiari[oa]s?|interesad[oa]s?|f[íi]sicas?|jur[íi]dicas?)|"
+    r"solicitantes?|beneficiari[oa]s?|comunidad(?:es)?\s+aut[óo]nomas?|administraciones?\s+(?:auton[óo]micas?|locales)|"
+    r"entidades?\s+(?:locales?|beneficiarias?|solicitantes?|gestoras?)|corporaciones?\s+locales?|ayuntamientos?|"
+    r"empresas?|empresari[oa]s?|operadores?|ciudadan[oa]s?|trabajadores|empleadores|contribuyentes|"
+    r"sujetos\s+obligados|titulares\s+de)\b", re.IGNORECASE)
+_PREPOSICION_FINAL = re.compile(
+    r"\b(?:en|de|del|ante|por|a|al|con|para|desde|entre|sobre|seg[úu]n|mediante|tras|hacia|sede|disponible|"
+    r"formulario|portal)\s*(?:(?:el|la|los|las)\s+)?$", re.IGNORECASE)
+_GOBIERNO_AUTONOMICO = re.compile(
+    r"Gobierno\s+(?:de\s+(?:la\s+)?(?:Comunidad|Ciudad|Principado|Regi[óo]n|Islas)\b|auton[óo]mico)", re.IGNORECASE)
+_AGENTE_PASIVA = re.compile(
+    r"(?:orden|resoluci[óo]n|acuerdo|instrucci[óo]n|circular|real\s+decreto)\s+(?:ministerial\s+)?d(?:e|el)(?:\s+la)?\s*$",
+    re.IGNORECASE)
+_CONDICIONAL = re.compile(r"^[“\"«]?\s*(?:Si|En\s+(?:el\s+)?caso\s+de\s+que)\b")
+_CITA_ABRE = re.compile(r"^[“\"«]")
+_CITA_CIERRA = re.compile(r"[”\"»]\s*[.;,]?\s*$")
+_MODIFICA = re.compile(
+    r"\bse\s+(?:modifica|modifican|a[ñn]ade|a[ñn]aden|introduce|incorpora|suprime|da\s+nueva)|"
+    r"\bqueda(?:n)?\s+redactad|\bpasa(?:n)?\s+a\s+tener|\bsiguiente\s+(?:redacci[óo]n|modo|manera)|\bcomo\s+sigue\b",
+    re.IGNORECASE)
+_NORMA_CITADA = re.compile(
+    r"((?:Ley\s+Org[áa]nica|Ley|Real\s+Decreto-ley|Real\s+Decreto\s+Legislativo|Real\s+Decreto)\s+\d+/\d{4},\s+de\s+"
+    r"\d+\s+de\s+\w+(?:,\s+(?:del?|por\s+la\s+que|sobre)\s[^,:;]{1,150}?)?)(?=\s*[,:;(]|\s+que\b|$)")
+_CIERRE_DESDE = re.compile(
+    r"^(.*?(?:\bde\s+(?:la\s+presente|esta|este|la|el\s+presente)\s+(?:ley\s+org[áa]nica|ley|real\s+decreto-ley|"
+    r"real\s+decreto|norma)|\ben\s+el\s+[“\"«]?\s*Bolet[íi]n\s+Oficial\s+del\s+Estado\s*[”\"»]?))", re.IGNORECASE)
+_GENERICA = re.compile(
+    r"cuantas\s+disposiciones\s+[^.]{0,60}?necesarias\s+para\s+(?:el|la)\s+(?:desarrollo|aplicaci[óo]n|ejecuci[óo]n)"
+    r"[^.]{0,120}?\b(?:esta|este|presente)\s+(?:ley|real\s+decreto-ley|norma)", re.IGNORECASE)
+
+
+def _es_complemento(previo):
+    """True si lo que precede deja el término como complemento («en la sede del Ministerio»)."""
+    return bool(_PREPOSICION_FINAL.search(previo))
+
+
+def _sujeto_valido(frase):
+    """True si un responsable estatal es el sujeto del verbo de encargo (o agente de la pasiva)."""
+    for v in _ENCARGO.finditer(frase):
+        previo = frase[:v.start()]
+        sujetos = [r for r in _RESPONSABLE.finditer(previo)
+                   if not _es_complemento(previo[:r.start()]) and not _GOBIERNO_AUTONOMICO.match(previo, r.start())]
+        if sujetos:
+            r = sujetos[-1]
+            entre = previo[r.end():]
+            if not any(not _es_complemento(previo[:r.end() + o.start()]) for o in OTROS_SUJETOS.finditer(entre)):
+                return True
+            continue
+        if re.match(r"se\s+(?:habilita|autoriza|faculta)", v.group(), re.IGNORECASE):
+            if _RESPONSABLE.search(frase, v.start()):
+                return True
+        if v.group().lower().endswith("rse") or re.search(r"\bse\s+$", previo, re.IGNORECASE):
+            for r in _RESPONSABLE.finditer(frase, v.end()):
+                if _AGENTE_PASIVA.search(frase[:r.start()]):
+                    return True
+    return False
+
+
+def clave(id_norma, frase):
+    """Hash corto y estable (id de la norma + frase normalizada) para enlazar con la revisión."""
+    norm = re.sub(r"\s+", " ", frase).strip().lower()
+    return hashlib.sha1(f"{id_norma}|{norm}".encode("utf-8")).hexdigest()[:10]
+
+
 
 def _frases(parrafo):
     """Parte un párrafo en frases (sin cortar tras abreviaturas como «art.» o «n.º»)."""
@@ -68,40 +135,80 @@ def _frases(parrafo):
 
 
 def _desde(frase, fin_plazo):
-    """Texto tras «a partir de / desde / contados desde», si sigue al plazo."""
+    """(texto, tipo) de la referencia temporal tras «a partir de / desde / contados desde», si sigue al plazo.
+
+    El texto se recorta hasta el primer término que la cierra («de la presente ley», «en el BOE») o la primera coma.
+    tipo: entrada_en_vigor | publicacion | otro | None.
+    """
     m = _DESDE.search(frase, fin_plazo)
     if not m:
-        return None
+        return None, None
     texto = re.split(r"[,;.]", m.group(1))[0].strip()
-    return texto[:150] or None
+    cierre = _CIERRE_DESDE.match(m.group(1))
+    if cierre and len(cierre.group(1)) < len(texto):
+        texto = cierre.group(1).strip()
+    texto = texto[:150]
+    if not texto:
+        return None, None
+    t = texto.lower()
+    tipo = "entrada_en_vigor" if "entrada en vigor" in t else "publicacion" if "publicaci" in t else "otro"
+    return texto, tipo
 
 
 def _candidata(frase):
-    """('plazo'|'habilitacion', plazo_texto, desde_texto) o None."""
+    """('plazo'|'habilitacion', plazo_texto, desde_texto, desde_tipo, alcance) o None."""
     plazo = _PLAZO.search(frase)
     if plazo:
-        if _RESPONSABLE.search(frase) and _ENCARGO.search(frase):
-            return "plazo", plazo.group(1), _desde(frase, plazo.end())
+        if _RESPONSABLE.search(frase) and _sujeto_valido(frase):
+            desde, tipo = _desde(frase, plazo.end())
+            return "plazo", plazo.group(1), desde, tipo, None
         return None
     if _HABILITACION.search(frase):
-        return "habilitacion", None, None
+        return "habilitacion", None, None, None, "generica" if _GENERICA.search(frase) else "concreta"
     return None
 
 
 def candidatas_de_texto(texto):
-    """Candidatas de un texto (un párrafo por línea): [{lugar, frase, tipo, plazo_texto, desde_texto}]."""
+    """Candidatas de un texto (un párrafo por línea).
+
+    [{lugar, frase, tipo, plazo_texto, desde_texto, desde_tipo, alcance, condicional, en_texto_modificado,
+    norma_modificada}]
+    """
     lugar, resultado = None, []
-    for parrafo in texto.split("\n"):
+    en_cita, parrafos_cita, cabecera_idx, norma_mod, norma_idx = False, 0, None, None, None
+    for i, parrafo in enumerate(texto.split("\n")):
         parrafo = re.sub(r"\s+", " ", parrafo).strip()
-        encabezado = _ENCABEZADO.match(parrafo) if len(parrafo) <= 200 else None
+        if not parrafo:
+            continue
+        sola = False  # cita de un solo párrafo (tras una cabecera sin comillas)
+        if _CITA_ABRE.match(parrafo):
+            en_cita, parrafos_cita = True, 0
+        elif cabecera_idx is not None and i == cabecera_idx + 1:
+            sola = True
+        cita = en_cita or sola
+        if cita and norma_idx is not None and i - norma_idx > 4:
+            norma_mod = None
+        encabezado = _ENCABEZADO.match(parrafo) if len(parrafo) <= 200 and not cita else None
         if encabezado:
             lugar = encabezado.group(1)
         for frase in _frases(parrafo):
             hallada = _candidata(frase)
             if hallada:
-                tipo, plazo, desde = hallada
-                resultado.append({"lugar": lugar, "frase": frase, "tipo": tipo,
-                                  "plazo_texto": plazo, "desde_texto": desde})
+                tipo, plazo, desde, desde_tipo, alcance = hallada
+                resultado.append({
+                    "lugar": lugar, "frase": frase, "tipo": tipo, "plazo_texto": plazo, "desde_texto": desde,
+                    "desde_tipo": desde_tipo, "alcance": alcance,
+                    "condicional": bool(_CONDICIONAL.match(frase)),
+                    "en_texto_modificado": cita,
+                    "norma_modificada": norma_mod if cita else None})
+        if not cita and parrafo.endswith(":") and _MODIFICA.search(parrafo):
+            cabecera_idx = i
+            n = _NORMA_CITADA.search(parrafo)
+            norma_mod, norma_idx = (n.group(1).strip() if n else None), i
+        if en_cita:
+            parrafos_cita += 1
+            if _CITA_CIERRA.search(parrafo) or parrafos_cita > 80:
+                en_cita = False
     return resultado
 
 
@@ -131,19 +238,9 @@ def generar():
         texto = guardar.texto_de_xml(xml.read_text(encoding="utf-8"))
         for c in candidatas_de_texto(texto):
             candidatas.append({"id_norma": d["id"], "rango": d["rango"], "numero": d.get("numero_oficial"),
-                               "titulo_corto": _titulo_corto(d["titulo"]), **c})
+                               "titulo_corto": _titulo_corto(d["titulo"]), **c,
+                               "clave": clave(d["id"], c["frase"])})
     return candidatas, con_texto, sin_xml
-
-
-def _clase_desde(texto):
-    if not texto:
-        return "ninguno"
-    t = texto.lower()
-    if "entrada en vigor" in t:
-        return "entrada en vigor"
-    if "publicaci" in t:
-        return "publicación"
-    return "otro"
 
 
 def main():
@@ -151,11 +248,18 @@ def main():
     SALIDA.write_text(json.dumps(candidatas, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     tipos = Counter(c["tipo"] for c in candidatas)
     con_plazo = {c["id_norma"] for c in candidatas if c["tipo"] == "plazo"}
-    desde = Counter(_clase_desde(c["desde_texto"]) for c in candidatas if c["tipo"] == "plazo")
+    plazos = [c for c in candidatas if c["tipo"] == "plazo"]
     print(f"Normas madre con texto: {con_texto} (sin XML: {len(sin_xml)} {sin_xml})")
-    print(f"Candidatas: plazo={tipos['plazo']}, habilitacion={tipos['habilitacion']}")
+    print(f"Candidatas: {len(candidatas)} (plazo={tipos['plazo']}, habilitacion={tipos['habilitacion']})")
     print(f"Normas con al menos una candidata de plazo: {len(con_plazo)}")
-    print("desde_texto (plazo): " + ", ".join(f"{k}={v}" for k, v in desde.most_common()))
+    print(f"condicional: {sum(c['condicional'] for c in candidatas)}; "
+          f"en_texto_modificado: {sum(c['en_texto_modificado'] for c in candidatas)} "
+          f"(con norma_modificada: {sum(bool(c['norma_modificada']) for c in candidatas)})")
+    print("desde_tipo (plazo): " + ", ".join(f"{k}={v}" for k, v in Counter(c["desde_tipo"] for c in plazos).most_common()))
+    print("alcance (habilitacion): " + ", ".join(
+        f"{k}={v}" for k, v in Counter(c["alcance"] for c in candidatas if c["tipo"] == "habilitacion").most_common()))
+    claves = Counter(c["clave"] for c in candidatas)
+    print(f"Claves repetidas: {sum(1 for v in claves.values() if v > 1)}")
     print(f"Escrito: {SALIDA.relative_to(RAIZ)}")
 
 

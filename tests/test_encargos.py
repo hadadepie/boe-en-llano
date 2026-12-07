@@ -1,4 +1,4 @@
-from boe.encargos import candidatas_de_texto
+from boe.encargos import candidatas_de_texto, clave
 
 
 def _frases(texto, tipo=None):
@@ -40,3 +40,60 @@ def test_habilitacion_sin_plazo():
 def test_habilitacion_persona_titular_del_ministerio():
     c = _frases("Se autoriza a la persona titular del Ministerio de Hacienda para dictar las normas precisas.")
     assert [x["tipo"] for x in c] == ["habilitacion"]
+
+
+def test_gobierno_aprobara_plan_con_desde_recortado():
+    c = _frases("Disposición final primera. Plan.\nEl Gobierno aprobará en el plazo máximo de dos meses desde la entrada "
+                "en vigor de la presente ley un plan de atención urgente a las personas afectadas.", "plazo")
+    assert len(c) == 1
+    assert c[0]["desde_tipo"] == "entrada_en_vigor"
+    assert c[0]["desde_texto"] == "la entrada en vigor de la presente ley"
+
+
+def test_interesados_con_sede_del_ministerio_no_sale():
+    assert not _frases("Los interesados presentarán la solicitud en el plazo de 5 días hábiles desde la publicación, "
+                       "a través de la sede electrónica del Ministerio de Industria y Turismo.")
+
+
+def test_comunidad_autonoma_no_sale():
+    assert not _frases("La comunidad autónoma beneficiaria deberá presentar en la Sede Electrónica del Ministerio de "
+                       "Transportes, en el plazo de un mes, la justificación de los fondos.")
+    assert not _frases("Las comunidades autónomas remitirán al Ministerio de Hacienda en el plazo de un mes la información.")
+
+
+def test_condicional():
+    c = _frases("Si son rechazados, el Gobierno, en el plazo máximo de un mes, remitirá un nuevo acuerdo que se "
+                "someterá al mismo procedimiento.", "plazo")
+    assert len(c) == 1 and c[0]["condicional"] is True
+    assert _frases("El Gobierno remitirá en el plazo de un mes un informe.")[0]["condicional"] is False
+
+
+def test_pasiva_con_agente_responsable():
+    c = _frases("Deberá publicarse en el plazo de un mes la orden de la persona titular del Ministerio de Hacienda.")
+    assert len(c) == 1
+
+
+def test_texto_modificado_con_norma():
+    texto = ("Artículo 2. Modificación.\n"
+             "Se modifica el artículo 5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, "
+             "que queda redactado como sigue:\n"
+             "“Artículo 5. Plazos.\n"
+             "El Gobierno aprobará en el plazo de seis meses el reglamento.”\n"
+             "El Gobierno aprobará en el plazo de tres meses otro reglamento.")
+    c = _frases(texto, "plazo")
+    assert [x["en_texto_modificado"] for x in c] == [True, False]
+    assert c[0]["norma_modificada"].startswith("Ley 39/2015, de 1 de octubre")
+    assert c[1]["norma_modificada"] is None
+
+
+def test_habilitacion_generica_y_concreta():
+    g = _frases("Se habilita al Gobierno para aprobar cuantas disposiciones sean necesarias para el desarrollo, "
+                "aplicación y ejecución de lo establecido en este real decreto-ley.")
+    assert g[0]["alcance"] == "generica"
+    k = _frases("Se habilita al Gobierno para dictar el reglamento de los registros.")
+    assert k[0]["alcance"] == "concreta"
+
+
+def test_clave_estable_y_corta():
+    k = clave("BOE-A-2024-1", "El  Gobierno aprobará.")
+    assert len(k) == 10 and k == clave("BOE-A-2024-1", "el gobierno aprobará.") and k != clave("BOE-A-2024-2", "x")
