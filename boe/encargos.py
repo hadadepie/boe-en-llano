@@ -33,7 +33,11 @@ _PLAZO = re.compile(
 _DESDE = re.compile(r"\b(?:a\s+partir\s+d(?:e|el)|desde|contados?\s+(?:a\s+partir\s+de|desde))\s+(.+)", re.IGNORECASE)
 _RESPONSABLE = re.compile(
     r"\bGobierno\b|Consejo\s+de\s+Ministros|\bMinisterio\b|\bMinistr[oa]s?\b|persona\s+titular\s+d(?:el|e\s+los)\s+"
-    r"(?:Ministerio|Departamento)|Administraci[óo]n\s+General\s+del\s+Estado", re.IGNORECASE)
+    r"(?:Ministerio|Departamento)|Administraci[óo]n\s+General\s+del\s+Estado|Direcci[óo]n\s+General\b|"
+    r"Secretar[íi]a\s+(?:de\s+Estado|General)\b|Subsecretar[íi]a\b", re.IGNORECASE)
+_INSTRUMENTO_ESTATAL = re.compile(
+    r"\bmediante\s+(?:orden\s+ministerial|real\s+decreto|acuerdo\s+del\s+Consejo\s+de\s+Ministros)|"
+    r"\bacuerdo\s+(?:del|de)\s+Consejo\s+de\s+Ministros\b[^.]*?\bdeber[áa]n?\s+adoptarse", re.IGNORECASE)
 _VERBOS = (r"aprobar|present|remitir|regular|desarroll|elabor|dictar|crear|modificar|establecer|constituir|"
            r"publicar|adaptar|adoptar|impulsar|proponer|promover|revisar|actualizar|determinar|convocar|"
            r"informar|evaluar|licitar|ejecutar|reglamentar|someter|enviar|incorporar")
@@ -111,6 +115,13 @@ def _sujeto_valido(frase):
             for r in _RESPONSABLE.finditer(frase, v.end()):
                 if _AGENTE_PASIVA.search(frase[:r.start()]):
                     return True
+    # Sin sujeto explícito: vale si el instrumento es estatal y nadie más actúa como sujeto.
+    if _INSTRUMENTO_ESTATAL.search(frase):
+        v = _ENCARGO.search(frase)
+        sin_nombres = re.sub(r"(?:Ministerio|Departamento)\s+de[^.;]*?(?=\s+se\s|\s*$)", lambda m: " " * len(m.group()), frase)
+        if v and not any(not _es_complemento(sin_nombres[:o.start()])
+                         for o in OTROS_SUJETOS.finditer(sin_nombres[:v.start()])):
+            return True
     return False
 
 

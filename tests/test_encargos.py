@@ -97,3 +97,28 @@ def test_habilitacion_generica_y_concreta():
 def test_clave_estable_y_corta():
     k = clave("BOE-A-2024-1", "El  Gobierno aprobará.")
     assert len(k) == 10 and k == clave("BOE-A-2024-1", "el gobierno aprobará.") and k != clave("BOE-A-2024-2", "x")
+
+
+def test_pasiva_con_instrumento_estatal():
+    c = _frases("En el plazo de 3 meses desde la entrada en vigor de este real decreto-ley se actualizarán, mediante "
+                "orden ministerial y previo acuerdo de la Comisión Delegada del Gobierno, las cuantías.", "plazo")
+    assert len(c) == 1
+
+
+def test_acuerdo_consejo_ministros_deberá_adoptarse():
+    c = _frases("El acuerdo de Consejo de Ministros a que se refiere este apartado deberá adoptarse en el plazo "
+                "máximo de un año desde la entrada en vigor de esta ley.", "plazo")
+    assert len(c) == 1
+
+
+def test_direccion_general_sujeto_y_agencia_no():
+    assert len(_frases("La Dirección General de Ordenación Pesquera y Acuicultura publicará en la sede electrónica "
+                       "asociada del Ministerio de Agricultura, en el plazo máximo de dos meses, la relación.")) == 1
+    assert not _frases("La Agencia Estatal de Seguridad Ferroviaria remitirá a la Dirección General de Transporte "
+                       "por Carretera del Ministerio de Transportes, en el plazo de veinte días, la liquidación.")
+
+
+def test_acuerdo_consejo_ministros_con_nombre_de_ministerio():
+    assert len(_frases("En el plazo máximo de un mes desde la entrada en vigor de este real decreto-ley, mediante "
+                       "Acuerdo del Consejo de Ministros, a propuesta de la persona titular del Ministerio de "
+                       "Economía, Comercio y Empresa, se establecerán las condiciones.")) == 1
