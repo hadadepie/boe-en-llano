@@ -29,7 +29,7 @@
   "rango": "Real Decreto-ley",
   "numero": "7/2023",
   "titulo_corto": "Real Decreto-ley 7/2023, de 19 de diciembre",
-  "lugar": "Disposición adicional primera",
+  "lugar": "Disposición adicional tercera",
   "frase": "En el plazo de seis meses, el Gobierno elaborará en el marco del diálogo social una Estrategia global para el empleo de personas trabajadoras en desempleo de larga duración o de más edad que incluirá medidas en materia de empleo, formación, condiciones de trabajo y Seguridad Social, con el objetivo de favorecer su reincorporación al mercado de trabajo o su mantenimiento en el mismo.",
   "tipo": "plazo",
   "plazo_texto": "seis meses",
@@ -46,7 +46,7 @@
   "vence": null,
   "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "vence_aprox": false,
-  "clave": "7106736982"
+  "clave": "f6c892a5d9"
  },
  {
   "id_norma": "BOE-A-2023-25759",
@@ -129,7 +129,7 @@
   "rango": "Real Decreto-ley",
   "numero": "2/2024",
   "titulo_corto": "Real Decreto-ley 2/2024, de 21 de mayo",
-  "lugar": "Artículo tercero",
+  "lugar": "Disposición adicional primera",
   "frase": "En el plazo de seis meses, el Gobierno elaborará en el marco del diálogo social una Estrategia global para el empleo de personas trabajadoras en desempleo de larga duración o de más edad que incluirá medidas en materia de empleo, formación, condiciones de trabajo y Seguridad Social, con el objetivo de favorecer su reincorporación al mercado de trabajo o su mantenimiento en el mismo.",
   "tipo": "plazo",
   "plazo_texto": "seis meses",
@@ -146,7 +146,7 @@
   "vence": null,
   "vence_motivo": "el plazo no dice desde cuándo cuenta",
   "vence_aprox": false,
-  "clave": "1f3c22bbea"
+  "clave": "065a871fab"
  },
  {
   "id_norma": "BOE-A-2024-10235",
@@ -341,7 +341,7 @@
   "rango": "Ley",
   "numero": "3/2024",
   "titulo_corto": "Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf",
-  "lugar": "Disposición adicional tercera",
+  "lugar": "Disposición adicional cuarta",
   "frase": "El Gobierno, en el plazo de doce meses desde la entrada en vigor de esta ley, adoptará las siguientes medidas:",
   "tipo": "plazo",
   "plazo_texto": "doce meses",
@@ -352,13 +352,25 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "apartados": [
+   "a) Promoverá un acuerdo en el pleno del Consejo Interterritorial del Sistema Nacional de Salud para homogeneizar las ayudas por gastos de desplazamiento, manutención y alojamiento de los pacientes, y en su caso los acompañantes, que sean derivados para recibir asistencia sanitaria a un centro o servicio del Sistema Nacional de Salud de otra comunidad autónoma distinta a la de su lugar de residencia.",
+   "b) Actualizará la cartera de servicios del Sistema Nacional de Salud en el ámbito de la rehabilitación para incorporar aquellos servicios de fisioterapia, incluyendo la modalidad a domicilio, que puedan beneficiar, entre otras, a personas con enfermedades o procesos de alta complejidad y curso irreversible, como la ELA, previo acuerdo del Consejo Interterritorial del Sistema Nacional de Salud, y según lo dispuesto en el Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización.",
+   "c) Integrará en el Instituto de Salud Carlos III (ISCIII) una estructura que incluirá programas de investigación en ELA que tenga como objeto el fomento de la investigación, el desarrollo, la innovación y la divulgación y prestación de servicios documentales sobre la propia ELA, así como la coordinación, seguimiento y promoción de avances científicos y sanitarios para la mejora de su diagnóstico y su tratamiento.",
+   "d) Creará y regulará el Registro Estatal de Enfermedades Neurodegenerativas, según lo dispuesto en la Ley 14/1986, de 25 de abril, General de Sanidad y en la Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, con el objetivo de proporcionar información epidemiológica sobre la incidencia, la prevalencia y los factores determinantes asociados a la enfermedad, así como para facilitar información con la que orientar la planificación, la gestión sanitaria y la evaluación de las actividades asistenciales, y para proveer los indicadores básicos que permitan la comparación entre comunidades autónomas y con otros países.",
+   "e) Actualizará el documento de Abordaje de la Esclerosis Lateral Amiotrófica de la Estrategia en Enfermedades Neurodegenerativas del Sistema Nacional de Salud, para incorporar nuevos hitos y acciones en la atención de las personas con ELA en el Sistema Nacional de Salud, con especial atención en el desarrollo de un plan de cuidados específico vertebrado en Atención Primaria y en enfermería y unidades específicas, en su caso.",
+   "f) Elevará las siguientes propuestas al Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia:",
+   "– Adaptar los servicios prestados desde la prestación de asistencia personal y del Servicio de Ayuda a Domicilio previstos en los artículos 19 y 23 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia a las necesidades de las personas destinatarias de esta ley.",
+   "– Incluir formación específica en los cursos para los cuidadores y cuidadoras profesionales que trabajan en el Sistema de Dependencia, para dotarlos de las herramientas necesarias para atender a personas con enfermedades o procesos de alta complejidad y curso irreversible como la ELA.",
+   "– Desarrollo de un marco de referencia en coordinación e integración sociosanitaria que, entre otras cuestiones, aborde la atención integrada de cuidados y servicios prestados a los pacientes con enfermedades de alta complejidad como la ELA por parte de los servicios sociales y de los servicios asistenciales del Sistema Nacional de Salud. Dicho marco deberá ser elevado, posteriormente, al Consejo Interterritorial del Sistema Nacional de Salud.",
+   "Estas propuestas incorporarán medidas dirigidas a asegurar una garantía pública de supervisión y atención continuada especializada 24 horas que se puede requerir para prevenir el riesgo de muerte evitable de personas diagnosticadas con ELA u otras enfermedades o procesos de alta complejidad y curso irreversible, en aquella fase avanzada de la enfermedad que determina una dependencia completa para actividades básicas de la vida diaria, así como asistencia instrumental y personal derivada de problemas respiratorios y disfagia."
+  ],
   "inicio": "2024-11-01",
   "inicio_regla": "entrada en vigor: 2024-11-01",
   "inicio_fuente": "frase",
   "vence": "2025-11-01",
   "vence_motivo": null,
   "vence_aprox": true,
-  "clave": "4115d54a5b"
+  "clave": "9ae9de3cca"
  },
  {
   "id_norma": "BOE-A-2024-22438",
@@ -430,7 +442,7 @@
   "rango": "Real Decreto-ley",
   "numero": "6/2024",
   "titulo_corto": "Real Decreto-ley 6/2024, de 5 de noviembre",
-  "lugar": "Artículo 4",
+  "lugar": "Artículo 5",
   "frase": "Se faculta a la persona titular del Ministerio de Política Territorial y Memoria Democrática para establecer, en caso de que fuera necesario, el procedimiento y las condiciones para la concesión directa de las subvenciones establecidas en los apartados anteriores, así como su seguimiento y control.",
   "tipo": "habilitacion",
   "plazo_texto": null,
@@ -440,7 +452,7 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
-  "clave": "98303af616"
+  "clave": "c549478e13"
  },
  {
   "id_norma": "BOE-A-2024-23271",
@@ -679,6 +691,14 @@
   "condicional": false,
   "en_texto_modificado": true,
   "norma_modificada": "Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres",
+  "apartados": [
+   "a) Que la necesidad de la modificación se derive de circunstancias que una Administración diligente no hubiera podido prever.",
+   "b) Que no sea posible hacer frente a esas circunstancias o necesidades de forma adecuada cumpliendo lo ya establecido en los contratos o autorizaciones.",
+   "c) Que la modificación no altere la naturaleza global del contrato.",
+   "d) Que se mitigue cualquier posible distorsión de las condiciones del mercado como consecuencia de la modificación contractual.",
+   "e) Que el alcance y la duración de la modificación esté limitada a lo que resulte estrictamente necesario.",
+   "f) Que la modificación del contrato implique una alteración en su cuantía que no exceda del 50 por ciento de su precio inicial, IVA excluido."
+  ],
   "clave": "18bba2ae56"
  },
  {
@@ -696,6 +716,14 @@
   "condicional": false,
   "en_texto_modificado": true,
   "norma_modificada": "Ley 38/2015, de 29 de septiembre, del sector ferroviario",
+  "apartados": [
+   "a) Que la necesidad de la modificación se derive de circunstancias que una Administración diligente no hubiera podido prever.",
+   "b) Que no sea posible hacer frente a esas circunstancias o necesidades de forma adecuada cumpliendo lo ya establecido en los contratos o autorizaciones.",
+   "c) Que la modificación no altere la naturaleza global del contrato.",
+   "d) Que se mitigue cualquier posible distorsión de las condiciones del mercado como consecuencia de la modificación contractual.",
+   "e) Que el alcance y la duración de la modificación esté limitada a lo que resulte estrictamente necesario.",
+   "f) Que la modificación del contrato implique una alteración en su cuantía que no exceda del 50 por ciento de su precio inicial, IVA excluido."
+  ],
   "clave": "359d800e16"
  },
  {
@@ -754,7 +782,7 @@
   "rango": "Real Decreto-ley",
   "numero": "8/2024",
   "titulo_corto": "Real Decreto-ley 8/2024, de 28 de noviembre",
-  "lugar": "Disposición final segunda",
+  "lugar": "Disposición final cuarta",
   "frase": "Se faculta a la persona titular del Ministerio de Vivienda y Agenda Urbana para establecer el procedimiento y las condiciones para la concesión directa de las subvenciones establecidas en el apartado anterior, así como su seguimiento y control, pudiendo proceder a la formalización con las entidades beneficiarias, de los convenios u otros instrumentos de colaboración y cooperación que resulten necesarios para su ejecución.»",
   "tipo": "habilitacion",
   "plazo_texto": null,
@@ -764,7 +792,7 @@
   "condicional": false,
   "en_texto_modificado": true,
   "norma_modificada": null,
-  "clave": "7da2f97a41"
+  "clave": "18cadc58b5"
  },
  {
   "id_norma": "BOE-A-2024-24840",
@@ -836,7 +864,7 @@
   "rango": "Ley",
   "numero": "7/2024",
   "titulo_corto": "Ley 7/2024, de 20 de diciembre",
-  "lugar": "Disposición final vigésima",
+  "lugar": "Disposición final vigésima primera",
   "frase": "Se habilita a la persona titular de la Dirección General de Tributos del Ministerio de Hacienda para dictar, conforme al artículo 12.3 de la Ley 58/2003, de 17 de diciembre, General Tributaria, disposiciones interpretativas o aclaratorias de esta ley, que podrán recoger, en su caso, los criterios interpretativos derivados de los Comentarios, Guías Administrativas y demás principios o criterios elaborados y públicamente divulgados por la OCDE o por la Unión Europea.",
   "tipo": "habilitacion",
   "plazo_texto": null,
@@ -846,7 +874,7 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
-  "clave": "e8c1c610c7"
+  "clave": "c0524cda15"
  },
  {
   "id_norma": "BOE-A-2024-26915",
@@ -929,6 +957,11 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "apartados": [
+   "1. Existan potenciales consumidores con proyectos firmes que no pueden ser alimentados en la misma subestación exclusivamente por ser esta no ampliable.",
+   "2. Existan una o varias posiciones de transporte a través de las cuales un consumidor se encuentre ya conectado o con permisos de acceso y conexión otorgados y el consumidor esté dispuesto a aceptar un cambio topológico que permita alimentar a otros consumidores.",
+   "3. Exista un distribuidor que, acogiéndose al mecanismo previsto en el artículo 34.2 de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, desarrolle una red que permita la alimentación de los consumidores anteriormente señalados."
+  ],
   "inicio": null,
   "inicio_regla": null,
   "inicio_fuente": null,
@@ -953,6 +986,23 @@
   "en_texto_modificado": false,
   "norma_modificada": null,
   "clave": "326a1fe048"
+ },
+ {
+  "id_norma": "BOE-A-2025-15424",
+  "rango": "Ley",
+  "numero": "5/2025",
+  "titulo_corto": "Ley 5/2025, de 24 de julio",
+  "lugar": "Artículo primero",
+  "frase": "Si los importes indicados en las letras a) y b) llegaran a ser inferiores a los nuevos importes mínimos modificados por la Comisión Europea, se faculta a la persona titular del Ministerio de Economía, Comercio y Empresa para modificar por orden ministerial los citados importes hasta el nivel de los nuevos mínimos fijados.»",
+  "tipo": "habilitacion",
+  "plazo_texto": null,
+  "desde_texto": null,
+  "desde_tipo": null,
+  "alcance": "concreta",
+  "condicional": true,
+  "en_texto_modificado": true,
+  "norma_modificada": null,
+  "clave": "8b5c60cdef"
  },
  {
   "id_norma": "BOE-A-2025-1560",
@@ -1281,7 +1331,7 @@
   "rango": "Ley",
   "numero": "9/2025",
   "titulo_corto": "Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible.",
-  "lugar": "Disposición adicional trigésima",
+  "lugar": "Disposición adicional trigésima séptima",
   "frase": "El Gobierno elaborará, en el plazo máximo de seis meses desde la entrada en vigor de la presente ley, un informe diagnóstico sobre la situación jurídica y operativa de los servicios de transporte a demanda en el conjunto del Estado, identificando los obstáculos normativos, administrativos y financieros que limiten su implantación y funcionamiento.",
   "tipo": "plazo",
   "plazo_texto": "seis meses",
@@ -1298,14 +1348,14 @@
   "vence": "2026-06-05",
   "vence_motivo": null,
   "vence_aprox": true,
-  "clave": "7b79735c6c"
+  "clave": "eebbc6a342"
  },
  {
   "id_norma": "BOE-A-2025-24545",
   "rango": "Ley",
   "numero": "9/2025",
   "titulo_corto": "Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible.",
-  "lugar": "Disposición adicional trigésima",
+  "lugar": "Disposición adicional trigésima octava",
   "frase": "En el plazo de seis meses desde la entrada en vigor de esta ley, el Gobierno aprobará un real decreto que desarrolle un mecanismo para la alimentación de demandas firmes cuando se den las siguientes circunstancias:",
   "tipo": "plazo",
   "plazo_texto": "seis meses",
@@ -1316,13 +1366,18 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "apartados": [
+   "1. Existan potenciales consumidores con proyectos firmes que no pueden ser alimentados en la misma subestación exclusivamente por ser esta no ampliable o existan potenciales consumidores con proyectos firmes que por su naturaleza deban ser suministrados en alta tensión y puedan ser alimentados desde una misma infraestructura que a su vez permita alimentar a varios consumidores.",
+   "2. Existan una o varias posiciones de transporte a través de las cuales un consumidor se encuentre ya conectado o con permisos de acceso y conexión otorgados y el consumidor esté dispuesto a aceptar un cambio topológico que permita alimentar a otros consumidores.",
+   "3. Exista un distribuidor que, acogiéndose al mecanismo previsto en el artículo 34.2 de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, desarrolle una red que permita la alimentación de los consumidores anteriormente señalados."
+  ],
   "inicio": "2025-12-05",
   "inicio_regla": "entrada en vigor: 2025-12-05",
   "inicio_fuente": "frase",
   "vence": "2026-06-05",
   "vence_motivo": null,
   "vence_aprox": true,
-  "clave": "7ee49b0af3"
+  "clave": "a91280af9e"
  },
  {
   "id_norma": "BOE-A-2025-24545",
@@ -1428,7 +1483,7 @@
   "rango": "Ley Orgánica",
   "numero": "1/2025",
   "titulo_corto": "Ley Orgánica 1/2025, de 2 de enero",
-  "lugar": "Disposición final trigésima",
+  "lugar": "Disposición final trigésima segunda",
   "frase": "El Gobierno, en el plazo de un año desde la entrada en vigor de esta ley, procederá a adaptar el Real Decreto 1281/2002, de 5 de diciembre, por el que se aprueba el Estatuto General de los Procuradores de los Tribunales de España a las previsiones recogidas en la presente norma.",
   "tipo": "plazo",
   "plazo_texto": "un año",
@@ -1445,14 +1500,14 @@
   "vence": null,
   "vence_motivo": "la entrada en vigor tiene varias fechas",
   "vence_aprox": false,
-  "clave": "9034df943f"
+  "clave": "6c8af1a027"
  },
  {
   "id_norma": "BOE-A-2025-76",
   "rango": "Ley Orgánica",
   "numero": "1/2025",
   "titulo_corto": "Ley Orgánica 1/2025, de 2 de enero",
-  "lugar": "Disposición final trigésima",
+  "lugar": "Disposición final trigésima tercera",
   "frase": "Con el fin de acabar con la temporalidad, aumentar el número de efectivos y fortalecer la Carreras judicial y fiscal, el Gobierno presentará a las Cortes Generales, en el plazo de tres meses desde la entrada en vigor de esta ley, un proyecto de ley orgánica para garantizar el cumplimiento de los estándares europeos fijados en la Directiva 1999/70/CE del Consejo, de 28 de junio de 1999, relativa al Acuerdo marco de la CES, la UNICE y el CEEP sobre el trabajo de duración determinada, conforme a la interpretación realizada por la jurisprudencia del Tribunal de Justicia de la Unión Europea.",
   "tipo": "plazo",
   "plazo_texto": "tres meses",
@@ -1469,14 +1524,14 @@
   "vence": null,
   "vence_motivo": "la entrada en vigor tiene varias fechas",
   "vence_aprox": false,
-  "clave": "522014261e"
+  "clave": "029c7993a5"
  },
  {
   "id_norma": "BOE-A-2025-76",
   "rango": "Ley Orgánica",
   "numero": "1/2025",
   "titulo_corto": "Ley Orgánica 1/2025, de 2 de enero",
-  "lugar": "Disposición final trigésima",
+  "lugar": "Disposición final trigésima quinta",
   "frase": "El Gobierno, en el plazo de seis meses a partir de la entrada en vigor de esta ley, deberá aprobar las modificaciones reglamentarias necesarias para la efectiva implantación de los Tribunales de Instancia, Oficinas Judiciales y Oficinas de Justicia en los municipios, en particular aquellas orientadas a facilitar el desarrollo del nuevo modelo organizativo y los procesos de acoplamiento de todo el personal.",
   "tipo": "plazo",
   "plazo_texto": "seis meses",
@@ -1493,7 +1548,7 @@
   "vence": null,
   "vence_motivo": "la entrada en vigor tiene varias fechas",
   "vence_aprox": false,
-  "clave": "e283df3fbe"
+  "clave": "3aa7f01c6a"
  },
  {
   "id_norma": "BOE-A-2025-8567",
@@ -1811,7 +1866,7 @@
   "rango": "Real Decreto-ley",
   "numero": "25/2026",
   "titulo_corto": "Real Decreto-ley 25/2026, de 29 de septiembre",
-  "lugar": "Disposición final primera",
+  "lugar": "Disposición final tercera",
   "frase": "Para afrontar las labores de reconstrucción de las zonas dañadas en municipios cuyos habitantes hayan sido total o parcialmente desalojados o evacuados o en aquellos municipios afectados que se determinen en los términos del artículo 7.2, se autoriza al Gobierno para aprobar, mediante real decreto, la concesión directa por el Servicio Público de Empleo Estatal de subvenciones destinadas a financiar con 55.573.365 euros la contratación por las corporaciones locales afectadas de personas desempleadas en el marco del programa de inserción laboral a través de obras o servicios de interés general y social, regulado en los artículos 41 a 46 del Real Decreto 818/2021, de 28 de septiembre, por el que se regulan los programas comunes de activación para el empleo del Sistema Nacional de Empleo.»",
   "tipo": "habilitacion",
   "plazo_texto": null,
@@ -1821,7 +1876,7 @@
   "condicional": false,
   "en_texto_modificado": true,
   "norma_modificada": "Real Decreto-ley 5/2026, de 17 de febrero",
-  "clave": "7525e989dc"
+  "clave": "83020227c4"
  },
  {
   "id_norma": "BOE-A-2026-20266",
@@ -1917,7 +1972,7 @@
   "rango": "Ley",
   "numero": "4/2026",
   "titulo_corto": "Ley 4/2026, de 1 de octubre",
-  "lugar": "Disposición adicional vigesimocuarta",
+  "lugar": "Disposición adicional vigesimoquinta",
   "frase": "El Gobierno revisará, en el plazo de seis meses desde la entrada en vigor de esta ley, el régimen aplicable a los trabajadores autónomos beneficiarios de la prestación por cuidado de menores afectados por cáncer u otra enfermedad grave, adoptando las modificaciones reglamentarias necesarias para garantizar que el sistema de regularización anual de las bases de cotización por rendimientos reales no produzca una reducción injustificada de su nivel de protección social cuando la disminución de ingresos derive de la reducción de actividad motivada por el cuidado del causante.",
   "tipo": "plazo",
   "plazo_texto": "seis meses",
@@ -1934,7 +1989,7 @@
   "vence": "2027-04-23",
   "vence_motivo": null,
   "vence_aprox": true,
-  "clave": "2708dccdb8"
+  "clave": "59aebcb12e"
  },
  {
   "id_norma": "BOE-A-2026-20528",
@@ -2013,7 +2068,7 @@
   "rango": "Ley",
   "numero": "4/2026",
   "titulo_corto": "Ley 4/2026, de 1 de octubre",
-  "lugar": "Disposición final vigésima",
+  "lugar": "Disposición final vigesimoprimera",
   "frase": "El Gobierno español remitirá, en el plazo de doce meses desde la entrada en vigor de esta disposición, un proyecto de Ley que tenga por objeto el reconocimiento, la reparación y la indemnización a las víctimas de esterilización forzada o no consentida incapacitadas judicialmente por razón de discapacidad.",
   "tipo": "plazo",
   "plazo_texto": "doce meses",
@@ -2030,7 +2085,7 @@
   "vence": null,
   "vence_motivo": "la entrada en vigor no se puede fechar",
   "vence_aprox": false,
-  "clave": "5921504273"
+  "clave": "11d4ad4929"
  },
  {
   "id_norma": "BOE-A-2026-20528",
@@ -2061,7 +2116,7 @@
   "rango": "Ley",
   "numero": "4/2026",
   "titulo_corto": "Ley 4/2026, de 1 de octubre",
-  "lugar": "Disposición final vigesimosegunda",
+  "lugar": "Disposición final vigesimotercera",
   "frase": "El Gobierno, en el plazo de seis meses desde la entrada en vigor de la presente ley, aprobará las modificaciones necesarias en el Real Decreto 1148/2011, de 29 de julio, por el que se regula la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave, con el fin de adaptarlo a lo dispuesto en esta ley, incorporar las nuevas modalidades asistenciales y garantizar una aplicación homogénea en todo el territorio nacional.",
   "tipo": "plazo",
   "plazo_texto": "seis meses",
@@ -2078,7 +2133,7 @@
   "vence": "2027-04-23",
   "vence_motivo": null,
   "vence_aprox": true,
-  "clave": "05c5b80008"
+  "clave": "6fa54ea326"
  },
  {
   "id_norma": "BOE-A-2026-20528",
@@ -2345,7 +2400,7 @@
   "rango": "Real Decreto-ley",
   "numero": "33/2026",
   "titulo_corto": "Real Decreto-ley 33/2026, de 10 de noviembre",
-  "lugar": "Artículo 30",
+  "lugar": "Disposición adicional primera",
   "frase": "a) La Subsecretaría de Agricultura, Pesca y Alimentación publicará en el tablón de anuncios de la sede electrónica asociada del Departamento, en el plazo de cinco días hábiles desde la entrada en vigor del presente real decreto-ley, una relación de las parcelas que cumplan los requisitos del apartado 1.",
   "tipo": "plazo",
   "plazo_texto": "cinco días hábiles",
@@ -2362,7 +2417,7 @@
   "vence": null,
   "vence_motivo": "plazo en días hábiles",
   "vence_aprox": false,
-  "clave": "d6ced7fb17"
+  "clave": "b5e1a32a93"
  },
  {
   "id_norma": "BOE-A-2026-23602",
@@ -2462,6 +2517,14 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "apartados": [
+   "a) El importe de gastos mínimos en los contratos de crédito en virtud de los cuales el crédito deba ser reembolsado en el plazo máximo de tres meses previsto en el artículo 3.5.",
+   "b) Las directrices de adaptación de la advertencia que debe mostrarse en la publicidad a los canales utilizados y las advertencias adicionales y demás comunicaciones comerciales sobre los contratos de crédito sujetos al ámbito de aplicación del libro primero de este real decreto-ley, conforme al artículo 21, y los requisitos relativos a la publicidad de los contratos de crédito en la que no se incluya información sobre el coste del crédito, previstos en el artículo 22.",
+   "c) Los criterios y estándares necesarios para garantizar que los prestamistas e intermediarios de crédito desarrollan su actividad conforme a lo previsto en el artículo 51.",
+   "d) Las políticas y procedimientos exigibles a los prestamistas e intermediarios de crédito en materia de publicidad, previstos en el artículo 69.",
+   "e) La actualización del importe máximo de los gastos de recuperación de saldos deudores, previsto en la disposición adicional quinta.",
+   "f) La actualización del importe de comisión de apertura que remunere gastos administrativos y de evaluación de solvencia del crédito prestados en el momento de la concesión, previsto en la disposición adicional sexta."
+  ],
   "inicio": null,
   "inicio_regla": null,
   "inicio_fuente": null,
@@ -2683,6 +2746,11 @@
   "condicional": false,
   "en_texto_modificado": false,
   "norma_modificada": null,
+  "apartados": [
+   "a) Los requisitos de reutilización documental en repotenciación.",
+   "b) Los informes que se consideran preceptivos y determinantes.",
+   "c) La modificación de los límites de potencia instalada y capacidad de transporte de energía a los que aplica este artículo."
+  ],
   "clave": "7b0308d296"
  },
  {
@@ -2830,7 +2898,7 @@
   "rango": "Ley",
   "numero": "1/2026",
   "titulo_corto": "Ley 1/2026, de 8 de abril, integral de impulso de la economía social.",
-  "lugar": "Disposición final primera",
+  "lugar": "Disposición final segunda",
   "frase": "El acuerdo de Consejo de Ministros a que se refiere este apartado deberá adoptarse en el plazo máximo de un año a contar desde la entrada en vigor de esta ley.",
   "tipo": "plazo",
   "plazo_texto": "un año",
@@ -2847,7 +2915,7 @@
   "vence": null,
   "vence_motivo": "cuenta desde la norma modificada",
   "vence_aprox": false,
-  "clave": "4af05cc5b3"
+  "clave": "b569148757"
  },
  {
   "id_norma": "BOE-A-2026-8283",

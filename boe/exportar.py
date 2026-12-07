@@ -798,7 +798,7 @@ def enlazar_correcciones(normas):
 
 # ---------- Lo que la norma encarga ----------
 CAMPOS_ENCARGO = ("tipo", "alcance", "sentido", "lugar", "frase", "plazo_texto", "desde_texto", "vence",
-                  "vence_aprox", "desde_fecha", "en_texto_modificado", "norma_modificada")
+                  "vence_aprox", "desde_fecha", "en_texto_modificado", "norma_modificada", "apartados")
 # Arranque del título de una ley o decreto-ley: rango, número, día, mes y descripción.
 _TITULO_LEY = re.compile(r"(Real Decreto-ley|Ley Orgánica|Ley) (\d+/\d{4}), de (\d{1,2}) de ([a-z]+)(?: de \d{4})?,? *(.*)",
                          re.IGNORECASE)
@@ -828,7 +828,8 @@ def leer_encargos(carpeta_datos):
     for c in candidatas:
         if c["clave"] in aceptadas:
             encargos.setdefault(c["id_norma"], []).append(
-                {**{k: c.get(k) for k in CAMPOS_ENCARGO}, "revisada": bool(aceptadas[c["clave"]].get("revisada"))})
+                {**{k: c.get(k) for k in CAMPOS_ENCARGO if k != "apartados" or k in c},  # solo las frases con lista
+                 "revisada": bool(aceptadas[c["clave"]].get("revisada"))})
     return encargos
 
 

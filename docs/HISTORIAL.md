@@ -12,6 +12,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 **Fase 3, paso 3: «¿Qué encarga y qué ha llegado?» en la ficha** (44e754f5): 48 leyes y RDL; solo 1 tiene una norma cuyo título dice desarrollarla y 40 tienen citas en el preámbulo. En RDL derogados se avisa, sin fechas ni normas posteriores, y el bloque se titula «¿Qué encargaba?». Entrada en «Correcciones». Frase sin resultados propuesta, pendiente de visto bueno de la autora. Anotado sin resolver: «de desarrollo de la Ley X» casaría también en una norma que modifique un reglamento de desarrollo (ningún caso en los datos). Pruebas: 409 pasan, 17 se saltan. Sin subir a GitHub.
 
+**Encargos: citas completas y disposiciones corregidas**: 7 citas que acababan en «:» llevan la lista que sigue (campo `apartados`; `frase` no cambia). La revisión destapó que 17 candidatas tenían el `lugar` equivocado (encabezados de más de 200 caracteres y ordinales con espacio); 16 estaban publicadas. Claves remapeadas en `encargos_revisados.json` sin cambiar decisiones. Aparece una habilitación omitida (BOE-A-2025-15424), aceptada por la autora. Entrada en «Correcciones». Pruebas: 416 pasan, 17 se saltan.
+
 ## Hecho el 06/12/2026
 **Página «En un vistazo»** (`web/vistazo.html` + `vistazo.js`, maqueta): 6 infografías con cifras solo de `informe.json`,
 el índice y `umbrales.json`, con la misma lógica que las páginas de detalle: quién elige a quién; ley frente a

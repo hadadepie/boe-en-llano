@@ -495,6 +495,13 @@ def test_leer_encargos_une_por_clave_solo_los_aceptados(tmp_path, capsys):
     assert "clave perdida" in salida and salida.count("Aviso") == 1
 
 
+def test_leer_encargos_pasa_los_apartados_solo_si_los_hay(tmp_path):
+    _escribir_encargos(tmp_path, [{**_candidata("a"), "apartados": ["a) Un plan."]}, _candidata("b")],
+                       [{"clave": "a", "decision": "si"}, {"clave": "b", "decision": "si"}])
+    con, sin = exportar.leer_encargos(tmp_path)["L"]
+    assert con["apartados"] == ["a) Un plan."] and "apartados" not in sin
+
+
 def test_leer_encargos_sin_archivos_no_falla_ni_escribe(tmp_path):
     assert exportar.leer_encargos(tmp_path) == {}
     (tmp_path / "encargos_candidatos.json").write_text("[]", encoding="utf-8")

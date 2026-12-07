@@ -59,12 +59,24 @@ _HABILITACION = re.compile(
     r"\bse\s+(?:habilita|autoriza|faculta)\s+(?:expresamente\s+)?(?:al\s+Gobierno|al\s+Consejo\s+de\s+Ministros|"
     r"a\s+la\s+persona\s+titular|al\s+Ministro|a\s+la\s+Ministra|a\s+los?\s+Ministros?)[^.]*?\bpara\s+"
     r"(?:dictar|desarrollar|aprobar|regular|modificar|establecer|adaptar|actualizar)", re.IGNORECASE)
+# Segunda palabra de un ordinal escrito separado («trigésima octava», «décima tercera»).
+_UNIDAD_ORDINAL = r"(?:primer|segund|tercer|cuart|quint|sext|s[ée]ptim|octav|noven)[ao]"
+# Los títulos pueden pasar de 200 caracteres y haber una sola disposición sin ordinal («Disposición transitoria.»).
 _ENCABEZADO = re.compile(
-    r"^(Art[íi]culo\s+[^\s.]+(?:\s+(?:bis|ter|quater))?|Disposici[óo]n\s+(?:adicional|transitoria|final|derogatoria)\s+"
-    r"[^\s.]+(?:\s+(?:bis|ter))?)\s*\.", re.IGNORECASE)
+    r"^(Art[íi]culo\s+[^\s.]+(?:\s+(?:bis|ter|quater))?|Disposici[óo]n\s+(?:adicional|transitoria|final|derogatoria)"
+    rf"(?:\s+[^\s.]+(?:\s+{_UNIDAD_ORDINAL})?(?:\s+(?:bis|ter))?)?)\s*\.", re.IGNORECASE)
 _ENCABEZADO_PARTE = re.compile(r"^(?:T[ÍI]TULO|CAP[ÍI]TULO|LIBRO|SECCI[ÓO]N)\s+\S")
 _CORTE = re.compile(r"(?<=[.;])\s+(?=[A-ZÁÉÍÓÚÑ«(])")
 _NO_CORTE = re.compile(r"(?:\bart|\bapdo|\bn[úu]m|\bn|\bpág|\bdisp|\bEx[cm]|\bSr|\bSra|\bm[áa]x|\bmín)\.$", re.IGNORECASE)
+
+# Apartados de la lista que sigue a una frase acabada en «:».
+_APARTADO = re.compile(r"^(?:(?P<letra>[a-zñ])\)|(?P<num>\d{1,2})(?P<sufijo>\.\s?[ºª]|[.)ºª])|[–—-])\s")
+_LETRAS = "abcdefghijklmnñopqrstuvwxyz"
+_PRIMERO = {"letra": 0}  # orden del primer apartado (en las numeradas, 1)
+# Párrafo sin marca que remata una sublista remitiendo a ella («Estas propuestas incorporarán…»).
+_ANAFORA = re.compile(r"^(?:Est[ae]s?|Estos|Dich[oa]s?|Tales)\s+(\w+)")
+_TOPE_APARTADOS = 5000  # caracteres
+_SIGUE = "(sigue en el texto oficial)"
 
 # Sujetos que NO son el responsable estatal: si ellos son quienes ejecutan el verbo, no es un encargo al Estado.
 OTROS_SUJETOS = re.compile(
@@ -195,14 +207,98 @@ def _candidata(frase):
 
 def _es_encabezado(parrafo):
     """True si el párrafo abre una parte dispositiva (Artículo, Disposición…, TÍTULO, CAPÍTULO, LIBRO)."""
-    return len(parrafo) <= 200 and bool(_ENCABEZADO.match(parrafo) or _ENCABEZADO_PARTE.match(parrafo))
+    return bool(_ENCABEZADO.match(parrafo) or _ENCABEZADO_PARTE.match(parrafo))
+
+
+def _marca(parrafo):
+    """(estilo, orden) si el párrafo es un apartado de una enumeración («a)», «1.», «1.º», «–»), o None."""
+    m = _APARTADO.match(parrafo)
+    if not m:
+        return None
+    if m["letra"]:
+        return "letra", _LETRAS.index(m["letra"])
+    if m["num"]:
+        return "num" + re.sub(r"\s", "", m["sufijo"]), int(m["num"])
+    return "guion", None
+
+
+def _sigue_a(marca, anterior):
+    """True si «marca» es el apartado que viene después de «anterior» en la misma enumeración."""
+    (estilo, orden), (estilo_ant, orden_ant) = marca, anterior
+    if estilo != estilo_ant:
+        return False
+    if estilo == "guion":
+        return True
+    salta_enie = estilo == "letra" and _LETRAS[orden_ant] == "n" and _LETRAS[orden] == "o"  # listas sin «ñ)»
+    return orden == orden_ant + 1 or salta_enie
+
+
+def _apartados(introduccion, siguientes, en_cita):
+    """Párrafos literales de la enumeración que anuncia una frase acabada en «:».
+
+    introduccion: párrafo de la frase; siguientes: los párrafos que van detrás. Para en un encabezado, en el primer
+    párrafo que no continúa la enumeración o al llegar al tope; si la lista se queda a medias, acaba en _SIGUE.
+    Tras una sublista se admite un párrafo sin marca que empiece por «Estas/Dichas…» y repita el nombre usado en el
+    apartado que la abrió; cualquier otro corte dentro de una sublista lleva _SIGUE.
+    """
+    numerada = re.match(r"(\d+)\.\s", introduccion)
+    apartado_siguiente = ("num.", int(numerada.group(1)) + 1) if numerada else None
+    resultado, niveles, largo = [], [], 0  # niveles: última marca de cada nivel de la enumeración
+    abren = []  # apartado acabado en «:» que abre cada sublista
+    resto = iter([p for p in siguientes if p])
+
+    def cierra_cita(p):
+        return en_cita and (p.count("»") > p.count("«") or p.count("”") > p.count("“"))
+
+    for p in resto:
+        if _es_encabezado(p):
+            return resultado
+        marca = _marca(p)
+        if marca == apartado_siguiente and marca and any(n[0] == marca[0] for n in niveles):
+            return resultado + [_SIGUE]  # «2.» tras «1. …:»: no se sabe si es de la lista o del artículo
+        nivel = next((n for n in reversed(range(len(niveles))) if marca and _sigue_a(marca, niveles[n])), None)
+        anafora = _ANAFORA.match(p) if abren and not marca else None
+        if nivel is not None:
+            niveles[nivel:] = [marca]
+            del abren[nivel:]
+        elif (marca and marca[1] in (None, _PRIMERO.get(marca[0], 1)) and all(marca[0] != n[0] for n in niveles)
+              and (not resultado or resultado[-1].endswith(":"))):
+            if niveles:
+                abren.append(resultado[-1])
+            niveles.append(marca)  # primera lista, o sublista de un apartado acabado en «:»
+        elif anafora and re.search(rf"\b{anafora[1]}\b", abren[-1], re.IGNORECASE):
+            niveles.pop()  # remata la sublista y la cierra
+            abren.pop()
+        else:
+            break
+        largo += len(p)
+        if largo > _TOPE_APARTADOS:
+            return resultado + [_SIGUE]
+        resultado.append(p)
+        if cierra_cita(p):
+            return resultado
+    else:
+        return resultado
+    if not resultado:
+        return [_SIGUE]  # sigue algo que no se reconoce como lista
+    if abren:
+        return resultado + [_SIGUE]  # corte dentro de una sublista: no se sabe si lo que sigue es parte de ella
+    for q in (p, *resto):  # ¿la lista continúa tras un párrafo intercalado?
+        if _es_encabezado(q):
+            break
+        marca = _marca(q)
+        if marca and _sigue_a(marca, niveles[0]):
+            return resultado + [_SIGUE]
+        if cierra_cita(q):
+            break
+    return resultado
 
 
 def candidatas_de_texto(texto):
     """Candidatas de un texto (un párrafo por línea).
 
     [{lugar, frase, tipo, plazo_texto, desde_texto, desde_tipo, alcance, condicional, en_texto_modificado,
-    norma_modificada}]
+    norma_modificada}] y, si la frase acaba en «:», apartados (los párrafos de la lista que sigue).
     """
     lugar, resultado = None, []
     en_cita, parrafos_cita, cabecera_idx, norma_mod, norma_idx = False, 0, None, None, None
@@ -222,7 +318,7 @@ def candidatas_de_texto(texto):
         cita = en_cita or sola
         if cita and not cita_en_curso and norma_idx is not None and i - norma_idx > 4:
             norma_mod = None  # la distancia se mide desde el inicio de la cita, no en cada párrafo
-        encabezado = _ENCABEZADO.match(parrafo) if len(parrafo) <= 200 and not cita else None
+        encabezado = _ENCABEZADO.match(parrafo) if not cita else None
         if encabezado:
             lugar = encabezado.group(1)
         if en_preambulo and not cita and _es_encabezado(parrafo):
@@ -239,6 +335,9 @@ def candidatas_de_texto(texto):
                     "condicional": bool(_CONDICIONAL.match(frase)),
                     "en_texto_modificado": cita,
                     "norma_modificada": norma_mod if cita else None})
+                apartados = _apartados(parrafo, parrafos[i + 1:], cita) if frase.endswith(":") else []
+                if apartados:
+                    resultado[-1]["apartados"] = apartados
         if not cita and parrafo.endswith(":") and _MODIFICA.search(parrafo):
             cabecera_idx = i
             n = _NORMA_CITADA.search(parrafo)

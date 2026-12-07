@@ -2,7 +2,7 @@
  "nota": "Revisión de datos/encargos_candidatos.json. 'decision' (si/no) aprobada por la autora el 07/12/2026; solo se publica lo marcado 'si'.",
  "revision": [
   {
-   "clave": "7106736982",
+   "clave": "f6c892a5d9",
    "id_norma": "BOE-A-2023-25759",
    "tipo": "plazo",
    "propuesta": "si",
@@ -42,7 +42,7 @@
    "revisada": false
   },
   {
-   "clave": "1f3c22bbea",
+   "clave": "065a871fab",
    "id_norma": "BOE-A-2024-10235",
    "tipo": "plazo",
    "propuesta": "si",
@@ -132,7 +132,7 @@
    "revisada": false
   },
   {
-   "clave": "4115d54a5b",
+   "clave": "9ae9de3cca",
    "id_norma": "BOE-A-2024-22438",
    "tipo": "plazo",
    "propuesta": "si",
@@ -172,7 +172,7 @@
    "revisada": true
   },
   {
-   "clave": "98303af616",
+   "clave": "c549478e13",
    "id_norma": "BOE-A-2024-22928",
    "tipo": "habilitacion",
    "propuesta": "si",
@@ -342,7 +342,7 @@
    "revisada": false
   },
   {
-   "clave": "7da2f97a41",
+   "clave": "18cadc58b5",
    "id_norma": "BOE-A-2024-24840",
    "tipo": "habilitacion",
    "propuesta": "si",
@@ -382,7 +382,7 @@
    "revisada": false
   },
   {
-   "clave": "e8c1c610c7",
+   "clave": "c0524cda15",
    "id_norma": "BOE-A-2024-26694",
    "tipo": "habilitacion",
    "propuesta": "si",
@@ -582,7 +582,7 @@
    "revisada": true
   },
   {
-   "clave": "7b79735c6c",
+   "clave": "eebbc6a342",
    "id_norma": "BOE-A-2025-24545",
    "tipo": "plazo",
    "propuesta": "si",
@@ -592,7 +592,7 @@
    "revisada": true
   },
   {
-   "clave": "7ee49b0af3",
+   "clave": "a91280af9e",
    "id_norma": "BOE-A-2025-24545",
    "tipo": "plazo",
    "propuesta": "si",
@@ -652,7 +652,7 @@
    "revisada": true
   },
   {
-   "clave": "9034df943f",
+   "clave": "6c8af1a027",
    "id_norma": "BOE-A-2025-76",
    "tipo": "plazo",
    "propuesta": "si",
@@ -662,7 +662,7 @@
    "revisada": true
   },
   {
-   "clave": "522014261e",
+   "clave": "029c7993a5",
    "id_norma": "BOE-A-2025-76",
    "tipo": "plazo",
    "propuesta": "si",
@@ -672,7 +672,7 @@
    "revisada": true
   },
   {
-   "clave": "e283df3fbe",
+   "clave": "3aa7f01c6a",
    "id_norma": "BOE-A-2025-76",
    "tipo": "plazo",
    "propuesta": "si",
@@ -832,7 +832,7 @@
    "revisada": false
   },
   {
-   "clave": "7525e989dc",
+   "clave": "83020227c4",
    "id_norma": "BOE-A-2026-20265",
    "tipo": "habilitacion",
    "propuesta": "si",
@@ -882,7 +882,7 @@
    "revisada": true
   },
   {
-   "clave": "2708dccdb8",
+   "clave": "59aebcb12e",
    "id_norma": "BOE-A-2026-20528",
    "tipo": "plazo",
    "propuesta": "si",
@@ -922,7 +922,7 @@
    "revisada": true
   },
   {
-   "clave": "5921504273",
+   "clave": "11d4ad4929",
    "id_norma": "BOE-A-2026-20528",
    "tipo": "plazo",
    "propuesta": "si",
@@ -942,7 +942,7 @@
    "revisada": true
   },
   {
-   "clave": "05c5b80008",
+   "clave": "6fa54ea326",
    "id_norma": "BOE-A-2026-20528",
    "tipo": "plazo",
    "propuesta": "si",
@@ -1072,7 +1072,7 @@
    "revisada": false
   },
   {
-   "clave": "d6ced7fb17",
+   "clave": "b5e1a32a93",
    "id_norma": "BOE-A-2026-23602",
    "tipo": "plazo",
    "propuesta": "no",
@@ -1312,7 +1312,7 @@
    "revisada": true
   },
   {
-   "clave": "4af05cc5b3",
+   "clave": "b569148757",
    "id_norma": "BOE-A-2026-7967",
    "tipo": "plazo",
    "propuesta": "si",
@@ -1360,6 +1360,16 @@
    "decision": "si",
    "frase": "Una vez transcurridos dos años desde la entrada en vigor de este real decreto-ley, el Gobierno creará una comisión interministerial con el objetivo de evaluar l",
    "revisada": true
+  },
+  {
+   "clave": "8b5c60cdef",
+   "id_norma": "BOE-A-2025-15424",
+   "tipo": "habilitacion",
+   "propuesta": "si",
+   "motivo": "habilitación: aceptada por la autora el 07/12/2026, antes omitida",
+   "decision": "si",
+   "frase": "Si los importes indicados en las letras a) y b) llegaran a ser inferiores a los nuevos importes mínimos modificados por la Comisión Europea, se faculta a la per",
+   "revisada": false
   }
  ]
 }

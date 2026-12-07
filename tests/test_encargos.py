@@ -7,6 +7,49 @@ def _frases(texto, tipo=None):
     return [c for c in candidatas_de_texto(texto) if tipo in (None, c["tipo"])]
 
 
+_INTRO = "El Gobierno, en el plazo de seis meses, adoptará las siguientes medidas:"
+
+
+def test_frase_en_dos_puntos_lleva_sus_apartados():
+    texto = f"Artículo 1. Medidas.\n{_INTRO}\na) Un plan.\nb) Un registro.\nArtículo 2. Otra cosa.\nc) Ajena."
+    (c,) = _frases(texto, "plazo")
+    assert c["apartados"] == ["a) Un plan.", "b) Un registro."]
+    (sin_lista,) = _frases(f"Artículo 1. Medidas.\n{_INTRO}", "plazo")
+    assert c["frase"] == sin_lista["frase"] == _INTRO and "apartados" not in sin_lista
+    assert clave("X", c["lugar"], c["frase"]) == clave("X", sin_lista["lugar"], sin_lista["frase"])
+
+
+def _apartados_de(cuerpo, intro=_INTRO):
+    return _frases(f"Artículo 1. Medidas.\n{intro}\n{cuerpo}", "plazo")[0]["apartados"]
+
+
+def test_apartados_no_se_comen_el_siguiente_apartado_del_articulo():
+    assert _apartados_de("a) Un plan.\nb) Un registro.\n3. Otro apartado.", f"2. {_INTRO}") == ["a) Un plan.", "b) Un registro."]
+    # Lista numerada dentro de un apartado numerado: el «2.» es ambiguo y no se copia.
+    assert _apartados_de("1. Un plan.\n2. Otro apartado.", f"1. {_INTRO}") == ["1. Un plan.", "(sigue en el texto oficial)"]
+
+
+def test_apartados_con_sublista_y_lista_recortada():
+    cuerpo = "a) Un plan.\nb) Estas propuestas:\n– Una.\n– Dos.\nEstas propuestas incluirán más."
+    assert _apartados_de(cuerpo) == ["a) Un plan.", "b) Estas propuestas:", "– Una.", "– Dos.",
+                                     "Estas propuestas incluirán más."]
+    # Párrafo suelto que no remite a la sublista (o que remite a otra cosa): no se copia y se marca el corte.
+    for suelto in ("Los derechos serán financiados.", "Estas cuantías se actualizarán."):
+        cortada = cuerpo.replace("Estas propuestas incluirán más.", suelto)
+        assert _apartados_de(cortada) == ["a) Un plan.", "b) Estas propuestas:", "– Una.", "– Dos.",
+                                          "(sigue en el texto oficial)"]
+    # Tras rematar la sublista, la lista principal puede seguir; el párrafo general de detrás no entra.
+    assert _apartados_de(cuerpo + "\nc) Otro.\nLos derechos serán financiados.")[-2:] == [
+        "Estas propuestas incluirán más.", "c) Otro."]
+    assert _apartados_de("a) Un plan.\nPárrafo intercalado.\nb) Otro.") == ["a) Un plan.", "(sigue en el texto oficial)"]
+    assert _apartados_de(f"a) {'x' * 3000}.\nb) {'y' * 3000}.")[1:] == ["(sigue en el texto oficial)"]
+
+
+def test_apartados_paran_en_un_encabezado_largo():
+    largo = "Disposición final séptima. " + "Modificación de otra norma " * 12
+    assert _apartados_de(f"a) Un plan.\nAsimismo, algo más.\n{largo}\nb) Ajena.") == ["a) Un plan."]
+
+
 def test_remitira_a_las_cortes_en_un_ano():
     texto = ("Disposición final tercera. Proyecto de ley.\n"
              "En el plazo de un año desde la entrada en vigor de esta ley, el Gobierno remitirá a las Cortes, "
@@ -286,3 +329,17 @@ def test_desde_con_fecha_tras_entrada_en_vigor_no_se_recorta():
     frase = "aprobará en un plazo máximo de un año desde su entrada en vigor el 1 de enero de 2026."
     assert not _TRAS_VIGOR.match("su entrada en vigor el 1 de enero de 2026")
     assert _desde(frase, frase.index("un año") + 6) == ("su entrada en vigor el 1 de enero de 2026", "entrada_en_vigor")
+
+
+def test_lugar_con_titulo_de_mas_de_200_caracteres():
+    titulo = "Disposición adicional cuarta. " + "Actualizaciones normativas específicas " * 6
+    texto = f"Disposición adicional tercera. Empleo.\nAlgo.\n{titulo.strip()}.\n{_INTRO}"
+    assert len(titulo) > 200
+    assert _frases(texto, "plazo")[0]["lugar"] == "Disposición adicional cuarta"
+
+
+def test_lugar_con_ordinal_compuesto_o_sin_ordinal():
+    for encabezado in ("Disposición adicional trigésima octava", "Disposición final décima tercera",
+                       "Disposición adicional trigésima primera bis", "Disposición transitoria"):
+        texto = f"Disposición adicional trigésima. Otra.\nAlgo.\n{encabezado}. Plan.\n{_INTRO}"
+        assert _frases(texto, "plazo")[0]["lugar"] == encabezado

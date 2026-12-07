@@ -1146,11 +1146,20 @@ function plazoEncargo(e, conFecha) {
   return `${aPartir ? "A partir de" : "Como máximo"} ${e.plazo_texto}${desde}${cuando}.`;
 }
 
+// La frase literal y, si acaba en «:», los párrafos de la lista que sigue (con su propia numeración). La marca de
+// lista cortada no es texto del BOE: va fuera de la cita.
+const MARCA_SIGUE = "(sigue en el texto oficial)";
+function citaEncargo(e) {
+  const apartados = e.apartados || [];
+  return [el("blockquote", {}, sinNumeracion(e.frase), ...apartados.filter((p) => p !== MARCA_SIGUE).map((p) => el("p", { texto: p }))),
+    apartados.includes(MARCA_SIGUE) ? el("p", { clase: "nota", texto: MARCA_SIGUE }) : null].filter(Boolean);
+}
+
 function listaEncargos(encargos, conFecha = true) {
   return el("ul", { clase: "lista-sentencias" }, ...encargos.map((e) => el("li", {},
     e.lugar ? el("strong", { texto: `${e.lugar}. ` }) : null,
     e.tipo === "plazo" ? plazoEncargo(e, conFecha) : null,
-    el("blockquote", { texto: sinNumeracion(e.frase) }))));
+    ...citaEncargo(e))));
 }
 
 function normasEnlazadas(normas, campo) {
@@ -1186,7 +1195,7 @@ function preguntaEncargos(n) {
     const lugares = generales.map((e) => e.lugar).filter(Boolean).join("; ");
     detalle.push(el("p", { clase: "nota", texto: `${plural(generales.length, "habilitación general", "habilitaciones generales")} para el desarrollo o la aplicación de la propia norma${lugares ? ` (${lugares})` : ""}.` }),
       el("details", { clase: "cita" }, el("summary", { texto: generales.length === 1 ? "Ver la frase" : "Ver las frases" }),
-        ...generales.map((e) => el("blockquote", { texto: sinNumeracion(e.frase) }))));
+        ...generales.flatMap(citaEncargo)));
   }
   if (ajenos.length) {
     detalle.push(el("h4", { texto: "En el texto de otras normas que modifica" }),
