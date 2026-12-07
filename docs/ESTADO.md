@@ -24,7 +24,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` subido a GitHub con encargos (pasos 1 a 3, 07/12/2026). Pages no publica con el push: falta lanzar la Action.
+- `main` y GitHub Pages al día con encargos (pasos 1 a 3, 07/12/2026). El push no publica: hay que lanzar la Action.
 - 426 pruebas (409 pasan; 17 se saltan sin Node y corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
