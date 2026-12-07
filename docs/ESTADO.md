@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 07/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 08/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -22,10 +22,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 - `main` y GitHub Pages al día con encargos (pasos 1 a 4, 07/12/2026). El push no publica: hay que lanzar la Action.
 - Correcciones de recorrido y titulares (07/12/2026): subidas (`b7a6c6fe`), **falta lanzar la Action** para publicarlas (HISTORIAL, «Correcciones»).
-- Rediseño móvil R1 hecho en la rama `r1-movil`, **sin subir** (07/12/2026): cabecera de una fila con «Menú»
-  (`web/menu.js`), portada centrada en la semana, principios en `como.html` y línea al pie, Explorar por alcance con 10
-  y «Ver las N».
-- Pruebas (07/12/2026): 443 pasan y 18 se saltan sin Node (corren en la Action).
+- Rediseño móvil R1 en `main` y subido (`5690cbb6`, 08/12/2026), **sin publicar**: cabecera con «Menú»
+  (`web/menu.js`), portada por semana en 2,5 pantallas, principios en `como.html`, Explorar por alcance.
+- Pruebas (08/12/2026): 443 pasan y 18 se saltan sin Node (corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -39,10 +38,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil** (encargo en «Encargo implementacion BOE en llano.md», bloques R1–R3). R1 fusionado en `main`
-   (08/12/2026), sin publicar. Pendiente de R1:
-   - Publicar con la Action («solo publicar»).
-   - Luego R2 y R3. Sigue abierto el panel de bienvenida y las definiciones del glosario.
+1. **Rediseño móvil, siguiente: R2** (= «Fase 2» de «Encargo implementacion BOE en llano.md», sin versionar). En dos
+   ramas: A) pie de dato «No dice», tarjeta única de norma y tabla en Dinero; B) duplicados, ficha, página de
+   correcciones y retirada de «En un vistazo». Objetivos a 390 px: Legislatura ≤6 (hoy 7,64), Umbral ≤3,6 (4,62),
+   Dinero ≤3 (3,66). Detalle y choques con el código en `.claude/HANDOFF.md`. Luego R3.
+   - De R1: lanzar la Action («solo publicar»); en semanas con más contenido la portada pasa de 2,5.
 2. **Web más sencilla sin perder el detalle** (4 fases; ideas fijas: «Más normas no es mejor gobierno» y «Legislar no
    es aplicar»).
    - Fase 1 hecha (29/11/2026). Falta: que la autora revise «lo esencial» y «lo que no dice» de `legislatura.html` y
@@ -54,7 +54,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    - Fase 3 «Lo que la norma encarga»: pasos 1 a 4 publicados (07/12/2026), sin veredictos. Al repasar encargos nuevos
      (`python -m boe.encargos`), actualizar «analizadas» en `datos/encargos_revisados.json`. Opcional, sin decidir:
      aclarar «sin contar los derogados», renombrar «Con fecha calculada» y marcar los RDL pendientes de votación.
-   - **Siguiente: fase 4**, la aplicación real (Comunidad de Madrid, backlog 3.1). Antes, llamada de prueba a la fuente.
+   - **Aplazada tras el rediseño: fase 4**, la aplicación real (Comunidad de Madrid, backlog 3.1). Antes, llamada de prueba a la fuente.
      Las reglas de `CLAUDE.md` no incluyen fuentes de la Comunidad de Madrid: la autora decide cuáles valen.
 3. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
    reformas de la Constitución y regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
