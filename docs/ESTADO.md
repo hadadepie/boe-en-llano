@@ -24,7 +24,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` al día en GitHub y GitHub Pages (07/12/2026), incluidas las miniaturas. Commits de encargos (pasos 1 a 3) en local, sin subir.
+- `main` subido a GitHub con encargos (pasos 1 a 3, 07/12/2026). Pages no publica con el push: falta lanzar la Action.
 - 426 pruebas (409 pasan; 17 se saltan sin Node y corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
@@ -44,8 +44,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    - Fase 3 «Lo que la norma encarga» (antes «¿Se ha desarrollado?»): pasos 1 a 3 hechos (07/12/2026). `boe/encargos.py`
      (`python -m boe.encargos`); la autora revisó 74 encargos «sí», 5 «no» y 57 habilitaciones; 40 de 79 plazos tienen
      fecha y 21 están vencidos a 07/12/2026. Sin veredictos de cumplido/incumplido. Paso 3 en la ficha: «¿Qué encarga y
-     qué ha llegado?». **Pendiente de la autora:** la frase «Entre las normas… ningún título dice desarrollar esta norma…»
-     y el texto de Correcciones. **Siguiente: paso 4**, bloque en `legislatura.html` y su entrada de Correcciones.
+     qué ha llegado?». Textos aprobados por la autora (07/12/2026).
+     Sin resolver: 7 de 131 frases aceptadas acaban en «:» (cita cortada). **Siguiente: paso 4**, bloque en `legislatura.html` y su entrada de Correcciones.
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
    reformas de la Constitución (`boe.votaciones_leyes`, `exportar`, y `git revert 33ec6a8` para recuperar los textos)
