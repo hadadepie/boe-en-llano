@@ -234,6 +234,12 @@ def test_dinero_publico_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
     assert "pintarImagenSinPresupuestos(" in vistazo and "vistazo-ejercicio-linea" not in vistazo
     assert "pintarImagenSinPresupuestos(" in (WEB / "dinero.js").read_text(encoding="utf-8")
     assert "pintarBarraEsencial(" in (WEB / "comunidades.js").read_text(encoding="utf-8")
+    # Los años van en una tabla (no en tarjetas), con título para lector de pantalla y cabeceras de fila y columna.
+    assert '<table id="esencial-ejercicios"' in html
+    assert '<table id="vd-ejercicios"' in (WEB / "vistazo.html").read_text(encoding="utf-8")
+    assert 'el("caption"' in informe and 'scope: "col"' in informe and 'scope: "row"' in informe
+    css = (WEB / "estilos.css").read_text(encoding="utf-8")
+    assert ".vistazo-ejercicio-" not in css and ".vistazo-ejercicio " not in css
 
 
 def test_tribunales_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():

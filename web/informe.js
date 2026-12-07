@@ -44,21 +44,24 @@ document.addEventListener("toggle", (e) => {
 const cuadradosEn = (caja, total, conClase) =>
   caja.replaceChildren(...Array.from({ length: total }, (_, k) => el("i", conClase(k) ? { clase: conClase(k) } : {})));
 
-// «¿Hay Presupuestos nuevos?»: una casilla por ejercicio (orden para elaborarlos / ley de Presupuestos) y un
+// «¿Hay Presupuestos nuevos?»: una fila por ejercicio (orden para elaborarlos / ley de Presupuestos) y un
 // pictograma con los reales decretos-ley (un cuadrado cada uno; los que conceden créditos, de color).
 // S = informe.sin_presupuestos; e = { ejercicios, creditos, cuadros, proporcion?, anio? } (los elementos donde pintar).
-// Devuelve false si no hay decretos-ley que dibujar (las casillas por ejercicio se pintan igualmente).
+// Devuelve false si no hay decretos-ley que dibujar (la tabla por ejercicio se pinta igualmente).
 function pintarImagenSinPresupuestos(S, e) {
   const ordenes = S.ordenes_elaboracion;
   e.ejercicios.hidden = !ordenes.length;
-  e.ejercicios.replaceChildren(...ordenes.map((o) => {
+  const marcada = (marca, texto) => [el("span", { clase: "vistazo-marca", texto: marca, "aria-hidden": "true" }), ` ${texto}`];
+  const cabecera = ["Para", "Orden para elaborarlos", "Ley de Presupuestos"].map((t) => el("th", { scope: "col", texto: t }));
+  const filas = ordenes.map((o) => {
     const ley = S.leyes.find((l) => String(l.ejercicio) === String(o.ejercicio));
-    const linea = (marca, texto) => el("span", { clase: "vistazo-ejercicio-linea" }, el("span", { clase: "vistazo-marca", texto: marca, "aria-hidden": "true" }), ` ${texto}`);
-    const lineas = [linea("✓", `Orden para elaborarlos · ${fechaMedia(o.fecha)}`)];
-    if (ley) lineas.push(linea("✓", `Ley de Presupuestos: publicada${ley.fecha ? ` · ${fechaMedia(ley.fecha)}` : ""}`));
-    else if (!S.leyes.length) lineas.push(linea("✗", "Ley de Presupuestos: no publicada"));
-    return el("li", { clase: `vistazo-ejercicio${ley || S.leyes.length ? "" : " sin-ley"}` }, el("strong", { clase: "vistazo-ejercicio-anio", texto: o.ejercicio }), ...lineas);
-  }));
+    let celdaLey = []; // hay leyes, pero no la de este año: la celda queda vacía
+    if (ley) celdaLey = marcada("✓", `publicada${ley.fecha ? ` · ${fechaMedia(ley.fecha)}` : ""}`);
+    else if (!S.leyes.length) celdaLey = marcada("✗", "no publicada");
+    return el("tr", {}, el("th", { scope: "row", texto: o.ejercicio }), el("td", {}, ...marcada("✓", fechaMedia(o.fecha))), el("td", {}, ...celdaLey));
+  });
+  e.ejercicios.replaceChildren(el("caption", { clase: "solo-lectores", texto: "Orden para elaborar los Presupuestos y ley de Presupuestos de cada año" }),
+    el("thead", {}, el("tr", {}, ...cabecera)), el("tbody", {}, ...filas));
 
   e.creditos.hidden = !S.rdl;
   if (!S.rdl) return false;

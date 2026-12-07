@@ -859,11 +859,11 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 /* En un vistazo: índice y tarjetas 3 a 6 (quién decide qué, Presupuestos, Constitucional, umbrales). */
 .vistazo-indice ol { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 8px; padding: 0; list-style: none; font-size: 1.05rem; font-weight: 600; }
 .vistazo-tarjeta { scroll-margin-top: 16px; }
-.vistazo-ejercicios { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 20px; padding: 0; list-style: none; }
-.vistazo-ejercicio { flex: 1 1 200px; display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--borde); border-radius: 12px; background: color-mix(in srgb, var(--s1) 8%, var(--superficie)); line-height: 1.35; }
-.vistazo-ejercicio.sin-ley { border-style: dashed; border-color: var(--tinta-tenue); }
-.vistazo-ejercicio-anio { font-size: 1.9rem; line-height: 1.1; }
-.vistazo-ejercicio-linea { font-size: .95rem; }
+.vistazo-ejercicios { width: 100%; max-width: 75ch; margin: 0 0 20px; border-collapse: collapse; line-height: 1.35; }
+.vistazo-ejercicios th, .vistazo-ejercicios td { padding: 8px 6px; border-bottom: 1px solid var(--borde); text-align: left; vertical-align: baseline; }
+.vistazo-ejercicios thead th { font-size: .85rem; color: var(--tinta-2); border-bottom-color: var(--tinta-tenue); }
+.vistazo-ejercicios tbody th { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.vistazo-ejercicios td { font-size: .95rem; }
 .vistazo-marca { font-weight: 700; }
 .vistazo-cuadros-creditos i { background: var(--s2); }
 .vistazo-cuadros i.sin { background: color-mix(in srgb, var(--tinta-tenue) 35%, var(--superficie)); }
@@ -944,7 +944,6 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .esencial-imagen .vistazo-cifras { margin: 0 0 8px; padding: 14px 16px; }
 @media (max-width: 640px) {
   .barra-esencial-leyenda { flex-direction: column; }
-  .esencial-imagen .vistazo-ejercicio { flex-basis: 100%; }
 }
 
 /* Portada: enlace a «En un vistazo» (vistazo.html) */

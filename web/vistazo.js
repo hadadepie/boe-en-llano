@@ -60,7 +60,7 @@ function pintarDinero(I) {
     ? `En la legislatura se publicaron ${plural(S.leyes.length, "ley", "leyes")} de Presupuestos.`
     : "En toda la legislatura no se publicó ninguna ley de Presupuestos: siguieron prorrogados los de 2023.";
 
-  // El dibujo (casillas por ejercicio y pictograma de decretos-ley) es común con dinero.html: está en informe.js.
+  // El dibujo (tabla por ejercicio y pictograma de decretos-ley) es común con dinero.html: está en informe.js.
   pintarImagenSinPresupuestos(S, { ejercicios: $("vd-ejercicios"), creditos: $("vd-creditos"), cuadros: $("vd-cuadros"),
     proporcion: $("vd-proporcion"), anio: $("vd-anio") });
 }
