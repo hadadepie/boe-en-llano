@@ -21,14 +21,14 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 ## Dónde está todo
 
 - `main` y GitHub Pages al día con encargos (pasos 1 a 4, 07/12/2026). El push no publica: hay que lanzar la Action.
-- Correcciones de recorrido y titulares (07/12/2026): commit en local, **sin subir** (HISTORIAL, «Correcciones»).
+- Correcciones de recorrido y titulares (07/12/2026): subidas (`b7a6c6fe`), **falta lanzar la Action** para publicarlas (HISTORIAL, «Correcciones»).
 - 446 pruebas (429 pasan el 07/12/2026; 17 se saltan sin Node y corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
   qué hacer con la propuesta externa (`CONTEXTO.md`, opciones 1 a 3).
 
-## Pendientes de corrección (en local)
+## Pendientes de corrección
 
 - 24 titulares de CNMC, CNMV y Secretaría de Estado «…, por la que…» que cuelan el órgano (preexistente, p. ej.
   BOE-A-2024-25452).
