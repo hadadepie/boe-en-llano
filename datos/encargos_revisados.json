@@ -1,5 +1,9 @@
 {
  "nota": "Revisión de datos/encargos_candidatos.json. 'decision' (si/no) aprobada por la autora el 07/12/2026; solo se publica lo marcado 'si'.",
+ "analizadas": {
+  "normas": 110,
+  "hasta": "2026-11-25"
+ },
  "revision": [
   {
    "clave": "f6c892a5d9",

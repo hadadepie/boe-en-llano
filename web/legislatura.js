@@ -163,6 +163,40 @@ function pintarTamanoRdl(L) {
   });
 }
 
+// ---------- Lo que las normas encargan (indice.encargos, boe.exportar) ----------
+// El recuento de las frases que ya enseñan las fichas: sin decir si los encargos se han cumplido.
+function pintarEncargos() {
+  const E = estado.indice.encargos;
+  $("encargos").hidden = !E;
+  document.querySelector('.indice-pagina a[href="#encargos"]').hidden = !E;
+  if (!E) return;
+  const uno = (k, singular, varios) => (k === 1 ? singular : varios);
+  $("esencial-encargos").textContent =
+    `De las ${miles(E.analizadas)} leyes y reales decretos-ley del Estado de la legislatura publicados hasta el ${fechaMedia(E.hasta)}, ` +
+    `y sin contar los decretos-ley que el Congreso derogó, ${miles(E.normas_con_plazo)} ${uno(E.normas_con_plazo, "encarga", "encargan")} algo con plazo: ` +
+    `${plural(E.plazos, "encargo", "encargos")}. En ${miles(E.maximos)} el plazo es un máximo; en ${miles(E.con_fecha)} de ellos se puede calcular ` +
+    `una fecha aproximada y, a ${fechaMedia(E.corte)}, ${miles(E.pasadas)} de esas fechas ya ${uno(E.pasadas, "ha pasado", "han pasado")} ` +
+    `(en ${plural(E.normas_pasadas, "norma", "normas")}).`;
+  $("lectura-encargos-habilitaciones").hidden = !E.habilitaciones;
+  $("lectura-encargos-habilitaciones").textContent =
+    `Además hay ${plural(E.habilitaciones, "habilitación", "habilitaciones")} sin plazo` +
+    (E.habilitaciones_sin_revisar ? `, que no se ${uno(E.habilitaciones, "ha revisado", "han revisado una a una")}.` : ".");
+  const n = E.normas_con_desarrollos;
+  const posterior = (cual, dice) => `${cual} norma posterior, publicada hasta el ${fechaMedia(E.corte)}, que ${dice} en su título desarrollarla`;
+  $("lectura-encargos-desarrollos").textContent =
+    `De las ${miles(E.normas_con_encargos)} normas con encargos o habilitaciones, en ` +
+    (n ? `${miles(n)} hay ${posterior(uno(n, "una", "alguna"), "dice")}` : `ninguna hay ${posterior("una", "diga")}`) +
+    ". Solo se mira el título.";
+  $("tabla-encargos").replaceChildren(
+    el("thead", {}, el("tr", {}, ...["Norma", "Publicada", "Encargos con plazo", "Con fecha calculada", "Fecha ya pasada"].map((t) => el("th", { texto: t })))),
+    el("tbody", {}, ...E.filas.map((x) => el("tr", {},
+      el("td", {}, el("a", { href: `index.html#${x.id}`, texto: x.nombre })),
+      el("td", { texto: fechaMedia(x.fecha) }),
+      el("td", { texto: miles(x.plazos) }),
+      el("td", { texto: miles(x.con_fecha) }),
+      el("td", { texto: miles(x.pasadas) })))));
+}
+
 // ---------- Informe: quién decidió (datos/informe.json, boe.informe) ----------
 
 const VIAS = [
@@ -799,11 +833,12 @@ function pintarLeyes(I) {
 window.PAGINA = {
   sinEdicion: true,
   preparar() {
-    repintarAlCambiar(() => { pintarLegislatura(); cargarInforme().then(pintarInforme); });
+    repintarAlCambiar(() => { pintarLegislatura(); pintarEncargos(); cargarInforme().then(pintarInforme); });
   },
   pintar() {
     pintarEtiquetaLegislatura();
     pintarLegislatura();
+    pintarEncargos();
     cargarInforme().then(pintarInforme).then(irAlAncla);
   },
 };

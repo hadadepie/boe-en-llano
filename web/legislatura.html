@@ -28,7 +28,7 @@
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=0b5423487d" defer></script>
   <script src="informe.js?v=08da6ef7a9" defer></script>
-  <script src="legislatura.js?v=d66ec59bed" defer></script>
+  <script src="legislatura.js?v=8bd27c955a" defer></script>
 </head>
 <body>
   <a class="saltar" href="#informe">Saltar a la legislatura</a>
@@ -70,6 +70,7 @@
       <a href="#pocas-frases">En pocas frases</a>
       <a href="#informe">Quién decidió</a>
       <a href="#vigencia">Cuándo entran en vigor</a>
+      <a href="#encargos">Lo que encargan</a>
       <a href="#legislatura">Los decretos-ley</a>
       <a href="#senado">Las leyes: votación y Senado</a>
       <a href="#senado-conflictos">Conflictos del Senado</a>
@@ -128,6 +129,21 @@
       <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a></p>
       </details>
       <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a> (el párrafo de entrada en vigor de cada norma).</p>
+    </section>
+
+    <section id="encargos" class="bloque-periodico" aria-labelledby="t-encargos" hidden>
+      <h2 id="t-encargos" class="titulillo">Lo que las normas encargan</h2>
+      <div class="esencial"><p id="esencial-encargos" class="esencial-texto"></p></div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> si esos encargos se han cumplido. Que la fecha haya pasado no prueba un incumplimiento: esta web no lo comprueba. Un encargo puede haberse atendido con una norma que no lo dice en su título, o con algo que no se publica en el BOE. Tener más o menos encargos no hace mejor ni peor una ley.</p>
+      <details class="mas-detalle">
+      <summary>Más detalle: norma por norma</summary>
+      <p id="lectura-encargos-habilitaciones" class="lectura"></p>
+      <p id="lectura-encargos-desarrollos" class="lectura"></p>
+      <div class="desplazable"><table id="tabla-encargos" class="tabla-legislatura"></table></div>
+      <p class="nota">Frases localizadas con reglas automáticas, no con IA: puede faltar alguna. Los encargos con plazo se han revisado uno a uno. Las fechas son un cálculo aproximado. No se cuentan las frases que están en el texto de otras normas que se modifican.</p>
+      <p class="como-calcula"><a href="como.html">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, datos abiertos</a> (texto de cada norma).</p>
     </section>
 
     <section id="legislatura" class="bloque-periodico" aria-labelledby="t-legislatura">

@@ -602,3 +602,53 @@ def test_la_ficha_de_un_decreto_ley_recibe_su_estado_en_el_congreso_y_sus_encarg
     n = {"id": "R", "rango": "Real Decreto-ley", "preambulo": None, "congreso": {"estado": "derogado"}, "encargos": [{"tipo": "plazo"}]}
     ficha = {**exportar.norma_ligera(n), **exportar.norma_detalle(n)}
     assert ficha["rango"] == "Real Decreto-ley" and ficha["congreso"]["estado"] == "derogado" and ficha["encargos"] == [{"tipo": "plazo"}]
+
+
+def test_resumen_encargos_sigue_las_reglas_de_la_ficha(tmp_path):
+    def plazo(vence, sentido="maximo", **otros):
+        return {"tipo": "plazo", "sentido": sentido, "vence": vence, **otros}
+
+    def norma(id_norma, fecha, encargos, rango="Ley", **otros):
+        return {"id": id_norma, "fecha": fecha, "rango": rango, "titulo": f"{rango} 1/2025, de algo.",
+                "encargos": encargos, "encargos_corte": "2026-01-01", **otros}
+
+    normas = [
+        norma("B", "2025-02-01", [plazo("2025-06-01"), plazo("2027-01-01"), plazo(None), plazo(None, "a_partir_de"),
+                                  plazo("2025-01-01", en_texto_modificado=True), {"tipo": "habilitacion"}],
+              desarrollos=[{"id": "x"}]),
+        norma("A", "2025-01-01", [{"tipo": "habilitacion"}, {"tipo": "habilitacion", "en_texto_modificado": True}]),
+        norma("D", "2025-03-01", [plazo("2025-04-01")], "Real Decreto-ley", congreso={"estado": "derogado"}),
+        norma("M", "2025-04-01", [plazo("2025-05-01", en_texto_modificado=True)]),
+        {"id": "x", "fecha": "2026-01-01"},
+    ]
+    revisados = tmp_path / "encargos_revisados.json"
+    assert exportar.resumen_encargos(normas, tmp_path) is None  # sin archivo
+    revisados.write_text(json.dumps({"revision": []}), encoding="utf-8")
+    assert exportar.resumen_encargos(normas, tmp_path) is None  # falta «analizadas»
+    revisados.write_text(json.dumps({"analizadas": {"normas": 9, "hasta": "2025-12-01"}}), encoding="utf-8")
+    assert exportar.resumen_encargos([], tmp_path) is None
+    assert exportar.resumen_encargos(normas, tmp_path) == {
+        "analizadas": 9, "hasta": "2025-12-01", "corte": "2026-01-01", "normas_con_plazo": 1, "plazos": 4,
+        "maximos": 3, "con_fecha": 2, "pasadas": 1, "normas_pasadas": 1, "habilitaciones": 2,
+        "habilitaciones_sin_revisar": 2, "normas_con_encargos": 2, "normas_con_desarrollos": 1,
+        "filas": [{"id": "B", "nombre": "Ley 1/2025", "fecha": "2025-02-01", "plazos": 4, "con_fecha": 2, "pasadas": 1}]}
+
+
+def test_resumen_encargos_avisa_si_analizadas_se_queda_atras_y_sin_plazos_no_sale(tmp_path, capsys):
+    def norma(fecha, tipo):
+        return {"id": "L", "fecha": fecha, "rango": "Ley", "titulo": "Ley 1/2025, de algo.",
+                "encargos": [{"tipo": tipo}], "encargos_corte": "2026-01-01"}
+
+    (tmp_path / "encargos_revisados.json").write_text(
+        json.dumps({"analizadas": {"normas": 1, "hasta": "2025-06-01"}}), encoding="utf-8")
+    assert exportar.resumen_encargos([norma("2025-06-01", "plazo")], tmp_path)
+    assert capsys.readouterr().out == ""
+    assert exportar.resumen_encargos([norma("2025-06-02", "plazo")], tmp_path)
+    assert "actualiza «analizadas» en datos/encargos_revisados.json" in capsys.readouterr().out
+    assert exportar.resumen_encargos([norma("2025-01-01", "habilitacion")], tmp_path) is None  # sin filas
+
+
+def test_partir_lleva_los_encargos_al_indice():
+    resumen = {"plazos": 1, "filas": []}
+    assert exportar.partir({**_datos_partir(), "encargos": resumen})["indice.json"]["encargos"] == resumen
+    assert "encargos" not in exportar.partir(_datos_partir())["indice.json"]

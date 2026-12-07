@@ -17,7 +17,7 @@ Para que la portada cargue poco, el resultado se parte en tres niveles:
 - web/datos/normas/<id>.json: lo que se lee al abrir la ficha (preámbulo
   completo, «cambios» y «cambios_recibidos»). Las leyes con encargos aceptados (boe.encargos) llevan además
   «encargos», «desarrollos» (normas posteriores cuyo título dice desarrollarlas), «citas_preambulo» y
-  «encargos_corte» (fecha de la norma más reciente de los datos).
+  «encargos_corte» (fecha de la norma más reciente de los datos). indice.json lleva en «encargos» su recuento.
 - web/datos/buscar.json: una línea por norma (id, fecha, titular, tema, impacto)
   para el buscador; la web lo descarga solo cuando alguien busca.
 - web/datos/informe.json: las cifras del informe de la legislatura (boe.informe), que
@@ -901,6 +901,49 @@ def enlazar_encargos(normas, encargos):
                 ley["citas_preambulo"].append({"id": n["id"], "fecha": n["fecha"], "titular": n.get("titular") or n["titulo"]})
 
 
+def resumen_encargos(normas, carpeta_datos):
+    """Recuento de los encargos de las fichas para «La legislatura», con sus mismas reglas (sin los decretos-ley
+    derogados ni las frases del texto de otras normas). None si no hay encargos con plazo o falta «analizadas»."""
+    archivo = Path(carpeta_datos) / "encargos_revisados.json"
+    analizadas = json.loads(archivo.read_text(encoding="utf-8")).get("analizadas") if archivo.exists() else None
+    con_lista = [n for n in normas if n.get("encargos")]
+    if not analizadas or not con_lista:
+        return None
+    if any(n["fecha"] > analizadas["hasta"] for n in con_lista):
+        print(f"Aviso: hay normas con encargos posteriores al {analizadas['hasta']}: "
+              "actualiza «analizadas» en datos/encargos_revisados.json.")
+    corte = con_lista[0]["encargos_corte"]
+    filas, con_encargos, con_desarrollos, maximos, habilitaciones, sin_revisar = [], 0, 0, 0, 0, 0
+    for n in sorted(con_lista, key=lambda n: (n["fecha"], n["id"])):
+        if n.get("rango") == "Real Decreto-ley" and (n.get("congreso") or {}).get("estado") == "derogado":
+            continue
+        propios = [e for e in n["encargos"] if not e.get("en_texto_modificado")]
+        plazos = [e for e in propios if e["tipo"] == "plazo"]
+        sin_plazo = sum(e["tipo"] == "habilitacion" for e in propios)
+        if not plazos and not sin_plazo:
+            continue
+        con_encargos += 1
+        con_desarrollos += bool(n.get("desarrollos"))
+        habilitaciones += sin_plazo
+        sin_revisar += sum(e["tipo"] == "habilitacion" and not e.get("revisada") for e in propios)
+        if not plazos:
+            continue
+        maximo = [e for e in plazos if e.get("sentido") == "maximo"]
+        fechas = [e["vence"] for e in maximo if e.get("vence")]
+        maximos += len(maximo)
+        filas.append({"id": n["id"], "nombre": informe._nombre(n), "fecha": n["fecha"], "plazos": len(plazos),
+                      "con_fecha": len(fechas), "pasadas": sum(f < corte for f in fechas)})
+    if not filas:
+        return None
+    suma = lambda campo: sum(f[campo] for f in filas)
+    return {"analizadas": analizadas["normas"], "hasta": analizadas["hasta"], "corte": corte,
+            "normas_con_plazo": len(filas), "plazos": suma("plazos"), "maximos": maximos,
+            "con_fecha": suma("con_fecha"), "pasadas": suma("pasadas"),
+            "normas_pasadas": sum(f["pasadas"] > 0 for f in filas), "habilitaciones": habilitaciones,
+            "habilitaciones_sin_revisar": sin_revisar,
+            "normas_con_encargos": con_encargos, "normas_con_desarrollos": con_desarrollos, "filas": filas}
+
+
 def construir(carpeta_datos=CARPETA_DATOS):
     carpeta_datos = Path(carpeta_datos)
     archivo_recuentos = carpeta_datos / "recuentos.json"
@@ -932,6 +975,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
     seguimiento = seguimiento_semanas(normas, legislatura)
     for e in lista_ediciones:
         e["seguimiento"] = seguimiento.get(e["id"], [])
+    encargos = resumen_encargos(normas, carpeta_datos)
 
     return {
         "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -947,6 +991,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
         "presupuestos": leer_presupuestos(carpeta_datos),
         "autonomicas": leer_autonomicas(carpeta_datos),
         "umbrales": leer_umbrales(carpeta_datos),
+        **({"encargos": encargos} if encargos else {}),
         "dias": dias,
         "normas": normas,
     }
