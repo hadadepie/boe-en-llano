@@ -47,6 +47,8 @@ function pintarVistazo(I) {
 function mostrarTarjeta(id, indice, visible) {
   $(id).hidden = !visible;
   $(indice).hidden = !visible;
+  // Si se llegó con #id (p. ej. desde las miniaturas de la portada), la tarjeta aún estaba oculta: saltar ahora.
+  if (visible && location.hash === `#${id}`) $(id).scrollIntoView();
 }
 
 // Tarjeta 4 · ¿Hay Presupuestos nuevos? (informe.sin_presupuestos; las mismas cuentas que dinero.js)
