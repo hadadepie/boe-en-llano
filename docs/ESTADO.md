@@ -22,7 +22,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` con el paso 4 en local (cc55b2c9), sin subir. Pages va por los pasos 1 a 3. El push no publica: hay que lanzar la Action.
+- `main` en GitHub con el paso 4 (07/12), sin publicar: Pages va por los pasos 1 a 3. El push no publica: hay que lanzar la Action.
 - 436 pruebas (419 pasan; 17 se saltan sin Node y corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
@@ -40,14 +40,14 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
      Constitución, la Ley de Bases del Régimen Local y la de Haciendas Locales).
    - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Textos de las tarjetas aprobados por la autora (06/12/2026). Falta decidir si «En un vistazo» entra en el menú y si se quita el `noindex` de `vistazo.html` (ahora la enlaza la portada). Guía reordenada con «Cómo funciona» arriba. dinero.html y tribunales.html con «lo esencial» (06/12/2026). Miniaturas en la portada hechas (07/12/2026). Pruebas: 362 pasan, 17 se saltan.
    - Fase 3 «Lo que la norma encarga» (antes «¿Se ha desarrollado?»): pasos 1 a 3 publicados (07/12/2026). Paso 4 hecho
-     en local (cc55b2c9), **sin subir**: apartado en `legislatura.html`, textos aprobados por la autora. Cifras de
+     subido (cc55b2c9), **sin publicar**: apartado en `legislatura.html`, textos aprobados por la autora. Cifras de
      `boe/exportar.py` (normas hasta 25/11/2026): 110 analizadas; 24 con plazo; 66 encargos; 39 con fecha de plazo máximo;
      20 pasados, en 9 normas; 49 habilitaciones. Sin veredictos de cumplido/incumplido.
      Corrección (07/12): de los 74 aceptados, 41 tienen fecha y 20 plazos máximos han pasado (no «40 de 79» ni «21»).
      Método en `como.html#encargos-metodo` (texto aprobado el 07/12).
      **Pendiente de la autora** (opcional a-c): (a) aclarar «sin contar los derogados» (hay 14 entre las 110); (b)
-     renombrar «Con fecha calculada» (solo cuenta plazos máximos); (c) marcar los RDL pendientes de votación; (d) subir y
-     lanzar la Action. Al repasar encargos nuevos, actualizar a mano «analizadas» en `datos/encargos_revisados.json`.
+     renombrar «Con fecha calculada» (solo cuenta plazos máximos); (c) marcar los RDL pendientes de votación; (d) lanzar
+     la Action. Al repasar encargos nuevos, actualizar a mano «analizadas» en `datos/encargos_revisados.json`.
    - Fase 4: la aplicación real (paso 3 y Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
    reformas de la Constitución (`boe.votaciones_leyes`, `exportar`, y `git revert 33ec6a8` para recuperar los textos)
