@@ -22,6 +22,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 CARPETA_NORMAS = RAIZ / "datos" / "normas"
 CARPETA_XML = RAIZ / "datos" / "crudo" / "normas"
 SALIDA = RAIZ / "datos" / "encargos_candidatos.json"
+REVISADOS = RAIZ / "datos" / "encargos_revisados.json"
 RANGOS = {"Ley", "Ley Orgánica", "Real Decreto-ley"}
 
 _NUM = (r"(?:\d+(?:\s*\([^)]{1,25}\))?|(?:un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|"
@@ -38,13 +39,14 @@ _RESPONSABLE = re.compile(
 _INSTRUMENTO_ESTATAL = re.compile(
     r"\bmediante\s+(?:orden\s+ministerial|real\s+decreto|acuerdo\s+del\s+Consejo\s+de\s+Ministros)|"
     r"\bacuerdo\s+(?:del|de)\s+Consejo\s+de\s+Ministros\b[^.]*?\bdeber[áa]n?\s+adoptarse", re.IGNORECASE)
-_VERBOS = (r"aprobar|present|remitir|regular|desarroll|elabor|dictar|crear|modificar|establecer|constituir|"
-           r"publicar|adaptar|adoptar|impulsar|proponer|promover|revisar|actualizar|determinar|convocar|"
-           r"informar|evaluar|licitar|ejecutar|reglamentar|someter|enviar|incorporar")
+_LISTA_VERBOS = (
+    "aprobar", "presentar", "remitir", "regular", "desarrollar", "elaborar", "dictar", "crear", "modificar",
+    "establecer", "constituir", "publicar", "adaptar", "adoptar", "impulsar", "proponer", "promover", "revisar",
+    "actualizar", "determinar", "convocar", "informar", "evaluar", "licitar", "ejecutar", "reglamentar", "someter",
+    "enviar", "incorporar")
+_VERBOS = "|".join(_LISTA_VERBOS)  # única lista: _ENCARGO se construye a partir de ella
 _ENCARGO = re.compile(
-    r"\b(?:aprobar|presentar|remitir|regular|desarrollar|elaborar|dictar|crear|modificar|establecer|constituir|"
-    r"publicar|adaptar|adoptar|impulsar|proponer|promover|revisar|actualizar|determinar|convocar|informar|"
-    r"evaluar|licitar|ejecutar|reglamentar|someter|enviar|incorporar)[áa]n?\b|"
+    rf"\b(?:{_VERBOS})[áa]n?\b|"
     r"\bproceder[áa]n?\s+a\b|"
     rf"\bdeber[áa]n?\s+(?:{_VERBOS})\w*|"
     r"\bse\s+(?:habilita|autoriza|faculta)n?\b[^.]*\bpara\b", re.IGNORECASE)
@@ -69,7 +71,8 @@ _PREPOSICION_FINAL = re.compile(
     r"\b(?:en|de|del|ante|por|a|al|con|para|desde|entre|sobre|seg[úu]n|mediante|tras|hacia|sede|disponible|"
     r"formulario|portal)\s*(?:(?:el|la|los|las)\s+)?$", re.IGNORECASE)
 _GOBIERNO_AUTONOMICO = re.compile(
-    r"Gobierno\s+(?:de\s+(?:la\s+)?(?:Comunidad|Ciudad|Principado|Regi[óo]n|Islas)\b|auton[óo]mico)", re.IGNORECASE)
+    r"Gobierno\s+(?:de\s+(?:la\s+|las\s+)?(?:Comunidad|Ciudad|Principado|Regi[óo]n|Islas)\b|auton[óo]mico)", re.IGNORECASE)
+_CONSEJO_DE_GOBIERNO = re.compile(r"Consejo\s+de\s*$", re.IGNORECASE)
 _AGENTE_PASIVA = re.compile(
     r"(?:orden|resoluci[óo]n|acuerdo|instrucci[óo]n|circular|real\s+decreto)\s+(?:ministerial\s+)?d(?:e|el)(?:\s+la)?\s*$",
     re.IGNORECASE)
@@ -101,7 +104,8 @@ def _sujeto_valido(frase):
     for v in _ENCARGO.finditer(frase):
         previo = frase[:v.start()]
         sujetos = [r for r in _RESPONSABLE.finditer(previo)
-                   if not _es_complemento(previo[:r.start()]) and not _GOBIERNO_AUTONOMICO.match(previo, r.start())]
+                   if not _es_complemento(previo[:r.start()]) and not _GOBIERNO_AUTONOMICO.match(previo, r.start())
+                   and not _CONSEJO_DE_GOBIERNO.search(previo[:r.start()])]
         if sujetos:
             r = sujetos[-1]
             entre = previo[r.end():]
@@ -125,11 +129,10 @@ def _sujeto_valido(frase):
     return False
 
 
-def clave(id_norma, frase):
-    """Hash corto y estable (id de la norma + frase normalizada) para enlazar con la revisión."""
+def clave(id_norma, lugar, frase):
+    """Hash corto y estable (id de la norma + lugar + frase normalizada) para enlazar con la revisión."""
     norm = re.sub(r"\s+", " ", frase).strip().lower()
-    return hashlib.sha1(f"{id_norma}|{norm}".encode("utf-8")).hexdigest()[:10]
-
+    return hashlib.sha1(f"{id_norma}|{lugar or ''}|{norm}".encode("utf-8")).hexdigest()[:10]
 
 
 def _frases(parrafo):
@@ -187,6 +190,7 @@ def candidatas_de_texto(texto):
     """
     lugar, resultado = None, []
     en_cita, parrafos_cita, cabecera_idx, norma_mod, norma_idx = False, 0, None, None, None
+    cita_en_curso = False
     for i, parrafo in enumerate(texto.split("\n")):
         parrafo = re.sub(r"\s+", " ", parrafo).strip()
         if not parrafo:
@@ -197,8 +201,8 @@ def candidatas_de_texto(texto):
         elif cabecera_idx is not None and i == cabecera_idx + 1:
             sola = True
         cita = en_cita or sola
-        if cita and norma_idx is not None and i - norma_idx > 4:
-            norma_mod = None
+        if cita and not cita_en_curso and norma_idx is not None and i - norma_idx > 4:
+            norma_mod = None  # la distancia se mide desde el inicio de la cita, no en cada párrafo
         encabezado = _ENCABEZADO.match(parrafo) if len(parrafo) <= 200 and not cita else None
         if encabezado:
             lugar = encabezado.group(1)
@@ -220,6 +224,7 @@ def candidatas_de_texto(texto):
             parrafos_cita += 1
             if _CITA_CIERRA.search(parrafo) or parrafos_cita > 80:
                 en_cita = False
+        cita_en_curso = en_cita
     return resultado
 
 
@@ -250,8 +255,17 @@ def generar():
         for c in candidatas_de_texto(texto):
             candidatas.append({"id_norma": d["id"], "rango": d["rango"], "numero": d.get("numero_oficial"),
                                "titulo_corto": _titulo_corto(d["titulo"]), **c,
-                               "clave": clave(d["id"], c["frase"])})
+                               "clave": clave(d["id"], c["lugar"], c["frase"])})
     return candidatas, con_texto, sin_xml
+
+
+def avisos_revision(candidatas):
+    """(claves de revisados que ya no están en candidatas, claves de candidatas sin decisión)."""
+    if not REVISADOS.exists():
+        return [], sorted(c["clave"] for c in candidatas)
+    revisadas = {r["clave"] for r in json.loads(REVISADOS.read_text(encoding="utf-8"))["revision"]}
+    actuales = {c["clave"] for c in candidatas}
+    return sorted(revisadas - actuales), sorted(actuales - revisadas)
 
 
 def main():
@@ -271,6 +285,9 @@ def main():
         f"{k}={v}" for k, v in Counter(c["alcance"] for c in candidatas if c["tipo"] == "habilitacion").most_common()))
     claves = Counter(c["clave"] for c in candidatas)
     print(f"Claves repetidas: {sum(1 for v in claves.values() if v > 1)}")
+    huerfanas, sin_decision = avisos_revision(candidatas)
+    print(f"AVISO revisados que ya no existen en candidatos: {len(huerfanas)} {huerfanas}")
+    print(f"AVISO candidatas sin decisión en revisados: {len(sin_decision)} {sin_decision}")
     print(f"Escrito: {SALIDA.relative_to(RAIZ)}")
 
 

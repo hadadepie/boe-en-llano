@@ -1,4 +1,6 @@
-from boe.encargos import candidatas_de_texto, clave
+import json
+
+from boe.encargos import RAIZ, _desde, candidatas_de_texto, clave
 
 
 def _frases(texto, tipo=None):
@@ -95,8 +97,8 @@ def test_habilitacion_generica_y_concreta():
 
 
 def test_clave_estable_y_corta():
-    k = clave("BOE-A-2024-1", "El  Gobierno aprobará.")
-    assert len(k) == 10 and k == clave("BOE-A-2024-1", "el gobierno aprobará.") and k != clave("BOE-A-2024-2", "x")
+    k = clave("BOE-A-2024-1", None, "El  Gobierno aprobará.")
+    assert len(k) == 10 and k == clave("BOE-A-2024-1", None, "el gobierno aprobará.") and k != clave("BOE-A-2024-2", None, "x")
 
 
 def test_pasiva_con_instrumento_estatal():
@@ -122,3 +124,36 @@ def test_acuerdo_consejo_ministros_con_nombre_de_ministerio():
     assert len(_frases("En el plazo máximo de un mes desde la entrada en vigor de este real decreto-ley, mediante "
                        "Acuerdo del Consejo de Ministros, a propuesta de la persona titular del Ministerio de "
                        "Economía, Comercio y Empresa, se establecerán las condiciones.")) == 1
+
+
+def test_clave_distinta_por_lugar():
+    f = "El Gobierno aprobará en el plazo de un mes el reglamento."
+    assert clave("BOE-A-2024-1", "Artículo 8", f) != clave("BOE-A-2024-1", "Artículo 17", f)
+    assert clave("BOE-A-2024-1", "Artículo 8", f) == clave("BOE-A-2024-1", "Artículo 8", f)
+
+
+def test_gobierno_autonomico_no_es_encargo_estatal():
+    assert not _frases("El Gobierno de la Comunidad Autónoma de Aragón aprobará en el plazo de seis meses el plan.")
+    assert not _frases("El Consejo de Gobierno aprobará en el plazo de seis meses el plan.")
+
+
+def test_desde_sin_desde_devuelve_none():
+    assert _desde("El Gobierno aprobará en el plazo de seis meses el plan.", 0) == (None, None)
+
+
+def test_norma_modificada_se_mantiene_en_cita_larga():
+    relleno = "\n".join("Texto del apartado." for _ in range(8))
+    texto = ("Se modifica el artículo 5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, "
+             "que queda redactado como sigue:\n“Artículo 5. Plazos.\n" + relleno + "\n"
+             "El Gobierno aprobará en el plazo de seis meses el reglamento.”")
+    c = _frases(texto, "plazo")
+    assert c[0]["en_texto_modificado"] and c[0]["norma_modificada"].startswith("Ley 39/2015")
+
+
+def test_revisados_coinciden_con_candidatos():
+    cand = json.loads((RAIZ / "datos" / "encargos_candidatos.json").read_text(encoding="utf-8"))
+    rev = json.loads((RAIZ / "datos" / "encargos_revisados.json").read_text(encoding="utf-8"))["revision"]
+    kc, kr = [c["clave"] for c in cand], [r["clave"] for r in rev]
+    assert len(kc) == len(set(kc)) and len(kr) == len(set(kr))
+    assert set(kc) == set(kr)
+    assert all(isinstance(r["revisada"], bool) for r in rev)
