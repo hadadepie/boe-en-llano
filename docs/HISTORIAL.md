@@ -5,7 +5,7 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 ## Hecho el 07/12/2026
 
-**Fase 3, paso 4: «Lo que la norma encarga» en la legislatura** (cc55b2c9, sin subir): apartado en `legislatura.html` con las cifras de `boe/exportar.py` (hasta 25/11/2026). Textos aprobados por la autora. Pruebas: 419 pasan, 17 se saltan.
+**Fase 3, paso 4: «Lo que la norma encarga» en la legislatura** (cc55b2c9 y 9000dd0e, publicado el 07/12; método en `como.html#encargos-metodo`): apartado en `legislatura.html` con las cifras de `boe/exportar.py` (hasta 25/11/2026). Textos aprobados por la autora. Pruebas: 419 pasan, 17 se saltan.
 
 **Correcciones (ESTADO)**: la frase «40 de 79 plazos tienen fecha y 21 están vencidos» era errónea; de los 74 aceptados, 41 tienen fecha y 20 de plazo máximo han pasado.
 
