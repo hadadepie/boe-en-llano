@@ -1,0 +1,85 @@
+{
+  "id": "BOE-A-2026-25361",
+  "fecha_publicacion": "2026-12-03",
+  "departamento_sumario": "COMUNIDAD AUTÓNOMA DE CANTABRIA",
+  "epigrafe": "Transporte marítimo",
+  "titulo": "Corrección de errores de la Ley 8/2026, de 23 de junio, de Ordenación del Transporte Marítimo de Cantabria.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25361",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25361.pdf",
+  "rango": "Corrección (errores o erratas)",
+  "departamento": "Comunidad Autónoma de Cantabria",
+  "origen_legislativo": "Autonómico",
+  "numero_oficial": null,
+  "fecha_disposicion": null,
+  "fecha_vigencia": null,
+  "url_eli": "https://www.boe.es/eli/es-cb/l/2026/06/23/8/corrigendum/20261203",
+  "materias": [
+    "Cantabria",
+    "Consumidores y usuarios",
+    "Empresas",
+    "Sanciones",
+    "Transporte de viajeros",
+    "Transportes marítimos"
+  ],
+  "cambia": [],
+  "corrige": [
+    {
+      "id": "BOE-A-2026-14659",
+      "relacion": "Corrección de errores",
+      "texto": "de la Ley 8/2026, de 23 de junio"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "Que subsanado por el Parlamento de Cantabria errores advertidos en el texto de la Ley 8/2026, de 23 de junio, de Ordenación del Transporte Marítimo de Cantabria, se procede a efectuar las oportunas rectificaciones en la siguiente forma:",
+      "«usuarias del servicio de transporte marítimo o fluvial que tengan la condición de consumidoras y usuarias»,",
+      "«usuarias del servicio de transporte marítimo o en aguas continentales que tengan la condición de consumidoras y usuarias».",
+      "«las personas usuarias y empresas del transporte marítimo o fluvial desarrollado en el marco del ámbito competencial de Cantabria»,",
+      "«las personas usuarias y empresas del transporte marítimo o en aguas continentales desarrollado en el marco del ámbito competencial de Cantabria»."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {},
+  "competencias": {
+    "a_quien": {
+      "valor": "corrige",
+      "motivo": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "texto": "Corrige otra norma"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Movilidad, energía y medio ambiente",
+  "impacto": "Técnico",
+  "ambito": "Cantabria",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "12 puntos",
+      "epígrafe: transporte",
+      "título: transporte",
+      "epígrafe: maritim",
+      "título: maritim",
+      "materia: transporte de viajeros",
+      "materia: transportes maritimos"
+    ],
+    "motivos_impacto": [
+      "corrección de errores"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Corrección de errores: la Ley 8/2026, de 23 de junio, de Ordenación del Transporte Marítimo de Cantabria.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25361",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-07"
+  }
+}

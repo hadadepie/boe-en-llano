@@ -63,8 +63,26 @@
     "motivo_pendiente": "no hay modelo de IA configurado"
   },
   "vida": {
-    "consolidada": false,
-    "consultado": "2026-11-29"
+    "consolidada": true,
+    "consultado": "2026-12-07",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-25031",
+    "entrada_en_vigor": null,
+    "notas": [
+      "Publicada en el BON núm. 231, de 19 de noviembre de 2026."
+    ],
+    "modifica": [
+      {
+        "relacion": "Deroga",
+        "texto": "la Ley Foral 11/2011, de 1 de abril",
+        "id": "BOE-A-2011-7411"
+      },
+      {
+        "relacion": "Deroga",
+        "texto": "el Decreto Foral 93/2017, de 4 de octubre (BON núm. 208, de 27 de octubre de 2017)",
+        "id": ""
+      }
+    ],
+    "despues": []
   },
   "competencias": {
     "a_quien": {

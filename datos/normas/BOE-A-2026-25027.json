@@ -63,8 +63,13 @@
     "motivo_pendiente": "no hay modelo de IA configurado"
   },
   "vida": {
-    "consolidada": false,
-    "consultado": "2026-11-29"
+    "consolidada": true,
+    "consultado": "2026-12-07",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-25027",
+    "entrada_en_vigor": null,
+    "notas": [],
+    "modifica": [],
+    "despues": []
   },
   "competencias": {
     "a_quien": {

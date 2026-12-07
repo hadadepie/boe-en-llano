@@ -1,0 +1,96 @@
+{
+  "id": "BOE-A-2026-25478",
+  "fecha_publicacion": "2026-12-04",
+  "departamento_sumario": "MINISTERIO DE HACIENDA",
+  "epigrafe": "Impuestos",
+  "titulo": "Orden HAC/1309/2026, de 27 de noviembre, por la que se modifican la Orden HAC/611/2021, de 16 de junio, por la que se aprueba el formulario 035 «Declaración de inicio, modificación o cese de operaciones comprendidas en los regímenes especiales aplicables a los sujetos pasivos que presten servicios a personas que no tengan la condición de sujetos pasivos o que realicen ventas a distancia de bienes o determinadas entregas nacionales de bienes» y se determinan la forma y procedimiento para su presentación, y la Orden HFP/417/2017, de 12 de mayo, por la que se regulan las especificaciones normativas y técnicas que desarrollan la llevanza de los Libros registro del Impuesto sobre el Valor Añadido a través de la Sede electrónica de la Agencia Estatal de Administración Tributaria establecida en el artículo 62.6 del Reglamento del Impuesto sobre el Valor Añadido, aprobado por el Real Decreto 1624/1992, de 29 de diciembre, y se modifica otra normativa tributaria.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25478",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25478.pdf",
+  "rango": "Orden",
+  "departamento": "Ministerio de Hacienda",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "HAC/1309/2026",
+  "fecha_disposicion": "2026-11-27",
+  "fecha_vigencia": "2027-01-01",
+  "url_eli": "https://www.boe.es/eli/es/o/2026/11/27/hac1309",
+  "materias": [
+    "Administración electrónica",
+    "Agencia Estatal de la Administración Tributaria",
+    "Comercio electrónico",
+    "Facturas",
+    "Formularios administrativos",
+    "Importaciones",
+    "Impuesto sobre el Valor Añadido",
+    "Información tributaria",
+    "Libros de los Comerciantes",
+    "Venta a distancia"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2017-5312",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2021-10162",
+      "relacion": "Sustituye"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "El artículo 2 del Reglamento de Ejecución (UE) 2026/1869 de la Comisión, de 27 de julio de 2026, modifica el anexo I del Reglamento de Ejecución (UE) 2020/194, por el que se establecen las disposiciones de aplicación del Reglamento (UE) n.º 904/2010 del Consejo, de 7 de octubre de 2010, en lo que respecta a los regímenes especiales aplicables a los sujetos pasivos que presten servicios a personas que no tengan la condición de sujetos pasivos, a las ventas a distancia de bienes y a determinadas entregas nacionales de bienes.",
+      "Dicho anexo I regula el contenido de la declaración de inicio, modificación o cese de los regímenes previstos en el capítulo XI del título IX de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, contenido incorporado al ordenamiento interno mediante el formulario 035 que figura en el anexo de la Orden HAC/611/2021, de 16 de junio, por la que se aprueba el formulario 035 «Declaración de inicio, modificación o cese de operaciones comprendidas en los regímenes especiales aplicables a los sujetos pasivos que presten servicios a personas que no tengan la condición de sujetos pasivos o que realicen ventas a distancia de bienes o determinadas entregas nacionales de bienes», y se determinan la forma y procedimiento para su presentación.",
+      "Con objeto de incorporar las modificaciones introducidas por el artículo 2 del Reglamento de Ejecución (UE) 2026/1869, de 27 de julio de 2026, esta orden modifica el formulario 035.",
+      "Por otra parte, esta orden procede a la actualización de la descripción de la clave 13 de la tabla «L3.2 – Clave de régimen especial o trascendencia en facturas recibidas» del anexo I de la Orden HFP/417/2017, de 12 de mayo, por la que se regulan las especificaciones normativas y técnicas que desarrollan la llevanza de los libros registro del Impuesto sobre el Valor Añadido a través de la Sede electrónica de la Agencia Estatal de Administración Tributaria establecida en el artículo 62.6 del Reglamento del Impuesto sobre el Valor Añadido, aprobado por el Real Decreto 1624/1992, de 29 de diciembre, y se modifica otra normativa tributaria.",
+      "El artículo primero sustituye el anexo de la Orden HAC/611/2021, de 16 de junio, por la que se aprueba el formulario 035 «Declaración de inicio, modificación o cese de operaciones comprendidas en los regímenes especiales aplicables a los sujetos pasivos que presten servicios a personas que no tengan la condición de sujetos pasivos o que realicen ventas a distancia de bienes o determinadas entregas nacionales de bienes» y se determinan la forma y procedimiento para su presentación, por el anexo de esta orden."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 30,
+      "texto": "La presente orden entrará en vigor el 1 de enero de 2027 y se aplicará por primera vez:\n1. A los formularios 035 presentados a partir de 1 de enero de 2027.\n2. A los registros de facturación del libro registro de facturas recibidas remitidos a partir de 1 de enero de 2027."
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Impuestos y dinero",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "10 puntos",
+      "epígrafe: impuesto",
+      "título: impuesto",
+      "título: tribut",
+      "materia: agencia estatal de la administracion tributaria",
+      "materia: impuesto sobre el valor anadido",
+      "materia: informacion tributaria"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifican la Orden HAC/611/2021, de 16 de junio, por la que se aprueba el formulario 035 «Declaración de inicio, modificación o cese de operaciones comprendidas en los regímenes especiales aplicables a los sujetos pasivos que presten servicios a personas que no tengan la condición de sujetos pasivos o que realicen ventas a distancia de bienes o determinadas entregas nacionales de bienes» y se determinan la forma y procedimiento para su presentación, y la Orden HFP/417/2017, de 12 de mayo, por la que se regulan las especificaciones normativas y técnicas que desarrollan la llevanza de los Libros registro del Impuesto sobre el Valor Añadido a través de la Sede electrónica de la Agencia Estatal de Administración Tributaria establecida en el artículo 62.6 del Reglamento del Impuesto sobre el Valor Añadido, aprobado por el Real Decreto 1624/1992, de 29 de diciembre, y se modifica otra normativa tributaria.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25478",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-07"
+  }
+}

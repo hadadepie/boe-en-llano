@@ -1,0 +1,95 @@
+{
+  "id": "BOE-A-2026-25358",
+  "fecha_publicacion": "2026-12-03",
+  "departamento_sumario": "MINISTERIO DE HACIENDA",
+  "epigrafe": "Impuestos",
+  "titulo": "Orden HAC/1300/2026, de 24 de noviembre, por la que se modifica la Orden HAP/2662/2012, de 13 de diciembre, por la que se aprueba el modelo 696 de autoliquidación, y el modelo 695 de solicitud de devolución, de la tasa por ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social y se determinan el lugar, forma, plazos y los procedimientos de presentación.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25358",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25358.pdf",
+  "rango": "Orden",
+  "departamento": "Ministerio de Hacienda",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "HAC/1300/2026",
+  "fecha_disposicion": "2026-11-24",
+  "fecha_vigencia": "2026-12-04",
+  "url_eli": "https://www.boe.es/eli/es/o/2026/11/24/hac1300",
+  "materias": [
+    "Administración electrónica",
+    "Agencia Estatal de la Administración Tributaria",
+    "Devolución de ingresos tributarios",
+    "Enjuiciamiento Civil",
+    "Entidades de crédito",
+    "Formularios administrativos",
+    "Procedimiento Contencioso Administrativo",
+    "Procedimiento judicial",
+    "Procedimiento Laboral",
+    "Recaudación",
+    "Tasas judiciales"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2013-12385",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2012-15141",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "La Ley 10/2012, de 20 de noviembre, por la que se regulan determinadas tasas en el ámbito de la Administración de Justicia y del Instituto Nacional de Toxicología y Ciencias Forenses otorgó una nueva regulación a la tasa por el ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social inicialmente introducida en nuestro ordenamiento jurídico por el artículo 35 de la Ley 53/2002, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social.",
+      "En este contexto fue aprobada la Orden HAP/2662/2012, de 13 de diciembre, por la que se aprueba el modelo 696 de autoliquidación, y el modelo 695 de solicitud de devolución, de la tasa por ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social y se determinan el lugar, forma, plazos y los procedimientos de presentación.",
+      "Estos modelos de autoliquidación y solicitud de devolución fueron modificados por la Orden HAP/490/2013, de 27 de marzo, como consecuencia de una serie de modificaciones introducidas en la Ley 10/2012, de 20 de noviembre, a través del artículo 1 del Real Decreto-Ley 3/2013, de 22 de febrero, por el que se modifica el régimen de las tasas en el ámbito de la Administración de Justicia y el sistema de asistencia jurídica gratuita. En particular, este Real Decreto-ley introdujo una nueva exención parcial subjetiva, un nuevo límite a la cuantía total de la tasa en el orden contencioso-administrativo y una cuantía variable y un máximo variable de la tasa con importes más reducidos para las personas físicas, así como la modificación de los supuestos en los que se puede solicitar la devolución.",
+      "Más adelante, el artículo 11 del Real Decreto-ley 1/2015, de 27 de febrero, de mecanismo de segunda oportunidad, reducción de carga financiera y otras medidas de orden social introdujo modificaciones adicionales en la Ley 10/2012, de 20 de noviembre, lo que motivó la adaptación de la Orden HAP/2662/2012, de 13 de diciembre a través de la Orden HAP/861/2015, de 7 de mayo. Las modificaciones introducidas en la Ley 10/2012, de 20 de noviembre, supusieron la exención del pago de la tasa por parte de las personas físicas, lo cual dio lugar a la necesaria adaptación en cuanto a su forma, condiciones generales y procedimientos para la presentación electrónica de los modelos 696 y 695.",
+      "Posteriormente, la Sentencia del Tribunal Constitucional 140/2016, de 21 de julio de 2016, declaró la inconstitucionalidad y nulidad de las tasas judiciales correspondientes a los órdenes jurisdiccionales contencioso-administrativo y social y de determinadas tasas en el orden jurisdiccional civil previstas en el apartado 1 del artículo 7 de la Ley 10/2012, de 20 de noviembre, así como de la cuantía variable de la tasa, recogida en el apartado 2 del mismo artículo. Las novedades introducidas con esta sentencia tuvieron reflejo en la mecánica de cálculo de la tasa."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 42,
+      "texto": "1. La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».\n2. Lo previsto en esta orden se aplicará a los modelos 695 y 696 que se presenten a partir del 1 de enero de 2027."
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Impuestos y dinero",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "6 puntos",
+      "epígrafe: impuesto",
+      "materia: agencia estatal de la administracion tributaria",
+      "materia: devolucion de ingresos tributarios",
+      "materia: recaudacion"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifica la Orden HAP/2662/2012, de 13 de diciembre, por la que se aprueba el modelo 696 de autoliquidación, y el modelo 695 de solicitud de devolución, de la tasa por ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social y se determinan el lugar, forma, plazos y los procedimientos de presentación.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25358",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-07"
+  }
+}

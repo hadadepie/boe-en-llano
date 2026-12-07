@@ -1,0 +1,115 @@
+{
+  "id": "BOE-A-2026-25482",
+  "fecha_publicacion": "2026-12-04",
+  "departamento_sumario": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+  "epigrafe": "Fondos de pensiones. Entidades gestoras",
+  "titulo": "Orden ECM/1313/2026, de 22 de octubre, por la que se modifica la Orden ETD/554/2020, de 15 de junio, por la que se aprueban los modelos de información estadística, contable y a efectos de supervisión de los fondos de pensiones y sus entidades gestoras.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25482",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25482.pdf",
+  "rango": "Orden",
+  "departamento": "Ministerio de Economía, Comercio y Empresa",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "ECM/1313/2026",
+  "fecha_disposicion": "2026-10-22",
+  "fecha_vigencia": "2026-12-05",
+  "url_eli": "https://www.boe.es/eli/es/o/2026/10/22/ecm1313",
+  "materias": [
+    "Contabilidad",
+    "Dirección General de Seguros y Fondos de Pensiones",
+    "Estadística",
+    "Fondos de pensiones",
+    "Formularios administrativos"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2020-6514",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "De conformidad con lo previsto en el artículo 19.7 del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones, aprobado por el Real Decreto Legislativo 1/2002, de 29 de noviembre, y el artículo 99.1 del Reglamento de planes y fondos de pensiones, aprobado por el Real Decreto 304/2004, de 20 de febrero, se aprobó la Orden ETD/554/2020, de 15 de junio, por la que se aprueban los modelos de información estadística, contable y a efectos de supervisión de los fondos de pensiones y sus entidades gestoras, recogiéndose los datos contables y estadísticos de las entidades gestoras y los fondos de pensiones administrados por ellas necesarios para que la Dirección General de Seguros y Fondos de Pensiones pueda realizar sus funciones de inspección y tutela, señalándose la periodicidad con la que dicha información debe elaborarse y los plazos máximos para su entrega.",
+      "Esta orden tiene por objeto la actualización a los nuevos requerimientos de información, de determinados modelos de información estadística, contable y a efectos de supervisión de los fondos de pensiones y sus entidades gestoras recogidos en la Orden ETD/554/2020, de 15 de junio.",
+      "La modificación de la Decisión del Consejo de Supervisores de la Autoridad Europea de Seguros y Pensiones de Jubilación, de 10 de abril de 2018, relativa al requerimiento de información periódica sobre fondos de pensiones de empleo, hace necesario actualizar algunos de los modelos de información al incorporar nuevos campos, incluir un nuevo modelo de flujos de caja para el cálculo de las provisiones matemáticas, así como un modelo para derivados.",
+      "La obtención de información y su utilización es indispensable para el ejercicio de las competencias administrativas concernientes al control y la supervisión de la actividad de las entidades gestoras de fondos de pensiones. Las últimas modificaciones producidas en la normativa hacen necesario actualizar los modelos de información para incorporar estos cambios."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "objeto": {
+      "parrafo": 3,
+      "texto": "Esta orden tiene por objeto la actualización a los nuevos requerimientos de información, de determinados modelos de información estadística, contable y a efectos de supervisión de los fondos de pensiones y sus entidades gestoras recogidos en la Orden ETD/554/2020, de 15 de junio."
+    },
+    "entrada_en_vigor": {
+      "parrafo": 32,
+      "texto": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    "competencia": {
+      "parrafo": 21,
+      "texto": "Esta orden se dicta al amparo del artículo 149.1.11.ª y 13.ª de la Constitución Española, que atribuyen al Estado las competencias para establecer las bases de la ordenación de los seguros y sobre bases y coordinación de la planificación general de la actividad económica, respectivamente, y de conformidad con lo establecido en los artículos 19.7, 24.ter.1.c) y 47.1 del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones, y del artículo 99 del Reglamento de planes y fondos de pensiones.",
+      "articulos": [
+        "149.1.11.ª",
+        "149.1.13.ª"
+      ]
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.11.ª (sistema monetario; bases de la ordenación del crédito, la banca y los seguros): depende, porque lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas; 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.11.ª",
+        "149.1.13.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.11.ª",
+          "materia": "sistema monetario; bases de la ordenación del crédito, la banca y los seguros",
+          "reparto": "depende",
+          "matiz": "lo monetario es del Estado; las bases del crédito, la banca y los seguros, compartidas"
+        },
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    }
+  },
+  "tema": "Trabajo y empleo",
+  "impacto": "Directo",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "7 puntos",
+      "epígrafe: pension",
+      "título: pension",
+      "materia: direccion general de seguros y fondos de pensiones",
+      "materia: fondos de pensiones"
+    ],
+    "motivos_impacto": [
+      "afecta a mucha gente: pension"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifica la Orden ETD/554/2020, de 15 de junio, por la que se aprueban los modelos de información estadística, contable y a efectos de supervisión de los fondos de pensiones y sus entidades gestoras.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25482",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-07"
+  }
+}

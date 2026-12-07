@@ -1,0 +1,117 @@
+{
+  "id": "BOE-A-2026-25479",
+  "fecha_publicacion": "2026-12-04",
+  "departamento_sumario": "MINISTERIO DE HACIENDA",
+  "epigrafe": "Impuestos. Información tributaria",
+  "titulo": "Orden HAC/1310/2026, de 27 de noviembre, por la que se modifica la Orden de 7 de agosto de 2001, por la que se aprueba el modelo 346, la Orden EHA/3895/2004, de 23 de noviembre, por la que se aprueba el modelo 198, la Orden EHA/3127/2009, de 10 de noviembre, por la que se aprueba el modelo 190, la Orden HAP/1608/2014, de 4 de septiembre, por la que se aprueba el modelo 187, y la Orden EHA/3316/2010, de 17 de diciembre, por la que se aprueban los modelos de autoliquidación 210, 211 y 213 del Impuesto sobre la Renta de no Residentes; y por la que se actualiza el contenido de los anexos I y II de la Orden HAP/1695/2016, de 25 de octubre, por la que se aprueba el modelo 289.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25479",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25479.pdf",
+  "rango": "Orden",
+  "departamento": "Ministerio de Hacienda",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "HAC/1310/2026",
+  "fecha_disposicion": "2026-11-27",
+  "fecha_vigencia": "2026-12-05",
+  "url_eli": "https://www.boe.es/eli/es/o/2026/11/27/hac1310",
+  "materias": [
+    "Activos financieros",
+    "Administración electrónica",
+    "Arrendamientos urbanos",
+    "Ayudas",
+    "Cooperación internacional",
+    "Formularios administrativos",
+    "Impuesto sobre el Patrimonio",
+    "Impuesto sobre la Renta de las Personas Físicas",
+    "Impuesto sobre la Renta de los no Residentes",
+    "Impuesto sobre Sociedades",
+    "Información tributaria",
+    "Política Agrícola Común",
+    "Programas informáticos",
+    "Residencia",
+    "Títulos valores"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2016-9834",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2014-9225",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2009-18567",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2004-20157",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2001-15667",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2010-19707",
+      "relacion": "Sustituye"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "La obtención de información fiscal derivada del cumplimiento de obligaciones informativas permite a la Agencia Estatal de Administración Tributaria desarrollar sus funciones de asistencia, investigación y control en la aplicación del sistema tributario.",
+      "Con carácter general, en cada ejercicio se introducen mejoras técnicas para tratar de conseguir una mejor calidad en esta información fiscal. Para ello normalmente debe actualizarse la normativa relativa al suministro de información derivado de determinadas obligaciones informativas, actualización que, al igual que en ejercicios precedentes, conviene realizar, en la medida de lo posible, de manera integradora en una misma norma con la finalidad de tener una mayor garantía de conocimiento por parte de los diferentes obligados tributarios de las modificaciones que se llevan a cabo.",
+      "La presente orden contiene las modificaciones normativas destinadas a actualizar convenientemente dicha información tributaria relativa a las obligaciones informativas y cuyas principales modificaciones se describen a continuación.",
+      "En primer lugar, el artículo primero modifica la Orden de 7 de agosto de 2001, por la que se aprueba el modelo 346 de declaración informativa anual de subvenciones e indemnizaciones satisfechas o abonadas por entidades públicas o privadas a agricultores o ganaderos. Se introduce un nuevo campo denominado «Ayudas directas desacopladas» que ocupa la posición 157 del tipo de registro 2, registro de perceptor, para identificar los pagos directos disociados regulados en el Real Decreto 1048/2022, de 27 de diciembre, sobre la aplicación, a partir de 2023, de las intervenciones en forma de pagos directos y el establecimiento de requisitos comunes en el marco del Plan Estratégico de la Política Agraria Común, y la regulación de la solicitud única del sistema integrado de gestión y control. Ello permitirá identificar si la ayuda informada pertenece a alguna de las categorías a las que se refiere la Instrucción 2.1 del anexo I de la Orden HAC/1425/2025, de 9 de diciembre, por la que se desarrollan para el año 2026 el método de estimación objetiva del Impuesto sobre la Renta de las Personas Físicas y el régimen especial simplificado del Impuesto sobre el Valor Añadido, a efectos de determinar si el índice de rendimiento neto a aplicar sobre las ayudas directas es del 0,56.",
+      "A continuación, el artículo segundo modifica la Orden EHA/3895/2004, de 23 de noviembre, por la que se aprueba el modelo 198 de declaración anual de operaciones con activos financieros y otros valores mobiliarios. La finalidad de esta modificación es introducir mejoras técnicas en el diseño de registro para mejorar la calidad de la información de la aplicación de cartera de valores que se ofrece a los contribuyentes. En particular, se modifica la redacción del campo «Clave de operación» (posición 134 del registro de tipo 2, registro de declarado) con el objetivo de aclarar que las claves H e I se refieren a operaciones con acciones admitidas a negociación en mercados regulados distintos de los europeos, esto es, distintos de los recogidos en la Directiva 2014/65/UE del Parlamento Europeo y del Consejo, de 15 de mayo de 2014."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 503,
+      "texto": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será aplicable, por primera vez, a las declaraciones informativas correspondientes al ejercicio 2026 para los modelos 346, 198, 190, 187 y 289, que se deban presentar a partir del 1 de enero de 2027."
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Impuestos y dinero",
+  "impacto": "Directo",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "11 puntos",
+      "epígrafe: impuesto",
+      "título: impuesto",
+      "epígrafe: tribut",
+      "materia: impuesto sobre el patrimonio",
+      "materia: impuesto sobre la renta de las personas fisicas",
+      "materia: impuesto sobre la renta de los no residentes"
+    ],
+    "motivos_impacto": [
+      "afecta a mucha gente: impuesto sobre la renta"
+    ]
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifica la Orden de 7 de agosto de 2001, por la que se aprueba el modelo 346, la Orden EHA/3895/2004, de 23 de noviembre, por la que se aprueba el modelo 198, la Orden EHA/3127/2009, de 10 de noviembre, por la que se aprueba el modelo 190, la Orden HAP/1608/2014, de 4 de septiembre, por la que se aprueba el modelo 187, y la Orden EHA/3316/2010, de 17 de diciembre, por la que se aprueban los modelos de autoliquidación 210, 211 y 213 del Impuesto sobre la Renta de no Residentes; y por la que se actualiza el contenido de los anexos I y II de la Orden HAP/1695/2016, de 25 de octubre, por la que se aprueba el modelo 289.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25479",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-07"
+  }
+}
