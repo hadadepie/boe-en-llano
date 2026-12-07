@@ -140,10 +140,21 @@ def test_vistazo_es_una_maqueta_fuera_de_la_navegacion():
     html = (WEB / "vistazo.html").read_text(encoding="utf-8")
     assert re.search(r'src="vistazo\.js\?v=\w+"', html)
     assert '<meta name="robots" content="noindex">' in html
+    # La portada lo enlaza solo desde su franja de miniaturas, no desde el menú.
     en_menu = [p.name for p in PAGINAS if p.name != "vistazo.html"
-               and 'href="vistazo.html"' in p.read_text(encoding="utf-8")]
+               and 'href="vistazo.html"' in re.sub(r'<nav class="vistazo-miniaturas".*?</nav>', "", p.read_text(encoding="utf-8"), flags=re.S)]
     assert not en_menu, en_menu
     assert 'href="vistazo.html"' not in html
+
+
+def test_portada_enlaza_las_seis_tarjetas_de_vistazo():
+    """La franja de miniaturas de la portada enlaza a las seis anclas, y todas existen como id en vistazo.html."""
+    index = (WEB / "index.html").read_text(encoding="utf-8")
+    vistazo = (WEB / "vistazo.html").read_text(encoding="utf-8")
+    ids = ["v-elige", "v-ley", "v-decide", "v-dinero", "v-tribunales", "v-umbral"]
+    for i in ids:
+        assert f'href="vistazo.html#{i}"' in index, i
+        assert f'id="{i}"' in vistazo, i
 
 
 def test_vistazo_tiene_las_seis_tarjetas_con_indice():
