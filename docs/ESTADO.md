@@ -45,7 +45,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
      (`python -m boe.encargos`); la autora revisó 74 encargos «sí», 5 «no» y 57 habilitaciones; 40 de 79 plazos tienen
      fecha y 21 están vencidos a 07/12/2026. Sin veredictos de cumplido/incumplido. Paso 3 en la ficha: «¿Qué encarga y
      qué ha llegado?». Textos aprobados por la autora (07/12/2026).
-     07/12: las 7 citas cortadas en «:» llevan su lista y 16 disposiciones mal indicadas, corregidas (en local, sin publicar). **Siguiente: paso 4**, bloque en `legislatura.html` y su entrada de Correcciones.
+     07/12: las 7 citas cortadas en «:» llevan su lista y 16 disposiciones mal indicadas, corregidas y publicadas. **Siguiente: paso 4**, bloque en `legislatura.html` y su entrada de Correcciones.
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
    reformas de la Constitución (`boe.votaciones_leyes`, `exportar`, y `git revert 33ec6a8` para recuperar los textos)
