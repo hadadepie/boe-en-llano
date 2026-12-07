@@ -128,15 +128,6 @@ select { max-width: 260px; }
 
 .lista-y-ficha { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 20px; align-items: start; }
 .lista { list-style: none; margin: 0; padding: 0; max-height: 75vh; overflow-y: auto; border-top: 1px solid var(--linea); }
-.lista li { border-bottom: 1px solid var(--linea); }
-.lista button {
-  all: unset; box-sizing: border-box; display: block; width: 100%; padding: 12px 10px; cursor: pointer; border-radius: 6px;
-}
-.lista button:hover { background: var(--superficie-2); }
-.lista button:focus-visible { outline: 3px solid var(--acento); outline-offset: -3px; }
-.lista button[aria-current="true"] { background: var(--acento-suave); }
-.lista .t { font-weight: 600; }
-.lista .m { display: block; font-size: .85rem; color: var(--tinta-2); margin-top: 2px; }
 
 .etiqueta { display: inline-block; font-size: .78rem; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--linea); color: var(--tinta-2); margin: 2px 4px 2px 0; }
 .etiqueta.pendiente { background: var(--pendiente-fondo); color: var(--pendiente); border-color: transparent; }
@@ -338,7 +329,6 @@ a.antetitulo-impacto:hover, a.antetitulo-impacto:focus-visible { text-decoration
 .porque summary { cursor: pointer; color: var(--acento); font-size: .9rem; }
 .mas-detalles { margin-top: 16px; }
 .mas-detalles > summary { cursor: pointer; color: var(--acento); font-size: .9rem; }
-.lista .m { font-size: .82rem; }
 @media (max-width: 900px) {
   .en-cifras { border-left: 0; border-top: 1px solid var(--linea); padding: 14px 0 0; }
 }
@@ -570,8 +560,9 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .titular-tarjeta a { color: var(--tinta); text-decoration: none; }
 .titular-tarjeta a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .tarjeta-norma:hover .titular-tarjeta a, .titular-tarjeta a:focus-visible { text-decoration: underline; }
+.titular-tarjeta a:focus-visible { outline: none; }
+.titular-tarjeta a:focus-visible::after { outline: 3px solid var(--acento); outline-offset: -3px; border-radius: 6px; }
 .tarjeta-norma .antetitulo a { position: relative; z-index: 2; }
-.tarjeta-norma .tira-linea { position: relative; }
 .tarjeta-norma .titular-decision { margin: 4px 0 0; }
 .destacadas-enlaces { display: flex; flex-wrap: wrap; column-gap: 20px; margin: 0; font-size: .9rem; font-weight: 600; }
 .destacadas-enlaces a { display: inline-flex; align-items: center; min-height: 44px; }
@@ -587,8 +578,6 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .buscador input:focus-visible { outline: 2px solid var(--acento); outline-offset: 1px; }
 .resultados { margin: 14px 0 0; padding: 12px 16px 6px; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); }
 .resultados-lista { list-style: none; margin: 0; padding: 0; }
-.resultado { padding: 8px 0 10px; border-top: 1px solid var(--linea); }
-.resultado .titular-lista { font-family: var(--serif); font-size: 1.05rem; }
 
 .enlace-boton { font: inherit; background: none; border: 0; padding: 0; color: var(--acento); font-weight: 600; text-decoration: underline; cursor: pointer; }
 
@@ -742,9 +731,10 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .tira-destacada .tira:not(.tira-compacta) .paso::before { top: 13px; left: 28px; }
 .tira-destacada .paso-texto { font-size: .86rem; }
 .detalle-rotulo { margin: 14px 0 4px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-tenue); }
-.tira-linea { display: block; margin-top: 4px; font-size: .76rem; color: var(--tinta-2); }
-.tira-linea-paso { white-space: nowrap; }
-.tira-linea .paso-icono { width: 15px; height: 15px; font-size: .6rem; border-width: 1.5px; vertical-align: -2px; }
+/* Una sola línea; «contain» evita que su ancho sin partir ensanche la columna, y «position» retiene el texto para lectores. */
+.tira-linea { display: block; position: relative; contain: inline-size; margin-top: 4px; font-size: .76rem; line-height: 1.6; color: var(--tinta-2);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tira-linea .paso-icono { z-index: auto; width: 15px; height: 15px; font-size: .6rem; line-height: 1; border-width: 1.5px; vertical-align: -2px; }
 .tira-linea-sep { color: var(--tinta-tenue); }
 @media (max-width: 600px) {
   .tira-destacada .tira:not(.tira-compacta) .paso::before { top: 28px; left: 12px; }

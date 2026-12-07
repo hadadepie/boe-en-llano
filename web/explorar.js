@@ -353,12 +353,7 @@ function pintarLista() {
     return;
   }
   const aLaVista = explorar.verTodas ? normas : normas.slice(0, NORMAS_A_LA_VISTA);
-  lista.replaceChildren(...aLaVista.map((n) => el("li", {}, el("button", { type: "button", onclick: () => abrirArticulo(n.id) },
-    el("span", { clase: "t", texto: titular(n) }),
-    el("span", { clase: "m", texto: `${fechaCorta(n.fecha)} · ${n.rango || ""} · ${n.ambito}` }),
-    el("span", { clase: "m", texto: `${n.tema} · ${nombreImpacto(n.impacto)}${n.ficha && n.ficha.estado === "ok" ? " · resumen automático" : ""}` }),
-    tiraEnLinea(n),
-  ))));
+  lista.replaceChildren(...aLaVista.map((n) => el("li", {}, tarjetaNorma(n))));
 }
 
 window.PAGINA = {

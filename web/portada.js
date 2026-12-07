@@ -18,24 +18,6 @@ function elegirDestacadas(normas) {
   };
 }
 
-// Bajo cada titular, quién la decidió: lo que distingue esta web de un resumen del BOE. Si la norma
-// tiene recorrido (app.js), va en una línea; esta frase queda para tribunales y otros tipos.
-const QUIEN_DECIDIO = {
-  votada: "votada en las Cortes",
-  gobierno: "del Gobierno o la Administración, sin votación en las Cortes",
-  autonomica: "norma autonómica",
-  tribunal: "decisión de un tribunal",
-};
-function lineaDecision(n) {
-  let texto = QUIEN_DECIDIO[n.decision];
-  if (n.decision === "pendiente") {
-    texto = (n.congreso || {}).estado === "pendiente de votación"
-      ? "del Gobierno, pendiente de convalidar en el Congreso" : "sin votación conocida todavía";
-  }
-  if (!texto) return null;
-  return el("p", { clase: "titular-decision" }, n.rango ? `${n.rango} · ` : "", texto);
-}
-
 // ---------- La semana: titular, cuadrados y normas destacadas ----------
 
 function pintarSemana() {
@@ -49,16 +31,6 @@ function pintarSemana() {
     (normas.length ? " Toca un cuadrado para leer su ficha." : "") + " «A quién afecta» es una estimación.";
   $("mosaico-seccion").hidden = !normas.length;
   pintarMosaicoPorTema(normas, { contenedor: $("mosaico"), leyenda: $("mosaico-leyenda"), nivel: "h2" });
-}
-
-// Tarjeta compacta: solo el titular es enlace a la ficha (su zona de toque cubre la tarjeta, estilos.css);
-// «(estimación)» sigue enlazando a cómo se calcula.
-function tarjetaNorma(n) {
-  return el("article", { clase: `tarjeta-norma ${claseTema(n)}` }, ...[
-    etiquetas(n),
-    el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [titular(n)])),
-    tiraEnLinea(n) || lineaDecision(n),
-  ].filter(Boolean));
 }
 
 function urlExplorar(filtro, valor) {
@@ -203,14 +175,9 @@ function buscarNormas(lista, consulta) {
   return lista.filter((x) => palabras.every((p) => x.texto.includes(p))).map((x) => x.fila);
 }
 
+// buscar.json no trae ámbito, tipo ni recorrido: la tarjeta sale sin ellos.
 function filaResultado([id, fecha, titularNorma, indiceTema, impacto]) {
-  const tema = estado.indice.temas[indiceTema];
-  const enlace = enlaceNorma({ id, titular: titularNorma, titulo: titularNorma }, "titular-lista", [titularNorma]);
-  return el("li", { clase: `resultado ${indiceTema >= 0 ? `tema-${indiceTema + 1}` : ""}` },
-    el("p", { clase: "antetitulo" },
-      fechaCorta(fecha), " · ", el("span", { clase: `antetitulo-impacto impacto-${impacto}`, texto: nombreImpacto(impacto) }),
-      ...(tema ? [" · ", iconoTema(tema), tema] : [])),
-    enlace);
+  return el("li", {}, tarjetaNorma({ id, fecha, impacto, titular: titularNorma, titulo: titularNorma, tema: estado.indice.temas[indiceTema] }));
 }
 
 function prepararBuscador() {

@@ -354,6 +354,39 @@ function enlaceImpacto(impacto) {
     nombreImpacto(impacto), el("span", { clase: "estimacion", texto: " (estimación)" }));
 }
 
+// Bajo cada titular, quién la decidió: lo que distingue esta web de un resumen del BOE. Si la norma
+// tiene recorrido (tiraEnLinea), va en una línea; esta frase queda para tribunales y otros tipos.
+const QUIEN_DECIDIO = {
+  votada: "votada en las Cortes",
+  gobierno: "del Gobierno o la Administración, sin votación en las Cortes",
+  autonomica: "norma autonómica",
+  tribunal: "decisión de un tribunal",
+};
+function lineaDecision(n) {
+  let texto = QUIEN_DECIDIO[n.decision];
+  if (n.decision === "pendiente") {
+    texto = (n.congreso || {}).estado === "pendiente de votación"
+      ? "del Gobierno, pendiente de convalidar en el Congreso" : "sin votación conocida todavía";
+  }
+  if (!texto) return null;
+  return el("p", { clase: "titular-decision", texto: texto.charAt(0).toUpperCase() + texto.slice(1) }); // el tipo ya va en el antetítulo
+}
+
+// La tarjeta de norma de todas las listas (portada, buscador y «Explorar»). Solo el titular es enlace a la ficha
+// (su zona de toque cubre la tarjeta, estilos.css); «(estimación)» sigue enlazando a cómo se calcula.
+// Los campos que falten no se pintan.
+function tarjetaNorma(n) {
+  const datos = [n.ambito, n.rango, fechaCorta(n.fecha)].filter(Boolean).join(" · ");
+  return el("article", { clase: `tarjeta-norma ${claseTema(n)}` }, ...[
+    el("p", { clase: "antetitulo" }, ...[
+      n.tema ? iconoTema(n.tema) : null, n.tema ? `${n.tema} · ` : null, `${datos} · `, enlaceImpacto(n.impacto),
+      n.ficha && n.ficha.estado === "ok" ? " · resumen automático" : null,
+    ].filter(Boolean)),
+    el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [titular(n)])),
+    tiraEnLinea(n) || lineaDecision(n),
+  ].filter(Boolean));
+}
+
 // ---------- Mosaico: un cuadrado por norma, agrupadas por tema (portada y «Explorar») ----------
 
 const ORDEN_IMPACTO = { Directo: 0, Colectivos: 1, Técnico: 2 };
@@ -1521,8 +1554,8 @@ function pasosRecorrido(n) {
   return (n.rango || "").startsWith("Corrección") ? pasos : [...pasos, pasoDespues(n)];
 }
 
-// La tira en una línea de texto (dentro de un botón, como en la lista de «Explorar», no cabe una lista): iconos y
-// nombres cortos, con el estado para lectores de pantalla.
+// La tira de las tarjetas: una sola línea (se corta con «…» si no cabe) de iconos y nombres cortos, con el
+// estado para lectores de pantalla. El recorrido vertical completo va en la ficha.
 function tiraEnLinea(n) {
   const pasos = (pasosRecorrido(n) || []).filter((p) => !(p.nombre === "Después" && p.estado === "sin-dato"));
   if (!pasos.length) return null;

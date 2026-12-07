@@ -355,7 +355,20 @@ def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
     datos = (WEB / "datos.html").read_text(encoding="utf-8")
     assert "t-seguimiento" not in html and datos.index('id="t-seguimiento"') < datos.index('id="normas"')
     js = (WEB / "portada.js").read_text(encoding="utf-8")
-    assert '$("buscador").hidden = false' in js and "tiraEnLinea(n) || lineaDecision(n)" in js and "etiquetas(n)" in js
+    assert '$("buscador").hidden = false' in js
+
+
+def test_la_tarjeta_de_norma_es_una_sola_y_su_recorrido_no_se_parte():
+    app = (WEB / "app.js").read_text(encoding="utf-8")
+    assert "function tarjetaNorma(" in app and "tiraEnLinea(n) || lineaDecision(n)" in app
+    for script in ("explorar.js", "portada.js"):
+        js = (WEB / script).read_text(encoding="utf-8")
+        assert "tarjetaNorma(" in js and "tiraEnLinea(" not in js and "antetitulo" not in js, script
+    tira = re.search(r"function tiraEnLinea\(n\) \{.*?\n\}", app, re.S).group(0)
+    assert "title" not in tira
+    regla = re.search(r"^\.tira-linea \{([^}]*)\}", (WEB / "estilos.css").read_text(encoding="utf-8"), re.M).group(1)
+    for propiedad in ("white-space: nowrap", "overflow: hidden", "text-overflow: ellipsis"):
+        assert propiedad in regla
 
 
 def test_el_mosaico_es_uno_solo_y_explorar_no_repite_los_cuadrados():
