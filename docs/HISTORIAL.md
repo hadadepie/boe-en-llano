@@ -3,6 +3,11 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 07/12/2026
+**Action del 06/12 fallida y arreglada**: la ejecución programada falló (exit 128) en «Guardar los datos nuevos»: `alerta.indicadores` reescribe `alerta/alerta.html` (versionado, fuera de `datos/`) y `git pull --rebase` se negaba por cambios sin guardar. Arreglo: `git pull --rebase --autostash` en `.github/workflows/diario.yml` (7a370cb1). Relanzada a mano con «publicar»: éxito en ~30 min (`alerta/` ~5 min), commit de datos d5b5f1aa (50 ficheros) y GitHub Pages publicado con todo lo subido, incluidas las miniaturas (comprobado en la web publicada).
+
+**Portada: «En un vistazo» con miniaturas** (85bdbe68): franja con 6 miniaturas esquemáticas, sin cifras, que enlazan a cada tarjeta de `vistazo.html`. `vistazo.js` salta a la tarjeta del hash cuando aparece tras cargar los datos. Entrada del 7/12 en «Correcciones» de `como.html` (ea0676ef). Pruebas: 362 pasan, 17 se saltan.
+
 ## Hecho el 06/12/2026
 **Página «En un vistazo»** (`web/vistazo.html` + `vistazo.js`, maqueta): 6 infografías con cifras solo de `informe.json`,
 el índice y `umbrales.json`, con la misma lógica que las páginas de detalle: quién elige a quién; ley frente a

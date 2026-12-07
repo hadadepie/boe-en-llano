@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 06/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Llega
+Última actualización: 07/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Llega
 entero al arrancar solo si no pasa de ~6.000 caracteres: aquí, solo lo vivo. El resto, buscando por encabezado
 (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, seguridad, datos, repositorio, cadena de datos, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
@@ -18,15 +18,14 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Cada subida a GitHub, con el visto bueno de la autora. La Action guarda datos en `main` cada domingo: antes de subir,
   `git fetch` y, si hay commits suyos, `git pull --rebase`.
 - No saltarse bloqueos: congreso.es (403) e infoelectoral (Cloudflare); ver REFERENCIA, «Rarezas».
+- Lo que escriben los pasos de la Action fuera de `datos/` no se guarda (por eso `--autostash` en `diario.yml`).
 - Procesos largos, en PowerShell: la consola Bash de Claude Code se colgó con un `ls` (25/11/2026).
 - Al acabar una tarea, actualizar aquí solo lo vivo y llevar lo hecho a HISTORIAL.
 
 ## Dónde está todo
 
-- `main` al día en GitHub (06/12/2026, hasta «lo esencial» en tribunales). **GitHub Pages va por detrás**: lo subido desde el 29/11 (recorrido, correcciones
-  enlazadas, entrada en vigor calculada, dos capas, «La legislatura en pocas frases», «Con umbral fijo») sale con la
-  Action del domingo 6/12 o a mano con «Solo publicar». Será la primera que recalcule `alerta/`: mirar cuánto tarda.
-- 378 pruebas (361 pasan; 17 se saltan sin Node y corren en la Action).
+- `main` al día en GitHub y GitHub Pages ya al día (07/12/2026), incluidas las miniaturas de la portada.
+- 379 pruebas (362 pasan; 17 se saltan sin Node y corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo electoral frente a padrón; primer cruce, generales 2023) y
@@ -41,7 +40,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    - Fase 2 hecha (05/12/2026): «¿A quién obliga y quién la aplica?» en la ficha y el explicador «¿Quién decide qué?»
      (`guia.html#g-decide`, backlog 2.5). **Falta que la autora revise el explicador** (escrito a mano desde la
      Constitución, la Ley de Bases del Régimen Local y la de Haciendas Locales). **Siguiente: fase 3.**
-   - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Textos de las tarjetas aprobados por la autora (06/12/2026). Falta decidir si «En un vistazo» entra en el menú. Guía reordenada con «Cómo funciona» arriba. dinero.html y tribunales.html con «lo esencial» (06/12/2026). Siguiente: miniaturas en la portada. Pruebas: 361 pasan, 17 se saltan.
+   - Infografías: maqueta `vistazo.html` con 6 tarjetas y selector por temas de «¿Quién decide qué?» (06/12/2026). Textos de las tarjetas aprobados por la autora (06/12/2026). Falta decidir si «En un vistazo» entra en el menú y si se quita el `noindex` de `vistazo.html` (ahora la enlaza la portada). Guía reordenada con «Cómo funciona» arriba. dinero.html y tribunales.html con «lo esencial» (06/12/2026). Miniaturas en la portada hechas (07/12/2026). Pruebas: 362 pasan, 17 se saltan.
    - Fase 3: «¿Se ha desarrollado?» (plazos que pide la norma frente a lo que llegó, y evaluaciones oficiales).
    - Fase 4: la aplicación real (el paso 3 y la Comunidad de Madrid, backlog 3.1).
 2. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
