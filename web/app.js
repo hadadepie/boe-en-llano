@@ -180,6 +180,26 @@ function fechaDeLaNorma(titulo, rango) {
   return anio ? `${Number(m[2])} de ${m[3]} de ${anio}` : null;
 }
 
+// «del 1 al 5 de diciembre», «del 30 de noviembre al 5 de diciembre» o «el 5 de diciembre»; con el año si
+// no es el de la edición más reciente o si la semana va de un año a otro.
+function fechasDeLaSemana({ desde, hasta }) {
+  const conAnio = desde.slice(0, 4) !== hasta.slice(0, 4) || hasta.slice(0, 4) !== estado.indice.ediciones[0].hasta.slice(0, 4);
+  const dia = (iso) => Number(iso.slice(8));
+  const mes = (iso) => ` de ${MESES[Number(iso.slice(5, 7)) - 1]}`;
+  const anio = (iso) => (conAnio ? ` de ${iso.slice(0, 4)}` : "");
+  const fin = `${dia(hasta)}${mes(hasta)}${anio(hasta)}`;
+  if (desde === hasta) return `el ${fin}`;
+  const inicio = desde.slice(0, 7) === hasta.slice(0, 7) ? dia(desde)
+    : `${dia(desde)}${mes(desde)}${desde.slice(0, 4) !== hasta.slice(0, 4) ? anio(desde) : ""}`;
+  return `del ${inicio} al ${fin}`;
+}
+
+// «esta semana» solo si la edición vista es la más reciente; si no, sus fechas.
+const cuandoEdicion = () => {
+  const e = edicionActual();
+  return e.id === estado.indice.ediciones[0].id ? "esta semana" : fechasDeLaSemana(e);
+};
+
 function variable(nombre) {
   return getComputedStyle(document.documentElement).getPropertyValue(nombre).trim();
 }

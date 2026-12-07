@@ -248,10 +248,6 @@ select { max-width: 260px; }
 .informes .tarjeta-cifra .cifra-grande { font-family: var(--serif); font-size: 1.05rem; color: var(--tinta); margin-right: .3em; }
 .informes .tarjeta-cifra .cifra-enlace { color: var(--acento); font-weight: 600; white-space: nowrap; margin-left: .3em; }
 .titular-decision { margin: 4px 0 8px; font-size: .85rem; font-weight: 600; color: var(--tinta-2); }
-.informes-transparencia { margin: 6px 0 0; font-size: .8rem; color: var(--tinta-2); }
-.seguimiento-seccion { margin-top: 22px; }
-.en-cifras .seguimiento { grid-template-columns: 1fr; gap: 0; }
-.en-cifras .hecho-texto { font-size: .82rem; }
 .embudo-ancho { max-width: 460px; }
 
 /* La semana en datos */
@@ -507,7 +503,7 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .categorias-informe dd { margin: 0; }
 .tabla-legislatura .celda-titular { white-space: normal; min-width: 260px; max-width: 420px; }
 
-/* Qué ha pasado con normas anteriores (portada) */
+/* Qué ha pasado con normas anteriores (datos.html) */
 .seguimiento { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px 28px; }
 .hecho { padding: 10px 0 12px; border-top: 1px solid var(--linea); }
 .hecho-cabeza { display: flex; align-items: center; gap: 10px; margin: 0 0 4px; font-size: .8rem; color: var(--tinta-tenue); }
@@ -951,15 +947,9 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
   .esencial-imagen .vistazo-ejercicio { flex-basis: 100%; }
 }
 
-/* Portada: miniaturas de «En un vistazo» (índice de vistazo.html) */
-.vistazo-miniaturas { margin: 14px 0 0; }
-.vistazo-miniaturas .informes-titulo a { display: inline-flex; align-items: center; min-height: 32px; color: inherit; text-decoration: none; }
-.vistazo-miniaturas .informes-titulo a:hover, .vistazo-miniaturas .informes-titulo a:focus-visible { color: var(--acento); text-decoration: underline; }
-.vistazo-miniaturas-ayuda { margin: 0; color: var(--tinta-2); font-size: .85rem; }
-.vistazo-miniaturas ul { list-style: none; margin: 4px 0 0; padding: 0; font-size: .85rem; line-height: 2; }
-.vistazo-miniaturas li { display: inline; }
-.vistazo-miniaturas li:not(:last-child)::after { content: " · "; content: " · " / ""; color: var(--tinta-tenue); }
-.vistazo-miniaturas a:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+/* Portada: enlace a «En un vistazo» (vistazo.html) */
+.vistazo-miniaturas { margin: 14px 0 0; font-size: .9rem; font-weight: 600; }
+.vistazo-miniaturas a { display: inline-flex; align-items: center; min-height: 44px; }
 
 /* ======================================================================
    Rediseño móvil: cabecera de una fila (52 px, no fija), pastilla y «Menú»
@@ -1027,11 +1017,9 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
   .en-cifras .mas-detalle, .mas-alla .mas-detalle { margin: 2px 0 0; }
   .en-cifras .mas-detalle > summary, .mas-alla .mas-detalle > summary { padding: 6px 0; font-size: .88rem; }
   .en-cifras .fuente, .mas-alla .fuente { margin-top: 2px; font-size: .76rem; line-height: 1.35; }
-  .seguimiento-seccion { margin-top: 14px; }
-  .mas-alla { margin-top: 18px; }
+  .mas-alla { margin-top: 8px; }
   .informes li a { padding: 5px 0; font-size: .8rem; }
   .informes .tarjeta-cifra .cifra-grande { font-size: .95rem; }
-  .informes-transparencia { font-size: .76rem; line-height: 1.35; }
   body:has(#portada) .pie { font-size: .78rem; line-height: 1.4; padding-bottom: 20px; }
   body:has(#portada) .pie p { margin: 0 0 8px; }
 }

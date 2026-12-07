@@ -23,12 +23,12 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=ba22c67054">
+  <link rel="stylesheet" href="estilos.css?v=7637512f13">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="menu.js?v=b3d60fa705" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
-  <script src="app.js?v=5c61bc3774" defer></script>
-  <script src="explorar.js?v=f59791c77e" defer></script>
+  <script src="app.js?v=79f5df2851" defer></script>
+  <script src="explorar.js?v=0f33d125f0" defer></script>
 </head>
 <body>
   <a class="saltar" href="#datos">Saltar a los datos</a>
@@ -127,6 +127,19 @@
         <div class="desplazable"><table id="tabla-dias"></table></div>
       </details>
       <p class="como-calcula"><a href="como.html#fuentes">De dónde salen los datos</a></p>
+    </section>
+
+    <section id="seguimiento-seccion" class="bloque-periodico" aria-labelledby="t-seguimiento" hidden>
+      <h2 id="t-seguimiento" class="titulillo">Qué ha pasado con normas anteriores</h2>
+      <div class="esencial"><p id="seguimiento-esencial" class="esencial-texto"></p></div>
+      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> que una norma se cambie no significa que estuviera mal; muchas se ajustan cada año o cuando cambian las circunstancias.</p>
+      <details class="mas-detalle">
+        <summary>Más detalle: la lista</summary>
+        <p class="nota">Lo que pasó en estos días a normas ya publicadas (desde el 17 de agosto de 2023): votaciones del Congreso y cambios que registra el BOE.</p>
+        <ul id="seguimiento" class="seguimiento"></ul>
+        <p class="como-calcula"><a href="como.html#portada">Cómo se calcula</a></p>
+      </details>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, legislación consolidada</a> y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, votaciones</a>, datos abiertos.</p>
     </section>
 
     <section class="bloque-periodico" aria-labelledby="normas">

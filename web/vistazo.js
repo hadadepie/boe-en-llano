@@ -47,7 +47,7 @@ function pintarVistazo(I) {
 function mostrarTarjeta(id, indice, visible) {
   $(id).hidden = !visible;
   $(indice).hidden = !visible;
-  // Si se llegó con #id (p. ej. desde las miniaturas de la portada), la tarjeta aún estaba oculta: saltar ahora.
+  // Si se llegó con #id (un enlace directo a la tarjeta), la tarjeta aún estaba oculta: saltar ahora.
   if (visible && location.hash === `#${id}`) $(id).scrollIntoView();
 }
 

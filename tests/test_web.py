@@ -140,21 +140,16 @@ def test_vistazo_es_una_maqueta_fuera_de_la_navegacion():
     html = (WEB / "vistazo.html").read_text(encoding="utf-8")
     assert re.search(r'src="vistazo\.js\?v=\w+"', html)
     assert '<meta name="robots" content="noindex">' in html
-    # La portada lo enlaza solo desde su franja de miniaturas, no desde el menú.
+    # La portada lo enlaza solo desde su línea al final, no desde el menú.
     en_menu = [p.name for p in PAGINAS if p.name != "vistazo.html"
-               and 'href="vistazo.html"' in re.sub(r'<nav class="vistazo-miniaturas".*?</nav>', "", p.read_text(encoding="utf-8"), flags=re.S)]
+               and 'href="vistazo.html"' in re.sub(r'<p class="vistazo-miniaturas">.*?</p>', "", p.read_text(encoding="utf-8"), flags=re.S)]
     assert not en_menu, en_menu
     assert 'href="vistazo.html"' not in html
 
 
-def test_portada_enlaza_las_seis_tarjetas_de_vistazo():
-    """La franja de miniaturas de la portada enlaza a las seis anclas, y todas existen como id en vistazo.html."""
+def test_portada_enlaza_a_vistazo_en_una_linea():
     index = (WEB / "index.html").read_text(encoding="utf-8")
-    vistazo = (WEB / "vistazo.html").read_text(encoding="utf-8")
-    ids = ["v-elige", "v-ley", "v-decide", "v-dinero", "v-tribunales", "v-umbral"]
-    for i in ids:
-        assert f'href="vistazo.html#{i}"' in index, i
-        assert f'id="{i}"' in vistazo, i
+    assert '<a href="vistazo.html">En un vistazo: lo esencial, en imágenes →</a>' in index
 
 
 def test_vistazo_tiene_las_seis_tarjetas_con_indice():
@@ -340,18 +335,19 @@ def test_cada_pagina_tiene_un_solo_h1_y_la_linea_de_principios():
 
 
 def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
-    """Rediseño móvil: cifra de la semana, cuadrados, destacadas, bienvenida, «¿Quién decidió?», seguimiento y, al
+    """Rediseño móvil: cifra de la semana, cuadrados, destacadas, bienvenida, «¿Quién decidió?» y, al
     final, lo que va más allá de la semana. El buscador solo se ve si se llega con ?q= y ningún aviso se pierde."""
     html = (WEB / "index.html").read_text(encoding="utf-8")
     orden = ['id="titular-semana"', 'id="semana-resumen"', 'id="mosaico"', 'id="destacadas"', 'id="bienvenida"', 'id="t-decisiones"',
-             'id="t-seguimiento"', 'id="t-mas-alla"', 'id="informes-lista"', 'id="informes-capas"', 'class="vistazo-miniaturas"']
+             'id="t-mas-alla"', 'id="informes-lista"', 'id="informes-capas"', 'class="vistazo-miniaturas"']
     posiciones = [html.index(x) for x in orden]
     assert posiciones == sorted(posiciones)
     assert re.search(r'<form id="buscador"[^>]*\shidden>', html)
     salto = re.search(r'class="saltar" href="#([\w-]+)"', html).group(1)
     assert f'id="{salto}"' in html
-    assert html.count('class="no-dice"') == 3
-    assert "<svg" not in re.search(r'<nav class="vistazo-miniaturas".*?</nav>', html, re.S).group(0)
+    assert html.count('class="no-dice"') == 2
+    datos = (WEB / "datos.html").read_text(encoding="utf-8")
+    assert "t-seguimiento" not in html and datos.index('id="t-seguimiento"') < datos.index('id="normas"')
     js = (WEB / "portada.js").read_text(encoding="utf-8")
     assert '$("buscador").hidden = false' in js and "tiraEnLinea(n) || lineaDecision(n)" in js and "etiquetas(n)" in js
 

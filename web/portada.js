@@ -1,6 +1,6 @@
 /* El BOE en llano — portada (index.html): primero la semana (cifra, cuadrados por tema y las normas
-   destacadas), «¿Quién decidió?», qué ha pasado con normas anteriores y, al final, enlaces a lo de
-   toda la legislatura. El embudo y «La semana en datos» están en «Explorar». Usa lo común de app.js. */
+   destacadas), «¿Quién decidió?» y, al final, enlaces a lo de toda la legislatura. El embudo,
+   «La semana en datos» y qué ha pasado con normas anteriores están en «Explorar». Usa lo común de app.js. */
 
 "use strict";
 
@@ -38,27 +38,12 @@ function lineaDecision(n) {
 
 // ---------- La semana: titular, cuadrados y normas destacadas ----------
 
-// «del 1 al 5 de diciembre», «del 30 de noviembre al 5 de diciembre» o «el 5 de diciembre»; con el año si
-// no es el de la edición más reciente o si la semana va de un año a otro.
-function fechasDeLaSemana({ desde, hasta }) {
-  const conAnio = desde.slice(0, 4) !== hasta.slice(0, 4) || hasta.slice(0, 4) !== estado.indice.ediciones[0].hasta.slice(0, 4);
-  const dia = (iso) => Number(iso.slice(8));
-  const mes = (iso) => ` de ${MESES[Number(iso.slice(5, 7)) - 1]}`;
-  const anio = (iso) => (conAnio ? ` de ${iso.slice(0, 4)}` : "");
-  const fin = `${dia(hasta)}${mes(hasta)}${anio(hasta)}`;
-  if (desde === hasta) return `el ${fin}`;
-  const inicio = desde.slice(0, 7) === hasta.slice(0, 7) ? dia(desde)
-    : `${dia(desde)}${mes(desde)}${desde.slice(0, 4) !== hasta.slice(0, 4) ? anio(desde) : ""}`;
-  return `del ${inicio} al ${fin}`;
-}
-
 function pintarSemana() {
   const e = edicionActual();
   const normas = estado.normas;
   const total = e.resumen.total_publicaciones;
   const directas = normas.filter((n) => n.impacto === "Directo").length;
-  const cuando = e.id === estado.indice.ediciones[0].id ? "esta semana" : fechasDeLaSemana(e);
-  $("titular-semana").textContent = `${plural(normas.length, "norma", "normas")} ${cuando}. ` +
+  $("titular-semana").textContent = `${plural(normas.length, "norma", "normas")} ${cuandoEdicion()}. ` +
     `${directas ? plural(directas, "afecta", "afectan") : "Ninguna afecta"} a mucha gente`;
   $("semana-resumen").textContent = `De ${plural(total, "publicación", "publicaciones")} del BOE.` +
     (normas.length ? " Toca un cuadrado para leer su ficha." : "") + " «A quién afecta» es una estimación.";
@@ -90,7 +75,7 @@ function pintarDestacadas() {
   $("t-destacadas").textContent = titulo;
   $("t-destacadas").hidden = !destacadas.length;
   $("destacadas").replaceChildren(...(destacadas.length ? destacadas.map(tarjetaNorma)
-    : [el("p", { clase: "ayuda", texto: "Esta semana no hay normas que afecten a la ciudadanía o a grupos concretos: todo es gestión interna." })]));
+    : [el("p", { clase: "ayuda", texto: `${mayusculaInicial(cuandoEdicion())} no hay normas que afecten a la ciudadanía o a grupos concretos: todo es gestión interna.` })]));
   $("destacadas-enlaces").replaceChildren(...[
     directas > NUM_DESTACADAS ? el("a", { href: urlExplorar("impacto", "Directo"), texto: `Ver las ${miles(directas)} que afectan a mucha gente →` }) : null,
     normas.length ? el("a", { href: urlExplorar(), texto: normas.length === 1 ? "Ver la norma con filtros →" : `Ver las ${miles(normas.length)} con filtros →` }) : null,
@@ -114,28 +99,25 @@ function pintarCifrasLegislatura() {
   const L = (estado.indice.legislatura || {}).resumen;
   const tarjetas = [
     tarjetaCifra("legislatura.html#informe", plural(C.leyes, "ley", "leyes"),
-      `aprobaron las Cortes. En el mismo tiempo, el Gobierno aprobó ${plural(C.rdl, "real decreto-ley", "reales decretos-ley")} y ${plural(C.rd, "real decreto", "reales decretos")}.`,
+      `de las Cortes; del Gobierno, ${plural(C.rdl, "real decreto-ley", "reales decretos-ley")} y ${plural(C.rd, "real decreto", "reales decretos")}.`,
       "Quién decidió"),
   ];
   if (L) {
-    const t = C.tramitados;
-    const tram = t.n ? ` ${plural(t.n, "se tramitó", "se tramitaron")} además como ley; ` +
-      (t.caducados === t.n ? "esa tramitación caducó." : `${plural(t.caducados, "tramitación caducó", "tramitaciones caducaron")}.`) : "";
     const sinVoto = decretosSinVotacion(estado.indice);
     const pendientes = !sinVoto ? "" : sinVoto === 1 ? " De otro aún no hay votación publicada." : ` De otros ${miles(sinVoto)} aún no hay votación publicada.`;
     tarjetas.push(tarjetaCifra("legislatura.html#legislatura", `${miles(L.convalidado)} convalidados`,
-      `de los reales decretos-ley votados en el Congreso; ${miles(L.derogado)} derogados.${pendientes}${tram}`, "Los decretos-ley"));
+      `de los reales decretos-ley votados en el Congreso; ${miles(L.derogado)} derogados.${pendientes}`, "Los decretos-ley"));
   }
   if (C.leyes_presupuestos === 0) {
     tarjetas.push(tarjetaCifra("dinero.html", "Ninguna ley de Presupuestos",
-      "en toda la legislatura: siguieron prorrogados los de 2023. De dónde sale el dinero y a dónde va.", "El dinero público"));
+      "en la legislatura: siguieron prorrogados los de 2023.", "El dinero público"));
   } else {
     tarjetas.push(tarjetaCifra("dinero.html", "El dinero", "de dónde sale el dinero público y a dónde va.", "El dinero público"));
   }
   const tc = C.sentencias_tc;
   tarjetas.push(tc.sentencias
     ? tarjetaCifra("tribunales.html", plural(tc.nulidad, "vez", "veces"),
-      `declaró el Constitucional la nulidad, en todo o en parte, de lo juzgado en sus ${miles(tc.sentencias)} sentencias sobre normas.`, "Los tribunales")
+      `declaró el Constitucional la nulidad, total o parcial, de lo juzgado en ${plural(tc.sentencias, "sentencia", "sentencias")} sobre normas.`, "Los tribunales")
     : tarjetaCifra("tribunales.html", "Los tribunales", "qué normas se recurren y qué decidió el Constitucional.", "Los tribunales"));
   $("t-informes").textContent = `La legislatura en cifras, desde el ${fechaMedia(C.desde)}`;
   $("informes-lista").replaceChildren(...tarjetas);
@@ -184,7 +166,7 @@ function pintarDecisiones() {
 // si hay, decretos-ley pendientes), con los textos de DECISION. La lista entera va en «Más detalle».
 function pintarDecisionesEsencial(normas, filas) {
   if (!normas.length) {
-    $("decisiones-esencial").textContent = "Esta semana todavía no hay normas generales publicadas.";
+    $("decisiones-esencial").textContent = `${mayusculaInicial(cuandoEdicion())}${cuandoEdicion() === "esta semana" ? " todavía" : ""} no hay normas generales publicadas.`;
     return;
   }
   const fila = (d) => filas.find((f) => f.d === d);
@@ -194,109 +176,6 @@ function pintarDecisionesEsencial(normas, filas) {
     `De las ${miles(normas.length)} normas generales de la semana, ${frase(votada)}` +
     (gobierno ? ` y ${frase(gobierno)}.` : ".") +
     (pendiente ? ` Además, ${frase(pendiente)}.` : "");
-}
-
-// ---------- Qué ha pasado con normas anteriores ----------
-// Lo repetido se agrupa («La Diputación Permanente convalidó 7 decretos-ley» y la lista
-// de títulos al desplegar) y solo se ven MAX_SEGUIMIENTO elementos; el resto, tras «Ver todos».
-
-const MAX_SEGUIMIENTO = 4;
-const seguimientoEstado = { todos: false };
-
-function enlaceHecho(h) {
-  // Si la norma está en nuestros datos, se abre su ficha; si no, el texto oficial en el BOE.
-  const enlace = h.en_web
-    ? enlaceNorma({ id: h.id, titular: h.titular, titulo: h.titular }, "titular-lista", [h.titular])
-    : enlaceBoe(h.id, h.titular);
-  enlace.classList.add("titular-lista");
-  return enlace;
-}
-
-function agruparSeguimiento(hechos) {
-  // Votaciones de la Diputación Permanente (mismo órgano y mismo verbo): se juntan si son 3 o más.
-  const clave = (h) => {
-    const m = h.texto.match(/^La Diputación Permanente del Congreso (convalidó|derogó) /);
-    return m ? `${h.tipo}|${m[1]}` : null;
-  };
-  const grupos = new Map();
-  for (const h of hechos) {
-    const k = clave(h);
-    if (k) grupos.set(k, [...(grupos.get(k) || []), h]);
-  }
-  const elementos = [];
-  const yaPuestos = new Set();
-  for (const h of hechos) {
-    const k = clave(h);
-    if (k && grupos.get(k).length >= 3) {
-      if (yaPuestos.has(k)) continue;
-      yaPuestos.add(k);
-      const g = grupos.get(k);
-      const fechas = g.map((x) => x.fecha).sort();
-      elementos.push({ grupo: g, tipo: h.tipo, etiqueta: h.etiqueta, verbo: k.split("|")[1],
-        fecha: fechas[0], hasta: fechas[fechas.length - 1] });
-    } else {
-      elementos.push({ hecho: h });
-    }
-  }
-  return elementos;
-}
-
-function elementoSeguimiento(e) {
-  if (e.hecho) {
-    const h = e.hecho;
-    return el("li", { clase: "hecho" },
-      el("p", { clase: "hecho-cabeza" },
-        el("span", { clase: `hecho-etiqueta hecho-${h.tipo}`, texto: h.etiqueta }),
-        el("span", { clase: "hecho-fecha", texto: fechaMedia(h.fecha) })),
-      enlaceHecho(h),
-      el("p", { clase: "hecho-texto", texto: `${h.texto} Publicada el ${fechaMedia(h.publicada)}.` }));
-  }
-  const n = e.grupo.length;
-  return el("li", { clase: "hecho hecho-grupo" },
-    el("p", { clase: "hecho-cabeza" },
-      el("span", { clase: `hecho-etiqueta hecho-${e.tipo}`, texto: e.etiqueta }),
-      el("span", { clase: "hecho-fecha", texto: e.fecha === e.hasta ? fechaMedia(e.fecha) : `del ${fechaMedia(e.fecha)} al ${fechaMedia(e.hasta)}` })),
-    el("p", { clase: "hecho-resumen", texto: `La Diputación Permanente del Congreso ${e.verbo} ${n} reales decretos-ley.` }),
-    el("details", { clase: "hecho-lista" }, el("summary", { texto: `Ver los ${n}` }),
-      el("ul", {}, ...e.grupo.map((h) => el("li", {}, enlaceHecho(h))))));
-}
-
-// Lo esencial: cuántas novedades y de qué tipo (la etiqueta de cada hecho); la lista va en «Más detalle».
-const ETIQUETA_ESENCIAL = {
-  Modificada: ["modificada", "modificadas"], Derogada: ["derogada", "derogadas"],
-  "Sin efecto": ["dejada sin efecto", "dejadas sin efecto"],
-  Convalidado: ["decreto-ley convalidado", "decretos-ley convalidados"], Derogado: ["decreto-ley derogado", "decretos-ley derogados"],
-};
-function pintarSeguimientoEsencial(hechos) {
-  const cuentas = new Map();
-  for (const h of hechos) cuentas.set(h.etiqueta, (cuentas.get(h.etiqueta) || 0) + 1);
-  const partes = [...cuentas].map(([etiqueta, n]) => {
-    const [uno, varios] = ETIQUETA_ESENCIAL[etiqueta] || [etiqueta.toLowerCase(), etiqueta.toLowerCase()];
-    return plural(n, uno, varios);
-  });
-  $("seguimiento-esencial").textContent =
-    `Esta semana, el BOE y el Congreso registran ${plural(hechos.length, "novedad", "novedades")} sobre normas ya publicadas: ${partes.length > 1 ? `${partes.slice(0, -1).join(", ")} y ${partes.at(-1)}` : partes[0]}.`;
-}
-
-function pintarSeguimiento() {
-  const hechos = edicionActual().seguimiento || [];
-  $("seguimiento-seccion").hidden = hechos.length === 0;
-  if (hechos.length) pintarSeguimientoEsencial(hechos);
-  const elementos = agruparSeguimiento(hechos).map((e) => ({ e, nodo: elementoSeguimiento(e) }));
-  const lista = $("seguimiento");
-  seguimientoEstado.todos = false;
-  const boton = el("button", { type: "button", clase: "ver-todos", "aria-controls": "seguimiento" });
-  const aplicar = () => {
-    elementos.forEach(({ nodo }, i) => { nodo.hidden = !seguimientoEstado.todos && i >= MAX_SEGUIMIENTO; });
-    boton.textContent = seguimientoEstado.todos ? "Ver menos" : `Ver todos (${elementos.length})`;
-    boton.setAttribute("aria-expanded", String(seguimientoEstado.todos));
-  };
-  boton.addEventListener("click", () => { seguimientoEstado.todos = !seguimientoEstado.todos; aplicar(); });
-  lista.replaceChildren(...elementos.map(({ nodo }) => nodo));
-  aplicar();
-  const anterior = $("seguimiento-seccion").querySelector(".ver-todos");
-  if (anterior) anterior.remove();
-  if (elementos.length > MAX_SEGUIMIENTO) lista.after(boton);
 }
 
 // ---------- Buscador ----------
@@ -402,7 +281,6 @@ window.PAGINA = {
     pintarSemana();
     pintarDestacadas();
     pintarDecisiones();
-    pintarSeguimiento();
     pintarCifrasLegislatura();
   },
 };
