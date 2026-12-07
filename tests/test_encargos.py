@@ -156,8 +156,7 @@ def test_revisados_coinciden_con_candidatos():
     kc, kr = [c["clave"] for c in cand], [r["clave"] for r in rev]
     assert len(kc) == len(set(kc)) and len(kr) == len(set(kr))
     assert set(kr) <= set(kc)  # sin revisados huérfanos
-    # Candidatas nuevas pendientes de decisión de la autora (quitar de aquí al decidirlas).
-    assert set(kc) - set(kr) <= {"ea812d5294", "c1315422b6", "de6bbb3055"}
+    assert set(kc) == set(kr)
     assert all(isinstance(r["revisada"], bool) for r in rev)
 
 
@@ -229,3 +228,24 @@ def test_entrada_en_vigor_con_salvedades_no_se_puede_fechar():
         "texto": "1. Entra en vigor el día siguiente al de su publicación.\n2. El libro primero entra el 1 de enero de 2025."}})
     v = vencimiento(_plazo("seis meses", "la entrada en vigor de esta ley"), n)
     assert v["vence"] is None and v["vence_motivo"] == "la entrada en vigor no se puede fechar"
+
+
+def test_respaldo_fecha_vigencia_del_boe():
+    n = dict(NORMA, fecha_vigencia="2025-12-10", textos_oficiales={"entrada_en_vigor": {
+        "texto": "1. Entra en vigor el día siguiente al de su publicación.\n2. El libro primero entra el 1 de enero de 2025."}})
+    v = vencimiento(_plazo("seis meses", "la entrada en vigor de esta ley"), n)
+    assert (v["inicio"], v["inicio_fuente"], v["vence"], v["vence_aprox"]) == ("2025-12-10", "fecha_vigencia_boe", "2026-06-10", True)
+    assert v["inicio_regla"] == "entrada en vigor según el BOE (fecha de vigencia)"
+    # con «de esta disposición» no se aplica el respaldo
+    assert vencimiento(_plazo("seis meses", "la entrada en vigor de esta disposición"), n)["vence"] is None
+    assert vencimiento(_plazo("seis meses", "la entrada en vigor de la presente ley"), NORMA)["inicio_fuente"] == "frase"
+
+
+def test_a_partir_de_guarda_desde_fecha_y_no_vence():
+    c = _frases("Artículo 1. X.\nTranscurridos tres años desde la aprobación del presente real decreto-ley, el Gobierno "
+                "deberá presentar un informe.", "plazo")[0]
+    assert c["sentido"] == "a_partir_de"
+    v = vencimiento(c, NORMA)
+    assert (v["desde_fecha"], v["vence"], v["vence_motivo"], v["vence_aprox"]) == ("2028-12-03", None, "a partir de", True)
+    m = _frases("Artículo 1. X.\nEl Gobierno aprobará en el plazo de seis meses el reglamento.", "plazo")[0]
+    assert m["sentido"] == "maximo"

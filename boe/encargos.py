@@ -229,6 +229,8 @@ def candidatas_de_texto(texto):
                 resultado.append({
                     "lugar": lugar, "frase": frase, "tipo": tipo, "plazo_texto": plazo, "desde_texto": desde,
                     "desde_tipo": desde_tipo, "alcance": alcance,
+                    **({"sentido": "a_partir_de" if _PLAZO_TRANSCURRIDO.search(frase) and not _PLAZO.search(frase)
+                        else "maximo"} if tipo == "plazo" else {}),
                     "condicional": bool(_CONDICIONAL.match(frase)),
                     "en_texto_modificado": cita,
                     "norma_modificada": norma_mod if cita else None})
@@ -310,12 +312,19 @@ def vencimiento(c, norma):
     """{inicio, inicio_regla, vence, vence_motivo} de una candidata de plazo, según el texto y los datos de la norma."""
     from boe.exportar import vigencia_desde_frase
 
-    def res(inicio=None, regla=None, motivo=None):
-        vence = None
+    def res(inicio=None, regla=None, motivo=None, fuente=None):
+        fecha = None
         if inicio:
-            vence, motivo = sumar_plazo(inicio, c["plazo_texto"])
-        return {"inicio": inicio, "inicio_regla": regla if inicio else None, "vence": vence,
-                "vence_motivo": motivo if vence is None else None}
+            fecha, motivo = sumar_plazo(inicio, c["plazo_texto"])
+        a_partir = c.get("sentido") == "a_partir_de" and fecha is not None
+        out = {"inicio": inicio, "inicio_regla": regla if inicio else None,
+               "inicio_fuente": fuente if inicio else None}
+        if a_partir:  # «transcurridos…»: la fecha es el punto desde el que se puede hacer el encargo, no un plazo máximo
+            out.update({"desde_fecha": fecha, "vence": None, "vence_motivo": "a partir de", "vence_aprox": True})
+        else:
+            out.update({"vence": fecha, "vence_motivo": motivo if fecha is None else None,
+                        "vence_aprox": fecha is not None})
+        return out
 
     desde = re.sub(r"\s+", " ", c.get("desde_texto") or "").strip()
     if not desde:
@@ -325,15 +334,19 @@ def vencimiento(c, norma):
         frase = ((norma.get("textos_oficiales") or {}).get("entrada_en_vigor") or {}).get("texto")
         v = vigencia_desde_frase(frase, publicada)
         if v:
-            return res(v["fecha"], f"entrada en vigor: {v['fecha']}")
+            return res(v["fecha"], f"entrada en vigor: {v['fecha']}", fuente="frase")
+        if norma.get("fecha_vigencia") and not re.search(r"esta\s+disposici", desde, re.IGNORECASE):
+            return res(norma["fecha_vigencia"], "entrada en vigor según el BOE (fecha de vigencia)",
+                       fuente="fecha_vigencia_boe")
         return res(motivo="la entrada en vigor no se puede fechar")
     m = _INI_PUBLICACION.match(desde)
     if m and publicada:
         if m.group(1):
-            return res((date.fromisoformat(publicada) + timedelta(days=1)).isoformat(), "día siguiente a la publicación")
-        return res(publicada, "publicación en el BOE")
+            return res((date.fromisoformat(publicada) + timedelta(days=1)).isoformat(), "día siguiente a la publicación", fuente="frase")
+        return res(publicada, "publicación en el BOE", fuente="frase")
     if _INI_APROBACION.match(desde) and norma.get("fecha_disposicion"):
-        return res(norma["fecha_disposicion"], "aprobación de la ley (fecha de la disposición)")
+        return res(norma["fecha_disposicion"], "aprobación de la ley (fecha de la disposición)",
+                   fuente="frase")
     return res(motivo=f"cuenta desde otro hecho: {desde}")
 
 
@@ -383,6 +396,9 @@ def main():
     con_vence = [c for c in plazos if c["vence"]]
     print(f"Plazos con fecha de vencimiento: {len(con_vence)} de {len(plazos)}; "
           f"vencidos a {hoy}: {sum(c['vence'] < hoy for c in con_vence)}")
+    print(f"Entrada en vigor tomada de fecha_vigencia del BOE: "
+          f"{sum(c.get('inicio_fuente') == 'fecha_vigencia_boe' for c in plazos)}; "
+          f"a_partir_de con desde_fecha: {sum(bool(c.get('desde_fecha')) for c in plazos)}")
     print("vence_motivo (sin fecha): " + "; ".join(
         f"{k}={v}" for k, v in Counter(c["vence_motivo"] for c in plazos if not c["vence"]).most_common()))
     claves = Counter(c["clave"] for c in candidatas)
