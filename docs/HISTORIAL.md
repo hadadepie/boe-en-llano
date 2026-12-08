@@ -5,6 +5,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 ## Hecho el 08/12/2026
 
+**Análisis de claridad y gráficos contrastado** (`44c27755`): propuestas al backlog, sección 1d; cinco inconsistencias comprobadas en local, a «Pendientes de corrección» de ESTADO. Sin cambios en la web.
+
 **Publicado el 08/12/2026** (hasta `421b5ace`): las dos ejecuciones de la Action sobre `e81f7dec` fallaron; la de `421b5ace` terminó bien y publicó la web. Donde una entrada de ese día diga «sin publicar», ya está publicado.
 
 **Dos gráficos corregidos (commit `70d15b39`, subido el 08/12/2026)**: en «Con umbral fijo», las reformas electorales a menos de un año salen en naranja (14), con nota, y la etiqueta dice «A menos de un año» / «Ninguna en el último año»; en «La legislatura», nota «72 de los 76» bajo decretos-ley por tema (faltan los RDL 42–45/2026; `boe.legislatura` no vuelve a consultar tras la disolución salvo con `--rehacer`). Entrada en «Correcciones», aprobada por la autora. 478 pruebas pasan y 23 se omiten; comprobado en local.
