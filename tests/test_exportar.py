@@ -493,6 +493,30 @@ def test_vigencia_desde_frase_solo_en_los_casos_sin_interpretacion():
         assert exportar.vigencia_desde_frase(frase, "2026-01-10") is None, frase
 
 
+def test_vigencia_desde_frase_primer_dia_del_mes_siguiente():
+    boe = "al de su publicación en el «Boletín Oficial del Estado»"
+    orden = f"La presente orden entrará en vigor el día primero del mes siguiente {boe}."
+    assert exportar.vigencia_desde_frase(orden, "2025-05-07") == {"fecha": "2025-06-01", "regla": "mes_siguiente", "frase": orden}
+    primer = f"La presente orden entrará en vigor el primer día del mes siguiente {boe}."
+    assert exportar.vigencia_desde_frase(primer, "2023-12-28")["fecha"] == "2024-01-01"  # diciembre pasa de año
+    assert exportar.vigencia_desde_frase(primer, "2024-11-30")["fecha"] == "2024-12-01"
+    # No se calcula: salvedades, varias fechas u otro boletín.
+    for frase in (f"{orden} No obstante lo anterior, el artículo 2 entrará en vigor el 1 de enero de 2027.",
+                  f"{orden} Los artículos 2 y 3 entrarán en vigor a los veinte días.",
+                  f"{orden} El artículo 2 será aplicable desde el 1 de enero de 2027.",
+                  f"{orden} El artículo 2 será aplicable desde el 1.º de enero.",
+                  f"{orden} El artículo 2 será aplicable desde el uno de enero.",
+                  f"{orden} El artículo 2 será aplicable desde el primero de enero.",
+                  f"{orden} El artículo 2 lo hará a los seis meses.",
+                  f"{orden[:-1]}, y el artículo 2 lo hará a los seis meses.",
+                  f"El artículo 2 lo hará a los seis meses y el resto entrará en vigor el primer día del mes siguiente {boe}.",
+                  "Lo dispuesto en esta ley entrará en vigor el primer día del mes siguiente al de su publicación en el "
+                  "«Boletín Oficial de la Comunidad de Madrid».",
+                  "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Canarias», "
+                  "con efectos desde el día 1 de octubre de 2024."):
+        assert exportar.vigencia_desde_frase(frase, "2025-05-07") is None, frase
+
+
 def test_competencias_van_en_el_detalle_y_no_en_la_semana():
     competencias = {"a_quien": {"valor": "general", "texto": "A quien esté en la situación que regula", "motivo": "m"},
                     "quien_aplica": {"valor": "estado", "texto": "El Estado", "motivo": "m"}}

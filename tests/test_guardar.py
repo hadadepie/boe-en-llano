@@ -29,6 +29,26 @@ def test_metadatos_de_xml():
     assert meta["materias"] == ["Ceuta", "Subvenciones"]
 
 
+def test_fecha_vigencia_imposible_queda_sin_dato():
+    def vigencia(valor, publicada="20241114"):
+        xml = XML_MINI.replace("<fecha_vigencia/>", f"<fecha_vigencia>{valor}</fecha_vigencia>")
+        xml = xml.replace("<fecha_publicacion>20261120<", f"<fecha_publicacion>{publicada}<")
+        return guardar.metadatos_de_xml(xml)["fecha_vigencia"]
+
+    # Los dos casos reales del XML del BOE: no se corrigen dígitos.
+    assert vigencia("24241001") is None
+    assert vigencia("00250601", "20250507") is None
+    # Límites: 1900 y justo 20 años después valen.
+    assert vigencia("18991231") is None
+    assert vigencia("19000101") == "1900-01-01"
+    assert vigencia("20441114") == "2044-11-14"
+    assert vigencia("20441115") is None
+    assert vigencia("19000101", "") == "1900-01-01"  # sin fecha de publicación, solo el límite inferior
+    # Las demás fechas no cambian.
+    xml = XML_MINI.replace("<fecha_disposicion>20261118<", "<fecha_disposicion>18890724<")
+    assert guardar.metadatos_de_xml(xml)["fecha_disposicion"] == "1889-07-24"
+
+
 def test_texto_de_xml_usa_solo_el_texto_principal():
     texto = guardar.texto_de_xml(XML_MINI)
     assert texto == "Primer párrafo con negrita.\nSegundo párrafo."

@@ -73,6 +73,17 @@ def _fecha(valor):
     return f"{valor[:4]}-{valor[4:6]}-{valor[6:]}"
 
 
+def _fecha_vigencia(valor, publicacion):
+    """Como `_fecha`, pero sin las fechas imposibles que trae a veces el XML del BOE («24241001», «00250601»):
+    año anterior a 1900 o más de 20 años después de la publicación. No se corrigen: quedan sin dato."""
+    fecha = _fecha(valor)
+    if not fecha or valor[:4] < "1900":
+        return None
+    if publicacion and len(publicacion) == 8 and valor > f"{int(publicacion[:4]) + 20}{publicacion[4:]}":
+        return None
+    return fecha
+
+
 def metadatos_de_xml(xml):
     """Extrae del XML de una norma los metadatos que usaremos para clasificar."""
     raiz = ET.fromstring(xml)
@@ -83,7 +94,7 @@ def metadatos_de_xml(xml):
         "origen_legislativo": _texto(meta, "origen_legislativo"),  # Estatal / Autonómico
         "numero_oficial": _texto(meta, "numero_oficial"),
         "fecha_disposicion": _fecha(_texto(meta, "fecha_disposicion")),
-        "fecha_vigencia": _fecha(_texto(meta, "fecha_vigencia")),
+        "fecha_vigencia": _fecha_vigencia(_texto(meta, "fecha_vigencia"), _texto(meta, "fecha_publicacion")),
         "url_eli": _texto(meta, "url_eli"),
         "materias": [m.text.strip() for m in raiz.findall("analisis/materias/materia") if m.text],
         "cambia": cambia_de_raiz(raiz),
