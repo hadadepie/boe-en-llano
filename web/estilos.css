@@ -731,11 +731,15 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .tira-destacada .tira:not(.tira-compacta) .paso::before { top: 13px; left: 28px; }
 .tira-destacada .paso-texto { font-size: .86rem; }
 .detalle-rotulo { margin: 14px 0 4px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-tenue); }
-/* Una sola línea; «contain» evita que su ancho sin partir ensanche la columna, y «position» retiene el texto para lectores. */
-.tira-linea { display: block; position: relative; contain: inline-size; margin-top: 4px; font-size: .76rem; line-height: 1.6; color: var(--tinta-2);
+/* Una sola línea; «contain» evita que su ancho sin partir ensanche la columna, y «position» retiene el texto para lectores.
+   Los tramos recortables parten de ancho 0 y crecen hasta el suyo: solo los fijos pueden forzar otra línea. */
+.tira-linea { display: flex; flex-wrap: wrap; align-items: baseline; position: relative; contain: inline-size; overflow: hidden;
+  margin-top: 4px; font-size: .76rem; line-height: 1.6; color: var(--tinta-2); }
+.tira-linea-corte { flex: 1 1 0; min-width: 2.5em; max-width: max-content; position: relative;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tira-linea-fijo { flex: none; max-width: 100%; position: relative; }
 .tira-linea .paso-icono { z-index: auto; width: 15px; height: 15px; font-size: .6rem; line-height: 1; border-width: 1.5px; vertical-align: -2px; }
-.tira-linea-sep { color: var(--tinta-tenue); }
+.tira-linea-sep { color: var(--tinta-tenue); white-space: pre; }
 @media (max-width: 600px) {
   .tira-destacada .tira:not(.tira-compacta) .paso::before { top: 28px; left: 12px; }
 }

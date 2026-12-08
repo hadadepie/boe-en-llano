@@ -1554,17 +1554,34 @@ function pasosRecorrido(n) {
   return (n.rango || "").startsWith("Corrección") ? pasos : [...pasos, pasoDespues(n)];
 }
 
-// La tira de las tarjetas: una sola línea (se corta con «…» si no cabe) de iconos y nombres cortos, con el
-// estado para lectores de pantalla. El recorrido vertical completo va en la ficha.
+// La tira de las tarjetas: una línea de iconos y nombres cortos, con el estado para lectores de pantalla. Si no
+// cabe, se cortan con «…» los pasos intermedios; se ven enteros el último y el del Congreso que deroga o tiene
+// pendiente un decreto-ley (solo si ni esos caben, pasan a otra línea). El recorrido completo va en la ficha.
 function tiraEnLinea(n) {
   const pasos = (pasosRecorrido(n) || []).filter((p) => !(p.nombre === "Después" && p.estado === "sin-dato"));
   if (!pasos.length) return null;
-  return el("span", { clase: "tira-linea" }, ...pasos.flatMap((p, i) => [
-    i ? el("span", { clase: "tira-linea-sep", "aria-hidden": "true", texto: " › " }) : null,
-    el("span", { clase: `tira-linea-paso paso-${p.estado}` },
+  const sep = () => el("span", { clase: "tira-linea-sep", "aria-hidden": "true", texto: " › " });
+  const protegido = (p, i) => i === pasos.length - 1 || p.nombre === "Derogado"
+    || (p.nombre === "El Congreso lo convalida o deroga" && p.estado === "pendiente");
+  const hijos = [];
+  let corte = null; // tramo de pasos seguidos que se pueden recortar
+  pasos.forEach((p, i) => {
+    const nodo = el("span", { clase: `tira-linea-paso paso-${p.estado}` },
       el("span", { clase: "paso-icono", "aria-hidden": "true", texto: ICONO_PASO[p.estado] }), ` ${p.corto}`,
-      el("span", { clase: "solo-lectores", texto: ` (${ESTADO_PASO[p.estado]})` })),
-  ]));
+      el("span", { clase: "solo-lectores", texto: ` (${ESTADO_PASO[p.estado]})` }));
+    if (protegido(p, i)) {
+      if (i) hijos.push(sep());
+      hijos.push(el("span", { clase: "tira-linea-fijo" }, nodo));
+      corte = null;
+    } else if (corte) {
+      corte.append(sep(), nodo);
+    } else {
+      if (i) hijos.push(sep());
+      corte = el("span", { clase: "tira-linea-corte" }, nodo);
+      hijos.push(corte);
+    }
+  });
+  return el("span", { clase: "tira-linea" }, ...hijos);
 }
 
 function recorrido(n, { compacto = false, destacado = false } = {}) {

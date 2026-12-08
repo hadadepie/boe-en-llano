@@ -366,9 +366,16 @@ def test_la_tarjeta_de_norma_es_una_sola_y_su_recorrido_no_se_parte():
         assert "tarjetaNorma(" in js and "tiraEnLinea(" not in js and "antetitulo" not in js, script
     tira = re.search(r"function tiraEnLinea\(n\) \{.*?\n\}", app, re.S).group(0)
     assert "title" not in tira
-    regla = re.search(r"^\.tira-linea \{([^}]*)\}", (WEB / "estilos.css").read_text(encoding="utf-8"), re.M).group(1)
-    for propiedad in ("white-space: nowrap", "overflow: hidden", "text-overflow: ellipsis"):
-        assert propiedad in regla
+    assert "i === pasos.length - 1" in tira and '"Derogado"' in tira
+    css = (WEB / "estilos.css").read_text(encoding="utf-8")
+    for clase, propiedades in (
+        ("tira-linea", ("display: flex", "flex-wrap: wrap")),
+        ("tira-linea-corte", ("flex: 1 1 0", "white-space: nowrap", "overflow: hidden", "text-overflow: ellipsis")),
+        ("tira-linea-fijo", ("flex: none", "max-width: 100%")),
+    ):
+        regla = re.search(rf"^\.{clase} \{{([^}}]*)\}}", css, re.M).group(1)
+        for propiedad in propiedades:
+            assert propiedad in regla, (clase, propiedad)
 
 
 def test_el_mosaico_es_uno_solo_y_explorar_no_repite_los_cuadrados():
