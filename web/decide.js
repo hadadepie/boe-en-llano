@@ -1,4 +1,4 @@
-/* El BOE en llano — «¿Quién decide qué?» por temas (guia.html#g-decide y vistazo.html#v-decide).
+/* El BOE en llano — «¿Quién decide qué?» por temas (guia.html#g-decide).
    Los textos son los de docs/borrador-quien-decide.md, contrastados con la Constitución, la Ley 7/1985 de Bases del
    Régimen Local (LBRL) y la Ley de Haciendas Locales. Sin dependencias: pinta en todo elemento con la clase
    «decide-selector»; con data-sin-aviso no repite el aviso (la guía ya lo lleva). */
@@ -30,7 +30,7 @@ const DECIDE_ICONOS = {
   instituciones: '<path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.500 7H3.500z"/>',
 };
 
-// Iconos y colores de las tres tarjetas: los mismos de la tarjeta «En un vistazo» (clases rol-*).
+// Iconos y colores de las tres tarjetas: los mismos de «¿Quién elige a quién?» (clases rol-*).
 const DECIDE_NIVELES = [
   { clave: "estado", nombre: "El Estado", rol: "rol-cortes",
     icono: '<path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.500 7H3.500z"/>' },

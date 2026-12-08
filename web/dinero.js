@@ -18,7 +18,7 @@ function pintarSinPresupuestos(I) {
     (conflicto ? `El ${fechaMedia(conflicto.fecha)}, el BOE publicó que el Tribunal Constitucional admitía a trámite el conflicto que el Senado planteó frente al Gobierno por lo que considera un incumplimiento del deber de presentar los Presupuestos de 2024, 2025 y 2026. ` : "") +
     `Sin Presupuestos nuevos, el gasto no previsto se aprueba norma a norma: ${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} reales decretos-ley conceden créditos extraordinarios o suplementos de crédito` +
     (ultimo ? `; en ${ultimo.anio}, ${miles(ultimo.con_creditos)} de ${miles(ultimo.rdl)}.` : ".");
-  // Lo esencial (a la vista): la misma primera frase y la misma cifra de decretos-ley, y la imagen de «En un vistazo».
+  // Lo esencial (a la vista): la misma primera frase y la misma cifra de decretos-ley, y su imagen.
   $("esencial-sin-presupuestos").textContent =
     (S.leyes.length ? `En la legislatura se publicaron ${plural(S.leyes.length, "ley", "leyes")} de Presupuestos Generales del Estado.`
       : "En toda la legislatura no se publicó ninguna ley de Presupuestos Generales del Estado: siguieron prorrogados los de 2023.") +

@@ -157,6 +157,10 @@ select { max-width: 260px; }
 /* ---------- Cómo se ha hecho ---------- */
 .como p, .como li { max-width: 75ch; }
 .aviso-general { font-weight: 600; }
+/* La legislatura: filas de enlace a otras páginas, antes de las frases. */
+.filas-enlace { list-style: none; max-width: 75ch; margin: 12px 0; padding: 0; border-top: 1px solid var(--linea); }
+.filas-enlace a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; border-bottom: 1px solid var(--linea); font-weight: 600; text-decoration: none; }
+.filas-enlace a::after { content: "→"; content: "→" / ""; }
 p.plegable { margin: 0; font-weight: 600; font-size: 1.02rem; }
 p.plegable > a { display: inline-flex; align-items: center; min-height: 44px; }
 
@@ -803,17 +807,13 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .grafico-umbral-organos { height: 460px; }
 @media (max-width: 700px) { .grafico-umbral { height: 260px; } }
 
-/* ---------- En un vistazo (vistazo.html, maqueta): dos infografías en tarjetas. Colores: --rol de la guía. ---------- */
-#vistazo { --sobre-rol: #fff; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #vistazo { --sobre-rol: #0b0b0b; } }
-:root[data-theme="dark"] #vistazo { --sobre-rol: #0b0b0b; }
+/* ---------- Las dos imágenes de «Cómo funciona» (funciona.js), en tarjetas. Colores: --rol de la guía. ---------- */
 .vistazo-tarjeta { margin: 32px 0; padding: 32px 28px; background: var(--superficie); border: 1px solid var(--borde); border-radius: 16px; }
 .vistazo-pregunta { margin: 0 0 12px; font-size: 1.5rem; line-height: 1.25; }
 .vistazo-idea { margin: 0 0 32px; max-width: 46ch; font-size: 1.35rem; line-height: 1.4; font-weight: 600; }
 .vistazo-dibujo { margin: 0 0 28px; }
 .vistazo-nota { margin: 0 0 20px; max-width: 60ch; font-size: 1.05rem; color: var(--tinta-tenue); }
 .vistazo-enlace { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0 0 8px; font-size: 1.15rem; font-weight: 600; }
-.vistazo-fuente { margin: 16px 0 0; font-size: .85rem; color: var(--tinta-tenue); }
 .vistazo-icono { width: 44px; height: 44px; flex: none; }
 .vistazo-flecha { display: grid; place-items: center; flex: none; color: var(--tinta-tenue); list-style: none; }
 .vistazo-flecha-svg { width: 28px; height: 28px; }
@@ -837,24 +837,15 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .vistazo-carril-chico .vistazo-fichas { max-width: 460px; }
 .vistazo-etiqueta { display: inline-block; margin: 8px 0 0; padding: 2px 12px; border: 1px solid var(--tinta-tenue); border-radius: 999px; font-size: .9rem; color: var(--tinta-tenue); }
 .vistazo-cifras { margin: 0 0 28px; padding: 20px; background: color-mix(in srgb, var(--tinta-tenue) 8%, var(--superficie)); border-radius: 12px; }
-.vistazo-subtitulo { margin: 0 0 14px; font-size: 1.1rem; }
-.vistazo-fila { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
-.vistazo-fila-nombre { flex: none; width: 9.5em; font-weight: 600; }
 .vistazo-cuadros { display: flex; flex-wrap: wrap; gap: 3px; }
 .vistazo-cuadros i { width: 12px; height: 12px; border-radius: 2px; background: var(--s7); }
-.vistazo-cuadros-rdl i { background: var(--s3); }
-.vistazo-proporcion { margin: 8px 0 12px; font-size: 1.2rem; font-weight: 600; }
-.vistazo-lineas { margin: 0; padding-left: 1.2em; font-size: 1.05rem; line-height: 1.5; }
 @media (max-width: 640px) {
   .vistazo-tarjeta { padding: 24px 16px; }
   .vistazo-cadena, .vistazo-fichas { flex-direction: column; }
   .vistazo-flecha-svg { transform: rotate(90deg); }
-  .vistazo-fila { flex-direction: column; align-items: flex-start; gap: 4px; }
-  .vistazo-fila-nombre { width: auto; }
 }
 
-/* En un vistazo: índice y tarjetas 3 a 6 (quién decide qué, Presupuestos, Constitucional, umbrales). */
-.vistazo-indice ol { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 8px; padding: 0; list-style: none; font-size: 1.05rem; font-weight: 600; }
+/* Dibujos de «¿Hay Presupuestos nuevos?» y «¿Cuánto tarda el Constitucional?» (informe.js). */
 .vistazo-tarjeta { scroll-margin-top: 16px; }
 .vistazo-ejercicios { width: 100%; max-width: 75ch; margin: 0 0 20px; border-collapse: collapse; line-height: 1.35; }
 .vistazo-ejercicios th, .vistazo-ejercicios td { padding: 8px 6px; border-bottom: 1px solid var(--borde); text-align: left; vertical-align: baseline; }
@@ -864,7 +855,6 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .vistazo-marca { font-weight: 700; }
 .vistazo-cuadros-creditos i { background: var(--s2); }
 .vistazo-cuadros i.sin { background: color-mix(in srgb, var(--tinta-tenue) 35%, var(--superficie)); }
-.vistazo-linea-suelta { margin: 0; font-size: 1.05rem; }
 .vistazo-cuadros-admisiones i { background: var(--rol); border: 2px solid var(--rol); }
 .vistazo-cuadros-admisiones i.vacia, .vistazo-muestra.vacia { background: transparent; }
 .vistazo-leyenda { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 12px 0 0; font-size: 1rem; }
@@ -879,21 +869,14 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .vistazo-rotulo { position: absolute; left: calc(var(--p) * 1%); top: 14px; white-space: nowrap; }
 .vistazo-rotulo.max { transform: translateX(-100%); }
 .vistazo-rotulo.mediana { top: 74px; transform: translateX(-50%); font-weight: 700; }
-.vistazo-umbrales { display: grid; gap: 12px; margin: 0 0 28px; padding: 0; list-style: none; }
-.vistazo-umbral-fila { display: grid; grid-template-columns: 1.2fr 1fr auto; align-items: center; gap: 4px 16px; padding: 14px 16px; border: 1px solid var(--borde); border-radius: 12px; background: color-mix(in srgb, var(--tinta-tenue) 8%, var(--superficie)); }
-.vistazo-umbral-titulo { font-size: 1.15rem; }
-.vistazo-umbral-cifra { font-size: 1.05rem; font-weight: 600; }
-.vistazo-umbral-fila .marcador-umbral { margin-left: 0; justify-self: start; }
-.vistazo-umbral-serie { grid-column: 1 / -1; font-size: .95rem; color: var(--tinta-2); }
 @media (max-width: 640px) {
   .vistazo-regla { height: auto; margin-top: 12px; padding-top: 14px; }
   .vistazo-regla-linea { position: relative; top: 0; margin-bottom: 14px; }
   .vistazo-rotulos { display: grid; gap: 4px; }
   .vistazo-rotulo, .vistazo-rotulo.mediana, .vistazo-rotulo.max { position: static; transform: none; white-space: normal; }
-  .vistazo-umbral-fila { grid-template-columns: 1fr; }
 }
 
-/* ---------- Quién decide qué: selector (guia.html#g-decide y vistazo.html#v-decide; decide.js) ---------- */
+/* ---------- Quién decide qué: selector (guia.html#g-decide; decide.js) ---------- */
 .decide-selector { --sobre-rol: #fff; margin: 12px 0 20px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .decide-selector { --sobre-rol: #0b0b0b; } }
 :root[data-theme="dark"] .decide-selector { --sobre-rol: #0b0b0b; }
@@ -936,16 +919,12 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .barra-esencial-leyenda { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 8px 0 0; padding: 0; list-style: none; font-size: .95rem; line-height: 1.35; }
 .barra-esencial-leyenda li { display: inline-flex; align-items: baseline; gap: 6px; }
 .barra-esencial-muestra { flex: none; width: 12px; height: 12px; border-radius: 2px; background: var(--tono); transform: translateY(1px); }
-/* La imagen de «Gobernar sin Presupuestos» es la de «En un vistazo»: aquí, sin el espacio de la tarjeta. */
+/* La imagen de «Gobernar sin Presupuestos», sin los márgenes de tarjeta. */
 .esencial-imagen .vistazo-ejercicios { margin: 0 0 12px; }
 .esencial-imagen .vistazo-cifras { margin: 0 0 8px; padding: 14px 16px; }
 @media (max-width: 640px) {
   .barra-esencial-leyenda { flex-direction: column; }
 }
-
-/* Portada: enlace a «En un vistazo» (vistazo.html) */
-.vistazo-miniaturas { margin: 14px 0 0; font-size: .9rem; font-weight: 600; }
-.vistazo-miniaturas a { display: inline-flex; align-items: center; min-height: 44px; }
 
 /* ======================================================================
    Rediseño móvil: cabecera de una fila (52 px, no fija), pastilla y «Menú»
@@ -992,7 +971,7 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
   font-size: .88rem; text-align: center; color: var(--tinta-2); }
 
 /* Pulsables de al menos 44 px de alto: anclas de cada página y «Leer la ficha». */
-.indice-pagina a, .vistazo-indice a { display: inline-flex; align-items: center; min-height: 44px; }
+.indice-pagina a { display: inline-flex; align-items: center; min-height: 44px; }
 .leer-mas { display: inline-flex; align-items: center; min-height: 44px; }
 /* Portada en el móvil: mismos textos y avisos, con letra y márgenes más contenidos. */
 @media (max-width: 600px) {

@@ -1,4 +1,4 @@
-/* El BOE en llano — las dos imágenes de «Cómo funciona» que comparten guia.html y vistazo.html:
+/* El BOE en llano — las dos imágenes de «Cómo funciona» de guia.html:
    «¿Quién elige a quién?» (.funciona-elige) y la parte fija de «Ley o decreto-ley» (.funciona-ley, los tres carriles).
    Pinta en cada contenedor con esas clases; los textos son constantes de este archivo (no vienen de datos externos).
    En .funciona-elige, data-enlace es la dirección de «Ver el esquema completo →». Sin dependencias. */

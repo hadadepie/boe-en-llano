@@ -15,11 +15,13 @@ sys.path.insert(0, str(RAIZ / "herramientas"))
 import versionar  # noqa: E402
 
 PAGINAS = sorted(WEB.glob("*.html"))
+REDIRECCION = "vistazo.html"  # «En un vistazo», retirada: sin cabecera ni contenido, solo lleva a otra página
+CON_CABECERA = [p for p in PAGINAS if p.name != REDIRECCION]
 # Cada script de página y el HTML que lo carga (app.js es común y se prueba con cada página).
 SCRIPT_DE = {"portada.js": "index.html", "explorar.js": "datos.html", "legislatura.js": "legislatura.html", "como.js": "como.html",
              "correcciones.js": "correcciones.html",
              "informe.js": "legislatura.html", "dinero.js": "dinero.html", "tribunales.js": "tribunales.html",
-             "umbrales.js": "umbrales.html", "vistazo.js": "vistazo.html"}
+             "umbrales.js": "umbrales.html"}
 
 
 def test_cada_html_lleva_la_version_de_su_contenido():
@@ -151,66 +153,69 @@ def test_los_graficos_usan_el_formato_espanol():
             assert html.index("chart-4.4.1.umd.js") < html.index("app.js"), f"{pagina.name}: Chart.js debe cargarse antes que app.js"
 
 
-def test_vistazo_es_una_maqueta_fuera_de_la_navegacion():
-    """En un vistazo: existe, carga su script, no está en el menú de ninguna página y no se indexa (maqueta)."""
+def test_vistazo_redirige_cada_ancla_a_donde_esta_ahora_su_tema():
+    """Las direcciones antiguas de «En un vistazo» siguen funcionando: noindex, enlace de respaldo y location.replace."""
     html = (WEB / "vistazo.html").read_text(encoding="utf-8")
-    assert re.search(r'src="vistazo\.js\?v=\w+"', html)
     assert '<meta name="robots" content="noindex">' in html
-    # La portada lo enlaza solo desde su línea al final, no desde el menú.
-    en_menu = [p.name for p in PAGINAS if p.name != "vistazo.html"
-               and 'href="vistazo.html"' in re.sub(r'<p class="vistazo-miniaturas">.*?</p>', "", p.read_text(encoding="utf-8"), flags=re.S)]
-    assert not en_menu, en_menu
-    assert 'href="vistazo.html"' not in html
+    assert re.search(r'<a href="legislatura\.html">[^<]+</a>', html)
+    assert re.search(r'src="redirige-vistazo\.js\?v=\w+"></script>', html)  # sin defer: redirige antes de pintar
+    assert 'http-equiv="refresh"' not in html and not (WEB / "vistazo.js").exists()
+    js = (WEB / "redirige-vistazo.js").read_text(encoding="utf-8")
+    destinos = dict(re.findall(r'"#(v-[\w-]+)": "([^"]+)"', js))
+    assert destinos == {"v-elige": "guia.html#v-quien", "v-ley": "guia.html#v-orden", "v-decide": "guia.html#g-decide",
+                        "v-dinero": "dinero.html", "v-tribunales": "tribunales.html", "v-umbral": "umbrales.html"}
+    assert 'location.replace(DESTINOS_VISTAZO[location.hash] || "legislatura.html")' in js
+    creados = (WEB / "funciona.js").read_text(encoding="utf-8")
+    for destino in destinos.values():
+        pagina, _, ancla = destino.partition("#")
+        texto = (WEB / pagina).read_text(encoding="utf-8")
+        # #v-quien y #v-orden no están en el HTML: los crea funciona.js, que guia.js necesita antes para bajar.
+        assert not ancla or f'id="{ancla}"' in texto + creados, destino
+    guia = (WEB / "guia.html").read_text(encoding="utf-8")
+    assert guia.index("funciona.js") < guia.index("guia.js")
 
 
-def test_portada_enlaza_a_vistazo_en_una_linea():
-    index = (WEB / "index.html").read_text(encoding="utf-8")
-    assert '<a href="vistazo.html">En un vistazo: lo esencial, en imágenes →</a>' in index
+def test_nada_enlaza_ya_a_vistazo():
+    quedan = [p.name for p in [*PAGINAS, *WEB.glob("*.js"), *WEB.glob("*.css")]
+              if p.name != "redirige-vistazo.js" and "vistazo.html" in p.read_text(encoding="utf-8")]
+    assert not quedan, quedan
 
 
-def test_vistazo_tiene_las_seis_tarjetas_con_indice():
-    """Las seis tarjetas existen con su id, en este orden, y el índice enlaza a cada una; sin estilos ni scripts en línea."""
-    html = (WEB / "vistazo.html").read_text(encoding="utf-8")
-    ids = ["v-elige", "v-ley", "v-decide", "v-dinero", "v-tribunales", "v-umbral"]
-    posiciones = [html.index(f'<section id="{i}"') for i in ids]
-    assert posiciones == sorted(posiciones)
-    for i in ids:
-        assert f'href="#{i}"' in html, i
-    assert " style=" not in html and "<script>" not in html
-    # Las tarjetas 1 y 2 las pinta funciona.js (ver test_funciona_...).
-    assert 'class="funciona-elige"' in html and 'class="funciona-ley"' in html
-    # El aviso de la tarjeta «quién decide qué» lo pinta decide.js (ver test_decide_...).
-    assert 'Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.' in (WEB / "decide.js").read_text(encoding="utf-8")
+def test_la_legislatura_enlaza_en_tres_filas_antes_de_las_frases():
+    html = (WEB / "legislatura.html").read_text(encoding="utf-8")
+    filas = re.search(r'<ul class="filas-enlace">(.*?)</ul>', html, re.S)
+    assert filas and filas.start() < html.index('<section id="pocas-frases"')
+    assert re.findall(r'<a href="([^"]+)">([^<]+)</a>', filas.group(1)) == [
+        ("dinero.html", "¿Hay Presupuestos nuevos?"), ("tribunales.html", "¿Cuánto tarda el Constitucional?"),
+        ("umbrales.html", "¿Lo de ahora es excepcional?")]
+    assert not re.search(r"\d", re.sub(r"<[^>]+>", "", filas.group(1)))
+    css = (WEB / "estilos.css").read_text(encoding="utf-8")
+    assert "min-height: 44px" in re.search(r"^\.filas-enlace a \{([^}]*)\}", css, re.M).group(1)
 
 
-def test_decide_selector_en_guia_y_vistazo():
-    """decide.js existe, se carga antes que el script de cada página, y la guía conserva la tabla completa plegada."""
+def test_decide_selector_en_la_guia():
+    """decide.js existe, se carga antes que el script de la guía, y esta conserva la tabla completa plegada y el aviso."""
     js = (WEB / "decide.js").read_text(encoding="utf-8")
     assert "Si el Estado y una comunidad chocan, decide el Tribunal Constitucional." in js
     assert js.count('et: [') >= 24  # 8 temas x 3 niveles
-    for pagina, otro in (("guia.html", "guia.js"), ("vistazo.html", "vistazo.js")):
-        html = (WEB / pagina).read_text(encoding="utf-8")
-        assert 'decide-selector' in html, pagina
-        assert re.search(r'src="decide\.js\?v=\w+"', html), pagina
-        assert html.index("decide.js") < html.index(otro), pagina
     guia = (WEB / "guia.html").read_text(encoding="utf-8")
+    assert 'decide-selector' in guia and re.search(r'src="decide\.js\?v=\w+"', guia)
+    assert guia.index("decide.js") < guia.index("guia.js")
+    assert 'Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.' in guia
     m = re.search(r'<details class="mas-detalle">\s*<summary>Ver la tabla completa con artículos</summary>(.*?)</details>', guia, re.S)
     assert m and "tabla-decide" in m.group(1)
 
 
-def test_funciona_js_se_carga_en_guia_y_vistazo_antes_que_su_script():
-    """funciona.js pinta «¿Quién elige a quién?» y los carriles de ley/decreto-ley en guia.html y vistazo.html."""
+def test_funciona_js_se_carga_en_la_guia_antes_que_su_script():
+    """funciona.js pinta «¿Quién elige a quién?» y los carriles de ley/decreto-ley en guia.html."""
     js = (WEB / "funciona.js").read_text(encoding="utf-8")
     for texto in ("¿Quién elige a quién?", "Ley o decreto-ley: ¿se vota antes o después?", "EN VIGOR", "VOTO", "Ver el esquema completo →"):
         assert texto in js, texto
-    assert "En la legislatura" not in js  # la franja de cifras se queda en vistazo
-    for pagina, otro in (("guia.html", "guia.js"), ("vistazo.html", "vistazo.js")):
-        html = (WEB / pagina).read_text(encoding="utf-8")
-        assert re.search(r'src="funciona\.js\?v=\w+"', html), pagina
-        assert html.index("funciona.js") < html.index(otro), pagina
-        assert 'class="funciona-elige"' in html and 'class="funciona-ley"' in html, pagina
-    vistazo = (WEB / "vistazo.html").read_text(encoding="utf-8")
-    assert 'data-enlace="guia.html#g-actores"' in vistazo and 'id="vistazo-cifras"' in vistazo
+    assert "En la legislatura" not in js  # sin cifras: son dibujos fijos
+    guia = (WEB / "guia.html").read_text(encoding="utf-8")
+    assert re.search(r'src="funciona\.js\?v=\w+"', guia)
+    assert guia.index("funciona.js") < guia.index("guia.js")
+    assert 'class="funciona-elige"' in guia and 'class="funciona-ley"' in guia
 
 
 def test_guia_empieza_por_las_imagenes_y_pliega_los_esquemas():
@@ -231,7 +236,7 @@ def test_guia_empieza_por_las_imagenes_y_pliega_los_esquemas():
     assert "abrirHasta" in (WEB / "guia.js").read_text(encoding="utf-8")
 
 
-# Pie de dato: filas «Detalle y fuente» y líneas «No dice:» de cada página (vistazo.html y como.html no lo usan).
+# Pie de dato: filas «Detalle y fuente» y líneas «No dice:» de cada página (como.html y correcciones.html no lo usan).
 PIE_DE_DATO = {"index.html": (2, 0), "datos.html": (1, 1), "legislatura.html": (7, 6), "dinero.html": (3, 3),
                "tribunales.html": (2, 2), "umbrales.html": (3, 3), "guia.html": (0, 1)}
 # «La legislatura en pocas frases» no tiene detalle: su fuente sigue a la vista.
@@ -337,9 +342,9 @@ def test_la_fila_detalle_y_fuente_mide_44_px_y_tiene_un_solo_triangulo():
     assert not [r for r in otras if "padding" in r or "height" in r]
 
 
-def test_dinero_publico_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
+def test_dinero_publico_se_lee_en_dos_capas():
     """«El dinero público»: cada sección lleva lo esencial, «No dice:» y «Detalle y fuente», con la fuente dentro; el dibujo
-    de «¿Hay Presupuestos nuevos?» está en informe.js y vistazo.js ya no lo duplica."""
+    de «¿Hay Presupuestos nuevos?» está en informe.js."""
     html = (WEB / "dinero.html").read_text(encoding="utf-8")
     for sec in ("sin-presupuestos", "presupuestos", "comunidades"):
         m = re.search(rf'<section id="{sec}".*?</section>', html, re.S)
@@ -353,21 +358,18 @@ def test_dinero_publico_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
     assert re.search(r'id="sankey-presupuestos"', re.search(r'<details class="detalle-fuente" id="mas-detalle-presupuestos".*?<p class="fuente"', html, re.S).group(0))
     informe = (WEB / "informe.js").read_text(encoding="utf-8")
     assert "function pintarImagenSinPresupuestos(" in informe and "function pintarBarraEsencial(" in informe
-    vistazo = (WEB / "vistazo.js").read_text(encoding="utf-8")
-    assert "pintarImagenSinPresupuestos(" in vistazo and "vistazo-ejercicio-linea" not in vistazo
     assert "pintarImagenSinPresupuestos(" in (WEB / "dinero.js").read_text(encoding="utf-8")
     assert "pintarBarraEsencial(" in (WEB / "comunidades.js").read_text(encoding="utf-8")
     # Los años van en una tabla (no en tarjetas), con título para lector de pantalla y cabeceras de fila y columna.
     assert '<table id="esencial-ejercicios"' in html
-    assert '<table id="vd-ejercicios"' in (WEB / "vistazo.html").read_text(encoding="utf-8")
     assert 'el("caption"' in informe and 'scope: "col"' in informe and 'scope: "row"' in informe
     css = (WEB / "estilos.css").read_text(encoding="utf-8")
     assert ".vistazo-ejercicio-" not in css and ".vistazo-ejercicio " not in css
 
 
-def test_tribunales_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
+def test_tribunales_se_lee_en_dos_capas():
     """«Los tribunales»: cada sección lleva lo esencial, «No dice:» y «Detalle y fuente», con la fuente dentro; el dibujo de
-    «¿Cuánto tarda el Constitucional?» está en informe.js y vistazo.js ya no lo duplica."""
+    «¿Cuánto tarda el Constitucional?» está en informe.js."""
     html = (WEB / "tribunales.html").read_text(encoding="utf-8")
     for sec in ("tribunales", "bloque-sentencias-tc"):
         m = re.search(rf'<section id="{sec}".*?</section>', html, re.S)
@@ -385,8 +387,6 @@ def test_tribunales_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
     assert 'id="sentencias-tc"' in html
     informe = (WEB / "informe.js").read_text(encoding="utf-8")
     assert "function pintarImagenTribunales(" in informe
-    vistazo = (WEB / "vistazo.js").read_text(encoding="utf-8")
-    assert "pintarImagenTribunales(" in vistazo and "vistazo-tick" not in vistazo and 'setProperty("--p"' not in vistazo
     assert "pintarImagenTribunales(" in (WEB / "tribunales.js").read_text(encoding="utf-8")
 
 
@@ -419,31 +419,31 @@ def cabecera(pagina):
 
 
 def test_la_cabecera_es_igual_en_todas_las_paginas_salvo_pastilla_y_pagina_actual():
-    """Los diez HTML repiten la cabecera: solo cambian la pastilla (selector de semana o texto fijo) y aria-current."""
-    assert len(PAGINAS) == 10
+    """Las nueve páginas repiten la cabecera: solo cambian la pastilla (selector de semana o texto fijo) y aria-current."""
+    assert len(CON_CABECERA) == 9
     pastilla = re.compile(r' *<(details|span) class="(?:desplegable )?pastilla"(?: name="cabecera")?>.*?</\1>\n(?= *<details class="desplegable menu" name="cabecera">)', re.S)
     comunes = {}
-    for p in PAGINAS:
+    for p in CON_CABECERA:
         html = cabecera(p.name)
         sin_pastilla, n = pastilla.subn("", html)
         assert n == 1, p.name
         # Mismo name: al abrir un panel se cierra el otro, también sin JavaScript.
         assert all('name="cabecera"' in d for d in re.findall(r"<details[^>]*>", html)), p.name
         comunes[p.name] = sin_pastilla.replace(' aria-current="page"', "")
-        # La página actual es la marcada en el menú; «En un vistazo» y «Correcciones» no están en él.
+        # La página actual es la marcada en el menú; «Correcciones» no está en él.
         actual = re.findall(r'<a href="([\w.-]+)"[^>]*aria-current="page"', html)
-        assert actual == ([] if p.name in ("vistazo.html", "correcciones.html") else [p.name]), p.name
+        assert actual == ([] if p.name == "correcciones.html" else [p.name]), p.name
     distintas = [n for n, c in comunes.items() if c != comunes["index.html"]]
     assert not distintas, distintas
     menu = comunes["index.html"]
     assert re.findall(r'class="menu-grupo">([^<]+)<', menu) == ["Semana", "Legislatura", "Entender", "Método"]
     assert '<form class="menu-buscador" action="index.html" method="get" role="search">' in menu and 'name="q"' in menu
-    for p in PAGINAS:
+    for p in CON_CABECERA:
         assert re.search(r'src="menu\.js\?v=\w+" defer', p.read_text(encoding="utf-8")), p.name
 
 
 def test_solo_las_paginas_de_la_semana_tienen_selector_y_conserva_sus_ids():
-    for p in PAGINAS:
+    for p in CON_CABECERA:
         html = cabecera(p.name)
         if p.name in ("index.html", "datos.html"):
             for i in ("semana-corta", "f-edicion", "semana-anterior", "semana-siguiente", "edicion-etiqueta", "datos-al", "edicion-estado"):
@@ -455,7 +455,7 @@ def test_solo_las_paginas_de_la_semana_tienen_selector_y_conserva_sus_ids():
 
 def test_cada_pagina_tiene_un_solo_h1_y_la_linea_de_principios():
     """La línea del pie lleva a los dos principios, que viven en «Cómo se ha hecho»."""
-    for p in PAGINAS:
+    for p in CON_CABECERA:
         html = p.read_text(encoding="utf-8")
         assert len(re.findall(r"<h1[ >]", html)) == 1, p.name
         assert ('href="como.html#principios">Método →</a>' in html) == (p.name != "como.html"), p.name
@@ -469,7 +469,7 @@ def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
     final, lo que va más allá de la semana. El buscador solo se ve si se llega con ?q= y los avisos propios se conservan."""
     html = (WEB / "index.html").read_text(encoding="utf-8")
     orden = ['id="titular-semana"', 'id="semana-resumen"', 'id="mosaico"', 'id="destacadas"', 'id="bienvenida"', 'id="t-decisiones"',
-             'id="t-mas-alla"', 'id="informes-lista"', 'id="informes-capas"', 'class="vistazo-miniaturas"']
+             'id="t-mas-alla"', 'id="informes-lista"', 'id="informes-capas"']
     posiciones = [html.index(x) for x in orden]
     assert posiciones == sorted(posiciones)
     assert re.search(r'<form id="buscador"[^>]*\shidden>', html)

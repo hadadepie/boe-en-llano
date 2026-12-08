@@ -40,13 +40,13 @@ document.addEventListener("toggle", (e) => {
   Object.values(Chart.instances).forEach((g) => { if (e.target.contains(g.canvas)) g.resize(); });
 }, true);
 
-// ---------- Imágenes sencillas de «lo esencial» (las usan vistazo.html, dinero.html y tribunales.html) ----------
+// ---------- Imágenes sencillas de «lo esencial» (las usan dinero.html y tribunales.html) ----------
 const cuadradosEn = (caja, total, conClase) =>
   caja.replaceChildren(...Array.from({ length: total }, (_, k) => el("i", conClase(k) ? { clase: conClase(k) } : {})));
 
 // «¿Hay Presupuestos nuevos?»: una fila por ejercicio (orden para elaborarlos / ley de Presupuestos) y un
 // pictograma con los reales decretos-ley (un cuadrado cada uno; los que conceden créditos, de color).
-// S = informe.sin_presupuestos; e = { ejercicios, creditos, cuadros, proporcion?, anio? } (los elementos donde pintar).
+// S = informe.sin_presupuestos; e = { ejercicios, creditos, cuadros } (los elementos donde pintar).
 // Devuelve false si no hay decretos-ley que dibujar (la tabla por ejercicio se pinta igualmente).
 function pintarImagenSinPresupuestos(S, e) {
   const ordenes = S.ordenes_elaboracion;
@@ -65,10 +65,7 @@ function pintarImagenSinPresupuestos(S, e) {
 
   e.creditos.hidden = !S.rdl;
   if (!S.rdl) return false;
-  const ultimo = S.por_anio[S.por_anio.length - 1];
   cuadradosEn(e.cuadros, S.rdl, (k) => (k < S.rdl_con_creditos ? "" : "sin"));
-  if (e.proporcion) e.proporcion.textContent = `${miles(S.rdl_con_creditos)} de los ${miles(S.rdl)} decretos-ley conceden créditos extraordinarios o suplementos de crédito: el gasto no previsto se aprueba norma a norma.`;
-  if (e.anio) e.anio.textContent = ultimo ? `En ${ultimo.anio}, ${miles(ultimo.con_creditos)} de ${miles(ultimo.rdl)}.` : "";
   e.cuadros.setAttribute("aria-label", `${S.rdl} decretos-ley, ${S.rdl_con_creditos} con créditos.`);
   return true;
 }
@@ -152,7 +149,7 @@ async function cargarInforme() {
   return informeCargado;
 }
 
-// ---------- Con umbral fijo: lo común a umbrales.html y «En un vistazo» (datos/umbrales.json) ----------
+// ---------- Con umbral fijo: carga y formatos de umbrales.html (datos/umbrales.json) ----------
 const UMBRAL_DIAS = 365;
 const fechaNumerica = (iso) => (iso ? iso.split("-").reverse().join("/") : "");
 const decimalEs = (n) => n.toLocaleString("es-ES", { maximumFractionDigits: 1 });
@@ -167,33 +164,3 @@ async function cargarUmbrales() {
   }
   return umbralesCargados;
 }
-
-// Las tres tarjetas de resumen {id, titulo, encima, cifra, serie}; null si la regla no tiene datos.
-function tarjetaDecretos(D, hoy) {
-  if (!D || !D.serie || !D.serie.length) return null;
-  const anio = Number(hoy.slice(0, 4));
-  const actual = (D.serie.find((f) => f.anio === anio) || { n: 0 }).n;
-  const encima = D.serie.filter((f) => f.n > D.umbral);
-  return { id: "decretos", titulo: "Decretos-ley al año", encima: D.encima, cifra: `${miles(actual)} en ${anio}`,
-    serie: `${miles(encima.length)} de ${miles(D.serie.length)} años desde ${D.serie[0].anio}` };
-}
-
-function tarjetaOrganos(O) {
-  if (!O || !O.filas || !O.filas.length) return null;
-  const pendiente = O.filas.filter((f) => f.pendiente).sort((a, b) => b.dias_retraso - a.dias_retraso)[0];
-  const pasadas = O.filas.filter((f) => !f.pendiente);
-  const largas = pasadas.filter((f) => f.dias_retraso > UMBRAL_DIAS);
-  return { id: "organos", titulo: "Renovación de órganos", encima: O.encima,
-    cifra: pendiente ? `${plural(pendiente.dias_retraso, "día", "días")} sin renovar` : "Sin mandatos vencidos",
-    serie: `${miles(largas.length)} de ${miles(pasadas.length)} renovaciones con más de un año de retraso` };
-}
-
-function tarjetaReglas(R) {
-  if (!R || !R.filas || !R.filas.length) return null;
-  const filas = R.filas, cerca = filas.filter((f) => f.cerca), ultima = filas[filas.length - 1];
-  return { id: "reglas", titulo: "Ley electoral y elecciones", encima: R.encima,
-    cifra: ultima.elecciones ? `${plural(ultima.dias_antes, "día", "días")} antes de unas generales` : "Sin elecciones después",
-    serie: `${miles(cerca.length)} de ${miles(filas.length)} reformas desde ${filas[0].vigor.slice(0, 4)}` };
-}
-
-const tarjetasUmbral = (U) => (U ? [tarjetaDecretos(U.decretos, U.calculado), tarjetaOrganos(U.organos), tarjetaReglas(U.reglas)] : []).filter(Boolean);

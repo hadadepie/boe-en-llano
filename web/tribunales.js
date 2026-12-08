@@ -1,7 +1,7 @@
 /* El BOE en llano — los tribunales (tribunales.html): qué publicó el BOE de los tribunales sobre
    normas (sección I) y qué decidió el Tribunal Constitucional (sección T), de datos/informe.json.
    Estaba en «La legislatura» hasta el 25/11/2026. Cada bloque va en dos capas: «lo esencial» (frase, barra o dibujo,
-   este último común con vistazo.js en informe.js) y «Detalle y fuente». Usa lo común de app.js e informe.js. */
+   este último en informe.js) y «Detalle y fuente». Usa lo común de app.js e informe.js. */
 
 "use strict";
 
