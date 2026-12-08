@@ -44,7 +44,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil: R2 (ramas A y B) en `main` y subido; siguiente: R3.**
+1. **Rediseño móvil: R2 (ramas A y B) en `main` y subido. Siguiente: análisis de R1 y R2; después, R3.**
+   - Análisis pedido por la autora (08/12/2026), sin programar todavía: qué se ha perdido (UX frente a función),
+     comparativa móvil y escritorio, y revisión de gráficos e infografías. Detalle en `.claude/HANDOFF.md`.
    - Lanzar la Action («solo publicar»): R1, A y B siguen sin publicar. En semanas con más contenido la portada
      pasa de 2,5.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
