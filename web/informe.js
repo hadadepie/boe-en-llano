@@ -4,11 +4,19 @@
 
 "use strict";
 
+// L = indice.legislatura; I = informe.json (I.hasta: último día con cifras; I.fin: constitución de las nuevas Cortes);
+// generado = indice.generado: exportado ya desde I.fin, el periodo está cerrado aunque la víspera no trajera normas.
+function textoEtiquetaLegislatura(L, I, generado) {
+  if (!L || !I || !I.fin) return "Todavía no hay datos de la legislatura.";
+  const vispera = new Date(Date.parse(I.fin) - 86400000).toISOString().slice(0, 10); // en UTC
+  const disolucion = `Las Cortes se disolvieron el ${fechaMedia(L.hasta_pleno)}`;
+  return I.hasta < vispera && !(generado >= I.fin)
+    ? `${L.legislatura} legislatura · desde el ${fechaMedia(L.desde)} · datos hasta el ${fechaMedia(I.hasta)}. ${disolucion}; la legislatura acaba el ${fechaMedia(I.fin)}, al constituirse las nuevas.`
+    : `${L.legislatura} legislatura · del ${fechaMedia(L.desde)} al ${fechaMedia(I.fin)}. ${disolucion}. Cifras del BOE hasta el ${fechaMedia(I.hasta)}.`;
+}
+
 function pintarEtiquetaLegislatura() {
-  const L = estado.indice.legislatura;
-  $("legislatura-etiqueta").textContent = L
-    ? `${L.legislatura} legislatura · desde el ${fechaMedia(L.desde)} hasta la disolución, el ${fechaMedia(L.hasta_pleno)}`
-    : "Todavía no hay datos de la legislatura.";
+  cargarInforme().then((I) => { $("legislatura-etiqueta").textContent = textoEtiquetaLegislatura(estado.indice.legislatura, I, estado.indice.generado); });
 }
 
 // Repintar con los colores del modo claro/oscuro, o al cruzar el corte de pantalla estrecha
@@ -162,11 +170,9 @@ const lista = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} y ${xs[xs.
 const recortar = (texto, n = 140) => (texto.length > n ? `${texto.slice(0, n).replace(/\s+\S*$/, "")}…` : texto);
 const mayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
-let informeCargado;
-async function cargarInforme() {
-  if (informeCargado === undefined) {
-    try { informeCargado = await cargarJson("informe.json"); } catch (e) { informeCargado = null; }
-  }
+let informeCargado; // la promesa: la cabecera y la página lo piden a la vez y así se descarga una sola vez
+function cargarInforme() {
+  if (informeCargado === undefined) informeCargado = cargarJson("informe.json").catch(() => null);
   return informeCargado;
 }
 

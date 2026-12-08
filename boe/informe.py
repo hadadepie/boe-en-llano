@@ -57,6 +57,9 @@ CATEGORIAS = [
     ("tribunales", "Decisiones de tribunales", "Providencias, sentencias y autos del Tribunal Constitucional y del Supremo sobre normas."),
 ]
 DECIDEN_LEYES = ("cortes", "rdl", "rd")  # las tres vías que se comparan por mes y por tema
+# La XV acaba al constituirse las nuevas Cortes (Real Decreto 806/2026, art. 5: BOE-A-2026-20742).
+# Las cifras llegan como máximo al día anterior.
+FIN_XV = date(2026, 12, 23)
 
 _RANGO = {"Ley": "cortes", "Ley Orgánica": "cortes", "Reforma": "cortes",
           "Real Decreto-ley": "rdl", "Real Decreto": "rd",
@@ -673,7 +676,17 @@ def _ordinal(n):
 
 def construir(normas, legislatura=None, convalidaciones=None, senado_iniciativas=None, sentencias=None, votaciones_leyes=None,
               citadas=None):
-    """Cifras del informe a partir de las normas tal como están en datos/normas/ (None si no hay)."""
+    """Cifras del informe a partir de las normas tal como están en datos/normas/ (None si no hay).
+
+    Lo publicado desde FIN_XV no cuenta."""
+    fin = FIN_XV.isoformat()
+    fuera = {n["id"] for n in normas if n["fecha_publicacion"] >= fin}
+    # También en la «vida» de las demás: los cambios de esas normas (si no, cambios_despues las daría por normas
+    # de otras secciones) y los que traen fecha propia desde entonces.
+    normas = [{**n, "vida": {**n["vida"], "despues": [h for h in n["vida"].get("despues", [])
+                                                      if h.get("id") not in fuera and (h.get("fecha") or "") < fin]}}
+              if n.get("vida") else n for n in normas if n["id"] not in fuera]
+    sentencias = [s for s in sentencias or [] if s["fecha"] < fin]
     if not normas:
         return None
     clasificadas = [(n, categoria(n)) for n in normas]
@@ -700,7 +713,7 @@ def construir(normas, legislatura=None, convalidaciones=None, senado_iniciativas
     disolucion = (legislatura or {}).get("hasta_pleno")
 
     return {
-        "desde": desde, "hasta": hasta, "total": len(normas),
+        "desde": desde, "hasta": hasta, "fin": fin, "total": len(normas),
         "correcciones": sum(1 for n in normas if n.get("rango") == CORRECCION),
         "convalidaciones_publicadas": sum(1 for n, c in clasificadas if c is None and n.get("rango") != CORRECCION),
         "autonomicas": cuenta["autonomica"],

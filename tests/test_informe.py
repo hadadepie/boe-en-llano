@@ -82,6 +82,21 @@ def test_vigencia_por_tipo_de_norma():
     assert g["Leyes"]["tipos"]["plazo"] == 1 and g["Leyes"]["total"] == 1  # la reforma de la Constitución no es «Ley»
 
 
+def test_las_cifras_se_topan_antes_de_constituirse_las_nuevas_cortes():
+    vispera = _n("B1", "2026-12-22", "Real Decreto")
+    vispera["vida"] = {"consolidada": True, "despues": [{"relacion": "SE MODIFICA", "id": "B2"}]}
+    sentencias = [{"id": f"S{d}", "rango": "Sentencia", "fecha": f"2026-12-{d}", "admisiones": [], "normas": []} for d in (22, 23)]
+    r = informe.construir([vispera, _n("B2", "2026-12-23", "Real Decreto")], sentencias=sentencias)
+    assert (r["total"], r["hasta"], r["fin"]) == (1, "2026-12-22", "2026-12-23")
+    assert r["sentencias_tc"]["sentencias"] == 1
+    assert r["cambios_despues"]["cambiadas"] == 0 and r["cambios_despues"]["quien_cambia"] == []
+    assert informe.construir([_n("B2", "2026-12-23", "Real Decreto")]) is None
+    # Un cambio con fecha propia desde el 23 tampoco cuenta, aunque su norma no esté guardada.
+    for dia, cambiadas in (("22", 1), ("23", 0)):
+        vispera["vida"]["despues"] = [{"relacion": "Se modifica", "id": "X", "fecha": f"2026-12-{dia}"}]
+        assert informe.construir([vispera])["cambios_despues"]["cambiadas"] == cambiadas
+
+
 def test_sin_normas_no_hay_informe():
     assert informe.construir([]) is None
 

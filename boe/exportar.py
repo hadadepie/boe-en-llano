@@ -926,7 +926,7 @@ def resumen_encargos(normas, carpeta_datos):
     derogados ni las frases del texto de otras normas). None si no hay encargos con plazo o falta «analizadas»."""
     archivo = Path(carpeta_datos) / "encargos_revisados.json"
     analizadas = json.loads(archivo.read_text(encoding="utf-8")).get("analizadas") if archivo.exists() else None
-    con_lista = [n for n in normas if n.get("encargos")]
+    con_lista = [n for n in normas if n.get("encargos") and n["fecha"] < informe.FIN_XV.isoformat()]
     if not analizadas or not con_lista:
         return None
     if any(n["fecha"] > analizadas["hasta"] for n in con_lista):

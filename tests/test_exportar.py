@@ -700,6 +700,17 @@ def test_resumen_encargos_avisa_si_analizadas_se_queda_atras_y_sin_plazos_no_sal
     assert exportar.resumen_encargos([norma("2025-01-01", "habilitacion")], tmp_path) is None  # sin filas
 
 
+def test_resumen_encargos_no_cuenta_lo_publicado_al_constituirse_las_nuevas_cortes(tmp_path):
+    def norma(fecha):
+        return {"id": fecha, "fecha": fecha, "rango": "Ley", "titulo": "Ley 1/2026, de algo.",
+                "encargos": [{"tipo": "plazo", "sentido": "maximo"}], "encargos_corte": "2026-12-31"}
+
+    (tmp_path / "encargos_revisados.json").write_text(
+        json.dumps({"analizadas": {"normas": 1, "hasta": "2026-12-31"}}), encoding="utf-8")
+    r = exportar.resumen_encargos([norma("2026-12-22"), norma("2026-12-23")], tmp_path)
+    assert [f["id"] for f in r["filas"]] == ["2026-12-22"]
+
+
 def test_partir_lleva_los_encargos_al_indice():
     resumen = {"plazos": 1, "filas": []}
     assert exportar.partir({**_datos_partir(), "encargos": resumen})["indice.json"]["encargos"] == resumen

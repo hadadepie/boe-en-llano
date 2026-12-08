@@ -784,3 +784,29 @@ def test_la_frase_de_quien_decidio_suma_todas_las_normas_de_la_semana():
     assert solos.endswith(" El resto: 1 norma autonómica (no recogemos sus votaciones) y 1 decisión de un tribunal.")
     assert otros.endswith(" El resto: 2 de otro tipo.")
     assert "El resto" not in sin_resto
+
+
+GUION_CABECERA = r"""
+const vm = require("vm"), fs = require("fs");
+const contexto = vm.createContext({ window: {}, document: { getElementById: () => ({ textContent: "" }), addEventListener() {} } });
+for (const ruta of [process.argv[1], process.argv[2]]) vm.runInContext(fs.readFileSync(ruta, "utf8"), contexto);
+console.log(vm.runInContext(`${process.argv[3]}.map((I) => textoEtiquetaLegislatura(
+  { legislatura: "XV", desde: "2023-08-17", hasta_pleno: "2026-10-06" }, I, I && I.generado)).join("\\n")`, contexto));
+"""
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_la_cabecera_de_la_legislatura_dice_hasta_donde_llegan_los_datos():
+    casos = [{"hasta": "2026-12-07", "fin": "2026-12-23"}, {"hasta": "2026-12-22", "fin": "2026-12-23"}, None,
+             {"hasta": "2026-12-21", "fin": "2026-12-23", "generado": "2026-12-23T06:00:00+00:00"}]
+    r = subprocess.run(["node", "-e", GUION_CABECERA, str(WEB / "app.js"), str(WEB / "informe.js"), json.dumps(casos)],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    antes, despues, sin_datos, cerrada = r.stdout.strip().split("\n")
+    assert antes == ("XV legislatura · desde el 17 de agosto de 2023 · datos hasta el 7 de diciembre de 2026. "
+                     "Las Cortes se disolvieron el 6 de octubre de 2026; la legislatura acaba el 23 de diciembre de 2026, "
+                     "al constituirse las nuevas.")
+    assert despues == ("XV legislatura · del 17 de agosto de 2023 al 23 de diciembre de 2026. "
+                       "Las Cortes se disolvieron el 6 de octubre de 2026. Cifras del BOE hasta el 22 de diciembre de 2026.")
+    assert sin_datos == "Todavía no hay datos de la legislatura."
+    assert cerrada == despues.replace("el 22 de diciembre", "el 21 de diciembre")
