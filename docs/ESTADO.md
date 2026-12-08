@@ -56,24 +56,44 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
+Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
+Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
-### T2 · Claridad, interés y gráficos
-- Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
-- Gráficos de «Cómo leer», escritorio y ambos: G4–G7 (backlog 1d).
-
-### T3 · Web publicada en el móvil real — lo hace la autora
-- Antes: lanzar la Action y mirar que pase «Pruebas».
+### 1 · T3 · Web publicada en el móvil real — lo hace la autora
+- Primero: lanzar la Action y mirar que pase «Pruebas» (publica lo que ya está subido).
+- En la misma pasada: revisar el explicador «¿Quién decide qué?» (pendiente de T5).
 - Hecho cuando: revisada en el móvil y anotados los fallos.
 
-### T4 · Rediseño móvil — después de T3
+### 2 · Correcciones de datos y textos — no depende de T3
+- Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
+  regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
+- Después, lo de «Pendientes de corrección» (incluye «30 días» y la cifra 53 de «Cómo leer»). Textos, con visto bueno.
+
+### 3 · T2 · Claridad, interés y gráficos
+- Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
+- Primera tanda (esta, en este puesto): gráficos de «Cómo leer» G4–G7 (backlog 1d). El resto de 1d, al final (puesto 7).
+
+### 4 · T4 · Rediseño móvil — después de T3
 - Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).
 - Decidir 7 (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) de «Analisis R1 y R2.md», y R3.
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
 - Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
   389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
 
-### T5 · Web más sencilla sin perder el detalle (4 fases)
+### 5 · T7 · Comparar con la XIV legislatura — sin empezar
+- Objetivo: el mismo `boe.informe` sobre 2019–2023. Antes, llamada de prueba.
+- Va antes que T6: reutiliza `boe.informe` y desde el 23/12/2026 se compara con la XV completa.
+
+### 6 · T6 · Presupuestado frente a gastado (backlog 3.9)
+- Dónde: `boe/ejecucion.py` (por crear), `web/dinero.html`. Fuentes: cierres de la IGAE y PDF de la Seguridad Social.
+- Antes: aclarar por qué el inicial de 2023 de la Seguridad Social no cuadra (~4.960 M€).
+
+### 7 · Después
+- Resto de T2 (backlog 1d), una propuesta por sesión.
+- «Leyes escoba» (2.6), iniciativas que nacen en el Senado (2.7), acortar la ventana de las no consolidadas en la
+  Action y la fase 4 de T5.
+
+### T5 (sin puesto propio) · Web más sencilla sin perder el detalle (4 fases)
 - Ideas fijas: «Más normas no es mejor gobierno» y «Legislar no es aplicar». Fases 1 a 3 hechas y publicadas o aprobadas;
   infografías: maqueta `vistazo.html`, textos aprobados («En un vistazo» retirado en R2 B).
 - Falta (autora): revisar el explicador «¿Quién decide qué?» (`web/guia.html#g-decide`, backlog 2.5).
@@ -81,19 +101,6 @@ Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 - Opcional, sin decidir: aclarar «sin contar los derogados», renombrar «Con fecha calculada», marcar RDL sin votar.
 - Fase 4 (aplicación real, Comunidad de Madrid, backlog 3.1): aplazada tras el rediseño. Antes, la autora decide qué
   fuentes de la Comunidad valen (`CLAUDE.md` no incluye ninguna) y se hace una llamada de prueba.
-
-### T6 · Presupuestado frente a gastado (backlog 3.9)
-- Dónde: `boe/ejecucion.py` (por crear), `web/dinero.html`. Fuentes: cierres de la IGAE y PDF de la Seguridad Social.
-- Antes: aclarar por qué el inicial de 2023 de la Seguridad Social no cuadra (~4.960 M€).
-
-### T7 · Comparar con la XIV legislatura — sin empezar
-- Objetivo: el mismo `boe.informe` sobre 2019–2023. Antes, llamada de prueba.
-
-### Aparcado y después
-- Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
-  regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
-- Después: «leyes escoba» (2.6), iniciativas que nacen en el Senado (2.7) y acortar la ventana de las no consolidadas
-  en la Action.
 
 ## Pendientes del backlog (índice)
 
