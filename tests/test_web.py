@@ -219,6 +219,19 @@ def test_funciona_js_se_carga_en_la_guia_antes_que_su_script():
     assert 'class="funciona-elige"' in guia and 'class="funciona-ley"' in guia
 
 
+def test_guia_dibuja_leyes_y_decretos_ley_con_los_datos():
+    """El dibujo de cuadrados va en la tarjeta de ley/decreto-ley, oculto hasta que guia.js lee las cifras."""
+    guia = (WEB / "guia.html").read_text(encoding="utf-8")
+    tarjeta = re.search(r'aria-labelledby="v-orden">(.*?)</section>', guia, re.S).group(1)
+    assert '<div id="guia-cuadros" hidden>' in tarjeta
+    assert "Más normas no es mejor gobierno" in tarjeta and "Fuente: BOE y Congreso, datos abiertos." in tarjeta
+    js = (WEB / "guia.js").read_text(encoding="utf-8")
+    assert 'leer("informe.json")).categorias' in js and '"aria-label"' in js
+    assert all(f'id="{i}"' in tarjeta for i in re.findall(r'(?:porId|cuadros)\("([\w-]+)"', js))
+    css = (WEB / "estilos.css").read_text(encoding="utf-8")
+    assert ".vistazo-cuadros-rdl i" in css and ".vistazo-fila {" in css
+
+
 def test_guia_empieza_por_las_imagenes_y_pliega_los_esquemas():
     """Orden de la guía: g-funciona, g-decide, g-actores, g-preguntas; los tres esquemas, dentro del details; la tabla, plegada."""
     guia = (WEB / "guia.html").read_text(encoding="utf-8")
