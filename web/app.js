@@ -48,7 +48,7 @@ const NOTA_SE_VOTO = "«¿Se votó?» dice si la norma pasó por una votación d
 const GLOSARIO = {
   "ley": ["Ley", "Norma aprobada por un parlamento: las Cortes Generales (Congreso y Senado) o el parlamento de una comunidad autónoma. Solo una ley puede regular ciertas materias, como los impuestos o los derechos de las personas."],
   "ley orgánica": ["Ley orgánica", "Ley sobre materias que la Constitución reserva a este tipo (derechos fundamentales, Estatutos de Autonomía, régimen electoral…). Necesita mayoría absoluta del Congreso en una votación final sobre el conjunto."],
-  "real decreto-ley": ["Real decreto-ley", "Norma con fuerza de ley que aprueba el Gobierno, sin pasar antes por las Cortes, en casos de «extraordinaria y urgente necesidad» (artículo 86 de la Constitución). Se aplica desde que se publica, pero el Congreso tiene 30 días para convalidarlo o derogarlo."],
+  "real decreto-ley": ["Real decreto-ley", "Norma con fuerza de ley que aprueba el Gobierno, sin pasar antes por las Cortes, en casos de «extraordinaria y urgente necesidad» (artículo 86 de la Constitución). Se aplica desde que se publica, pero el Congreso tiene 30 días hábiles para convalidarlo o derogarlo."],
   "real decreto": ["Real decreto", "Norma que aprueba el Gobierno (el Consejo de Ministros) para desarrollar o aplicar las leyes. Está por debajo de la ley y no puede contradecirla."],
   "orden": ["Orden ministerial", "Norma que dicta un ministerio sobre asuntos de su competencia. Está por debajo de los reales decretos."],
   "resolución": ["Resolución", "Decisión de un órgano público sobre un asunto concreto: fijar un precio regulado, convocar ayudas, publicar un acuerdo del Congreso…"],
@@ -1078,7 +1078,7 @@ function preguntaQuienApoyo(n) {
     return pregunta(titulo, linea, [
       congreso && congreso.nota ? el("p", { texto: congreso.nota }) : null,
       el("p", { clase: "nota" }, "El Congreso debe ", termino("convalidarlo", "convalidar"), " o ", termino("derogarlo", "derogar"),
-        " en 30 días; con las Cortes disueltas lo hace la ", termino("Diputación Permanente", "diputación permanente"), ", cuyas votaciones no están en los datos abiertos."),
+        " en 30 días hábiles; con las Cortes disueltas lo hace la ", termino("Diputación Permanente", "diputación permanente"), ", cuyas votaciones no están en los datos abiertos."),
     ]);
   }
   if (n.ambito !== "Estatal" && /^(Ley|Ley Foral|Decreto-ley)$/.test(n.rango || "")) {

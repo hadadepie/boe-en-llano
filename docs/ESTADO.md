@@ -51,8 +51,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Sin decidir: nota para «Gastado: 0 %» del fondo para imprevistos (Dinero, gasto de las comunidades por capítulos).
 - Sin decidir: decir en «7 de las 33» (La legislatura, entrada en vigor) que en 1 ley no se encontró el párrafo.
 - Sin pruebas: `marcarIncompleto` y `ticksConUltima` (gráficos por mes y año; no hay pruebas que cubran esas funciones).
-- «Cómo leer»: el esquema de los tres caminos dice «En 30 días» (guia.html:222) y el dibujo y las preguntas frecuentes, «30 días hábiles».
-- «Cómo leer»: «43 de los 53 convalidados» está escrito a mano (guia.html:223); el 43 coincide con los datos, el 53 sin contrastar. Revisar al regenerar con los RDL 42–45.
+- «Cómo leer»: «43 de los 53 convalidados» está escrito a mano (guia.html:223); 43 y 53 coinciden con los datos (08/12/2026); falta una prueba que lo vigile. Revisar al regenerar con los RDL 42–45.
+- `boe/congreso.py` (~256) da por abierto el plazo 30 días naturales, no hábiles: al regenerar, un RDL aún en plazo puede pasar a «sin datos», con una nota que habla de «60 días siguientes» que no han pasado (BOE-A-2026-23104 el primero).
 
 ## Siguientes pasos (en este orden)
 
@@ -67,7 +67,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 ### 2 · Correcciones de datos y textos — no depende de T3
 - Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
   regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
-- Después, lo de «Pendientes de corrección» (incluye «30 días» y la cifra 53 de «Cómo leer»). Textos, con visto bueno.
+- Después, lo de «Pendientes de corrección». Textos, con visto bueno.
 
 ### 3 · T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.

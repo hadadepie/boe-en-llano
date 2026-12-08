@@ -255,7 +255,7 @@ def convalidacion_de(norma, listas, carpeta_datos=CARPETA_DATOS, hoy=None):
     if "convalidacion" not in encontradas:
         plazo_abierto = (hoy or date.today()) <= publicado + timedelta(days=30)
         registro["estado"] = "pendiente de votación" if plazo_abierto else "sin datos"
-        registro["nota"] = ("Aún dentro del plazo de 30 días." if plazo_abierto else
+        registro["nota"] = ("Aún dentro del plazo de 30 días hábiles." if plazo_abierto else
                             "No aparece en los datos abiertos de votaciones del Pleno en los 60 días siguientes a su "
                             "publicación. Si las Cortes estaban disueltas, la habrá votado la Diputación Permanente, "
                             "cuyas votaciones no se publican ahí.")
