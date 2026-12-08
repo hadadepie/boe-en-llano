@@ -5,6 +5,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 ## Hecho el 08/12/2026
 
+**Publicado el 08/12/2026** (hasta `421b5ace`): las dos ejecuciones de la Action sobre `e81f7dec` fallaron; la de `421b5ace` terminó bien y publicó la web. Donde una entrada de ese día diga «sin publicar», ya está publicado.
+
 **Relaciones del BOE: catálogo, marcas de vigencia y avisos (en `main` y sin publicar)**: nuevo `boe/relaciones.py` con el catálogo de relaciones del BOE. `boe/consolidada.py` guarda `codigo` en `vida.despues` y `vida.marcas` (derogada, anulada, vigencia_agotada) desde `/metadatos`, con cortacircuitos si ese servicio cae. No se ha reescrito `datos/`: las marcas se rellenan con la Action (recientes cada semana, antiguas en 4 semanas). El seguimiento semanal incluye 16 declaraciones de nulidad o inconstitucionalidad que faltaban, porque la clave «Se declara nulo» no existía en el catálogo. La tarjeta ya no dice «nada aún» ante relaciones que no resume; hay grupos para «Se anula» y «Se suspende». `boe/avisos.py` (`python -m boe.avisos`) y un paso en `diario.yml` avisan sin bloquear; hoy 1 aviso: BOE-A-2025-4823, «Se publica el texto revisado». Pruebas: 476 pasan, 23 se saltan sin Node.
 
 **«Después» dice las nulidades y las normas ya no vigentes (en `main` y sin publicar)**: la tarjeta y la ficha no decían nada de las 19 de 3.879 normas que el BOE anota como nulas o no vigentes (9 nulidades, 5 «ha dejado de estar vigente», 5 derogaciones implícitas). La detección se ancla ahora al principio del texto. El guion de prueba de la tarjeta (`e81f7dec`) no definía `window` ni `document.addEventListener`; corregido (no comprobado si habría fallado en la Action).

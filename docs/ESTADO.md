@@ -20,12 +20,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` y GitHub Pages al día con encargos (07/12/2026). El push no publica: hay que lanzar la Action.
-- **Subido a GitHub y sin publicar** (hasta `421b5ace`, 08/12/2026; detalle en HISTORIAL): correcciones de recorrido
-  y titulares; rediseño móvil R1 y R2; tres arreglos de la web móvil; recomendaciones 4 a 6 del análisis (rótulos en
-  «Detalle y fuente», dos frases con cifra en Legislatura, fecha de vigor en las tarjetas); «Después» dice las
-  nulidades y las normas ya no vigentes; `boe/relaciones.py`, marcas de vigencia, nulidades en el seguimiento y
-  `boe/avisos.py` (1 aviso hoy).
+- `main`, GitHub y GitHub Pages al día hasta `421b5ace` (publicado el 08/12/2026; detalle en HISTORIAL). El push no
+  publica: hay que lanzar la Action.
 - A 390 px: Legislatura 6,19 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar).
 - Pruebas (08/12/2026): 476 pasan y 23 se saltan sin Node (corren en la Action).
@@ -48,7 +44,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Lanzar la Action («solo publicar»)** y mirar la web en el móvil real. Después, rediseño móvil: decidir 7
+1. **Mirar la web publicada en el móvil real**. Después, rediseño móvil: decidir 7
    (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) del informe, y R3.
    - En semanas con más contenido la portada pasa de 2,5 pantallas.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
