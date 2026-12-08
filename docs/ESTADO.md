@@ -50,31 +50,47 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-0. **La cabecera de «La legislatura»** (final de «Pendientes de corrección»): necesita decisión de la autora sobre
-   hasta cuándo cuenta la XV. Después, backlog 1d.
-1. **Mirar la web publicada en el móvil real**. Después, rediseño móvil: decidir 7
-   (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) del informe, y R3.
-   - En semanas con más contenido la portada pasa de 2,5 pantallas.
-   - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
-     en Dinero, 389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
-2. **Web más sencilla sin perder el detalle** (4 fases; ideas fijas: «Más normas no es mejor gobierno» y «Legislar no
-   es aplicar»).
-   - Fase 1 hecha (29/11/2026). «Lo esencial» y «no dice», aprobados (Tribunales, 06/12; Legislatura y Dinero, 08/12/2026).
-   - Fase 2 hecha (05/12/2026). **Falta que la autora revise el explicador** «¿Quién decide qué?»
-     (`guia.html#g-decide`, backlog 2.5).
-   - Infografías: maqueta `vistazo.html` (06/12/2026); textos aprobados. «En un vistazo» retirado en R2 B.
-   - Fase 3 «Lo que la norma encarga»: pasos 1 a 4 publicados (07/12/2026), sin veredictos. Al repasar encargos nuevos
-     (`python -m boe.encargos`), actualizar «analizadas» en `datos/encargos_revisados.json`. Opcional, sin decidir:
-     aclarar «sin contar los derogados», renombrar «Con fecha calculada» y marcar los RDL pendientes de votación.
-   - **Aplazada tras el rediseño: fase 4**, la aplicación real (Comunidad de Madrid, backlog 3.1). Antes, llamada de prueba a la fuente.
-     Las reglas de `CLAUDE.md` no incluyen fuentes de la Comunidad de Madrid: la autora decide cuáles valen.
-3. **Aparcado (26/11/2026): todo lo que necesita congreso.es** (backlog 2.7). Cuando responda: votaciones de las 2
-   reformas de la Constitución y regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
-4. **Presupuestado frente a gastado** (backlog 3.9, `dinero.html`): `boe/ejecucion.py` con los cierres de la IGAE y los
-   PDF de la Seguridad Social; antes, aclarar por qué el inicial de 2023 de la Seguridad Social no cuadra (~4.960 M€).
-5. **Comparar con la XIV legislatura**: el mismo `boe.informe` sobre 2019–2023. Sin empezar; antes, llamada de prueba.
-6. Después: «leyes escoba» (backlog 2.6), iniciativas que nacen en el Senado (2.7) y acortar la ventana de las no
-   consolidadas en la Action.
+Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
+
+### T1 · Cabecera de «La legislatura» — bloqueado: decisión de la autora
+- Objetivo: que cabecera y cifras cuenten el mismo periodo (ver «Pendientes de corrección»).
+- Dónde: `web/legislatura.html`, `web/legislatura.js`.
+- Hecho cuando: decidido hasta cuándo cuenta la XV (las Cortes nuevas se constituyen en diciembre), texto aprobado y en «Correcciones».
+
+### T2 · Claridad, interés y gráficos — después de T1
+- Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
+
+### T3 · Web publicada en el móvil real — lo hace la autora
+- Antes: lanzar la Action y mirar que pase «Pruebas».
+- Hecho cuando: revisada en el móvil y anotados los fallos.
+
+### T4 · Rediseño móvil — después de T3
+- Decidir 7 (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) de «Analisis R1 y R2.md», y R3.
+- Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
+- Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
+  389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
+
+### T5 · Web más sencilla sin perder el detalle (4 fases)
+- Ideas fijas: «Más normas no es mejor gobierno» y «Legislar no es aplicar». Fases 1 a 3 hechas y publicadas o aprobadas;
+  infografías: maqueta `vistazo.html`, textos aprobados («En un vistazo» retirado en R2 B).
+- Falta (autora): revisar el explicador «¿Quién decide qué?» (`web/guia.html#g-decide`, backlog 2.5).
+- Al repasar encargos nuevos (`python -m boe.encargos`): actualizar «analizadas» en `datos/encargos_revisados.json`.
+- Opcional, sin decidir: aclarar «sin contar los derogados», renombrar «Con fecha calculada», marcar RDL sin votar.
+- Fase 4 (aplicación real, Comunidad de Madrid, backlog 3.1): aplazada tras el rediseño. Antes, la autora decide qué
+  fuentes de la Comunidad valen (`CLAUDE.md` no incluye ninguna) y se hace una llamada de prueba.
+
+### T6 · Presupuestado frente a gastado (backlog 3.9)
+- Dónde: `boe/ejecucion.py` (por crear), `web/dinero.html`. Fuentes: cierres de la IGAE y PDF de la Seguridad Social.
+- Antes: aclarar por qué el inicial de 2023 de la Seguridad Social no cuadra (~4.960 M€).
+
+### T7 · Comparar con la XIV legislatura — sin empezar
+- Objetivo: el mismo `boe.informe` sobre 2019–2023. Antes, llamada de prueba.
+
+### Aparcado y después
+- Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
+  regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
+- Después: «leyes escoba» (2.6), iniciativas que nacen en el Senado (2.7) y acortar la ventana de las no consolidadas
+  en la Action.
 
 ## Pendientes del backlog (índice)
 
