@@ -27,7 +27,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   publica: hay que lanzar la Action.
 - Subido a GitHub y sin publicar (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
   cuatro inconsistencias del 08/12/2026, con sus entradas en «Correcciones».
-- **T1 hecho en local, SIN SUBIR** (`git log origin/main..main`; detalle en HISTORIAL). **FECHA LÍMITE: subir antes del domingo 27/12/2026** (la Action). Después, lanzar la Action y mirar que pase «Pruebas»: la prueba JS de la cabecera de «La legislatura» nunca ha corrido.
+- T1 (la XV cuenta hasta las nuevas Cortes) subido el 08/12/2026 (hasta `67142942`), **sin publicar**: lanzar la Action y
+  mirar que pase «Pruebas» (la prueba JS de la cabecera nunca ha corrido).
 - A 390 px: Legislatura 6,23 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar). También sin versionar: `capturas-r1/` y los del encargo.
 - La rama `r2-rama-b` se puede borrar.
