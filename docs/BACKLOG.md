@@ -454,6 +454,25 @@ mal ya se corrigieron. Las inconsistencias pequeñas están en `ESTADO.md`, «Pe
 | Entrada por situación («trabajo», «alquilo», «autónomo») | Filtro por 8 temas; «A quién afecta» es una estimación | Decir «esto te afecta» sería afirmar efectos: solo cabe como filtro, avisando de que puede dejar fuera normas | Grande |
 | Comparar con la legislatura anterior | Ya es el paso 5 de `ESTADO.md` | Llamada de prueba antes | Grande |
 
+### Gráficos de «Cómo leer» (08/12/2026)
+
+Medido en local el 08/12/2026 en `web/guia.html`: escritorio a 1280 px y móvil emulado a 390 px (sin móvil real, Safari
+ni modo oscuro). Las cifras son alturas o anchos de la página.
+
+| n.º | dónde | problema | mejora | tamaño | ticket |
+|---|---|---|---|---|---|
+| G1 | móvil · «Ley o decreto-ley» | Los carriles se apilan (1.189 px) y no se pueden comparar | Cada carril en una fila de 3 casillas con columnas alineadas y el detalle debajo | Medio | T4 |
+| G2 | móvil · «¿Quién elige a quién?» | 1.357 px para 5 pasos | Icono a la izquierda, texto a la derecha | Pequeño | T4 |
+| G3 | móvil · temas de «¿Quién decide qué?» | Tira de 1.904 px con 374 visibles; arranca en «Salud» y los tres primeros quedan ocultos | Rejilla de 2 columnas o desplegable | Pequeño | T4 |
+| G4 | ambos · «¿Quién decide qué?» (`web/decide.js`, `DECIDE_NIVELES`) | Morado, verde y gris significan Cortes, Gobierno y ciudadanía arriba, pero Estado, comunidades y ayuntamientos en el selector | Colores neutros o distintos en el selector | Pequeño | T2 |
+| G5 | escritorio · «Ley o decreto-ley» | El carril «Real decreto u orden» no se alinea con las columnas | Hueco «sin votación» en la columna del voto | Pequeño | T2 |
+| G6 | ambos · cuadrados de leyes y decretos-ley | No se pueden contar y no dicen hasta qué fecha | Agrupar de 10 en 10 y «hasta el…» | Pequeño | T2 |
+| G7 | ambos · título de la sección de tres imágenes | El título dice «tres imágenes» y la sección pinta dos | Cambiar el título o acercar la tercera | Pequeño | T2 |
+
+Relacionado con «Acortar Cómo leer»: los tres esquemas plegados suman unos 3.400 px a 390 al abrirlos y «Tribunal
+Constitucional» se repite en tres cajas; la página mide unas 15 pantallas con todo plegado. Cambiar títulos o textos de
+las infografías reabre textos aprobados: enseñarlos antes a la autora.
+
 ## 2. Ampliaciones del proyecto
 
 ### 2.1 Qué hace el Congreso — fase A ⏸ (🔎 estado del arte hecho, 23/11/2026)

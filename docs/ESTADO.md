@@ -51,6 +51,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Sin decidir: nota para «Gastado: 0 %» del fondo para imprevistos (Dinero, gasto de las comunidades por capítulos).
 - Sin decidir: decir en «7 de las 33» (La legislatura, entrada en vigor) que en 1 ley no se encontró el párrafo.
 - Sin pruebas: `marcarIncompleto` y `ticksConUltima` (gráficos por mes y año; no hay pruebas que cubran esas funciones).
+- «Cómo leer»: el esquema de los tres caminos dice «En 30 días» (guia.html:222) y el dibujo y las preguntas frecuentes, «30 días hábiles».
+- «Cómo leer»: «43 de los 53 convalidados» está escrito a mano (guia.html:223); el 43 coincide con los datos, el 53 sin contrastar. Revisar al regenerar con los RDL 42–45.
 
 ## Siguientes pasos (en este orden)
 
@@ -58,12 +60,14 @@ Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 
 ### T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
+- Gráficos de «Cómo leer», escritorio y ambos: G4–G7 (backlog 1d).
 
 ### T3 · Web publicada en el móvil real — lo hace la autora
 - Antes: lanzar la Action y mirar que pase «Pruebas».
 - Hecho cuando: revisada en el móvil y anotados los fallos.
 
 ### T4 · Rediseño móvil — después de T3
+- Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).
 - Decidir 7 (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) de «Analisis R1 y R2.md», y R3.
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
 - Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
