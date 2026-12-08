@@ -734,7 +734,7 @@ const sinDato = (nombre) => ({ falta: nombre });
 function listaPreguntas(...preguntas) {
   const faltan = preguntas.filter((p) => p && p.falta).map((p) => p.falta);
   return el("div", { clase: "preguntas" }, ...preguntas.filter((p) => p && !p.falta),
-    faltan.length ? el("p", { clase: "preguntas-sin-datos", texto: `Sin datos todavía: ${faltan.join(", ")}` }) : null);
+    faltan.length ? el("p", { clase: "preguntas-sin-datos", texto: `Sin datos: ${faltan.join(", ")}` }) : null);
 }
 
 function lineaTipo(n) {

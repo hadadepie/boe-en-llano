@@ -291,7 +291,8 @@ function frasesLegislatura(I, resumenDecretos) {
     const r = L.resultados;
     const delSenado = C ? C.por_quien["el Senado"] || 0 : 0;
     di(`El Senado enmendó ${miles(r.con_enmiendas)} de las ${miles(L.n)} leyes que le llegaron y vetó o rechazó ${miles(r.veto + r.veto_por_rechazo)}` +
-      (delSenado ? `; planteó ${miles(delSenado)} de los ${miles(C.n)} conflictos entre órganos constitucionales que admitió el Constitucional.` : "."), "#senado");
+      (delSenado ? `; planteó ${miles(delSenado)} de los ${miles(C.n)} conflictos entre órganos constitucionales que admitió el Constitucional.` : ".") +
+      (r.veto + r.veto_por_rechazo ? " Ningún veto impidió que la ley se publicara." : ""), "#senado");
   }
 
   const v = I.vigencia.find((x) => x.grupo === "Reales decretos-ley");

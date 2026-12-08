@@ -46,9 +46,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 1. **Rediseño móvil, R2 rama B en `r2-rama-b` (sin fusionar ni subir)**; después sigue R3.
    - Hecho además (08/12/2026): fuera las aperturas de decretos-ley, Senado y «Qué pasó después»; el dibujo de
      cuadrados, en «Cómo leer». A 390 px: Legislatura 5,97 (meta ≤6, sin la frase de la entradilla que remitía a otras páginas), Con umbral fijo 3,90 (≤3,6).
-   - Decide la autora: si «Sin datos todavía» pierde
-     «todavía»; qué hacer con los «No dice» de decretos-ley, «Qué pasó después» y Senado, que ya no tienen las cifras a la
-     vista, y con «Ningún veto impidió…», ahora solo plegado; visto bueno a los textos nuevos.
+   - Falta el visto bueno de la autora a los textos nuevos para fusionar y subir.
    - Lanzar la Action («solo publicar»): R1 y las ramas A y B siguen sin publicar. En semanas con más contenido la portada
      pasa de 2,5.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);

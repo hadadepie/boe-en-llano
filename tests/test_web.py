@@ -548,7 +548,7 @@ def test_dos_scripts_de_una_pagina_no_declaran_el_mismo_nombre(pagina):
 def test_las_preguntas_sin_dato_van_juntas_en_una_linea():
     app = (WEB / "app.js").read_text(encoding="utf-8")
     css = (WEB / "estilos.css").read_text(encoding="utf-8")
-    assert "`Sin datos todavía: ${faltan.join" in app and ".preguntas-sin-datos" in css
+    assert "`Sin datos: ${faltan.join" in app and ".preguntas-sin-datos" in css
     for nombre in ("por qué", "quién la apoyó", "qué pasó después"):
         assert f'sinDato("{nombre}")' in app
     assert "detalle-rotulo" not in app + css
