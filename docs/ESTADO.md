@@ -27,11 +27,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   publica: hay que lanzar la Action.
 - Subido a GitHub y sin publicar (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
   cuatro inconsistencias del 08/12/2026, con sus entradas en «Correcciones».
-- En local, sin subir: `08600116` (la XV cuenta hasta el 22/12/2026, constitución de las Cortes el 23/12; detalle en HISTORIAL).
+- **T1 hecho en local, SIN SUBIR** (`git log origin/main..main`; detalle en HISTORIAL). **FECHA LÍMITE: subir antes del domingo 27/12/2026** (la Action). Después, lanzar la Action y mirar que pase «Pruebas»: la prueba JS de la cabecera de «La legislatura» nunca ha corrido.
 - A 390 px: Legislatura 6,23 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar). También sin versionar: `capturas-r1/` y los del encargo.
 - La rama `r2-rama-b` se puede borrar.
-- Pruebas (08/12/2026): 480 pasan y 25 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
+- Pruebas (08/12/2026): 481 pasan y 25 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -54,13 +54,6 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 ## Siguientes pasos (en este orden)
 
 Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
-
-### T1 · Remates de la cabecera de «La legislatura» — decisión de la autora
-- FECHA LÍMITE: subir el cambio antes del domingo 27/12/2026 (la Action). Sin subir todavía (`08600116`, en local).
-- (a) En «Con umbral fijo» (datos desde 1977) sale la etiqueta de la XV. (b) Falta una frase en «Cómo se ha hecho»
-  sobre el tope del 22/12.
-- Dónde: `web/legislatura.html`, `web/legislatura.js`, `web/umbrales.html`.
-- Hecho cuando: la autora decide (a) y (b), texto aprobado y, si procede, entrada en «Correcciones».
 
 ### T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
