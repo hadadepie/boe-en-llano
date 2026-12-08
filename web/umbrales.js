@@ -1,6 +1,7 @@
 /* El BOE en llano — con umbral fijo (umbrales.html): tres reglas medidas con el BOE y el Congreso, cada una con un
    umbral fijo y toda la serie histórica, de datos/umbrales.json (alerta/ en el repositorio; boe.exportar).
    Decisión del 05/12/2026: solo «por encima / por debajo del umbral», sin «alerta», «rojo» ni estado general.
+   La ley electoral dice «a menos de un año / a un año o más»: ahí superar el umbral es quedarse por debajo en días.
    Usa lo común de app.js e informe.js (donde vive la carga de umbrales.json). */
 
 "use strict";
@@ -8,9 +9,9 @@
 const TRES_QUINTOS = 210;
 const enlaceBoeId = (id) => el("a", { href: `https://www.boe.es/buscar/doc.php?id=${id}`, texto: id });
 
-function marcador(id, encima) {
+function marcador(id, encima, texto = textoMarcador(encima)) {
   const m = $(id);
-  m.textContent = textoMarcador(encima);
+  m.textContent = texto;
   m.className = `marcador-umbral ${encima ? "encima" : "debajo"}`;
 }
 
@@ -20,14 +21,15 @@ function tablaUmbral(id, cabecera, filas) {
     el("tbody", {}, ...filas.map((f) => el("tr", {}, ...f.map((c) => el("td", {}, c))))));
 }
 
-// Barras con la serie y una línea discontinua con el umbral; las barras que lo pasan, en otro color.
-function graficoUmbral(clave, etiquetas, valores, umbral, serie, horizontal = false) {
+// Barras con la serie y una línea discontinua con el umbral; en otro color las que marca `destaca`
+// (por defecto, las que lo pasan).
+function graficoUmbral(clave, etiquetas, valores, umbral, serie, horizontal = false, destaca = valores.map((v) => v > umbral)) {
   const valoresEje = { ...ejeValores(), ticks: { precision: 0, color: variable("--tinta-2"), callback: (v) => miles(v) } };
   const nombresEje = { ticks: { color: variable("--tinta-2"), autoSkip: !horizontal, autoSkipPadding: 8 }, grid: { display: false } };
   nuevoGrafico(clave, $(clave), {
     data: { labels: etiquetas, datasets: [
       { type: "bar", label: serie, data: valores, order: 2, maxBarThickness: 22,
-        backgroundColor: valores.map((v) => variable(v > umbral ? "--s2" : "--s1")) },
+        backgroundColor: destaca.map((d) => variable(d ? "--s2" : "--s1")) },
       { type: "line", label: "Umbral", data: etiquetas.map(() => umbral), order: 1, borderColor: variable("--tinta-2"),
         borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0 } ] },
     options: { indexAxis: horizontal ? "y" : "x", responsive: true, maintainAspectRatio: false,
@@ -87,13 +89,15 @@ function pintarReglas(R) {
   const filas = R.filas, cerca = filas.filter((f) => f.cerca), ultima = filas[filas.length - 1];
   const desde = filas[0].vigor.slice(0, 4);
   const v = ultima.votacion;
-  marcador("marcador-reglas", R.encima);
+  // Mismo criterio que «Cómo se calculan»: una reforma de los últimos doce meses, a menos de un año de unas generales.
+  marcador("marcador-reglas", R.encima, R.encima ? "A menos de un año" : "Ninguna en el último año");
   $("esencial-reglas").textContent = `La última reforma de la ley electoral, la ${ultima.norma}, entró en vigor el ${fechaNumerica(ultima.vigor)}` +
     (ultima.elecciones ? `: ${plural(ultima.dias_antes, "día", "días")} antes de las elecciones generales del ${fechaNumerica(ultima.elecciones)}.` : ", y no ha habido elecciones generales después.") +
     " El umbral es de un año." + (v ? ` Se aprobó con ${miles(v.a_favor)} votos a favor de 350.` : "");
   $("historia-reglas").textContent = `Desde ${desde}, ${miles(cerca.length)} de las ${miles(filas.length)} reformas de la ley electoral entraron en vigor a menos de un año de unas generales.`;
   const corta = (n) => n.replace(/^Ley Orgánica (\d+\/\d{4}).*/, "LO $1");
-  if (window.Chart) graficoUmbral("grafico-umbral-reglas", filas.map((f) => corta(f.norma)), filas.map((f) => f.dias_antes ?? 0), UMBRAL_DIAS, "Días antes de las elecciones generales");
+  if (window.Chart) graficoUmbral("grafico-umbral-reglas", filas.map((f) => corta(f.norma)), filas.map((f) => f.dias_antes ?? 0), UMBRAL_DIAS, "Días antes de las elecciones generales",
+    false, filas.map((f) => f.cerca));
   tablaUmbral("tabla-umbral-reglas", ["Norma", "En vigor", "Elecciones siguientes", "Días antes", "Votación final (solo XV)"],
     [...filas].reverse().map((f) => [el("a", { href: `https://www.boe.es/buscar/doc.php?id=${f.id}`, texto: f.norma }),
       fechaNumerica(f.vigor), fechaNumerica(f.elecciones), f.dias_antes == null ? "" : miles(f.dias_antes),

@@ -65,6 +65,13 @@ const NOMBRE_RESULTADO = { convalidado: "Convalidados", derogado: "Derogados", "
 function pintarTemasRdl(L) {
   const decretos = L.decretos_ley.filter((x) => x.tema);
   const caja = $("grafico-temas-rdl").closest(".grafico");
+  // Nota si el gráfico no los cuenta todos. La lista del Congreso numera sin huecos: los que faltan en ella son los últimos.
+  // Si alguno de la lista no tiene tema, la causa sería otra y no se dice nada.
+  const total = (estado.indice.cifras_legislatura || {}).rdl || 0;
+  const faltan = total - decretos.length;
+  $("nota-temas-rdl").hidden = !(decretos.length && decretos.length === L.decretos_ley.length && faltan > 0);
+  $("nota-temas-rdl").textContent = `El gráfico cuenta ${miles(decretos.length)} de los ${miles(total)} decretos-ley: ` +
+    `${faltan === 1 ? "del más reciente" : `de los ${miles(faltan)} más recientes`} aún no tenemos los datos del Congreso.`;
   if (!decretos.length) { caja.hidden = true; return; }
   const porTema = {};
   for (const x of decretos) {
