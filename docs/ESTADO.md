@@ -16,6 +16,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Cada subida a GitHub, con el visto bueno de la autora. La Action guarda datos en `main` cada domingo: antes de subir,
   `git fetch` y, si hay commits suyos, `git pull --rebase`.
 - No saltarse bloqueos: congreso.es (403) e infoelectoral (Cloudflare); ver REFERENCIA, «Rarezas».
+- Los textos publicados nuevos y las entradas de «Correcciones», con visto bueno de la autora antes de escribirlos.
+- Pruebas: no hay `pytest` global; `.venv/Scripts/python.exe -m pytest -q --tb=short`.
+- Vista previa: los guiones con iframes agotan el tiempo con el panel oculto; una página por llamada.
 - Al acabar una tarea, actualizar aquí solo lo vivo y llevar lo hecho a HISTORIAL.
 
 ## Dónde está todo
@@ -25,7 +28,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Subido a GitHub y sin publicar (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
   cuatro inconsistencias del 08/12/2026, con sus entradas en «Correcciones».
 - A 390 px: Legislatura 6,19 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
-- Informe «Analisis R1 y R2.md» (raíz, sin versionar).
+- Informe «Analisis R1 y R2.md» (raíz, sin versionar). También sin versionar: `capturas-r1/` y los del encargo.
+- La rama `r2-rama-b` se puede borrar.
 - Pruebas (08/12/2026): 478 pasan y 24 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
