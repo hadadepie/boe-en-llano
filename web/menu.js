@@ -1,4 +1,4 @@
-/* El BOE en llano — mejoras de la cabecera en las nueve páginas. «Menú» y el selector de semana son
+/* El BOE en llano — mejoras de la cabecera en todas las páginas. «Menú» y el selector de semana son
    <details name="cabecera"> y funcionan sin esto; aquí solo se cierran con Esc, al pulsar fuera y al salir con Tab. */
 
 "use strict";

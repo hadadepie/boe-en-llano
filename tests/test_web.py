@@ -17,6 +17,7 @@ import versionar  # noqa: E402
 PAGINAS = sorted(WEB.glob("*.html"))
 # Cada script de página y el HTML que lo carga (app.js es común y se prueba con cada página).
 SCRIPT_DE = {"portada.js": "index.html", "explorar.js": "datos.html", "legislatura.js": "legislatura.html", "como.js": "como.html",
+             "correcciones.js": "correcciones.html",
              "informe.js": "legislatura.html", "dinero.js": "dinero.html", "tribunales.js": "tribunales.html",
              "umbrales.js": "umbrales.html", "vistazo.js": "vistazo.html"}
 
@@ -86,7 +87,7 @@ FRASES_DESFASADAS = [
 def test_sin_frases_desfasadas(pagina):
     texto = (WEB / pagina).read_text(encoding="utf-8")
     # Las correcciones citan las frases antiguas entre comillas: se miran fuera de ese apartado.
-    texto = re.sub(r"<summary>Correcciones</summary>.*?</ul>", "", texto, flags=re.S)
+    texto = re.sub(r'<section[^>]*id="correcciones".*?</ul>', "", texto, flags=re.S)
     for frase in FRASES_DESFASADAS:
         assert frase not in texto, f"{pagina}: «{frase}»"
 
@@ -114,15 +115,29 @@ def test_fecha_de_la_norma_sale_del_titulo_solo_si_empieza_por_su_rango():
 
 
 def test_cada_correccion_dice_su_tipo():
-    """La línea de tiempo de «Correcciones» (como.js) pinta cada entrada según su data-tipo, puesto a mano."""
-    import re
-    html = (WEB / "como.html").read_text(encoding="utf-8")
+    """La línea de tiempo de «Correcciones» (correcciones.js) pinta cada entrada según su data-tipo, puesto a mano."""
+    html = (WEB / "correcciones.html").read_text(encoding="utf-8")
     i = html.index('id="correcciones"')
     bloque = html[i:html.index("</ul>", i)]
     entradas = re.findall(r"<li[^>]*>", bloque)
     assert entradas
     sin_tipo = [e for e in entradas if not re.search(r'data-tipo="(novedad|correccion|mejora)"', e)]
     assert not sin_tipo, f"Entradas de «Correcciones» sin data-tipo: {sin_tipo}"
+
+
+def test_el_registro_de_correcciones_tiene_pagina_propia():
+    """como.html conserva el ancla #correcciones con un enlace a la vista; ningún enlace sigue apuntando allí."""
+    como = (WEB / "como.html").read_text(encoding="utf-8")
+    assert '<p class="plegable" id="correcciones"><a href="correcciones.html">' in como and "data-tipo=" not in como
+    for p in PAGINAS:
+        html = p.read_text(encoding="utf-8")
+        assert 'href="como.html#correcciones"' not in html, p.name
+        if 'class="pie-enlaces"' in html:
+            assert '<a href="correcciones.html">Correcciones</a>' in html, p.name
+    assert "pintarCorrecciones" not in (WEB / "como.js").read_text(encoding="utf-8")
+    # Los enlaces de las entradas a apartados de método siguen llevando a como.html, no a un ancla que aquí no existe.
+    registro = (WEB / "correcciones.html").read_text(encoding="utf-8")
+    assert set(re.findall(r'href="#([\w-]+)"', registro)) == {"correcciones"}
 
 
 def test_los_graficos_usan_el_formato_espanol():
@@ -269,7 +284,7 @@ def seccion_de(nodo):
 
 
 def test_el_pie_de_dato_cubre_todas_las_paginas():
-    assert {p.name for p in PAGINAS} == set(PIE_DE_DATO) | {"como.html", "vistazo.html"}
+    assert {p.name for p in PAGINAS} == set(PIE_DE_DATO) | {"como.html", "correcciones.html", "vistazo.html"}
 
 
 @pytest.mark.parametrize("pagina", sorted(PIE_DE_DATO))
@@ -404,8 +419,8 @@ def cabecera(pagina):
 
 
 def test_la_cabecera_es_igual_en_todas_las_paginas_salvo_pastilla_y_pagina_actual():
-    """Los nueve HTML repiten la cabecera: solo cambian la pastilla (selector de semana o texto fijo) y aria-current."""
-    assert len(PAGINAS) == 9
+    """Los diez HTML repiten la cabecera: solo cambian la pastilla (selector de semana o texto fijo) y aria-current."""
+    assert len(PAGINAS) == 10
     pastilla = re.compile(r' *<(details|span) class="(?:desplegable )?pastilla"(?: name="cabecera")?>.*?</\1>\n(?= *<details class="desplegable menu" name="cabecera">)', re.S)
     comunes = {}
     for p in PAGINAS:
@@ -415,9 +430,9 @@ def test_la_cabecera_es_igual_en_todas_las_paginas_salvo_pastilla_y_pagina_actua
         # Mismo name: al abrir un panel se cierra el otro, también sin JavaScript.
         assert all('name="cabecera"' in d for d in re.findall(r"<details[^>]*>", html)), p.name
         comunes[p.name] = sin_pastilla.replace(' aria-current="page"', "")
-        # La página actual es la marcada en el menú; «En un vistazo» no está en él.
+        # La página actual es la marcada en el menú; «En un vistazo» y «Correcciones» no están en él.
         actual = re.findall(r'<a href="([\w.-]+)"[^>]*aria-current="page"', html)
-        assert actual == ([] if p.name == "vistazo.html" else [p.name]), p.name
+        assert actual == ([] if p.name in ("vistazo.html", "correcciones.html") else [p.name]), p.name
     distintas = [n for n, c in comunes.items() if c != comunes["index.html"]]
     assert not distintas, distintas
     menu = comunes["index.html"]

@@ -157,6 +157,8 @@ select { max-width: 260px; }
 /* ---------- Cómo se ha hecho ---------- */
 .como p, .como li { max-width: 75ch; }
 .aviso-general { font-weight: 600; }
+p.plegable { margin: 0; font-weight: 600; font-size: 1.02rem; }
+p.plegable > a { display: inline-flex; align-items: center; min-height: 44px; }
 
 .pie { color: var(--tinta-2); font-size: .9rem; padding: 10px 0 40px; }
 
