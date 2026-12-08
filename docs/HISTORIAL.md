@@ -9,6 +9,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 **«Después» dice las nulidades y las normas ya no vigentes (en `main` y sin publicar)**: la tarjeta y la ficha no decían nada de las 19 de 3.879 normas que el BOE anota como nulas o no vigentes (9 nulidades, 5 «ha dejado de estar vigente», 5 derogaciones implícitas). La detección se ancla ahora al principio del texto. El guion de prueba de la tarjeta (`e81f7dec`) no definía `window` ni `document.addEventListener`; corregido (no comprobado si habría fallado en la Action).
 
+**Subida del 08/12/2026**: las recomendaciones 4 a 6, la corrección de «Después» (`aa42f69b`) y las anotaciones del BOE (`8c11ab25`, `421b5ace`) quedan en GitHub, sin publicar; donde una entrada de ese día diga «sin subir», ya está subido.
+
 **Recomendaciones 4 a 6 del análisis (en `main` y sin publicar)**: «Detalle y fuente» con rótulo en 18 filas (una línea a 360 px); cifra a la vista en «Qué pasó con los decretos-ley» y «Qué pasó después» (Legislatura, 6,19 pantallas a 390 px); en 205 tarjetas, «En vigor desde …» sustituye a «Después: nada aún», solo si el BOE no registra cambios ni notas y la fecha no es calculada. El revisor detectó antes del commit que la primera versión lo hacía también en normas con nulidad o notas de derogación. Pruebas: 461 pasan, 20 se saltan sin Node.
 
 **Tres arreglos de la web móvil (sin publicar)**: «Cómo leer» sin scroll horizontal (la cadena pasa a vertical hasta 900 px); «cuanto más oscuro» cambia a «cuanto más destaca el cuadrado», que era falso en modo oscuro; la fuente «BOE» queda bajo el dibujo de ley y decreto-ley. Entrada en «Correcciones». Pruebas: 460 pasan, 19 se saltan sin Node.

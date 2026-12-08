@@ -20,25 +20,14 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` y GitHub Pages al día con encargos (pasos 1 a 4, 07/12/2026). El push no publica: hay que lanzar la Action.
-- Correcciones de recorrido y titulares (07/12/2026): subidas (`b7a6c6fe`), **falta lanzar la Action** para publicarlas (HISTORIAL, «Correcciones»).
-- Rediseño móvil R1 en `main` y subido (`5690cbb6`, 08/12/2026), **sin publicar**: cabecera con «Menú»
-  (`web/menu.js`), portada por semana en 2,5 pantallas, principios en `como.html`, Explorar por alcance.
-- Rediseño móvil R2, rama A, en `main` y subido (08/12/2026), **sin publicar**: tabla de años en Dinero, tarjeta única
-  de norma, línea «No dice:» y fila «Detalle y fuente».
-- Rediseño móvil R2, rama B (08/12/2026), en `main` y subida, **sin publicar**: duplicados quitados, línea «Sin datos
-  todavía» en la ficha, página «Correcciones» (`correcciones.html`, enlazada desde el pie) y «En un vistazo» retirado
-  (`vistazo.html` solo redirige). A 390 px: Legislatura 6,00 (meta ≤6, cumplida) y Con umbral fijo 3,90 (meta ≤3,6, no
-  cumplida, sin más recortes).
-- Tres arreglos de la web móvil (08/12/2026), sin publicar: «Cómo leer» sin scroll horizontal, «cuanto más destaca el
-  cuadrado» (en lugar de «más oscuro») y fuente «BOE» bajo el dibujo de ley/decreto-ley; entrada en «Correcciones».
-- Análisis de R1 y R2 hecho (08/12/2026): informe en «Analisis R1 y R2.md» (raíz, sin versionar). Los tres arreglos,
-  subidos (`7d1ba2a7`).
-- Recomendaciones 4 a 6 del análisis (08/12/2026), en `main` y sin publicar: «Después» muestra la entrada en vigor en
-  las tarjetas sin cambios (`boe/informe.py`); «Detalle y fuente» con rótulo; una frase con cifra a la vista en
-  «Qué pasó con los decretos-ley» y «Qué pasó después» (Legislatura, 6,19 pantallas a 390 px).
-- Relaciones del BOE (08/12/2026), en `main` y sin publicar: `boe/relaciones.py`, marcas de vigencia,
-  seguimiento de nulidades y `boe/avisos.py` (1 aviso hoy).
+- `main` y GitHub Pages al día con encargos (07/12/2026). El push no publica: hay que lanzar la Action.
+- **Subido a GitHub y sin publicar** (hasta `421b5ace`, 08/12/2026; detalle en HISTORIAL): correcciones de recorrido
+  y titulares; rediseño móvil R1 y R2; tres arreglos de la web móvil; recomendaciones 4 a 6 del análisis (rótulos en
+  «Detalle y fuente», dos frases con cifra en Legislatura, fecha de vigor en las tarjetas); «Después» dice las
+  nulidades y las normas ya no vigentes; `boe/relaciones.py`, marcas de vigencia, nulidades en el seguimiento y
+  `boe/avisos.py` (1 aviso hoy).
+- A 390 px: Legislatura 6,19 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
+- Informe «Analisis R1 y R2.md» (raíz, sin versionar).
 - Pruebas (08/12/2026): 476 pasan y 23 se saltan sin Node (corren en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
@@ -59,11 +48,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil. Siguiente: decidir 7, 8 y 9 del informe, y después R3.** Las recomendaciones 4 a 6 están en
-   `main` sin publicar (08/12/2026).
-   - Sin decidir: 7 (secciones visibles en escritorio) y 8 («Correcciones» en «Menú»), ahora o con R3; la 9 (gráficos).
-   - Lanzar la Action («solo publicar»): R1, A y B siguen sin publicar. En semanas con más contenido la portada
-     pasa de 2,5.
+1. **Lanzar la Action («solo publicar»)** y mirar la web en el móvil real. Después, rediseño móvil: decidir 7
+   (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) del informe, y R3.
+   - En semanas con más contenido la portada pasa de 2,5 pantallas.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
      en Dinero, 389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
 2. **Web más sencilla sin perder el detalle** (4 fases; ideas fijas: «Más normas no es mejor gobierno» y «Legislar no
