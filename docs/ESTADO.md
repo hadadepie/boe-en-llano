@@ -43,11 +43,12 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil, R2 rama B hecha (sin fusionar)**; después sigue R3. Pendiente de decidir por la autora:
-   - Dibujo de cuadrados «leyes frente a decretos-ley» (solo estaba en «En un vistazo»; recuperable de `00c58030`:
-     `pintarVistazo` en `web/vistazo.js` y `.vistazo-fila*` en CSS).
-   - Si «Sin datos todavía» pierde «todavía».
-   - Si se recorta más para las metas (Legislatura ≤6, Con umbral fijo ≤3,6).
+1. **Rediseño móvil, R2 rama B en `r2-rama-b` (sin fusionar)**; después sigue R3.
+   - **Antes de fusionar:** recuperar el dibujo de cuadrados «leyes frente a decretos-ley» (solo estaba en «En un
+     vistazo»; el encargo no permite perderlo): `pintarVistazo` en `web/vistazo.js` y `.vistazo-fila*`, en `00c58030`.
+   - Decide la autora: en Legislatura, si en los duplicados que quedan (decretos-ley, Senado, «Qué pasó después») se
+     corta la apertura de la sección o la frase de «En pocas frases»; si «Sin datos todavía» pierde «todavía»; visto
+     bueno a los textos nuevos. Umbral (≤3,6): ni quitando la entradilla se llega (3,64).
    - Lanzar la Action («solo publicar»): R1 y las ramas A y B siguen sin publicar. En semanas con más contenido la portada
      pasa de 2,5.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
