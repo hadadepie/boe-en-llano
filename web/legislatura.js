@@ -28,9 +28,6 @@ function pintarLegislatura() {
   if (!L) return;
   const r = L.resumen;
   const sinVotacion = decretosSinVotacion(estado.indice);
-  $("esencial-legislatura").textContent =
-    `De los reales decretos-ley del Gobierno, el Congreso convalidó ${miles(r.convalidado)} y derogó ${miles(r.derogado)}` +
-    (sinVotacion ? `; de ${miles(sinVotacion)} no hay votación publicada todavía.` : ".");
   $("legislatura-resumen").textContent =
     `En la ${L.legislatura} legislatura se han convalidado ${r.convalidado} reales decretos-ley y derogado ${r.derogado}` +
     (r.empates ? ` (${r.empates === 1 ? "uno de ellos" : `${r.empates} de ellos`} por empate)` : "") + `. ` +
@@ -577,28 +574,9 @@ function pintarSenadoLeyes(I) {
     `Las votaciones de cada ley todavía no se recogen.`;
 }
 
-function pintarSenadoEsencial(I) {
-  const L = I.senado_leyes, S = I.senado;
-  let texto = "";
-  if (L) {
-    const r = L.resultados;
-    texto += `Llegaron al Senado ${plural(L.n, "texto aprobado", "textos aprobados")} por el Congreso: no cambió ${miles(r.sin_cambios)}, ` +
-      `enmendó ${miles(r.con_enmiendas)} y vetó o rechazó ${miles(r.veto + r.veto_por_rechazo)}` +
-      (r.caducada ? `; ${miles(r.caducada)} caducaron al disolverse las Cortes. ` : ". ") +
-      (r.veto + r.veto_por_rechazo ? "Ningún veto impidió que la ley se publicara. " : "");
-  }
-  if (S) {
-    const delSenado = S.por_quien["el Senado"] || 0;
-    texto += `El Constitucional admitió a trámite ${plural(S.n, "conflicto", "conflictos")} entre órganos constitucionales` +
-      (delSenado ? `; ${miles(delSenado)} los planteó el Senado.` : ".");
-  }
-  $("esencial-senado").textContent = texto.trim();
-}
-
 function pintarSenado(I) {
   const S = I.senado;
   $("senado").hidden = !S && !I.senado_leyes;
-  pintarSenadoEsencial(I);
   pintarSenadoLeyes(I);
   if (!S) return;
   const p = S.parejas;
@@ -670,10 +648,6 @@ function pintarDespues(I) {
   const quien = D.quien_cambia[0];
   const totalQuien = D.quien_cambia.reduce((s, q) => s + q.n, 0);
   const totalDerogados = ((estado.indice.legislatura || {}).resumen || {}).derogado || 0;
-  $("esencial-despues").textContent =
-    `El BOE consolida ${miles(D.consolidadas)} de las ${miles(D.consolidadas + D.no_consolidadas)} normas del Estado de la legislatura: solo de ellas se sabe qué pasó después. ` +
-    `${mayuscula(plural(D.cambiadas, "se cambió o se derogó", "se cambiaron o se derogaron"))} después por otra norma (el ${pct(D.cambiadas, D.consolidadas)} % de las consolidadas); ` +
-    (D.derogada ? `de ellas, ${plural(D.derogada, "se derogó entera", "se derogaron enteras")}.` : "ninguna se derogó entera.");
   $("lectura-despues").textContent =
     `De las ${miles(D.consolidadas + D.no_consolidadas)} normas del Estado de la legislatura (leyes, decretos-ley, reales decretos, órdenes y resoluciones, y otros órganos; ` +
     `sin acuerdos internacionales ni decisiones de tribunales, por eso son menos que las ${miles(I.estatales)} de arriba), ` +
