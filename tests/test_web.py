@@ -748,3 +748,39 @@ def test_las_preguntas_sin_dato_van_juntas_en_una_linea():
     for nombre in ("por qué", "quién la apoyó", "qué pasó después"):
         assert f'sinDato("{nombre}")' in app
     assert "detalle-rotulo" not in app + css
+
+
+GUION_DECIDIO = r"""
+const vm = require("vm"), fs = require("fs");
+const salida = { textContent: "" };
+const contexto = vm.createContext({ window: {}, document: { getElementById: () => salida, addEventListener() {} } });
+for (const ruta of [process.argv[1], process.argv[2]]) vm.runInContext(fs.readFileSync(ruta, "utf8"), contexto);
+console.log(vm.runInContext(`${process.argv[3]}.map((decisiones) => {
+  estado.indice = { decisiones: Object.keys(DECISION) };
+  const normas = decisiones.map((decision) => ({ decision }));
+  const filas = estado.indice.decisiones.filter((d) => d !== "tribunal")
+    .map((d) => ({ d, delGrupo: normas.filter((x) => x.decision === d) }))
+    .filter((f) => f.delGrupo.length > 0 || f.d === "votada");
+  pintarDecisionesEsencial(normas, filas);
+  return $("decisiones-esencial").textContent;
+}).join("\\n")`, contexto));
+"""
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_la_frase_de_quien_decidio_suma_todas_las_normas_de_la_semana():
+    casos = [
+        ["votada"] + ["gobierno"] * 3 + ["autonomica"] * 7 + ["tribunal"] * 2 + ["otra"],
+        ["gobierno", "autonomica", "tribunal"],
+        ["votada", "votada", "otra", "otra"],
+        ["votada", "gobierno"],
+    ]
+    r = subprocess.run(["node", "-e", GUION_DECIDIO, str(WEB / "app.js"), str(WEB / "portada.js"), json.dumps(casos)],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    varios, solos, otros, sin_resto = r.stdout.strip().split("\n")
+    assert varios.startswith("De las 14 normas") and varios.endswith(
+        " El resto: 7 normas autonómicas (no recogemos sus votaciones), 2 decisiones de tribunales y 1 de otro tipo.")
+    assert solos.endswith(" El resto: 1 norma autonómica (no recogemos sus votaciones) y 1 decisión de un tribunal.")
+    assert otros.endswith(" El resto: 2 de otro tipo.")
+    assert "El resto" not in sin_resto

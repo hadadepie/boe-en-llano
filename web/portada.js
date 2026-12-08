@@ -135,7 +135,8 @@ function pintarDecisiones() {
 }
 
 // Lo esencial: una o dos frases con las mismas cifras de la lista (votadas, del Gobierno sin votación y,
-// si hay, decretos-ley pendientes), con los textos de DECISION. La lista entera va en «Detalle y fuente».
+// si hay, decretos-ley pendientes), con los textos de DECISION, y «El resto: …» para que las cifras sumen
+// el total de la semana. La lista entera va en «Detalle y fuente».
 function pintarDecisionesEsencial(normas, filas) {
   if (!normas.length) {
     $("decisiones-esencial").textContent = `${mayusculaInicial(cuandoEdicion())}${cuandoEdicion() === "esta semana" ? " todavía" : ""} no hay normas generales publicadas.`;
@@ -144,10 +145,17 @@ function pintarDecisionesEsencial(normas, filas) {
   const fila = (d) => filas.find((f) => f.d === d);
   const frase = (f) => `${miles(f.delGrupo.length)} ${textoDecision(f.d, f.delGrupo)}`;
   const votada = fila("votada"), gobierno = fila("gobierno"), pendiente = fila("pendiente");
+  const resto = [
+    ["autonomica", "norma autonómica (no recogemos sus votaciones)", "normas autonómicas (no recogemos sus votaciones)"],
+    ["tribunal", "decisión de un tribunal", "decisiones de tribunales"],
+    ["otra", "de otro tipo", "de otro tipo"],
+  ].map(([d, uno, varios]) => [normas.filter((x) => x.decision === d).length, uno, varios])
+    .filter(([n]) => n).map(([n, uno, varios]) => plural(n, uno, varios));
   $("decisiones-esencial").textContent =
     `De las ${miles(normas.length)} normas generales de la semana, ${frase(votada)}` +
     (gobierno ? ` y ${frase(gobierno)}.` : ".") +
-    (pendiente ? ` Además, ${frase(pendiente)}.` : "");
+    (pendiente ? ` Además, ${frase(pendiente)}.` : "") +
+    (resto.length ? ` El resto: ${resto.length > 1 ? `${resto.slice(0, -1).join(", ")} y ${resto[resto.length - 1]}` : resto[0]}.` : "");
 }
 
 // ---------- Buscador ----------

@@ -47,13 +47,13 @@ function pintarCreditos(I) {
   ];
   nuevoGrafico("creditos", $("grafico-creditos"), {
     type: "bar",
-    data: { labels: S.por_anio.map((x) => x.anio),
+    data: { labels: marcarIncompleto($("grafico-creditos"), S.por_anio.map((x) => x.anio), S.por_anio[S.por_anio.length - 1].anio, I.hasta),
       datasets: series.map((s) => ({ label: s.nombre, data: s.datos, backgroundColor: variable(s.color), borderColor: variable("--superficie"), borderWidth: 1, borderRadius: 4, maxBarThickness: 56 })) },
     options: {
       responsive: true, maintainAspectRatio: false,
       scales: { x: { stacked: true, ticks: { color: variable("--tinta") }, grid: { display: false } }, y: { ...ejeValores(), stacked: true } },
       plugins: { legend: leyendaArriba(),
-        tooltip: { callbacks: { footer: (items) => `Reales decretos-ley de ${S.por_anio[items[0].dataIndex].anio}: ${miles(S.por_anio[items[0].dataIndex].rdl)}` } } },
+        tooltip: { callbacks: { title: (items) => S.por_anio[items[0].dataIndex].anio, footer: (items) => `Reales decretos-ley de ${S.por_anio[items[0].dataIndex].anio}: ${miles(S.por_anio[items[0].dataIndex].rdl)}` } } },
     },
   });
 }

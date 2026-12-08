@@ -25,7 +25,7 @@ function tablaUmbral(id, cabecera, filas) {
 // (por defecto, las que lo pasan).
 function graficoUmbral(clave, etiquetas, valores, umbral, serie, horizontal = false, destaca = valores.map((v) => v > umbral)) {
   const valoresEje = { ...ejeValores(), ticks: { precision: 0, color: variable("--tinta-2"), callback: (v) => miles(v) } };
-  const nombresEje = { ticks: { color: variable("--tinta-2"), autoSkip: !horizontal, autoSkipPadding: 8 }, grid: { display: false } };
+  const nombresEje = { ticks: { color: variable("--tinta-2"), autoSkip: !horizontal, autoSkipPadding: 8, ...ticksConUltima(etiquetas) }, grid: { display: false } };
   nuevoGrafico(clave, $(clave), {
     data: { labels: etiquetas, datasets: [
       { type: "bar", label: serie, data: valores, order: 2, maxBarThickness: 22,
@@ -34,7 +34,7 @@ function graficoUmbral(clave, etiquetas, valores, umbral, serie, horizontal = fa
         borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0 } ] },
     options: { indexAxis: horizontal ? "y" : "x", responsive: true, maintainAspectRatio: false,
       plugins: { legend: leyendaArriba(),
-        tooltip: { callbacks: { label: (c) => `${c.dataset.label}: ${decimalEs(c.parsed[horizontal ? "x" : "y"])}` } } },
+        tooltip: { callbacks: { title: (items) => String(items[0].label).replace(/\*$/, ""), label: (c) => `${c.dataset.label}: ${decimalEs(c.parsed[horizontal ? "x" : "y"])}` } } },
       scales: horizontal ? { x: valoresEje, y: nombresEje } : { x: nombresEje, y: valoresEje } },
   });
 }
@@ -53,7 +53,9 @@ function pintarDecretos(D, hoy) {
     `(hasta el ${fechaNumerica(hoy)}). El umbral es de ${decimalEs(D.umbral)} al año.`;
   $("historia-decretos").textContent = `Desde ${D.serie[0].anio}, ${miles(encima.length)} de ${miles(D.serie.length)} años han pasado del umbral` +
     listaAnios(encima.map((f) => f.anio));
-  if (window.Chart) graficoUmbral("grafico-umbral-decretos", D.serie.map((f) => f.anio), D.serie.map((f) => f.n), D.umbral, "Decretos-ley");
+  if (window.Chart) graficoUmbral("grafico-umbral-decretos",
+    marcarIncompleto($("grafico-umbral-decretos"), D.serie.map((f) => f.anio), D.serie[D.serie.length - 1].anio, hoy),
+    D.serie.map((f) => f.n), D.umbral, "Decretos-ley");
   tablaUmbral("tabla-umbral-decretos", ["Año", "Decretos-ley", "Números sin encontrar en el BOE"],
     [...D.serie].reverse().map((f) => [String(f.anio), miles(f.n), f.faltan.join(", ")]));
   $("decretos").hidden = false;

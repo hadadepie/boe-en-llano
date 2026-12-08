@@ -220,7 +220,7 @@ function graficosComunidad(D, C, ingresos) {
     return pre ? `Gastado: el ${ccPct(gas, pre)} de lo presupuestado` : "";
   } });
 
-  const caps = Object.keys(CAPITULOS_GASTO).filter((k) => k !== "5" && g.gastos[k] && (g.gastos[k][0] || g.gastos[k][2]));
+  const caps = Object.keys(CAPITULOS_GASTO).filter((k) => g.gastos[k] && (g.gastos[k][0] || g.gastos[k][2]));
   ccBarras("cc-capitulos", $("grafico-cc-capitulos"), caps.map((k) => CAPITULOS_GASTO[k]), [
     { nombre: `Presupuesto inicial ${AL}`, datos: caps.map((k) => g.gastos[k][0]), color: "--voto-abst" },
     { nombre: `Gastado ${AL}`, datos: caps.map((k) => g.gastos[k][2]), color: "--s1" },

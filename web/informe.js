@@ -126,6 +126,27 @@ function nuevoGrafico(clave, lienzo, config) {
   graficosInforme[clave] = new Chart(lienzo, config);
 }
 
+// Último periodo (año «2026» o mes «2026-12») sin terminar en la fecha de los datos: su etiqueta lleva «*» y
+// debajo del gráfico va la nota. Devuelve las etiquetas nuevas; sirve también al repintar.
+function marcarIncompleto(lienzo, etiquetas, ultimo, corte) {
+  const caja = lienzo.parentElement;
+  if (caja.nextElementSibling && caja.nextElementSibling.classList.contains("nota-periodo")) caja.nextElementSibling.remove();
+  const siguiente = new Date(Date.parse(corte) + 86400000).toISOString(); // el día después del corte (UTC)
+  if (!corte.startsWith(String(ultimo)) || !siguiente.startsWith(String(ultimo))) return etiquetas;
+  caja.after(el("p", { clase: "nota nota-periodo", texto: `* Periodo incompleto: datos hasta el ${fechaMedia(corte)}.` }));
+  return etiquetas.map((e, i) => (i === etiquetas.length - 1 ? `${e}*` : e));
+}
+
+// Si la última etiqueta lleva «*», se rotula cada pocas barras contando desde el final: el salto automático de
+// Chart.js puede esconder justo la última (pasaba en el móvil con los meses).
+const ticksConUltima = (etiquetas) => (String(etiquetas[etiquetas.length - 1]).endsWith("*") ? {
+  autoSkip: false, maxRotation: 0,
+  callback(valor, i, ticks) {
+    const paso = Math.ceil(ticks.length / Math.max(1, Math.floor(this.chart.width / 60)));
+    return (ticks.length - 1 - i) % paso ? "" : this.getLabelForValue(valor);
+  },
+} : {});
+
 const leyendaArriba = () => ({ position: "top", align: "start", labels: { color: variable("--tinta"), boxWidth: 12, boxHeight: 12 } });
 const ejeValores = (extra = {}) => ({ beginAtZero: true, ticks: { precision: 0, color: variable("--tinta-2"), ...extra }, grid: { color: variable("--linea") } });
 const ejeNombres = () => ({ ticks: { color: variable("--tinta"), autoSkip: false }, grid: { display: false } });

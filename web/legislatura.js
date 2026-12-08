@@ -356,16 +356,23 @@ function pintarLecturas(I) {
   const masPlazo = I.vigencia.filter((x) => conParrafo(x) >= 10)
     .sort((a, b) => b.tipos.plazo / conParrafo(b) - a.tipos.plazo / conParrafo(a))[0];
   const sinParrafo = I.vigencia.reduce((s, x) => s + x.sin_parrafo, 0);
+  // En las leyes se dice qué se cuenta: las reformas de la Constitución (en I.leyes) no entran en el grupo.
+  const sonLeyes = masPlazo && masPlazo.grupo === "Leyes";
+  const reformas = sonLeyes ? I.leyes.filter((x) => x.rango === "Reforma").length : 0;
+  const sinReformas = !reformas ? "" : reformas === 1 ? "aquí no se cuenta la reforma de la Constitución"
+    : `aquí no se cuentan las ${miles(reformas)} reformas de la Constitución`;
+  const dePlazo = sonLeyes ? `${miles(masPlazo.tipos.plazo)} de las ${miles(conParrafo(masPlazo))} en las que se ha encontrado ese párrafo` : "";
   $("esencial-vigencia").textContent =
     `De las ${miles(total)} normas que dicen cuándo entran en vigor, el ${pct(enseguida, total)} % lo hace el mismo día de publicarse o al siguiente. ` +
     (masPlazo && masPlazo.tipos.plazo ? `Las que más a menudo dejan un plazo antes de entrar en vigor son las ${masPlazo.grupo.toLowerCase()}: ` +
-      `${miles(masPlazo.tipos.plazo)} de ${miles(conParrafo(masPlazo))}. ` : "") +
+      (sonLeyes ? `${dePlazo}${sinReformas ? ` (${sinReformas})` : ""}. ` : `${miles(masPlazo.tipos.plazo)} de ${miles(conParrafo(masPlazo))}. `) : "") +
     (sinParrafo ? `De otras ${miles(sinParrafo)} no se ha encontrado ese párrafo (sin dato).` : "");
   $("lectura-vigencia").textContent =
     `El ${pct(enseguida, total)} % de las normas que dicen cuándo entran en vigor lo hacen el mismo día de publicarse o al siguiente. ` +
     (rdl ? `Reales decretos-ley: ${miles(rdl.tipos.mismo_dia + rdl.tipos.dia_siguiente)} de ${miles(conParrafo(rdl))}, ${rdl.tipos.plazo ? `y ${miles(rdl.tipos.plazo)} con plazo de espera` : "y ninguno con plazo de espera"}. ` : "") +
     (masPlazo && masPlazo.tipos.plazo ? `Donde más se da un plazo de espera es en las ${masPlazo.grupo.toLowerCase()}: ` +
-      `${miles(masPlazo.tipos.plazo)} de ${miles(conParrafo(masPlazo))} (${pct(masPlazo.tipos.plazo, conParrafo(masPlazo))} %).` : "");
+      (sonLeyes ? `${dePlazo} (${pct(masPlazo.tipos.plazo, conParrafo(masPlazo))} %${sinReformas ? `; ${sinReformas}` : ""}).`
+        : `${miles(masPlazo.tipos.plazo)} de ${miles(conParrafo(masPlazo))} (${pct(masPlazo.tipos.plazo, conParrafo(masPlazo))} %).`) : "");
 }
 
 function pintarQuien(I) {
@@ -387,14 +394,16 @@ function pintarQuien(I) {
 
 function pintarMeses(I) {
   const m = I.por_mes;
+  const etiquetas = marcarIncompleto($("grafico-meses"), m.meses.map((x) => aFecha(`${x}-01`).toLocaleDateString("es-ES", { month: "short", year: "2-digit" })),
+    m.meses[m.meses.length - 1], I.hasta);
   nuevoGrafico("meses", $("grafico-meses"), {
     type: "bar",
-    data: { labels: m.meses.map((x) => aFecha(`${x}-01`).toLocaleDateString("es-ES", { month: "short", year: "2-digit" })),
+    data: { labels: etiquetas,
       datasets: VIAS.map((v) => ({ label: v.nombre, data: m[v.clave], backgroundColor: variable(v.color),
         borderColor: variable("--fondo"), borderWidth: { top: 1 } })) },
     options: {
       responsive: true, maintainAspectRatio: false,
-      scales: { x: { stacked: true, ticks: { color: variable("--tinta-2"), maxRotation: 0, autoSkipPadding: 8 }, grid: { display: false } },
+      scales: { x: { stacked: true, ticks: { color: variable("--tinta-2"), maxRotation: 0, autoSkipPadding: 8, ...ticksConUltima(etiquetas) }, grid: { display: false } },
         y: { stacked: true, ...ejeValores() } },
       plugins: { legend: leyendaArriba(),
         tooltip: { mode: "index", callbacks: { title: (items) => nombreMes(m.meses[items[0].dataIndex]) } } },
