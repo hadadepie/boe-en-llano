@@ -22,6 +22,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 - `main`, GitHub y GitHub Pages al día hasta `421b5ace` (publicado el 08/12/2026; detalle en HISTORIAL). El push no
   publica: hay que lanzar la Action.
+- En local, sin subir: `54022eaf` (fechas de vigor imposibles). Entrada de «Correcciones» pendiente del visto bueno de la autora.
 - A 390 px: Legislatura 6,19 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar).
 - Pruebas (08/12/2026): 476 pasan y 23 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta).
@@ -40,7 +41,6 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Decidir qué decir de «Se publica el texto revisado» (BOE-A-2025-4823, aviso de `python -m boe.avisos`).
 - La etiqueta «Derogada» del seguimiento (código 210) también sale en derogaciones de una parte (preexistente).
 - Vigilar en enero de 2027 BOE-A-2023-25011 (vigencia hasta 31/12/2026, prorrogable).
-- BOE-A-2024-23638 tiene fecha de entrada en vigor 2424-10-01 en `datos/normas/` (sin revisar la causa).
 
 ## Siguientes pasos (en este orden)
 
