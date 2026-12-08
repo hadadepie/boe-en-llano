@@ -37,7 +37,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Recomendaciones 4 a 6 del análisis (08/12/2026), en `main` y sin publicar: «Después» muestra la entrada en vigor en
   las tarjetas sin cambios (`boe/informe.py`); «Detalle y fuente» con rótulo; una frase con cifra a la vista en
   «Qué pasó con los decretos-ley» y «Qué pasó después» (Legislatura, 6,19 pantallas a 390 px).
-- Pruebas (08/12/2026): 461 pasan y 20 se saltan sin Node (corren en la Action).
+- Pruebas (08/12/2026): 463 pasan y 22 se saltan sin Node (corren en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -48,8 +48,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - 24 titulares de CNMC, CNMV y Secretaría de Estado «…, por la que…» que cuelan el órgano (preexistente, p. ej.
   BOE-A-2024-25452).
 - 3 titulares (2 del CGPJ y 1 de la AEAT) quedan sin asunto.
-- La tarjeta y la ficha dicen «Después: nada aún» o «nada por ahora» en normas con «Se declara» o notas de derogación
-  (p. ej. BOE-A-2025-20002, BOE-A-2025-1220); preexistente.
+- Suspensiones anotadas solo como «Se declara» y vigencias con fecha límite sin contar. `RELACIONES_SEGUIMIENTO` de
+  `boe/exportar.py` espera «Se declara nulo» o «Se anula», pero los datos traen «Se declara»: esas nulidades no salen
+  en Explorar. Falta subir antes de lanzar la Action.
 - BOE-A-2024-23638 tiene fecha de entrada en vigor 2424-10-01 en `datos/normas/` (sin revisar la causa).
 
 ## Siguientes pasos (en este orden)

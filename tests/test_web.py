@@ -79,7 +79,7 @@ def test_el_javascript_no_tiene_errores_de_sintaxis(script):
 GUION_TIRA = r"""
 const fs = require("fs"), vm = require("vm");
 const nodo = () => ({ hijos: [], append(...h) { this.hijos.push(...h); }, setAttribute() {}, addEventListener() {} });
-const contexto = { console, document: { title: "", createElement: nodo } };
+const contexto = { console, window: {}, document: { title: "", createElement: nodo, addEventListener() {} } };
 vm.createContext(contexto);
 vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), contexto);
 console.log(vm.runInContext(`
@@ -114,9 +114,113 @@ def test_la_tarjeta_cambia_nada_aun_por_la_fecha_solo_si_no_hay_nada_mas_que_dec
     assert normal.endswith("En vigor desde el 28 oct") and "Después" not in normal
     assert otro_anio.endswith("En vigor desde el 6 mar 2024")
     assert futura.endswith("En vigor el 12 ene 2027") and "Después" not in futura
-    for tira in (con_nota, declarada, con_calculada):
-        assert tira.endswith("Después: nada aún") and "desde el" not in tira, tira
+    for tira, final in ((con_nota, "derogación implícita"), (declarada, "nulidad (total o parcial)"),
+                        (con_calculada, "nada aún")):
+        assert tira.endswith(f"Después: {final}") and "desde el" not in tira, tira
     assert con_sentencia.endswith("Después: Constitucional") and "desde el" not in con_sentencia
+
+
+# El «Después» de cada norma de prueba: (corto, detalle, ayuda).
+GUION_DESPUES = GUION_TIRA.replace("texto(tiraEnLinea(n))", "((p) => [p.corto, p.detalle, p.ayuda])(pasoDespues(n))")
+
+
+def casos_despues():
+    """(norma, corto esperado) con las formas reales de «Se declara» y de las notas del BOE."""
+    def norma(declara=(), notas=(), otros=(), **mas):
+        despues = [{"relacion": "Se declara", "texto": t, "id": f"BOE-A-2026-{i}"} for i, t in enumerate(declara)]
+        return {"fecha": "2025-01-02", "vida": {"consolidada": True, "notas": list(notas),
+                                                "despues": despues + list(otros)}, **mas}
+
+    nula, nada = "Después: nulidad (total o parcial)", "Después: nada aún"
+    cambia = {"relacion": "Se modifica", "texto": "por otra", "id": "BOE-A-2026-90"}
+    return [
+        (norma(["la nulidad, por Sentencia de TS de 6 de octubre de 2026"]), nula),
+        (norma(["en el Recurso 1/2024, la inconstitucionalidad y nulidad del art. 1"]), nula),
+        (norma(["en la Cuestión 164/2025, conforme al fj 3 A) c), la inconstitucionalidad del art. 1.1"]),
+         "Después: inconstitucionalidad"),
+        (norma(["en el Recurso 1/2024, la inconstitucionalidad del art. 17 y la inconstitucionalidad y nulidad del art. 4"]), nula),
+        (norma(["en el Recurso 1/2024, su desestimación", "la suspensión cautelar del art. 1",
+                "en el Recurso 2/2024, el levantamiento de la suspensión", "la constitucionalidad del art. 2",
+                "en la Cuestión 3/2024, la extinción por la pérdida sobrevenida del objeto",
+                "en el recurso 4/2024, la pérdida sobrevenida de objeto y la nulidad"]), nada),
+        (norma(notas=["Esta disposición ha dejado de estar vigente"]), "Después: ya no vigente"),
+        (norma(notas=["Esta norma se entiende implícitamente derogada por la Ley 7/2026."], otros=[cambia]),
+         "Después: derogación implícita, cambios"),
+        (norma(notas=["Esta disposición dejará de estar vigente el 31 de diciembre de 2028.",
+                      "La derogación del Decreto 1/2000 se establece por la modificación de esta norma.",
+                      "Contiene : relación de normas derogadas."]), nada),
+        (norma(["la nulidad del art. 1"], sentencias_tc=[{"id": "BOE-A-2026-50", "resultado": "nulidad"}]),
+         "Después: Constitucional"),
+    ]
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_despues_dice_la_nulidad_y_la_perdida_de_vigencia():
+    casos, esperados = zip(*casos_despues())
+    r = subprocess.run(["node", "-e", GUION_DESPUES, str(WEB / "app.js"), json.dumps(casos)],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    salida = json.loads(r.stdout)
+    assert [corto for corto, _, _ in salida] == list(esperados)
+    assert "Nota del BOE: «Esta disposición ha dejado de estar vigente»" in salida[5][2]
+    assert salida[6][1].startswith("el BOE la da por derogada implícitamente; la cambia otra norma")
+
+
+def test_los_patrones_de_despues_van_anclados_al_principio():
+    """Sin Node: los patrones de app.js son expresiones que Python entiende igual."""
+    js = (WEB / "app.js").read_text(encoding="utf-8")
+    declara = re.compile(re.search(r"const DECLARA_DESPUES = /(.+)/i;", js).group(1), re.IGNORECASE)
+    notas = [re.compile(p) for p in re.findall(r"patron: /(.+?)/, texto:", js)]
+    assert len(notas) == 2
+    for norma, esperado in casos_despues():
+        if "sentencias_tc" in norma:
+            continue
+        halla = any(declara.search(h["texto"]) for h in norma["vida"]["despues"] if h["relacion"] == "Se declara") \
+            or any(p.search(t) for p in notas for t in norma["vida"]["notas"])
+        assert halla == (not esperado.endswith("nada aún")), norma
+    assert all(p.pattern.startswith("^") for p in [declara, *notas])
+
+
+def test_la_ficha_usa_las_notas_de_perdida_de_vigencia():
+    """Sin Node: ni «Nada por ahora» ni «Desde cuándo» cuando la nota del BOE dice que la norma ya no rige."""
+    js = (WEB / "app.js").read_text(encoding="utf-8")
+    assert "partes.unshift(...primero);" in js
+    assert "!esNotaSinVigencia(n.vida.entrada_en_vigor)" in js
+    assert "t !== v.entrada_en_vigor || esNotaSinVigencia(t)" in js
+
+
+# La respuesta plegada de «¿Qué ha pasado después?» de cada norma de prueba.
+GUION_PREGUNTA = GUION_TIRA.replace("texto(tiraEnLinea(n))",
+                                    "texto(preguntaDespues(n).hijos[0].hijos.find((h) => h.className === 'pregunta-r'))")
+
+
+def casos_pregunta():
+    """(norma, respuesta esperada): la nota del BOE y la declaración van delante, haya o no otros cambios."""
+    def norma(despues=(), notas=()):
+        return {"fecha": "2025-01-02", "vida": {"consolidada": True, "notas": list(notas), "despues": list(despues),
+                                                "consultado": "2026-11-25", "enlace": "https://www.boe.es/"}}
+
+    nota = "Esta disposición ha dejado de estar vigente"
+    cambia = {"relacion": "Se modifica", "texto": "por otra", "id": "BOE-A-2026-90", "fecha": "2026-03-05"}
+    nula = {"relacion": "Se declara", "texto": "la nulidad del art. 1", "id": "BOE-A-2026-91", "fecha": "2026-04-06"}
+    frase = "El BOE indica que ha dejado de estar vigente."
+    declarada = "Un tribunal declaró nula una parte o toda la norma, según el BOE."
+    return [
+        (norma(notas=[nota]), frase),
+        (norma([cambia], [nota]), f"{frase} La cambia otra norma (5 mar 2026)."),
+        (norma([nula]), declarada),
+        (norma([cambia, nula]), f"{declarada} La cambia otra norma (5 mar 2026)."),
+        (norma(), "Nada por ahora, según el BOE."),
+    ]
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_la_respuesta_de_que_ha_pasado_despues_empieza_por_la_nulidad_o_la_nota():
+    casos, esperadas = zip(*casos_pregunta())
+    r = subprocess.run(["node", "-e", GUION_PREGUNTA, str(WEB / "app.js"), json.dumps(casos)],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    assert json.loads(r.stdout) == list(esperadas)
 
 
 # Frases que quedaron desfasadas (revisión del 25/11/2026): que no vuelvan.

@@ -679,10 +679,10 @@ function lineaTiempoVida(n) {
     hitos.push(hito);
   }
   const bloque = el("div", { clase: "vida" }, el("ol", { clase: "linea-tiempo" }, ...hitos));
-  if (!(v.despues || []).length) {
+  if (!(v.despues || []).length && !notasSinVigencia(v).length) {
     bloque.append(el("p", { clase: "nota", texto: "Por ahora, el BOE no registra cambios posteriores en esta norma." }));
   }
-  const otrasNotas = (v.notas || []).filter((t) => t !== v.entrada_en_vigor);
+  const otrasNotas = (v.notas || []).filter((t) => t !== v.entrada_en_vigor || esNotaSinVigencia(t));
   if (otrasNotas.length) {
     bloque.append(el("ul", { clase: "notas-boe" }, ...otrasNotas.map((t) => el("li", { texto: `Nota del BOE: ${t}` }))));
   }
@@ -825,7 +825,7 @@ function preguntaQueEs(n) {
   detalle.push(el("p", { clase: "dato-clave" }, el("strong", { texto: "Fechas: " }),
     aprobada ? `es del ${aprobada} (la fecha de su título: cuando se aprobó, firmó o dictó) y se publicó en el BOE el ${fechaMedia(n.fecha)}. ` : `se publicó en el BOE el ${fechaMedia(n.fecha)}. `,
     "Publicarse no es lo mismo que aplicarse: ", termino("cuándo se aplica", "entrada en vigor"), " lo dice la propia norma."));
-  if (n.vida && n.vida.entrada_en_vigor) {
+  if (n.vida && n.vida.entrada_en_vigor && !esNotaSinVigencia(n.vida.entrada_en_vigor)) {
     detalle.push(el("p", { clase: "dato-clave" }, el("strong", {}, termino("Desde cuándo", "entrada en vigor"), " (según el BOE): "), n.vida.entrada_en_vigor));
   } else if (oficial.entrada_en_vigor) {
     detalle.push(el("p", { clase: "dato-clave" }, el("strong", {}, termino("Desde cuándo", "entrada en vigor"), " (copiado de la norma): "),
@@ -1177,13 +1177,16 @@ function preguntaDespues(n) {
   // BOE no tenga versión consolidada.
   const corregida = n.corregida_por || [];
   const idsCorreccion = new Set(corregida.map((c) => c.id));
+  let primero = []; // la nulidad y la pérdida de vigencia, delante de todo, como en «Después»
   if (v && v.consolidada) {
     // Las sentencias del Constitucional ya van aparte, con su fecha y su resultado; las correcciones, también.
     const conSentencia = new Set((n.sentencias_tc || []).map((s) => s.id));
     const despues = (v.despues || []).filter((h) => !conSentencia.has(h.id) && !idsCorreccion.has(h.id));
-    if (despues.length || !((n.sentencias_tc || []).length || corregida.length)) partes.push(despues.length
-      ? despues.map((h) => `${relacionLegible(n, h)}${h.fecha ? ` (${fechaCorta(h.fecha)} ${h.fecha.slice(0, 4)})` : ""}`).join(" · ") + "." // con año: hay normas de 2023 y 2024
-      : "Nada por ahora, según el BOE.");
+    const declarado = declaracionTribunal(despues, n.sentencias_tc || []);
+    primero = [...(declarado ? [declarado] : []), ...notasSinVigencia(v)].map((x) => `${mayusculaInicial(x.texto)}.`);
+    const resto = despues.filter((h) => !(declarado && declarado.casan.includes(h)));
+    if (resto.length) partes.push(resto.map((h) => `${relacionLegible(n, h)}${h.fecha ? ` (${fechaCorta(h.fecha)} ${h.fecha.slice(0, 4)})` : ""}`).join(" · ") + "."); // con año: hay normas de 2023 y 2024
+    else if (!(primero.length || (n.sentencias_tc || []).length || corregida.length)) partes.push("Nada por ahora, según el BOE.");
     detalle.push(lineaTiempoVida(n));
   } else if (!t) {
     partes.push(corregida.length ? "El BOE no tiene (todavía) una versión consolidada: de otros cambios, sin datos."
@@ -1194,6 +1197,7 @@ function preguntaDespues(n) {
     detalle.push(el("ul", { clase: "lista-sentencias" }, ...corregida.map((c) => el("li", {},
       `${c.relacion}, publicada el ${fechaMedia(c.fecha)}: `, el("a", { href: `#${c.id}`, texto: "ver la corrección" })))));
   }
+  partes.unshift(...primero);
   if (t) {
     partes.push(/caducad/i.test(t.resultado || "") ? "Su tramitación como proyecto de ley caducó." : `Se tramita como proyecto de ley${t.resultado ? ` (${t.resultado})` : ""}.`);
     detalle.push(tramitacionVista(t));
@@ -1416,8 +1420,22 @@ function pasosLey(n) {
 }
 
 // «Después»: lo que el BOE (versión consolidada) y el Constitucional registran sobre la norma, agrupado y
-// contado, sin valorar. Es lo mismo que «¿Qué ha pasado después?», en una línea. «Se declara» sin sentencia y
-// la publicación de la convalidación (ya va en su paso) no se cuentan.
+// contado, sin valorar. Es lo mismo que «¿Qué ha pasado después?», en una línea. Van primero dos cosas que dejan sin
+// efecto la norma o parte: un «Se declara» sin sentencia del TC ya contada que empieza por la nulidad o la
+// inconstitucionalidad (no la desestimación, la suspensión ni la pérdida de objeto) y la nota del BOE que dice que ya
+// no rige (no las suspensiones ni las vigencias con fecha límite). La publicación de la convalidación (ya va en su
+// paso) no se cuenta.
+const DECLARA_DESPUES = /^(?:en (?:el|la) (?:recurso|cuestión)[^,]*,\s*)?(?:conforme al fj[^,]*,\s*)?(la nulidad|la inconstitucionalidad y nulidad|la inconstitucionalidad)\b/i;
+const NOTAS_SIN_VIGENCIA = [
+  { patron: /^Esta (norma|disposición) ha dejado de estar vigente/, texto: "el BOE indica que ha dejado de estar vigente", corto: "ya no vigente" },
+  { patron: /^Esta (norma|disposición) se entiende implícitamente derogada/, texto: "el BOE la da por derogada implícitamente", corto: "derogación implícita" },
+];
+const esNotaSinVigencia = (t) => NOTAS_SIN_VIGENCIA.some((g) => g.patron.test(t));
+// Las notas del BOE que dicen que la norma ya no rige, cada una con su frase.
+const notasSinVigencia = (v) => NOTAS_SIN_VIGENCIA.flatMap((g) => {
+  const nota = (v.notas || []).find((t) => g.patron.test(t));
+  return nota ? [{ ...g, nota }] : [];
+});
 const GRUPOS_DESPUES = [
   { clave: "deroga", relaciones: ["Se deroga", "Se deja sin efecto"],
     texto: () => "otra norma la deroga o deja sin efecto, en todo o en parte",
@@ -1432,10 +1450,23 @@ const GRUPOS_DESPUES = [
 ];
 const MAX_PARTES_DESPUES = 3;
 
+// Lo que un «Se declara» dice de la nulidad o la inconstitucionalidad, y las entradas que lo dicen; null si ninguna
+// o si las sentencias del Constitucional ya contadas declararon la nulidad.
+function declaracionTribunal(hechos, sentencias) {
+  if (sentencias.some((x) => x.resultado === "nulidad")) return null;
+  const casan = hechos.filter((h) => h.relacion === "Se declara" && DECLARA_DESPUES.test(h.texto || ""));
+  if (!casan.length) return null;
+  // «la inconstitucionalidad de…, y la inconstitucionalidad y nulidad de…» también anula.
+  const nula = casan.some((h) => /inconstitucionalidad y nulidad/i.test(h.texto) || (h.texto.match(DECLARA_DESPUES)[1].toLowerCase() === "la nulidad"));
+  return nula ? { casan, texto: "un tribunal declaró nula una parte o toda la norma, según el BOE", corto: "nulidad (total o parcial)" }
+    : { casan, texto: "un tribunal declaró inconstitucional una parte o toda la norma, según el BOE", corto: "inconstitucionalidad" };
+}
+
 function pasoDespues(n) {
   const v = n.vida || {};
   const sentencias = n.sentencias_tc || [];
   const partes = [], cortos = [];
+  let notas = [];
   if (sentencias.length) {
     const nulas = sentencias.filter((x) => x.resultado === "nulidad").length;
     partes.push(nulas ? `el Constitucional declaró nula una parte o toda la norma${sentencias.length > 1 ? ` (en ${nulas} de sus ${sentencias.length} sentencias o autos)` : ""}`
@@ -1459,8 +1490,17 @@ function pasoDespues(n) {
       const ids = new Set(hechos.filter((h) => g.relaciones.includes(h.relacion)).map((h) => h.id || h.texto));
       if (ids.size) { partes.push(g.texto(ids.size, n)); cortos.push(g.corto); }
     }
+    // Delante de lo demás: la tira y el detalle se recortan por detrás.
+    const primero = [];
+    const declarado = declaracionTribunal(hechos, sentencias);
+    if (declarado) primero.push(declarado);
+    notas = notasSinVigencia(v);
+    primero.push(...notas);
+    partes.unshift(...primero.map((p) => p.texto));
+    cortos.unshift(...primero.map((p) => p.corto));
   }
-  const ayuda = v.consultado ? `Según la versión consolidada del BOE, consultada el ${fechaMedia(v.consultado)}. El detalle, en «¿Qué ha pasado después?».` : "";
+  const consulta = v.consultado ? `Según la versión consolidada del BOE, consultada el ${fechaMedia(v.consultado)}. El detalle, en «¿Qué ha pasado después?».` : "";
+  const ayuda = [...notas.map((x) => `Nota del BOE: «${x.nota}»`), consulta].filter(Boolean).join(" ");
   if (partes.length && !v.consolidada && !sentencias.length) {
     // Solo sabemos de sus correcciones: sin versión consolidada no sabemos si otra norma la ha cambiado.
     return paso("novedad", "Después", `${partes.join("; ")}; de otros cambios, sin dato`, "Sin versión consolidada del BOE no sabemos si otra norma la ha cambiado.", `Después: ${cortos[0]}`);
@@ -1571,7 +1611,7 @@ function pasosRecorrido(n) {
 // Un «Después: nada aún» que sigue a la entrada en vigor no se pinta, y ella dice su fecha (con el año solo si no es
 // el de publicación), solo si no hay nada más que contar: la fecha la da el BOE (no se ha calculado con la frase de
 // la norma) y su versión consolidada no trae notas ni ninguna entrada posterior, tampoco las que «Después» no cuenta
-// («Se declara»). La ficha no cambia.
+// (un «Se declara» que desestima o suspende, por ejemplo). La ficha no cambia.
 function tiraEnLinea(n) {
   const v = n.vida || {};
   const sinMas = Boolean(n.fecha_vigencia) && !v.entrada_en_vigor && !(v.notas || []).length && !(v.despues || []).length;
