@@ -855,6 +855,11 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
   .vistazo-fila-nombre { width: auto; }
   .vistazo-flecha-svg { transform: rotate(90deg); }
 }
+/* Los cinco pasos en fila no caben en pantallas medianas: en vertical. */
+@media (max-width: 900px) {
+  .vistazo-cadena { flex-direction: column; }
+  .vistazo-cadena .vistazo-flecha-svg { transform: rotate(90deg); }
+}
 
 /* Dibujos de «¿Hay Presupuestos nuevos?» y «¿Cuánto tarda el Constitucional?» (informe.js). */
 .vistazo-tarjeta { scroll-margin-top: 16px; }

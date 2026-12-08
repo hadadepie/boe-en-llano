@@ -224,7 +224,7 @@ def test_guia_dibuja_leyes_y_decretos_ley_con_los_datos():
     guia = (WEB / "guia.html").read_text(encoding="utf-8")
     tarjeta = re.search(r'aria-labelledby="v-orden">(.*?)</section>', guia, re.S).group(1)
     assert '<div id="guia-cuadros" hidden>' in tarjeta
-    assert "Más normas no es mejor gobierno" in tarjeta and "Fuente: BOE y Congreso, datos abiertos." in tarjeta
+    assert "Más normas no es mejor gobierno" in tarjeta and "Fuente: BOE, datos abiertos." in tarjeta
     js = (WEB / "guia.js").read_text(encoding="utf-8")
     assert 'leer("informe.json")).categorias' in js and '"aria-label"' in js
     assert all(f'id="{i}"' in tarjeta for i in re.findall(r'(?:porId|cuadros)\("([\w-]+)"', js))
