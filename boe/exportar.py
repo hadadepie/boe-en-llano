@@ -943,7 +943,7 @@ def resumen_encargos(normas, carpeta_datos):
         if not plazos and not sin_plazo:
             continue
         con_encargos += 1
-        con_desarrollos += bool(n.get("desarrollos"))
+        con_desarrollos += any(d.get("fecha", "") < informe.FIN_XV.isoformat() for d in n.get("desarrollos") or [])
         habilitaciones += sin_plazo
         sin_revisar += sum(e["tipo"] == "habilitacion" and not e.get("revisada") for e in propios)
         if not plazos:

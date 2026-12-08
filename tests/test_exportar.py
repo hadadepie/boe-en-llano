@@ -709,6 +709,9 @@ def test_resumen_encargos_no_cuenta_lo_publicado_al_constituirse_las_nuevas_cort
         json.dumps({"analizadas": {"normas": 1, "hasta": "2026-12-31"}}), encoding="utf-8")
     r = exportar.resumen_encargos([norma("2026-12-22"), norma("2026-12-23")], tmp_path)
     assert [f["id"] for f in r["filas"]] == ["2026-12-22"]
+    for dia, cuantas in (("22", 1), ("23", 0)):  # y los desarrollos, igual
+        ley = {**norma("2026-01-01"), "desarrollos": [{"id": "d", "fecha": f"2026-12-{dia}"}]}
+        assert exportar.resumen_encargos([ley], tmp_path)["normas_con_desarrollos"] == cuantas
 
 
 def test_partir_lleva_los_encargos_al_indice():

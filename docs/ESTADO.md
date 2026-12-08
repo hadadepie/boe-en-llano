@@ -47,8 +47,6 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Decidir qué decir de «Se publica el texto revisado» (BOE-A-2025-4823, aviso de `python -m boe.avisos`).
 - La etiqueta «Derogada» del seguimiento (código 210) también sale en derogaciones de una parte (preexistente).
 - Vigilar en enero de 2027 BOE-A-2023-25011 (vigencia hasta 31/12/2026, prorrogable).
-- Otro pendiente: en encargos, `desarrollos` de una ley anterior puede incluir normas publicadas desde el 23/12 (afecta a
-  normas_con_desarrollos).
 - Sin decidir: nota para «Gastado: 0 %» del fondo para imprevistos (Dinero, gasto de las comunidades por capítulos).
 - Sin decidir: decir en «7 de las 33» (La legislatura, entrada en vigor) que en 1 ley no se encontró el párrafo.
 - Sin pruebas: `marcarIncompleto` y `ticksConUltima` (gráficos por mes y año; no hay pruebas que cubran esas funciones).
