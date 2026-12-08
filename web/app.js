@@ -1410,7 +1410,7 @@ function pasosLey(n) {
 const GRUPOS_DESPUES = [
   { clave: "deroga", relaciones: ["Se deroga", "Se deja sin efecto"],
     texto: () => "otra norma la deroga o deja sin efecto, en todo o en parte",
-    corto: "derogación" },
+    corto: "derogación (total o parcial)" }, // los datos no permiten asegurar cuál de las dos
   { clave: "recurso", relaciones: ["Recurso", "Cuestión", "Conflicto"],
     texto: (k) => `${k === 1 ? "llevada al Constitucional" : `llevada ${k} veces al Constitucional`}, sin sentencia en nuestros datos`,
     corto: "ante el Constitucional" },
@@ -1456,7 +1456,7 @@ function pasoDespues(n) {
   }
   if (partes.length) {
     const mas = partes.length > MAX_PARTES_DESPUES ? "; y más en la ficha" : "";
-    return paso("novedad", "Después", partes.slice(0, MAX_PARTES_DESPUES).join("; ") + mas, ayuda, `Después: ${cortos.slice(0, 2).join(", ")}`);
+    return paso("novedad", "Después", partes.slice(0, MAX_PARTES_DESPUES).join("; ") + mas, ayuda, `Después: ${cortos.slice(0, 2).join(", ")}${cortos.length > 2 ? ", …" : ""}`);
   }
   if (v.consolidada) return paso("neutro", "Después", "nada por ahora, según el BOE", ayuda, "Después: nada aún");
   return paso("sin-dato", "Después", "sin dato: el BOE aún no tiene su versión consolidada", "Sin versión consolidada del BOE no sabemos si otra norma la ha cambiado.", "Después: sin dato");

@@ -367,6 +367,8 @@ def test_la_tarjeta_de_norma_es_una_sola_y_su_recorrido_no_se_parte():
     tira = re.search(r"function tiraEnLinea\(n\) \{.*?\n\}", app, re.S).group(0)
     assert "title" not in tira
     assert "i === pasos.length - 1" in tira and '"Derogado"' in tira
+    assert '"pendiente"' in tira
+    assert 'corto: "derogación (total o parcial)"' in app and 'cortos.length > 2 ? ", …" : ""' in app
     css = (WEB / "estilos.css").read_text(encoding="utf-8")
     for clase, propiedades in (
         ("tira-linea", ("display: flex", "flex-wrap: wrap")),
