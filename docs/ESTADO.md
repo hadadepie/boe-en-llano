@@ -26,7 +26,10 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   (`web/menu.js`), portada por semana en 2,5 pantallas, principios en `como.html`, Explorar por alcance.
 - Rediseño móvil R2, rama A, en `main` y subido (08/12/2026), **sin publicar**: tabla de años en Dinero, tarjeta única
   de norma, línea «No dice:» y fila «Detalle y fuente».
-- Pruebas (08/12/2026): 453 pasan y 18 se saltan sin Node (corren en la Action).
+- Rediseño móvil R2, rama B (`r2-rama-b`, 08/12/2026), **sin fusionar ni subir**: duplicados quitados, línea «Sin datos
+  todavía» en la ficha, página `correcciones.html` (enlazada desde el pie) y «En un vistazo» retirado (`vistazo.html`
+  redirige). A 390 px: Legislatura 6,62 y Con umbral fijo 3,90; metas no alcanzadas (≤6 y ≤3,6).
+- Pruebas (08/12/2026, rama B): 459 pasan y 19 se saltan sin Node (corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -40,10 +43,12 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil, siguiente: R2, rama B** (= «Fase 2» de «Encargo implementacion BOE en llano.md», sin versionar):
-   duplicados (Umbral, Legislatura), ficha, página de correcciones y retirada de «En un vistazo». A 390 px: Legislatura
-   6,72 (meta ≤6), Umbral 4,43 (≤3,6); Dinero 3,06, aceptado. Detalle en `.claude/HANDOFF.md`. Luego R3.
-   - Lanzar la Action («solo publicar»): R1 y la rama A siguen sin publicar. En semanas con más contenido la portada
+1. **Rediseño móvil, R2 rama B hecha (sin fusionar)**; después sigue R3. Pendiente de decidir por la autora:
+   - Dibujo de cuadrados «leyes frente a decretos-ley» (solo estaba en «En un vistazo»; recuperable de `00c58030`:
+     `pintarVistazo` en `web/vistazo.js` y `.vistazo-fila*` en CSS).
+   - Si «Sin datos todavía» pierde «todavía».
+   - Si se recorta más para las metas (Legislatura ≤6, Con umbral fijo ≤3,6).
+   - Lanzar la Action («solo publicar»): R1 y las ramas A y B siguen sin publicar. En semanas con más contenido la portada
      pasa de 2,5.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
      en Dinero, 389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
@@ -52,8 +57,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    - Fase 1 hecha (29/11/2026). «Lo esencial» y «no dice», aprobados (Tribunales, 06/12; Legislatura y Dinero, 08/12/2026).
    - Fase 2 hecha (05/12/2026). **Falta que la autora revise el explicador** «¿Quién decide qué?»
      (`guia.html#g-decide`, backlog 2.5).
-   - Infografías: maqueta `vistazo.html` (06/12/2026); textos aprobados. Falta decidir si «En un vistazo» entra en el
-     menú y si se quita el `noindex` de `vistazo.html`.
+   - Infografías: maqueta `vistazo.html` (06/12/2026); textos aprobados. «En un vistazo» retirado en R2 B.
    - Fase 3 «Lo que la norma encarga»: pasos 1 a 4 publicados (07/12/2026), sin veredictos. Al repasar encargos nuevos
      (`python -m boe.encargos`), actualizar «analizadas» en `datos/encargos_revisados.json`. Opcional, sin decidir:
      aclarar «sin contar los derogados», renombrar «Con fecha calculada» y marcar los RDL pendientes de votación.
