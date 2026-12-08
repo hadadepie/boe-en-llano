@@ -24,7 +24,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Correcciones de recorrido y titulares (07/12/2026): subidas (`b7a6c6fe`), **falta lanzar la Action** para publicarlas (HISTORIAL, «Correcciones»).
 - Rediseño móvil R1 en `main` y subido (`5690cbb6`, 08/12/2026), **sin publicar**: cabecera con «Menú»
   (`web/menu.js`), portada por semana en 2,5 pantallas, principios en `como.html`, Explorar por alcance.
-- Pruebas (08/12/2026): 443 pasan y 18 se saltan sin Node (corren en la Action).
+- Rediseño móvil R2, rama A, en `main` y subido (08/12/2026), **sin publicar**: tabla de años en Dinero, tarjeta única
+  de norma, línea «No dice:» y fila «Detalle y fuente».
+- Pruebas (08/12/2026): 453 pasan y 18 se saltan sin Node (corren en la Action).
 - La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -42,7 +44,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    ramas: A) pie de dato «No dice», tarjeta única de norma y tabla en Dinero; B) duplicados, ficha, página de
    correcciones y retirada de «En un vistazo». Objetivos a 390 px: Legislatura ≤6 (hoy 7,64), Umbral ≤3,6 (4,62),
    Dinero ≤3 (3,66). Detalle y choques con el código en `.claude/HANDOFF.md`. Luego R3.
-   - Rama `r2a-movil` (08/12/2026, sin subir): hechas la tabla de Dinero (3,29 pantallas) y la tarjeta única; el último
+   - Rama A hecha (08/12/2026): la tabla de Dinero (3,29 pantallas) y la tarjeta única; el último
      paso del recorrido no se recorta. Quitados 4 avisos repetidos y hecho el pie de dato («No dice:» y «Detalle y fuente»). A 390 px:
      Legislatura 6,72, Umbral 4,43, Dinero 3,06 (aceptado). Siguiente: rama B.
    - De R1: lanzar la Action («solo publicar»); en semanas con más contenido la portada pasa de 2,5.
