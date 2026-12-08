@@ -4,6 +4,7 @@ import re
 import shutil
 import subprocess
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
 
 import pytest
@@ -215,8 +216,114 @@ def test_guia_empieza_por_las_imagenes_y_pliega_los_esquemas():
     assert "abrirHasta" in (WEB / "guia.js").read_text(encoding="utf-8")
 
 
+# Pie de dato: filas «Detalle y fuente» y líneas «No dice:» de cada página (vistazo.html y como.html no lo usan).
+PIE_DE_DATO = {"index.html": (2, 0), "datos.html": (1, 1), "legislatura.html": (7, 6), "dinero.html": (3, 3),
+               "tribunales.html": (2, 2), "umbrales.html": (3, 3), "guia.html": (0, 1)}
+# «La legislatura en pocas frases» no tiene detalle: su fuente sigue a la vista.
+SIN_DETALLE = {("legislatura.html", "pocas-frases")}
+SIN_CIERRE = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+
+
+class Arbol(HTMLParser):
+    """Árbol mínimo del HTML: aguanta <details> anidados, que una expresión regular corta por el primero."""
+
+    def __init__(self, texto):
+        super().__init__()
+        self.raiz = {"tag": "", "attrs": {}, "hijos": [], "padre": None}
+        self.actual, self.todos = self.raiz, []
+        self.feed(texto)
+
+    def handle_starttag(self, tag, attrs):
+        nodo = {"tag": tag, "attrs": dict(attrs), "hijos": [], "padre": self.actual}
+        self.actual["hijos"].append(nodo)
+        self.todos.append(nodo)
+        if tag not in SIN_CIERRE:
+            self.actual = nodo
+
+    def handle_endtag(self, tag):
+        nodo = self.actual
+        while nodo["padre"] and nodo["tag"] != tag:
+            nodo = nodo["padre"]
+        if nodo["padre"]:
+            self.actual = nodo["padre"]
+
+    def handle_data(self, datos):
+        self.actual["hijos"].append(datos)
+
+    def con_clase(self, clase):
+        return [n for n in self.todos if clase in (n["attrs"].get("class") or "").split()]
+
+
+def texto_de(nodo):
+    return nodo if isinstance(nodo, str) else "".join(texto_de(h) for h in nodo["hijos"])
+
+
+def elementos(nodo):
+    return [h for h in nodo["hijos"] if not isinstance(h, str)]
+
+
+def seccion_de(nodo):
+    while nodo["padre"] and nodo["tag"] != "section":
+        nodo = nodo["padre"]
+    return nodo["attrs"].get("id")
+
+
+def test_el_pie_de_dato_cubre_todas_las_paginas():
+    assert {p.name for p in PAGINAS} == set(PIE_DE_DATO) | {"como.html", "vistazo.html"}
+
+
+@pytest.mark.parametrize("pagina", sorted(PIE_DE_DATO))
+def test_pie_de_dato_linea_no_dice_y_fila_con_detalle_y_fuente(pagina):
+    """Cada aviso es una línea «No dice:» a la vista, antes de la fila plegada «Detalle y fuente»; cada fuente va
+    dentro de una de esas filas, la última, y detrás de algún detalle."""
+    html = (WEB / pagina).read_text(encoding="utf-8")
+    arbol = Arbol(html)
+    filas, avisos = arbol.con_clase("detalle-fuente"), arbol.con_clase("no-dice")
+    assert (len(filas), len(avisos)) == PIE_DE_DATO[pagina]
+    assert "Más detalle</summary>" not in html and "<summary>Más detalle" not in html
+    assert "no-dice-etiqueta" not in html
+
+    for fila in filas:
+        assert fila["tag"] == "details" and "open" not in fila["attrs"]
+        hijos = elementos(fila)
+        assert hijos[0]["tag"] == "summary" and texto_de(hijos[0]) == "Detalle y fuente"
+        assert len(hijos) > 2, "fila sin detalle: " + str(seccion_de(fila))
+        assert hijos[-1]["tag"] == "p" and hijos[-1]["attrs"].get("class") == "fuente", seccion_de(fila)
+        assert [h["attrs"].get("class") for h in hijos].count("fuente") == 1
+        assert texto_de(hijos[-1]).startswith("Fuente:")
+
+    for fuente in arbol.con_clase("fuente"):
+        if (pagina, seccion_de(fuente)) not in SIN_DETALLE:
+            assert any(fuente["padre"] is f for f in filas), f"fuente fuera de su fila: {seccion_de(fuente)}"
+
+    for aviso in avisos:
+        primero = aviso["hijos"][0]
+        assert aviso["tag"] == "p" and not isinstance(primero, str) and primero["tag"] == "strong", seccion_de(aviso)
+        assert texto_de(primero) == "No dice:" and len(texto_de(aviso)) > 40
+        nodo = aviso
+        while nodo["padre"]:
+            assert nodo["tag"] != "details", "aviso plegado: " + str(seccion_de(aviso))
+            nodo = nodo["padre"]
+        hermanos = [id(n) for n in elementos(aviso["padre"])]
+        posteriores = [f for f in filas if f["padre"] is aviso["padre"]]
+        if posteriores:
+            assert hermanos.index(id(aviso)) + 1 == hermanos.index(id(posteriores[0])), seccion_de(aviso)
+        else:
+            assert pagina == "guia.html" or (pagina, seccion_de(aviso)) in SIN_DETALLE, seccion_de(aviso)
+
+
+def test_la_fila_detalle_y_fuente_mide_44_px_y_tiene_un_solo_triangulo():
+    css = (WEB / "estilos.css").read_text(encoding="utf-8")
+    summary = re.search(r"^\.detalle-fuente > summary \{([^}]*)\}", css, re.M).group(1)
+    assert "min-height: 44px" in summary and "list-style: none" in summary
+    assert ".detalle-fuente > summary::-webkit-details-marker { display: none; }" in css
+    # Ninguna regla posterior de esa fila le vuelve a cambiar el alto o el relleno.
+    otras = re.findall(r"\.detalle-fuente > summary \{([^}]*)\}", css)[1:]
+    assert not [r for r in otras if "padding" in r or "height" in r]
+
+
 def test_dinero_publico_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
-    """«El dinero público»: cada sección lleva lo esencial, «lo que no dice», «Más detalle» y la fuente; el dibujo
+    """«El dinero público»: cada sección lleva lo esencial, «No dice:» y «Detalle y fuente», con la fuente dentro; el dibujo
     de «¿Hay Presupuestos nuevos?» está en informe.js y vistazo.js ya no lo duplica."""
     html = (WEB / "dinero.html").read_text(encoding="utf-8")
     for sec in ("sin-presupuestos", "presupuestos", "comunidades"):
@@ -224,10 +331,11 @@ def test_dinero_publico_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
         assert m, sec
         bloque = m.group(0)
         assert 'class="esencial"' in bloque and 'class="no-dice"' in bloque, sec
-        assert '<details class="mas-detalle"' in bloque and 'class="fuente"' in bloque, sec
-        assert bloque.index('class="esencial"') < bloque.index('class="no-dice"') < bloque.index('<details class="mas-detalle"') < bloque.index('class="fuente"'), sec
+        assert '<details class="detalle-fuente"' in bloque and 'class="fuente"' in bloque, sec
+        assert bloque.index('class="esencial"') < bloque.index('class="no-dice"') < bloque.index('<details class="detalle-fuente"') < bloque.index('class="fuente"'), sec
+        assert re.search(r'<p class="fuente">(?:(?!</p>).)*</p>\s*</details>\s*</section>', bloque, re.S), sec
         assert "style=" not in bloque
-    assert re.search(r'id="sankey-presupuestos"', re.search(r'<details class="mas-detalle" id="mas-detalle-presupuestos".*?</details>\s*<p class="fuente"', html, re.S).group(0))
+    assert re.search(r'id="sankey-presupuestos"', re.search(r'<details class="detalle-fuente" id="mas-detalle-presupuestos".*?<p class="fuente"', html, re.S).group(0))
     informe = (WEB / "informe.js").read_text(encoding="utf-8")
     assert "function pintarImagenSinPresupuestos(" in informe and "function pintarBarraEsencial(" in informe
     vistazo = (WEB / "vistazo.js").read_text(encoding="utf-8")
@@ -243,7 +351,7 @@ def test_dinero_publico_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
 
 
 def test_tribunales_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
-    """«Los tribunales»: cada sección lleva lo esencial, «lo que no dice», «Más detalle» y la fuente; el dibujo de
+    """«Los tribunales»: cada sección lleva lo esencial, «No dice:» y «Detalle y fuente», con la fuente dentro; el dibujo de
     «¿Cuánto tarda el Constitucional?» está en informe.js y vistazo.js ya no lo duplica."""
     html = (WEB / "tribunales.html").read_text(encoding="utf-8")
     for sec in ("tribunales", "bloque-sentencias-tc"):
@@ -251,12 +359,13 @@ def test_tribunales_se_lee_en_dos_capas_y_comparte_la_imagen_con_vistazo():
         assert m, sec
         bloque = m.group(0)
         assert 'class="esencial"' in bloque and 'class="no-dice"' in bloque, sec
-        assert '<details class="mas-detalle"' in bloque and 'class="fuente"' in bloque, sec
-        assert bloque.index('class="esencial"') < bloque.index('class="no-dice"') < bloque.index('<details class="mas-detalle"') < bloque.index('class="fuente"'), sec
+        assert '<details class="detalle-fuente"' in bloque and 'class="fuente"' in bloque, sec
+        assert bloque.index('class="esencial"') < bloque.index('class="no-dice"') < bloque.index('<details class="detalle-fuente"') < bloque.index('class="fuente"'), sec
+        assert re.search(r'<p class="fuente">(?:(?!</p>).)*</p>\s*</details>\s*</section>', bloque, re.S), sec
         assert "style=" not in bloque
-    detalle = re.search(r'<details class="mas-detalle" id="mas-detalle-tribunales".*?</details>\s*<p class="fuente"', html, re.S).group(0)
+    detalle = re.search(r'<details class="detalle-fuente" id="mas-detalle-tribunales".*?<p class="fuente"', html, re.S).group(0)
     assert 'id="grafico-promotores"' in detalle and 'id="tabla-recurridas"' in detalle
-    detalle_tc = re.search(r'<details class="mas-detalle" id="mas-detalle-sentencias-tc".*?</details>\s*<p class="fuente"', html, re.S).group(0)
+    detalle_tc = re.search(r'<details class="detalle-fuente" id="mas-detalle-sentencias-tc".*?<p class="fuente"', html, re.S).group(0)
     assert 'id="tabla-sentencias-tc"' in detalle_tc
     assert 'id="sentencias-tc"' in html
     informe = (WEB / "informe.js").read_text(encoding="utf-8")

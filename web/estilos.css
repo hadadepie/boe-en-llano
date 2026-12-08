@@ -744,22 +744,32 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
   .tira-destacada .tira:not(.tira-compacta) .paso::before { top: 28px; left: 12px; }
 }
 
-/* Bloques en dos capas (29/11/2026). Cada bloque con datos: «lo esencial» a la vista (2–3 frases y como mucho
-   un gráfico simple); «lo que este dato no dice», una línea fija siempre visible; todo lo demás plegado en
-   «Más detalle»; y la fuente oficial enlazada. Mismo patrón para la portada, «La legislatura» y, después,
-   «El dinero público» y «Los tribunales»:
+/* Bloques en dos capas (29/11/2026; pie de dato, 08/12/2026). Cada bloque con datos: «lo esencial» a la vista
+   (2–3 frases y como mucho un gráfico simple); si el dato lo pide, una línea «No dice:» siempre visible, sin caja;
+   y una fila plegada, «Detalle y fuente», con todo lo demás y, al final, la fuente oficial enlazada:
      <section class="bloque-periodico"> titulillo · .esencial (.esencial-texto, .grafico) · p.no-dice ·
-     details.mas-detalle > summary · p.fuente </section> */
+     details.detalle-fuente > summary · … · p.fuente </section>
+   .mas-detalle es el desplegable suelto, sin fuente (guía y decide.js). */
 .esencial { margin: 0 0 8px; }
 .esencial-texto { font-size: 1.08rem; font-weight: 500; line-height: 1.5; margin: 2px 0 10px; max-width: 70ch; }
-.no-dice { margin: 8px 0; padding: 6px 10px; max-width: 75ch; font-size: .9rem; line-height: 1.45; color: var(--tinta);
-  background: var(--superficie-2); border-left: 3px solid var(--tinta-tenue); border-radius: 0 6px 6px 0; }
+.no-dice { margin: 8px 0; max-width: 75ch; font-size: .875rem; line-height: 1.45; color: var(--tinta-2); }
+/* En la ficha (app.js), el aviso de «¿A quién obliga y quién la aplica?» sigue en su recuadro. */
+.ficha .no-dice { padding: 6px 10px; font-size: .9rem; color: var(--tinta); background: var(--superficie-2);
+  border-left: 3px solid var(--tinta-tenue); border-radius: 0 6px 6px 0; }
 .no-dice-etiqueta { font-weight: 700; }
 .mas-detalle { margin: 12px 0 4px; border-top: 1px solid var(--linea); }
 .mas-detalle > summary { cursor: pointer; padding: 8px 0; font-weight: 600; color: var(--acento); }
 .mas-detalle > summary:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
 .mas-detalle[open] { padding-bottom: 4px; border-bottom: 1px solid var(--linea); }
-.mas-detalle .subtitulo-grafico:first-of-type { margin-top: 4px; }
+.mas-detalle .subtitulo-grafico:first-of-type, .detalle-fuente .subtitulo-grafico:first-of-type { margin-top: 4px; }
+.detalle-fuente { margin: 8px 0 4px; border-top: 1px solid var(--linea); }
+.detalle-fuente > summary { display: flex; align-items: center; gap: 6px; min-height: 44px; list-style: none; cursor: pointer;
+  font-weight: 600; color: var(--acento); }
+.detalle-fuente > summary::-webkit-details-marker { display: none; }
+.detalle-fuente > summary::after { content: "▸"; content: "▸" / ""; }
+.detalle-fuente[open] > summary::after { content: "▾"; content: "▾" / ""; }
+.detalle-fuente > summary:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+.detalle-fuente[open] { padding-bottom: 8px; border-bottom: 1px solid var(--linea); }
 .fuente { margin: 6px 0 0; font-size: .85rem; color: var(--tinta-2); }
 .lista-detalle { margin: 4px 0 8px; padding-left: 18px; font-size: .9rem; color: var(--tinta-2); max-width: 75ch; }
 .lista-detalle li { margin: 3px 0; }
@@ -775,10 +785,8 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
   font-size: .9rem; line-height: 1.4; color: var(--tinta-2); }
 .ideas-fijas strong { color: var(--tinta); }
 .capas-portada { margin: 8px 0 0; }
-.capas-portada .no-dice { margin: 6px 0 2px; }
-.capas-portada .mas-detalle { margin: 0; border: 0; }
-.capas-portada .mas-detalle > summary { padding: 4px 0; font-size: .9rem; }
-.capas-portada .fuente { margin: 0; }
+.capas-portada .detalle-fuente { margin: 0; border: 0; }
+.capas-portada .detalle-fuente > summary { font-size: .9rem; }
 .en-cifras .esencial-texto { font-size: .98rem; }
 
 /* Con umbral fijo (umbrales.html): «por encima / por debajo del umbral», sin rojo ni estado general (05/12/2026). */
@@ -1006,9 +1014,8 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
   .en-cifras .titulillo, .mas-alla .titulillo { margin-bottom: 8px; }
   .en-cifras .esencial { margin-bottom: 4px; }
   .en-cifras .esencial-texto { font-size: .9rem; line-height: 1.4; margin: 0; }
-  .en-cifras .no-dice, .mas-alla .no-dice { margin: 4px 0; font-size: .8rem; line-height: 1.35; }
-  .en-cifras .mas-detalle, .mas-alla .mas-detalle { margin: 2px 0 0; }
-  .en-cifras .mas-detalle > summary, .mas-alla .mas-detalle > summary { padding: 6px 0; font-size: .88rem; }
+  .en-cifras .detalle-fuente, .mas-alla .detalle-fuente { margin: 2px 0 0; }
+  .en-cifras .detalle-fuente > summary, .mas-alla .detalle-fuente > summary { font-size: .88rem; }
   .en-cifras .fuente, .mas-alla .fuente { margin-top: 2px; font-size: .76rem; line-height: 1.35; }
   .mas-alla { margin-top: 8px; }
   .informes li a { padding: 5px 0; font-size: .8rem; }

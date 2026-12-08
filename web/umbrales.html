@@ -23,12 +23,12 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=3e1b19f077">
+  <link rel="stylesheet" href="estilos.css?v=58ad768702">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="menu.js?v=b3d60fa705" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=2d78ac789b" defer></script>
-  <script src="informe.js?v=b72597f418" defer></script>
+  <script src="informe.js?v=97fb7588fb" defer></script>
   <script src="umbrales.js?v=2054f9aaf6" defer></script>
 </head>
 <body>
@@ -96,16 +96,16 @@
         <p id="historia-decretos" class="base-historica"></p>
         <div class="grafico grafico-umbral"><canvas id="grafico-umbral-decretos" role="img" aria-label="Barras con los reales decretos-ley de cada año desde 1977 y una línea con el umbral"></canvas></div>
       </div>
-      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> si cada decreto-ley era urgente,
+      <p class="no-dice"><strong>No dice:</strong> si cada decreto-ley era urgente,
         si el Congreso lo convalidó ni qué pasó con él después (eso está en <a href="legislatura.html#legislatura">«La legislatura»</a>).</p>
-      <details class="mas-detalle">
-        <summary>Más detalle: año a año</summary>
+      <details class="detalle-fuente">
+        <summary>Detalle y fuente</summary>
         <p class="nota">Umbral: el percentil 90 de 1983-2015, calculado con los mismos datos. Se cuentan los
           decretos-ley con publicación propia en el BOE; los números que el buscador del BOE no encuentra se anotan y no se cuentan.</p>
         <div class="desplazable"><table id="tabla-umbral-decretos" class="tabla-legislatura"></table></div>
         <p class="como-calcula"><a href="como.html#umbrales">Cómo se calcula</a></p>
+        <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/boe.php">BOE, buscador</a> (sección I).</p>
       </details>
-      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/boe.php">BOE, buscador</a> (sección I).</p>
     </section>
 
     <section id="organos" class="bloque-periodico" aria-labelledby="t-organos" hidden>
@@ -115,10 +115,10 @@
         <p id="historia-organos" class="base-historica"></p>
         <div class="grafico grafico-umbral-organos"><canvas id="grafico-umbral-organos" role="img" aria-label="Barras horizontales con los días de retraso de cada renovación y una línea con el umbral de un año"></canvas></div>
       </div>
-      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> por qué se retrasa una
+      <p class="no-dice"><strong>No dice:</strong> por qué se retrasa una
         renovación ni a quién corresponde: para elegir a estos cargos hace falta el acuerdo de varias fuerzas.</p>
-      <details class="mas-detalle">
-        <summary>Más detalle: cada renovación</summary>
+      <details class="detalle-fuente">
+        <summary>Detalle y fuente</summary>
         <p class="nota">CGPJ: mandato de cinco años (Ley Orgánica del Poder Judicial, art. 568). Tribunal
           Constitucional: nueve años, renovado por tercios cada tres (Constitución, art. 159.3); desde 2010, a quien
           entra tarde se le resta el retraso del mandato (Ley Orgánica del Tribunal Constitucional, art. 16.5). Se mide
@@ -126,8 +126,8 @@
           nombramientos y no se puede saber quién propuso a cada cargo.</p>
         <div class="desplazable"><table id="tabla-umbral-organos" class="tabla-legislatura"></table></div>
         <p class="como-calcula"><a href="como.html#umbrales">Cómo se calcula</a></p>
+        <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/boe.php">BOE</a>, reales decretos de nombramiento (sección II).</p>
       </details>
-      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/boe.php">BOE</a>, reales decretos de nombramiento (sección II).</p>
     </section>
 
     <section id="reglas" class="bloque-periodico" aria-labelledby="t-reglas" hidden>
@@ -137,18 +137,18 @@
         <p id="historia-reglas" class="base-historica"></p>
         <div class="grafico grafico-umbral"><canvas id="grafico-umbral-reglas" role="img" aria-label="Barras con los días entre cada reforma de la ley electoral y las elecciones generales siguientes, y una línea con el umbral de un año"></canvas></div>
       </div>
-      <p class="no-dice"><span class="no-dice-etiqueta">Lo que este dato no dice:</span> cuenta cualquier cambio de la
+      <p class="no-dice"><strong>No dice:</strong> cuenta cualquier cambio de la
         Ley Orgánica del Régimen Electoral General, también los técnicos, y no dice si afectó a esas elecciones. La
         votación se da como contexto: una ley orgánica necesita 176 votos, y aprobarla con menos de tres quintos (210) no es irregular.</p>
-      <details class="mas-detalle">
-        <summary>Más detalle: las reformas y su votación</summary>
+      <details class="detalle-fuente">
+        <summary>Detalle y fuente</summary>
         <p class="nota">La entrada en vigor es la que da el BOE de cada reforma; la fecha de las elecciones, el artículo
           2 de cada real decreto de convocatoria. La votación final en el Congreso solo está para la XV legislatura.</p>
         <div class="desplazable"><table id="tabla-umbral-reglas" class="tabla-legislatura"></table></div>
         <p class="como-calcula"><a href="como.html#umbrales">Cómo se calcula</a></p>
+        <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672">BOE, ley electoral consolidada</a>,
+          convocatorias de elecciones en el BOE y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, votaciones</a> (solo XV).</p>
       </details>
-      <p class="fuente">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672">BOE, ley electoral consolidada</a>,
-        convocatorias de elecciones en el BOE y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, votaciones</a> (solo XV).</p>
     </section>
   </main>
 

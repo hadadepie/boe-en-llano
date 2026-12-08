@@ -217,7 +217,7 @@ window.PAGINA = {
     repintarAlCambiar(() => { cargarInforme().then(pintarDinero); cargarPresupuestos().then(pintarPresupuestos); cargarAutonomicas().then(pintarComunidades); });
     // El Sankey se dibuja al ancho real de su caja: se vuelve a dibujar si cambia.
     let espera;
-    // El Sankey está dentro de «Más detalle»: plegado mide 0, así que se vuelve a dibujar al abrirlo.
+    // El Sankey está dentro de «Detalle y fuente»: plegado mide 0, así que se vuelve a dibujar al abrirlo.
     document.addEventListener("toggle", (e) => {
       if (e.target.id === "mas-detalle-presupuestos" && e.target.open) cargarPresupuestos().then(pintarPresupuestos);
     }, true);

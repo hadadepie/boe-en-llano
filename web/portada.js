@@ -94,7 +94,7 @@ function pintarCifrasLegislatura() {
   $("t-informes").textContent = `La legislatura en cifras, desde el ${fechaMedia(C.desde)}`;
   $("informes-lista").replaceChildren(...tarjetas);
   $("informes-lista").closest("nav").classList.add("informes-cifras");
-  $("informes-capas").hidden = false; // «lo que no dicen», «Más detalle» y la fuente (index.html)
+  $("informes-capas").hidden = false; // «Detalle y fuente» de esas cifras (index.html)
 }
 
 // ---------- ¿Quién decidió? ----------
@@ -135,7 +135,7 @@ function pintarDecisiones() {
 }
 
 // Lo esencial: una o dos frases con las mismas cifras de la lista (votadas, del Gobierno sin votación y,
-// si hay, decretos-ley pendientes), con los textos de DECISION. La lista entera va en «Más detalle».
+// si hay, decretos-ley pendientes), con los textos de DECISION. La lista entera va en «Detalle y fuente».
 function pintarDecisionesEsencial(normas, filas) {
   if (!normas.length) {
     $("decisiones-esencial").textContent = `${mayusculaInicial(cuandoEdicion())}${cuandoEdicion() === "esta semana" ? " todavía" : ""} no hay normas generales publicadas.`;

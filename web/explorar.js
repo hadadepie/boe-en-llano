@@ -255,7 +255,7 @@ function elementoSeguimiento(e) {
       el("ul", {}, ...e.grupo.map((h) => el("li", {}, enlaceHecho(h))))));
 }
 
-// Lo esencial: cuántas novedades y de qué tipo (la etiqueta de cada hecho); la lista va en «Más detalle».
+// Lo esencial: cuántas novedades y de qué tipo (la etiqueta de cada hecho); la lista va en «Detalle y fuente».
 const ETIQUETA_ESENCIAL = {
   Modificada: ["modificada", "modificadas"], Derogada: ["derogada", "derogadas"],
   "Sin efecto": ["dejada sin efecto", "dejadas sin efecto"],
