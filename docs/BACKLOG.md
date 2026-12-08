@@ -435,6 +435,25 @@ Descargas, Errores) se decide en la reorganización (prioridad 7): «Limitacione
 
 ---
 
+## 1d. Claridad, interés y gráficos (análisis del 08/12/2026)
+
+Sale de un análisis hecho en otra sesión sobre la copia local y el móvil emulado (sin móvil real, Safari, teclado ni
+lector de pantalla), contrastado el 08/12/2026 con el código, los datos y la web local. Los dos gráficos que estaban
+mal ya se corrigieron. Las inconsistencias pequeñas están en `ESTADO.md`, «Pendientes de corrección».
+
+| Propuesta | Qué hay hoy | Pegas antes de hacerla | Tamaño |
+|---|---|---|---|
+| Frase con cifra en «Las leyes: votación y Senado» | Solo gráfico y «No dice»; las cifras están en el detalle | Suma altura (Legislatura ya pasa de la meta a 390 px) | Pequeño |
+| Unidad a la vista en los gráficos de Dinero | Ningún eje la lleva; está en textos, tablas y etiquetas accesibles | Comprobar gráfico a gráfico cuál no la dice cerca | Pequeño |
+| Recorrido de las tarjetas en dos renglones en móvil | Una línea; recorta pasos intermedios con «…» | Reabre R2 rama A (el último paso y el del Congreso no se recortan) y alarga la portada, que ya pasa de 2,5 pantallas en semanas cargadas | Pequeño |
+| Frase hecha con reglas en cada ficha pendiente | «En resumen» y «¿Qué es?» ya dan tipo, quién aprueba, fechas y vigor; 2.631 de 3.879 normas tienen además frases copiadas | Lo nuevo sería sobre todo «qué norma cambia». No es un resumen: la ficha sigue «pendiente» | Medio |
+| Destacadas de portada más cercanas al lector | Regla fija (`portada.js`), ya explicada en «Cómo se ha hecho» y la guía | «Más cercano» no es una regla: hace falta proponer una concreta y neutral | Medio |
+| Acortar «Cómo leer» (guía) | Unas 16 pantallas aun plegada (cifra del análisis, sin repetir) | Decidir qué es «lo básico» | Medio |
+| Rec. 7 a 9 del informe R1/R2 (secciones en escritorio, «Correcciones» en el menú, leyendas y cifras en barras) | Pendientes de decidir | La 8 reabre la decisión del 25/11 («Correcciones» en el pie) | Medio |
+| Resúmenes revisados de las que afectan a mucha gente | Ninguna ficha con resumen | gemma3:4b no pasó las comprobaciones (0 de 5): hace falta otro modelo o redactar a mano, decidir quién revisa, coste y marca «experimental» | Grande |
+| Entrada por situación («trabajo», «alquilo», «autónomo») | Filtro por 8 temas; «A quién afecta» es una estimación | Decir «esto te afecta» sería afirmar efectos: solo cabe como filtro, avisando de que puede dejar fuera normas | Grande |
+| Comparar con la legislatura anterior | Ya es el paso 5 de `ESTADO.md` | Llamada de prueba antes | Grande |
+
 ## 2. Ampliaciones del proyecto
 
 ### 2.1 Qué hace el Congreso — fase A ⏸ (🔎 estado del arte hecho, 23/11/2026)

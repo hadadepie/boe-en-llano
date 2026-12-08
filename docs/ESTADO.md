@@ -42,6 +42,15 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Decidir qué decir de «Se publica el texto revisado» (BOE-A-2025-4823, aviso de `python -m boe.avisos`).
 - La etiqueta «Derogada» del seguimiento (código 210) también sale en derogaciones de una parte (preexistente).
 - Vigilar en enero de 2027 BOE-A-2023-25011 (vigencia hasta 31/12/2026, prorrogable).
+- «La legislatura»: la cabecera dice «hasta la disolución, el 6 de octubre de 2026» y las cifras llegan al último día
+  publicado. Antes de redactarlo, decidir hasta cuándo cuenta la XV (las Cortes nuevas se constituyen en diciembre).
+- Portada, «¿Quién decidió?»: la frase esencial no dice el resto (semana 2026-S49: 22 de 31 del Gobierno y 0 votadas;
+  faltan 7 autonómicas y 2 «otra», que solo salen en el detalle).
+- Dinero, gasto de las comunidades por capítulos: el gráfico omite el «Fondo para imprevistos» (821 M€ en 2024, en la
+  tabla) sin decirlo, y sus barras iniciales suman 277.762 frente a los 278.583 del texto.
+- «La legislatura», entrada en vigor: «7 de 33» leyes sin decir que el 33 son las que tienen ese párrafo, cuando en el
+  resto de la página son 36.
+- Los gráficos por mes y año no marcan el periodo en curso como incompleto.
 
 ## Siguientes pasos (en este orden)
 
@@ -73,6 +82,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 | Prioridad | Qué | Sección |
 |---|---|---|
+| Próximas | Claridad, interés y gráficos (análisis del 08/12/2026) | 1d |
 | 5 🔄 | Dinero público: subvenciones, presupuestado frente a gastado | 3.2, 3.9 |
 | 6 / 8 | Explicador «¿Quién decide qué?»; competencias y conflictos | 2.5, 3.4 |
 | 9 | Qué hace el Congreso, fase B (de dónde vienen las leyes) | 2.2 |
