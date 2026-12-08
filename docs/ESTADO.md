@@ -23,10 +23,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - `main`, GitHub y GitHub Pages al día hasta `421b5ace` (publicado el 08/12/2026; detalle en HISTORIAL). El push no
   publica: hay que lanzar la Action.
 - Subido a GitHub y sin publicar (hasta `c98a0a3e`): fechas de vigor imposibles y dos gráficos corregidos, con sus
-  entradas en «Correcciones». En local, sin subir: solo commits de documentación.
+  entradas en «Correcciones». En local, sin subir ni publicar: las cuatro inconsistencias del 08/12/2026 (commit
+  `cf492537`) y los commits de documentación.
 - A 390 px: Legislatura 6,19 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar).
-- Pruebas (08/12/2026): 478 pasan y 23 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta).
+- Pruebas (08/12/2026): 478 pasan y 24 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -44,18 +45,14 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Vigilar en enero de 2027 BOE-A-2023-25011 (vigencia hasta 31/12/2026, prorrogable).
 - «La legislatura»: la cabecera dice «hasta la disolución, el 6 de octubre de 2026» y las cifras llegan al último día
   publicado. Antes de redactarlo, decidir hasta cuándo cuenta la XV (las Cortes nuevas se constituyen en diciembre).
-- Portada, «¿Quién decidió?»: la frase esencial no dice el resto (semana 2026-S49: 22 de 31 del Gobierno y 0 votadas;
-  faltan 7 autonómicas y 2 «otra», que solo salen en el detalle).
-- Dinero, gasto de las comunidades por capítulos: el gráfico omite el «Fondo para imprevistos» (821 M€ en 2024, en la
-  tabla) sin decirlo, y sus barras iniciales suman 277.762 frente a los 278.583 del texto.
-- «La legislatura», entrada en vigor: «7 de 33» leyes sin decir que el 33 son las que tienen ese párrafo, cuando en el
-  resto de la página son 36.
-- Los gráficos por mes y año no marcan el periodo en curso como incompleto.
+- Sin decidir: nota para «Gastado: 0 %» del fondo para imprevistos (Dinero, gasto de las comunidades por capítulos).
+- Sin decidir: decir en «7 de las 33» (La legislatura, entrada en vigor) que en 1 ley no se encontró el párrafo.
+- Sin pruebas: `marcarIncompleto` y `ticksConUltima` (gráficos por mes y año; no hay pruebas que cubran esas funciones).
 
 ## Siguientes pasos (en este orden)
 
-0. **Las cinco inconsistencias del 08/12/2026** (final de «Pendientes de corrección»; las elegidas por la autora
-   para la próxima sesión). La de la cabecera necesita antes decidir hasta cuándo cuenta la XV. Después, backlog 1d.
+0. **La cabecera de «La legislatura»** (final de «Pendientes de corrección»): necesita decisión de la autora sobre
+   hasta cuándo cuenta la XV. Después, backlog 1d.
 1. **Mirar la web publicada en el móvil real**. Después, rediseño móvil: decidir 7
    (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) del informe, y R3.
    - En semanas con más contenido la portada pasa de 2,5 pantallas.

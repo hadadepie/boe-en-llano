@@ -5,6 +5,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 ## Hecho el 08/12/2026
 
+**Cuatro inconsistencias corregidas en local (commit `cf492537`, sin subir ni publicar)**: en la portada, «¿Quién decidió?» dice también el resto de la semana (con prueba nueva de la frase); el fondo para imprevistos aparece en el gráfico de gasto por capítulos; «7 de 33» aclara el alcance de las leyes con ese párrafo; los gráficos por mes y año marcan el periodo en curso como incompleto. Pendientes sin decidir en ESTADO: la cabecera de «La legislatura» (hasta cuándo cuenta la XV). Pruebas: 478 pasan y 24 se saltan sin Node.
+
 **Análisis de claridad y gráficos contrastado** (`44c27755`): propuestas al backlog, sección 1d; cinco inconsistencias comprobadas en local, a «Pendientes de corrección» de ESTADO. Sin cambios en la web.
 
 **Publicado el 08/12/2026** (hasta `421b5ace`): las dos ejecuciones de la Action sobre `e81f7dec` fallaron; la de `421b5ace` terminó bien y publicó la web. Donde una entrada de ese día diga «sin publicar», ya está publicado.
