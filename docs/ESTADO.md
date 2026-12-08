@@ -26,12 +26,13 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   (`web/menu.js`), portada por semana en 2,5 pantallas, principios en `como.html`, Explorar por alcance.
 - Rediseño móvil R2, rama A, en `main` y subido (08/12/2026), **sin publicar**: tabla de años en Dinero, tarjeta única
   de norma, línea «No dice:» y fila «Detalle y fuente».
-- Rediseño móvil R2, rama B (`r2-rama-b`, 08/12/2026), **sin fusionar ni subir**: duplicados quitados, línea «Sin datos
-  todavía» en la ficha, página `correcciones.html` (enlazada desde el pie) y «En un vistazo» retirado (`vistazo.html`
-  redirige). A 390 px: Legislatura 6,62 y Con umbral fijo 3,90; metas no alcanzadas (≤6 y ≤3,6).
-- Pruebas (08/12/2026, rama B): 459 pasan y 19 se saltan sin Node (corren en la Action).
-- La web tiene 8 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
-  leer el BOE en llano y Cómo se ha hecho (en el pie). Detalle en REFERENCIA, «Qué hay en la web».
+- Rediseño móvil R2, rama B (08/12/2026), en `main` y subida, **sin publicar**: duplicados quitados, línea «Sin datos
+  todavía» en la ficha, página «Correcciones» (`correcciones.html`, enlazada desde el pie) y «En un vistazo» retirado
+  (`vistazo.html` solo redirige). A 390 px: Legislatura 6,00 (meta ≤6, cumplida) y Con umbral fijo 3,90 (meta ≤3,6, no
+  cumplida, sin más recortes).
+- Pruebas (08/12/2026): 460 pasan y 19 se saltan sin Node (corren en la Action).
+- La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
+  leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
   qué hacer con la propuesta externa (`CONTEXTO.md`, opciones 1 a 3).
 
@@ -43,11 +44,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil, R2 rama B en `r2-rama-b` (sin fusionar ni subir)**; después sigue R3.
-   - Hecho además (08/12/2026): fuera las aperturas de decretos-ley, Senado y «Qué pasó después»; el dibujo de
-     cuadrados, en «Cómo leer». A 390 px: Legislatura 5,97 (meta ≤6, sin la frase de la entradilla que remitía a otras páginas), Con umbral fijo 3,90 (≤3,6).
-   - Falta el visto bueno de la autora a los textos nuevos para fusionar y subir.
-   - Lanzar la Action («solo publicar»): R1 y las ramas A y B siguen sin publicar. En semanas con más contenido la portada
+1. **Rediseño móvil: R2 (ramas A y B) en `main` y subido; siguiente: R3.**
+   - Lanzar la Action («solo publicar»): R1, A y B siguen sin publicar. En semanas con más contenido la portada
      pasa de 2,5.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
      en Dinero, 389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
