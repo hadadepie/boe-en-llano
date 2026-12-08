@@ -43,12 +43,12 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil, R2 rama B en `r2-rama-b` (sin fusionar)**; después sigue R3.
-   - **Antes de fusionar:** recuperar el dibujo de cuadrados «leyes frente a decretos-ley» (solo estaba en «En un
-     vistazo»; el encargo no permite perderlo): `pintarVistazo` en `web/vistazo.js` y `.vistazo-fila*`, en `00c58030`.
-   - Decide la autora: en Legislatura, si en los duplicados que quedan (decretos-ley, Senado, «Qué pasó después») se
-     corta la apertura de la sección o la frase de «En pocas frases»; si «Sin datos todavía» pierde «todavía»; visto
-     bueno a los textos nuevos. Umbral (≤3,6): ni quitando la entradilla se llega (3,64).
+1. **Rediseño móvil, R2 rama B en `r2-rama-b` (sin fusionar ni subir)**; después sigue R3.
+   - Hecho además (08/12/2026): fuera las aperturas de decretos-ley, Senado y «Qué pasó después»; el dibujo de
+     cuadrados, en «Cómo leer». A 390 px: Legislatura 6,06 (meta ≤6), Con umbral fijo 3,90 (≤3,6).
+   - Decide la autora: quitar «También en esta página» (Legislatura quedaría en ~5,87); si «Sin datos todavía» pierde
+     «todavía»; qué hacer con los «No dice» de decretos-ley, «Qué pasó después» y Senado, que ya no tienen las cifras a la
+     vista, y con «Ningún veto impidió…», ahora solo plegado; visto bueno a los textos nuevos.
    - Lanzar la Action («solo publicar»): R1 y las ramas A y B siguen sin publicar. En semanas con más contenido la portada
      pasa de 2,5.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
