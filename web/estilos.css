@@ -797,16 +797,9 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .marcador-umbral.encima, .marcador-umbral.debajo { color: var(--tinta); background: var(--superficie-2);
   border: 1px solid var(--borde); }
 .base-historica { font-size: .92rem; color: var(--tinta-2); margin: 4px 0 10px; }
-.resumen-umbrales { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 12px 0 4px; }
-.tarjeta-umbral { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; text-decoration: none; color: inherit;
-  background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 10px 12px; }
-.tarjeta-umbral:hover { border-color: var(--tinta-2); }
-.tarjeta-umbral strong { font-size: 1.05rem; }
-.tarjeta-umbral .marcador-umbral { margin-left: 0; }
-.tarjeta-umbral-titulo, .tarjeta-umbral-serie { font-size: .88rem; color: var(--tinta-2); }
 .grafico-umbral { height: 300px; }
 .grafico-umbral-organos { height: 460px; }
-@media (max-width: 700px) { .resumen-umbrales { grid-template-columns: 1fr; } .grafico-umbral { height: 260px; } }
+@media (max-width: 700px) { .grafico-umbral { height: 260px; } }
 
 /* ---------- En un vistazo (vistazo.html, maqueta): dos infografías en tarjetas. Colores: --rol de la guía. ---------- */
 #vistazo { --sobre-rol: #fff; }

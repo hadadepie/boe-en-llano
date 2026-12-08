@@ -218,12 +218,8 @@ function pintarInforme(I) {
   const cat = Object.fromEntries(I.categorias.map((c) => [c.clave, c]));
   const leyes = cat.cortes.n;
   const sd = I.subvenciones_directas;
-  const resto = I.categorias.filter((c) => !["cortes", "rdl", "rd"].includes(c.clave)).sort((a, b) => b.n - a.n)
-    .map((c) => `${c.etiqueta.charAt(0).toLowerCase()}${c.etiqueta.slice(1)} (${miles(c.n)})`);
   $("esencial-informe").textContent =
-    `Entre el ${fechaMedia(I.desde)} y el ${fechaMedia(I.hasta)}, la sección I del BOE publicó ${miles(I.estatales)} normas y decisiones del Estado. ` +
-    `Las Cortes aprobaron ${plural(leyes, "ley", "leyes")}; el Gobierno, ${plural(cat.rdl.n, "real decreto-ley", "reales decretos-ley")} y ${plural(cat.rd.n, "real decreto", "reales decretos")}. ` +
-    (resto.length ? `El resto: ${lista(resto)}.` : "");
+    `Entre el ${fechaMedia(I.desde)} y el ${fechaMedia(I.hasta)}, la sección I del BOE publicó ${miles(I.estatales)} normas y decisiones del Estado.`;
   $("informe-resumen").textContent =
     `Entre el ${fechaMedia(I.desde)} y el ${fechaMedia(I.hasta)}, la sección I del BOE («Disposiciones generales») publicó ${miles(I.total)} textos. ` +
     `Quitadas ${miles(I.correcciones)} correcciones de errores y ${miles(I.convalidaciones_publicadas)} publicaciones de convalidaciones de decretos-ley, ` +
@@ -509,9 +505,6 @@ function pintarTramitados(I) {
   const caducados = T.resultados.Caducado || 0;
   const fechas = [...new Set(T.lista.filter((x) => x.resultado?.startsWith("Caducado")).map((x) => x.fecha_resultado))];
   const [faseMas, nFase] = Object.entries(T.fases)[0];
-  $("esencial-tramitados").textContent =
-    `${T.convalidados ? `De los convalidados, ${miles(T.n)}` : miles(T.n)} se tramitaron además como proyecto de ley` +
-    (caducados === T.n ? `, y ninguna de esas tramitaciones terminó: ${T.n === 1 ? "caducó" : "caducaron todas"}.` : `; ${miles(caducados)} caducaron.`);
   $("lectura-tramitados").textContent =
     (T.convalidados ? `De los ${miles(T.convalidados)} decretos-ley convalidados, ${miles(T.n)} se tramitaron además como proyecto de ley. `
       : `${miles(T.n)} decretos-ley se tramitaron además como proyecto de ley. `) +
