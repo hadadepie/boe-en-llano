@@ -342,7 +342,7 @@ def test_cada_pagina_tiene_un_solo_h1_y_la_linea_de_principios():
 
 def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
     """Rediseño móvil: cifra de la semana, cuadrados, destacadas, bienvenida, «¿Quién decidió?» y, al
-    final, lo que va más allá de la semana. El buscador solo se ve si se llega con ?q= y ningún aviso se pierde."""
+    final, lo que va más allá de la semana. El buscador solo se ve si se llega con ?q= y los avisos propios se conservan."""
     html = (WEB / "index.html").read_text(encoding="utf-8")
     orden = ['id="titular-semana"', 'id="semana-resumen"', 'id="mosaico"', 'id="destacadas"', 'id="bienvenida"', 'id="t-decisiones"',
              'id="t-mas-alla"', 'id="informes-lista"', 'id="informes-capas"', 'class="vistazo-miniaturas"']
@@ -351,7 +351,7 @@ def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
     assert re.search(r'<form id="buscador"[^>]*\shidden>', html)
     salto = re.search(r'class="saltar" href="#([\w-]+)"', html).group(1)
     assert f'id="{salto}"' in html
-    assert html.count('class="no-dice"') == 2
+    assert 'class="no-dice"' not in html  # los dos de la portada solo repetían la línea del pie (08/12/2026)
     datos = (WEB / "datos.html").read_text(encoding="utf-8")
     assert "t-seguimiento" not in html and datos.index('id="t-seguimiento"') < datos.index('id="normas"')
     js = (WEB / "portada.js").read_text(encoding="utf-8")

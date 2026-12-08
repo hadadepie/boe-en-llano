@@ -43,8 +43,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
    correcciones y retirada de «En un vistazo». Objetivos a 390 px: Legislatura ≤6 (hoy 7,64), Umbral ≤3,6 (4,62),
    Dinero ≤3 (3,66). Detalle y choques con el código en `.claude/HANDOFF.md`. Luego R3.
    - Rama `r2a-movil` (08/12/2026, sin subir): hechas la tabla de Dinero (3,29 pantallas) y la tarjeta única; el último
-     paso del recorrido no se recorta. Falta el pie de dato: la autora revisa «lo esencial»/«lo que no dice» y decide qué
-     avisos se quitan.
+     paso del recorrido no se recorta. Quitados 4 avisos repetidos. Falta el pie de dato: la autora revisa «lo esencial»/«lo que no dice»
+     de Legislatura y Dinero.
    - De R1: lanzar la Action («solo publicar»); en semanas con más contenido la portada pasa de 2,5.
 2. **Web más sencilla sin perder el detalle** (4 fases; ideas fijas: «Más normas no es mejor gobierno» y «Legislar no
    es aplicar»).
