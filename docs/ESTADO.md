@@ -32,8 +32,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   cumplida, sin más recortes).
 - Tres arreglos de la web móvil (08/12/2026), sin publicar: «Cómo leer» sin scroll horizontal, «cuanto más destaca el
   cuadrado» (en lugar de «más oscuro») y fuente «BOE» bajo el dibujo de ley/decreto-ley; entrada en «Correcciones».
-- Análisis de R1 y R2 hecho (08/12/2026): informe en «Analisis R1 y R2.md» (raíz, sin versionar). Quedan por decidir
-  la autora las recomendaciones 4 a 6 del informe.
+- Análisis de R1 y R2 hecho (08/12/2026): informe en «Analisis R1 y R2.md» (raíz, sin versionar). Los tres arreglos,
+  subidos (`7d1ba2a7`).
 - Pruebas (08/12/2026): 460 pasan y 19 se saltan sin Node (corren en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
@@ -48,10 +48,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil: R2 (ramas A y B) en `main` y subido. Análisis de R1 y R2 hecho (08/12/2026) y los tres fallos
-   corregidos, sin publicar. Siguiente: decidir la autora las recomendaciones 4 a 6 del informe; las 7 a 9 pueden ir con R3.**
-   - Informe en «Analisis R1 y R2.md» (raíz, sin versionar): qué se ha perdido (UX frente a función), comparativa móvil
-     y escritorio, y revisión de gráficos e infografías.
+1. **Rediseño móvil. Siguiente: recomendaciones 4 a 6 del informe, aprobadas por la autora (08/12/2026); después, R3.**
+   - 4: si «Después» es «nada aún», que ceda su sitio a la fecha de entrada en vigor (tarjeta de norma, en una línea).
+   - 5: «Detalle y fuente» con pocas palabras que digan qué hay dentro (una línea a 360 px).
+   - 6: una frase con la cifra en «Qué pasó con los decretos-ley» y «Qué pasó después», aunque Legislatura pase de 6.
+   - Sin decidir: 7 (secciones visibles en escritorio) y 8 («Correcciones» en «Menú»), ahora o con R3; la 9 (gráficos).
    - Lanzar la Action («solo publicar»): R1, A y B siguen sin publicar. En semanas con más contenido la portada
      pasa de 2,5.
    - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
