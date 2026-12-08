@@ -40,18 +40,16 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil, siguiente: R2** (= «Fase 2» de «Encargo implementacion BOE en llano.md», sin versionar). En dos
-   ramas: A) pie de dato «No dice», tarjeta única de norma y tabla en Dinero; B) duplicados, ficha, página de
-   correcciones y retirada de «En un vistazo». Objetivos a 390 px: Legislatura ≤6 (hoy 7,64), Umbral ≤3,6 (4,62),
-   Dinero ≤3 (3,66). Detalle y choques con el código en `.claude/HANDOFF.md`. Luego R3.
-   - Rama A hecha (08/12/2026): la tabla de Dinero (3,29 pantallas) y la tarjeta única; el último
-     paso del recorrido no se recorta. Quitados 4 avisos repetidos y hecho el pie de dato («No dice:» y «Detalle y fuente»). A 390 px:
-     Legislatura 6,72, Umbral 4,43, Dinero 3,06 (aceptado). Siguiente: rama B.
-   - De R1: lanzar la Action («solo publicar»); en semanas con más contenido la portada pasa de 2,5.
+1. **Rediseño móvil, siguiente: R2, rama B** (= «Fase 2» de «Encargo implementacion BOE en llano.md», sin versionar):
+   duplicados (Umbral, Legislatura), ficha, página de correcciones y retirada de «En un vistazo». A 390 px: Legislatura
+   6,72 (meta ≤6), Umbral 4,43 (≤3,6); Dinero 3,06, aceptado. Detalle en `.claude/HANDOFF.md`. Luego R3.
+   - Lanzar la Action («solo publicar»): R1 y la rama A siguen sin publicar. En semanas con más contenido la portada
+     pasa de 2,5.
+   - Sin decidir: que las tarjetas distingan derogación total o parcial (regla `_derogada_entera` de `boe/informe.py`);
+     en Dinero, 389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
 2. **Web más sencilla sin perder el detalle** (4 fases; ideas fijas: «Más normas no es mejor gobierno» y «Legislar no
    es aplicar»).
-   - Fase 1 hecha (29/11/2026). Falta: que la autora revise «lo esencial» y «lo que no dice» de `legislatura.html` y
-     `dinero.html` (las de `tribunales.html`, aprobadas el 06/12/2026).
+   - Fase 1 hecha (29/11/2026). «Lo esencial» y «no dice», aprobados (Tribunales, 06/12; Legislatura y Dinero, 08/12/2026).
    - Fase 2 hecha (05/12/2026). **Falta que la autora revise el explicador** «¿Quién decide qué?»
      (`guia.html#g-decide`, backlog 2.5).
    - Infografías: maqueta `vistazo.html` (06/12/2026); textos aprobados. Falta decidir si «En un vistazo» entra en el

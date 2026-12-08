@@ -3,6 +3,10 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 08/12/2026
+
+**Rediseño móvil, R2 rama A (en `main` y subida, sin publicar)**: años sin Presupuestos en tabla (Dinero); una sola tarjeta de norma en portada, buscador y Explorar, con el recorrido en una línea. El encargo pedía cortarlo con «…», pero a 360 px ocultaba derogaciones, Constitucional o pendientes en al menos 83 tarjetas: el último paso y el del Congreso derogado o pendiente no se recortan, y se dice «derogación (total o parcial)». Pie de dato: línea «No dice:» (con dos puntos, para no cambiar el sentido) y fila «Detalle y fuente»; la fuente queda dentro, salvo en «pocas frases». Quitados 4 avisos que repetían las ideas generales. A 390 px: Legislatura 6,72, Umbral 4,43, Dinero 3,06, portada 2,37. Pruebas: 453 pasan, 18 se saltan.
+
 ## Hecho el 07/12/2026
 
 **Rediseño móvil, R1 (rama `r1-movil`, sin subir)**: cabecera de una fila con botón «Menú» (`web/menu.js`); portada centrada en la semana; principios en `como.html` y línea al pie; Explorar por alcance con 10 resultados y «Ver las N». Recorte de la portada: «Qué ha pasado con normas anteriores» pasa a Explorar; cifras más cortas; «En un vistazo» en un enlace; fuera el párrafo repetido de fuentes; «Esta semana» solo en la edición más reciente (así deja de quedar fijo en semanas antiguas). Medida: 2,50 pantallas a 390 px, 2,64 a 360 px, semana S48 ~2,7 (con la bienvenida visible, algo más). Pendiente: decisión sobre acortar las cifras de la legislatura (ver ESTADO) y visto bueno de los textos nuevos. Pruebas: 443 pasan, 18 se saltan.
