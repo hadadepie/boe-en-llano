@@ -89,7 +89,8 @@ FRASES_DESFASADAS = [
 def test_sin_frases_desfasadas(pagina):
     texto = (WEB / pagina).read_text(encoding="utf-8")
     # Las correcciones citan las frases antiguas entre comillas: se miran fuera de ese apartado.
-    texto = re.sub(r'<section[^>]*id="correcciones".*?</ul>', "", texto, flags=re.S)
+    if pagina == "correcciones.html":
+        texto = re.sub(r'<section[^>]*id="correcciones".*?</ul>', "", texto, flags=re.S)
     for frase in FRASES_DESFASADAS:
         assert frase not in texto, f"{pagina}: «{frase}»"
 
