@@ -27,10 +27,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   publica: hay que lanzar la Action.
 - Subido a GitHub y sin publicar (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
   cuatro inconsistencias del 08/12/2026, con sus entradas en «Correcciones».
-- A 390 px: Legislatura 6,19 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
+- En local, sin subir: `08600116` (la XV cuenta hasta el 22/12/2026, constitución de las Cortes el 23/12; detalle en HISTORIAL).
+- A 390 px: Legislatura 6,23 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar). También sin versionar: `capturas-r1/` y los del encargo.
 - La rama `r2-rama-b` se puede borrar.
-- Pruebas (08/12/2026): 478 pasan y 24 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
+- Pruebas (08/12/2026): 480 pasan y 25 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -46,8 +47,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Decidir qué decir de «Se publica el texto revisado» (BOE-A-2025-4823, aviso de `python -m boe.avisos`).
 - La etiqueta «Derogada» del seguimiento (código 210) también sale en derogaciones de una parte (preexistente).
 - Vigilar en enero de 2027 BOE-A-2023-25011 (vigencia hasta 31/12/2026, prorrogable).
-- «La legislatura»: la cabecera dice «hasta la disolución, el 6 de octubre de 2026» y las cifras llegan al último día
-  publicado. Antes de redactarlo, decidir hasta cuándo cuenta la XV (las Cortes nuevas se constituyen en diciembre).
+- Otro pendiente: en encargos, `desarrollos` de una ley anterior puede incluir normas publicadas desde el 23/12 (afecta a
+  normas_con_desarrollos).
 - Sin decidir: nota para «Gastado: 0 %» del fondo para imprevistos (Dinero, gasto de las comunidades por capítulos).
 - Sin decidir: decir en «7 de las 33» (La legislatura, entrada en vigor) que en 1 ley no se encontró el párrafo.
 - Sin pruebas: `marcarIncompleto` y `ticksConUltima` (gráficos por mes y año; no hay pruebas que cubran esas funciones).
@@ -56,12 +57,14 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 
-### T1 · Cabecera de «La legislatura» — bloqueado: decisión de la autora
-- Objetivo: que cabecera y cifras cuenten el mismo periodo (ver «Pendientes de corrección»).
-- Dónde: `web/legislatura.html`, `web/legislatura.js`.
-- Hecho cuando: decidido hasta cuándo cuenta la XV (las Cortes nuevas se constituyen en diciembre), texto aprobado y en «Correcciones».
+### T1 · Remates de la cabecera de «La legislatura» — decisión de la autora
+- FECHA LÍMITE: subir el cambio antes del domingo 27/12/2026 (la Action). Sin subir todavía (`08600116`, en local).
+- (a) En «Con umbral fijo» (datos desde 1977) sale la etiqueta de la XV. (b) Falta una frase en «Cómo se ha hecho»
+  sobre el tope del 22/12.
+- Dónde: `web/legislatura.html`, `web/legislatura.js`, `web/umbrales.html`.
+- Hecho cuando: la autora decide (a) y (b), texto aprobado y, si procede, entrada en «Correcciones».
 
-### T2 · Claridad, interés y gráficos — después de T1
+### T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
 
 ### T3 · Web publicada en el móvil real — lo hace la autora
