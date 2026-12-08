@@ -22,9 +22,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 - `main`, GitHub y GitHub Pages al día hasta `421b5ace` (publicado el 08/12/2026; detalle en HISTORIAL). El push no
   publica: hay que lanzar la Action.
-- Subido a GitHub y sin publicar (hasta `c98a0a3e`): fechas de vigor imposibles y dos gráficos corregidos, con sus
-  entradas en «Correcciones». En local, sin subir ni publicar: las cuatro inconsistencias del 08/12/2026 (commit
-  `cf492537`) y los commits de documentación.
+- Subido a GitHub y sin publicar (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
+  cuatro inconsistencias del 08/12/2026, con sus entradas en «Correcciones».
 - A 390 px: Legislatura 6,19 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar).
 - Pruebas (08/12/2026): 478 pasan y 24 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
