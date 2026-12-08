@@ -40,7 +40,7 @@ from email.utils import format_datetime
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from boe import citadas, informe
+from boe import citadas, informe, relaciones
 from boe.clasificar import IMPACTOS, TEMAS
 from boe.resumir import titular_corto, titulo_simplificado
 
@@ -288,9 +288,14 @@ def ediciones(dias, normas, hoy=None, convalidaciones=None):
 # votaciones del Pleno y acuerdos de la Diputación Permanente sobre reales decretos-ley
 # (boe.legislatura) y cambios que registra la legislación consolidada (vida de la norma).
 
-# Relaciones de «vida de la norma» que cuentan como novedad (no las correcciones de erratas).
-RELACIONES_SEGUIMIENTO = {"Se modifica": "Modificada", "Se deroga": "Derogada", "Se deja sin efecto": "Sin efecto",
-                          "Se suspende": "Suspendida", "Se anula": "Anulada", "Se declara nulo": "Anulada"}
+# Relaciones de «vida de la norma» que cuentan como novedad (no las correcciones de erratas), por su código
+# del catálogo del BOE (boe.relaciones).
+# Las variantes de la derogación (211-217), la anulación y la suspensión pueden ser solo de una parte.
+ETIQUETAS_SEGUIMIENTO = {**{c: "Derogación (total o parcial)" for c in relaciones.DEROGACIONES}, "210": "Derogada",
+                         relaciones.SE_ANULA: "Anulación (total o parcial)", relaciones.SE_DEJA_SIN_EFECTO: "Sin efecto",
+                         relaciones.SE_SUSPENDE: "Suspensión (total o parcial)", "270": "Modificada"}
+# De los «Se declara», solo la nulidad y la inconstitucionalidad.
+ETIQUETAS_DECLARA = {"nulidad": "Nulidad (total o parcial)", "inconstitucionalidad": "Inconstitucionalidad"}
 # Lo que ya cuentan las votaciones de los decretos-ley (se omite para no repetirlo).
 def _es_acuerdo_del_congreso(h):
     """«Se publica acuerdo de convalidación…» o «Se deroga por Resolución…» (del Congreso)."""
@@ -329,12 +334,20 @@ def seguimiento_semanas(normas, legislatura):
 
     for n in normas:
         votacion = rdl_con_votacion.get(n.get("numero_oficial")) if n.get("rango") == "Real Decreto-ley" else None
+        declaradas = set()  # (sentencia, etiqueta): una sentencia con dos entradas cuenta una vez
         for h in (n.get("vida") or {}).get("despues") or []:
-            etiqueta = RELACIONES_SEGUIMIENTO.get(h.get("relacion"))
+            codigo = relaciones.codigo_de(h)
+            etiqueta = ETIQUETAS_SEGUIMIENTO.get(codigo)
+            if codigo == relaciones.SE_DECLARA:
+                etiqueta = ETIQUETAS_DECLARA.get(relaciones.declaracion(h.get("texto")))
+                if etiqueta and h.get("id"):
+                    if (h["id"], etiqueta) in declaradas:
+                        continue
+                    declaradas.add((h["id"], etiqueta))
             if not etiqueta or (votacion and _es_acuerdo_del_congreso(h)):
                 continue
             # Lo que el BOE deja «sin efecto» al derogarse un decreto-ley ya lo cuenta la derogación.
-            if votacion == "derogado" and h.get("relacion") == "Se deja sin efecto":
+            if votacion == "derogado" and codigo == relaciones.SE_DEJA_SIN_EFECTO:
                 continue
             anadir(h.get("fecha"), n["fecha"], {
                 "tipo": "cambio", "etiqueta": etiqueta, "texto": f"{h['relacion']} {h.get('texto') or ''}".strip() + ".",

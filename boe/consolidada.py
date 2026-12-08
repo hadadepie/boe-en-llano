@@ -15,7 +15,13 @@ Para cada norma consulta el análisis jurídico oficial del BOE
     3 de septiembre de 2026"), que da un "desde cuándo" oficial sin IA;
   - referencias anteriores: qué cambia esta norma en otras (MODIFICA, AÑADE…);
   - referencias posteriores: qué le ha pasado después (SE MODIFICA, SE DEROGA,
-    SE PUBLICA Acuerdo de convalidación, corrección de errores…).
+    SE PUBLICA Acuerdo de convalidación, corrección de errores…), cada una con el código
+    del catálogo del BOE (boe.relaciones).
+
+De las consolidadas consulta además los metadatos (…/id/{id}/metadatos) y guarda en «marcas» si el
+BOE la da por derogada, anulada o con la vigencia agotada; las usa boe.avisos. Si esa consulta falla o
+no trae esos campos, se conservan las marcas que ya tenía. Ante un error de red o del servidor (tras los
+reintentos) no se vuelven a pedir metadatos en esa ejecución.
 
 Las referencias posteriores cambian con el tiempo, así que la respuesta en crudo
 se renueva cada DIAS_CACHE días. Las normas que el BOE no consolida (muchas
@@ -32,8 +38,11 @@ from pathlib import Path
 
 import requests
 
-from boe import descargar
+from boe import descargar, relaciones
 
+URL_METADATOS = "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/{id}/metadatos"
+# «marcas» de la vida de la norma → campo de los metadatos ("S" o "N").
+MARCAS = {"derogada": "estatus_derogacion", "anulada": "estatus_anulacion", "vigencia_agotada": "vigencia_agotada"}
 URL_ANALISIS = "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/{id}/analisis"
 URL_NORMA = "https://www.boe.es/buscar/act.php?id={id}"
 CARPETA_DATOS = Path("datos")
@@ -77,8 +86,7 @@ def _unir(valor):
     return resultado
 
 
-def _limpiar(texto):
-    return re.sub(r"\s+", " ", (texto or "")).strip().lstrip(",").strip()
+_limpiar = relaciones.limpiar
 
 
 def _fecha_iso(texto):
@@ -114,6 +122,30 @@ def descargar_analisis(identificador, carpeta_datos=CARPETA_DATOS, hoy=None, pau
     return datos
 
 
+def descargar_metadatos(identificador, carpeta_datos=CARPETA_DATOS, hoy=None, pausa=PAUSA_SEGUNDOS):
+    """Metadatos oficiales de una norma consolidada, guardados en datos/crudo/consolidada_metadatos/
+    y reutilizados durante DIAS_CACHE días. Un error del BOE se lanza y no se guarda."""
+    hoy = hoy or date.today()
+    archivo = Path(carpeta_datos) / "crudo" / "consolidada_metadatos" / f"{identificador}.json"
+    if archivo.exists() and (hoy - datetime.fromtimestamp(archivo.stat().st_mtime).date()).days < DIAS_CACHE:
+        return json.loads(archivo.read_text(encoding="utf-8"))
+    respuesta = descargar.pedir(URL_METADATOS.format(id=identificador), CABECERAS, pausa=pausa)
+    respuesta.raise_for_status()
+    datos = respuesta.json()
+    archivo.parent.mkdir(parents=True, exist_ok=True)
+    archivo.write_text(json.dumps(datos, ensure_ascii=False), encoding="utf-8")
+    return datos
+
+
+def leer_marcas(datos):
+    """{derogada, anulada, vigencia_agotada} o None si la respuesta no trae esos campos."""
+    bloque = datos.get("data") if isinstance(datos, dict) else None
+    bloque = bloque[0] if isinstance(bloque, list) and bloque else bloque
+    if not isinstance(bloque, dict) or any(bloque.get(campo) not in ("S", "N") for campo in MARCAS.values()):
+        return None
+    return {marca: bloque[campo] == "S" for marca, campo in MARCAS.items()}
+
+
 def leer_analisis(datos):
     """Convierte la respuesta oficial en lo que muestra la web."""
     bloque = (datos or {}).get("data")
@@ -132,21 +164,46 @@ def leer_analisis(datos):
                              "id": r.get("id_norma")})
     despues = []
     for r in filas("posteriores", "posterior"):
-        relacion = _limpiar((r.get("relacion") or {}).get("texto"))
+        relacion = r.get("relacion") or {}
         texto = _limpiar(r.get("texto"))
-        despues.append({"relacion": relacion[:1].upper() + relacion[1:].lower(), "texto": texto,
-                        "id": r.get("id_norma"), "fecha": _fecha_iso(texto)})
+        hecho = {"relacion": relaciones.normalizar(relacion.get("texto")), "texto": texto,
+                 "id": r.get("id_norma"), "fecha": _fecha_iso(texto)}
+        if relacion.get("codigo"):
+            hecho["codigo"] = str(relacion["codigo"])
+        despues.append(hecho)
     despues.sort(key=lambda x: (x["fecha"] or "9999", x["relacion"]))
     vigor = next((n for n in notas if re.search(r"vigor|efectos", n, re.IGNORECASE)), None)
     return {"entrada_en_vigor": vigor, "notas": notas, "modifica": modifica, "despues": despues}
 
 
-def vida_de(norma, carpeta_datos=CARPETA_DATOS, hoy=None):
+def _es_caida(error):
+    """¿Error de red o del servidor? Un 404 u otro 4xx, o una respuesta ilegible, son cosa de esa norma."""
+    if isinstance(error, ValueError):  # el JSON ilegible de requests es también RequestException
+        return False
+    estado = getattr(getattr(error, "response", None), "status_code", None)
+    return estado is None or estado >= 500
+
+
+def vida_de(norma, carpeta_datos=CARPETA_DATOS, hoy=None, caidos=None):
+    """`caidos`: conjunto compartido por una ejecución; si tiene algo, no se piden más metadatos."""
     datos = descargar_analisis(norma["id"], carpeta_datos, hoy)
     if datos is None:
         return {"consolidada": False, "consultado": (hoy or date.today()).isoformat()}
-    return {"consolidada": True, "consultado": (hoy or date.today()).isoformat(),
+    vida = {"consolidada": True, "consultado": (hoy or date.today()).isoformat(),
             "enlace": URL_NORMA.format(id=norma["id"]), **leer_analisis(datos)}
+    marcas = None
+    if not caidos:
+        try:
+            marcas = leer_marcas(descargar_metadatos(norma["id"], carpeta_datos, hoy))
+        except (requests.RequestException, ValueError) as error:  # sin metadatos no se para la cadena
+            print(f"    sin metadatos de {norma['id']} ({error.__class__.__name__}): se conservan las marcas que tenía")
+            if caidos is not None and _es_caida(error):
+                caidos.add("metadatos")
+                print("    no se piden más metadatos en esta ejecución")
+    marcas = marcas or (norma.get("vida") or {}).get("marcas")
+    if marcas:
+        vida["marcas"] = marcas
+    return vida
 
 
 DIAS_SEMANAL = 180  # ventana de la Action semanal (ver arriba)
@@ -171,6 +228,7 @@ def procesar(carpeta_datos=CARPETA_DATOS, hoy=None, desde=None, hasta=None, con_
     carpeta_datos = Path(carpeta_datos)
     hoy_turno = hoy or date.today()
     cambiadas = 0
+    caidos = set()
     for archivo in sorted((carpeta_datos / "normas").glob("*.json")):
         norma = json.loads(archivo.read_text(encoding="utf-8"))
         fecha = norma.get("fecha_publicacion") or ""
@@ -179,7 +237,7 @@ def procesar(carpeta_datos=CARPETA_DATOS, hoy=None, desde=None, hasta=None, con_
                             and le_toca(norma["id"], hoy_turno, turnos))
         if not en_fechas and not antigua_que_toca:
             continue
-        nueva = vida_de(norma, carpeta_datos, hoy)
+        nueva = vida_de(norma, carpeta_datos, hoy, caidos)
         anterior = {k: v for k, v in (norma.get("vida") or {}).items() if k != "consultado"}
         if {k: v for k, v in nueva.items() if k != "consultado"} != anterior:
             norma["vida"] = nueva

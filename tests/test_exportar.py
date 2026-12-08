@@ -353,6 +353,34 @@ def test_seguimiento_con_la_vida_de_la_norma_sin_repetir_lo_que_ya_cuenta_la_vot
     assert h["etiqueta"] == "Modificada" and h["en_web"] and h["por"] == "BOE-A-2026-20500"
 
 
+def test_seguimiento_decide_por_el_codigo_del_boe_y_recoge_las_nulidades():
+    def hecho(relacion, texto="por otra", fecha="2026-09-30", id="BOE-A-2026-1", **mas):
+        return {"relacion": relacion, "texto": texto, "fecha": fecha, "id": id, **mas}
+
+    def seguimiento(*hechos):
+        norma = {"id": "BOE-A-2025-1", "fecha": "2025-01-02", "rango": "Real Decreto", "titulo": "T",
+                 "vida": {"despues": list(hechos)}}
+        return [h["etiqueta"] for h in exportar.seguimiento_semanas([norma], None).get("2026-S40", [])]
+
+    assert seguimiento(hecho("Se deroga")) == ["Derogada"]
+    assert seguimiento(hecho("Se deroga parcialmente")) == ["Derogación (total o parcial)"]
+    assert seguimiento(hecho("Se anula")) == ["Anulación (total o parcial)"]
+    assert seguimiento(hecho("Se suspende")) == ["Suspensión (total o parcial)"]
+    assert seguimiento(hecho("Texto que cambie el BOE", codigo="270")) == ["Modificada"]
+    assert seguimiento(hecho("Se declara", "la nulidad del art. 1", codigo="470")) == ["Nulidad (total o parcial)"]
+    assert seguimiento(hecho("Se declara", "en el Recurso 1/2025, la inconstitucionalidad del art. 1 y la "
+                                           "inconstitucionalidad y nulidad del art. 2")) == ["Nulidad (total o parcial)"]
+    assert seguimiento(hecho("Se declara", "en la Cuestión 2/2025, la inconstitucionalidad del art. 1")) == ["Inconstitucionalidad"]
+    # Ni la desestimación o la suspensión, ni lo que no tiene fecha, ni «la vigencia» (480).
+    assert seguimiento(hecho("Se declara", "en el Recurso 1/2025, su desestimación"),
+                       hecho("Se declara", "la suspensión cautelar del art. 1"),
+                       hecho("Se declara", "la nulidad del art. 1", fecha=None),
+                       hecho("Se declara la vigencia", "la nulidad")) == []
+    # La misma sentencia anotada dos veces cuenta una.
+    assert seguimiento(hecho("Se declara", "la nulidad del art. 1"), hecho("Se declara", "la nulidad del art. 2")) == [
+        "Nulidad (total o parcial)"]
+
+
 def test_indice_de_busqueda_es_ligero_y_va_de_reciente_a_antiguo():
     datos = {"generado": "g", "temas": ["Vivienda", "Salud"], "normas": [
         {"id": "A", "fecha": "2026-11-17", "titular": "Alquiler de vivienda", "titulo": "largo", "tema": "Salud", "impacto": "Directo"},

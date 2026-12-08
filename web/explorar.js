@@ -259,6 +259,11 @@ function elementoSeguimiento(e) {
 const ETIQUETA_ESENCIAL = {
   Modificada: ["modificada", "modificadas"], Derogada: ["derogada", "derogadas"],
   "Sin efecto": ["dejada sin efecto", "dejadas sin efecto"],
+  "Derogación (total o parcial)": ["derogación (total o parcial)", "derogaciones (totales o parciales)"],
+  "Anulación (total o parcial)": ["anulación (total o parcial)", "anulaciones (totales o parciales)"],
+  "Suspensión (total o parcial)": ["suspensión (total o parcial)", "suspensiones (totales o parciales)"],
+  "Nulidad (total o parcial)": ["declaración de nulidad (total o parcial)", "declaraciones de nulidad (total o parcial)"],
+  Inconstitucionalidad: ["declaración de inconstitucionalidad", "declaraciones de inconstitucionalidad"],
   Convalidado: ["decreto-ley convalidado", "decretos-ley convalidados"], Derogado: ["decreto-ley derogado", "decretos-ley derogados"],
 };
 function pintarSeguimientoEsencial(hechos) {

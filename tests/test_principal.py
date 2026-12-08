@@ -57,7 +57,7 @@ def test_el_workflow_ejecuta_la_cadena_y_publica_la_carpeta_web():
     condicion = "if: ${{ inputs.publicar || inputs.solo_publicar || vars.PUBLICAR_WEB == 'true' }}"
     assert workflow.count(condicion) == 3  # configure-pages, upload-pages-artifact y el job publicar
     # «Solo publicar» no descarga ni guarda datos: solo exporta la web con lo guardado.
-    assert workflow.count("if: ${{ !inputs.solo_publicar }}") == 3  # «Con umbral fijo», cadena y guardar datos
+    assert workflow.count("if: ${{ !inputs.solo_publicar }}") == 4  # «Con umbral fijo», cadena, avisos y guardar datos
     # «Con umbral fijo» se recalcula antes de exportar y, si falla una fuente, no para la cadena.
     assert workflow.index("python -m alerta.indicadores") < workflow.index("python -m boe.principal")
     assert "continue-on-error: true" in workflow

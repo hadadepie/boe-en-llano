@@ -1437,18 +1437,26 @@ const notasSinVigencia = (v) => NOTAS_SIN_VIGENCIA.flatMap((g) => {
   return nota ? [{ ...g, nota }] : [];
 });
 const GRUPOS_DESPUES = [
-  { clave: "deroga", relaciones: ["Se deroga", "Se deja sin efecto"],
+  { clave: "deroga", relaciones: ["Se deroga", "Se deja sin efecto", "Se deroga lo indicado", "Se deroga con la excepción indicada",
+    "Se deroga en cuanto se oponga", "Se deroga en la forma indicada", "Se deroga parcialmente", "Se deroga de forma reiterada", "Se deroga tácitamente"],
     texto: () => "otra norma la deroga o deja sin efecto, en todo o en parte",
     corto: "derogación (total o parcial)" }, // los datos no permiten asegurar cuál de las dos
+  { clave: "anula", relaciones: ["Se anula"], delante: true, // delante, como las nulidades
+    texto: () => "el BOE anota que se anula, en todo o en parte", corto: "anulación (total o parcial)" },
+  { clave: "suspende", relaciones: ["Se suspende"], texto: () => "el BOE anota su suspensión, en todo o en parte", corto: "suspensión" },
   { clave: "recurso", relaciones: ["Recurso", "Cuestión", "Conflicto"],
     texto: (k) => `${k === 1 ? "llevada al Constitucional" : `llevada ${k} veces al Constitucional`}, sin sentencia en nuestros datos`,
     corto: "ante el Constitucional" },
   { clave: "cambia", relaciones: ["Se modifica", "Se añade", "Se sustituye", "Se suprime", "Se amplía", "Se actualiza", "Se prorroga"],
     texto: (k) => k === 1 ? "la cambia otra norma" : `la cambian ${k} normas`, corto: "cambios" },
-  { clave: "desarrolla", relaciones: ["Se dicta de conformidad", "Se dicta en relación"], texto: (k) => k === 1 ? "otra norma la desarrolla o aplica" : `${k} normas la desarrollan o aplican`, corto: "desarrollo" },
+  { clave: "desarrolla", relaciones: ["Se dicta de conformidad", "Se dicta en relación", "Se desarrolla"], texto: (k) => k === 1 ? "otra norma la desarrolla o aplica" : `${k} normas la desarrollan o aplican`, corto: "desarrollo" },
   { clave: "corrige", relaciones: ["Corrección de errores", "Se corrigen errores", "Corrección de erratas", "Se corrigen erratas"], texto: () => "se corrigen errores", corto: "correcciones" },
 ];
 const MAX_PARTES_DESPUES = 3;
+// Con su regla («Se declara») o ya contada en su paso (la convalidación). Cualquier otra relación que no esté en un
+// grupo (una rara o nueva del BOE) se anuncia como «otras novedades», para no decir «nada por ahora».
+const RELACIONES_APARTE = ["Se declara", "Se publica acuerdo de convalidación"];
+const sinTratar = (h) => !RELACIONES_APARTE.includes(h.relacion) && !GRUPOS_DESPUES.some((g) => g.relaciones.includes(h.relacion));
 
 // Lo que un «Se declara» dice de la nulidad o la inconstitucionalidad, y las entradas que lo dicen; null si ninguna
 // o si las sentencias del Constitucional ya contadas declararon la nulidad.
@@ -1465,7 +1473,7 @@ function declaracionTribunal(hechos, sentencias) {
 function pasoDespues(n) {
   const v = n.vida || {};
   const sentencias = n.sentencias_tc || [];
-  const partes = [], cortos = [];
+  const partes = [], cortos = [], anuladas = [];
   let notas = [];
   if (sentencias.length) {
     const nulas = sentencias.filter((x) => x.resultado === "nulidad").length;
@@ -1488,12 +1496,15 @@ function pasoDespues(n) {
       if (g.clave === "recurso" && sentencias.length) continue;
       if (g.clave === "corrige" && corregida.length) continue; // ya contadas con su fecha, desde el BOE del día
       const ids = new Set(hechos.filter((h) => g.relaciones.includes(h.relacion)).map((h) => h.id || h.texto));
-      if (ids.size) { partes.push(g.texto(ids.size, n)); cortos.push(g.corto); }
+      if (ids.size && g.delante) anuladas.push({ texto: g.texto(ids.size, n), corto: g.corto });
+      else if (ids.size) { partes.push(g.texto(ids.size, n)); cortos.push(g.corto); }
     }
+    if (hechos.some(sinTratar)) { partes.push("el BOE anota otras novedades; el detalle, en la ficha"); cortos.push("otras novedades"); }
     // Delante de lo demás: la tira y el detalle se recortan por detrás.
     const primero = [];
     const declarado = declaracionTribunal(hechos, sentencias);
     if (declarado) primero.push(declarado);
+    primero.push(...anuladas);
     notas = notasSinVigencia(v);
     primero.push(...notas);
     partes.unshift(...primero.map((p) => p.texto));

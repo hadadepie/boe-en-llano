@@ -82,6 +82,12 @@ jobs:
           BOE_IA_CLAVE: ${{ secrets.BOE_IA_CLAVE }}
         run: python -m boe.principal --dias 7   # la semana que acaba
 
+      - name: Avisar de relaciones y marcas del BOE que la web no trata
+        if: ${{ !inputs.solo_publicar }}
+        # Solo lee datos/ y deja avisos en la ejecución: nunca para la actualización.
+        continue-on-error: true
+        run: python -m boe.avisos
+
       - name: Exportar la web con los datos ya guardados
         if: ${{ inputs.solo_publicar }}
         run: python -m boe.exportar

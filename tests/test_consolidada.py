@@ -35,7 +35,7 @@ def test_leer_analisis():
     assert [h["id"] for h in v["despues"]] == ["BOE-A-2026-19420", "BOE-A-2026-24120"]
     assert v["despues"][0] == {"relacion": "Se publica acuerdo de convalidación",
                                "texto": "por Resolución de 16 de septiembre de 2026",
-                               "id": "BOE-A-2026-19420", "fecha": "2026-09-16"}
+                               "id": "BOE-A-2026-19420", "fecha": "2026-09-16", "codigo": "301"}
 
 
 def test_notas_como_lista_y_referencias_vacias():
@@ -80,8 +80,10 @@ def test_procesar_guarda_la_vida_en_la_norma(tmp_path, monkeypatch):
 
 
 def test_procesar_por_fechas_y_las_que_ya_tienen_vida(tmp_path, monkeypatch):
-    pedidas = []
-    monkeypatch.setattr(consolidada.requests, "get", lambda url, **k: pedidas.append(url) or Respuesta(200, ANALISIS))
+    pedidas = []  # solo los análisis; los metadatos van detrás de cada uno
+    monkeypatch.setattr(consolidada.requests, "get",
+                        lambda url, **k: (url.endswith("/analisis") and pedidas.append(url)) or Respuesta(200, ANALISIS))
+    monkeypatch.setattr(consolidada.descargar.time, "sleep", lambda s: None)
     (tmp_path / "normas").mkdir()
     for id, fecha, vida in (("BOE-A-2023-1", "2023-09-05", None), ("BOE-A-2026-1", "2026-10-01", None),
                             ("BOE-A-2024-1", "2024-03-01", {"consolidada": True}),
@@ -117,7 +119,7 @@ def test_un_corte_del_boe_se_reintenta(tmp_path, monkeypatch):
 def test_las_antiguas_se_refrescan_por_turnos(tmp_path, monkeypatch):
     """Cada consolidada antigua, una vez cada 4 semanas; las recientes, todas las semanas."""
     pedidas = []
-    monkeypatch.setattr(consolidada.requests, "get", lambda url, **k: pedidas.append(url.split("/id/")[1].split("/")[0]) or Respuesta(200, ANALISIS))
+    monkeypatch.setattr(consolidada.requests, "get", lambda url, **k: (url.endswith("/analisis") and pedidas.append(url.split("/id/")[1].split("/")[0])) or Respuesta(200, ANALISIS))
     monkeypatch.setattr(consolidada.descargar.time, "sleep", lambda s: None)
     monkeypatch.setattr(consolidada, "DIAS_CACHE", -10**6)  # como en la Action: sin caché de datos/crudo
     (tmp_path / "normas").mkdir()
@@ -134,3 +136,89 @@ def test_las_antiguas_se_refrescan_por_turnos(tmp_path, monkeypatch):
         por_semana.append({p for p in pedidas if p != "BOE-A-2026-9"})
     assert sorted(x for s in por_semana for x in s) == sorted(antiguas)  # cada antigua, exactamente una vez
     assert all(5 <= len(s) <= 15 for s in por_semana), [len(s) for s in por_semana]  # repartidas
+
+
+METADATOS = {"status": {"code": "200"}, "data": [{"identificador": "BOE-A-2026-1", "estatus_derogacion": "S",
+                                                  "estatus_anulacion": "N", "vigencia_agotada": "S"}]}
+
+
+def _boe_con_metadatos(monkeypatch, metadatos):
+    """El BOE de mentira: el análisis siempre responde; los metadatos, lo que diga `metadatos()`."""
+    pedidas = []
+
+    def get(url, **k):
+        pedidas.append(url.rsplit("/", 1)[1])
+        return metadatos() if url.endswith("/metadatos") else Respuesta(200, ANALISIS)
+
+    monkeypatch.setattr(consolidada.requests, "get", get)
+    monkeypatch.setattr(consolidada.descargar.time, "sleep", lambda s: None)
+    return pedidas
+
+
+def test_las_marcas_salen_de_los_metadatos_y_se_cachean(tmp_path, monkeypatch):
+    pedidas = _boe_con_metadatos(monkeypatch, lambda: Respuesta(200, METADATOS))
+    v = consolidada.vida_de({"id": "BOE-A-2026-1"}, tmp_path)
+    assert v["marcas"] == {"derogada": True, "anulada": False, "vigencia_agotada": True}
+    consolidada.vida_de({"id": "BOE-A-2026-1"}, tmp_path)
+    assert pedidas == ["analisis", "metadatos"]
+
+
+def test_sin_los_campos_en_la_respuesta_no_se_inventan_ni_se_borran_marcas(tmp_path, monkeypatch):
+    _boe_con_metadatos(monkeypatch, lambda: Respuesta(200, {"data": [{"identificador": "X"}]}))
+    assert "marcas" not in consolidada.vida_de({"id": "BOE-A-2026-1"}, tmp_path)
+    anterior = {"marcas": {"derogada": True, "anulada": False, "vigencia_agotada": False}}
+    assert consolidada.vida_de({"id": "BOE-A-2026-1", "vida": anterior}, tmp_path)["marcas"] == anterior["marcas"]
+
+
+def test_si_fallan_los_metadatos_se_conservan_las_marcas(tmp_path, monkeypatch):
+    def cortado():
+        raise consolidada.requests.ConnectionError("sin conexión")
+
+    marcas = {"derogada": False, "anulada": True, "vigencia_agotada": False}
+    for fallo in (cortado, lambda: Respuesta(503)):
+        _boe_con_metadatos(monkeypatch, fallo)
+        v = consolidada.vida_de({"id": "BOE-A-2026-1", "vida": {"marcas": marcas}}, tmp_path)
+        assert v["consolidada"] and v["marcas"] == marcas and v["despues"]
+        assert "marcas" not in consolidada.vida_de({"id": "BOE-A-2026-1"}, tmp_path)
+    assert not (tmp_path / "crudo" / "consolidada_metadatos").exists()
+
+
+def _tres_consolidadas(carpeta):
+    marcas = {"derogada": True, "anulada": False, "vigencia_agotada": False}
+    (carpeta / "normas").mkdir()
+    for i in range(1, 4):
+        n = {"id": f"BOE-A-2026-{i}", "fecha_publicacion": "2026-10-01", "vida": {"consolidada": True, "marcas": marcas}}
+        (carpeta / "normas" / f"{n['id']}.json").write_text(json.dumps(n), encoding="utf-8")
+    return marcas
+
+
+def _marcas_guardadas(carpeta):
+    return [json.loads(p.read_text(encoding="utf-8"))["vida"].get("marcas") for p in sorted((carpeta / "normas").glob("*.json"))]
+
+
+def test_si_caen_los_metadatos_no_se_vuelven_a_pedir_en_la_ejecucion(tmp_path, monkeypatch):
+    def cortado():
+        raise consolidada.requests.ConnectionError("sin conexión")
+
+    for i, fallo in enumerate((cortado, lambda: Respuesta(503))):
+        carpeta = tmp_path / str(i)
+        carpeta.mkdir()
+        marcas = _tres_consolidadas(carpeta)
+        pedidas = _boe_con_metadatos(monkeypatch, fallo)
+        consolidada.procesar(carpeta)
+        # Un solo ciclo de reintentos (para la primera norma) y los análisis de las tres.
+        assert pedidas.count("metadatos") == len(consolidada.descargar.ESPERAS_REINTENTO) + 1
+        assert pedidas.count("analisis") == 3
+        assert _marcas_guardadas(carpeta) == [marcas] * 3
+
+
+def test_un_404_de_metadatos_no_corta_los_demas(tmp_path, monkeypatch):
+    class NoEsta(Respuesta):
+        def raise_for_status(self):
+            raise consolidada.requests.HTTPError("404", response=self)
+
+    marcas = _tres_consolidadas(tmp_path)
+    pedidas = _boe_con_metadatos(monkeypatch, lambda: NoEsta(404))
+    consolidada.procesar(tmp_path)
+    assert pedidas.count("metadatos") == 3
+    assert _marcas_guardadas(tmp_path) == [marcas] * 3

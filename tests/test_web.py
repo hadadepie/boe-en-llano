@@ -166,6 +166,29 @@ def test_despues_dice_la_nulidad_y_la_perdida_de_vigencia():
     assert salida[6][1].startswith("el BOE la da por derogada implícitamente; la cambia otra norma")
 
 
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_despues_no_dice_nada_aun_si_hay_una_relacion_que_no_trata():
+    def norma(*relaciones, **mas):
+        despues = [{"relacion": r, "texto": "por otra", "id": f"BOE-A-2026-{i}"} for i, r in enumerate(relaciones)]
+        return {"fecha": "2025-01-02", "vida": {"consolidada": True, "notas": [], "despues": despues}, **mas}
+
+    casos = [norma("Se publica el texto revisado"), norma("Se modifica", "Se interpreta"), norma("Se deroga parcialmente"),
+             norma("Se desarrolla"), norma("Se publica acuerdo de convalidación"),
+             norma("Recurso", sentencias_tc=[{"id": "BOE-A-2026-50", "resultado": "desestima"}]),
+             norma("Se modifica", "Se anula"), norma("Se suspende")]
+    r = subprocess.run(["node", "-e", GUION_DESPUES, str(WEB / "app.js"), json.dumps(casos)],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    salida = json.loads(r.stdout)
+    assert [corto for corto, _, _ in salida] == [
+        "Después: otras novedades", "Después: cambios, otras novedades", "Después: derogación (total o parcial)",
+        "Después: desarrollo", "Después: nada aún", "Después: Constitucional",
+        "Después: anulación (total o parcial), cambios", "Después: suspensión"]
+    assert salida[0][1] == "el BOE anota otras novedades; el detalle, en la ficha"
+    assert salida[6][1] == "el BOE anota que se anula, en todo o en parte; la cambia otra norma"
+    assert salida[7][1] == "el BOE anota su suspensión, en todo o en parte"
+
+
 def test_los_patrones_de_despues_van_anclados_al_principio():
     """Sin Node: los patrones de app.js son expresiones que Python entiende igual."""
     js = (WEB / "app.js").read_text(encoding="utf-8")
