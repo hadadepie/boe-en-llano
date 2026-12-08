@@ -1,5 +1,6 @@
 """Pruebas de la web estática (sin navegador): versiones de caché, ids y sintaxis del JavaScript."""
 
+import json
 import re
 import shutil
 import subprocess
@@ -72,6 +73,50 @@ def test_los_enlaces_a_otra_pagina_llevan_a_un_ancla_que_existe():
 def test_el_javascript_no_tiene_errores_de_sintaxis(script):
     r = subprocess.run(["node", "--check", str(WEB / script)], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
+
+
+# Carga app.js en Node con un DOM mínimo y devuelve el texto que se ve en la tira de cada norma.
+GUION_TIRA = r"""
+const fs = require("fs"), vm = require("vm");
+const nodo = () => ({ hijos: [], append(...h) { this.hijos.push(...h); }, setAttribute() {}, addEventListener() {} });
+const contexto = { console, document: { title: "", createElement: nodo } };
+vm.createContext(contexto);
+vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), contexto);
+console.log(vm.runInContext(`
+  estado.indice = { generado: "2026-12-08" };
+  const texto = (x) => typeof x === "string" ? x : x.className === "solo-lectores" ? "" : (x.textContent || "") + x.hijos.map(texto).join("");
+  JSON.stringify(${process.argv[2]}.map((n) => texto(tiraEnLinea(n))));
+`, contexto));
+"""
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_la_tarjeta_cambia_nada_aun_por_la_fecha_solo_si_no_hay_nada_mas_que_decir():
+    def norma(fecha="2025-10-08", vigor="2025-10-28", notas=(), despues=(), **mas):
+        vida = {"consolidada": True, "notas": list(notas), "despues": list(despues)}
+        return {"rango": "Real Decreto", "ambito": "Estatal", "decision": "gobierno", "fecha": fecha,
+                "fecha_vigencia": vigor, "vida": vida, **mas}
+
+    calculada = {"fecha": "2025-10-28", "regla": "fecha_escrita", "frase": "Entrará en vigor el 28 de octubre de 2025."}
+    casos = [
+        norma(),
+        norma(fecha="2023-12-06", vigor="2024-03-06"),
+        norma(fecha="2026-12-05", vigor="2027-01-12"),
+        norma(notas=["Esta norma se entiende implícitamente derogada."]),
+        norma(despues=[{"relacion": "Se declara", "texto": "la nulidad de un artículo", "id": "BOE-A-2026-1"}]),
+        norma(vigor=None, vigencia_calculada=calculada),
+        norma(sentencias_tc=[{"id": "BOE-A-2026-2", "resultado": "nulidad"}]),
+    ]
+    r = subprocess.run(["node", "-e", GUION_TIRA, str(WEB / "app.js"), json.dumps(casos)],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    normal, otro_anio, futura, con_nota, declarada, con_calculada, con_sentencia = json.loads(r.stdout)
+    assert normal.endswith("En vigor desde el 28 oct") and "Después" not in normal
+    assert otro_anio.endswith("En vigor desde el 6 mar 2024")
+    assert futura.endswith("En vigor el 12 ene 2027") and "Después" not in futura
+    for tira in (con_nota, declarada, con_calculada):
+        assert tira.endswith("Después: nada aún") and "desde el" not in tira, tira
+    assert con_sentencia.endswith("Después: Constitucional") and "desde el" not in con_sentencia
 
 
 # Frases que quedaron desfasadas (revisión del 25/11/2026): que no vuelvan.
@@ -253,6 +298,17 @@ def test_guia_empieza_por_las_imagenes_y_pliega_los_esquemas():
 # Pie de dato: filas «Detalle y fuente» y líneas «No dice:» de cada página (como.html y correcciones.html no lo usan).
 PIE_DE_DATO = {"index.html": (2, 0), "datos.html": (1, 1), "legislatura.html": (7, 6), "dinero.html": (3, 3),
                "tribunales.html": (2, 2), "umbrales.html": (3, 3), "guia.html": (0, 1)}
+# Lo que anuncia cada fila, en orden de aparición en la página.
+RESUMENES = {
+    "index.html": ["todas las vías", "qué cuenta cada cifra"],
+    "datos.html": ["la lista"],
+    "legislatura.html": ["mes a mes y por tema", "por tipo y ministerio", "norma por norma", "temas y votaciones",
+                         "votos y Senado", "tipos y más cambiadas", "por órgano"],
+    "dinero.html": ["año a año y normas", "flujo y cifras", "cada comunidad"],
+    "tribunales.html": ["quién y qué se recurre", "norma a norma"],
+    "umbrales.html": ["año a año", "cada renovación", "cada reforma"],
+    "guia.html": [],
+}
 # «La legislatura en pocas frases» no tiene detalle: su fuente sigue a la vista.
 SIN_DETALLE = {("legislatura.html", "pocas-frases")}
 SIN_CIERRE = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
@@ -317,10 +373,11 @@ def test_pie_de_dato_linea_no_dice_y_fila_con_detalle_y_fuente(pagina):
     assert "Más detalle</summary>" not in html and "<summary>Más detalle" not in html
     assert "no-dice-etiqueta" not in html
 
+    assert [texto_de(elementos(f)[0]) for f in filas] == [f"Detalle y fuente: {x}" for x in RESUMENES[pagina]]
     for fila in filas:
         assert fila["tag"] == "details" and "open" not in fila["attrs"]
         hijos = elementos(fila)
-        assert hijos[0]["tag"] == "summary" and texto_de(hijos[0]) == "Detalle y fuente"
+        assert hijos[0]["tag"] == "summary"
         assert len(hijos) > 2, "fila sin detalle: " + str(seccion_de(fila))
         assert hijos[-1]["tag"] == "p" and hijos[-1]["attrs"].get("class") == "fuente", seccion_de(fila)
         assert [h["attrs"].get("class") for h in hijos].count("fuente") == 1
@@ -354,6 +411,17 @@ def test_la_fila_detalle_y_fuente_mide_44_px_y_tiene_un_solo_triangulo():
     # Ninguna regla posterior de esa fila le vuelve a cambiar el alto o el relleno.
     otras = re.findall(r"\.detalle-fuente > summary \{([^}]*)\}", css)[1:]
     assert not [r for r in otras if "padding" in r or "height" in r]
+
+
+def test_decretos_ley_y_despues_ensenan_la_cifra_sin_desplegar():
+    html = (WEB / "legislatura.html").read_text(encoding="utf-8")
+    js = (WEB / "legislatura.js").read_text(encoding="utf-8")
+    for sec in ("legislatura", "despues"):
+        bloque = re.search(rf'<section id="{sec}".*?</section>', html, re.S).group(0)
+        frase = f'<div class="esencial"><p id="esencial-{sec}" class="esencial-texto"></p></div>'
+        assert frase in bloque, sec
+        assert bloque.index(frase) < bloque.index('class="no-dice"') < bloque.index('<details class="detalle-fuente"'), sec
+        assert f'$("esencial-{sec}").textContent' in js, sec
 
 
 def test_dinero_publico_se_lee_en_dos_capas():
@@ -506,6 +574,7 @@ def test_la_tarjeta_de_norma_es_una_sola_y_su_recorrido_no_se_parte():
     assert "title" not in tira
     assert "i === pasos.length - 1" in tira and '"Derogado"' in tira
     assert '"pendiente"' in tira
+    assert 'p.estado === "neutro" && vigorConFecha(todos[i - 1])' in tira
     assert 'corto: "derogación (total o parcial)"' in app and 'cortos.length > 2 ? ", …" : ""' in app
     css = (WEB / "estilos.css").read_text(encoding="utf-8")
     for clase, propiedades in (

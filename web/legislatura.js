@@ -28,6 +28,9 @@ function pintarLegislatura() {
   if (!L) return;
   const r = L.resumen;
   const sinVotacion = decretosSinVotacion(estado.indice);
+  $("esencial-legislatura").textContent =
+    `El Congreso convalidó ${plural(r.convalidado, "decreto-ley", "decretos-ley")} y derogó ${miles(r.derogado)}.` +
+    (sinVotacion > 0 ? ` De ${sinVotacion === 1 ? "otro" : `otros ${miles(sinVotacion)}`} no hay votación publicada todavía.` : "");
   $("legislatura-resumen").textContent =
     `En la ${L.legislatura} legislatura se han convalidado ${r.convalidado} reales decretos-ley y derogado ${r.derogado}` +
     (r.empates ? ` (${r.empates === 1 ? "uno de ellos" : `${r.empates} de ellos`} por empate)` : "") + `. ` +
@@ -644,6 +647,11 @@ function pintarDespues(I) {
   const D = I.cambios_despues;
   $("despues").hidden = !D;
   if (!D) return;
+  const todas = D.consolidadas + D.no_consolidadas;
+  $("esencial-despues").textContent =
+    `De ${todas === 1 ? "la única norma" : `las ${miles(todas)} normas`} del Estado de la legislatura (sin acuerdos internacionales ni decisiones de tribunales), el BOE consolida ${miles(D.consolidadas)}` +
+    (D.consolidadas ? `; de ${D.consolidadas === 1 ? "ella" : "ellas"}, ${plural(D.cambiadas, "se cambió o se derogó", "se cambiaron o se derogaron")} ` +
+      `después por otra norma (${pct(D.cambiadas, D.consolidadas)} %).` : ".");
   const P = D.primer_cambio;
   const rdl = D.por_categoria.find((c) => c.clave === "rdl");
   const quien = D.quien_cambia[0];

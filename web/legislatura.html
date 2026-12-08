@@ -27,9 +27,9 @@
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="menu.js?v=6bb0b80657" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
-  <script src="app.js?v=f24a56a1c2" defer></script>
+  <script src="app.js?v=29e382b99d" defer></script>
   <script src="informe.js?v=b8a6679b02" defer></script>
-  <script src="legislatura.js?v=190a6bf82a" defer></script>
+  <script src="legislatura.js?v=33de313258" defer></script>
 </head>
 <body>
   <a class="saltar" href="#informe">Saltar a la legislatura</a>
@@ -101,7 +101,7 @@
         <div class="grafico grafico-quien"><canvas id="grafico-quien" role="img" aria-label="Barras horizontales con las normas del Estado de la legislatura según quién las aprobó"></canvas></div>
       </div>
       <details class="detalle-fuente">
-      <summary>Detalle y fuente</summary>
+      <summary>Detalle y fuente: mes a mes y por tema</summary>
       <p id="informe-resumen" class="lectura"></p>
       <dl id="informe-categorias" class="categorias-informe"></dl>
 
@@ -129,7 +129,7 @@
       <h2 id="t-vigencia" class="titulillo">Cuándo entran en vigor</h2>
       <div class="esencial"><p id="esencial-vigencia" class="esencial-texto"></p></div>
       <details class="detalle-fuente">
-      <summary>Detalle y fuente</summary>
+      <summary>Detalle y fuente: por tipo y ministerio</summary>
       <h3 class="subtitulo-grafico">Cuánto tiempo hay para adaptarse</h3>
       <p id="lectura-vigencia" class="lectura"></p>
       <p class="nota">Lo que dice el párrafo de entrada en vigor de cada norma (la regla general; algunas tienen excepciones). Es un dato, no una valoración: hay motivos legítimos para que una norma entre en vigor enseguida. Las normas cuyo párrafo no se ha encontrado no cuentan en el porcentaje.</p>
@@ -150,7 +150,7 @@
       <div class="esencial"><p id="esencial-encargos" class="esencial-texto"></p></div>
       <p class="no-dice"><strong>No dice:</strong> si esos encargos se han cumplido. Que la fecha haya pasado no prueba un incumplimiento: esta web no lo comprueba. Un encargo puede haberse atendido con una norma que no lo dice en su título, o con algo que no se publica en el BOE. Tener más o menos encargos no hace mejor ni peor una ley.</p>
       <details class="detalle-fuente">
-      <summary>Detalle y fuente</summary>
+      <summary>Detalle y fuente: norma por norma</summary>
       <p id="lectura-encargos-habilitaciones" class="lectura"></p>
       <p id="lectura-encargos-desarrollos" class="lectura"></p>
       <div class="desplazable"><table id="tabla-encargos" class="tabla-legislatura"></table></div>
@@ -162,9 +162,10 @@
 
     <section id="legislatura" class="bloque-periodico" aria-labelledby="t-legislatura">
       <h2 id="t-legislatura" class="titulillo">Qué pasó con los decretos-ley</h2>
+      <div class="esencial"><p id="esencial-legislatura" class="esencial-texto"></p></div>
       <p class="no-dice"><strong>No dice:</strong> que el Congreso convalide un decreto-ley, o que un grupo vote sí, no dice si la norma es buena ni si ya se aplica.</p>
       <details class="detalle-fuente">
-      <summary>Detalle y fuente</summary>
+      <summary>Detalle y fuente: temas y votaciones</summary>
       <p id="legislatura-resumen" class="lectura"></p>
 
       <h3 class="subtitulo-grafico">De qué trataban</h3>
@@ -215,7 +216,7 @@
       </div>
       <p class="no-dice"><strong>No dice:</strong> que un grupo vote sí no dice si la ley es buena, y que el Constitucional admita un conflicto no dice quién tiene razón.</p>
       <details class="detalle-fuente">
-      <summary>Detalle y fuente</summary>
+      <summary>Detalle y fuente: votos y Senado</summary>
       <div id="bloque-grupos-leyes" hidden>
         <h3 class="subtitulo-grafico">Cómo votó cada grupo las leyes</h3>
         <p id="lectura-grupos-leyes" class="lectura"></p>
@@ -252,9 +253,10 @@
 
     <section id="despues" class="bloque-periodico" aria-labelledby="t-despues" hidden>
       <h2 id="t-despues" class="titulillo">Qué pasó después: normas cambiadas o derogadas</h2>
+      <div class="esencial"><p id="esencial-despues" class="esencial-texto"></p></div>
       <p class="no-dice"><strong>No dice:</strong> que una norma se cambie no significa que estuviera mal: muchas se escriben para ajustarse cada año o cuando cambian las circunstancias.</p>
       <details class="detalle-fuente">
-      <summary>Detalle y fuente</summary>
+      <summary>Detalle y fuente: tipos y más cambiadas</summary>
       <p id="lectura-despues" class="lectura"></p>
       <p class="nota">Una norma puede cambiarse después (otra norma modifica, añade o suprime artículos, o alarga un plazo) o derogarse: dejar de estar en vigor, entera o en parte. Solo se sabe de las normas que el BOE <span data-termino="legislación consolidada">consolida</span>, porque es en la legislación consolidada donde apunta, para cada una, qué otras la cambiaron. No consolida muchas órdenes y resoluciones de trámite ni las leyes y decretos que solo modifican otras normas: su contenido pasa a la norma que cambian. Cambiarse no dice nada malo de una norma: muchas se escriben para ajustarse cada año o según cambian las circunstancias.</p>
       <h3 class="subtitulo-grafico">Qué pasó con cada tipo de norma</h3>
@@ -282,7 +284,7 @@
       <div class="esencial"><p id="esencial-correcciones" class="esencial-texto"></p></div>
       <p class="no-dice"><strong>No dice:</strong> más correcciones no indican peor trabajo por sí solas: depende de cuánto y qué publica cada órgano, y el BOE no dice si es una errata o un error de fondo.</p>
       <details class="detalle-fuente">
-      <summary>Detalle y fuente</summary>
+      <summary>Detalle y fuente: por órgano</summary>
       <p id="lectura-correcciones" class="lectura"></p>
       <p class="nota">Cuando una norma sale en el BOE con un error, el órgano que la aprobó publica una <span data-termino="corrección de errores">corrección de errores</span> con el texto bueno. Puede ser una errata menor (una letra, una fecha, la remisión a otro artículo) o un error en una cifra o en un anexo: el BOE no dice de qué tipo es en un dato aparte, y aquí no se valora. Una tasa más alta no significa normas peores: depende también de cuántas normas publica cada órgano y de lo largas que son.</p>
       <h3 class="subtitulo-grafico">Correcciones por cada 100 normas que publica cada órgano</h3>

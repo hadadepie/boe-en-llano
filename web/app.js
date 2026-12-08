@@ -1568,8 +1568,23 @@ function pasosRecorrido(n) {
 // La tira de las tarjetas: una línea de iconos y nombres cortos, con el estado para lectores de pantalla. Si no
 // cabe, se cortan con «…» los pasos intermedios; se ven enteros el último y el del Congreso que deroga o tiene
 // pendiente un decreto-ley (solo si ni esos caben, pasan a otra línea). El recorrido completo va en la ficha.
+// Un «Después: nada aún» que sigue a la entrada en vigor no se pinta, y ella dice su fecha (con el año solo si no es
+// el de publicación), solo si no hay nada más que contar: la fecha la da el BOE (no se ha calculado con la frase de
+// la norma) y su versión consolidada no trae notas ni ninguna entrada posterior, tampoco las que «Después» no cuenta
+// («Se declara»). La ficha no cambia.
 function tiraEnLinea(n) {
-  const pasos = (pasosRecorrido(n) || []).filter((p) => !(p.nombre === "Después" && p.estado === "sin-dato"));
+  const v = n.vida || {};
+  const sinMas = Boolean(n.fecha_vigencia) && !v.entrada_en_vigor && !(v.notas || []).length && !(v.despues || []).length;
+  const vigorConFecha = (p) => sinMas && Boolean(p) && ["En vigor", "Entra en vigor"].includes(p.nombre);
+  const sobra = (p, i, todos) => p.nombre === "Después"
+    && (p.estado === "sin-dato" || (p.estado === "neutro" && vigorConFecha(todos[i - 1])));
+  const pasos = (pasosRecorrido(n) || []).flatMap((p, i, todos) => {
+    if (sobra(p, i, todos)) return [];
+    const siguiente = todos[i + 1];
+    if (!siguiente || siguiente.estado !== "neutro" || !sobra(siguiente, i + 1, todos)) return [p];
+    const anio = n.fecha_vigencia.slice(0, 4) === n.fecha.slice(0, 4) ? "" : ` ${n.fecha_vigencia.slice(0, 4)}`;
+    return [{ ...p, corto: `En vigor ${p.estado === "hecho" ? "desde el" : "el"} ${fechaCorta(n.fecha_vigencia)}${anio}` }];
+  });
   if (!pasos.length) return null;
   const sep = () => el("span", { clase: "tira-linea-sep", "aria-hidden": "true", texto: " › " });
   const protegido = (p, i) => i === pasos.length - 1 || p.nombre === "Derogado"

@@ -34,7 +34,10 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   cuadrado» (en lugar de «más oscuro») y fuente «BOE» bajo el dibujo de ley/decreto-ley; entrada en «Correcciones».
 - Análisis de R1 y R2 hecho (08/12/2026): informe en «Analisis R1 y R2.md» (raíz, sin versionar). Los tres arreglos,
   subidos (`7d1ba2a7`).
-- Pruebas (08/12/2026): 460 pasan y 19 se saltan sin Node (corren en la Action).
+- Recomendaciones 4 a 6 del análisis (08/12/2026), en `main` y sin publicar: «Después» muestra la entrada en vigor en
+  las tarjetas sin cambios (`boe/informe.py`); «Detalle y fuente» con rótulo; una frase con cifra a la vista en
+  «Qué pasó con los decretos-ley» y «Qué pasó después» (Legislatura, 6,19 pantallas a 390 px).
+- Pruebas (08/12/2026): 461 pasan y 20 se saltan sin Node (corren en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -45,13 +48,14 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - 24 titulares de CNMC, CNMV y Secretaría de Estado «…, por la que…» que cuelan el órgano (preexistente, p. ej.
   BOE-A-2024-25452).
 - 3 titulares (2 del CGPJ y 1 de la AEAT) quedan sin asunto.
+- La tarjeta y la ficha dicen «Después: nada aún» o «nada por ahora» en normas con «Se declara» o notas de derogación
+  (p. ej. BOE-A-2025-20002, BOE-A-2025-1220); preexistente.
+- BOE-A-2024-23638 tiene fecha de entrada en vigor 2424-10-01 en `datos/normas/` (sin revisar la causa).
 
 ## Siguientes pasos (en este orden)
 
-1. **Rediseño móvil. Siguiente: recomendaciones 4 a 6 del informe, aprobadas por la autora (08/12/2026); después, R3.**
-   - 4: si «Después» es «nada aún», que ceda su sitio a la fecha de entrada en vigor (tarjeta de norma, en una línea).
-   - 5: «Detalle y fuente» con pocas palabras que digan qué hay dentro (una línea a 360 px).
-   - 6: una frase con la cifra en «Qué pasó con los decretos-ley» y «Qué pasó después», aunque Legislatura pase de 6.
+1. **Rediseño móvil. Siguiente: decidir 7, 8 y 9 del informe, y después R3.** Las recomendaciones 4 a 6 están en
+   `main` sin publicar (08/12/2026).
    - Sin decidir: 7 (secciones visibles en escritorio) y 8 («Correcciones» en «Menú»), ahora o con R3; la 9 (gráficos).
    - Lanzar la Action («solo publicar»): R1, A y B siguen sin publicar. En semanas con más contenido la portada
      pasa de 2,5.
