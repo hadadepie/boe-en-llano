@@ -118,7 +118,6 @@ window.PAGINA = {
   sinEdicion: true,
   preparar() { repintarAlCambiar(() => cargarUmbrales().then(pintarPaginaUmbrales)); },
   pintar() {
-    pintarEtiquetaLegislatura();
     cargarUmbrales().then(pintarPaginaUmbrales).then(irAlAncla);
   },
 };

@@ -810,3 +810,11 @@ def test_la_cabecera_de_la_legislatura_dice_hasta_donde_llegan_los_datos():
                        "Las Cortes se disolvieron el 6 de octubre de 2026. Cifras del BOE hasta el 22 de diciembre de 2026.")
     assert sin_datos == "Todavía no hay datos de la legislatura."
     assert cerrada == despues.replace("el 22 de diciembre", "el 21 de diciembre")
+
+
+def test_con_umbral_fijo_no_lleva_la_etiqueta_de_la_legislatura():
+    """Abarca desde 1977: bajo la cabecera solo «Datos actualizados el…», sin pedir informe.json."""
+    html = (WEB / "umbrales.html").read_text(encoding="utf-8")
+    js = (WEB / "umbrales.js").read_text(encoding="utf-8")
+    assert '<span id="legislatura-etiqueta" hidden></span> <span id="datos-al"' in html
+    assert "pintarEtiquetaLegislatura" not in js and "cargarInforme" not in js
