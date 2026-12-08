@@ -445,6 +445,7 @@ details.pregunta > summary:focus-visible { outline: 3px solid var(--acento); out
 details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unset; }
 .pregunta-cabeza .barra-votos { grid-column: 2; margin-top: 4px; max-width: 360px; height: 10px; }
 .sin-detalle .pregunta-r { color: var(--tinta-2); }
+.preguntas-sin-datos { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--linea); color: var(--tinta-2); font-size: .95rem; }
 .fuente-respuesta { color: var(--tinta-tenue); font-size: .88rem; }
 .pregunta-detalle { padding: 0 0 16px; }
 .pregunta-detalle > :first-child { margin-top: 0; }
@@ -730,7 +731,6 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .tira-destacada .paso-icono { width: 26px; height: 26px; font-size: .9rem; }
 .tira-destacada .tira:not(.tira-compacta) .paso::before { top: 13px; left: 28px; }
 .tira-destacada .paso-texto { font-size: .86rem; }
-.detalle-rotulo { margin: 14px 0 4px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-tenue); }
 /* Una sola línea; «contain» evita que su ancho sin partir ensanche la columna, y «position» retiene el texto para lectores.
    Los tramos recortables parten de ancho 0 y crecen hasta el suyo: solo los fijos pueden forzar otra línea. */
 .tira-linea { display: flex; flex-wrap: wrap; align-items: baseline; position: relative; contain: inline-size; overflow: hidden;

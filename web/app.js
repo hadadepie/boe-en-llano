@@ -727,6 +727,16 @@ function pregunta(texto, respuesta, detalle, extra = null) {
     el("div", { clase: "pregunta-detalle" }, ...hijos));
 }
 
+// Pregunta cuya respuesta solo diría que falta el dato, sin nada que desplegar: no hace fila propia, se nombra
+// en una línea al final de la lista.
+const sinDato = (nombre) => ({ falta: nombre });
+
+function listaPreguntas(...preguntas) {
+  const faltan = preguntas.filter((p) => p && p.falta).map((p) => p.falta);
+  return el("div", { clase: "preguntas" }, ...preguntas.filter((p) => p && !p.falta),
+    faltan.length ? el("p", { clase: "preguntas-sin-datos", texto: `Sin datos todavía: ${faltan.join(", ")}` }) : null);
+}
+
 function lineaTipo(n) {
   // "Real decreto-ley ⓘ · Jefatura del Estado · Es el 22.º real decreto-ley de 2026"
   const partes = [];
@@ -863,7 +873,7 @@ function preguntaQueEs(n) {
 function preguntaPorQue(n) {
   const p = n.preambulo;
   if (!p || !p.parrafos || !p.parrafos.length) {
-    return pregunta("¿Por qué?", "No hemos encontrado un preámbulo que explique sus motivos. Consulta el texto oficial.", []);
+    return sinDato("por qué");
   }
   const detalle = [
     el("p", { clase: "nota" }, "Párrafos copiados literalmente del preámbulo, donde quien aprueba la norma explica sus motivos. ", termino("", "preámbulo")),
@@ -1072,11 +1082,11 @@ function preguntaQuienApoyo(n) {
     ]);
   }
   if (n.ambito !== "Estatal" && /^(Ley|Ley Foral|Decreto-ley)$/.test(n.rango || "")) {
-    return pregunta(titulo, `Es una norma de ${n.ambito}: no recogemos las votaciones de los parlamentos autonómicos.`, []);
+    return sinDato("quién la apoyó");
   }
   if (n.rango === "Ley" || n.rango === "Ley Orgánica") {
     return n.senado || n.votacion_ley ? preguntaLey(titulo, n)
-      : pregunta(titulo, "La aprobaron las Cortes Generales. Todavía no recogemos las votaciones de las leyes.", []);
+      : sinDato("quién la apoyó");
   }
   if (n.rango === "Sentencia" || n.rango === "Providencia") {
     return pregunta(titulo, "Es una decisión de un tribunal: no hay votación política.", []);
@@ -1084,7 +1094,7 @@ function preguntaQuienApoyo(n) {
   if (RANGOS_DE_GOBIERNO.includes(n.rango)) {
     return pregunta(titulo, `No se vota en el Parlamento: es una norma del Gobierno o la Administración${n.organo ? ` (${n.organo})` : ""}.`, []);
   }
-  return pregunta(titulo, "No recogemos votaciones de este tipo de norma.", []);
+  return sinDato("quién la apoyó");
 }
 
 // Lo que decidió el Tribunal Constitucional (boe.sentencias_tc), por norma juzgada.
@@ -1194,6 +1204,7 @@ function preguntaDespues(n) {
   if (tribunal.partes.length && partes[0] && partes[0].startsWith("Sin datos")) partes.shift(); // si hay sentencia, sí hay algo que contar
   partes.push(...tribunal.partes);
   detalle.push(...tribunal.detalle);
+  if (partes.length === 1 && partes[0].startsWith("Sin datos:") && !detalle.filter(Boolean).length) return sinDato("qué pasó después");
   return pregunta("¿Qué ha pasado después?", partes.join(" "), detalle);
 }
 
@@ -1607,8 +1618,7 @@ function pintarFicha(n) {
     el("h2", { id: "ficha-titulo", clase: "articulo-titular", texto: titularLargo(n) }),
     recorrido(n, { destacado: true }) || "", // replaceChildren escribiría «null» si no hay recorrido
     botonCompartir(n),
-    el("p", { clase: "detalle-rotulo", texto: "El detalle: cada pregunta se despliega con el texto oficial y las fuentes" }),
-    el("div", { clase: "preguntas" }, preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n), preguntaEncargos(n)),
+    listaPreguntas(preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n), preguntaEncargos(n)),
     el("a", { clase: "enlace", href: ficha.enlace || n.url_html, target: "_blank", rel: "noopener", texto: "Leer el texto oficial en boe.es →" }),
     el("p", { clase: "aviso", texto: ficha.aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }),
   );
