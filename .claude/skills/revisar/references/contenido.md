@@ -6,7 +6,7 @@ obligatorias.
 
 ## Cifras y hechos
 
-- Toda cifra, fecha o efecto publicado sale de una fuente oficial (BOE, Congreso, Senado, Hacienda, Interior, Ayuntamiento de Madrid) y se puede
+- Toda cifra, fecha o efecto publicado sale de una fuente oficial (BOE, Congreso, Senado, Tribunal Constitucional, CGPJ y CENDOJ, Junta Electoral Central, Hacienda/IGAE, Seguridad Social, Interior, Ayuntamiento de Madrid) y se puede
   rastrear hasta el código que la calcula o el texto que la copia. Una cifra escrita a mano en un HTML que no
   sale de los datos → hallazgo: se quedará desfasada (`tests/test_web.py`, «frases desfasadas», ya ha cazado
   varias).

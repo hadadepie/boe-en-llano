@@ -11,7 +11,7 @@ ruidoso para la Action. Lo segundo es preferible.
   nuevo, sin pausa ni reintento, es hallazgo: el BOE devuelve 502 en descargas largas y el Congreso corta
   conexiones.
 - `https://` y certificados verificados (nada de `verify=False`); solo dominios oficiales (BOE, Congreso, Senado,
-  Hacienda/IGAE, Tribunal Constitucional en `tribunalconstitucional.es`, CGPJ y CENDOJ en `poderjudicial.es`, Junta
+  Hacienda/IGAE, Seguridad Social, Tribunal Constitucional en `tribunalconstitucional.es`, CGPJ y CENDOJ en `poderjudicial.es`, Junta
   Electoral Central en `juntaelectoralcentral.es`, Interior en `infoelectoral.interior.gob.es`, Ayuntamiento de Madrid
   en `datos.madrid.es`). Lo comprueba `tests/test_seguridad.py` para
   `web/datos/`.

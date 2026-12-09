@@ -10,7 +10,7 @@ no leer entero): `docs/REFERENCIA.md` (web, datos, cadena, decisiones, rarezas d
 - Basarse SOLO en fuentes oficiales (BOE, Congreso, Senado, Tribunal Constitucional en
   tribunalconstitucional.es, CGPJ y CENDOJ en poderjudicial.es, Junta Electoral Central en
   juntaelectoralcentral.es, Ministerio del Interior en infoelectoral.interior.gob.es, Ayuntamiento de Madrid en
-  datos.madrid.es). Nunca inventar cifras, fechas
+  datos.madrid.es, Hacienda/IGAE, Seguridad Social). Nunca inventar cifras, fechas
   ni efectos. Sin resumen fiable, la ficha queda «pendiente».
 - Cada ficha lleva el aviso: «Resumen orientativo, no es asesoramiento jurídico.
   Consulta el texto oficial.» Lo generado por IA va marcado como experimental.
