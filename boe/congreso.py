@@ -43,7 +43,7 @@ URL_DIPUTADOS = BASE + "/es/opendata/diputados"
 CARPETA_DATOS = Path("datos")
 PAUSA_SEGUNDOS = 1.0
 CABECERAS = {"User-Agent": "boe-en-llano/0.1 (proyecto educativo)"}
-DIAS_PLAZO = 60  # el plazo de 30 días es en días hábiles: agosto y festivos no cuentan (RDL 9/2025, publicado el 30/07, votado el 09/09)
+DIAS_PLAZO = 60  # solo margen de búsqueda de votaciones; el plazo legal son 30 días hábiles (STC 32/2026), ver fin_plazo_habiles
 LEGISLATURA = "XV"
 ASIENTO_TELEMATICO = "-1"  # así marca el Congreso el voto telemático
 
@@ -217,6 +217,40 @@ def resumir_votacion(datos, listas):
     }
 
 
+# ---------- Plazo de convalidación ----------
+
+_FESTIVOS_FIJOS = {(1, 1), (1, 6), (5, 1), (8, 15), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)}
+
+
+def _pascua(anio):
+    """Domingo de Pascua (algoritmo gregoriano anónimo, Meeus/Jones/Butcher)."""
+    a, b, c = anio % 19, anio // 100, anio % 100
+    d, e = b // 4, b % 4
+    g = (b - (b + 8) // 25 + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    mes, dia = divmod(h + l - 7 * m + 114, 31)
+    return date(anio, mes, dia + 1)
+
+
+def es_festivo_nacional(dia):
+    """Festivos nacionales de fecha fija y Viernes Santo (sin trasladar los que caen en domingo)."""
+    return (dia.month, dia.day) in _FESTIVOS_FIJOS or dia == _pascua(dia.year) - timedelta(days=2)
+
+
+def fin_plazo_habiles(publicado, dias=30):
+    """Último día del plazo de `dias` días hábiles (lunes a viernes, sin festivos nacionales; agosto cuenta).
+    El día de publicación no cuenta (art. 90.1 RCD; STC 32/2026)."""
+    dia, contados = publicado, 0
+    while contados < dias:
+        dia += timedelta(days=1)
+        if dia.isoweekday() <= 5 and not es_festivo_nacional(dia):
+            contados += 1
+    return dia
+
+
 # ---------- Búsqueda de la convalidación de un real decreto-ley ----------
 
 def buscar_votaciones(rdl, publicado, carpeta_datos=CARPETA_DATOS, hoy=None, dias=DIAS_PLAZO):
@@ -253,7 +287,7 @@ def convalidacion_de(norma, listas, carpeta_datos=CARPETA_DATOS, hoy=None):
     registro = {"id": norma["id"], "rdl": rdl, "titulo": norma["titulo"], "publicado": publicado.isoformat()}
     encontradas = buscar_votaciones(rdl, publicado, carpeta_datos, hoy)
     if "convalidacion" not in encontradas:
-        plazo_abierto = (hoy or date.today()) <= publicado + timedelta(days=DIAS_PLAZO)
+        plazo_abierto = (hoy or date.today()) <= fin_plazo_habiles(publicado)
         registro["estado"] = "pendiente de votación" if plazo_abierto else "sin datos"
         registro["nota"] = ("Aún dentro del plazo de 30 días hábiles." if plazo_abierto else
                             "No aparece en los datos abiertos de votaciones del Pleno en los 60 días siguientes a su "

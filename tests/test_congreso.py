@@ -107,8 +107,30 @@ def test_sin_votacion_en_el_pleno(monkeypatch, tmp_path):
     norma = {"id": "BOE-A-2026-2", "numero_oficial": "37/2026", "fecha_publicacion": "2026-10-20", "titulo": "…"}
     assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 12, 30))["estado"] == "sin datos"
     assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 11, 5))["estado"] == "pendiente de votación"
-    # El plazo son 30 días hábiles (agosto no cuenta): a 45 días naturales aún puede estar abierto.
-    assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 12, 4))["estado"] == "pendiente de votación"
+    # El plazo son 30 días hábiles (STC 32/2026): publicado el 20/10, termina el 01/12 (a 42 días naturales aún abierto).
+    assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 12, 1))["estado"] == "pendiente de votación"
+    assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 12, 2))["estado"] == "sin datos"
+
+
+def test_fin_plazo_habiles():
+    assert congreso._pascua(2026) == date(2026, 4, 5) and congreso._pascua(2025) == date(2025, 4, 20)
+    assert congreso.es_festivo_nacional(date(2026, 4, 3))  # Viernes Santo
+    assert not congreso.es_festivo_nacional(date(2026, 4, 2))
+    # Fin de semana: publicado un sábado, el día 1 es el lunes.
+    assert congreso.fin_plazo_habiles(date(2026, 3, 7), dias=1) == date(2026, 3, 9)
+    # Festivo (1/5 viernes 2026): publicado el jueves 30/4, el día 1 es el lunes 4/5.
+    assert congreso.fin_plazo_habiles(date(2026, 4, 30), dias=1) == date(2026, 5, 4)
+    # Viernes Santo: publicado el jueves 2/4, el día 1 es el lunes 6/4.
+    assert congreso.fin_plazo_habiles(date(2026, 4, 2), dias=1) == date(2026, 4, 6)
+    # Agosto cuenta: publicado el 30/07/2026, 30 días hábiles terminan el 10/09 (el 09/09 votado va dentro).
+    assert congreso.fin_plazo_habiles(date(2026, 7, 30)) == date(2026, 9, 10)
+
+
+def test_plazo_abierto_usa_dias_habiles(monkeypatch, tmp_path):
+    _simular(monkeypatch, {}, {})
+    norma = {"id": "BOE-A-2026-3", "numero_oficial": "9/2026", "fecha_publicacion": "2026-07-30", "titulo": "…"}
+    assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 9, 10))["estado"] == "pendiente de votación"
+    assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 9, 11))["estado"] == "sin datos"
 
 
 def test_filtro_previo_por_texto_del_indice():
