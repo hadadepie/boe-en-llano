@@ -31,8 +31,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   mirar que pase «Pruebas» (la prueba JS de la cabecera nunca ha corrido).
 - Subido también el 09/12/2026 (hasta `242d7718`), **sin publicar**: el plazo del Congreso dice siempre «30 días hábiles»
   (con su entrada en «Correcciones»).
-- Commit `23bc629c`, **sin subir ni publicar**: el plazo abierto de un decreto-ley usa 60 días naturales (≈ 30 hábiles)
-  en `boe/congreso.py`, así que no pasa a «sin datos»; prueba nueva con «43 de los 53» cruzado con `informe.json`.
+- Subido el 09/12/2026 `e2207701` (la prueba de «43 de los 53» se salta si falta `web/datos/informe.json`, que en la Action
+  se genera después de pytest). Commits `64712339` y `25754a5a`, **sin subir ni publicar**: el plazo abierto de un
+  decreto-ley cuenta 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; lunes a viernes, festivos
+  nacionales, **agosto sí cuenta**; base: STC 32/2026) y su entrada en «Correcciones». Los 60 días son solo ventana de
+  búsqueda. La nota de «sin datos» sigue diciendo «60 días siguientes» (texto publicado; cambiarla exige regenerar datos).
 - A 390 px: Legislatura 6,23 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar). También sin versionar: `capturas-r1/` y los del encargo.
 - La rama `r2-rama-b` se puede borrar.

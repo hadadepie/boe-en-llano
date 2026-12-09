@@ -5,6 +5,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 ## Hecho el 09/12/2026
 
+**Plazo de 30 días hábiles reales (commits `64712339` y `25754a5a`, sin subir ni publicar)**: `boe/congreso.py` calcula el plazo abierto con `fin_plazo_habiles` (lunes a viernes, 9 festivos nacionales fijos y Viernes Santo; agosto cuenta, porque ninguna fuente oficial lo excluye). Base: la STC 32/2026 (BOE-A-2026-10607) dice «treinta días hábiles (art. 90.1 RCD) siguientes a la publicación»; el art. 90 del Reglamento habla de plazos «de este Reglamento» y el 86.2 CE no los califica. `DIAS_PLAZO = 60` queda como ventana de búsqueda. Ningún decreto cambia de estado. Entrada nueva en «Correcciones» (corrige el «agosto no cuenta» del 24/11). Antes, `e2207701`: la prueba de «43 de los 53» se salta si falta `web/datos/informe.json` (la Action la corría antes de exportar).
+
 **Plazo abierto de los decretos-ley con la ventana de 60 días (commit `23bc629c`, en `main` y sin subir ni publicar)**: `boe/congreso.py` (~256) daba por abierto el plazo con 30 días naturales; ahora usa `DIAS_PLAZO` (60 naturales ≈ 30 hábiles), así un RDL aún en plazo no pasa a «sin datos». Prueba nueva en `tests/test_congreso.py` (45 días naturales sigue «pendiente de votación»). Prueba nueva en `tests/test_web.py`: «43 de los 53» de `web/guia.html` cruzado con `web/datos/informe.json`. Pruebas: 482 pasan y 25 se saltan.
 
 ## Hecho el 08/12/2026
