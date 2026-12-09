@@ -23,12 +23,15 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` y GitHub al día hasta `cf6a811b` (subido el 09/12/2026). GitHub Pages sigue en `421b5ace`: **sin publicar**
+- `main` y GitHub al día hasta `70589c92` (subido el 09/12/2026). GitHub Pages sigue en `421b5ace`: **sin publicar**
   (lanzar la Action y mirar que pase «Pruebas»; el push no publica). Lo sin publicar incluye: el plazo abierto de un
   decreto-ley con 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; agosto cuenta; base: STC 32/2026; los
   60 días son solo ventana de búsqueda; la nota de «sin datos» sigue diciendo «60 días siguientes», cambiarla exige
   regenerar datos) y las normas autonómicas separadas de las estatales en portada y Explorar (pastilla «Solo
   {comunidad}», bloque «Solo en una comunidad», destacadas solo estatales).
+  También sin publicar (`70589c92`): las 3 destacadas de la portada muestran el titular largo (hasta 220 caracteres, `MAX_TITULAR_DESTACADA`
+  en `web/app.js`) en vez del corto de 120; Explorar y el buscador igual. En móvil la portada de la semana 1–5 dic pasó de 2,76 a
+  ~2,94 pantallas (medido antes del último retoque).
 - Subido a GitHub y sin publicar (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
   cuatro inconsistencias del 08/12/2026, con sus entradas en «Correcciones».
 - T1 (la XV cuenta hasta las nuevas Cortes) subido el 08/12/2026 (hasta `67142942`), **sin publicar**: lanzar la Action y
@@ -79,6 +82,15 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 ### 3 · T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
 - Primera tanda (esta, en este puesto): gráficos de «Cómo leer» G4–G7 (backlog 1d). El resto de 1d, al final (puesto 7).
+
+### Hallazgos del análisis del 09/12/2026 (sin ticket)
+- La ficha sin IA ya existe (`boe/extractos.py`: objeto, vigor y competencia copiados; «¿Por qué?» con el preámbulo literal).
+  El objeto solo llega al 27 % de las normas (faltan órdenes, resoluciones, acuerdos internacionales).
+- Probado y descartado: una línea extra del preámbulo en la lista (35 % con frase dispositiva, repite el titular y da falsos
+  positivos). Opciones abiertas: línea editorial en las 3 destacadas de cada semana, o esperar a un modelo con el validador.
+- Pendiente: 54 % de los titulares «Directo» cortados en «…» en las listas de Explorar (a 120 caracteres); la tira de 4 pasos
+  es casi idéntica en todas las normas del Gobierno. Sin medir: accesibilidad real (lector de pantalla, contraste en oscuro,
+  `prefers-reduced-motion`) y uso real (GoatCounter).
 
 ### 4 · T4 · Rediseño móvil — después de T3
 - Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).
