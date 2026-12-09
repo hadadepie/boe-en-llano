@@ -3,6 +3,10 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 09/12/2026
+
+**Plazo abierto de los decretos-ley con la ventana de 60 días (commit `23bc629c`, en `main` y sin subir ni publicar)**: `boe/congreso.py` (~256) daba por abierto el plazo con 30 días naturales; ahora usa `DIAS_PLAZO` (60 naturales ≈ 30 hábiles), así un RDL aún en plazo no pasa a «sin datos». Prueba nueva en `tests/test_congreso.py` (45 días naturales sigue «pendiente de votación»). Prueba nueva en `tests/test_web.py`: «43 de los 53» de `web/guia.html` cruzado con `web/datos/informe.json`. Pruebas: 482 pasan y 25 se saltan.
+
 ## Hecho el 08/12/2026
 
 **Plazo de convalidación: «30 días hábiles» en todo (en local, sin publicar)**: decisión de la autora, que mantiene la del 24/11. `guia.html` (esquema de los tres caminos), `app.js` (textos de «real decreto-ley» y «¿Quién decidió?»), `como.html`, la nota de `boe/congreso.py` y las 14 notas guardadas en `datos/congreso/convalidaciones.json` dicen ya «30 días hábiles», y no «30 días». Queda abierto en ESTADO: el cálculo de `boe/congreso.py` sigue con días naturales. Entrada en «Correcciones».

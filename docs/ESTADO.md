@@ -30,11 +30,13 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - T1 (la XV cuenta hasta las nuevas Cortes) subido el 08/12/2026 (hasta `67142942`), **sin publicar**: lanzar la Action y
   mirar que pase «Pruebas» (la prueba JS de la cabecera nunca ha corrido).
 - Subido también el 09/12/2026 (hasta `242d7718`), **sin publicar**: el plazo del Congreso dice siempre «30 días hábiles»
-  (con su entrada en «Correcciones»). Lanzar la Action completa puede recalcular el plazo en días naturales (ver «Pendientes»).
+  (con su entrada en «Correcciones»).
+- Commit `23bc629c`, **sin subir ni publicar**: el plazo abierto de un decreto-ley usa 60 días naturales (≈ 30 hábiles)
+  en `boe/congreso.py`, así que no pasa a «sin datos»; prueba nueva con «43 de los 53» cruzado con `informe.json`.
 - A 390 px: Legislatura 6,23 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar). También sin versionar: `capturas-r1/` y los del encargo.
 - La rama `r2-rama-b` se puede borrar.
-- Pruebas (08/12/2026): 481 pasan y 25 se saltan sin Node en el portátil; en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
+- Pruebas (09/12/2026): 482 pasan y 25 se saltan sin Node en el portátil (el 08/12, 481); en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -53,8 +55,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Sin decidir: nota para «Gastado: 0 %» del fondo para imprevistos (Dinero, gasto de las comunidades por capítulos).
 - Sin decidir: decir en «7 de las 33» (La legislatura, entrada en vigor) que en 1 ley no se encontró el párrafo.
 - Sin pruebas: `marcarIncompleto` y `ticksConUltima` (gráficos por mes y año; no hay pruebas que cubran esas funciones).
-- «Cómo leer»: «43 de los 53 convalidados» está escrito a mano (guia.html:223); 43 y 53 coinciden con los datos (08/12/2026); falta una prueba que lo vigile. Revisar al regenerar con los RDL 42–45.
-- `boe/congreso.py` (~256) da por abierto el plazo 30 días naturales, no hábiles: al regenerar, un RDL aún en plazo puede pasar a «sin datos», con una nota que habla de «60 días siguientes» que no han pasado (BOE-A-2026-23104 el primero).
+- «Cómo leer»: «43 de los 53 convalidados» está escrito a mano (guia.html:223); 43 y 53 coinciden con los datos (08/12/2026) y una prueba de `tests/test_web.py` los cruza con `informe.json` (09/12/2026). Revisar al regenerar con los RDL 42–45.
 
 ## Siguientes pasos (en este orden)
 
