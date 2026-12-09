@@ -1,8 +1,8 @@
 # El BOE en llano — instrucciones del proyecto
 
 Web que descarga lo publicado en el BOE, lo clasifica y lo explica en lenguaje
-sencillo, para entender qué decide el Estado y por qué. **Al empezar, lee solo `docs/ESTADO.md`** (corto: dónde
-está todo, siguientes pasos, cuidado). El resto, solo cuando la tarea lo pida y por secciones (buscar el encabezado,
+sencillo, para entender qué decide el Estado y por qué. **Al empezar, `docs/ESTADO.md` es lo único que hay que conocer** (corto: dónde
+está todo, siguientes pasos, cuidado; en sesiones con los automatismos locales llega inyectado, sin leerlo otra vez). El resto, solo cuando la tarea lo pida y por secciones (buscar el encabezado,
 no leer entero): `docs/REFERENCIA.md` (web, datos, cadena, decisiones, rarezas de las fuentes), `docs/HISTORIAL.md`
 (lo hecho, correcciones) y `docs/BACKLOG.md` (propuestas; muy largo).
 
