@@ -7,9 +7,9 @@
 const NUM_DESTACADAS = 3;
 
 // Hasta tres que afectan a mucha gente; si no llegan, se completa con las siguientes por relevancia
-// (nunca las de gestión interna) y el título lo dice.
+// (nunca las de gestión interna ni las autonómicas, que solo valen en su comunidad) y el título lo dice.
 function elegirDestacadas(normas) {
-  const candidatas = normas.filter((n) => n.impacto !== "Técnico").sort(porRelevancia);
+  const candidatas = normas.filter((n) => !esAutonomica(n) && n.impacto !== "Técnico").sort(porRelevancia);
   const directas = candidatas.filter((n) => n.impacto === "Directo").slice(0, NUM_DESTACADAS);
   const resto = candidatas.filter((n) => !directas.includes(n)).slice(0, NUM_DESTACADAS - directas.length);
   return {
@@ -20,17 +20,30 @@ function elegirDestacadas(normas) {
 
 // ---------- La semana: titular, cuadrados y normas destacadas ----------
 
+function titularSemana(normas, cuando) {
+  const directas = normas.filter((n) => n.impacto === "Directo").length;
+  const autonomicas = normas.filter(esAutonomica);
+  const deEllas = autonomicas.length ? `, de ellas ${autonomicas.length} solo de una comunidad` : "";
+  const muchaGente = autonomicas.length
+    ? `De todas, ${directas ? plural(directas, "afecta", "afectan") : "ninguna afecta"} a mucha gente`
+    : `${directas ? plural(directas, "afecta", "afectan") : "Ninguna afecta"} a mucha gente`;
+  return `${plural(normas.length, "norma", "normas")} ${cuando}${deEllas}. ${muchaGente}`;
+}
+
 function pintarSemana() {
   const e = edicionActual();
   const normas = estado.normas;
   const total = e.resumen.total_publicaciones;
-  const directas = normas.filter((n) => n.impacto === "Directo").length;
-  $("titular-semana").textContent = `${plural(normas.length, "norma", "normas")} ${cuandoEdicion()}. ` +
-    `${directas ? plural(directas, "afecta", "afectan") : "Ninguna afecta"} a mucha gente`;
+  const autonomicas = normas.filter(esAutonomica);
+  const estatales = normas.filter((n) => !esAutonomica(n));
+  $("titular-semana").textContent = titularSemana(normas, cuandoEdicion());
   $("semana-resumen").textContent = `De ${plural(total, "publicación", "publicaciones")} del BOE.` +
     (normas.length ? " Toca un cuadrado para leer su ficha." : "") + " «A quién afecta» es una estimación.";
   $("mosaico-seccion").hidden = !normas.length;
-  pintarMosaicoPorTema(normas, { contenedor: $("mosaico"), leyenda: $("mosaico-leyenda"), nivel: "h2" });
+  $("mosaico-estatal-titulo").hidden = !autonomicas.length || !estatales.length; // sin estatales, un título sin cuadrados
+  $("mosaico-autonomico").hidden = !autonomicas.length;
+  pintarMosaicoPorTema(estatales, { contenedor: $("mosaico"), leyenda: $("mosaico-leyenda"), nivel: autonomicas.length ? "h3" : "h2" });
+  pintarMosaicoPorComunidad(autonomicas, { contenedor: $("mosaico-ccaa"), nivel: "h3" });
 }
 
 function urlExplorar(filtro, valor) {

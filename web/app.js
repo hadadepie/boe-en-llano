@@ -375,10 +375,16 @@ function lineaDecision(n) {
 // La tarjeta de norma de todas las listas (portada, buscador y «Explorar»). Solo el titular es enlace a la ficha
 // (su zona de toque cubre la tarjeta, estilos.css); «(estimación)» sigue enlazando a cómo se calcula.
 // Los campos que falten no se pintan.
+function esAutonomica(n) {
+  return Boolean(n.ambito) && n.ambito !== "Estatal";
+}
+
 function tarjetaNorma(n) {
-  const datos = [n.ambito, n.rango, fechaCorta(n.fecha)].filter(Boolean).join(" · ");
+  const datos = [n.rango, fechaCorta(n.fecha)].filter(Boolean).join(" · ");
   return el("article", { clase: `tarjeta-norma ${claseTema(n)}` }, ...[
     el("p", { clase: "antetitulo" }, ...[
+      esAutonomica(n) ? el("span", { clase: "pastilla-ambito", texto: `Solo ${n.ambito}` }) : null,
+      esAutonomica(n) ? " " : null,
       n.tema ? iconoTema(n.tema) : null, n.tema ? `${n.tema} · ` : null, `${datos} · `, enlaceImpacto(n.impacto),
       n.ficha && n.ficha.estado === "ok" ? " · resumen automático" : null,
     ].filter(Boolean)),
@@ -391,34 +397,55 @@ function tarjetaNorma(n) {
 
 const ORDEN_IMPACTO = { Directo: 0, Colectivos: 1, Técnico: 2 };
 
-// Pinta en los nodos que le pasa cada página: la leyenda de alcance, un bloque por tema (de más a menos
-// normas) y, si hay «pista», la descripción del cuadrado con el ratón o el foco encima.
-function pintarMosaicoPorTema(normas, { contenedor, leyenda, pista = null, nivel = "h3" }) {
+// El cuadrado de una norma: color por impacto, enlace a la ficha y descripción accesible (con el ámbito si no es estatal).
+function teselaNorma(n, pista) {
+  const a = enlaceNorma(n, `tesela tesela-${n.impacto}`, []);
+  const descripcion = `${nombreImpacto(n.impacto)}${esAutonomica(n) ? ` ·${n.ambito}` : ""}: ${titular(n)}`;
+  a.setAttribute("aria-label", descripcion);
+  a.setAttribute("title", titular(n));
+  if (pista) {
+    const mostrar = () => { pista.textContent = descripcion; };
+    a.addEventListener("mouseenter", mostrar);
+    a.addEventListener("focus", mostrar);
+  }
+  return a;
+}
+
+function teselasOrdenadas(normas, pista) {
+  return [...normas]
+    .sort((a, b) => ORDEN_IMPACTO[a.impacto] - ORDEN_IMPACTO[b.impacto] || porRelevancia(a, b))
+    .map((n) => teselaNorma(n, pista));
+}
+
+function pintarLeyendaMosaico(leyenda) {
   leyenda.replaceChildren(...estado.indice.impactos.map((i) =>
     el("li", {}, el("span", { clase: `muestra tesela-${i}` }), nombreImpacto(i))));
+}
+
+// Pinta en los nodos que le pasa cada página: la leyenda de alcance, un bloque por tema (de más a menos
+// normas) y, si hay «pista», la descripción del cuadrado con el ratón o el foco encima. `normas` puede ser
+// un conjunto ya filtrado; con `leyenda: null` no se toca la leyenda.
+function pintarMosaicoPorTema(normas, { contenedor, leyenda = null, pista = null, nivel = "h3" }) {
+  if (leyenda) pintarLeyendaMosaico(leyenda);
   const temas = estado.indice.temas
     .map((tema) => ({ tema, normas: normas.filter((n) => n.tema === tema) }))
     .filter((t) => t.normas.length)
     .sort((a, b) => b.normas.length - a.normas.length);
-  contenedor.replaceChildren(...temas.map(({ tema, normas: delTema }) => {
-    const teselas = [...delTema]
-      .sort((a, b) => ORDEN_IMPACTO[a.impacto] - ORDEN_IMPACTO[b.impacto] || porRelevancia(a, b))
-      .map((n) => {
-        const a = enlaceNorma(n, `tesela tesela-${n.impacto}`, []);
-        const descripcion = `${nombreImpacto(n.impacto)}${n.ambito !== "Estatal" ? ` · ${n.ambito}` : ""}: ${titular(n)}`;
-        a.setAttribute("aria-label", descripcion);
-        a.setAttribute("title", titular(n));
-        if (pista) {
-          const mostrar = () => { pista.textContent = descripcion; };
-          a.addEventListener("mouseenter", mostrar);
-          a.addEventListener("focus", mostrar);
-        }
-        return a;
-      });
-    return el("section", { clase: "mosaico-tema" },
+  contenedor.replaceChildren(...temas.map(({ tema, normas: delTema }) =>
+    el("section", { clase: "mosaico-tema" },
       el(nivel, { clase: "mosaico-titulo" }, iconoTema(tema), tema, el("span", { clase: "mosaico-cuenta", texto: ` ${delTema.length}` })),
-      el("div", { clase: "mosaico-teselas" }, ...teselas));
-  }));
+      el("div", { clase: "mosaico-teselas" }, ...teselasOrdenadas(delTema, pista)))));
+}
+
+// Lo mismo, agrupado por comunidad (más normas primero, luego alfabético), para las normas autonómicas.
+function pintarMosaicoPorComunidad(normas, { contenedor, pista = null, nivel = "h3" }) {
+  const grupos = new Map();
+  for (const n of normas) grupos.set(n.ambito, [...(grupos.get(n.ambito) || []), n]);
+  const comunidades = [...grupos].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "es"));
+  contenedor.replaceChildren(...comunidades.map(([comunidad, lista]) =>
+    el("section", { clase: "mosaico-tema" },
+      el(nivel, { clase: "mosaico-titulo" }, comunidad, el("span", { clase: "mosaico-cuenta", texto: ` ${lista.length}` })),
+      el("div", { clase: "mosaico-teselas" }, ...teselasOrdenadas(lista, pista)))));
 }
 
 // ---------- Cabecera ----------

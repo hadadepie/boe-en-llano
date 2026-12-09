@@ -558,6 +558,10 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .mosaico-filas .mosaico-tema { display: grid; grid-template-columns: 8.8em minmax(0, 1fr); align-items: center; gap: 8px; padding: 4px 0; border-top: 1px solid var(--linea); }
 .mosaico-filas .mosaico-titulo { font-family: var(--fuente); font-size: .8rem; font-weight: 500; line-height: 1.2; margin: 0; padding: 0; border: 0; text-wrap: wrap; }
 .mosaico-filas .tesela { width: 24px; height: 24px; }
+.mosaico-subtitulo { font-family: var(--fuente); font-size: .8rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--tinta-2); margin: 8px 0 2px; }
+.mosaico-autonomico { margin-top: 10px; }
+.mosaico-autonomico .ayuda { margin: 0 0 4px; font-size: .8rem; }
+.pastilla-ambito { display: inline-block; font-size: .75rem; line-height: 1.3; padding: 0 8px; border: 1px solid var(--borde); border-radius: 999px; background: var(--superficie-2); color: var(--tinta); }
 .mosaico-portada .mosaico-leyenda { margin: 6px 0 0; padding-top: 6px; border-top: 1px solid var(--linea); gap: 2px 12px; font-size: .8rem; }
 .mosaico-portada .mosaico-leyenda .muestra { border: 1px solid var(--borde); }
 .mosaico-portada .como-calcula { margin: 2px 0 0; font-size: .8rem; }

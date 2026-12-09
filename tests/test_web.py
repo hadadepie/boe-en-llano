@@ -828,3 +828,80 @@ def test_la_guia_cita_las_cifras_de_tramitados_como_ley_del_informe():
     t = informe["tramitados_como_ley"]
     guia = (WEB / "guia.html").read_text(encoding="utf-8")
     assert f"{t['n']} de los {t['convalidados']} convalidados" in guia
+
+
+# Carga app.js y portada.js en Node con un DOM mínimo y devuelve el JSON de la expresión que se le pasa.
+GUION_PORTADA = r"""
+const fs = require("fs"), vm = require("vm");
+const nodo = () => ({ hijos: [], append(...h) { this.hijos.push(...h); }, setAttribute() {}, addEventListener() {} });
+const contexto = { console, window: {}, document: { title: "", createElement: nodo, addEventListener() {} } };
+vm.createContext(contexto);
+vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), contexto);
+vm.runInContext(fs.readFileSync(process.argv[2], "utf8"), contexto);
+console.log(vm.runInContext(`
+  estado.indice = { generado: "2026-12-08", temas: ["Trabajo y empleo"] };
+  const texto = (x) => typeof x === "string" ? x : (x.textContent || "") + x.hijos.map(texto).join("");
+  const clases = (x) => typeof x === "string" ? [] : [x.className, ...x.hijos.flatMap(clases)];
+  ${process.argv[3]}
+`, contexto));
+"""
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_pastilla_de_ambito_solo_en_no_estatales_y_destacadas_solo_estatales():
+    expresion = """
+      const e = { id: "e", rango: "Ley", ambito: "Estatal", impacto: "Directo", fecha: "2026-12-01" };
+      const a = { id: "a", rango: "Ley", ambito: "Illes Balears", impacto: "Directo", fecha: "2026-12-02" };
+      const t = { id: "t", rango: "Ley", ambito: "Estatal", impacto: "Técnico", fecha: "2026-12-02" };
+      JSON.stringify({
+        estatal: texto(tarjetaNorma(e)), autonomica: texto(tarjetaNorma(a)),
+        pastillaEstatal: clases(tarjetaNorma(e)).includes("pastilla-ambito"),
+        pastillaAutonomica: clases(tarjetaNorma(a)).includes("pastilla-ambito"),
+        destacadas: elegirDestacadas([a, e, t]).destacadas.map((n) => n.id),
+        soloAutonomicas: elegirDestacadas([a]).destacadas.length,
+      });
+    """
+    r = subprocess.run(["node", "-e", GUION_PORTADA, str(WEB / "app.js"), str(WEB / "portada.js"), expresion],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    d = json.loads(r.stdout)
+    assert d["pastillaAutonomica"] and not d["pastillaEstatal"]
+    assert d["autonomica"].startswith("Solo Illes Balears") and "Solo" not in d["estatal"]
+    assert d["destacadas"] == ["e"] and d["soloAutonomicas"] == 0
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_titular_de_la_semana_con_y_sin_autonomicas():
+    expresion = """
+      const n = (impacto, ambito = "Estatal") => ({ impacto, ambito });
+      const t = (normas) => titularSemana(normas, "esta semana");
+      JSON.stringify({
+        sin: t([n("Directo"), n("Técnico")]),
+        una: t([n("Directo"), n("Colectivos", "Illes Balears")]),
+        varias: t([n("Directo"), n("Directo", "Galicia"), n("Técnico", "Illes Balears")]),
+        todas: t([n("Directo", "Galicia"), n("Técnico", "Illes Balears")]),
+        vacia: t([]),
+        cero: t([n("Técnico"), n("Colectivos", "Galicia")]),
+        ceroSin: t([n("Técnico")]),
+      });
+    """
+    r = subprocess.run(["node", "-e", GUION_PORTADA, str(WEB / "app.js"), str(WEB / "portada.js"), expresion],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    d = json.loads(r.stdout)
+    assert "solo de una comunidad" not in d["sin"] and d["sin"].endswith("a mucha gente")
+    assert d["sin"].startswith("2 normas esta semana")
+    assert ", de ellas 1 solo de una comunidad." in d["una"] and "De todas," in d["una"]
+    assert ", de ellas 2 solo de una comunidad." in d["varias"] and d["varias"].startswith("3 normas")
+    assert ", de ellas 2 solo de una comunidad." in d["todas"] and "De todas, 1 afecta a mucha gente" in d["todas"]
+    assert d["vacia"].startswith("0 normas") and "solo de una comunidad" not in d["vacia"]
+    assert d["vacia"].endswith("Ninguna afecta a mucha gente")
+    assert d["cero"].endswith("De todas, ninguna afecta a mucha gente")
+    assert d["ceroSin"].endswith("Ninguna afecta a mucha gente")
+
+
+def test_portada_tiene_los_bloques_estatal_y_autonomico():
+    html = (WEB / "index.html").read_text(encoding="utf-8")
+    for literal in ["Para toda España", "Solo en una comunidad",
+                    "Normas de parlamentos autonómicos que el BOE también publica. Solo valen en su comunidad."]:
+        assert literal in html

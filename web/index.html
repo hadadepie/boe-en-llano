@@ -23,11 +23,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=5013fa7036">
+  <link rel="stylesheet" href="estilos.css?v=e02dd64689">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="menu.js?v=6bb0b80657" defer></script>
-  <script src="app.js?v=c13842e4d7" defer></script>
-  <script src="portada.js?v=687e4b183f" defer></script>
+  <script src="app.js?v=f4e114a763" defer></script>
+  <script src="portada.js?v=454afa3b20" defer></script>
 </head>
 <body>
   <a class="saltar" href="#portada">Saltar a la portada</a>
@@ -99,7 +99,13 @@
         <h1 id="titular-semana" class="titular-semana">El BOE en llano</h1>
         <p id="semana-resumen" class="semana-resumen"></p>
         <div id="mosaico-seccion" class="mosaico-portada" hidden>
+          <h2 id="mosaico-estatal-titulo" class="mosaico-subtitulo" hidden>Para toda España</h2>
           <div id="mosaico" class="mosaico mosaico-filas"></div>
+          <div id="mosaico-autonomico" class="mosaico-autonomico" hidden>
+            <h2 class="mosaico-subtitulo">Solo en una comunidad</h2>
+            <p class="ayuda">Normas de parlamentos autonómicos que el BOE también publica. Solo valen en su comunidad.</p>
+            <div id="mosaico-ccaa" class="mosaico mosaico-filas"></div>
+          </div>
           <ul id="mosaico-leyenda" class="mosaico-leyenda" aria-label="A quién afecta: color de cada cuadrado"></ul>
           <p class="como-calcula"><a href="como.html#clasificacion">Cómo se calcula</a></p>
         </div>
