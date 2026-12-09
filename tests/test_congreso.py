@@ -107,6 +107,8 @@ def test_sin_votacion_en_el_pleno(monkeypatch, tmp_path):
     norma = {"id": "BOE-A-2026-2", "numero_oficial": "37/2026", "fecha_publicacion": "2026-10-20", "titulo": "…"}
     assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 12, 30))["estado"] == "sin datos"
     assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 11, 5))["estado"] == "pendiente de votación"
+    # El plazo son 30 días hábiles (agosto no cuenta): a 45 días naturales aún puede estar abierto.
+    assert congreso.convalidacion_de(norma, LISTAS, tmp_path, hoy=date(2026, 12, 4))["estado"] == "pendiente de votación"
 
 
 def test_filtro_previo_por_texto_del_indice():

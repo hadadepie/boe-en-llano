@@ -253,7 +253,7 @@ def convalidacion_de(norma, listas, carpeta_datos=CARPETA_DATOS, hoy=None):
     registro = {"id": norma["id"], "rdl": rdl, "titulo": norma["titulo"], "publicado": publicado.isoformat()}
     encontradas = buscar_votaciones(rdl, publicado, carpeta_datos, hoy)
     if "convalidacion" not in encontradas:
-        plazo_abierto = (hoy or date.today()) <= publicado + timedelta(days=30)
+        plazo_abierto = (hoy or date.today()) <= publicado + timedelta(days=DIAS_PLAZO)
         registro["estado"] = "pendiente de votación" if plazo_abierto else "sin datos"
         registro["nota"] = ("Aún dentro del plazo de 30 días hábiles." if plazo_abierto else
                             "No aparece en los datos abiertos de votaciones del Pleno en los 60 días siguientes a su "

@@ -818,3 +818,11 @@ def test_con_umbral_fijo_no_lleva_la_etiqueta_de_la_legislatura():
     js = (WEB / "umbrales.js").read_text(encoding="utf-8")
     assert '<span id="legislatura-etiqueta" hidden></span> <span id="datos-al"' in html
     assert "pintarEtiquetaLegislatura" not in js and "cargarInforme" not in js
+
+
+def test_la_guia_cita_las_cifras_de_tramitados_como_ley_del_informe():
+    """«43 de los 53» de guia.html tiene que coincidir con los datos publicados."""
+    informe = json.loads((WEB / "datos" / "informe.json").read_text(encoding="utf-8"))
+    t = informe["tramitados_como_ley"]
+    guia = (WEB / "guia.html").read_text(encoding="utf-8")
+    assert f"{t['n']} de los {t['convalidados']} convalidados" in guia
