@@ -23,23 +23,24 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main`, GitHub y GitHub Pages al día hasta `421b5ace` (publicado el 08/12/2026; detalle en HISTORIAL). El push no
-  publica: hay que lanzar la Action.
+- `main` y GitHub al día hasta `cf6a811b` (subido el 09/12/2026). GitHub Pages sigue en `421b5ace`: **sin publicar**
+  (lanzar la Action y mirar que pase «Pruebas»; el push no publica). Lo sin publicar incluye: el plazo abierto de un
+  decreto-ley con 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; agosto cuenta; base: STC 32/2026; los
+  60 días son solo ventana de búsqueda; la nota de «sin datos» sigue diciendo «60 días siguientes», cambiarla exige
+  regenerar datos) y las normas autonómicas separadas de las estatales en portada y Explorar (pastilla «Solo
+  {comunidad}», bloque «Solo en una comunidad», destacadas solo estatales).
 - Subido a GitHub y sin publicar (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
   cuatro inconsistencias del 08/12/2026, con sus entradas en «Correcciones».
 - T1 (la XV cuenta hasta las nuevas Cortes) subido el 08/12/2026 (hasta `67142942`), **sin publicar**: lanzar la Action y
-  mirar que pase «Pruebas» (la prueba JS de la cabecera nunca ha corrido).
+  mirar que pase «Pruebas» (la prueba JS de la cabecera nunca ha corrido). En la Action, comprobar también que pasan las
+  pruebas JS nuevas (`test_titular_de_la_semana_con_y_sin_autonomicas` y la de la pastilla): no se han ejecutado nunca
+  (el portátil no tiene Node). Mirar el contraste de `.pastilla-ambito` en modo oscuro.
 - Subido también el 09/12/2026 (hasta `242d7718`), **sin publicar**: el plazo del Congreso dice siempre «30 días hábiles»
   (con su entrada en «Correcciones»).
-- Subido el 09/12/2026 `e2207701` (la prueba de «43 de los 53» se salta si falta `web/datos/informe.json`, que en la Action
-  se genera después de pytest). Commits `64712339` y `25754a5a`, **sin subir ni publicar**: el plazo abierto de un
-  decreto-ley cuenta 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; lunes a viernes, festivos
-  nacionales, **agosto sí cuenta**; base: STC 32/2026) y su entrada en «Correcciones». Los 60 días son solo ventana de
-  búsqueda. La nota de «sin datos» sigue diciendo «60 días siguientes» (texto publicado; cambiarla exige regenerar datos).
 - A 390 px: Legislatura 6,23 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar). También sin versionar: `capturas-r1/` y los del encargo.
 - La rama `r2-rama-b` se puede borrar.
-- Pruebas (09/12/2026): 482 pasan y 25 se saltan sin Node en el portátil (el 08/12, 481); en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
+- Pruebas (09/12/2026): 485 pasan y 27 se saltan sin Node en el portátil (el 08/12, 481); en la Action, el paso «Pruebas» pasó sobre `421b5ace`. El paso nuevo de avisos aún no ha corrido allí («solo publicar» lo salta). La prueba nueva de la frase de portada aún no se ha ejecutado (correrá en la Action).
 - La web tiene 9 páginas: Portada, Explorar, La legislatura, El dinero público, Los tribunales, Con umbral fijo, Cómo
   leer el BOE en llano, Cómo se ha hecho y Correcciones (las dos últimas en el pie). Detalle en REFERENCIA, «Qué hay en la web».
 - Aparte, en local y sin publicar: `censo_madrid/` (censo frente a padrón) y `alerta/` (prueba de concepto). Pendiente:
@@ -85,6 +86,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
 - Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
   389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
+- Idea futura «Mi comunidad»: selector que recuerda la comunidad en el navegador y destaca sus normas; sin servidor.
 
 ### 5 · T7 · Comparar con la XIV legislatura — sin empezar
 - Objetivo: el mismo `boe.informe` sobre 2019–2023. Antes, llamada de prueba.
