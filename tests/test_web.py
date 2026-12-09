@@ -820,6 +820,8 @@ def test_con_umbral_fijo_no_lleva_la_etiqueta_de_la_legislatura():
     assert "pintarEtiquetaLegislatura" not in js and "cargarInforme" not in js
 
 
+@pytest.mark.skipif(not (WEB / "datos" / "informe.json").exists(),
+                    reason="web/datos/ lo genera boe.exportar (no está en Git); en la Action pytest corre antes")
 def test_la_guia_cita_las_cifras_de_tramitados_como_ley_del_informe():
     """«43 de los 53» de guia.html tiene que coincidir con los datos publicados."""
     informe = json.loads((WEB / "datos" / "informe.json").read_text(encoding="utf-8"))
