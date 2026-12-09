@@ -379,7 +379,17 @@ function esAutonomica(n) {
   return Boolean(n.ambito) && n.ambito !== "Estatal";
 }
 
-function tarjetaNorma(n) {
+// Cuántos caracteres cabe leer en el titular de una tarjeta destacada (el titular corto de las listas se corta en 120).
+const MAX_TITULAR_DESTACADA = 220;
+function cortarEnPalabra(texto, max) {
+  const t = (texto || "").trim();
+  if (t.length <= max) return t;
+  const trozo = t.slice(0, max + 1); // si el carácter siguiente es un espacio, la última palabra cabe entera
+  return `${(/\s$/.test(trozo) ? trozo : trozo.replace(/\S*$/, "")).replace(/[\s,;:]+$/, "")}…`;
+}
+
+// `largo`: titular completo (hasta MAX_TITULAR_DESTACADA) en vez del corto; para las destacadas de la portada.
+function tarjetaNorma(n, { largo = false } = {}) {
   const datos = [n.rango, fechaCorta(n.fecha)].filter(Boolean).join(" · ");
   return el("article", { clase: `tarjeta-norma ${claseTema(n)}` }, ...[
     el("p", { clase: "antetitulo" }, ...[
@@ -388,7 +398,7 @@ function tarjetaNorma(n) {
       n.tema ? iconoTema(n.tema) : null, n.tema ? `${n.tema} · ` : null, `${datos} · `, enlaceImpacto(n.impacto),
       n.ficha && n.ficha.estado === "ok" ? " · resumen automático" : null,
     ].filter(Boolean)),
-    el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [titular(n)])),
+    el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [largo ? cortarEnPalabra(titularLargo(n), MAX_TITULAR_DESTACADA) : titular(n)])),
     tiraEnLinea(n) || lineaDecision(n),
   ].filter(Boolean));
 }

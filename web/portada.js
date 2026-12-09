@@ -59,7 +59,7 @@ function pintarDestacadas() {
   const directas = normas.filter((n) => n.impacto === "Directo").length;
   $("t-destacadas").textContent = titulo;
   $("t-destacadas").hidden = !destacadas.length;
-  $("destacadas").replaceChildren(...(destacadas.length ? destacadas.map(tarjetaNorma)
+  $("destacadas").replaceChildren(...(destacadas.length ? destacadas.map((n) => tarjetaNorma(n, { largo: true }))
     : [el("p", { clase: "ayuda", texto: `${mayusculaInicial(cuandoEdicion())} no hay normas que afecten a la ciudadanía o a grupos concretos: todo es gestión interna.` })]));
   $("destacadas-enlaces").replaceChildren(...[
     directas > NUM_DESTACADAS ? el("a", { href: urlExplorar("impacto", "Directo"), texto: `Ver las ${miles(directas)} que afectan a mucha gente →` }) : null,
