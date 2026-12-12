@@ -137,6 +137,8 @@ def _cortar(t, maximo):
         k = trozo.rfind(separador)
         if k >= maximo * 2 // 3:
             return _quitar_final_vacio(trozo[:k]) + "…"
+    if t[maximo] == " ":  # el corte cae justo tras una palabra entera: no se pierde
+        return _quitar_final_vacio(trozo) + "…"
     return _quitar_final_vacio(re.sub(r"\s+\S*$", "", trozo)) + "…"
 
 

@@ -374,3 +374,10 @@ def test_pero_una_cifra_realmente_inventada_se_sigue_rechazando():
     assert any("1300" in p for p in resumir.verificar_ficha(ficha, PARRAFOS_SMI))
     ficha = ficha_smi(a_quien_afecta="A contratos temporales de hasta 90 días.")
     assert any("90" in p for p in resumir.verificar_ficha(ficha, PARRAFOS_SMI))
+
+
+def test_titular_corto_no_pierde_palabra_entera_en_el_limite():
+    # El carácter 120 cae justo en un espacio: la última palabra completa se conserva.
+    t = ("a" * 112) + " palabra otra cosa más"
+    assert t[120] == " "
+    assert resumir.titular_corto(t).startswith("a" * 112 + " palabra")
