@@ -412,7 +412,7 @@ function tarjetaNorma(n, { largo = false, unVistazo = false } = {}) {
 // otros campos, no por IA: la ficha lo dice y enseña el motivo de cada etiqueta. Sin leyenda o sin etiquetas, no se pinta nada.
 const MAX_PASTILLAS_TARJETA = 3;
 const EJES_DV = { a: "Qué hace", d: "Dinero", c: "A quién llega", e: "Efecto", u: "Duración", s: "Social" };
-const DEFINICION_SOCIAL = "Social: la norma se refiere a un colectivo (mayores, familias, vivienda…) y da ayuda o derechos. Lo decide una regla sobre el título.";
+const DEFINICION_SOCIAL = "Social: la norma nombra un colectivo en su título (mayores, familias, vivienda…) y su efecto es «Da ayuda o derechos». Lo deciden reglas, no una valoración.";
 
 function cargarLeyendaUnVistazo() {
   if (!cache.leyendaDV) cache.leyendaDV = cargarJson("etiquetas.json").catch((error) => { console.warn(error); return {}; });
@@ -460,7 +460,7 @@ function lineasMotivosUnVistazo(e, motivos, leyenda) {
   lineas.push(...dePorCodigo("c"));
   if (motivos.efecto && (leyenda.e || {})[e.e]) lineas.push([EJES_DV.e, `${leyenda.e[e.e]} (${motivos.efecto})`]);
   if (motivos.duracion && (leyenda.u || {})[e.u]) lineas.push([EJES_DV.u, `${leyenda.u[e.u]} (${motivos.duracion})`]);
-  if (e.s) lineas.push([EJES_DV.s, "tiene un colectivo y da ayuda o derechos"]);
+  if (e.s) lineas.push([EJES_DV.s, "nombra un colectivo en el título y su efecto es «Da ayuda o derechos»"]);
   return lineas;
 }
 
