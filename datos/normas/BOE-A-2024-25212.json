@@ -103,12 +103,12 @@
         "crea": "título: «por el que se regula»",
         "modifica": "título: «por el que se modifica»"
       },
-      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "dinero": "título: «concesion directa»",
       "colectivos": {
         "salud": "título: «medicamento»"
       },
       "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
-      "duracion": "«ejercicio 2024»"
+      "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
   }

@@ -96,8 +96,6 @@
     ],
     "dinero": "nada",
     "colectivos": [
-      "discapacidad",
-      "familias",
       "salud"
     ],
     "efecto": "tribunal",
@@ -110,8 +108,6 @@
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "discapacidad": "título: «dependencia»",
-        "familias": "título: «familia»",
         "salud": "título: «salud»"
       },
       "efecto": "decisión de un tribunal sobre una norma (estima)",

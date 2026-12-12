@@ -78,7 +78,9 @@
       "corrige"
     ],
     "dinero": "nada",
-    "colectivos": [],
+    "colectivos": [
+      "educacion"
+    ],
     "efecto": "corrige",
     "duracion": "sin_plazo",
     "social": false,
@@ -87,7 +89,9 @@
         "corrige": "rango: Corrección (errores o erratas)"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {},
+      "colectivos": {
+        "educacion": "título: «universitari»"
+      },
       "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

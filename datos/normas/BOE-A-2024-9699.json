@@ -160,7 +160,6 @@
     ],
     "dinero": "pagos",
     "colectivos": [
-      "mayores",
       "vivienda",
       "pobreza"
     ],
@@ -173,7 +172,6 @@
       },
       "dinero": "título: «pension»",
       "colectivos": {
-        "mayores": "título: «pension»",
         "vivienda": "título: «vivienda»",
         "pobreza": "título: «vulnerab»"
       },

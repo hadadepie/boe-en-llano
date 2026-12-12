@@ -199,7 +199,6 @@
     ],
     "dinero": "pagos",
     "colectivos": [
-      "mayores",
       "empleo"
     ],
     "efecto": "general",
@@ -211,7 +210,6 @@
       },
       "dinero": "título: «pension»",
       "colectivos": {
-        "mayores": "título: «pension»",
         "empleo": "título: «seguridad social»"
       },
       "efecto": "norma con rango de ley (Real Decreto-ley)",

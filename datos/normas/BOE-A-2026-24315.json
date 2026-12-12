@@ -268,6 +268,7 @@
     ],
     "dinero": "nada",
     "colectivos": [
+      "educacion",
       "empleo"
     ],
     "efecto": "general",
@@ -279,6 +280,7 @@
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
+        "educacion": "título: «universitari»",
         "empleo": "título: «laboral»"
       },
       "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",

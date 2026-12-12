@@ -50,18 +50,20 @@ ACCIONES = [
      r"por (la|el) que se (regula|establece|crea|aprueba el reglamento|aprueban? las? normas)|^ley (organica )?de "),
     ("modifica", "Modifica otra norma", r"por (la|el) que se (modifica|modifican|adapta)"),
     ("aprueba", "Aprueba un plan, convenio o modelo", r"convenio|plan (estrategico|nacional|estatal)|modelo|se aprueba"),
-    ("emergencia", "Responde a una emergencia", r"emergencia|catastrofe|calamidad|\bdana\b|incendio|volcan|inundacion"),
+    ("emergencia", "Menciona una emergencia", r"emergencia|catastrofe|calamidad|\bdana\b|incendio|volcan|inundacion"),
 ]
 RANGOS_JUDICIALES = ("Sentencia", "Providencia", "Auto")
 
 # ---------- Dinero (un valor) ----------
 DINERO = {
     "concede": "Concede o reparte dinero",
-    "recauda": "Recauda o ahorra (impuestos y tasas)",
+    "recauda": "Trata de impuestos o tasas",
     "presupuesto": "Presupuesto o crédito",
     "pagos": "Fija pagos a personas",
     "nada": "No mueve dinero directamente",
 }
+_PALABRAS_DINERO = (r"subvenci|\bayudas?\b|\bbecas?\b|concesion directa|\bbonos?\b|prestacion(es)? economica|"
+                    r"\bpremios?\b|\bsubsidio")
 _DINERO_REGLAS = [
     ("recauda", r"impuesto|\btribut(o|os|aria|arias|ario|arios)\b|tasas?\b|deducciones? (fiscal|en la cuota|del impuesto)"
                 r"|bonificacion(es)? (fiscal|de(l)? (impuesto|cuota)|en la cuota)|exencion(es)? (fiscal|de(l)? impuesto)"
@@ -72,17 +74,33 @@ _DINERO_REGLAS = [
 
 # ---------- A quién llega (varios; solo por el título) ----------
 COLECTIVOS = [
-    ("mayores", "Personas mayores", r"mayores|jubilacion|pension|envejecimiento"),
-    ("discapacidad", "Discapacidad o dependencia", r"discapacidad|dependencia"),
-    ("familias", "Familias, infancia y juventud", r"familia|menores|infancia|juventud|natalidad|crianza"),
-    ("mujeres", "Mujeres e igualdad", r"igualdad|violencia de genero|mujer"),
-    ("vivienda", "Vivienda", r"vivienda|alquiler|hipoteca"),
-    ("salud", "Salud", r"sanitari|sanidad|salud|medicamento"),
-    ("educacion", "Educación y becas", r"educacion|becas|escolar|universidad"),
-    ("empleo", "Empleo y trabajo", r"empleo|desempleo|trabajador|salario|laboral|seguridad social"),
-    ("migracion", "Migración y asilo", r"inmigra|extranjer|refugi|asilo|protec[a-z]* internacional"),
-    ("pobreza", "Pobreza y exclusión", r"pobreza|vulnerab|ingreso minimo|exclusion social|servicios sociales"),
+    ("mayores", "Personas mayores", r"\bmayores\b|\bjubilacion\b|\benvejecimiento\b"),
+    ("discapacidad", "Discapacidad o dependencia", r"\bdiscapacidad\b|\bdependencia\b"),
+    ("familias", "Familias, infancia y juventud",
+     r"\bfamilias?\b(?! (de productos|profesional))|\bmenores\b|\binfancia\b|\bjuventud\b|\bnatalidad\b|\bcrianza\b"),
+    ("mujeres", "Mujeres e igualdad", r"\bigualdad\b|\bviolencia de genero\b|\bmujeres?\b"),
+    ("vivienda", "Vivienda", r"\bvivienda|\balquiler|\bhipoteca"),
+    ("salud", "Salud", r"\bsanitari|\bsanidad\b|\bsalud\b|\bmedicamento"),
+    ("educacion", "Educación y becas", r"\beducacion\b|\bbecas?\b|\bescolar|\buniversitari"),
+    ("empleo", "Empleo y trabajo", r"\bempleo\b|\bdesempleo\b|\btrabajador|\bsalario|\blaboral|\bseguridad social\b"),
+    ("migracion", "Migración y asilo", r"\binmigra|\bextranjer|\brefugi|\basilo\b|\bprotec[a-z]* internacional"),
+    ("pobreza", "Pobreza y exclusión", r"\bpobreza\b|\bvulnerab|\bingreso minimo|\bexclusion social\b|\bservicios sociales\b"),
 ]
+
+# El título suele empezar «Resolución de …, de la Universidad X / Dirección General de Y, por la que…»: el organismo
+# emisor no dice a quién llega la norma. Se mira solo lo que viene tras «por la que/por el que»; si no hay, se
+# quitan los organismos conocidos.
+_POR_QUE = re.compile(r"\bpor (la|el|lo) que\b")
+_ORGANISMOS = re.compile(r"tesoreria general de la seguridad social|instituto nacional de la seguridad social"
+                         r"|instituto social de la marina|\buniversidad (politecnica |autonoma |complutense )?(de|del) [a-z]+( [a-z]+)?")
+
+
+def _objeto(titulo):
+    """La parte del título que dice qué hace la norma, sin el organismo emisor."""
+    m = _POR_QUE.search(titulo)
+    if m:
+        return titulo[m.start():]
+    return _ORGANISMOS.sub(" ", titulo)
 
 # ---------- Efecto en mí (el `a_quien` de boe.competencias) ----------
 EFECTOS = {
@@ -101,12 +119,15 @@ EFECTOS = {
 # ---------- Duración ----------
 DURACIONES = {
     "temporal": "Temporal",
-    "emergencia": "De emergencia",
+    "emergencia": "Menciona una emergencia",
     "sin_plazo": "Sin plazo conocido",
 }
-_TEMPORAL = (r"vigente hasta|vigencia (hasta|de)|hasta el \d+ de|ejercicio \d{4}|presupuestos generales"
-             r"|para el ano|ano 20\d\d$")
+_TEMPORAL = (r"vigente hasta|vigencia hasta|vigencia de (un|dos|tres|cuatro|cinco|seis|\d+) (ano|anos|mes|meses|dia|dias)\b"
+             r"|hasta el \d+ de|durante (el|los) (ano|anos|ejercicio)\b|presupuestos?[a-z ]{0,40}ejercicio \d{4}"
+             r"|presupuestos generales|para el ano|ano 20\d\d$")
 _EMERGENCIA = r"emergencia|catastrofe|\bdana\b|incendio|volcan"
+# «plan de prevención de incendios»: la prevención no es una emergencia
+_PREVENCION = re.compile(r"\b(plan(es)? (de )?)?(prevencion|lucha|proteccion)( de| contra)?( los)? incendios?( forestales?)?")
 
 
 def _buscar(patron, texto):
@@ -131,17 +152,20 @@ def _acciones(norma, titulo):
         elif codigo == "modifica" and rango in RANGOS_JUDICIALES:
             continue  # «recurso contra la ley que modifica…»: la resolución judicial no modifica nada
         else:
-            trozo = _buscar(patron, titulo)
+            trozo = _buscar(patron, _PREVENCION.sub(" ", titulo) if codigo == "emergencia" else titulo)
             if trozo:
                 hechas[codigo] = f"título: «{trozo}»"
     return hechas
 
 
 def _dinero(a_quien, titulo, acciones):
-    if a_quien == "ayuda":
-        return "concede", "efecto «Da ayuda o derechos» (boe.competencias)"
+    # Que el efecto sea «ayuda» (p. ej. reconocer derechos) no basta: tiene que haber palabras de dinero
     if "ayudas" in acciones:
         return "concede", acciones["ayudas"]
+    if a_quien == "ayuda":
+        trozo = _buscar(_PALABRAS_DINERO, titulo)
+        if trozo:
+            return "concede", f"efecto «Da ayuda o derechos» y título: «{trozo}»"
     # «precios de venta, antes de impuestos» (carburantes, gas): el impuesto es una referencia, no lo que se fija
     titulo = re.sub(r"(antes|sin|incluidos?|excluidos?) (de |los )?impuestos?", "", titulo)
     for codigo, patron in _DINERO_REGLAS:
@@ -154,6 +178,7 @@ def _dinero(a_quien, titulo, acciones):
 def _colectivos(titulo):
     """Solo del título: las materias oficiales son tantas que casi toda norma acababa con colectivo."""
     hechos = {}
+    titulo = _objeto(titulo)
     for codigo, _texto, patron in COLECTIVOS:
         trozo = _buscar(patron, titulo)
         if trozo:
@@ -165,7 +190,7 @@ def _duracion(titulo, entrada_en_vigor):
     trozo = _buscar(_TEMPORAL, f"{titulo} {entrada_en_vigor}")
     if trozo:
         return "temporal", f"«{trozo}»"
-    trozo = _buscar(_EMERGENCIA, titulo)
+    trozo = _buscar(_EMERGENCIA, _PREVENCION.sub(" ", titulo))
     if trozo:
         return "emergencia", f"título: «{trozo}»"
     return "sin_plazo", "ni el título ni la entrada en vigor dicen hasta cuándo rige"

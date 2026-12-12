@@ -87,7 +87,7 @@
     "dinero": "concede",
     "colectivos": [],
     "efecto": "corrige",
-    "duracion": "sin_plazo",
+    "duracion": "temporal",
     "social": false,
     "motivos": {
       "acciones": {
@@ -98,7 +98,7 @@
       "dinero": "título: «concesion directa»",
       "colectivos": {},
       "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
-      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+      "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
   }

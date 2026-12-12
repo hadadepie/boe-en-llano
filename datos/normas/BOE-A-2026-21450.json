@@ -102,20 +102,20 @@
       "educacion"
     ],
     "efecto": "ayuda",
-    "duracion": "sin_plazo",
+    "duracion": "temporal",
     "social": true,
     "motivos": {
       "acciones": {
         "ayudas": "título: «concesion directa»",
         "crea": "título: «por el que se regula»"
       },
-      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "dinero": "título: «concesion directa»",
       "colectivos": {
-        "familias": "título: «familia»",
+        "familias": "título: «familias»",
         "educacion": "título: «educacion»"
       },
       "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
-      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+      "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
   }

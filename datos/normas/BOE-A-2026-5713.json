@@ -111,7 +111,6 @@
     ],
     "dinero": "concede",
     "colectivos": [
-      "familias",
       "educacion"
     ],
     "efecto": "general",
@@ -125,7 +124,6 @@
       },
       "dinero": "título: «becas»",
       "colectivos": {
-        "familias": "título: «familia»",
         "educacion": "título: «becas»"
       },
       "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",

@@ -281,8 +281,7 @@
     "acciones": [],
     "dinero": "nada",
     "colectivos": [
-      "familias",
-      "mujeres"
+      "familias"
     ],
     "efecto": "administraciones",
     "duracion": "sin_plazo",
@@ -291,8 +290,7 @@
       "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "familias": "título: «infancia»",
-        "mujeres": "título: «mujer»"
+        "familias": "título: «infancia»"
       },
       "efecto": "organización interna de la Administración (según el título)",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

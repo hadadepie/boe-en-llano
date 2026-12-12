@@ -85,18 +85,14 @@
   "etiquetas": {
     "acciones": [],
     "dinero": "presupuesto",
-    "colectivos": [
-      "educacion"
-    ],
+    "colectivos": [],
     "efecto": "administraciones",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {},
       "dinero": "título: «credito extraordinario»",
-      "colectivos": {
-        "educacion": "título: «universidad»"
-      },
+      "colectivos": {},
       "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

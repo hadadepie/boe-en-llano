@@ -95,7 +95,6 @@
     ],
     "dinero": "pagos",
     "colectivos": [
-      "mayores",
       "empleo"
     ],
     "efecto": "sin_dato",
@@ -107,7 +106,6 @@
       },
       "dinero": "título: «pension»",
       "colectivos": {
-        "mayores": "título: «pension»",
         "empleo": "título: «seguridad social»"
       },
       "efecto": "el rango (Resolución) no basta para saberlo",

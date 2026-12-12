@@ -100,14 +100,14 @@
     "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "general",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {},
       "dinero": "título: «presupuest»",
       "colectivos": {},
       "efecto": "norma con rango de ley (Ley)",
-      "duracion": "«ejercicio 2024»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }

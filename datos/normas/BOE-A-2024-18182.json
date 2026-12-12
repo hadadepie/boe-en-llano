@@ -142,7 +142,6 @@
     ],
     "dinero": "nada",
     "colectivos": [
-      "familias",
       "salud"
     ],
     "efecto": "general",
@@ -154,7 +153,6 @@
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "familias": "título: «familia»",
         "salud": "título: «salud»"
       },
       "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",

@@ -86,9 +86,7 @@
       "tratado"
     ],
     "dinero": "nada",
-    "colectivos": [
-      "familias"
-    ],
+    "colectivos": [],
     "efecto": "exterior",
     "duracion": "sin_plazo",
     "social": false,
@@ -97,9 +95,7 @@
         "tratado": "rango: Acuerdo Internacional"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {
-        "familias": "título: «familia»"
-      },
+      "colectivos": {},
       "efecto": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

@@ -99,7 +99,6 @@
     ],
     "dinero": "nada",
     "colectivos": [
-      "familias",
       "empleo"
     ],
     "efecto": "corrige",
@@ -112,7 +111,6 @@
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "familias": "título: «familia»",
         "empleo": "título: «desempleo»"
       },
       "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",

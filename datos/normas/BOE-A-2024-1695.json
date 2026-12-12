@@ -77,14 +77,14 @@
   },
   "etiquetas": {
     "acciones": [],
-    "dinero": "concede",
+    "dinero": "nada",
     "colectivos": [],
     "efecto": "ayuda",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {},
-      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

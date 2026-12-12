@@ -85,9 +85,7 @@
       "aprueba"
     ],
     "dinero": "nada",
-    "colectivos": [
-      "familias"
-    ],
+    "colectivos": [],
     "efecto": "corrige",
     "duracion": "sin_plazo",
     "social": false,
@@ -97,9 +95,7 @@
         "aprueba": "título: «convenio»"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {
-        "familias": "título: «familia»"
-      },
+      "colectivos": {},
       "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

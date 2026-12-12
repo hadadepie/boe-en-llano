@@ -119,7 +119,6 @@
     ],
     "dinero": "pagos",
     "colectivos": [
-      "mayores",
       "empleo"
     ],
     "efecto": "sector",
@@ -131,7 +130,6 @@
       },
       "dinero": "título: «pension»",
       "colectivos": {
-        "mayores": "título: «pension»",
         "empleo": "título: «empleo»"
       },
       "efecto": "circular de un supervisor: obliga a las entidades que supervisa",

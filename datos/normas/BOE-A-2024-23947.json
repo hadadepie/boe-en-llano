@@ -89,7 +89,7 @@
     "dinero": "recauda",
     "colectivos": [],
     "efecto": "sin_dato",
-    "duracion": "temporal",
+    "duracion": "emergencia",
     "social": false,
     "motivos": {
       "acciones": {
@@ -99,7 +99,7 @@
       "dinero": "título: «impuesto»",
       "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",
-      "duracion": "«ejercicio 2024»"
+      "duracion": "título: «dana»"
     },
     "metodo": "reglas"
   }

@@ -110,9 +110,7 @@
       "crea"
     ],
     "dinero": "nada",
-    "colectivos": [
-      "salud"
-    ],
+    "colectivos": [],
     "efecto": "general",
     "duracion": "sin_plazo",
     "social": false,
@@ -122,9 +120,7 @@
         "crea": "título: «por la que se crea»"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {
-        "salud": "título: «salud»"
-      },
+      "colectivos": {},
       "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

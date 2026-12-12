@@ -113,7 +113,6 @@
     "acciones": [],
     "dinero": "nada",
     "colectivos": [
-      "familias",
       "empleo"
     ],
     "efecto": "general",
@@ -123,7 +122,6 @@
       "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "familias": "título: «familia»",
         "empleo": "título: «laboral»"
       },
       "efecto": "norma con rango de ley (Ley)",

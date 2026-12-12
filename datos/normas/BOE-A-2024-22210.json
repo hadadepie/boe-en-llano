@@ -94,7 +94,7 @@
       "empleo"
     ],
     "efecto": "tribunal",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {
@@ -106,7 +106,7 @@
         "empleo": "título: «empleo»"
       },
       "efecto": "decisión de un tribunal sobre una norma (estima)",
-      "duracion": "«ejercicio 2023»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }

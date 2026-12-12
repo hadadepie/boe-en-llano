@@ -95,7 +95,6 @@
     ],
     "dinero": "pagos",
     "colectivos": [
-      "mayores",
       "empleo"
     ],
     "efecto": "general",
@@ -107,7 +106,6 @@
       },
       "dinero": "título: «pension»",
       "colectivos": {
-        "mayores": "título: «pension»",
         "empleo": "título: «empleo»"
       },
       "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",

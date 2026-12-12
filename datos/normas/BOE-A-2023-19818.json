@@ -91,7 +91,7 @@
     "dinero": "nada",
     "colectivos": [],
     "efecto": "sin_dato",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {
@@ -101,7 +101,7 @@
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",
-      "duracion": "«ejercicio 2022»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }

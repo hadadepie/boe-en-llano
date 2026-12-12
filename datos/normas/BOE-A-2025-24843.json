@@ -72,9 +72,7 @@
       "crea"
     ],
     "dinero": "nada",
-    "colectivos": [
-      "educacion"
-    ],
+    "colectivos": [],
     "efecto": "sin_dato",
     "duracion": "sin_plazo",
     "social": false,
@@ -83,9 +81,7 @@
         "crea": "título: «por el que se establece»"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {
-        "educacion": "título: «universidad»"
-      },
+      "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

@@ -81,7 +81,6 @@
     ],
     "dinero": "pagos",
     "colectivos": [
-      "mayores",
       "empleo"
     ],
     "efecto": "informa",
@@ -93,7 +92,6 @@
       },
       "dinero": "título: «pension»",
       "colectivos": {
-        "mayores": "título: «pension»",
         "empleo": "título: «seguridad social»"
       },
       "efecto": "publica la votación del Congreso sobre un real decreto-ley",

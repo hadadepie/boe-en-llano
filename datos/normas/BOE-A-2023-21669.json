@@ -96,9 +96,7 @@
       "aprueba"
     ],
     "dinero": "concede",
-    "colectivos": [
-      "familias"
-    ],
+    "colectivos": [],
     "efecto": "general",
     "duracion": "temporal",
     "social": false,
@@ -108,9 +106,7 @@
         "aprueba": "título: «se aprueba»"
       },
       "dinero": "título: «ayudas a»",
-      "colectivos": {
-        "familias": "título: «familia»"
-      },
+      "colectivos": {},
       "efecto": "norma con rango de ley (Decreto-ley)",
       "duracion": "«vigente hasta»"
     },

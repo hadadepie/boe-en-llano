@@ -85,7 +85,7 @@
     "dinero": "recauda",
     "colectivos": [],
     "efecto": "sin_dato",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {
@@ -95,7 +95,7 @@
       "dinero": "título: «impuesto»",
       "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",
-      "duracion": "«ejercicio 2026»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }

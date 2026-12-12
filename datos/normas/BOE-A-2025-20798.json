@@ -93,9 +93,7 @@
       "emergencia"
     ],
     "dinero": "nada",
-    "colectivos": [
-      "familias"
-    ],
+    "colectivos": [],
     "efecto": "tribunal",
     "duracion": "emergencia",
     "social": false,
@@ -106,9 +104,7 @@
         "emergencia": "título: «emergencia»"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {
-        "familias": "título: «familia»"
-      },
+      "colectivos": {},
       "efecto": "decisión de un tribunal sobre una norma (desestima)",
       "duracion": "título: «emergencia»"
     },

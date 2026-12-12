@@ -90,7 +90,7 @@
       "empleo"
     ],
     "efecto": "corrige",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {
@@ -101,7 +101,7 @@
         "empleo": "título: «seguridad social»"
       },
       "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
-      "duracion": "«ejercicio 2025»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }

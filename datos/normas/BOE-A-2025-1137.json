@@ -78,14 +78,14 @@
     "dinero": "nada",
     "colectivos": [],
     "efecto": "informa",
-    "duracion": "sin_plazo",
+    "duracion": "temporal",
     "social": false,
     "motivos": {
       "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "publica la votación del Congreso sobre un real decreto-ley",
-      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+      "duracion": "«durante el ano»"
     },
     "metodo": "reglas"
   }

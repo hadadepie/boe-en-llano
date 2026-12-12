@@ -95,9 +95,7 @@
       "crea"
     ],
     "dinero": "nada",
-    "colectivos": [
-      "educacion"
-    ],
+    "colectivos": [],
     "efecto": "general",
     "duracion": "sin_plazo",
     "social": false,
@@ -106,9 +104,7 @@
         "crea": "título: «por la que se regula»"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {
-        "educacion": "título: «universidad»"
-      },
+      "colectivos": {},
       "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

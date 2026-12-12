@@ -189,7 +189,6 @@
     "acciones": [],
     "dinero": "nada",
     "colectivos": [
-      "familias",
       "salud"
     ],
     "efecto": "general",
@@ -199,7 +198,6 @@
       "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "familias": "título: «familia»",
         "salud": "título: «sanidad»"
       },
       "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",

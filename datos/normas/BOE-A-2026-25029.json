@@ -108,6 +108,7 @@
     ],
     "dinero": "nada",
     "colectivos": [
+      "educacion",
       "migracion"
     ],
     "efecto": "general",
@@ -119,6 +120,7 @@
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
+        "educacion": "título: «universitari»",
         "migracion": "título: «extranjer»"
       },
       "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",

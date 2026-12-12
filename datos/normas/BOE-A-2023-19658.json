@@ -84,18 +84,14 @@
   "etiquetas": {
     "acciones": [],
     "dinero": "pagos",
-    "colectivos": [
-      "mayores"
-    ],
+    "colectivos": [],
     "efecto": "sector",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {},
       "dinero": "título: «pension»",
-      "colectivos": {
-        "mayores": "título: «pension»"
-      },
+      "colectivos": {},
       "efecto": "circular de un supervisor: obliga a las entidades que supervisa",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

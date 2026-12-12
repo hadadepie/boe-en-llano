@@ -165,7 +165,6 @@
     ],
     "dinero": "nada",
     "colectivos": [
-      "familias",
       "empleo"
     ],
     "efecto": "general",
@@ -177,7 +176,6 @@
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "familias": "título: «familia»",
         "empleo": "título: «trabajador»"
       },
       "efecto": "norma con rango de ley (Real Decreto-ley)",

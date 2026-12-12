@@ -112,7 +112,7 @@
     "acciones": [
       "modifica"
     ],
-    "dinero": "concede",
+    "dinero": "nada",
     "colectivos": [],
     "efecto": "ayuda",
     "duracion": "sin_plazo",
@@ -121,7 +121,7 @@
       "acciones": {
         "modifica": "título: «por el que se modifica»"
       },
-      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

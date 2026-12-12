@@ -80,7 +80,6 @@
     ],
     "dinero": "nada",
     "colectivos": [
-      "familias",
       "empleo"
     ],
     "efecto": "informa",
@@ -92,7 +91,6 @@
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "familias": "título: «familia»",
         "empleo": "título: «trabajador»"
       },
       "efecto": "publica la votación del Congreso sobre un real decreto-ley",

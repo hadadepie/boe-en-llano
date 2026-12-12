@@ -99,21 +99,17 @@
       "crea"
     ],
     "dinero": "concede",
-    "colectivos": [
-      "familias"
-    ],
+    "colectivos": [],
     "efecto": "ayuda",
     "duracion": "sin_plazo",
-    "social": true,
+    "social": false,
     "motivos": {
       "acciones": {
         "ayudas": "título: «concesion directa»",
         "crea": "título: «por el que se regula»"
       },
-      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
-      "colectivos": {
-        "familias": "título: «familia»"
-      },
+      "dinero": "título: «concesion directa»",
+      "colectivos": {},
       "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

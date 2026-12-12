@@ -95,7 +95,7 @@
       "empleo"
     ],
     "efecto": "sin_dato",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {
@@ -107,7 +107,7 @@
         "empleo": "título: «seguridad social»"
       },
       "efecto": "el rango (Resolución) no basta para saberlo",
-      "duracion": "«ejercicio 2023»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }

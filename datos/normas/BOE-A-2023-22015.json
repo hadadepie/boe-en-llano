@@ -103,7 +103,7 @@
       "empleo"
     ],
     "efecto": "general",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {},
@@ -112,7 +112,7 @@
         "empleo": "título: «seguridad social»"
       },
       "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
-      "duracion": "«ejercicio 2023»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }

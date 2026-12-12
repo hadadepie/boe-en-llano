@@ -90,7 +90,6 @@
     "acciones": [],
     "dinero": "pagos",
     "colectivos": [
-      "mayores",
       "empleo"
     ],
     "efecto": "general",
@@ -100,7 +99,6 @@
       "acciones": {},
       "dinero": "título: «pension»",
       "colectivos": {
-        "mayores": "título: «pension»",
         "empleo": "título: «empleo»"
       },
       "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",

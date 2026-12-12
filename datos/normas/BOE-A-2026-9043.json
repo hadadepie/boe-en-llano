@@ -97,7 +97,6 @@
     "dinero": "pagos",
     "colectivos": [
       "discapacidad",
-      "familias",
       "pobreza"
     ],
     "efecto": "general",
@@ -112,7 +111,6 @@
       "dinero": "título: «prestacion»",
       "colectivos": {
         "discapacidad": "título: «dependencia»",
-        "familias": "título: «familia»",
         "pobreza": "título: «servicios sociales»"
       },
       "efecto": "norma con rango de ley (Decreto-ley)",

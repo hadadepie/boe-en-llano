@@ -185,3 +185,47 @@ def test_providencia_del_tc_no_modifica_otra_norma():
     t = "Recurso de inconstitucionalidad n.º 1-2025, contra la Ley 17/2023, por la que se modifica la Ley 3/2007"
     assert "modifica" not in _e(t, rango="Providencia")["acciones"]
     assert "modifica" in _e("Ley 5/2025, por la que se modifica la Ley 3/2007", rango="Ley")["acciones"]
+
+
+# ---------- Revisión: falsos positivos ----------
+def test_organismo_emisor_no_da_colectivo_ni_social():
+    e = etiquetas.etiquetar(norma("Resolución de 1 de marzo de 2026, de la Universidad de Cádiz, por la que se nombra "
+                                  "Catedrático de Universidad", a_quien="ayuda"))
+    assert "educacion" not in e["colectivos"] and e["social"] is False
+    e = etiquetas.etiquetar(norma("Convenio con la Tesorería General de la Seguridad Social", a_quien="ayuda"))
+    assert e["colectivos"] == [] and e["social"] is False
+    e = etiquetas.etiquetar(norma("Resolución de 2 de enero de 2026, de la Dirección General de Familia de productos, "
+                                  "por la que se aprueba un modelo"))
+    assert "familias" not in e["colectivos"]
+    assert etiquetas.etiquetar(norma("Orden por la que se regula la ayuda a las familias numerosas",
+                                     a_quien="ayuda"))["social"] is True
+
+
+def test_pension_de_orfandad_no_es_mayores():
+    e = etiquetas.etiquetar(norma("Orden por la que se regula la pensión de orfandad"))
+    assert "mayores" not in e["colectivos"]
+
+
+def test_ayuda_sin_palabras_de_dinero_no_concede():
+    e = etiquetas.etiquetar(norma("Real Decreto por el que se regula el reconocimiento de derechos de los extranjeros",
+                                  a_quien="ayuda"))
+    assert e["dinero"] == "nada"
+
+
+def test_textos_neutros_en_la_leyenda():
+    ley = etiquetas.leyenda()
+    assert ley["d"]["recauda"] == "Trata de impuestos o tasas"
+    assert ley["a"]["emergencia"] == "Menciona una emergencia"
+    assert ley["u"]["emergencia"] == "Menciona una emergencia"
+
+
+def test_prevencion_de_incendios_no_es_emergencia():
+    e = etiquetas.etiquetar(norma("Orden por la que se aprueba el plan de prevención de incendios forestales"))
+    assert "emergencia" not in e["acciones"] and e["duracion"] == "sin_plazo"
+
+
+def test_temporal_acotado():
+    assert etiquetas.etiquetar(norma("Resolución por la que se publica la Liquidación del ejercicio 2023"))["duracion"] == "sin_plazo"
+    for t in ("Orden por la que se aprueban los presupuestos del ejercicio 2026", "Orden vigente hasta el 5 de mayo",
+              "Orden por la que se regula algo durante el año 2026"):
+        assert etiquetas.etiquetar(norma(t))["duracion"] == "temporal", t

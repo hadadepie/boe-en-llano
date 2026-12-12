@@ -75,9 +75,7 @@
       "crea"
     ],
     "dinero": "nada",
-    "colectivos": [
-      "familias"
-    ],
+    "colectivos": [],
     "efecto": "sin_dato",
     "duracion": "sin_plazo",
     "social": false,
@@ -86,9 +84,7 @@
         "crea": "título: «por la que se crea»"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {
-        "familias": "título: «juventud»"
-      },
+      "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

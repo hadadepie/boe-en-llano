@@ -119,8 +119,7 @@
     ],
     "dinero": "nada",
     "colectivos": [
-      "discapacidad",
-      "familias"
+      "discapacidad"
     ],
     "efecto": "general",
     "duracion": "sin_plazo",
@@ -131,8 +130,7 @@
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "discapacidad": "título: «dependencia»",
-        "familias": "título: «familia»"
+        "discapacidad": "título: «dependencia»"
       },
       "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

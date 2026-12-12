@@ -85,9 +85,7 @@
       "crea"
     ],
     "dinero": "nada",
-    "colectivos": [
-      "empleo"
-    ],
+    "colectivos": [],
     "efecto": "sin_dato",
     "duracion": "sin_plazo",
     "social": false,
@@ -96,9 +94,7 @@
         "crea": "título: «por la que se crea»"
       },
       "dinero": "sin palabras de dinero en el título",
-      "colectivos": {
-        "empleo": "título: «seguridad social»"
-      },
+      "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },

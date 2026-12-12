@@ -109,7 +109,6 @@
     "acciones": [],
     "dinero": "nada",
     "colectivos": [
-      "familias",
       "empleo"
     ],
     "efecto": "general",
@@ -119,7 +118,6 @@
       "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
-        "familias": "título: «familia»",
         "empleo": "título: «laboral»"
       },
       "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",

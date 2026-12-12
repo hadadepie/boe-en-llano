@@ -86,7 +86,6 @@
     ],
     "dinero": "concede",
     "colectivos": [
-      "familias",
       "educacion"
     ],
     "efecto": "corrige",
@@ -101,7 +100,6 @@
       },
       "dinero": "título: «becas»",
       "colectivos": {
-        "familias": "título: «familia»",
         "educacion": "título: «becas»"
       },
       "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",

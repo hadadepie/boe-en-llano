@@ -122,14 +122,14 @@
     "dinero": "nada",
     "colectivos": [],
     "efecto": "general",
-    "duracion": "sin_plazo",
+    "duracion": "temporal",
     "social": false,
     "motivos": {
       "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "norma con rango de ley (Real Decreto-ley)",
-      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+      "duracion": "«durante el ano»"
     },
     "metodo": "reglas"
   }

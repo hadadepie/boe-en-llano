@@ -86,7 +86,7 @@
     "acciones": [
       "modifica"
     ],
-    "dinero": "concede",
+    "dinero": "nada",
     "colectivos": [
       "educacion"
     ],
@@ -97,7 +97,7 @@
       "acciones": {
         "modifica": "título: «por el que se modifica»"
       },
-      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {
         "educacion": "título: «escolar»"
       },

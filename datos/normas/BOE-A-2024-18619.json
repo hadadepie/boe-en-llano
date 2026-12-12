@@ -100,7 +100,7 @@
     "dinero": "concede",
     "colectivos": [],
     "efecto": "ayuda",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {
@@ -108,10 +108,10 @@
         "modifica": "título: «por el que se modifica»",
         "aprueba": "título: «se aprueba»"
       },
-      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "dinero": "título: «bases reguladoras»",
       "colectivos": {},
       "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
-      "duracion": "«ejercicio 2024»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }

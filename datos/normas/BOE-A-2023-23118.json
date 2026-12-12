@@ -90,7 +90,7 @@
     "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "administraciones",
-    "duracion": "temporal",
+    "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {
@@ -99,7 +99,7 @@
       "dinero": "título: «presupuest»",
       "colectivos": {},
       "efecto": "organización interna de la Administración (según el título)",
-      "duracion": "«ejercicio 2023»"
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
   }
