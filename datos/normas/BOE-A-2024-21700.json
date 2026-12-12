@@ -117,5 +117,25 @@
       "parrafo": 23,
       "texto": "1. Este real decreto será de aplicación a todo el territorio nacional.\n2. Las disposiciones del real decreto se aplicarán a los tripulantes de cubierta, a los expertos en gas natural licuado y a los expertos en navegación de pasaje que operan los siguientes tipos de embarcaciones en todas las vías navegables interiores no marítimas:\na) Buques de eslora igual o superior a 20 metros;\nb) Buques en los que el producto de eslora × manga × calado sea igual o superior a 100 metros cúbicos;\nc) Remolcadores y empujadores destinados a:"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

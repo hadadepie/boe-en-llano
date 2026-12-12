@@ -67,5 +67,25 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "pagos",
+    "colectivos": [
+      "mayores"
+    ],
+    "efecto": "informa",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «pension»",
+      "colectivos": {
+        "mayores": "título: «pension»"
+      },
+      "efecto": "aviso sobre un tratado (entrada en vigor, aplicación, terminación…)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

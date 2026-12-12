@@ -99,5 +99,25 @@
       "parrafo": 16,
       "texto": "La presente orden aprueba los modelos de autoliquidación de la tasa y liquidación del canon previstos en los artículos 5.Ocho.a) y 4.Seis de la Ley 13/1998, de 4 de mayo, de Ordenación del Mercado de Tabacos y Normativa Tributaria, de acuerdo con lo previsto en la Orden de 4 de junio de 1998 por la que se regulan determinados aspectos de la gestión recaudatoria de las tasas que constituyen derechos de la Hacienda Pública, y regula el criterio para la medición de distancias en los procedimientos ante el Comisionado para el Mercado de Tabacos."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «tasas»",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

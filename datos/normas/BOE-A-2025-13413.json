@@ -116,5 +116,25 @@
       "parrafo": 34,
       "texto": "Este real decreto se aplica a las cinco demarcaciones marinas españolas: noratlántica, sudatlántica, Estrecho y Alborán, levantino-balear y canaria, definidas en el artículo 6.2 de la Ley 41/2010, de 29 de diciembre, y en los términos estipulados en el artículo 2 de dicha Ley."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

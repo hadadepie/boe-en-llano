@@ -113,5 +113,25 @@
       "parrafo": 43,
       "texto": "b) El Real Decreto 543/2007, de 27 de abril, por el que se determinan las normas de seguridad y de prevención de la contaminación a cumplir por los buques pesqueros menores de 24 metros de eslora (L).\nc) El Real Decreto 804/2014, de 19 de septiembre, por el que se establecen el régimen jurídico y las normas de seguridad y prevención de la contaminación de los buques de recreo que transporten hasta doce pasajeros.\nd) El Real Decreto 339/2021, de 18 de mayo, por el que se regula el equipo de seguridad y de prevención de la contaminación de las embarcaciones de recreo."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

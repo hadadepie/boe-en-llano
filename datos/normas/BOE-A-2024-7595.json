@@ -74,5 +74,29 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "educacion"
+    ],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "educacion": "título: «universidad»"
+      },
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

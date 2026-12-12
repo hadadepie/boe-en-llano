@@ -67,5 +67,29 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "mayores"
+    ],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «pension»",
+      "colectivos": {
+        "mayores": "título: «pension»"
+      },
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

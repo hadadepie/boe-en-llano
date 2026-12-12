@@ -156,5 +156,31 @@
       "parrafo": 1501,
       "texto": "1. Podrán solicitar una autorización de residencia temporal de familiar de una persona de nacionalidad española, siempre que convivan, quienes se encuentren en alguna de las siguientes situaciones:\na) El cónyuge mayor de dieciocho años, siempre y cuando no haya recaído acuerdo o declaración de nulidad del vínculo matrimonial o divorcio y no se haya celebrado en fraude de ley."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "migracion"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "migracion": "título: «extranjer»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

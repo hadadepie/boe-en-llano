@@ -142,5 +142,25 @@
       "parrafo": 356,
       "texto": "1. El presente decreto-ley es aplicable a la transmisión onerosa o gratuita de las parcelas situadas en cualquier municipio de La Palma a que se refiere el artículo 4 del Decreto-ley 1/2022, de 20 de enero, de medidas urgentes en materia urbanística y económica para la construcción o reconstrucción de edificaciones destinadas a uso residencial afectadas por la erupción volcánica en la isla de La Palma."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "emergencia": "título: «volcan»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "título: «volcan»"
+    },
+    "metodo": "reglas"
   }
 }

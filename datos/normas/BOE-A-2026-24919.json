@@ -116,5 +116,25 @@
       "parrafo": 150,
       "texto": "Este real decreto se aplica a los estudios de grado en enseñanzas artísticas superiores, a los estudios de máster en enseñanzas artísticas, así como a las enseñanzas artísticas propias o de formación permanente."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

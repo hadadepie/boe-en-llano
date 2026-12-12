@@ -74,5 +74,25 @@
       "motivo": "norma de la propia comunidad (Aragón)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «subvenci»"
+      },
+      "dinero": "título: «subvenci»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "«para el ano»"
+    },
+    "metodo": "reglas"
   }
 }

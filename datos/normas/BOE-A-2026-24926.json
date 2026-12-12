@@ -118,5 +118,25 @@
       "parrafo": 42,
       "texto": "1. Lo dispuesto en el presente real decreto será de aplicación a:\na) El operador del sistema.\nb) El transportista único y a los distribuidores que excepcionalmente sean titulares de instalaciones de transporte.\nc) Los distribuidores, en calidad de titulares y gestores de la red de distribución, así como los titulares de las redes de distribución cerradas previstas en el Real Decreto 314/2023, de 25 de abril, por el que se desarrolla el procedimiento y los requisitos para el otorgamiento de la autorización administrativa de las redes de distribución de energía eléctrica cerradas.\n2. Asimismo, lo dispuesto en el presente real decreto será de aplicación a las siguientes instalaciones tanto del Sistema Eléctrico Peninsular Español como del Sistema Eléctrico No Peninsular que, de conformidad con el apartado 3, tengan la consideración de nuevas instalaciones:"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

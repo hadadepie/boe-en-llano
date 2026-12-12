@@ -79,5 +79,33 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "presupuesto",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "corrige",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)",
+        "modifica": "título: «por la que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «credito»",
+      "colectivos": {
+        "salud": "título: «sanidad»"
+      },
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

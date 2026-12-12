@@ -121,5 +121,31 @@
         "149.1.13.ª"
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "modifica"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «subvenci»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "título: «subvenci»",
+      "colectivos": {
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

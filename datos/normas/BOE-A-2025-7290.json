@@ -86,5 +86,25 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Providencia"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el tribunal admite a trámite un recurso: aún no decide el fondo, pero el Gobierno invoca el artículo 161.2 de la Constitución y la norma recurrida queda suspendida; el tribunal debe ratificar o levantar la suspensión en un plazo no superior a cinco meses",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

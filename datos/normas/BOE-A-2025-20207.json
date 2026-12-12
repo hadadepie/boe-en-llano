@@ -82,5 +82,25 @@
       "parrafo": 14,
       "texto": "Esta Instrucción técnica complementaria, en adelante ITC, desarrolla las normas aplicables a la instalación, modificación o traslado de las fábricas y depósitos de explosivos, así como a la logística de la carga de las unidades de transporte en dichos establecimientos."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -130,5 +130,31 @@
       "parrafo": 17,
       "texto": "1. La presente orden tiene por objeto determinar los plazos y el modelo que deben seguir las plataformas en línea de alquiler de corta duración que permiten celebrar contratos a distancia, para transmitir los datos de actividad por unidad a la Ventanilla Única Digital de Arrendamientos, de acuerdo con la definición dada por Reglamento (UE) 2024/1028 del Parlamento Europeo y del Consejo, de 11 de abril de 2024, sobre la recogida y el intercambio de datos relativos a los servicios de alquiler de alojamientos de corta duración y por el que se modifica el Reglamento (UE) 2018/1724, y el Real Decreto 1312/2024, de 23 de diciembre, por el que se regula el procedimiento de Registro Único de Arrendamientos y se crea la Ventanilla Única Digital de Arrendamientos para la recogida y el intercambio de datos relativos a los servicios de alquiler de alojamientos de corta duración, junto con el número…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "vivienda"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»",
+        "aprueba": "título: «modelo»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "vivienda": "título: «alquiler»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

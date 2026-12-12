@@ -112,5 +112,25 @@
       "parrafo": 37,
       "texto": "En el Registro se inscribirán todas las presas y embalses y balsas de altura superior a cinco metros o de capacidad mayor de 100.000 metros cúbicos, sean de titularidad pública o privada, existentes, en construcción o que se vayan a construir, y sobre los que la Administración General del Estado ostente la competencia en materia de su seguridad."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se crea»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

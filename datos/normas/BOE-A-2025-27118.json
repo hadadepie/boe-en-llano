@@ -82,5 +82,31 @@
       "motivo": "el título competencial no cita reglas del artículo 149 de la Constitución",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "mayores"
+    ],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «pension»",
+      "colectivos": {
+        "mayores": "título: «pension»"
+      },
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

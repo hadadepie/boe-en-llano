@@ -256,5 +256,21 @@
       "parrafo": 49,
       "texto": "1. Este real decreto tiene por objeto establecer los requisitos para la realización de los controles y otras actividades oficiales, en particular los referidos al muestreo y análisis, ensayo y diagnóstico, así como las actuaciones derivadas, incluyendo las medidas a adoptar por las autoridades competentes, las autoridades de control ecológico, los organismos delegados o las personas físicas en las que se hayan delegado ciertas funciones de control oficial, en su caso."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

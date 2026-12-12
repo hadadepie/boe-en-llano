@@ -105,5 +105,35 @@
       ],
       "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea",
+      "modifica"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "familias",
+      "educacion"
+    ],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": true,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «bases reguladoras»",
+        "crea": "título: «por la que se establece»",
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {
+        "familias": "título: «juventud»",
+        "educacion": "título: «educacion»"
+      },
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

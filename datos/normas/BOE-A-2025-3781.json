@@ -120,5 +120,29 @@
       "parrafo": 34,
       "texto": "1. Este real decreto tiene como objeto establecer el régimen aplicable a la aeronavegabilidad, tanto inicial como continuada, de las aeronaves ultraligeras motorizadas (en lo sucesivo, «aeronaves», o «aeronaves ULM»).\n2. Este real decreto es de aplicación al diseño, fabricación y utilización en los aspectos relacionados con la aeronavegabilidad, de los aerodinos motorizados civiles incluidos en alguna de las categorías establecidas en el artículo 1, apartado 2 del Real Decreto 765/2022, de 20 de septiembre, por el que se regula el uso de aeronaves motorizadas ultraligeras (ULM), y con exclusión de los previstos en su artículo 2.\n3. No obstante, a los aviones ULM de los de la «Categoría A» recogida en el artículo 1, apartado 2, del Real Decreto 765/2022, de 20 de septiembre, que no presenten características de diseño novedosas o inusuales, entendiendo por tales las que no estén cubiertas…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»",
+        "modifica": "título: «por el que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

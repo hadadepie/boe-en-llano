@@ -103,5 +103,25 @@
       "parrafo": 24,
       "texto": "1. Mediante esta orden se crea la Plataforma Digital de Colaboración entre las Administraciones Públicas, en adelante Cooper@, que se adscribirá a la Secretaría de Estado de Política Territorial, u órgano competente en materia de coordinación y cooperación territorial.\n2. Cooper@ promoverá el funcionamiento más eficiente y será de aplicación a los siguientes órganos de cooperación:\na) La Conferencia de Presidentes y su Comité Preparatorio.\nb) Las Conferencias Sectoriales, así como a aquellos otros órganos de cooperación que, con una denominación distinta, se encuentren englobados en el concepto de Conferencia Sectorial previsto en el artículo 147 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.\nc) Las Comisiones Sectoriales."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se crea»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

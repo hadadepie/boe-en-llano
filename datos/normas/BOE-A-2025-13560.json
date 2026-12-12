@@ -90,5 +90,21 @@
       "parrafo": 36,
       "texto": "La presente ley es de aplicación a todas aquellas personas que presenten una enfermedad incurable avanzada y que deban tomar decisiones relacionadas con dicho proceso, bien sea en el domicilio o en un centro sanitario o social, público o privado, en el ámbito territorial de La Rioja."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

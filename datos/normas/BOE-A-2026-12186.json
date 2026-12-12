@@ -80,5 +80,21 @@
       "parrafo": 35,
       "texto": "La presente ley tiene por objeto regular los colegios profesionales cuya actividad se desarrolle exclusivamente dentro del ámbito territorial del Principado de Asturias, sin perjuicio de lo dispuesto en la legislación estatal básica aplicable."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

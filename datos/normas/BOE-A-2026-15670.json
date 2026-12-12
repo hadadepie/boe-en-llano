@@ -85,5 +85,25 @@
       "parrafo": 192,
       "texto": "1. Estos acuerdos administrativos establecen las modalidades prácticas de las visitas conjuntas a las que hace referencia el artículo 1, apartado 3, del anexo 22, y el artículo 265 del acuerdo entre la Unión Europea y el Reino Unido con respecto a Gibraltar."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "tratado"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "exterior",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "tratado": "rango: Acuerdo Internacional"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

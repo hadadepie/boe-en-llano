@@ -76,5 +76,37 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "ayudas",
+      "precios",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "familias",
+      "educacion"
+    ],
+    "efecto": "corrige",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)",
+        "ayudas": "título: «becas»",
+        "precios": "título: «cuantias»",
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "título: «becas»",
+      "colectivos": {
+        "familias": "título: «familia»",
+        "educacion": "título: «becas»"
+      },
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

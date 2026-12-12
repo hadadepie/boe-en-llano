@@ -103,5 +103,27 @@
       "parrafo": 39,
       "texto": "1. Las disposiciones de este reglamento se aplicarán a las unidades informantes que deban suministrar la información necesaria para la elaboración de las estadísticas del comercio internacional de bienes dentro de la Unión Europea (INTRASTAT), a que se refiere el anexo V, capítulo I, sección 7, del Reglamento de Ejecución (UE) 2020/1197 de la Comisión, de 30 de julio de 2020, por el que se establecen especificaciones técnicas y modalidades con arreglo al Reglamento (UE) 2019/2152 del Parlamento Europeo y del Consejo relativo a las estadísticas empresariales europeas que deroga diez actos jurídicos en el ámbito de las estadísticas empresariales.\n2. A estos efectos y de acuerdo con lo establecido en el citado Reglamento de Ejecución (UE) 2020/1197, se considerarán unidades informantes a los sujetos pasivos del Impuesto sobre el Valor Añadido y a las personas y entidades que, sin serlo, se…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

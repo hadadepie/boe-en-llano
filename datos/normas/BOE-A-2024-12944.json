@@ -340,5 +340,25 @@
       "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "prorroga"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "prorroga": "título: «se prorroga»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

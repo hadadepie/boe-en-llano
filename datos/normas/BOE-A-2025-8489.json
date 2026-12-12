@@ -114,5 +114,27 @@
       "parrafo": 48,
       "texto": "1. Esta ley tiene por objeto la regulación del régimen jurídico de las tasas y los precios públicos que se exijan por la Administración general e institucional de la Comunidad Autónoma del País Vasco.\n2. Quedan excluidos de la aplicación de esta ley los ingresos derivados de las actividades que realicen y de los servicios que presten las entidades pertenecientes al sector público de la Comunidad Autónoma del País Vasco cuando actúen según normas de derecho privado.\n3. Quedan excluidas de la aplicación de esta ley las tarifas que abonen las personas usuarias por la utilización de la obra o por la prestación del servicio a las concesionarias de obras y de servicios conforme a la legislación de contratos del sector público, que son prestaciones patrimoniales de carácter público no tributarias."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "precios",
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "precios": "título: «precios»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «tasas»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Decreto Legislativo)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

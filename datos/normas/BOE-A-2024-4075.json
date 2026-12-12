@@ -112,5 +112,31 @@
       "parrafo": 49,
       "texto": "1. Los partícipes de los planes de pensiones de empleo, incluidos los partícipes en suspenso en el momento del cálculo de las previsiones de prestación, deberán recibir con periodicidad, al menos anual, información acerca de las previsiones de las prestaciones de pensión basadas en la edad de jubilación. Esta comunicación podrá realizarse conjuntamente con otra información remitida anualmente a cada partícipe de acuerdo con el artículo 34.2 del Reglamento de planes y fondos de pensiones teniendo en cuenta los medios de comunicación establecidos en el artículo 34.8 del Reglamento de planes y fondos de pensiones.\n2. La entidad gestora de fondos de pensiones deberá seguir informando de estas previsiones de prestación a los partícipes que, habiendo alcanzado la edad de jubilación prevista en el artículo 7.2, no hubiesen accedido a la jubilación, adaptando las previsiones a las…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "mayores",
+      "empleo"
+    ],
+    "efecto": "sector",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "título: «pension»",
+      "colectivos": {
+        "mayores": "título: «pension»",
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "circular de un supervisor: obliga a las entidades que supervisa",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

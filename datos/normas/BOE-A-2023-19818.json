@@ -82,5 +82,27 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "«ejercicio 2022»"
+    },
+    "metodo": "reglas"
   }
 }

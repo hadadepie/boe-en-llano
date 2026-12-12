@@ -131,5 +131,29 @@
       "parrafo": 23,
       "texto": "Lo dispuesto en este real decreto será de aplicación exclusivamente a los productos sanitarios referidos en el artículo 3.4, incluidos o susceptibles de ser incluidos en el régimen de financiación del Sistema Nacional de Salud, para pacientes no hospitalizados."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "título: «prestacion»",
+      "colectivos": {
+        "salud": "título: «sanitari»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

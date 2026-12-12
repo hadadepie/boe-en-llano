@@ -101,5 +101,35 @@
       "parrafo": 36,
       "texto": "Para el curso académico 2025-2026 y, con cargo a los créditos correspondientes de los Presupuestos Generales del Estado, se realizarán las siguientes convocatorias de becas y ayudas al estudio, sin número determinado de personas beneficiarias:\n1. Convocatoria de becas y ayudas al estudio de carácter general, dirigidas a las siguientes enseñanzas del sistema educativo español:\na) Bachillerato.\nb) Ciclos de Formación Profesional de Grado Medio y de Grado Superior, incluidos los estudios de Formación Profesional realizados en los centros docentes militares.\nc) Enseñanzas Artísticas Profesionales."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "precios",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "familias",
+      "educacion"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «becas»",
+        "precios": "título: «cuantias»",
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "título: «becas»",
+      "colectivos": {
+        "familias": "título: «familia»",
+        "educacion": "título: «becas»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

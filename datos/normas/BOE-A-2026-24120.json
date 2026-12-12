@@ -144,5 +144,29 @@
       "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "precios"
+    ],
+    "dinero": "recauda",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "administraciones",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "precios": "título: «salario minimo»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {
+        "empleo": "título: «salario»"
+      },
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

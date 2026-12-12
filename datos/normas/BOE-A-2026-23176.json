@@ -131,5 +131,27 @@
       "parrafo": 51,
       "texto": "1. Este real decreto se aplicará a todos los regímenes del sistema de la Seguridad Social, sin más particularidades que las que expresamente se indican.\n2. No será de aplicación al personal funcionario incluido en el ámbito de aplicación del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, que se regirá por lo previsto en el artículo 49.e) de dicha ley, así como por el resto de las normas de Función Pública que se dicten en desarrollo de la misma."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "pagos",
+    "colectivos": [
+      "familias",
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «prestacion»",
+      "colectivos": {
+        "familias": "título: «menores»",
+        "empleo": "título: «seguridad social»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

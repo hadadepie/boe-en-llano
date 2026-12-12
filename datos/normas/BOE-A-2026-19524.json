@@ -84,5 +84,25 @@
       "parrafo": 11,
       "texto": "La presente resolución será de aplicación al personal al servicio de la Administración de Justicia que se regula en el artículo 470 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

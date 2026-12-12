@@ -121,5 +121,29 @@
       "parrafo": 57,
       "texto": "1. Este real decreto es aplicable a las operaciones y actividades en las que las personas trabajadoras estén expuestas o sean susceptibles de estar expuestas a fibras de amianto o de materiales que lo contengan, y especialmente en:\na) Trabajos de demolición de construcciones donde exista amianto o materiales que lo contengan.\nb) Trabajos de desmantelamiento de elementos, maquinaria o utillaje donde exista amianto o materiales que lo contengan.\nc) Trabajos y operaciones destinadas a la retirada de amianto, o de materiales que lo contengan, de equipos, unidades (tales como buques, vehículos, trenes), instalaciones, estructuras o edificios.\nd) Trabajos de mantenimiento y reparación de los materiales con amianto existentes en equipos, unidades (tales como buques, vehículos, trenes), instalaciones, estructuras o edificios."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «salud»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

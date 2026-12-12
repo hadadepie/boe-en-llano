@@ -125,5 +125,27 @@
       "parrafo": 108,
       "texto": "1. Este reglamento será de aplicación a todos los servicios postales, de conformidad con lo establecido en el artículo anterior y de acuerdo con lo establecido en el artículo 3 de la Ley 43/2010, de 30 de diciembre.\n2. Quedan excluidas de la aplicación de este reglamento las obligaciones específicas de servicio postal universal que el Estado encomienda al operador designado para la prestación de dicho servicio, unas obligaciones que se regulan en el Plan de prestación del servicio postal universal."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

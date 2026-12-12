@@ -133,5 +133,25 @@
       "parrafo": 64,
       "texto": "El procedimiento regulado en este capítulo tiene por objeto el restablecimiento de la legalidad en aquellos casos en los que se acredite una vulneración de los derechos de propiedad intelectual mediante la prestación de servicios de la sociedad de la información en las distintas formas que vayan posibilitando los avances tecnológicos, conforme a lo previsto en el artículo 195.2 del texto refundido de la Ley de Propiedad Intelectual."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

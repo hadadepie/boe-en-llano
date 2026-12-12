@@ -89,5 +89,27 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "tribunal",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Sentencia",
+        "emergencia": "título: «incendio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "decisión de un tribunal sobre una norma (estima en parte)",
+      "duracion": "título: «incendio»"
+    },
+    "metodo": "reglas"
   }
 }

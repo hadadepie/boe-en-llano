@@ -159,5 +159,25 @@
       "parrafo": 21,
       "texto": "1. La presente norma es de aplicación a todas las entidades del Tercer Sector de Acción Social, tal y como las define el artículo 2 de la Ley 43/2015, de 9 de octubre, del Tercer Sector de Acción Social, que sean de ámbito estatal."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

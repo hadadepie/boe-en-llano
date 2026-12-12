@@ -82,5 +82,27 @@
       "parrafo": 19,
       "texto": "Este procedimiento aplica a los puntos de medida tipo 4 y 5 de consumidores que no dispongan de registro de consumo horario en sus equipos de medida."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "«para el ano»"
+    },
+    "metodo": "reglas"
   }
 }

@@ -126,5 +126,25 @@
       "parrafo": 66,
       "texto": "1. Este real decreto se aplica a los productos del tabaco con filtros y a los filtros comercializados para utilizarse en combinación con productos del tabaco siempre que contengan plástico y sean de un solo uso y que se introduzcan en el mercado y a los residuos que se generen por el uso de estos productos.\n2. No obstante, este real decreto no se aplica a los residuos derivados de los productos que:\na) Hayan sido fabricados total o parcialmente con plástico y hayan sido concebidos, diseñados o introducidos en el mercado para ser rellenados o reutilizados con el mismo fin para el que fueron concebidos.\nb) Hayan sido fabricados con polímeros naturales no modificados químicamente, tal como se define en la Comunicación de la Comisión-Directrices de la Comisión relativas a los productos de plástico de un solo uso con arreglo a la Directiva (UE) 2019/904 del Parlamento Europeo y del Consejo,…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

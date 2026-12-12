@@ -86,5 +86,33 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial",
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "mujeres"
+    ],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Sentencia",
+        "crea": "título: «por el que se crea»",
+        "aprueba": "título: «plan nacional»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "mujeres": "título: «igualdad»"
+      },
+      "efecto": "decisión de un tribunal sobre una norma (estima en parte)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

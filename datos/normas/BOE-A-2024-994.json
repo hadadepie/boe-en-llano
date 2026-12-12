@@ -133,5 +133,25 @@
       "parrafo": 519,
       "texto": "1. El presente título será aplicable a las empresas, con centro de trabajo en el territorio de la Comunidad Autónoma de Euskadi, beneficiarias de subvenciones contempladas en la presente ley y que se encuentren en alguno de los supuestos a que se refiere el artículo siguiente. Asimismo, será de aplicación a las fundaciones y asociaciones que desarrollen su actividad en el ámbito empresarial.\n2. Quedan excluidas del ámbito de aplicación de este título las subvenciones destinadas a la promoción del uso del euskera en las empresas y a la formación de las personas trabajadoras."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «subvenci»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

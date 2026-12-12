@@ -366,5 +366,25 @@
       "parrafo": 1858,
       "texto": "1. El Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras se aplicará en todo el territorio español.\n2. Lo dispuesto en el número anterior se entenderá sin perjuicio de los regímenes tributarios forales de Concierto y Convenio económico en vigor, respectivamente, en los Territorios Históricos del País Vasco y en la Comunidad Foral de Navarra."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "título: «impuesto»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

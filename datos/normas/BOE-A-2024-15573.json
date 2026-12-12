@@ -81,5 +81,27 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "tratado",
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "exterior",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "tratado": "rango: Acuerdo Internacional",
+        "aprueba": "título: «convenio»"
+      },
+      "dinero": "título: «impuesto»",
+      "colectivos": {},
+      "efecto": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "duracion": "«vigencia de»"
+    },
+    "metodo": "reglas"
   }
 }

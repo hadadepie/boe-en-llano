@@ -81,5 +81,27 @@
       "parrafo": 33,
       "texto": "Estas normas serán de aplicación al personal militar de las escalas de tropa y marinería que participe en el programa formativo Avanza, desde la solicitud de incorporación al programa, hasta su incorporación a los procesos selectivos para el ingreso en el centro docente militar."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se aprueban las normas»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

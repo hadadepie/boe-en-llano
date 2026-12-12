@@ -91,5 +91,31 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "educacion",
+      "migracion"
+    ],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Sentencia"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "educacion": "título: «educacion»",
+        "migracion": "título: «extranjer»"
+      },
+      "efecto": "decisión de un tribunal sobre una norma (estima)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

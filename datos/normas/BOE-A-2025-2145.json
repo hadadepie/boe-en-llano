@@ -606,5 +606,21 @@
       "motivo": "norma de la propia comunidad (Galicia)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "«hasta el 31 de»"
+    },
+    "metodo": "reglas"
   }
 }

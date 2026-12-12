@@ -80,5 +80,27 @@
       "parrafo": 11,
       "texto": "Esta resolución es de aplicación exclusivamente a todos aquellos vehículos afectados por daños causados por la DANA que hubieran sido retirados, por orden de esta autoridad, de las vías interurbanas y travesías a fin de restablecer la movilidad, y que se encuentran almacenados en diversas zonas habilitadas en la Zona de Actividades Logísticas (ZAL) del Puerto de Valencia."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»",
+        "emergencia": "título: «dana»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "título: «dana»"
+    },
+    "metodo": "reglas"
   }
 }

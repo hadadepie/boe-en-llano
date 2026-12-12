@@ -82,5 +82,25 @@
       "parrafo": 27,
       "texto": "Los principios fijados en este real decreto serán de aplicación a las previsiones macroeconómicas así como a las previsiones presupuestarias elaboradas por los órganos establecidos en el artículo 2."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "presupuesto",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "título: «presupuest»",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -2388,5 +2388,25 @@
       "parrafo": 140,
       "texto": "1. Están incluidos en el ámbito de aplicación de este real decreto los combustibles renovables e hipocarbónicos líquidos y gaseosos, y la energía eléctrica de origen renovable utilizados con fines de transporte en el territorio nacional, independientemente del origen geográfico de estos combustibles.\n2. Se incorporan al ámbito de aplicación de este real decreto los combustibles renovables e hipocarbónicos líquidos y gaseosos y de carbono reciclado para fines diferentes a los del transporte en el territorio nacional, de la forma prevista en el título V."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

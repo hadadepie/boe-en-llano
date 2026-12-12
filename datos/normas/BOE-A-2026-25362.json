@@ -86,5 +86,25 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-07"
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Decreto Foral Legislativo)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

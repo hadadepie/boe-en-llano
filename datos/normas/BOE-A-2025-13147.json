@@ -108,5 +108,25 @@
       "parrafo": 16,
       "texto": "1. Los estándares de competencias profesionales integrados en el CNECP tienen validez y son de aplicación en todo el territorio nacional.\n2. La integración en el CNECP no supondrá regulación del ejercicio profesional ni afectará al contenido de las relaciones laborales."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -83,5 +83,29 @@
       "motivo": "norma de la propia comunidad (Galicia)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «salud»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

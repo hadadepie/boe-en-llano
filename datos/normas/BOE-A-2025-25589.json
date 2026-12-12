@@ -84,5 +84,31 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "tratado"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "familias",
+      "educacion"
+    ],
+    "efecto": "exterior",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "tratado": "rango: Acuerdo Internacional"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «juventud»",
+        "educacion": "título: «educacion»"
+      },
+      "efecto": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

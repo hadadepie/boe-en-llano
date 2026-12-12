@@ -192,5 +192,21 @@
       "parrafo": 43,
       "texto": "El derecho de defensa comprende el conjunto de facultades y garantías, reconocidas en el ordenamiento jurídico, que permiten a todas las personas, físicas y jurídicas, proteger y hacer valer, con arreglo a un procedimiento previamente establecido, sus derechos, libertades e intereses legítimos en cualquier tipo de controversia ante los tribunales y administraciones públicas, incluidas las diligencias de investigación del Ministerio Fiscal, o en los medios adecuados de solución de controversias regulados en la normativa de aplicación."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley Orgánica)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

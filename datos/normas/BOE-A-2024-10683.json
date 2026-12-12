@@ -114,5 +114,25 @@
       "parrafo": 87,
       "texto": "1. Este real decreto tiene por objeto desarrollar el catálogo de títulos de las enseñanzas de formación profesional mediante el establecimiento de un nuevo título de Técnico Básico, de conformidad con el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.\n2. Los títulos de Técnico Básico tienen carácter oficial y validez en todo el territorio nacional y no constituyen una regulación del ejercicio profesional."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

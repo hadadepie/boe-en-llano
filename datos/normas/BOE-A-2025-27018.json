@@ -104,5 +104,25 @@
       "parrafo": 20,
       "texto": "Esta circular es de aplicación a todas aquellas sociedades mercantiles o sociedades cooperativas de consumidores y usuarios que desarrollen la actividad de distribución."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sector",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "circular de un supervisor: obliga a las entidades que supervisa",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

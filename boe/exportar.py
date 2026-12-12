@@ -20,6 +20,7 @@ Para que la portada cargue poco, el resultado se parte en tres niveles:
   «encargos_corte» (fecha de la norma más reciente de los datos). indice.json lleva en «encargos» su recuento.
 - web/datos/buscar.json: una línea por norma (id, fecha, titular, tema, impacto)
   para el buscador; la web lo descarga solo cuando alguien busca.
+- web/datos/etiquetas.json: leyenda código → texto de «De un vistazo» (las etiquetas de cada norma van en su semana, con códigos)
 - web/datos/informe.json: las cifras del informe de la legislatura (boe.informe), que
   solo carga «La legislatura».
 - web/datos/presupuestos.json: los Presupuestos Generales del Estado (boe.hacienda) para el
@@ -41,6 +42,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from boe import citadas, informe, relaciones
+from boe import etiquetas as etiquetas_boe
 from boe.clasificar import IMPACTOS, TEMAS
 from boe.resumir import titular_corto, titulo_simplificado
 
@@ -795,6 +797,9 @@ def norma_para_web(n):
         "acuerdo": n.get("acuerdo") or None,
         "cambios": n.get("cambios"),
         "tramitacion": n.get("tramitacion"),
+        # «De un vistazo» (boe.etiquetas): en la semana, solo códigos; los motivos, en el detalle.
+        "etiquetas": etiquetas_boe.compactas(n.get("etiquetas")),
+        "etiquetas_motivos": (n.get("etiquetas") or {}).get("motivos"),
     }
 
 
@@ -1020,7 +1025,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
 # ---------- Partir en archivos pequeños ----------
 # Lo que solo hace falta al abrir la ficha: se quita del archivo de la semana.
 CAMPOS_ENCARGOS = ("encargos", "encargos_corte", "desarrollos", "citas_preambulo")  # solo en las leyes con encargos
-CAMPOS_DETALLE = ("cambios", "cambios_recibidos", "textos_oficiales", "creditos", "competencias", *CAMPOS_ENCARGOS)
+CAMPOS_DETALLE = ("cambios", "cambios_recibidos", "textos_oficiales", "creditos", "competencias", "etiquetas_motivos", *CAMPOS_ENCARGOS)
 
 
 def resumen_cambios(n):
@@ -1058,9 +1063,10 @@ def norma_ligera(n):
 
 def norma_detalle(n):
     listas = {k: n.get(k) or [] for k in CAMPOS_DETALLE
-              if k not in ("textos_oficiales", "competencias", *CAMPOS_ENCARGOS)}
+              if k not in ("textos_oficiales", "competencias", "etiquetas_motivos", *CAMPOS_ENCARGOS)}
     return {"id": n["id"], "preambulo": n.get("preambulo"), **listas, "textos_oficiales": n.get("textos_oficiales") or {},
-            "competencias": n.get("competencias"), **{k: n[k] for k in CAMPOS_ENCARGOS if k in n}}
+            "competencias": n.get("competencias"), **{k: n[k] for k in CAMPOS_ENCARGOS if k in n},
+            **({"etiquetas_motivos": n["etiquetas_motivos"]} if n.get("etiquetas_motivos") else {})}
 
 
 def indice_busqueda(datos):
@@ -1103,6 +1109,7 @@ def partir(datos):
         indice["cifras_legislatura"] = cifras_portada(datos["informe"])
     archivos["indice.json"] = indice
     archivos["buscar.json"] = indice_busqueda(datos)
+    archivos["etiquetas.json"] = etiquetas_boe.leyenda()  # código → texto de «De un vistazo»
     if datos.get("informe"):
         archivos["informe.json"] = datos["informe"]
     if datos.get("presupuestos"):

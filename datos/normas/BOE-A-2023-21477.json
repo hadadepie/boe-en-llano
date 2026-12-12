@@ -136,5 +136,29 @@
       "parrafo": 23,
       "texto": "1. El presente real decreto tiene por objeto:\na) Por una parte, regular con carácter básico disposiciones generales respecto de las ayudas a las organizaciones de productores pesqueros (OPP), las asociaciones de organizaciones de productores pesqueros (AOP) y las organizaciones interprofesionales del sector pesquero (OIP), fijando el punto de conexión territorial para la determinación de la autoridad competente respectiva, en el marco de lo dispuesto en el Reglamento (UE) n.º 1379/2013 del Parlamento Europeo y del Consejo de 11 de diciembre de 2013 por el que se establece la organización común de mercados en el sector de los productos de la pesca y de la acuicultura, se modifican los Reglamentos (CE) n.º 1184/2006 y (CE) n.º 1224/2009 del Consejo y se deroga el Reglamento (CE) n.º 104/2000 del Consejo, y disposiciones concordantes (Reglamento OCM).\nb) Por otra parte, regular con…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea",
+      "modifica"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «ayudas a»",
+        "crea": "título: «por el que se establece»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

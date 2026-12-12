@@ -459,5 +459,27 @@
       "parrafo": 20,
       "texto": "Estas NGTS serán de aplicación al Gestor Técnico del Sistema (en adelante, GTS), a la Corporación de Reservas Estratégicas de Productos Petrolíferos (en adelante, CORES), a todos los sujetos que accedan a las instalaciones gasistas, a los titulares de éstas y a los consumidores."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se aprueban las normas»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

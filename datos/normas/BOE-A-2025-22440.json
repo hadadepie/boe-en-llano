@@ -81,5 +81,25 @@
       "parrafo": 85,
       "texto": "1.1 Este decreto ley regula el procedimiento de comprobación de la viabilidad de la gestión del riesgo de inundación de los campings existentes en Cataluña para garantizar la seguridad de las personas."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "emergencia": "título: «inundacion»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

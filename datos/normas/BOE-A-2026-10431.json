@@ -142,5 +142,25 @@
       "motivo": "norma de la propia comunidad (Cantabria)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «ley de»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "«para el ano»"
+    },
+    "metodo": "reglas"
   }
 }

@@ -326,5 +326,25 @@
       "parrafo": 25,
       "texto": "1. El presente real decreto tiene por objeto:\na) Regular el procedimiento nacional para la inscripción en el Registro de indicaciones geográficas de la Unión, de las denominaciones de origen protegidas y de las indicaciones geográficas protegidas de los vinos y de los productos agrícolas y de las indicaciones geográficas de las bebidas espirituosas."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

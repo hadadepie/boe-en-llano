@@ -84,5 +84,27 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «impuesto»",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "«ejercicio 2024»"
+    },
+    "metodo": "reglas"
   }
 }

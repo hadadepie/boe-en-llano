@@ -126,5 +126,27 @@
       "parrafo": 73,
       "texto": "1. Únicamente podrán ser objeto de arbitraje de consumo las controversias surgidas entre consumidores o usuarios y empresarios a los que se refiere el artículo 1.2 que versen sobre materias de libre disposición de las partes conforme a derecho.\n2. No obstante lo previsto en el apartado anterior, no podrán ser objeto de arbitraje de consumo las controversias:\na) Que versen sobre intoxicación, lesión, muerte o aquellos en que existan indicios racionales de delito, incluida la responsabilidad por daños y perjuicios directamente derivada de ellos, conforme a lo previsto en el artículo 57.1 del texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre.\nb) Que se refieran a servicios públicos de interés general, no económicos o prestacionales, facilitados por las…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -91,5 +91,25 @@
       "parrafo": 25,
       "texto": "La presente ley se aplicará a la Red sanitaria de utilización pública en la que se integran los centros y establecimientos sanitarios de titularidad pública y aquellos de titularidad privada que, mediante los instrumentos jurídicos establecidos legalmente, establezcan vinculación con el Servicio Murciano de Salud para la prestación de la asistencia sanitaria pública."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «sanitari»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

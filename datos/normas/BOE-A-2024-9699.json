@@ -153,5 +153,33 @@
       ],
       "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "prorroga"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "mayores",
+      "vivienda",
+      "pobreza"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "prorroga": "título: «se prorroga»"
+      },
+      "dinero": "título: «pension»",
+      "colectivos": {
+        "mayores": "título: «pension»",
+        "vivienda": "título: «vivienda»",
+        "pobreza": "título: «vulnerab»"
+      },
+      "efecto": "norma con rango de ley (Real Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

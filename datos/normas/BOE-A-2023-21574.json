@@ -81,5 +81,27 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "tratado",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "exterior",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "tratado": "rango: Acuerdo Internacional",
+        "emergencia": "título: «incendio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "duracion": "título: «incendio»"
+    },
+    "metodo": "reglas"
   }
 }

@@ -67,5 +67,29 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "precios",
+      "modifica"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «ayudas a»",
+        "precios": "título: «tarifa»",
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "título: «ayudas a»",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

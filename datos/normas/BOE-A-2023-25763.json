@@ -87,5 +87,29 @@
       "motivo": "concesión directa: la da la Administración del Estado (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «concesion directa»",
+        "crea": "título: «por el que se regula»",
+        "emergencia": "título: «volcan»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "título: «volcan»"
+    },
+    "metodo": "reglas"
   }
 }

@@ -147,5 +147,21 @@
         "149.1.21.ª"
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «bonificacion»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Real Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

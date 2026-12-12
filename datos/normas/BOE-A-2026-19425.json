@@ -113,5 +113,25 @@
       "parrafo": 32,
       "texto": "Esta circular será de aplicación a los gasoductos y resto de instalaciones de transporte primario de gas natural a alta presión y a las plantas de regasificación y de licuefacción de gas natural definidas en el artículo 59.2.a) y b) de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos. Asimismo, se aplicará a las instalaciones de transporte secundario que a la fecha de entrada en vigor del Real Decreto-ley 8/2014, de 4 de julio, dispusieran de proyecto de ejecución aprobado."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sector",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "circular de un supervisor: obliga a las entidades que supervisa",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

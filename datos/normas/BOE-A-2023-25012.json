@@ -103,5 +103,21 @@
       "parrafo": 26,
       "texto": "La presente ley es de aplicación a la movilidad sostenible en el transporte, en cualquiera de sus modalidades, en el ámbito territorial de la Comunidad Autónoma del País Vasco."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

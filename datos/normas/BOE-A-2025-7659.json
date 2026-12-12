@@ -492,5 +492,29 @@
       "parrafo": 44,
       "texto": "El presente real decreto se aplica a los centros educativos públicos, a los centros concertados y a los centros privados, que imparten educación infantil (2.º ciclo), primaria, educación especial, educación secundaria obligatoria, bachillerato o ciclos formativos de formación profesional de grado básico o medio."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «salud»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

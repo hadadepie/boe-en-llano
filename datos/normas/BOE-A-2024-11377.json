@@ -243,5 +243,25 @@
       "parrafo": 53,
       "texto": "1. Este real decreto es aplicable en territorio y espacio aéreo de soberanía española a:\na) Los UAS civiles y a las aeronaves no tripuladas civiles y, en todo caso, a su personal y a las organizaciones que participen en sus actividades;\nb) Los proveedores de servicios de tránsito aéreo, (en lo sucesivo, «proveedores ATS», por sus siglas en inglés de «Air Traffic Service providers») y gestores de aeródromos o helipuertos, ya sean civiles o militares, en aquello que les afecte;\nc) Los proveedores de servicios de información aeronáutica, así como los proveedores de servicios U-Space y el proveedor único de servicios de información común, en aquello que les afecte.\n2. Este real decreto no se aplica a:"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "emergencia": "título: «incendio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "título: «incendio»"
+    },
+    "metodo": "reglas"
   }
 }

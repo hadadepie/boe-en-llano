@@ -89,5 +89,29 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial"
+    ],
+    "dinero": "presupuesto",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "tribunal",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Providencia"
+      },
+      "dinero": "título: «presupuest»",
+      "colectivos": {
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "el tribunal admite a trámite un recurso: aún no decide el fondo",
+      "duracion": "«presupuestos generales»"
+    },
+    "metodo": "reglas"
   }
 }

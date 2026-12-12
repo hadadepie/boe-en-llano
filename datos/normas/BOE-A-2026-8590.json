@@ -76,5 +76,27 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»",
+        "emergencia": "título: «inundacion»"
+      },
+      "dinero": "título: «impuesto»",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "«ejercicio 2026»"
+    },
+    "metodo": "reglas"
   }
 }

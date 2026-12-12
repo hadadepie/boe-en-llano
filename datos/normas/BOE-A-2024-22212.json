@@ -82,5 +82,31 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "tribunal",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Auto",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "decisión de un tribunal sobre una norma (suspende cautelarmente)",
+      "duracion": "«ejercicio 2024»"
+    },
+    "metodo": "reglas"
   }
 }

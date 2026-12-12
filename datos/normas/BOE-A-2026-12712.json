@@ -208,5 +208,29 @@
       "parrafo": 36,
       "texto": "1. Este real decreto tiene por objeto regular la devolución y destrucción, por parte de las oficinas de farmacia y de los servicios de farmacia, de:\na) Sustancias estupefacientes.\nb) Sustancias psicotrópicas incluidas en las listas II, III y IV del anexo I del Real Decreto 2829/1977, de 6 de octubre, por el que se regulan las sustancias y preparados medicinales psicotrópicos, así como la fiscalización e inspección de su fabricación, distribución, prescripción y dispensación.\nc) Medicamentos estupefacientes de uso humano o de uso veterinario."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «medicamento»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

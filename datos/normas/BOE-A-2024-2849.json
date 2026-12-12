@@ -72,5 +72,29 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "migracion"
+    ],
+    "efecto": "informa",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «convenio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "migracion": "título: «extranjer»"
+      },
+      "efecto": "aviso sobre un tratado (entrada en vigor, aplicación, terminación…)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

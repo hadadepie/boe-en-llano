@@ -2415,5 +2415,27 @@
       "parrafo": 50,
       "texto": "Estará incluida en el ámbito de aplicación de este real decreto la biomasa forestal utilizada para la producción de electricidad, calefacción y refrigeración o combustible en instalaciones ubicadas en el territorio nacional, independientemente del origen geográfico de dicha biomasa."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

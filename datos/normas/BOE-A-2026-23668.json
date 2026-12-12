@@ -87,5 +87,29 @@
       "parrafo": 12,
       "texto": "Esta orden tiene por objeto regular las actuaciones que deben realizar los servicios gestores de las entidades del sistema de la Seguridad Social comprendidas en el artículo 2.2.h) de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, para proceder al cierre de la contabilidad presupuestaria y no presupuestaria del ejercicio 2026."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "administraciones",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «seguridad social»"
+      },
+      "efecto": "organización interna de la Administración (según el título)",
+      "duracion": "«ejercicio 2026»"
+    },
+    "metodo": "reglas"
   }
 }

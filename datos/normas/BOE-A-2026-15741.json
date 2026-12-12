@@ -86,5 +86,31 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial",
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Sentencia",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «tasa»",
+      "colectivos": {
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "decisión de un tribunal sobre una norma (estima en parte)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

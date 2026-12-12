@@ -72,5 +72,33 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "familias"
+    ],
+    "efecto": "corrige",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)",
+        "crea": "título: «por el que se establece»",
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «familia»"
+      },
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

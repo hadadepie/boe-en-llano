@@ -73,5 +73,25 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "informa",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «ayudas a»"
+      },
+      "dinero": "título: «ayudas a»",
+      "colectivos": {},
+      "efecto": "publica la votación del Congreso sobre un real decreto-ley",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

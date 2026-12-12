@@ -74,5 +74,25 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "presupuesto",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «presupuest»",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "«presupuestos generales»"
+    },
+    "metodo": "reglas"
   }
 }

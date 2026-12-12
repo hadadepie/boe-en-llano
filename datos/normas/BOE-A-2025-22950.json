@@ -139,5 +139,29 @@
       "parrafo": 119,
       "texto": "1. Este reglamento se aplica a las aeronaves civiles que sean inscribibles, de conformidad con lo dispuesto en el artículo dieciocho de la Ley 48/1960, de 21 de julio, sobre Navegación Aérea, ya sea su inscripción obligatoria o voluntaria.\n2. Este reglamento no se aplicará:\na) A las aeronaves militares, considerándose como tales las establecidas en el artículo catorce, apartado primero, de la Ley 48/1960, de 21 de julio, las cuales están sujetas a su regulación específica.\nb) A las siguientes aeronaves civiles, de conformidad con lo dispuesto en el artículo ciento cincuenta y uno de la Ley 48/1960, de 21 de julio."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "modifica": "título: «por el que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

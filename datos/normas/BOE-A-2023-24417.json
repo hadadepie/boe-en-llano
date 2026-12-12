@@ -121,5 +121,25 @@
       "texto": "Este decreto-ley se dicta al amparo de los títulos competenciales establecidos en los artículos 25, 26, 30.16, 30.48, 31.3, 31.4 y 36 del Estatuto de autonomía de las Illes Balears.\nPor todo esto, al amparo del artículo 49 del Estatuto de autonomía, a propuesta de la consejera de Presidencia y Administraciones Públicas, de la consejera de Salud y del consejero de Educación y Universidades, y habiéndolo considerado el Consejo de Gobierno en la sesión extraordinaria del 28 de agosto de 2023, se aprueba el siguiente decreto-ley:",
       "reglas": []
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «sanitari»"
+      },
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

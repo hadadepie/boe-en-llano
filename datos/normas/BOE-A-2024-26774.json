@@ -83,5 +83,25 @@
       "parrafo": 22,
       "texto": "1. Quedan sometidas al ámbito de aplicación de la Instrucción las Administraciones de las Comunidades Autónomas sin OCEX –actualmente Cantabria, Extremadura, Región de Murcia y La Rioja–, y su sector público institucional, conforme a la delimitación establecida en la normativa autonómica de aplicación.\n2. En todo caso, quedan incluidas en el ámbito de aplicación de la presente Instrucción los organismos y entidades de derecho público y privado vinculadas o dependientes y las universidades públicas de esas Comunidades."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "«ejercicio 2024»"
+    },
+    "metodo": "reglas"
   }
 }

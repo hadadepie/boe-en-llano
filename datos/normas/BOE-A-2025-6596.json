@@ -141,5 +141,25 @@
       "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "«para el ano»"
+    },
+    "metodo": "reglas"
   }
 }

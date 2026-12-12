@@ -82,5 +82,25 @@
       "parrafo": 38,
       "texto": "El Plan Integral de la Actividad Física y el Deporte será de aplicación a todo el personal militar de las FAS. Está dirigido principalmente al personal militar en servicio activo, si bien su aplicación podrá extenderse a personal en otras situaciones administrativas que requieran orientación de actividad física o deporte."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

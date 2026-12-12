@@ -105,5 +105,25 @@
       "parrafo": 28,
       "texto": "1. Este real decreto establece las condiciones de prescripción, elaboración, dispensación y uso de las fórmulas magistrales tipificadas de preparados estandarizados de cannabis. Asimismo, establece un registro para los preparados estandarizados de cannabis que se empleen en la elaboración de dichas fórmulas magistrales, al objeto de garantizar la calidad de los mismos.\n2. Quedan fuera del ámbito de aplicación de este real decreto los medicamentos autorizados de fabricación industrial y los medicamentos en investigación a base de cannabis, que se regirán por las normativas específicas respectivas. Quedan igualmente fuera del ámbito de aplicación de este real decreto los cannabinoides obtenidos por procedimientos sintéticos o de fuentes distintas al cannabis."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

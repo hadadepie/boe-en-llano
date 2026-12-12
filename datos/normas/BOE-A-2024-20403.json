@@ -142,5 +142,25 @@
       "parrafo": 32,
       "texto": "1. Este real decreto tiene por objeto establecer disposiciones específicas para la aplicación en el Reino de España de las normas de comercialización de los huevos establecidas por el Reglamento Delegado (UE) 2023/2464 de la Comisión, de 17 de agosto de 2023, por el que se modifica el Reglamento (UE) n.º 1308/2013, del Parlamento Europeo y del Consejo, en lo que se refiere a las normas de comercialización de los huevos, el Reglamento Delegado (UE) 2023/2465 de la Comisión, de 17 de agosto de 2023, por el que se completa el Reglamento (UE) n.º 1308/2013, del Parlamento Europeo y del Consejo, en lo que se refiere a las normas de comercialización de los huevos y por el que se deroga el Reglamento (CE) n.º 589/2008 de la Comisión, y el Reglamento de Ejecución (UE) 2023/2466 de la Comisión, de 17 de agosto de 2023, por el que se establecen disposiciones de aplicación del Reglamento (UE) n.º…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

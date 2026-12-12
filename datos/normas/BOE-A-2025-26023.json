@@ -74,5 +74,25 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "nombra"
+    ],
+    "dinero": "pagos",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "nombra": "título: «oposicion»"
+      },
+      "dinero": "título: «indemnizacion»",
+      "colectivos": {},
+      "efecto": "el rango (Acuerdo) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -195,5 +195,25 @@
       "parrafo": 58,
       "texto": "Estarán obligados a aplicar las normas y procedimientos de diligencia debida regulados en este real decreto los «operadores de plataforma obligados a comunicar información» sobre determinadas informaciones relativas a los «vendedores»."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

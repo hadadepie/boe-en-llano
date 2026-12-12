@@ -136,5 +136,29 @@
       "parrafo": 21,
       "texto": "1. Tendrá derecho a solicitar su integración voluntaria en el régimen estatutario, dentro de las equivalencias establecidas en el anexo, el personal funcionario de carrera y el personal laboral fijo que, en la fecha de la publicación de la convocatoria del procedimiento de integración, preste servicio en alguna de las categorías reflejadas en la tabla de equivalencias del anexo a este real decreto y que, además, se encuentre en alguna de las situaciones siguientes:\na) En servicio activo, ocupando con carácter definitivo o en adscripción provisional un puesto y prestando servicio efectivo en alguno de los siguientes centros e instituciones: Hospital Central de la Defensa «Gómez Ulla»-Centro Sanitario de Vida y Esperanza, Centro de Transfusiones de las Fuerzas Armadas, Instituto de Medicina Preventiva de la Defensa, Instituto de Toxicología de la Defensa y el Hospital General de la…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «sanitari»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

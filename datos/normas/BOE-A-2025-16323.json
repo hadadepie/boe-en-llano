@@ -82,5 +82,25 @@
       "parrafo": 28,
       "texto": "Esta resolución es aplicable a las aeronaves excluidas de la aplicación del Reglamento (UE) n.º 2018/1139, del Parlamento Europeo y del Consejo de 4 de julio de 2018, conforme a su artículo 2.3 a)."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

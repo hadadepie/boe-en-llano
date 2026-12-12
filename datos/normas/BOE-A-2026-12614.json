@@ -74,5 +74,29 @@
       "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "prorroga"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "educacion"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "prorroga": "título: «prorroga de»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "educacion": "título: «escolar»"
+      },
+      "efecto": "norma con rango de ley (Ley Foral)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -179,5 +179,25 @@
       "parrafo": 55,
       "texto": "1. Lo previsto en el título I de esta ley será de aplicación a las enseñanzas artísticas superiores.\n2. Lo previsto en el título II será de aplicación a las enseñanzas artísticas profesionales.\n3. Lo previsto en el título III será de aplicación tanto a las enseñanzas artísticas superiores como a las profesionales.\n4. Quedan excluidas del ámbito de aplicación de esta ley las enseñanzas de carácter artístico impartidas en el marco de la enseñanza universitaria, así como las no conducentes a titulación o acreditación académica oficial."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

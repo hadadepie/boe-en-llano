@@ -71,5 +71,25 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "prorroga"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "prorroga": "título: «se prorroga»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "«para el ano»"
+    },
+    "metodo": "reglas"
   }
 }

@@ -65,5 +65,25 @@
       "parrafo": 247,
       "texto": "Los laboratorios, o las actividades integrantes de los mismos, marcados con un asterisco (*) implican que el laboratorio de que se trate desarrolla sus actividades –o tales actividades concretas– en otros ámbitos de aplicación distintos a los del Reglamento (UE) 2017/625 del Parlamento Europeo y del Consejo, de 15 de marzo de 2017."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «sanidad»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

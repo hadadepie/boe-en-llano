@@ -102,5 +102,29 @@
       ],
       "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "mayores"
+    ],
+    "efecto": "sector",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «modelo»"
+      },
+      "dinero": "título: «pension»",
+      "colectivos": {
+        "mayores": "título: «pension»"
+      },
+      "efecto": "circular de un supervisor: obliga a las entidades que supervisa",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -115,5 +115,27 @@
       "parrafo": 43,
       "texto": "Esta orden es de aplicación a los grupos generadores de energía eléctrica ubicados en los territorios no peninsulares que tengan otorgado régimen retributivo adicional de acuerdo a lo establecido en el Real Decreto 738/2015, de 31 de julio."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "precios",
+      "crea"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "precios": "título: «precio»",
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

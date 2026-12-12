@@ -128,5 +128,25 @@
       "parrafo": 23,
       "texto": "1. El arancel de derechos de los profesionales de la Procura regula los derechos devengados por dichos profesionales en las actuaciones profesionales seguidas en toda clase de asuntos judiciales, así como ante las administraciones públicas.\n2. Quedan excluidos del presente arancel aquellas actuaciones que correspondan al profesional de la Procura por los demás trabajos y gestiones que practique en función de lo dispuesto en los artículos 1.709 y 1.544 del Código Civil, y demás normas de aplicación, tales como su intervención o participación en procedimientos de mediación, conciliación, arbitraje u otros similares, así como por las gestiones extraprocesales, y la práctica de actos de comunicación judicial."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

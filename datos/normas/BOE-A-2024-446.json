@@ -94,5 +94,21 @@
       "parrafo": 57,
       "texto": "1. Esta ley se aplica a las administraciones públicas en función de sus ámbitos competenciales.\n2. Los destinatarios de las medidas de fomento establecidas por esta ley son las asociaciones y, en los casos que determina esta ley, las fundaciones, las plataformas ciudadanas y los grupos sociales que cumplan los requisitos y las condiciones que fija."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

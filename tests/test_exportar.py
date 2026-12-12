@@ -231,7 +231,7 @@ def _datos_partir():
 
 def test_partir_separa_indice_semanas_y_detalle():
     archivos = exportar.partir(_datos_partir())
-    assert set(archivos) == {"indice.json", "buscar.json", "semanas/2026-S47.json", "semanas/2026-S46.json",
+    assert set(archivos) == {"indice.json", "buscar.json", "etiquetas.json", "semanas/2026-S47.json", "semanas/2026-S46.json",
                              "normas/A.json", "normas/B.json", "feed.xml"}
     indice = archivos["indice.json"]
     assert "normas" not in indice and indice["num_normas"] == 2

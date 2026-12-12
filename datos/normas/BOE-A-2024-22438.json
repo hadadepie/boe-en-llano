@@ -206,5 +206,21 @@
       "parrafo": 30,
       "texto": "1. Esta norma se aplica a las personas diagnosticadas con ELA, desde el momento de su entrada en vigor.\n2. Se aplicará también a las personas que padezcan otras enfermedades o procesos neurológicos irreversibles y de alta complejidad en su cuidado y que cumplan los siguientes criterios:\na) Tener una condición irreversible y con una reducción significativa de supervivencia.\nb) No haber tenido una respuesta significativa al tratamiento, o cuando no existan alternativas terapéuticas que vayan a mejorar el estado funcional o el pronóstico de estas personas.\nc) Precisar cuidados sociales y sanitarios complejos, centrados en el ámbito domiciliario y que supongan un alto impacto para el entorno cercano de las personas afectadas."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

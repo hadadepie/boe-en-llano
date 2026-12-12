@@ -108,5 +108,27 @@
       "parrafo": 101,
       "texto": "Esta ley será aplicable, con el alcance que se prevé, tanto en el ámbito del sector público de la comunidad autónoma de las Illes Balears como en el ámbito del sector privado, y tendrá por destinatarios finales los ciudadanos y las ciudadanas de la comunidad autónoma de las Illes Balears."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "familias",
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «familia»",
+        "empleo": "título: «laboral»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

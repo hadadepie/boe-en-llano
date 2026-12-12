@@ -98,5 +98,27 @@
       "parrafo": 19,
       "texto": "El programa formativo, los criterios de evaluación de sus especialistas en formación y los requisitos de acreditación de las unidades docentes serán de aplicación a las personas especialistas en formación de la especialidad de Medicina de Urgencias y Emergencias que obtengan plaza en formación como residentes en unidades docentes de dicha especialidad a partir de la convocatoria 2025-2026."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»",
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

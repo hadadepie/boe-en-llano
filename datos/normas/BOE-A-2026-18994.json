@@ -71,5 +71,31 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "informa",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»",
+        "emergencia": "título: «incendio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «laboral»"
+      },
+      "efecto": "publica la votación del Congreso sobre un real decreto-ley",
+      "duracion": "título: «incendio»"
+    },
+    "metodo": "reglas"
   }
 }

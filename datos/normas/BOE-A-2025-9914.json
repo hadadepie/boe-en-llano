@@ -85,5 +85,29 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "judicial",
+      "modifica"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "título: «correccion de errores»",
+        "judicial": "rango: Providencia",
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "el tribunal admite a trámite un recurso: aún no decide el fondo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

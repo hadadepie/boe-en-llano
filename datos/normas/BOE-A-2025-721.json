@@ -149,5 +149,33 @@
       "motivo": "norma de la propia comunidad (Illes Balears)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "vivienda",
+      "educacion",
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "vivienda": "título: «vivienda»",
+        "educacion": "título: «educacion»",
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

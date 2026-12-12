@@ -123,5 +123,25 @@
       "parrafo": 41,
       "texto": "1. Las actuaciones en materia de protección civil van destinadas a la anticipación, prevención, planificación, intervención y protección de las personas, los animales y los bienes ante situaciones de riesgos colectivos graves, catástrofes y calamidades públicas, la recuperación y rehabilitación de los servicios esenciales, así como en los casos de urgencia o emergencias ordinarias que pudieran requerir de la participación o coordinación de distintos servicios y operativos.\n2. Las acciones a desarrollar dentro de este ámbito de aplicación serán consecuencia de una efectiva coordinación, dirección y control de las actuaciones necesarias, basadas en la colaboración entre los sectores públicos implicados y, en su caso, con entidades privadas y la ciudadanía en general.\n3. Esta ley es de aplicación a todas las situaciones de riesgo, emergencia, catástrofe o calamidad pública que se produzcan…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

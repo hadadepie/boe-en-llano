@@ -144,5 +144,27 @@
       "parrafo": 410,
       "texto": "Las normas contenidas en el presente título serán de aplicación a los procedimientos de imposición de sanciones por dopaje que se tramiten y resuelvan ante la Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte, de acuerdo con las reglas y principios contenidos en la Ley Orgánica 11/2021, de 28 de diciembre."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

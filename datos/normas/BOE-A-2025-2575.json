@@ -117,5 +117,25 @@
       "parrafo": 25,
       "texto": "1. El presente real decreto tiene por objeto establecer el procedimiento para la evaluación y acreditación de las competencias básicas adquiridas por las personas adultas a través de la experiencia laboral, por vías no formales de formación y de aprendizajes informales (en adelante, el procedimiento), así como sus efectos en el marco del Sistema de Formación Profesional.\n2. Se establece el Marco de Referencia para la evaluación y acreditación de las Competencias Básicas de las Personas Adultas (en adelante, el Marco de Referencia) como referente común para todas las Administraciones competentes.\n3. El procedimiento y el Marco de Referencia establecidos en el presente real decreto, así como las acreditaciones derivadas de su aplicación, tienen alcance y validez en todo el territorio del Estado."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «laboral»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

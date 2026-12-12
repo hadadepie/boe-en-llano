@@ -97,5 +97,29 @@
       "parrafo": 14,
       "texto": "La presente orden será de aplicación para la composición, ordenación y, en su caso, prórroga de las listas de aspirantes a desempeñar plazas docentes en régimen de interinidad en los centros y programas de la acción educativa española en el exterior, correspondientes a cuerpos contemplados en la disposición adicional séptima de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, a excepción del Cuerpo de Inspectores de Educación."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "educacion"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "educacion": "título: «educacion»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

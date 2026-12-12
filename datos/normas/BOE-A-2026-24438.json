@@ -123,5 +123,27 @@
       "parrafo": 487,
       "texto": "Este capítulo será de aplicación a las emisiones, las autorizaciones de emisión de gases de efecto invernadero, la expedición y entrega de derechos de emisión, el seguimiento, la notificación y la verificación en relación con las actividades a que se refiere el anexo II bis."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Real Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

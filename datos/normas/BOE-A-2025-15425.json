@@ -141,5 +141,25 @@
       "parrafo": 41,
       "texto": "1. Los espacios protegidos Red Natura 2000 objeto de la norma se encuentran localizados frente a las costas de la Comunidad Valenciana, y comprenden la totalidad del espacio marino, incluido el lecho, el subsuelo, la columna de agua y la columna de aire suprayacente, así como los recursos naturales existentes dentro de los límites que se muestran en los correspondientes apéndices de los planes de gestión del anexo II y cuya cartografía se irá actualizando y publicando en el portal de Internet del Ministerio para la Transición Ecológica y el Reto Demográfico, conforme a la mejor información disponible.\n2. La delimitación geográfica de estos espacios protegidos de la Red Natura 2000, se encuentra publicada en el portal de internet del Ministerio para la Transición Ecológica y el Reto Demográfico en formato digital y su descarga será libre y gratuita."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

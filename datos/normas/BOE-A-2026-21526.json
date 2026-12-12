@@ -90,5 +90,27 @@
       "parrafo": 17,
       "texto": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la entidad Fundación Minería y Vida para la financiación de los trabajos necesarios para contribuir a la ejecución de las actividades correspondientes a la actuación A16.M23 del I Plan de Acción para la Gestión Sostenible de las Materias Primas Minerales 2026-2030 «Concienciar sobre la relevancia de las materias primas minerales y fomentar las mejores prácticas en sostenibilidad en esta industria», dado el interés público y social de la sensibilización ciudadana y empresarial sobre el papel esencial de las materias primas minerales en la transición ecológica y digital, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «concesion directa»",
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

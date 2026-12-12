@@ -118,5 +118,25 @@
       "parrafo": 49,
       "texto": "1. Los espacios marinos protegidos Red Natura 2000 objeto de esta norma se encuentran localizados en aguas de soberanía o jurisdicción española y comprenden la totalidad del espacio marino, incluido el lecho, el subsuelo, la columna de agua y la columna de aire suprayacente, así como los recursos naturales existentes dentro de los límites que se muestran en el anexo.\n2. La información geográfica de estos espacios marinos protegidos de la Red Natura 2000 se encuentra publicada en el portal de internet del Ministerio para la Transición Ecológica y el Reto Demográfico en formato digital, cuya descarga será libre y gratuita."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -80,5 +80,25 @@
       "parrafo": 7,
       "texto": "Esta orden ministerial regula las operaciones de cierre del ejercicio 2024 relativas a la contabilidad del presupuesto de gastos y operaciones no presupuestarias de la Administración General del Estado, organismos autónomos del Estado y del resto de entidades con presupuesto limitativo a las que se refiere el artículo 1.a).4 de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el ejercicio 2023, que han sido prorrogados para el ejercicio 2024."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "presupuesto",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»"
+      },
+      "dinero": "título: «presupuest»",
+      "colectivos": {},
+      "efecto": "organización interna de la Administración (según el título)",
+      "duracion": "«ejercicio 2024»"
+    },
+    "metodo": "reglas"
   }
 }

@@ -87,5 +87,27 @@
       "parrafo": 184,
       "texto": "8. Se añade la siguiente nueva oración al final del párrafo 2) existente:"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "tratado",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "exterior",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "tratado": "rango: Acuerdo Internacional",
+        "aprueba": "título: «convenio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

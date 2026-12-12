@@ -176,5 +176,27 @@
       "parrafo": 279,
       "texto": "1. El presente reglamento se aplica a la producción y suministro, así como al uso de las aguas regeneradas antes de su devolución, en su caso, al DPH o al DPMT, conforme a los requisitos especificados en los anexos I y II de este reglamento.\n2. Con carácter general quedan excluidos del ámbito de aplicación de este reglamento:\na) la utilización de agua de lluvia y de las aguas grises tratadas en el ámbito privado antes de su recogida en los propios sistemas colectores;\nb) el aprovechamiento de escorrentía pluvial en sistemas urbanos de drenaje sostenible;\nc) el aprovechamiento de aguas freáticas procedentes de infraestructuras subterráneas urbanas;"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

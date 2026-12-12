@@ -162,5 +162,25 @@
         "149.1.18.ª"
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "pagos",
+    "colectivos": [
+      "mayores"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «pension»",
+      "colectivos": {
+        "mayores": "título: «pension»"
+      },
+      "efecto": "norma con rango de ley (Real Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

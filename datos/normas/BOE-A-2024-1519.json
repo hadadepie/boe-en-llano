@@ -81,5 +81,29 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "familias"
+    ],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Auto"
+      },
+      "dinero": "título: «prestacion»",
+      "colectivos": {
+        "familias": "título: «familia»"
+      },
+      "efecto": "decisión de un tribunal sobre una norma (corrige o aclara una resolución anterior)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

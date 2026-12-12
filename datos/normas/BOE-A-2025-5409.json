@@ -132,5 +132,25 @@
       "parrafo": 96,
       "texto": "1. El presente real decreto se refiere a los peajes a aplicar a los vehículos definidos en el artículo 2, letra p), en sus recorridos por las autopistas en régimen de concesión de la Red de Carreteras del Estado, y por las autopistas a las que se refiere la disposición adicional séptima de la Ley 37/2015, de 29 de septiembre, de carreteras.\n2. En todo caso, cualquier peaje evitará el trato discriminatorio al tráfico internacional y las distorsiones de la competencia entre operadores.\n3. Sin perjuicio de otras disposiciones del presente real decreto, los peajes aplicables a diferentes categorías de vehículos, tales como vehículos pesados, vehículos pesados de transporte de mercancías, autocares y autobuses, vehículos ligeros, vehículos comerciales ligeros, minibuses y turismos, podrán establecerse o mantenerse de manera independiente entre sí."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "título: «exencion»",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

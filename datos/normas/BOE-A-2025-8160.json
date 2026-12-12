@@ -199,5 +199,29 @@
       "parrafo": 28,
       "texto": "1. El presente real decreto tiene como objeto establecer las obligaciones de vigilancia de la persona titular de la explotación y el régimen de visitas zoosanitarias, de conformidad con lo establecido en la normativa de sanidad animal de la Unión Europea y determina las funciones asignadas al profesional veterinario, así como a la figura del profesional veterinario de explotación para aquellas explotaciones en las que sus personas titulares hayan decidido disponer voluntariamente de esta figura.\n2. Este real decreto se aplicará a las siguientes explotaciones ganaderas de las especies destinadas a la producción de alimentos o al aprovechamiento comercial de los mismos, con las excepciones enumeradas en el apartado 3:\na) Bovino.\nb) Porcino.\nc) Ovino."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «sanidad»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

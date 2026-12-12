@@ -111,5 +111,29 @@
       "parrafo": 34,
       "texto": "Este real decreto es de aplicación al conjunto de las administraciones públicas, entendiendo por tales, la Administración General del Estado, las administraciones de las comunidades autónomas y ciudades de Ceuta y Melilla, las entidades que integran la administración local, así como los organismos públicos y entidades de derecho público vinculados o dependientes de aquellas."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se crea»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «salud»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

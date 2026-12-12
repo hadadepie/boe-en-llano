@@ -82,5 +82,27 @@
       "motivo": "norma de la propia comunidad (Extremadura)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»",
+        "emergencia": "título: «incendio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "título: «incendio»"
+    },
+    "metodo": "reglas"
   }
 }

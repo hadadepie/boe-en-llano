@@ -84,5 +84,25 @@
       "parrafo": 19,
       "texto": "1. Esta orden tiene por objeto la creación de los siguientes órganos colegiados en el Ministerio de Economía, Comercio y Empresa, así como el establecimiento de sus respectivas composiciones, sus funciones y sus regímenes de funcionamiento:\na) La Junta de contratación.\nb) La Mesa única de contratación.\n2. La Junta de contratación y la Mesa única de contratación quedan adscritas a la Subsecretaría de Economía, Comercio y Empresa.\n3. Queda excluida del ámbito de actuación de dichos órganos la contratación de los organismos públicos adscritos al Ministerio de Economía, Comercio y Empresa."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se crea»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

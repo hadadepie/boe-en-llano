@@ -88,5 +88,25 @@
       "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «credito extraordinario»"
+      },
+      "dinero": "título: «credito extraordinario»",
+      "colectivos": {},
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

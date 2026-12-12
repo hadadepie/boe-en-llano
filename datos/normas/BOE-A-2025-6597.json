@@ -316,5 +316,21 @@
       "parrafo": 122,
       "texto": "Esta ley es de aplicación a las actividades que realizan en territorio español los agentes de la cadena alimentaria ya sean de la producción, transformación, distribución de alimentos, así como hostelería, restauración, otras entidades y asociaciones de distribución de alimentos donados y de la Administración pública, sin perjuicio de las disposiciones de la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular, y otra normativa de residuos o sanitaria que le sea de aplicación."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -79,5 +79,21 @@
       "parrafo": 90,
       "texto": "Esta ley será de aplicación a las personas voluntarias, a las destinatarias de la actividad voluntaria y a las entidades de voluntariado que desarrollen su actividad en la Comunidad Autónoma de Cantabria, con independencia del lugar en donde la entidad tenga su domicilio social."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

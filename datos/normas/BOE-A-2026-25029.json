@@ -101,5 +101,29 @@
       "parrafo": 87,
       "texto": "1. Lo dispuesto en este real decreto se aplicará a los títulos universitarios oficiales extranjeros respecto de los que se solicite, según el caso, la homologación o la declaración de equivalencia.\n2. En el caso de los dos procedimientos indicados en el artículo 1.2 de este real decreto, los títulos susceptibles de solicitarlos podrán ser aquellos que tengan un nivel correspondiente al Nivel MECES 2: Grado (que equivale al Nivel 6 del EQF), Nivel MECES 3: Máster Universitario (que equivale al Nivel 7 del EQF), y Nivel MECES 4: Doctorado (que equivale al Nivel 8 del EQF). Quedan excluidas aquellas titulaciones que no correspondan con estudios universitarios de estos niveles MECES/EQF.\n3. De igual forma, este real decreto se aplicará a períodos de estudios universitarios desarrollados en el marco de sistemas educativos extranjeros a partir de los cuales se solicite una convalidación por…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "migracion"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "migracion": "título: «extranjer»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

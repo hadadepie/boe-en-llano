@@ -135,5 +135,25 @@
       "parrafo": 69,
       "texto": "Lo dispuesto en esta norma es de aplicación a todos los servicios prestados a las personas demandantes de servicios de empleo y a las personas, empresas y demás entidades empleadoras en el ámbito competencial del Sistema Nacional de Empleo, de acuerdo con la distribución competencial prevista en los artículos 22 y 23, y en la disposición transitoria primera de la Ley 3/2023, de 28 de febrero."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

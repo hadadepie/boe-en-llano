@@ -109,5 +109,29 @@
       "motivo": "norma de la propia comunidad (Extremadura)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "precios"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": true,
+    "motivos": {
+      "acciones": {
+        "precios": "título: «precios»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {
+        "salud": "título: «sanidad»"
+      },
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -78,5 +78,25 @@
       "parrafo": 11,
       "texto": "La presente orden será de aplicación a los gastos incurridos en la ejecución de las operaciones, entendidas como un proyecto, contrato, acción o grupo de proyectos seleccionados en el marco de los programas cofinanciados por el FSE+ en el Reino de España, durante el período de programación 2021-2027."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «subvenci»"
+      },
+      "dinero": "título: «subvenci»",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

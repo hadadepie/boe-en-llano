@@ -102,5 +102,25 @@
       "parrafo": 43,
       "texto": "1. Este real decreto resultará de aplicación a aquellos usuarios, ya sean personas físicas o jurídicas, de los servicios de intercambio de vídeos a través de plataforma que cumplan, de forma simultánea, los requisitos recogidos en el artículo 94.2 de la Ley 13/2022, de 7 de julio. Los requisitos previstos en las letras a) y c) de dicho precepto se concretan en los artículos 3 y 4 del capítulo II respectivamente.\n2. De conformidad con lo establecido en el artículo 94.3 de la Ley 13/2022, de 7 de julio, este real decreto no resultará de aplicación a los sujetos recogidos en dicho precepto en los términos establecidos en el mismo."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

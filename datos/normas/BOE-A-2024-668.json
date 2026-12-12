@@ -91,5 +91,25 @@
       "parrafo": 224,
       "texto": "Este anexo se aplica en los siguientes supuestos:\na) La autorización de puesta en el mercado de nuevos vehículos."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "tratado"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "exterior",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "tratado": "rango: Acuerdo Internacional"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "acuerdo internacional: obliga a España ante los demás países y, publicado, forma parte del derecho español (artículo 96.1 de la Constitución)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

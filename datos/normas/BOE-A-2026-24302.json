@@ -106,5 +106,21 @@
       "parrafo": 50,
       "texto": "Este real decreto se aplica a los buques civiles, con independencia de su pabellón, que dispongan de sistemas de limpieza de gases de escape instalados como método de reducción de emisiones de óxidos de azufre y que se encuentren en los espacios marítimos a que se refiere el artículo 3."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

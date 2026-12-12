@@ -134,5 +134,27 @@
       "parrafo": 73,
       "texto": "Las disposiciones contenidas en la presente ley serán de aplicación a las diferentes actuaciones previstas en la misma, tanto individuales como colectivas, públicas o privadas, que se realicen en el territorio de la Comunidad Autónoma de Galicia y en el marco de sus competencias."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "familias",
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «menores»",
+        "salud": "título: «salud»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -94,5 +94,27 @@
       "parrafo": 19,
       "texto": "1. El presente real decreto tiene por objeto el desarrollo del régimen jurídico al que deben quedar sometidas las autorizaciones y concesiones administrativas que habilitan para la puesta en servicio de instalaciones solares fotovoltaicas flotantes ubicadas en embalses situados en el dominio público hidráulico, de acuerdo con el artículo 77 bis del texto refundido de la Ley de Aguas, aprobado por el Real Decreto Legislativo 1/2001, de 20 de julio.\n2. El ámbito territorial de aplicación del real decreto será el de las cuencas hidrográficas cuya gestión corresponde a la Administración General del Estado."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

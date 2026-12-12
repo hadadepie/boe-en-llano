@@ -204,5 +204,27 @@
       "parrafo": 322,
       "texto": "Este reglamento resulta de aplicación a los consumidores de energía eléctrica, a los gestores de las redes de transporte y distribución, al operador del sistema, al operador de mercado, a los comercializadores, a los consumidores directos en mercado, y a los agregadores independientes, así como a los titulares de instalaciones de almacenamiento, comunidades de energías renovables y comunidades ciudadanas de energía."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

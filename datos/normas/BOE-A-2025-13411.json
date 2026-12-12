@@ -81,5 +81,33 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [
+      "educacion"
+    ],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»",
+        "modifica": "título: «por la que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {
+        "educacion": "título: «educacion»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "«ejercicio 2025»"
+    },
+    "metodo": "reglas"
   }
 }

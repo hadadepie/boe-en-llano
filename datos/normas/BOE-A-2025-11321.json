@@ -76,5 +76,29 @@
       "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "familias"
+    ],
+    "efecto": "administraciones",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se crea»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «juventud»"
+      },
+      "efecto": "organización interna de la Administración (según el título)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

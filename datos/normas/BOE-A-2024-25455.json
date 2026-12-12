@@ -87,5 +87,25 @@
       "parrafo": 75,
       "texto": "El objeto de la presente ley es establecer mecanismos para la efectiva igualdad de oportunidades entre mujeres y hombres en la actividad agraria, pesquera y agroalimentaria de Andalucía, profundizando en los principios recogidos en la Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "mujeres"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "mujeres": "título: «mujer»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

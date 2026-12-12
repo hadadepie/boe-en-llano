@@ -106,5 +106,21 @@
       "parrafo": 27,
       "texto": "1. Las siguientes sustancias y objetos se declaran como subproductos, siempre que se cumplan los requisitos establecidos en esta orden, que es aplicable en todo el territorio nacional:\na) hidróxido sódico saturado en aluminio, generado durante los procesos de anodizado y extrusionado del aluminio, para su utilización directa en la fabricación de aluminato de sodio,\nb) yeso artificial, obtenido en las instalaciones de producción de cobre electrolítico para su utilización directa como regulador de fraguado en la fabricación de cemento,\nc) solución de ácido nítrico al 60 %, generada en la fabricación de ácido oxálico para su utilización directa en la fabricación de productos fertilizantes nitrogenados, de acuerdo con lo dispuesto en la normativa nacional,\nd) sustrato vegetal, para su uso como sustrato de cultivo,"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

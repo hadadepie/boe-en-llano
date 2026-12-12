@@ -229,5 +229,25 @@
       "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "recauda",
+    "colectivos": [
+      "pobreza"
+    ],
+    "efecto": "administraciones",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «tribut»",
+      "colectivos": {
+        "pobreza": "título: «vulnerab»"
+      },
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

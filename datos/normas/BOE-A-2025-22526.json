@@ -75,5 +75,25 @@
       "parrafo": 12,
       "texto": "La sede electrónica asociada de la Autoridad comprende los órganos y unidades pertenecientes a la misma de acuerdo con lo establecido en su Estatuto, aprobado por el Real Decreto 1101/2024, de 29 de octubre."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se crea»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

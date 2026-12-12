@@ -86,5 +86,25 @@
       "parrafo": 67,
       "texto": "El presente decreto-ley será de aplicación a las personas que tengan fijada su residencia administrativa en el ámbito territorial de la Comunidad Autónoma de Extremadura y que, conforme a la normativa vigente, tengan reconocida la situación de dependencia en Grado III (Gran Dependencia)."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "discapacidad"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "discapacidad": "título: «dependencia»"
+      },
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

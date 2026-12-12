@@ -84,5 +84,29 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "precios"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "vivienda"
+    ],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "precios": "título: «tipos de interes»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "vivienda": "título: «vivienda»"
+      },
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

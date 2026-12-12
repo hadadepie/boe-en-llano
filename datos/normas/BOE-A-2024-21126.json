@@ -79,5 +79,29 @@
       "parrafo": 15,
       "texto": "1. Esta orden tiene por objeto la creación de la Mesa Única de Contratación del Ministerio de Vivienda y Agenda Urbana, así como la regulación de su ámbito de actuación, composición, funciones y régimen de funcionamiento.\n2. La Mesa Única de Contratación del Ministerio de Vivienda y Agenda Urbana, tendrá la función de asistir, con carácter permanente, a los órganos de contratación del Ministerio.\n3. Queda excluida del ámbito de aplicación de esta orden, la contratación de los organismos públicos dependientes o vinculados al Ministerio de Vivienda y Agenda Urbana."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "vivienda"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se crea»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "vivienda": "título: «vivienda»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

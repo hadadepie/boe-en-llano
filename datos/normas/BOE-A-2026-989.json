@@ -80,5 +80,27 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "tribunal",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Sentencia",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "decisión de un tribunal sobre una norma (estima)",
+      "duracion": "«para el ano»"
+    },
+    "metodo": "reglas"
   }
 }

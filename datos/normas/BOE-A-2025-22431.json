@@ -76,5 +76,29 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "ayudas",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "corrige",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)",
+        "ayudas": "título: «concesion directa»",
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "título: «concesion directa»",
+      "colectivos": {},
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

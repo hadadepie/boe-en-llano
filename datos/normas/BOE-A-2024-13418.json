@@ -161,5 +161,31 @@
         }
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "familias"
+    ],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»",
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «familia»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

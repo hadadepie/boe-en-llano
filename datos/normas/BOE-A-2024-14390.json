@@ -71,5 +71,25 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "precios"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "sector",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "precios": "título: «precios»"
+      },
+      "dinero": "título: «impuesto»",
+      "colectivos": {},
+      "efecto": "precios máximos que deben aplicar quienes venden estos productos (lectura del epígrafe del BOE; quien compra solo paga ese precio)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

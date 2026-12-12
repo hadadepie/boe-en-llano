@@ -79,5 +79,25 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "emergencia"
+    ],
+    "dinero": "pagos",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "emergencia": "título: «dana»"
+      },
+      "dinero": "título: «subsidio»",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "título: «dana»"
+    },
+    "metodo": "reglas"
   }
 }

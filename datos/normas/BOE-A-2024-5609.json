@@ -83,5 +83,25 @@
       "motivo": "norma de la propia comunidad (Comunidad de Madrid)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "título: «bonificacion»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "«vigencia de»"
+    },
+    "metodo": "reglas"
   }
 }

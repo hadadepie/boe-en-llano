@@ -131,5 +131,29 @@
       "parrafo": 44,
       "texto": "Lo dispuesto en este real decreto será de aplicación a todos los regímenes del sistema de la Seguridad Social."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "recauda",
+    "colectivos": [
+      "mayores"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {
+        "mayores": "título: «jubilacion»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

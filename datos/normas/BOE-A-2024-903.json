@@ -94,5 +94,21 @@
       "motivo": "norma de la propia comunidad (Aragón)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "presupuesto",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «presupuest»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "«ejercicio 2024»"
+    },
+    "metodo": "reglas"
   }
 }

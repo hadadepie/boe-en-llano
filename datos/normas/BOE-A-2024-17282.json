@@ -108,5 +108,31 @@
       "parrafo": 14,
       "texto": "Esta orden tiene por objeto el desarrollo reglamentario del Real Decreto 292/2018, de 18 de mayo, por el que se regula el procedimiento de acceso y el régimen de prestación de la formación profesional marítima y sanitaria del Instituto Social de la Marina, en relación con la emisión de diplomas, las solicitudes para acceder a la formación y el reembolso de los gastos por desplazamiento, alojamiento y manutención de alumnos."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»",
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "título: «prestacion»",
+      "colectivos": {
+        "salud": "título: «sanitari»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -83,5 +83,31 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "educacion",
+      "migracion"
+    ],
+    "efecto": "tribunal",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Auto"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "educacion": "título: «educacion»",
+        "migracion": "título: «extranjer»"
+      },
+      "efecto": "decisión de un tribunal sobre una norma (suspende cautelarmente)",
+      "duracion": "«vigencia de»"
+    },
+    "metodo": "reglas"
   }
 }

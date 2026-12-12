@@ -200,5 +200,29 @@
       "parrafo": 3701,
       "texto": "Instalaciones situadas en el exterior, sobre cubiertas de edificios de establecimientos industriales, que puedan representar una incidencia para la seguridad en caso de incendio del establecimiento."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»",
+        "emergencia": "título: «incendio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "título: «incendio»"
+    },
+    "metodo": "reglas"
   }
 }

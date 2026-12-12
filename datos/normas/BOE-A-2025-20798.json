@@ -85,5 +85,33 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial",
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "familias"
+    ],
+    "efecto": "tribunal",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Sentencia",
+        "crea": "título: «por el que se establece»",
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «familia»"
+      },
+      "efecto": "decisión de un tribunal sobre una norma (desestima)",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

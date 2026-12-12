@@ -83,5 +83,29 @@
       "parrafo": 67,
       "texto": "1. La presente ley será de aplicación en los centros educativos no universitarios sostenidos por fondos públicos de la Comunidad Autónoma de Cantabria, que impartan alguna de las enseñanzas contempladas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.\n2. Lo dispuesto en esta ley será de aplicación a las actividades desarrolladas en el interior del centro educativo y a las actividades que, realizadas fuera del recinto del centro, estén directamente relacionadas con actividades lectivas, complementarias o extraescolares, vinculadas a la función docente, incluidas las que se realicen a través de medios electrónicos, telemáticos o tecnológicos."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "educacion"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «ley de»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "educacion": "título: «escolar»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

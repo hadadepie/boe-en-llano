@@ -87,5 +87,33 @@
       "motivo": "concesión directa: la da la Administración del Estado (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "pobreza"
+    ],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": true,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «concesion directa»",
+        "modifica": "título: «por el que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {
+        "pobreza": "título: «vulnerab»"
+      },
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

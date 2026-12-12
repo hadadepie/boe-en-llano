@@ -71,5 +71,25 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "sin_dato",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «laboral»"
+      },
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "«para el ano»"
+    },
+    "metodo": "reglas"
   }
 }

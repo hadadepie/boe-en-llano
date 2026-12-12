@@ -63,5 +63,29 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-07"
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "ayudas",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "corrige",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)",
+        "ayudas": "título: «ayudas a»",
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "título: «ayudas a»",
+      "colectivos": {},
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

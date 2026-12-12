@@ -160,5 +160,25 @@
       "parrafo": 78,
       "texto": "1. Este real decreto se aplicará a las entidades operadoras o, cuando no exista una entidad operadora distinta, a los titulares de centros de datos que hayan solicitado o vayan a solicitar el otorgamiento de los permisos de acceso y conexión a las redes de transporte y distribución de energía eléctrica de conformidad con lo establecido en el Real Decreto 1183/2020, de 29 de diciembre, de acceso y conexión a las redes de transporte y distribución de energía eléctrica. Se incluyen en lo anterior, de acuerdo con lo establecido en las disposiciones transitoria tercera, cuarta y quinta de este real decreto, los centros de datos que han solicitado los correspondientes permisos y que no se hayan resuelto favorablemente, los centros de datos con solicitudes suspendidas por activación de un concurso de capacidad de demanda, y los centros con permisos ya otorgados, pero todavía no conectados a la…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

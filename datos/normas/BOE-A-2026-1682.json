@@ -79,5 +79,31 @@
       "motivo": "norma de la propia comunidad (Región de Murcia)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "mayores",
+      "discapacidad"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «convenio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "mayores": "título: «mayores»",
+        "discapacidad": "título: «discapacidad»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

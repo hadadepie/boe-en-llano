@@ -137,5 +137,25 @@
       "parrafo": 63,
       "texto": "El ámbito de aplicación de esta norma incluye los procedimientos de colaboración en materia de información aplicables a la Administración General del Estado, con arreglo a la estructura institucional establecida en los anexos I, II y III, y a otros organismos o administraciones públicas indicados en los anexos."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

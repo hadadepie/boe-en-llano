@@ -100,5 +100,27 @@
         "149.2"
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "aprueba"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «concesion directa»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

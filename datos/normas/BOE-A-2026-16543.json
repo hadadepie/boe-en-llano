@@ -163,5 +163,31 @@
       "parrafo": 64,
       "texto": "1. El presente real decreto-ley tiene por objeto la adopción de medidas laborales, de Seguridad Social y en el ámbito notarial y registral, extraordinarias y urgentes, dirigidas a las personas trabajadoras y a las empresas para las que presten sus servicios, cuando se encuentren afectadas por incendios forestales que den lugar a la adopción de medidas de protección civil que afecten a la población, tales como evacuaciones, restricciones de acceso, confinamientos u otras de naturaleza análoga, hasta que concluya la campaña anual de peligro alto de incendios forestales del año 2026.\n2. Se entenderán incluidos en el ámbito de esta norma todos los municipios ubicados en las zonas afectadas por los incendios a los que hace referencia el apartado 1.\n3. El capítulo I resultará de aplicación a todas las personas trabajadoras y empresas para las que presten sus servicios, cuando el domicilio…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»",
+        "emergencia": "título: «incendio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «laboral»"
+      },
+      "efecto": "norma con rango de ley (Real Decreto-ley)",
+      "duracion": "título: «incendio»"
+    },
+    "metodo": "reglas"
   }
 }

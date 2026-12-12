@@ -114,5 +114,21 @@
       "parrafo": 54,
       "texto": "1. La presente ley será de aplicación a la Administración del Principado de Asturias y al sector público autonómico.\n2. Las disposiciones de esta ley serán también aplicables a las entidades locales y al sector público dependiente de las mismas en los términos indicados en el artículo 5."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

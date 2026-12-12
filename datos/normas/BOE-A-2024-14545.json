@@ -156,5 +156,21 @@
       "parrafo": 36,
       "texto": "Esta orden será de aplicación para los sujetos obligados a cumplir con la obligación de venta o consumo de biocarburantes y otros combustibles renovables con fines de transporte, así como para el resto de los sujetos participantes en el mecanismo de fomento de biocarburantes y otros combustibles renovables."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

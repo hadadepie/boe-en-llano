@@ -100,5 +100,25 @@
       "parrafo": 16,
       "texto": "El programa formativo de la especialidad de Medicina Nuclear, los criterios de evaluación de sus especialistas en formación y los requisitos de acreditación de las unidades docentes de Medicina Nuclear serán de aplicación a los residentes de la especialidad de Medicina Nuclear que obtengan plaza en formación en unidades docentes de dicha especialidad en la primera convocatoria disponible tras la publicación del programa formativo."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

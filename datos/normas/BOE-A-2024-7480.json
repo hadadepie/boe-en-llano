@@ -96,5 +96,29 @@
       "parrafo": 14,
       "texto": "Lo dispuesto en esta orden será de aplicación al personal de la Guardia Civil que participe en el proceso selectivo para asistir al curso de capacitación para ascender al empleo de Cabo de la Guardia Civil por el sistema de concurso-oposición y en su posterior curso de capacitación."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

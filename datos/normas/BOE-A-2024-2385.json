@@ -78,5 +78,25 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "corrige",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "«presupuestos generales»"
+    },
+    "metodo": "reglas"
   }
 }

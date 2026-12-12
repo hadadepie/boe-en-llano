@@ -147,5 +147,27 @@
       "parrafo": 427,
       "texto": "El presente real decreto resulta de aplicación a las subvenciones y ayudas concedidas por la Administración General del Estado y sus organismos vinculados o dependientes en el ámbito de la cooperación para el desarrollo sostenible y la solidaridad global ya se articulen mediante apoyos presupuestarios generales, apoyos presupuestarios sectoriales, fondos globales, fondos comunes, cooperación delegada o triangular, o cualquier otro recogido en la Ley 1/2023, de 20 de febrero, ya se concedan en régimen de concurrencia competitiva o de concesión directa."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «subvenci»",
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

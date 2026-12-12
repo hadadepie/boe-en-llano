@@ -149,5 +149,27 @@
       "parrafo": 260,
       "texto": "1. El ámbito de aplicación es el dominio público viario establecido en el artículo 1.3 de la Ley 37/2015, de 29 de septiembre, y está constituido por:\na) La Red de Carreteras del Estado, su Viario anexo y los terrenos ocupados por ambos.\nb) Sus elementos funcionales, así como las construcciones e instalaciones en ellos existentes.\nc) La zona contigua a las carreteras del Estado y a sus elementos funcionales definida como zona de dominio público en la Ley 37/2015, de 29 de septiembre, así como cualquier otra zona de titularidad del Estado afecta a dichas carreteras.\n2. El dominio público a que se refiere este artículo es el dominio público viario."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se aprueba el reglamento»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

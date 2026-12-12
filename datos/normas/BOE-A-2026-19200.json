@@ -186,5 +186,25 @@
       "parrafo": 30,
       "texto": "1. El presente real decreto será de aplicación a todas las empresas y personas trabajadoras incluidas en el artículo 1 del texto refundido de la Ley del Estatuto de los Trabajadores, sin perjuicio de lo establecido en los siguientes apartados.\n2. El capítulo II solo será de aplicación a las relaciones laborales cuya duración sea superior a cuatro semanas.\n3. A los contratos de trabajo de los pescadores que presten servicios a bordo de buques pesqueros abanderados en España o registrados bajo plena jurisdicción española, con independencia de la duración de aquellos, les será de aplicación este real decreto en los términos previstos en el capítulo III.\n4. A los contratos de trabajo de la gente de mar que preste servicios a bordo de buques abanderados en España o registrados bajo plena jurisdicción española, con independencia de la duración de aquellos, les será de aplicación este real…"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «laboral»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

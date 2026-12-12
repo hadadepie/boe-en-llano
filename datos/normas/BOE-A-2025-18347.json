@@ -104,5 +104,31 @@
       "parrafo": 24,
       "texto": "1. Lo dispuesto en este real decreto se aplicará a los trabajadores por cuenta ajena y empleados públicos, incluidos en el Régimen General de la Seguridad Social, que presten servicio como bomberos, en sus diferentes escalas, categorías o especialidades, en entidades locales, en comunidades autónomas, en el Ministerio de Defensa, en el Organismo Aeropuertos Españoles y Navegación Aérea, así como en los consorcios o agrupaciones que pudieran tener constituidos las expresadas administraciones.\n2. También se aplicará lo dispuesto en este real decreto a los bomberos forestales al servicio de las administraciones, organismos públicos y entidades de derecho público o privado vinculadas o dependientes de las administraciones públicas, siempre que se encuentren incluidos en el Régimen General de la Seguridad Social y que, con independencia de la naturaleza estatutaria o laboral de su relación…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "mayores"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "mayores": "título: «jubilacion»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -125,5 +125,25 @@
       "parrafo": 29,
       "texto": "Lo determinado en la presente orden se aplica exclusivamente a las enseñanzas de formación profesional que se imparten en el ámbito del Ministerio de Defensa y al procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales a desarrollar en el mismo, en ambos casos previa autorización del Ministerio de Educación, Formación Profesional y Deportes y bajo la regulación normativa del mismo."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se adapta»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

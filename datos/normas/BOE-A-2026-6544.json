@@ -1006,5 +1006,25 @@
       "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "«ejercicio 2026»"
+    },
+    "metodo": "reglas"
   }
 }

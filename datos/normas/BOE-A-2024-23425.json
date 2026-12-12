@@ -114,5 +114,27 @@
       "parrafo": 21,
       "texto": "El presente real decreto es de aplicación a todas la administraciones, organismos y entidades que concedan ayudas públicas de minimis al amparo del Reglamento (UE) n.º 1408/2013 de la Comisión, de 18 de diciembre de 2013, y del Reglamento (UE) n.º 717/2014 de la Comisión, de 27 de junio de 2014 o del correspondiente reglamento que, en su caso, los sustituya."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «ayudas de»",
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

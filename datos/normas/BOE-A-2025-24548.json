@@ -78,5 +78,27 @@
       "motivo": "organiza la propia Administración del Estado o autoriza su gasto (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "presupuesto",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»",
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "título: «presupuest»",
+      "colectivos": {},
+      "efecto": "organización interna de la Administración (según el título)",
+      "duracion": "«ejercicio 2025»"
+    },
+    "metodo": "reglas"
   }
 }

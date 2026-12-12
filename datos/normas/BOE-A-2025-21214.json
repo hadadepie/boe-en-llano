@@ -93,5 +93,31 @@
       "parrafo": 28,
       "texto": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, para la financiación de actividades locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible del área de influencia del Espacio Natural Doñana."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "vivienda"
+    ],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": true,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «concesion directa»",
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {
+        "vivienda": "título: «vivienda»"
+      },
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

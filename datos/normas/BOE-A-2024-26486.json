@@ -147,5 +147,25 @@
       "parrafo": 15,
       "texto": "1. Esta orden tiene por objeto actualizar y modificar parcialmente determinadas cualificaciones profesionales, en los términos que establecen los artículos 2 a 12.\n2. Las cualificaciones profesionales actualizadas en esta orden tienen validez y son de aplicación en todo el territorio nacional. Asimismo, no constituyen una regulación de profesión regulada alguna."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "familias"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «familia»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

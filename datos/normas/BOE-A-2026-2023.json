@@ -208,5 +208,25 @@
       "parrafo": 60,
       "texto": "1. El presente real decreto-ley tiene por objeto la adopción de medidas urgentes de respuesta para la atención a las víctimas ante los daños sufridos por el accidente ferroviario de Adamuz (Córdoba), en la línea 14-010 Madrid-Puerta de Atocha Almudena Grandes-Sevilla-Santa Justa, de la Red Ferroviaria de Interés General, el día 18 de enero de 2026, y por el accidente ferroviario de Gelida (Barcelona), en la línea 02-240 Sant Vicenç de Calders-L’Hospitalet de Llobregat, de la Red Ferroviaria de Interés General, el día 20 de enero de 2026.\n2. Las ayudas establecidas en este real decreto-ley complementarán las indemnizaciones a las que tienen derecho las personas afectadas conforme a la normativa comunitaria y nacional en materia de derechos de los viajeros de ferrocarril y sobre asistencia a las víctimas de accidentes ferroviarios y sus familiares. Sin perjuicio de lo anterior y de…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «ayudas a»"
+      },
+      "dinero": "título: «ayudas a»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Real Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

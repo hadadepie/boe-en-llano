@@ -157,5 +157,31 @@
       "parrafo": 15,
       "texto": "1. Las medidas que se dictan en esta orden se aplican a todos los tripulantes enrolados que requieran para el ejercicio de su profesión una formación profesional marítima y que no estén en posesión del Grado en Medicina o Enfermería o equivalentes, en cualquier buque debidamente registrado o abanderado en España, de acuerdo con lo dispuesto en el texto refundido de la Ley de Puertos del Estado y de la Marina Mercante, aprobado mediante el Real Decreto Legislativo 2/2011, de 5 de septiembre, que realicen navegación marítima."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "salud",
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "salud": "título: «sanitari»",
+        "empleo": "título: «trabajador»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

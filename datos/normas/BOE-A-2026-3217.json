@@ -144,5 +144,21 @@
       "parrafo": 1198,
       "texto": "1. El control financiero de subvenciones se ejercerá respecto de los beneficiarios y entidades colaboradoras por razón de las subvenciones, créditos, avales y demás ayudas concedidas con cargo a los presupuestos generales de la Comunidad de Madrid o a fondos de la Unión Europea que sean gestionados por la Comunidad de Madrid.\n2. El control al que se refiere el apartado anterior podrá extenderse a las personas físicas o jurídicas vinculadas con los beneficiarios de subvenciones, así como a las personas o entidades proveedoras, clientes, y demás relacionadas directa o indirectamente con las operaciones financiadas con las mismas."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

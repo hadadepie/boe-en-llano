@@ -143,5 +143,21 @@
       "parrafo": 54,
       "texto": "1. Este real decreto se aplicará a todo buque de pasaje de transbordo rodado que realice servicios regulares con origen o destino en puertos españoles, con independencia del pabellón que enarbole, cuando realice viajes internacionales.\n2. La Dirección General de la Marina Mercante garantizará que los buques de pasaje de transbordo rodado que enarbolen el pabellón de un Estado que no sea un Estado miembro cumplan plenamente con lo dispuesto en este real decreto antes de permitirles realizar viajes en servicio regular hacia o desde los puertos españoles."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

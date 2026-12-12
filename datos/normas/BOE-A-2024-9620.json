@@ -92,5 +92,27 @@
       "motivo": "norma de la propia comunidad (Cataluña)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "emergencia"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «suplemento de credito»",
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "título: «suplemento de credito»",
+      "colectivos": {},
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

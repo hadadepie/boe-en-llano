@@ -105,5 +105,31 @@
       "parrafo": 25,
       "texto": "1. Este real decreto será de aplicación a las personas que coticen o hayan cotizado a cualquiera de los regímenes del sistema español de la Seguridad Social y trabajen o hayan trabajado en España o en el territorio de cualquier otro Estado miembro de la Unión Europea, al servicio de una o varias organizaciones internacionales intergubernamentales ubicadas en el territorio de un Estado miembro de la Unión Europea, siempre que dichos trabajos hayan determinado la realización de aportaciones al sistema de pensiones de dichas organizaciones y no hayan dado lugar a su inclusión en el sistema español de la Seguridad Social o en el del Estado en el que hayan trabajado.\n2. La condición de personal funcionario o empleado de dichas organizaciones se acreditará mediante certificación expedida por el correspondiente organismo. Dicha certificación se trasladará al Ministerio de Asuntos Exteriores,…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "recauda",
+    "colectivos": [
+      "mayores",
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {
+        "mayores": "título: «pension»",
+        "empleo": "título: «seguridad social»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

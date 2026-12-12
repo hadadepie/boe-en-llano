@@ -152,5 +152,21 @@
       "parrafo": 2204,
       "texto": "1. Con efectos desde la fecha que determine la persona titular de la consejería competente en materia de hacienda, se aprueba una bonificación extraordinaria y temporal en el precio de venta al público minorista, en los términos establecidos en esta disposición adicional, de los siguientes productos derivados del refino del petróleo, incluso mezclados con biodiesel, bioetanol o biometanol, destinados para su utilización en vehículos terrestres y marítimos, excluida la navegación privada de recreo, tal y como se definen en los anexos de la Orden ITC/2308/2007, de 25 de julio, por la que se determina la forma de remisión de información al Ministerio de Industria, Turismo y Comercio sobre las actividades de suministro de productos petrolíferos:"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "presupuesto",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «presupuest»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "«presupuestos generales»"
+    },
+    "metodo": "reglas"
   }
 }

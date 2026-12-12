@@ -161,5 +161,25 @@
       "parrafo": 48,
       "texto": "1. La presente ley tiene por objeto establecer determinadas medidas urbanísticas urgentes aplicables a los municipios de la Comunitat Valenciana afectados por los daños provocados por la depresión aislada en niveles altos (dana).\n2. Estas medidas se aplicarán a los municipios de la Comunitat Valenciana incluidos en el anexo del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la depresión aislada en niveles altos (dana) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "emergencia": "título: «dana»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "título: «dana»"
+    },
+    "metodo": "reglas"
   }
 }

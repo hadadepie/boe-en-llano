@@ -119,5 +119,21 @@
       "parrafo": 32,
       "texto": "1. El presente real decreto se aplicará a:\na) Perros, gatos, hurones y aves de compañía conforme a la Ley 7/2023, de 28 de marzo, de protección de los derechos y el bienestar de los animales.\nb) Los perros, gatos y hurones contemplados en las letras c) y e) del artículo 1.3 de la Ley 7/2023, conforme a la Ley 8/2003, de 24 de abril, de sanidad animal.\nc) Aquellos animales incluidos en el listado de especies domésticas de compañía o en el listado positivo de animales de compañía cuya identificación se determine como obligatoria, conforme a la Ley 7/2023, de 28 de marzo.\nd) Los animales de producción cuyo propietario decida inscribirlos como animales de compañía, conforme a la Ley 7/2023, de 28 de marzo, en el supuesto de que hayan perdido su fin productivo."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

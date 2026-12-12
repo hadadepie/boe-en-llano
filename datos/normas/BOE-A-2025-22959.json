@@ -81,5 +81,21 @@
       "parrafo": 19,
       "texto": "El ámbito de aplicación de esta ley foral se determinará de conformidad con los criterios establecidos en el artículo 27 ter del Convenio Económico entre el Estado y la Comunidad Foral de Navarra."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «impuesto»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley Foral)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

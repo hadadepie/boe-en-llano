@@ -67,5 +67,21 @@
       "motivo": "norma de la propia comunidad (Illes Balears)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "«para el ano»"
+    },
+    "metodo": "reglas"
   }
 }

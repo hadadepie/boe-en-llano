@@ -91,5 +91,33 @@
       "motivo": "concesión directa: la da la Administración del Estado (según el título)",
       "texto": "El Estado"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea",
+      "modifica"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "mujeres"
+    ],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": true,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «concesion directa»",
+        "crea": "título: «por el que se regula»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {
+        "mujeres": "título: «mujer»"
+      },
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

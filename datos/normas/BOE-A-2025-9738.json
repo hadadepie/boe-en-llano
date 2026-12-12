@@ -147,5 +147,25 @@
       "parrafo": 20,
       "texto": "Esta norma es de aplicación a todos los aceites vegetales comestibles distintos de los de oliva y de orujo de oliva, elaborados y comercializados en España, sin perjuicio de lo establecido en la cláusula de reconocimiento mutuo contenida en la disposición adicional única."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

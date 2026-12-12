@@ -108,5 +108,29 @@
         }
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "precios"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "precios": "título: «salario minimo»"
+      },
+      "dinero": "título: «salario»",
+      "colectivos": {
+        "empleo": "título: «salario»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

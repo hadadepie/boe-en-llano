@@ -103,5 +103,27 @@
       "parrafo": 44,
       "texto": "Las presentes directrices y criterios comunes se aplican a las comunidades autónomas, así como a los órganos forales de los Territorios Históricos del País Vasco, en las materias que sean de su competencia, a las ciudades de Ceuta y Melilla, y a los Cabildos y Consejos Insulares y otras entidades locales con competencias en materia forestal, reconocidas en la normativa autonómica, y en todo caso sin perjuicio de las competencias de autoorganización del conjunto de las administraciones públicas."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»",
+        "emergencia": "título: «incendio»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "título: «incendio»"
+    },
+    "metodo": "reglas"
   }
 }

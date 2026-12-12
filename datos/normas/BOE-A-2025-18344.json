@@ -95,5 +95,25 @@
       "parrafo": 8,
       "texto": "1. La presente orden tiene por objeto la constitución de los siguientes órganos colegiados en el Ministerio de Agricultura, Pesca y Alimentación, así como la regulación de sus funciones, régimen de funcionamiento y composición:\na) La Junta de Contratación del Ministerio de Agricultura, Pesca y Alimentación (la Junta).\nb) La Mesa única de Contratación del Ministerio de Agricultura, Pesca y Alimentación, órgano de asesoramiento técnico especializado de todos los órganos de contratación unipersonales del Departamento (la Mesa única).\n2. Queda excluida del ámbito de actuación de dichos órganos la contratación de los organismos públicos vinculados o dependientes del Ministerio de Agricultura, Pesca y Alimentación."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se crea»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

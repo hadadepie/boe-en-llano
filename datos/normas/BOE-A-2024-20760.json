@@ -122,5 +122,25 @@
       "parrafo": 30,
       "texto": "1. Esta circular es de aplicación a los sujetos que participan en la solicitud y otorgamiento de los permisos de acceso y conexión a las redes de transporte y distribución de energía eléctrica, asociada a la demanda de energía, siendo éstos los siguientes:\na) Los solicitantes de los permisos de acceso y conexión que podrán ser:\ni) Los consumidores de energía eléctrica que, en virtud del artículo 17.2 del Real Decreto 1183/2020, de 29 de diciembre, no están exentos de la obtención de permisos de acceso y conexión."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sector",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "circular de un supervisor: obliga a las entidades que supervisa",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

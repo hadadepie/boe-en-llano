@@ -106,5 +106,29 @@
       "parrafo": 28,
       "texto": "1. El presente real decreto tiene por objeto, en el marco de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, la protección de los trabajadores contra los riesgos para su salud y su seguridad derivados o que puedan derivarse de la exposición a agentes cancerígenos, mutágenos o reprotóxicos durante el trabajo, así como la prevención de dichos riesgos.\n2. Mediante este real decreto se establecen las disposiciones mínimas aplicables a las actividades en las que los trabajadores estén o puedan estar expuestos a agentes cancerígenos, mutágenos o reprotóxicos como consecuencia de su trabajo, sin perjuicio de aquellas disposiciones específicas contenidas en la normativa vigente relativa a la protección sanitaria contra las radiaciones ionizantes."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «trabajador»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

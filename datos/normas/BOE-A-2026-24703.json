@@ -148,5 +148,21 @@
         "149.1.20.ª"
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «bonificacion»",
+      "colectivos": {},
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

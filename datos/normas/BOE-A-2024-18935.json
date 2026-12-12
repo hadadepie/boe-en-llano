@@ -84,5 +84,29 @@
       "motivo": "norma de la propia comunidad (Cataluña)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas"
+    ],
+    "dinero": "concede",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "administraciones",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «suplemento de credito»"
+      },
+      "dinero": "título: «suplemento de credito»",
+      "colectivos": {
+        "salud": "título: «salud»"
+      },
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

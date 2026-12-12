@@ -84,5 +84,31 @@
       "parrafo": 23,
       "texto": "1. Las normas de comercialización y el sistema de certificación se aplicarán a:\na) Los conos de lúpulo del código NC 1210 10 00, incluidos en el anexo I, parte VI, del Reglamento (UE) n.º 1308/2013 del Parlamento Europeo y del Consejo, de 17 de diciembre de 2013, cuando hayan sido recolectados en la Unión o importados de terceros países de conformidad con el artículo 190 de dicho reglamento.\nb) Los productos del lúpulo de los códigos NC 1210 20 y 1302 13 00, incluidos en el anexo I, parte VI, del Reglamento (UE) n.º 1308/2013 del Parlamento Europeo y del Consejo, de 17 de diciembre de 2013, cuando hayan sido preparados en la Unión o importados de terceros países de conformidad con el artículo 190 de dicho Reglamento."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea",
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «bases reguladoras»",
+        "crea": "título: «por el que se establece»",
+        "modifica": "título: «por el que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

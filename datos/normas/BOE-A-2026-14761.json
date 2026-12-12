@@ -80,5 +80,33 @@
       "motivo": "la norma no dice con qué competencia se dicta",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "precios",
+      "aprueba"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "mayores",
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "precios": "título: «cuantias»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «indemnizacion»",
+      "colectivos": {
+        "mayores": "título: «jubilacion»",
+        "empleo": "título: «laboral»"
+      },
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -81,5 +81,31 @@
       "motivo": "norma de la propia comunidad (Cataluña)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "discapacidad",
+      "pobreza"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "título: «prestacion»",
+      "colectivos": {
+        "discapacidad": "título: «dependencia»",
+        "pobreza": "título: «servicios sociales»"
+      },
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

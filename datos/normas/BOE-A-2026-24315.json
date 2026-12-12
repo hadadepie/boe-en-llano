@@ -261,5 +261,29 @@
       "parrafo": 45,
       "texto": "1. Este real decreto tiene por objeto regular el procedimiento para la obtención de la acreditación a Profesorado Permanente Laboral por el Organismo Autónomo Agencia Nacional de Evaluación de la Calidad y Acreditación (en adelante, ANECA), a los efectos de poder ser contratado como personal docente e investigador por universidades del ámbito de competencia estatal o, cuando así lo prevea la normativa autonómica aplicable, por universidades de sistemas universitarios autonómicos, de conformidad con lo dispuesto por el artículo 85.2 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario.\n2. ANECA será la agencia encargada de realizar, de acuerdo con lo establecido en el apartado 1, la evaluación de los méritos necesarios para la acreditación a Profesorado Permanente Laboral, entendiendo como tal al personal docente e investigador contratado en régimen laboral mediante un…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «laboral»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

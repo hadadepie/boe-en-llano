@@ -83,5 +83,27 @@
       "parrafo": 9,
       "texto": "1. El Registro electrónico de la Autoridad Portuaria de Gijón estará habilitado para la recepción de los escritos, solicitudes, comunicaciones y documentos presentados ante la Autoridad Portuaria de Gijón, así como para la remisión de documentos que se dirijan a otros órganos administrativos o a las personas físicas o jurídicas interesadas en un procedimiento administrativo.\n2. Lo dispuesto en el apartado anterior se entiende sin perjuicio del derecho de la persona interesada a presentar sus escritos, solicitudes, comunicaciones y documentos en cualquiera de los registros y oficinas a que se refiere el artículo 16.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.\n3. Cualquier escrito, solicitud, comunicación o documentación presentado ante el registro electrónico no dirigido a la Autoridad Portuaria de Gijón será transmitido…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se crea»",
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

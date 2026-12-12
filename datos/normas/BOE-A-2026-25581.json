@@ -90,5 +90,29 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-07"
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "crea",
+      "emergencia"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «ayuda de»",
+        "crea": "título: «por el que se regula»",
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

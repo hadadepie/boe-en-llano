@@ -104,5 +104,29 @@
       "parrafo": 16,
       "texto": "La presente orden no se aplicará a los materiales de multiplicación ni a los plantones de hortalizas, cuando se demuestre que están destinados a la exportación a países que no pertenezcan a la Unión Europea, siempre que se hallen correctamente identificados y adecuadamente aislados, sin perjuicio de las normas fitosanitarias fijadas en el Reglamento (UE) 2016/2031 del Parlamento Europeo y del Consejo, de 26 de octubre de 2016, relativo a las medidas de protección contra las plagas de los vegetales, y en los actos de ejecución adoptados con arreglo a dicho Reglamento, incluyendo el Reglamento de Ejecución (UE) 2019/2072 de la Comisión, de 28 de noviembre de 2019, por el que se establecen condiciones uniformes para la ejecución del Reglamento (UE) 2016/2031 del Parlamento Europeo y del Consejo en lo que se refiere a las medidas de protección contra las plagas de los vegetales, se deroga…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se aprueba el reglamento»",
+        "modifica": "título: «por la que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

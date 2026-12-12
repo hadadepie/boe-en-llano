@@ -130,5 +130,27 @@
       "parrafo": 19,
       "texto": "1. El presente real decreto tiene por objeto:\na) Establecer determinadas excepciones temporales relativas al cumplimiento de la normativa básica del Estado que regula los regímenes de ayudas a los sectores de frutas y hortalizas y vitivinícola de la Política Agrícola Común, y\nb) Modificar diversos reales decretos relativos al sector de frutas y hortalizas y vitivinícola.\n2. Las disposiciones contenidas en los artículos 2 y 3 del presente real decreto serán de aplicación exclusiva a las explotaciones e instalaciones incluidas en los programas operativos de aquellas organizaciones o asociaciones de organizaciones de productores del sector de frutas y hortalizas que se hayan visto afectadas por los fenómenos meteorológicos adversos acaecidos en los meses de octubre y noviembre de 2024 en las zonas contempladas en el Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "aprueba"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "ayuda",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «ayudas a»",
+        "aprueba": "título: «plan estrategico»"
+      },
+      "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",
+      "colectivos": {},
+      "efecto": "regula ayudas o subvenciones: fija quién puede recibirlas y con qué condiciones",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

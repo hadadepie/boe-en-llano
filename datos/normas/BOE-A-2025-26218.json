@@ -102,5 +102,27 @@
       "parrafo": 19,
       "texto": "1. La presente orden tiene por objeto establecer los requisitos y procesos de gestión de los avales que se constituyan en cumplimiento de lo dispuesto en el apartado undécimo del anexo de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, en la redacción dada al mismo por la disposición final primera de la Ley 7/2024, de 20 de diciembre, por la que se establecen un Impuesto Complementario para garantizar un nivel mínimo global de imposición para los grupos multinacionales y los grupos nacionales de gran magnitud, un Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras y un Impuesto sobre los líquidos para cigarrillos electrónicos y otros productos relacionados con el tabaco, y se modifican otras normas tributarias. Asimismo, se aprueba el modelo de aval previsto en el número 3.º a) del citado apartado undécimo.\n2. Esta orden…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «impuesto»",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

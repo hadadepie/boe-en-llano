@@ -119,5 +119,25 @@
       "parrafo": 62,
       "texto": "1. El objeto del presente Estatuto del Estudiantado Universitario es el desarrollo de los derechos y deberes del estudiantado universitario establecidos en el título VIII y en el artículo 17, así como en los artículos 31 a 34 y en el 36 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario.\n2. El presente Estatuto del Estudiantado Universitario se aplica en todo el sistema universitario español, es decir, a todo el estudiantado de las universidades públicas y privadas españolas, tanto de los centros propios como de los centros adscritos y de los centros de formación permanente dependientes de aquellas, indistintamente de la modalidad de impartición de la docencia. También se aplica en centros propios o adscritos de universidades españolas ubicados en el extranjero."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -62,5 +62,31 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "recauda",
+    "colectivos": [
+      "mujeres",
+      "empleo"
+    ],
+    "efecto": "informa",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {
+        "mujeres": "título: «igualdad»",
+        "empleo": "título: «trabajador»"
+      },
+      "efecto": "publica la votación del Congreso sobre un real decreto-ley",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

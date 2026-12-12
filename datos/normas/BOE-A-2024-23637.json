@@ -108,5 +108,27 @@
       "parrafo": 431,
       "texto": "Lo previsto en este título segundo se aplicará al ámbito de la Administración General de la Comunidad Autónoma de Canarias, conforme a lo establecido en el artículo 2 de este decreto-ley."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "familias",
+      "empleo"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «infancia»",
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

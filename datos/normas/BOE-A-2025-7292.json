@@ -80,5 +80,31 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "nombra"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "empleo"
+    ],
+    "efecto": "corrige",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)",
+        "nombra": "título: «cese»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "empleo": "título: «seguridad social»"
+      },
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "«ejercicio 2025»"
+    },
+    "metodo": "reglas"
   }
 }

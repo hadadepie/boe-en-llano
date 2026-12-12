@@ -177,5 +177,27 @@
         "149.1.17.ª"
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba",
+      "emergencia"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «se aprueba»",
+        "emergencia": "título: «dana»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
+      "duracion": "título: «dana»"
+    },
+    "metodo": "reglas"
   }
 }

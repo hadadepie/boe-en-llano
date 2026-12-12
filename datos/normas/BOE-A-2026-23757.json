@@ -123,5 +123,27 @@
       "parrafo": 41,
       "texto": "Quedan incluidos en el ámbito de aplicación del presente real decreto los consumidores eléctricos con un uso intensivo de la electricidad que cumplan los requisitos establecidos en el título II y que obtengan la certificación de la condición de consumidor electrointensivo de acuerdo con lo dispuesto en el mismo.»"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

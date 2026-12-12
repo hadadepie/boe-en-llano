@@ -268,5 +268,21 @@
       "parrafo": 1824,
       "texto": "1. Las previsiones contenidas en este capítulo serán de aplicación:\na) A La Administración general de la Comunidad Autónoma de Galicia y a las entidades instrumentales de su sector público.\nb) A las entidades que integran la Administración local en el ámbito territorial de la Comunidad Autónoma de Galicia.\nc) A las universidades del Sistema Universitario de Galicia y a las entidades vinculadas o dependientes de ellas.\nd) Al Parlamento de Galicia, al Consejo Consultivo, al Valedor del Pueblo, al Consejo de Cuentas, al Consejo Económico y Social, al Consejo Gallego de Relaciones Laborales y al Consejo de la Cultura Gallega."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

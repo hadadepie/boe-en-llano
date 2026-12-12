@@ -83,5 +83,25 @@
       "parrafo": 23,
       "texto": "1. La presente resolución resulta de aplicación a las diligencias de embargo de créditos derivados del cobro mediante TPV, emitidas por medios informáticos y telemáticos por la Agencia Tributaria."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

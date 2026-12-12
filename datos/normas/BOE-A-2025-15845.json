@@ -93,5 +93,25 @@
       "parrafo": 149,
       "texto": "Lo previsto en esta orden se entiende sin perjuicio de las competencias que corresponden a la Agencia Estatal de Administración Tributaria, con lo que la orden solo se aplicará a la Agencia Estatal de Administración Tributaria en cuanto sea compatible con su normativa específica."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "administraciones",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "organización interna de la Administración (según el título)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

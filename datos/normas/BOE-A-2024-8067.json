@@ -116,5 +116,27 @@
       "parrafo": 41,
       "texto": "Esta orden será de aplicación a las instalaciones tipo aprobadas en desarrollo del Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos, cuyos costes de explotación dependan esencialmente del precio del combustible. Las instalaciones tipo afectadas por la actualización son las correspondientes a los siguientes colectivos:\na) Instalaciones tipo del grupo a.1 definido en el artículo 2 del Real Decreto 413/2014, de 6 de junio.\nb) Instalaciones tipo correspondientes a las instalaciones acogidas a la disposición transitoria primera del Real Decreto 413/2014, de 6 de junio, que hubieran estado acogidas a la disposición transitoria segunda del Real Decreto 661/2007, de 25 de mayo, por el que se regula la actividad de producción de energía eléctrica en régimen…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "título: «tribut»",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

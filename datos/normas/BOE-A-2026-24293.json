@@ -73,5 +73,27 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "ayudas",
+      "emergencia"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "informa",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "ayudas": "título: «ayudas a»",
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "título: «ayudas a»",
+      "colectivos": {},
+      "efecto": "publica la votación del Congreso sobre un real decreto-ley",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

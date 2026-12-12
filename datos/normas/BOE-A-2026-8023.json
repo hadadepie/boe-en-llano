@@ -150,5 +150,29 @@
         "149.1.21.ª"
       ]
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica",
+      "emergencia"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "emergencia",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»",
+        "modifica": "título: «por el que se modifica»",
+        "emergencia": "título: «emergencia»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "título: «emergencia»"
+    },
+    "metodo": "reglas"
   }
 }

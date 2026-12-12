@@ -467,5 +467,27 @@
       "parrafo": 33,
       "texto": "1. Este real decreto establece el marco para la implantación y el uso de manera coordinada y coherente de los sistemas inteligentes de transporte (en adelante, SIT) en España, y fija las condiciones generales necesarias para alcanzar ese objetivo.\n2. Este real decreto será aplicable a la implantación de las aplicaciones y servicios de los SIT en el ámbito del transporte por carretera y sus interfaces con otros modos de transporte, sin perjuicio de materias relativas a la seguridad nacional."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

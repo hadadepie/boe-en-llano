@@ -83,5 +83,25 @@
       "parrafo": 74,
       "texto": "Esta ley será de aplicación, en los términos y con el alcance que en la misma se determina, a los entes del sector público autonómico y local de la Comunidad Autónoma de Aragón que tengan la condición de poder adjudicador.»"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

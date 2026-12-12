@@ -104,5 +104,29 @@
       "parrafo": 244,
       "texto": "La presente ley tiene por objeto la regulación y ordenación de la actividad y la atención farmacéutica prestada a los ciudadanos y ciudadanas en el ámbito de la Comunitat Valenciana."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "emergencia"
+    ],
+    "dinero": "pagos",
+    "colectivos": [
+      "salud"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "emergencia": "título: «inundacion»"
+      },
+      "dinero": "título: «prestacion»",
+      "colectivos": {
+        "salud": "título: «salud»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

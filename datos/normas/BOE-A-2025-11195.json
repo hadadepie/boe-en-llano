@@ -85,5 +85,35 @@
       "motivo": "no es una norma que se aplique por sí misma",
       "texto": "Sin dato"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "vivienda",
+      "educacion",
+      "empleo"
+    ],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Providencia",
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "vivienda": "título: «vivienda»",
+        "educacion": "título: «educacion»",
+        "empleo": "título: «empleo»"
+      },
+      "efecto": "el tribunal admite a trámite un recurso: aún no decide el fondo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

@@ -13,7 +13,7 @@ se quiera.
 import argparse
 from datetime import date, timedelta
 
-from boe import citadas, clasificar, congreso, consolidada, decretos_ley, exportar, guardar, ia, legislatura, resumir, senado, sentencias_tc, tramitacion, versiones, votaciones_leyes
+from boe import citadas, clasificar, congreso, consolidada, decretos_ley, etiquetas, exportar, guardar, ia, legislatura, resumir, senado, sentencias_tc, tramitacion, versiones, votaciones_leyes
 
 
 def ejecutar(desde, hasta):
@@ -25,6 +25,7 @@ def ejecutar(desde, hasta):
     # python -m boe.clasificar --ia
     print("2/6 Clasificando… (reglas)")
     clasificar.clasificar_carpeta()
+    etiquetas.etiquetar_carpeta()  # «De un vistazo»: etiquetas por reglas (necesita `competencias`, de boe.guardar)
 
     cliente = ia.cliente_desde_entorno()
 

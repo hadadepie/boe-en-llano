@@ -136,5 +136,29 @@
       "parrafo": 13292,
       "texto": "Cimentaciones superficiales o directas: tipología de zapatas y vigas de cimentación, losas y pozos de cimentación–; características resistentes; condiciones constructivas y de control; detalles de armado. Cimentaciones profundas: tipología –pilotes hormigonados in situ, pilotes prefabricados de hinca–; condiciones constructivas y de control; excavación al abrigo de entubaciones provisionales; ejecución de encepados; excentricidades del pilotaje. Tipología de elementos de contención de tierras empleados en la cimentación: muros –en ménsula o en sótano–, pantallas, tablestacados y entibaciones provisionales; condiciones constructivas y de control, detalles de armado. Tipología y función de las juntas en muros: juntas de hormigonado, juntas de dilatación, juntas de retracción y juntas de asiento. Tratamiento de juntas. Procedimientos de ejecución de cimentaciones y contenciones. Elementos…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "familias"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "familias": "título: «familia»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

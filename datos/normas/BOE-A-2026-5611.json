@@ -150,5 +150,21 @@
       "motivo": "norma de la propia comunidad (Comunidad Foral de Navarra)",
       "texto": "La comunidad autónoma"
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "presupuesto",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "temporal",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «presupuest»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley Foral)",
+      "duracion": "«presupuestos generales»"
+    },
+    "metodo": "reglas"
   }
 }

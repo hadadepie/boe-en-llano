@@ -105,5 +105,25 @@
       "parrafo": 173,
       "texto": "1. El presente anexo tiene por objeto la regulación del software legalmente relevante de los instrumentos de medida (o de subconjuntos de los mismos) durante el proceso de evaluación de conformidad, garantizando el cumplimiento de los requisitos esenciales comunes de los instrumentos de medida, así como, en su caso, los requisitos específicos. La evaluación de la conformidad obliga a un análisis de las características de este software y, cuando sea aplicable, de los equipos sobre los que trabaja.\n2. Este anexo es de aplicación a todos los instrumentos de medida sometidos al control metrológico que dispongan de software."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

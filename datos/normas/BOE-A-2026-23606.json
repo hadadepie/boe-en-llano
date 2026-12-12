@@ -133,5 +133,29 @@
       "parrafo": 23,
       "texto": "1. Corresponde al CIDEAD la atención educativa a distancia en todo el territorio nacional, la atención educativa a distancia a la ciudadanía de nacionalidad española que reside en el exterior y a la ciudadanía de nacionalidad no española residente en el exterior que haya cursado previamente estudios reglados del sistema educativo español, a excepción de la actividad desarrollada, dentro del ámbito del deporte de alto nivel y la regulación del deporte federado estatal, por los centros de titularidad estatal que impartan las enseñanzas deportivas de grado superior a distancia en todo el territorio nacional, según la disposición adicional cuadragésima tercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.\n2. El régimen de admisión en el CIDEAD será diferenciado para cada etapa, atendiendo a la normativa vigente, y al principio de cooperación y colaboración entre las…"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "educacion"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "educacion": "título: «educacion»"
+      },
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

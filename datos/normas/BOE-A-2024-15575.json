@@ -215,5 +215,25 @@
       "parrafo": 284,
       "texto": "2.1 Esta disposición es aplicable a las personas físicas o jurídicas que ejercen o tengan que ejercer como agentes inmobiliarios en el territorio de las Illes Balears. A efectos de esta disposición se considera agente inmobiliario toda persona física o jurídica que se dedica de manera habitual y retribuida, en el territorio de la comunidad autónoma de las Illes Balears, a la prestación de servicios de mediación en transacciones inmobiliarias, referentes a las operaciones de compraventa, opción de compra, alquiler, permuta o cesión de bienes inmuebles, así como a los derechos relativos a las operaciones mencionadas, incluida la constitución."
     }
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [
+      "vivienda"
+    ],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "vivienda": "título: «vivienda»"
+      },
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

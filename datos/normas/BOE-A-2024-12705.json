@@ -88,5 +88,25 @@
       "parrafo": 15,
       "texto": "1. Esta orden ministerial será de aplicación a todo el personal que preste o haya prestado servicio en el Ministerio de Defensa y al personal que haya causado baja en el Ministerio de Defensa.\n2. Por excepción, esta orden no será aplicable al personal civil, funcionario o laboral, que se encuentre inscrito en el Registro Central de Personal."
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }

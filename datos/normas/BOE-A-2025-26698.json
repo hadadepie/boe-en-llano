@@ -209,5 +209,25 @@
       "parrafo": 66,
       "texto": "1. Esta ley será de aplicación a todas las empresas, establecidas en España o en cualquier otro Estado, que lleven a cabo la ejecución efectiva de los siguientes servicios de carácter básico de interés general, ofrecidos o prestados en territorio español:\na) Servicios de suministro y distribución de agua, gas y electricidad;\nb) Servicios de transporte aéreo de pasajeros, de transporte de viajeros por ferrocarril, de transporte de pasajeros por mar o por vías navegables y de transporte de viajeros en autobús o autocar;\nc) Servicios postales;\nd) Servicios de comunicaciones electrónicas, incluidos los servicios telefónicos que se regirán por su normativa sectorial de aplicación y, en particular, por la Ley 11/2022, de 28 de junio, General de Telecomunicaciones; y"
     }
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se regula»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
   }
 }
