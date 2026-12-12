@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 09/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 12/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -88,6 +88,10 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   El objeto solo llega al 27 % de las normas (faltan órdenes, resoluciones, acuerdos internacionales).
 - Probado y descartado: una línea extra del preámbulo en la lista (35 % con frase dispositiva, repite el titular y da falsos
   positivos). Opciones abiertas: línea editorial en las 3 destacadas de cada semana, o esperar a un modelo con el validador.
+- Titulares (12/12): probadas 5 reglas para acortarlos (verbo + primer sustantivo, saltando «modelo» y normas citadas;
+  3.879 normas, scripts en `exploracion_titulares/`, sin versionar). Descartadas: dan titulares vagos («Modifica apartado quinto»)
+  y el actual ya quita el ruido. Solo se subió el arreglo del corte por palabra (`_cortar`, `b6324897`). Si se retoma: v7 del
+  informe `comparacion_v3_v6.md`; borrar la carpeta si no se usa.
 - Pendiente: 54 % de los titulares «Directo» cortados en «…» en las listas de Explorar (a 120 caracteres); la tira de 4 pasos
   es casi idéntica en todas las normas del Gobierno. Sin medir: accesibilidad real (lector de pantalla, contraste en oscuro,
   `prefers-reduced-motion`) y uso real (GoatCounter).
