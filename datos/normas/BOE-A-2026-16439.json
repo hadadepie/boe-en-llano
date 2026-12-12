@@ -70,7 +70,6 @@
   },
   "etiquetas": {
     "acciones": [
-      "nombra",
       "emergencia"
     ],
     "dinero": "nada",
@@ -80,7 +79,6 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "nombra": "título: «cese»",
         "emergencia": "título: «emergencia»"
       },
       "dinero": "sin palabras de dinero en el título",

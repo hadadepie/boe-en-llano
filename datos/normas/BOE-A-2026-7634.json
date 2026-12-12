@@ -89,7 +89,6 @@
     "acciones": [
       "judicial",
       "crea",
-      "modifica",
       "aprueba"
     ],
     "dinero": "nada",
@@ -101,7 +100,6 @@
       "acciones": {
         "judicial": "rango: Providencia",
         "crea": "título: «por el que se aprueba el reglamento»",
-        "modifica": "título: «por el que se modifica»",
         "aprueba": "título: «se aprueba»"
       },
       "dinero": "sin palabras de dinero en el título",

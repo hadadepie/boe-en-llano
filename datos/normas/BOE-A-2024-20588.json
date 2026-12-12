@@ -98,7 +98,7 @@
       "judicial",
       "precios"
     ],
-    "dinero": "recauda",
+    "dinero": "nada",
     "colectivos": [],
     "efecto": "tribunal",
     "duracion": "sin_plazo",
@@ -108,7 +108,7 @@
         "judicial": "rango: Sentencia",
         "precios": "título: «precio»"
       },
-      "dinero": "título: «tribut»",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "decisión de un tribunal sobre una norma (estima en parte)",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

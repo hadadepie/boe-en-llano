@@ -87,8 +87,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "judicial",
-      "modifica"
+      "judicial"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -97,8 +96,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "judicial": "rango: Providencia",
-        "modifica": "título: «por la que se modifica»"
+        "judicial": "rango: Providencia"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

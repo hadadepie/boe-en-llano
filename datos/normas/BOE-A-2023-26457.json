@@ -92,7 +92,6 @@
   "etiquetas": {
     "acciones": [
       "ayudas",
-      "nombra",
       "crea"
     ],
     "dinero": "concede",
@@ -103,7 +102,6 @@
     "motivos": {
       "acciones": {
         "ayudas": "título: «concesion directa»",
-        "nombra": "título: «cese»",
         "crea": "título: «por el que se regula»"
       },
       "dinero": "efecto «Da ayuda o derechos» (boe.competencias)",

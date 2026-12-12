@@ -147,3 +147,41 @@ def test_exportar_lleva_codigos_en_la_semana_y_motivos_en_el_detalle():
     assert web["etiquetas"] == etiquetas.compactas(n["etiquetas"])
     assert "etiquetas_motivos" not in exportar.norma_ligera(web)
     assert exportar.norma_detalle(web)["etiquetas_motivos"] == n["etiquetas"]["motivos"]
+
+
+# ---------- Afinado de reglas sospechosas ----------
+def _e(titulo, rango="Orden", a_quien="general"):
+    return etiquetas.etiquetar(norma(titulo, rango=rango, a_quien=a_quien))
+
+
+def test_cese_de_efectos_o_de_actividad_no_es_nombrar_personas():
+    assert "nombra" not in _e("Orden INT/409/2025, por la que se declara el cese de los efectos de la Orden INT/399/2025")["acciones"]
+    assert "nombra" not in _e("Orden PJC/51/2024, por la que se desarrollan las normas de protección por cese de actividad")["acciones"]
+    assert "nombra" in _e("Real Decreto 1/2025, por el que se dispone el cese de la Directora General de Algo")["acciones"]
+
+
+def test_cooperativas_de_credito_no_es_presupuesto():
+    assert _e("Real Decreto 1/2025, por el que se regula el régimen de las cooperativas de crédito")["dinero"] == "nada"
+    assert _e("Ley 1/2025, de créditos presupuestarios para el año 2025")["dinero"] == "presupuesto"
+
+
+def test_credito_extraordinario_es_presupuesto_no_ayuda():
+    for t in ("Real Decreto-ley 1/2025, por el que se concede un crédito extraordinario",
+              "Ley 1/2025, de suplemento de crédito en el presupuesto"):
+        e = _e(t, a_quien="sector")
+        assert "ayudas" not in e["acciones"]
+        assert e["dinero"] == "presupuesto"
+
+
+def test_recauda_no_por_precios_antes_de_impuestos_ni_retributivo_ni_exenciones_tecnicas():
+    assert _e("Resolución por la que se publican los nuevos precios de venta, antes de impuestos, de los gases licuados")["dinero"] == "nada"
+    assert _e("Real Decreto 775/2023, por el que se actualiza el régimen retributivo de las carreras judicial y fiscal")["dinero"] == "nada"
+    assert _e("Orden PJC/802/2024, por la que se modifica, en lo que respecta a exenciones relativas al uso de cadmio")["dinero"] == "nada"
+    assert _e("Ley 2/2024, de bonificación del impuesto sobre sucesiones y donaciones")["dinero"] == "recauda"
+    assert _e("Resolución por la que se establece el pago telemático de la tasa por reserva del dominio público")["dinero"] == "recauda"
+
+
+def test_providencia_del_tc_no_modifica_otra_norma():
+    t = "Recurso de inconstitucionalidad n.º 1-2025, contra la Ley 17/2023, por la que se modifica la Ley 3/2007"
+    assert "modifica" not in _e(t, rango="Providencia")["acciones"]
+    assert "modifica" in _e("Ley 5/2025, por la que se modifica la Ley 3/2007", rango="Ley")["acciones"]

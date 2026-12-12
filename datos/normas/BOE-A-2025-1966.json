@@ -86,7 +86,7 @@
       "modifica",
       "aprueba"
     ],
-    "dinero": "presupuesto",
+    "dinero": "nada",
     "colectivos": [
       "salud"
     ],
@@ -99,7 +99,7 @@
         "modifica": "título: «por la que se modifica»",
         "aprueba": "título: «se aprueba»"
       },
-      "dinero": "título: «credito»",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {
         "salud": "título: «sanidad»"
       },

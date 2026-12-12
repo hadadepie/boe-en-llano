@@ -83,7 +83,7 @@
     "acciones": [
       "corrige"
     ],
-    "dinero": "recauda",
+    "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "corrige",
     "duracion": "temporal",
@@ -92,7 +92,7 @@
       "acciones": {
         "corrige": "rango: Corrección (errores o erratas)"
       },
-      "dinero": "título: «tribut»",
+      "dinero": "título: «presupuest»",
       "colectivos": {},
       "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
       "duracion": "«presupuestos generales»"

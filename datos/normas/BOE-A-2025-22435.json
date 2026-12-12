@@ -80,7 +80,7 @@
     "acciones": [
       "modifica"
     ],
-    "dinero": "presupuesto",
+    "dinero": "nada",
     "colectivos": [],
     "efecto": "general",
     "duracion": "sin_plazo",
@@ -89,7 +89,7 @@
       "acciones": {
         "modifica": "título: «por el que se modifica»"
       },
-      "dinero": "título: «credito»",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

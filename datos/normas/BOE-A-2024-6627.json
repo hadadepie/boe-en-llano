@@ -82,7 +82,6 @@
   "etiquetas": {
     "acciones": [
       "corrige",
-      "nombra",
       "modifica"
     ],
     "dinero": "nada",
@@ -95,7 +94,6 @@
     "motivos": {
       "acciones": {
         "corrige": "rango: Corrección (errores o erratas)",
-        "nombra": "título: «cese»",
         "modifica": "título: «por la que se modifica»"
       },
       "dinero": "sin palabras de dinero en el título",

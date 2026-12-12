@@ -95,17 +95,15 @@
   },
   "etiquetas": {
     "acciones": [
-      "ayudas",
       "emergencia"
     ],
-    "dinero": "concede",
+    "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "administraciones",
     "duracion": "emergencia",
     "social": false,
     "motivos": {
       "acciones": {
-        "ayudas": "título: «suplemento de credito»",
         "emergencia": "título: «emergencia»"
       },
       "dinero": "título: «suplemento de credito»",

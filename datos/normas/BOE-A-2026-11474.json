@@ -136,7 +136,7 @@
     "acciones": [
       "crea"
     ],
-    "dinero": "recauda",
+    "dinero": "pagos",
     "colectivos": [
       "mayores"
     ],
@@ -147,7 +147,7 @@
       "acciones": {
         "crea": "título: «por el que se regula»"
       },
-      "dinero": "título: «tribut»",
+      "dinero": "título: «pension»",
       "colectivos": {
         "mayores": "título: «jubilacion»"
       },

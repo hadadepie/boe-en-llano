@@ -40,11 +40,12 @@ ACCIONES = [
     ("deroga", "Deroga", r"\bse deroga"),
     ("prorroga", "Prorroga o amplía plazos", r"se prorroga|prorroga de|amplia(n|cion)? (el )?plazo"),
     ("ayudas", "Concede ayudas o subvenciones",
-     r"subvenci|concesion directa|ayudas? (para|a |de |economic|publica)|becas|bases reguladoras"
-     r"|credito extraordinario|suplemento de credito"),
+     r"subvenci|concesion directa|ayudas? (para|a |de |economic|publica)|becas|bases reguladoras"),
     ("precios", "Fija precios, tarifas o tipos", r"precios?\b|tarifa|peaje|tipos? de interes|cuantias?\b|salario minimo|revaloriza"),
     ("nombra", "Nombra o cesa personas",
-     r"se nombra|nombramiento|\bcese\b|concurso de meritos|libre designacion|convoca (el )?proceso|oposicion"),
+     r"se nombra|nombramiento|\bceses? (de|del|como) (la |el |los |las )?"
+     r"(director|presidente|vocal|subdirector|secretari|delegad|magistrad|consejer|ministr|embajador|cargo|"
+     r"fiscal|juez|jueces|miembros?|titular|gobernador|jefe|personal|funcionari)|concurso de meritos|libre designacion|convoca (el )?proceso|oposicion"),
     ("crea", "Crea o regula algo nuevo",
      r"por (la|el) que se (regula|establece|crea|aprueba el reglamento|aprueban? las? normas)|^ley (organica )?de "),
     ("modifica", "Modifica otra norma", r"por (la|el) que se (modifica|modifican|adapta)"),
@@ -62,8 +63,10 @@ DINERO = {
     "nada": "No mueve dinero directamente",
 }
 _DINERO_REGLAS = [
-    ("recauda", r"impuesto|tribut|tasas?\b|deduccion|bonificacion|exencion|irpf|\biva\b|carga tributaria"),
-    ("presupuesto", r"presupuest|credito"),
+    ("recauda", r"impuesto|\btribut(o|os|aria|arias|ario|arios)\b|tasas?\b|deducciones? (fiscal|en la cuota|del impuesto)"
+                r"|bonificacion(es)? (fiscal|de(l)? (impuesto|cuota)|en la cuota)|exencion(es)? (fiscal|de(l)? impuesto)"
+                r"|irpf|\biva\b"),
+    ("presupuesto", r"presupuest|credito extraordinario|suplemento de credito|creditos? (presupuestari|ampliable|iniciales)"),
     ("pagos", r"pension|prestacion|subsidio|indemnizacion|salario"),
 ]
 
@@ -125,6 +128,8 @@ def _acciones(norma, titulo):
                 hechas[codigo] = f"rango: {rango}"
         elif codigo == "corrige" and rango.startswith("Correc"):
             hechas[codigo] = f"rango: {rango}"
+        elif codigo == "modifica" and rango in RANGOS_JUDICIALES:
+            continue  # «recurso contra la ley que modifica…»: la resolución judicial no modifica nada
         else:
             trozo = _buscar(patron, titulo)
             if trozo:
@@ -137,6 +142,8 @@ def _dinero(a_quien, titulo, acciones):
         return "concede", "efecto «Da ayuda o derechos» (boe.competencias)"
     if "ayudas" in acciones:
         return "concede", acciones["ayudas"]
+    # «precios de venta, antes de impuestos» (carburantes, gas): el impuesto es una referencia, no lo que se fija
+    titulo = re.sub(r"(antes|sin|incluidos?|excluidos?) (de |los )?impuestos?", "", titulo)
     for codigo, patron in _DINERO_REGLAS:
         trozo = _buscar(patron, titulo)
         if trozo:

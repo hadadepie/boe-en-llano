@@ -93,8 +93,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "judicial",
-      "modifica"
+      "judicial"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -103,8 +102,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "judicial": "rango: Sentencia",
-        "modifica": "título: «por el que se modifica»"
+        "judicial": "rango: Sentencia"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

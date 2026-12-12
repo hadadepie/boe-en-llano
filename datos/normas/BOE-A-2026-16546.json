@@ -88,8 +88,7 @@
   "etiquetas": {
     "acciones": [
       "judicial",
-      "nombra",
-      "modifica"
+      "nombra"
     ],
     "dinero": "nada",
     "colectivos": [
@@ -101,8 +100,7 @@
     "motivos": {
       "acciones": {
         "judicial": "rango: Providencia",
-        "nombra": "título: «oposicion»",
-        "modifica": "título: «por la que se modifica»"
+        "nombra": "título: «oposicion»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {

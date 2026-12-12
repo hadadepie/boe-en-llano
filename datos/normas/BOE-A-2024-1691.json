@@ -135,9 +135,7 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "nombra"
-    ],
+    "acciones": [],
     "dinero": "nada",
     "colectivos": [
       "empleo"
@@ -146,9 +144,7 @@
     "duracion": "temporal",
     "social": false,
     "motivos": {
-      "acciones": {
-        "nombra": "título: «cese»"
-      },
+      "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
         "empleo": "título: «seguridad social»"

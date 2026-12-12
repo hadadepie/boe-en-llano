@@ -67,7 +67,7 @@
     "acciones": [
       "modifica"
     ],
-    "dinero": "recauda",
+    "dinero": "nada",
     "colectivos": [
       "mujeres",
       "empleo"
@@ -79,7 +79,7 @@
       "acciones": {
         "modifica": "título: «por el que se modifica»"
       },
-      "dinero": "título: «tribut»",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {
         "mujeres": "título: «igualdad»",
         "empleo": "título: «trabajador»"

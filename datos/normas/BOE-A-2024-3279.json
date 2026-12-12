@@ -119,7 +119,7 @@
     "acciones": [
       "modifica"
     ],
-    "dinero": "recauda",
+    "dinero": "nada",
     "colectivos": [],
     "efecto": "general",
     "duracion": "sin_plazo",
@@ -128,7 +128,7 @@
       "acciones": {
         "modifica": "título: «por la que se modifica»"
       },
-      "dinero": "título: «exencion»",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

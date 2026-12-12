@@ -80,7 +80,7 @@
     "acciones": [
       "precios"
     ],
-    "dinero": "recauda",
+    "dinero": "nada",
     "colectivos": [],
     "efecto": "sector",
     "duracion": "sin_plazo",
@@ -89,7 +89,7 @@
       "acciones": {
         "precios": "título: «precios»"
       },
-      "dinero": "título: «impuesto»",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "precios máximos que deben aplicar quienes venden estos productos (lectura del epígrafe del BOE; quien compra solo paga ese precio)",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

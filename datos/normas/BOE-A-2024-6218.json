@@ -86,7 +86,6 @@
   },
   "etiquetas": {
     "acciones": [
-      "nombra",
       "modifica"
     ],
     "dinero": "nada",
@@ -98,7 +97,6 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "nombra": "título: «cese»",
         "modifica": "título: «por la que se modifica»"
       },
       "dinero": "sin palabras de dinero en el título",

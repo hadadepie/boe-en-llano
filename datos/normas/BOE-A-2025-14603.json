@@ -77,18 +77,16 @@
   },
   "etiquetas": {
     "acciones": [
-      "corrige",
-      "ayudas"
+      "corrige"
     ],
-    "dinero": "concede",
+    "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "corrige",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {
-        "corrige": "rango: Corrección (errores o erratas)",
-        "ayudas": "título: «suplemento de credito»"
+        "corrige": "rango: Corrección (errores o erratas)"
       },
       "dinero": "título: «suplemento de credito»",
       "colectivos": {},

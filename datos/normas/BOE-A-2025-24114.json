@@ -78,7 +78,7 @@
   },
   "etiquetas": {
     "acciones": [],
-    "dinero": "presupuesto",
+    "dinero": "pagos",
     "colectivos": [
       "familias"
     ],
@@ -87,7 +87,7 @@
     "social": false,
     "motivos": {
       "acciones": {},
-      "dinero": "título: «credito»",
+      "dinero": "título: «prestacion»",
       "colectivos": {
         "familias": "título: «infancia»"
       },

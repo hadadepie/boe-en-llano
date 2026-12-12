@@ -151,14 +151,14 @@
   },
   "etiquetas": {
     "acciones": [],
-    "dinero": "recauda",
+    "dinero": "nada",
     "colectivos": [],
     "efecto": "administraciones",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
       "acciones": {},
-      "dinero": "título: «bonificacion»",
+      "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"

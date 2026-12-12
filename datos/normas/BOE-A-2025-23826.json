@@ -94,8 +94,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "judicial",
-      "modifica"
+      "judicial"
     ],
     "dinero": "recauda",
     "colectivos": [
@@ -106,10 +105,9 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "judicial": "rango: Providencia",
-        "modifica": "título: «por la que se modifica»"
+        "judicial": "rango: Providencia"
       },
-      "dinero": "título: «tribut»",
+      "dinero": "título: «tributarias»",
       "colectivos": {
         "salud": "título: «sanitari»"
       },

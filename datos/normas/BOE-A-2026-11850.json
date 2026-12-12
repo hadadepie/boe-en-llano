@@ -95,8 +95,7 @@
   "etiquetas": {
     "acciones": [
       "judicial",
-      "crea",
-      "modifica"
+      "crea"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -106,8 +105,7 @@
     "motivos": {
       "acciones": {
         "judicial": "rango: Sentencia",
-        "crea": "título: «por el que se establece»",
-        "modifica": "título: «por el que se modifica»"
+        "crea": "título: «por el que se establece»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

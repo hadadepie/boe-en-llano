@@ -73,14 +73,14 @@
   },
   "etiquetas": {
     "acciones": [],
-    "dinero": "recauda",
+    "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "sin_dato",
     "duracion": "temporal",
     "social": false,
     "motivos": {
       "acciones": {},
-      "dinero": "título: «tribut»",
+      "dinero": "título: «presupuest»",
       "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",
       "duracion": "«presupuestos generales»"

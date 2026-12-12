@@ -83,8 +83,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "corrige",
-      "nombra"
+      "corrige"
     ],
     "dinero": "nada",
     "colectivos": [
@@ -95,8 +94,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "corrige": "rango: Corrección (errores o erratas)",
-        "nombra": "título: «cese»"
+        "corrige": "rango: Corrección (errores o erratas)"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {

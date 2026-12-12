@@ -111,7 +111,7 @@
     "acciones": [
       "aprueba"
     ],
-    "dinero": "presupuesto",
+    "dinero": "pagos",
     "colectivos": [],
     "efecto": "general",
     "duracion": "temporal",
@@ -120,7 +120,7 @@
       "acciones": {
         "aprueba": "título: «se aprueba»"
       },
-      "dinero": "título: «credito»",
+      "dinero": "título: «prestacion»",
       "colectivos": {},
       "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
       "duracion": "«ejercicio 2026»"

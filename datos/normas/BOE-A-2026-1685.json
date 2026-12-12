@@ -84,7 +84,7 @@
     "acciones": [
       "precios"
     ],
-    "dinero": "recauda",
+    "dinero": "pagos",
     "colectivos": [
       "mayores",
       "pobreza"
@@ -96,7 +96,7 @@
       "acciones": {
         "precios": "título: «cuantia»"
       },
-      "dinero": "título: «tribut»",
+      "dinero": "título: «prestacion»",
       "colectivos": {
         "mayores": "título: «pension»",
         "pobreza": "título: «ingreso minimo»"

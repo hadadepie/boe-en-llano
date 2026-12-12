@@ -90,18 +90,14 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "ayudas"
-    ],
-    "dinero": "concede",
+    "acciones": [],
+    "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "administraciones",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
-      "acciones": {
-        "ayudas": "título: «suplemento de credito»"
-      },
+      "acciones": {},
       "dinero": "título: «suplemento de credito»",
       "colectivos": {},
       "efecto": "autoriza un gasto público (crédito extraordinario o suplemento)",
