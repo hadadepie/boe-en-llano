@@ -403,6 +403,7 @@ function tarjetaNorma(n, { largo = false, unVistazo = false } = {}) {
     el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [largo ? cortarEnPalabra(titularLargo(n), MAX_TITULAR_DESTACADA) : titular(n)])),
     tiraEnLinea(n) || lineaDecision(n),
     unVistazo ? pastillasUnVistazo(n.etiquetas, { max: MAX_PASTILLAS_TARJETA }) : null,
+    unVistazo ? ayudaSocial(n.etiquetas, estado.leyendaDV, "details") : null,
   ].filter(Boolean));
 }
 
@@ -415,7 +416,11 @@ const EJES_DV = { a: "Qué hace", d: "Dinero", c: "A quién llega", e: "Efecto",
 const DEFINICION_SOCIAL = "Social: la norma nombra un colectivo en su título (mayores, familias, vivienda…) y su efecto es «Da ayuda o derechos». Lo deciden reglas, no una valoración.";
 
 function cargarLeyendaUnVistazo() {
-  if (!cache.leyendaDV) cache.leyendaDV = cargarJson("etiquetas.json").catch((error) => { console.warn(error); return {}; });
+  if (!cache.leyendaDV) cache.leyendaDV = cargarJson("etiquetas.json").catch((error) => {
+    console.warn(error);
+    cache.leyendaDV = null;   // no guardar el fallo: la siguiente llamada reintenta
+    return {};
+  });
   return cache.leyendaDV;
 }
 
@@ -434,6 +439,14 @@ function listaUnVistazo(e, leyenda) {
   for (const a of e.a || []) poner("a", a);
   if (e.e && e.e !== "sin_dato") poner("e", e.e);
   return hay;
+}
+
+// Definición de «Social» a la vista (el atributo title no llega por teclado ni en móvil): `forma` "details" = desplegable
+// «¿qué es «Social»?» (tarjeta de Explorar); "p" = texto visible (ficha). null si la norma no lleva la pastilla «Social».
+function ayudaSocial(e, leyenda, forma) {
+  if (!listaUnVistazo(e, leyenda).some((p) => p.eje === "s")) return null;
+  if (forma === "p") return el("p", { clase: "dv-ayuda nota", texto: DEFINICION_SOCIAL });
+  return el("details", { clase: "dv-ayuda" }, el("summary", { texto: "¿Qué es «Social»?" }), el("p", { texto: DEFINICION_SOCIAL }));
 }
 
 // Orden de la ficha (todo lo que hay): qué hace, dinero, a quién llega, efecto, duración y «Social».
@@ -474,7 +487,7 @@ function bloqueUnVistazo(n, leyenda = estado.leyendaDV) {
       el("ul", {}, ...lineas.map(([eje, motivo]) => el("li", {}, el("strong", { texto: `${eje}: ` }), motivo))),
       el("p", { clase: "nota", texto: "Las reglas leen el título y otros datos de la norma; pueden equivocarse. Lo que dice la norma es el texto oficial." }))
     : el("p", { clase: "dv-motivos nota", texto: "Clasificado por reglas, no por IA." });
-  return el("div", { clase: "dv-bloque" }, pastillas, aviso);
+  return el("div", { clase: "dv-bloque" }, pastillas, ayudaSocial(n.etiquetas, leyenda, "p"), aviso);
 }
 
 // Filtros de «Explorar»: f = {dinero, accion, colectivo, social}, cada uno "" si no se usa (social: "1").

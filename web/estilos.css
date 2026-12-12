@@ -1039,6 +1039,9 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
 .dv-pastilla.dv-d { background: var(--acento-suave); border-color: var(--acento); }
 .dv-pastilla.dv-s { font-weight: 700; border-width: 2px; border-color: var(--acento); }
 .dv-pastilla.dv-u { border-style: dashed; }
+.dv-ayuda { margin: 4px 0 0; font-size: .85rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+.dv-ayuda summary { cursor: pointer; color: var(--acento); min-height: 24px; }
+.dv-ayuda p { margin: 4px 0 0; }
 .dv-bloque { margin: 6px 0 10px; }
 .dv-motivos { margin: 6px 0 0; font-size: .85rem; color: var(--tinta-2); }
 .dv-motivos summary { cursor: pointer; color: var(--acento); min-height: 24px; }
