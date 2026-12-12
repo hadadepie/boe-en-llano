@@ -905,3 +905,91 @@ def test_portada_tiene_los_bloques_estatal_y_autonomico():
     for literal in ["Para toda España", "Solo en una comunidad",
                     "Normas de parlamentos autonómicos que el BOE también publica. Solo valen en su comunidad."]:
         assert literal in html
+
+
+# ---------- «De un vistazo»: etiquetas por reglas (pastillas, ficha y filtros de Explorar) ----------
+
+LEYENDA_DV = {"a": {"crea": "Crea o regula algo nuevo", "ayudas": "Concede ayudas o subvenciones"},
+              "d": {"concede": "Concede o reparte dinero", "nada": "No mueve dinero directamente"},
+              "c": {"vivienda": "Vivienda", "mayores": "Personas mayores"},
+              "e": {"ayuda": "Da ayuda o derechos", "general": "Obliga o regula a todos", "sin_dato": "Sin dato"},
+              "u": {"temporal": "Temporal", "emergencia": "De emergencia", "sin_plazo": "Sin plazo conocido"}}
+
+# Pastillas (texto sin el eje para lectores de pantalla) y filtro de una norma, con el DOM mínimo de GUION_TIRA.
+GUION_DV = r"""
+const fs = require("fs"), vm = require("vm");
+const nodo = () => ({ hijos: [], className: "", textContent: "", append(...h) { this.hijos.push(...h); }, setAttribute() {}, addEventListener() {} });
+const contexto = { console, window: {}, document: { title: "", createElement: nodo, addEventListener() {} } };
+vm.createContext(contexto);
+vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), contexto);
+console.log(vm.runInContext(`
+  const leyenda = ${process.argv[2]}, casos = ${process.argv[3]};
+  const texto = (x) => typeof x === "string" ? x : x.className === "solo-lectores" ? "" : (x.textContent || "") + x.hijos.map(texto).join("");
+  JSON.stringify({
+    pastillas: casos.map(([e, max]) => { const u = pastillasUnVistazo(e, { max: max === null ? undefined : max, leyenda }); return u && u.hijos.map(texto); }),
+    filtros: casos.map(([e]) => [{}, { dinero: "concede" }, { accion: "crea" }, { colectivo: "vivienda" }, { social: "1" }, { dinero: "concede", colectivo: "vivienda" }].map((f) => cumpleUnVistazo(e, f))),
+  });
+`, contexto));
+"""
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_las_pastillas_de_un_vistazo_callan_lo_que_no_dice_nada_y_la_tarjeta_pone_tres():
+    completa = {"a": ["crea", "ayudas"], "d": "concede", "c": ["vivienda"], "e": "ayuda", "u": "temporal", "s": 1}
+    casos = [
+        [completa, None],
+        [completa, 3],
+        [{"a": ["crea"], "d": "nada", "c": [], "e": "general", "u": "sin_plazo"}, None],
+        [{"a": [], "d": "nada", "c": [], "e": "sin_dato", "u": "sin_plazo"}, None],
+        [{"a": ["no_existe", "crea"], "d": "concede", "c": ["mayores"], "e": "general", "u": "emergencia"}, 3],
+        [None, None],
+    ]
+    r = subprocess.run(["node", "-e", GUION_DV, str(WEB / "app.js"), json.dumps(LEYENDA_DV), json.dumps(casos)],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    d = json.loads(r.stdout)
+    ficha, tarjeta, simple, vacia, rara, nula = d["pastillas"]
+    # En la ficha va todo, por ejes; «Social» al final.
+    assert ficha == ["Crea o regula algo nuevo", "Concede ayudas o subvenciones", "Concede o reparte dinero", "Vivienda",
+                     "Da ayuda o derechos", "Temporal", "Social"]
+    # En la tarjeta, como mucho tres: «Social», el dinero y la duración (si hay) antes que el resto.
+    assert tarjeta == ["Social", "Concede o reparte dinero", "Temporal"]
+    assert simple == ["Crea o regula algo nuevo", "Obliga o regula a todos"]  # ni «No mueve dinero» ni «Sin plazo conocido»
+    assert vacia is None and nula is None  # «Sin dato» tampoco se pinta; sin etiquetas, nada
+    assert rara == ["Concede o reparte dinero", "De emergencia", "Personas mayores"]  # el código que la leyenda no conoce se salta
+    # Filtros: sin filtros todo pasa; con filtro, una norma sin etiquetas queda fuera; varios filtros se suman.
+    assert d["filtros"][0] == [True, True, True, True, True, True]
+    assert d["filtros"][2] == [True, False, True, False, False, False]
+    assert d["filtros"][5] == [True, False, False, False, False, False]
+    assert d["filtros"][4] == [True, True, True, False, False, False]  # rara: concede, crea, mayores; no vivienda, no social
+
+
+def test_un_vistazo_esta_en_la_ficha_y_en_explorar_pero_no_en_la_portada():
+    app = (WEB / "app.js").read_text(encoding="utf-8")
+    explorar = (WEB / "explorar.js").read_text(encoding="utf-8")
+    portada = (WEB / "portada.js").read_text(encoding="utf-8")
+    datos = (WEB / "datos.html").read_text(encoding="utf-8")
+    assert "Clasificado por reglas, no por IA; ver motivos" in app and "bloqueUnVistazo(n) ||" in app
+    assert "unVistazo: true" in explorar and "unVistazo" not in portada  # la portada no crece con pastillas
+    assert "MAX_PASTILLAS_TARJETA = 3" in app and "etiquetas_motivos" in app
+    # Cada filtro de Explorar tiene su <select id="f-…"> (actualizar() los recorre por nombre, no por literal).
+    for clave in re.search(r"filtros: \{([^}]*)\}", explorar).group(1).split(","):
+        clave = clave.split(":")[0].strip()
+        assert f'id="f-{clave}"' in datos, clave
+    assert "(clasificado por reglas, no por IA)" in datos
+
+
+def test_la_leyenda_de_un_vistazo_conoce_todos_los_codigos_de_las_semanas():
+    """Si un código de web/datos/semanas no está en etiquetas.json, la pastilla no se pinta (sin avisar)."""
+    if not (WEB / "datos" / "etiquetas.json").exists():
+        pytest.skip("sin web/datos (se genera con python -m boe.exportar)")
+    leyenda = json.loads((WEB / "datos" / "etiquetas.json").read_text(encoding="utf-8"))
+    desconocidos = set()
+    for semana in sorted((WEB / "datos" / "semanas").glob("*.json"))[-3:]:
+        for norma in json.loads(semana.read_text(encoding="utf-8"))["normas"]:
+            e = norma.get("etiquetas")
+            if not e:
+                continue
+            for eje, valores in (("a", e["a"]), ("d", [e["d"]]), ("c", e["c"]), ("e", [e["e"]]), ("u", [e["u"]])):
+                desconocidos |= {(eje, v) for v in valores if v not in leyenda[eje]}
+    assert not desconocidos, desconocidos

@@ -1031,3 +1031,20 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
       linear-gradient(to right, var(--sombra), transparent) left center / 24px 100% no-repeat scroll,
       linear-gradient(to left, var(--sombra), transparent) right center / 24px 100% no-repeat scroll; }
 }
+
+/* «De un vistazo»: etiquetas por reglas (pastillas en la ficha y, de tres en tres, en la lista de «Explorar»).
+   El eje va en el texto (solo lectores) y la forma, no solo el color; los colores salen de variables de los dos modos. */
+.dv-pastillas { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.dv-pastilla { display: inline-block; font-size: .78rem; line-height: 1.35; padding: 1px 9px; border: 1px solid var(--tinta-tenue); border-radius: 999px; background: var(--superficie-2); color: var(--tinta); }
+.dv-pastilla.dv-d { background: var(--acento-suave); border-color: var(--acento); }
+.dv-pastilla.dv-s { font-weight: 700; border-width: 2px; border-color: var(--acento); }
+.dv-pastilla.dv-u { border-style: dashed; }
+.dv-bloque { margin: 6px 0 10px; }
+.dv-motivos { margin: 6px 0 0; font-size: .85rem; color: var(--tinta-2); }
+.dv-motivos summary { cursor: pointer; color: var(--acento); min-height: 24px; }
+.dv-motivos ul { margin: 6px 0 0; padding-left: 18px; }
+.dv-motivos .nota { font-size: .8rem; margin: 6px 0 0; }
+.filtros-dv { flex: 1 1 100%; }
+.filtros-dv summary { cursor: pointer; color: var(--acento); font-size: .85rem; min-height: 24px; }
+.filtros-dv-campos { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-top: 8px; }
+@media (max-width: 480px) { .filtros-dv-campos label { flex: 1 1 140px; } }

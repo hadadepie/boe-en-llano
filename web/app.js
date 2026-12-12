@@ -16,8 +16,9 @@ const estado = {
   indice: null,
   edicion: null,     // id de la semana elegida, p. ej. "2026-S47"
   normas: [],        // normas de la edición elegida
+  leyendaDV: null,   // leyenda de «De un vistazo» (datos/etiquetas.json); null/{} si no carga
 };
-const cache = { semanas: {}, detalles: {}, dias: {}, busqueda: null };
+const cache = { semanas: {}, detalles: {}, dias: {}, busqueda: null, leyendaDV: null };
 const $ = (id) => document.getElementById(id);
 
 // Nombres que se muestran para el impacto (en los datos: Directo / Colectivos / Técnico).
@@ -389,7 +390,8 @@ function cortarEnPalabra(texto, max) {
 }
 
 // `largo`: titular completo (hasta MAX_TITULAR_DESTACADA) en vez del corto; para las destacadas de la portada.
-function tarjetaNorma(n, { largo = false } = {}) {
+// `unVistazo`: añade las pastillas de «De un vistazo» (máx. 3; solo «Explorar», la portada no las lleva).
+function tarjetaNorma(n, { largo = false, unVistazo = false } = {}) {
   const datos = [n.rango, fechaCorta(n.fecha)].filter(Boolean).join(" · ");
   return el("article", { clase: `tarjeta-norma ${claseTema(n)}` }, ...[
     el("p", { clase: "antetitulo" }, ...[
@@ -400,7 +402,87 @@ function tarjetaNorma(n, { largo = false } = {}) {
     ].filter(Boolean)),
     el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [largo ? cortarEnPalabra(titularLargo(n), MAX_TITULAR_DESTACADA) : titular(n)])),
     tiraEnLinea(n) || lineaDecision(n),
+    unVistazo ? pastillasUnVistazo(n.etiquetas, { max: MAX_PASTILLAS_TARJETA }) : null,
   ].filter(Boolean));
+}
+
+// ---------- «De un vistazo»: etiquetas por reglas (boe.etiquetas) ----------
+// Cada norma lleva `etiquetas` = {a: acciones, d: dinero, c: colectivos, e: efecto, u: duración, s: 1 si es «social»} en
+// códigos; la leyenda código → texto está en datos/etiquetas.json. Es una clasificación por reglas sobre el título y
+// otros campos, no por IA: la ficha lo dice y enseña el motivo de cada etiqueta. Sin leyenda o sin etiquetas, no se pinta nada.
+const MAX_PASTILLAS_TARJETA = 3;
+const EJES_DV = { a: "Qué hace", d: "Dinero", c: "A quién llega", e: "Efecto", u: "Duración", s: "Social" };
+const DEFINICION_SOCIAL = "Social: la norma se refiere a un colectivo (mayores, familias, vivienda…) y da ayuda o derechos. Lo decide una regla sobre el título.";
+
+function cargarLeyendaUnVistazo() {
+  if (!cache.leyendaDV) cache.leyendaDV = cargarJson("etiquetas.json").catch((error) => { console.warn(error); return {}; });
+  return cache.leyendaDV;
+}
+
+// Las pastillas de una norma, en orden de utilidad: [{eje, texto}]. No salen «No mueve dinero», «Sin dato» ni
+// «Sin plazo conocido» (no dicen nada), y la duración solo si es temporal o de emergencia. Códigos que la leyenda no
+// conoce, se saltan. Función pura: `leyenda` se pasa para poder probarla.
+function listaUnVistazo(e, leyenda) {
+  if (!e || !leyenda) return [];
+  const texto = (eje, codigo) => (leyenda[eje] || {})[codigo];
+  const hay = [];
+  const poner = (eje, codigo) => { const t = texto(eje, codigo); if (t) hay.push({ eje, texto: t }); };
+  if (e.s) hay.push({ eje: "s", texto: "Social", ayuda: DEFINICION_SOCIAL });
+  if (e.d && e.d !== "nada") poner("d", e.d);
+  if (e.u === "temporal" || e.u === "emergencia") poner("u", e.u);
+  for (const c of e.c || []) poner("c", c);
+  for (const a of e.a || []) poner("a", a);
+  if (e.e && e.e !== "sin_dato") poner("e", e.e);
+  return hay;
+}
+
+// Orden de la ficha (todo lo que hay): qué hace, dinero, a quién llega, efecto, duración y «Social».
+const ORDEN_FICHA_DV = ["a", "d", "c", "e", "u", "s"];
+
+function pastillasUnVistazo(e, { max = Infinity, leyenda = estado.leyendaDV } = {}) {
+  let hay = listaUnVistazo(e, leyenda);
+  if (max !== Infinity) hay = hay.slice(0, max);
+  else hay.sort((x, y) => ORDEN_FICHA_DV.indexOf(x.eje) - ORDEN_FICHA_DV.indexOf(y.eje));
+  if (!hay.length) return null;
+  return el("ul", { clase: "dv-pastillas", "aria-label": "De un vistazo (clasificado por reglas)" },
+    ...hay.map((p) => el("li", {}, el("span", p.ayuda ? { clase: `dv-pastilla dv-${p.eje}`, title: p.ayuda } : { clase: `dv-pastilla dv-${p.eje}` },
+      p.eje === "s" ? null : el("span", { clase: "solo-lectores", texto: `${EJES_DV[p.eje]}: ` }), p.texto))));
+}
+
+// Por qué cada etiqueta: `motivos` viene del detalle de la norma (`etiquetas_motivos`); acciones y colectivos, {código: motivo}.
+function lineasMotivosUnVistazo(e, motivos, leyenda) {
+  if (!e || !leyenda || !motivos) return [];
+  const lineas = [];
+  const dePorCodigo = (eje) => Object.entries(motivos[eje === "a" ? "acciones" : "colectivos"] || {})
+    .filter(([codigo]) => (leyenda[eje] || {})[codigo]).map(([codigo, m]) => [EJES_DV[eje], `${leyenda[eje][codigo]} (${m})`]);
+  lineas.push(...dePorCodigo("a"));
+  if (motivos.dinero && (leyenda.d || {})[e.d]) lineas.push([EJES_DV.d, `${leyenda.d[e.d]} (${motivos.dinero})`]);
+  lineas.push(...dePorCodigo("c"));
+  if (motivos.efecto && (leyenda.e || {})[e.e]) lineas.push([EJES_DV.e, `${leyenda.e[e.e]} (${motivos.efecto})`]);
+  if (motivos.duracion && (leyenda.u || {})[e.u]) lineas.push([EJES_DV.u, `${leyenda.u[e.u]} (${motivos.duracion})`]);
+  if (e.s) lineas.push([EJES_DV.s, "tiene un colectivo y da ayuda o derechos"]);
+  return lineas;
+}
+
+// En la ficha: las pastillas y, debajo, «Clasificado por reglas, no por IA; ver motivos» que despliega el porqué.
+function bloqueUnVistazo(n, leyenda = estado.leyendaDV) {
+  const pastillas = pastillasUnVistazo(n.etiquetas, { leyenda });
+  if (!pastillas) return null;
+  const lineas = lineasMotivosUnVistazo(n.etiquetas, n.etiquetas_motivos, leyenda);
+  const aviso = lineas.length
+    ? el("details", { clase: "dv-motivos" }, el("summary", { texto: "Clasificado por reglas, no por IA; ver motivos" }),
+      el("ul", {}, ...lineas.map(([eje, motivo]) => el("li", {}, el("strong", { texto: `${eje}: ` }), motivo))),
+      el("p", { clase: "nota", texto: "Las reglas leen el título y otros datos de la norma; pueden equivocarse. Lo que dice la norma es el texto oficial." }))
+    : el("p", { clase: "dv-motivos nota", texto: "Clasificado por reglas, no por IA." });
+  return el("div", { clase: "dv-bloque" }, pastillas, aviso);
+}
+
+// Filtros de «Explorar»: f = {dinero, accion, colectivo, social}, cada uno "" si no se usa (social: "1").
+function cumpleUnVistazo(e, f) {
+  if (!f.dinero && !f.accion && !f.colectivo && !f.social) return true;
+  if (!e) return false;
+  return (!f.dinero || e.d === f.dinero) && (!f.accion || (e.a || []).includes(f.accion)) &&
+    (!f.colectivo || (e.c || []).includes(f.colectivo)) && (!f.social || Boolean(e.s));
 }
 
 // ---------- Mosaico: un cuadrado por norma, agrupadas por tema (portada y «Explorar») ----------
@@ -537,7 +619,8 @@ function pintarMancheta() {
 
 async function cambiarEdicion(id, { historial = true } = {}) {
   if (!edicionPorId(id)) id = edicionPorDefecto().id;
-  const normas = await cargarSemana(id);
+  const [normas, leyenda] = await Promise.all([cargarSemana(id), cargarLeyendaUnVistazo()]);
+  estado.leyendaDV = leyenda;
   estado.edicion = id;
   estado.normas = normas;
   pintarMancheta();
@@ -1719,6 +1802,7 @@ function pintarFicha(n) {
   $("ficha").replaceChildren(
     etiquetas(n),
     el("h2", { id: "ficha-titulo", clase: "articulo-titular", texto: titularLargo(n) }),
+    bloqueUnVistazo(n) || "",
     recorrido(n, { destacado: true }) || "", // replaceChildren escribiría «null» si no hay recorrido
     botonCompartir(n),
     listaPreguntas(preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n), preguntaEncargos(n)),

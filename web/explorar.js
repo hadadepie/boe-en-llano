@@ -9,7 +9,7 @@
 if (location.hash === "#como") location.replace("como.html");
 
 const explorar = {
-  filtros: { fecha: "", tema: "", impacto: "", ambito: "", decision: "" },
+  filtros: { fecha: "", tema: "", impacto: "", ambito: "", decision: "", dinero: "", accion: "", colectivo: "", social: "" },
   grafico: null,
   piezaAbierta: null,
   verTodas: false, // la lista enseña NORMAS_A_LA_VISTA hasta que se pide ver todas
@@ -307,7 +307,8 @@ function normasFiltradas({ ignorar = [] } = {}) {
     (ignorar.includes("tema") || !f.tema || n.tema === f.tema) &&
     (ignorar.includes("impacto") || !f.impacto || n.impacto === f.impacto) &&
     (ignorar.includes("ambito") || !f.ambito || n.ambito === f.ambito) &&
-    (ignorar.includes("decision") || !f.decision || n.decision === f.decision));
+    (ignorar.includes("decision") || !f.decision || n.decision === f.decision) &&
+    cumpleUnVistazo(n.etiquetas, f)); // «De un vistazo»: dinero, qué hace, a quién llega y social (app.js)
 }
 
 function rellenarSelect(select, todas, opciones, formato = (x) => x) {
@@ -323,6 +324,19 @@ function rellenarFiltros() {
   rellenarSelect($("f-impacto"), "Todos", estado.indice.impactos, nombreImpacto);
   rellenarSelect($("f-ambito"), "Todos", ambitos);
   rellenarSelect($("f-decision"), "Todas", estado.indice.decisiones, nombreDecision);
+  rellenarFiltrosUnVistazo(normas);
+}
+
+// «De un vistazo»: solo se ofrecen los valores que hay esta semana (así ningún filtro devuelve «No hay normas»),
+// en el orden de la leyenda. Sin leyenda (no cargó) el bloque se oculta.
+function rellenarFiltrosUnVistazo(normas) {
+  const leyenda = estado.leyendaDV || {};
+  const hay = (eje, de) => Object.keys(leyenda[eje] || {}).filter((c) => normas.some((n) => de(n.etiquetas || {}, c)));
+  rellenarSelect($("f-dinero"), "Todos", hay("d", (e, c) => e.d === c), (c) => leyenda.d[c]);
+  rellenarSelect($("f-accion"), "Todo", hay("a", (e, c) => (e.a || []).includes(c)), (c) => leyenda.a[c]);
+  rellenarSelect($("f-colectivo"), "Todos", hay("c", (e, c) => (e.c || []).includes(c)), (c) => leyenda.c[c]);
+  rellenarSelect($("f-social"), "Todas", normas.some((n) => (n.etiquetas || {}).s) ? ["1"] : [], () => "Solo las sociales");
+  $("filtros-dv").hidden = !leyenda.d;
 }
 
 function filtrarLista(clave, valor) {
@@ -335,6 +349,8 @@ function filtrarLista(clave, valor) {
 function actualizar() {
   explorar.verTodas = false;
   for (const [clave, valor] of Object.entries(explorar.filtros)) $(`f-${clave}`).value = valor;
+  // Si hay un filtro de «De un vistazo» en marcha, su bloque se queda abierto para que se vea.
+  if (["dinero", "accion", "colectivo", "social"].some((k) => explorar.filtros[k])) $("filtros-dv").open = true;
   pintarLista();
 }
 
@@ -358,7 +374,7 @@ function pintarLista() {
     return;
   }
   const aLaVista = explorar.verTodas ? normas : normas.slice(0, NORMAS_A_LA_VISTA);
-  lista.replaceChildren(...aLaVista.map((n) => el("li", {}, tarjetaNorma(n))));
+  lista.replaceChildren(...aLaVista.map((n) => el("li", {}, tarjetaNorma(n, { unVistazo: true }))));
 }
 
 window.PAGINA = {

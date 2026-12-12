@@ -23,12 +23,12 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=e02dd64689">
+  <link rel="stylesheet" href="estilos.css?v=85fa8d06e0">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="menu.js?v=6bb0b80657" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
-  <script src="app.js?v=f682604f5d" defer></script>
-  <script src="explorar.js?v=672d0acb31" defer></script>
+  <script src="app.js?v=ab1285b6b4" defer></script>
+  <script src="explorar.js?v=bc33c353b4" defer></script>
 </head>
 <body>
   <a class="saltar" href="#datos">Saltar a los datos</a>
@@ -155,6 +155,15 @@
         <label>A quién afecta <select id="f-impacto"></select></label>
         <label>Ámbito <select id="f-ambito"></select></label>
         <label>¿Se votó? <select id="f-decision"></select></label>
+        <details class="filtros-dv" id="filtros-dv">
+          <summary>Filtrar «De un vistazo» (clasificado por reglas, no por IA)</summary>
+          <div class="filtros-dv-campos">
+            <label>Dinero <select id="f-dinero"></select></label>
+            <label>Qué hace <select id="f-accion"></select></label>
+            <label>A quién llega <select id="f-colectivo"></select></label>
+            <label>Social <select id="f-social"></select></label>
+          </div>
+        </details>
         <button type="reset" class="boton-secundario">Quitar filtros</button>
       </form>
       <p class="nota">«¿Se votó?» dice si la norma pasó por una votación de las Cortes, no si es válida: un real decreto, una orden o una resolución valen sin votarse, porque la ley permite al Gobierno y a los ministerios aprobarlos. Solo las leyes y la convalidación de los reales decretos-ley se votan. Las fechas de cada norma (aprobación, publicación y entrada en vigor) están en su ficha.</p>
