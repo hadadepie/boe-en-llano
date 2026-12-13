@@ -994,7 +994,7 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .decide-tema { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; font: inherit; font-size: 1rem; color: var(--tinta); background: var(--superficie); border: 1px solid var(--borde); border-radius: 999px; cursor: pointer; }
 .decide-tema:hover { background: var(--acento-suave); }
 .decide-tema:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
-.decide-tema[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: var(--sobre-rol); font-weight: 600; }
+.decide-tema[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--superficie); font-weight: 700; }
 .decide-tema-icono { width: 22px; height: 22px; flex: none; }
 /* Los tres niveles llevan colores propios, distintos de los de los papeles (Cortes, Gobierno…) de «¿Quién elige a quién?»:
    ocre, magenta y verde azulado. El nivel lo dice también el texto de cada tarjeta. */
