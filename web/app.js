@@ -1813,7 +1813,10 @@ function tiraEnLinea(n) {
 function esRutinaria(n) {
   if (n.decision !== "gobierno") return false;
   const pasos = pasosRecorrido(n);
-  if (!pasos || (n.fecha_vigencia && n.fecha_vigencia !== n.fecha)) return false;
+  const v = n.vida || {};
+  // Solo con la fecha de vigor dada por el BOE e igual a la de publicación, y sin notas, entradas en vigor
+  // posteriores ni nada «después» (incluso lo que el paso «Después» no cuenta): como `sinMas` de `tiraEnLinea`.
+  if (!pasos || n.fecha_vigencia !== n.fecha || v.entrada_en_vigor || (v.notas || []).length || (v.despues || []).length) return false;
   return pasos.every((p) => p.nombre === "Después" ? ["sin-dato", "neutro"].includes(p.estado) : ["hecho", "neutro"].includes(p.estado));
 }
 
