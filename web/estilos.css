@@ -918,6 +918,9 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .decide-tema:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
 .decide-tema[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: var(--sobre-rol); font-weight: 600; }
 .decide-tema-icono { width: 22px; height: 22px; flex: none; }
+/* Los tres niveles van en tinta neutra: los colores de los papeles (Cortes, Gobierno…) son de «¿Quién elige a quién?»
+   y aquí significarían otra cosa. El nivel lo dice el texto de cada tarjeta. */
+.nivel-estado, .nivel-comunidades, .nivel-ayuntamientos { --rol: var(--tinta-2); }
 .decide-tarjetas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 12px; }
 .decide-tarjeta { align-items: flex-start; text-align: left; }
 .decide-tarjeta .vistazo-palabra { margin: 0; font-size: 1.25rem; }

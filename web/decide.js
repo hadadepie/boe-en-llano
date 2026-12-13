@@ -30,13 +30,13 @@ const DECIDE_ICONOS = {
   instituciones: '<path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.500 7H3.500z"/>',
 };
 
-// Iconos y colores de las tres tarjetas: los mismos de «¿Quién elige a quién?» (clases rol-*).
+// Iconos y colores de las tres tarjetas: tinta neutra (nivel-*), para no repetir los colores de los papeles de «¿Quién elige a quién?».
 const DECIDE_NIVELES = [
-  { clave: "estado", nombre: "El Estado", rol: "rol-cortes",
+  { clave: "estado", nombre: "El Estado", rol: "nivel-estado",
     icono: '<path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.500 7H3.500z"/>' },
-  { clave: "comunidades", nombre: "Las comunidades", rol: "rol-gobierno",
+  { clave: "comunidades", nombre: "Las comunidades", rol: "nivel-comunidades",
     icono: '<path d="M14.100 5.550a2 2 0 0 0 1.790 0l3.660-1.830A1 1 0 0 1 21 4.620v12.760a1 1 0 0 1-.55.890l-4.550 2.280a2 2 0 0 1-1.790 0l-4.210-2.100a2 2 0 0 0-1.790 0l-3.660 1.830A1 1 0 0 1 3 19.380V6.620a1 1 0 0 1 .55-.9l4.550-2.270a2 2 0 0 1 1.790 0z"/><path d="M15 5.760v15M9 3.240v15"/>' },
-  { clave: "ayuntamientos", nombre: "Los ayuntamientos", rol: "rol-ciudadania",
+  { clave: "ayuntamientos", nombre: "Los ayuntamientos", rol: "nivel-ayuntamientos",
     icono: '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .71-1.530l7-6a2 2 0 0 1 2.580 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>' },
 ];
 
