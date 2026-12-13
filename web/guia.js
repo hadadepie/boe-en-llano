@@ -25,7 +25,13 @@
     const cat = Object.fromEntries((await leer("informe.json")).categorias.map((c) => [c.clave, c]));
     const leyes = cat.cortes ? cat.cortes.n : 0, rdl = cat.rdl ? cat.rdl.n : 0;
     if (!(leyes && rdl)) return;
-    const cuadros = (id, n) => porId(id).replaceChildren(...Array.from({ length: n }, () => document.createElement("i")));
+    // Un cuadrado por norma, en grupos de 10 (cada grupo, un bloque que no se parte) para poder contarlos.
+    const cuadros = (id, n) => porId(id).replaceChildren(...Array.from({ length: Math.ceil(n / 10) }, (_, g) => {
+      const grupo = document.createElement("span");
+      grupo.className = "vistazo-grupo";
+      grupo.append(...Array.from({ length: Math.min(10, n - g * 10) }, () => document.createElement("i")));
+      return grupo;
+    }));
     cuadros("vistazo-cuadros-leyes", leyes);
     cuadros("vistazo-cuadros-rdl", rdl);
     porId("vistazo-etiqueta-leyes").textContent = plural(leyes, "ley", "leyes");
