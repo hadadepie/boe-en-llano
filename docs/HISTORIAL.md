@@ -3,6 +3,15 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026 (T4): gráficos de «Cómo leer» en móvil y rediseño de G1 y G2
+
+- Medidas a 390 px: G2 pasa de 978 a 553 px y G1 de 1.042 a 418 px (`46303c35`, `f462c06c`; letra de G1 a .85rem tras la revisión). G3 pasa de tira deslizable de 1.904 px a rejilla de 2 columnas con los 8 temas a la vista.
+- Rediseño de G1 y G2 (`b48ab94f`, `cacfa973`), porque la autora no veía bien el color (violeta y azul vivo) ni la forma. G1 es ahora un eje de pasos nombrados (círculos numerados, cuadrado para «entra en vigor»); G2, una cadena vertical con iconos y un verbo entre pasos. Verbos de G2: «eliges», «el Congreso elige al presidente» (el revisor vio que «eligen al presidente» era inexacto), «publica», «los tribunales pueden anular». Se quitó la forma curva de «EN VIGOR».
+- Color por papel, igual en G1 y G2: ámbar = Gobierno, azul = Cortes/«se vota», verde = BOE/«entra en vigor», gris = Tú, tribunales, «sin voto». Sin rojo (sonaría a juicio). Tonos pastel en claro y oscuro (variables `--fn-*` en `web/estilos.css`).
+- Maqueta de revisión `Maqueta graficos G1 G2 movil.html` (raíz, sin versionar).
+- Subido a GitHub (4 commits, `d4e781b9..cacfa973`). Pruebas: suite 519 passed, 28 skipped.
+- Sin entrada en «Correcciones» (cambio de diseño; la autora decide).
+
 ## Hecho el 13/12/2026: unidad a la vista en los gráficos de dinero
 
 - Web (`ffaba08c`, `web/comunidades.js`): la unidad queda a la vista en los gráficos de Dinero. Notas «Millones de euros, {año} (…)» bajo ¿De cuánto dispone?, ¿A qué lo dedica? y ¿Cuánto gastó de verdad? (años de `D.año_presupuesto` / `D.año_liquidacion`); «Euros (€) por habitante» en el gráfico de las 17 comunidades; subtítulo «Número de reales decretos-ley que aprueban gasto nuevo, por año».

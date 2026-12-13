@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 13/12/2026 (T3 cerrado; unidades de los gráficos de dinero). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 13/12/2026 (T4: gráficos G1–G3 de «Cómo leer» en móvil y rediseño de G1 y G2; T3 cerrado). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -88,7 +88,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
 - Gráfico de escritorio de «El dinero, por tema» hecho y subido (`c54c0eea`; textos aprobados). Publicado y revisado en el móvil real (T3).
   Las unidades a la vista (`ffaba08c`) se publican con la próxima Action; «Correcciones» ya las explica.
-- Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d) y unidad a la vista en los gráficos de Dinero (backlog 1d). Lo que queda de 1d: G1–G3 en T4 y el resto de 1d, al final (puesto 7).
+- Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d) y unidad a la vista en los gráficos de Dinero (backlog 1d). G1–G3 en móvil, hechos también el 13/12 (T4). Lo que queda de 1d: el resto, al final (puesto 7).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
 - Etiquetas (13/12, revisión de la autora): idea de etiqueta/colectivo «Juego» (tragaperras y similares; hoy no la cubre
@@ -106,7 +106,14 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   `prefers-reduced-motion`) y uso real (GoatCounter).
 
 ### 4 · T4 · Rediseño móvil — sin dependencias previas
-- Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).
+- ~~Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).~~ Hecho el 13/12 (ver HISTORIAL). Pendiente de G1–G3:
+  - Lanzar la Action de la web (la lanza la autora; no hay `gh`).
+  - Mirar G1 y G2 en el móvil real, sobre todo en oscuro (no comprobado; G2 en oscuro tampoco visto en la vista previa).
+  - G3 (rejilla de 2 columnas) no tiene el rediseño nuevo ni los colores.
+  - Sin entrada en «Correcciones»: la autora decide; el texto va con su visto bueno.
+  - Leyenda de G1 dice «Se propone o aprueba el Gobierno», aunque «Se propone» incluye a los grupos (se dejó así; se puede añadir «o grupos»).
+  - Los colores por papel `.rol-*` siguen en otras secciones de «Cómo leer» y ya no coinciden con G2.
+  - Maqueta suelta sin versionar: borrar o archivar si no se usa.
 - Decidir 7 (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) de «Analisis R1 y R2.md», y R3.
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
 - Pendientes del color y los bloques nuevos: revisar a 390 px y en oscuro el naranja `--info` (tras `52c17a86`), la banda
