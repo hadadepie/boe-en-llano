@@ -30,7 +30,7 @@ const DECIDE_ICONOS = {
   instituciones: '<path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.500 7H3.500z"/>',
 };
 
-// Iconos y colores de las tres tarjetas: tinta neutra (nivel-*), para no repetir los colores de los papeles de «¿Quién elige a quién?».
+// Iconos y colores de las tres tarjetas: colores propios (nivel-*), para no repetir los colores de los papeles de «¿Quién elige a quién?».
 const DECIDE_NIVELES = [
   { clave: "estado", nombre: "El Estado", rol: "nivel-estado",
     icono: '<path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.500 7H3.500z"/>' },

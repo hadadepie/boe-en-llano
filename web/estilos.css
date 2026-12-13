@@ -779,7 +779,7 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 /* En la ficha (app.js), el aviso de «¿A quién obliga y quién la aplica?» sigue en su recuadro. */
 .ficha .no-dice { padding: 6px 10px; font-size: .9rem; color: var(--tinta); background: var(--superficie-2);
   border-left: 3px solid var(--tinta-tenue); border-radius: 0 6px 6px 0; }
-.no-dice-etiqueta { font-weight: 700; }
+.no-dice-etiqueta, .no-dice > strong:first-child { font-weight: 700; color: var(--info); }
 .mas-detalle { margin: 12px 0 4px; border-top: 1px solid var(--linea); }
 .mas-detalle > summary { cursor: pointer; padding: 8px 0; font-weight: 600; }
 .mas-detalle[open] { padding-bottom: 4px; border-bottom: 1px solid var(--linea); }
@@ -919,9 +919,19 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .decide-tema:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
 .decide-tema[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: var(--sobre-rol); font-weight: 600; }
 .decide-tema-icono { width: 22px; height: 22px; flex: none; }
-/* Los tres niveles van en tinta neutra: los colores de los papeles (Cortes, Gobierno…) son de «¿Quién elige a quién?»
-   y aquí significarían otra cosa. El nivel lo dice el texto de cada tarjeta. */
-.nivel-estado, .nivel-comunidades, .nivel-ayuntamientos { --rol: var(--tinta-2); }
+/* Los tres niveles llevan colores propios, distintos de los de los papeles (Cortes, Gobierno…) de «¿Quién elige a quién?»:
+   ocre, magenta y verde azulado. El nivel lo dice también el texto de cada tarjeta. */
+.nivel-estado { --rol: #8a5a00; }
+.nivel-comunidades { --rol: #a62b6a; }
+.nivel-ayuntamientos { --rol: #0b6f78; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .nivel-estado { --rol: #e0a526; }
+  :root:not([data-theme="light"]) .nivel-comunidades { --rol: #e87aa8; }
+  :root:not([data-theme="light"]) .nivel-ayuntamientos { --rol: #4fc3d0; }
+}
+:root[data-theme="dark"] .nivel-estado { --rol: #e0a526; }
+:root[data-theme="dark"] .nivel-comunidades { --rol: #e87aa8; }
+:root[data-theme="dark"] .nivel-ayuntamientos { --rol: #4fc3d0; }
 .decide-tarjetas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 12px; }
 .decide-tarjeta { align-items: flex-start; text-align: left; }
 .decide-tarjeta .vistazo-palabra { margin: 0; font-size: 1.25rem; }
