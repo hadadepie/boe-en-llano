@@ -13,6 +13,8 @@ definición de «Social» visible. La revisión encontró falsos positivos (orga
 «temporal» por «ejercicio 2023») y se corrigieron; textos neutros («Trata de impuestos o tasas», «Menciona una emergencia»).
 Colectivos: 692 normas (18 %); sociales: 72. Suite: 514 pasadas, 28 omitidas (las JS nuevas, sin Node, solo corren en la Action).
 Explicado en «Cómo se ha hecho» y «Correcciones» (13/12/2026).
+
+Cuadro «El dinero, por tema» en Explorar (`d80b8b16`): normas que mueven dinero por tema, acumuladas desde agosto de 2023 (`boe/exportar.py` `dinero_por_tema` en `indice.json`, `pintarDineroPorTema` en `web/explorar.js`). Las etiquetas nuevas no van en el gráfico principal (otro universo: 3.879 normas); tema e impacto siguen como lectura principal. Incoherencia conocida: 400 normas «Técnico» en impacto y «Da ayuda o derechos» en efecto. Banda «Sobre este dato» (fondo y borde naranja) en 8 notas de método (`07b5f261`, `672f3e90`); quedan fuera las notas que mezclan lectura y método, y los textos de JS y fichas. Desplegables que solo informan, con el naranja `--info` (`a24cc0aa`, `a448f738`; el violeta se descartó por parecerse al de enlace visitado). Explicado en «Cómo se ha hecho» y «Correcciones» (`8e6ccdf6`). Suite: 516 pasadas, 28 omitidas.
 La autora revisó 106 normas del prototipo: las 106 correctas (0 errores; cota aproximada ≈3 %); valida la precisión, no la cobertura ni las reglas corregidas después.
 
 ## Hecho el 09/12/2026
