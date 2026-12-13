@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 13/12/2026 (cierre). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 13/12/2026 (cierre, sesión de simplificación). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -112,6 +112,11 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Pendiente: 22 % de los titulares «Directo» cortados en «…» en las listas de Explorar (a 180 caracteres, bajó del 54 %; el resto se corta en cláusula); la tira de 4 pasos
   es casi idéntica en todas las normas del Gobierno. Sin medir: accesibilidad real (lector de pantalla, contraste en oscuro,
   `prefers-reduced-motion`) y uso real (GoatCounter).
+
+### 3b · Simplificar la web (análisis del 13/12, `Analisis web y simplificacion.md`) — sesión nueva: portada
+- Hecho (sin subir salvo la cabecera): cabecera fija y «Menú» a la izquierda en escritorio; recuentos por tema iguales en portada y Explorar; buscador y lista de normas arriba en Explorar; las normas del Gobierno rutinarias sin tira de 4 pasos en las listas (`esRutinaria`). Etiqueta `web-antes-simplificacion` (en GitHub) para volver atrás.
+- Ya estaban bien (no tocar): filtros de Explorar plegados; ficha en dos niveles.
+- Siguiente: portada con menos puertas (legislatura en una tarjeta, buscador a la vista), barra inferior en móvil, selector de semanas por meses. Textos publicados nuevos, con visto bueno.
 
 ### 4 · T4 · Rediseño móvil — después de T3
 - Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).

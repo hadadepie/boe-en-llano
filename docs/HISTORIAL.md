@@ -3,6 +3,14 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026 (sesión de simplificación)
+
+- Análisis de la web guardado en `Analisis web y simplificacion.md` (fortalezas, debilidades, propuestas A–H). Dos de sus puntos eran erróneos: los filtros de Explorar ya estaban plegados y la ficha ya estaba en dos niveles.
+- Web (`24fa8c41`): cabecera fija (escritorio y móvil) y «Menú» a la izquierda en escritorio. Etiqueta `web-antes-simplificacion`.
+- Web (`3ddce43b`): Explorar separa «Para toda España» y «Solo en una comunidad» como la portada; los recuentos por tema coinciden.
+- Web (`05a345b5`, `786376ad`): buscador bajo el título de Explorar y lista de normas al principio (la prueba de orden de `test_web.py` se invirtió a propósito).
+- Web (`95c381d4`): `esRutinaria` en `app.js`: norma del Gobierno sin votación, en vigor el día de publicación y sin nada después, muestra la frase de decisión en vez de la tira de 4 pasos.
+
 ## Hecho el 13/12/2026 (cierre): legibilidad móvil y reglas de clasificación
 
 - Web (`02d21236`): recorrido en renglones a ≤600 px sin «…»; pastillas sin borde ni forma de botón; «Afecta a…» primero con cuadradito del mosaico (cabecera de ficha, portada y Explorar); una pastilla por tarjeta en listas, sin repetir el tema; en Explorar, filtros tras «Filtrar (N activos)» en ≤640 px y nota «¿Se votó?» plegada.
