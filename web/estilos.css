@@ -853,8 +853,8 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .vistazo-carril-chico { opacity: .85; }
 .vistazo-carril-chico .vistazo-ficha { padding: 8px 12px; }
 .vistazo-carril-chico .vistazo-ficha strong { font-size: 1rem; }
-.vistazo-carril-chico .vistazo-fichas { max-width: 460px; }
-.vistazo-etiqueta { display: inline-block; margin: 8px 0 0; padding: 2px 12px; border: 1px solid var(--tinta-tenue); border-radius: 999px; font-size: .9rem; color: var(--tinta-tenue); }
+.vistazo-sin-voto { border: 1px solid var(--linea); background: transparent; color: var(--tinta-tenue); justify-content: center; }
+.vistazo-sin-voto strong { font-weight: 600; letter-spacing: 0; }
 .vistazo-cifras { margin: 0 0 28px; padding: 20px; background: color-mix(in srgb, var(--tinta-tenue) 8%, var(--superficie)); border-radius: 12px; }
 .vistazo-cuadros { display: flex; flex-wrap: wrap; gap: 3px; }
 .vistazo-cuadros i { width: 12px; height: 12px; border-radius: 2px; background: var(--s7); }

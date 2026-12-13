@@ -62,7 +62,8 @@ function funcionaPintarLey(caja) {
   const decreto = funcionaCarril("vistazo-carril-chico", "Real decreto u orden: el Gobierno o el ministerio lo aprueba y entra en vigor al publicarse en el BOE; sin votación.", "Real decreto u orden", [
     funcionaFicha("vistazo-neutra", "Gobierno o ministerio", ""),
     funcionaFicha("vistazo-vigor", "EN VIGOR", "se publica en el BOE"),
-  ], '<p class="vistazo-etiqueta">sin votación</p>');
+    funcionaFicha("vistazo-sin-voto", "sin votación", ""),
+  ]);
   caja.innerHTML =
     '<h2 id="v-orden" class="vistazo-pregunta">Ley o decreto-ley: ¿se vota antes o después?</h2>' +
     '<p class="vistazo-idea">Una ley se vota antes de entrar en vigor. Un decreto-ley entra en vigor primero y se vota después.</p>' +
