@@ -407,7 +407,7 @@ function tarjetaNorma(n, { largo = false, unVistazo = false } = {}) {
       n.ficha && n.ficha.estado === "ok" ? " · resumen automático" : null,
     ].filter(Boolean)),
     el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [largo ? cortarEnPalabra(titularLargo(n), MAX_TITULAR_DESTACADA) : titular(n)])),
-    tiraEnLinea(n) || lineaDecision(n),
+    (esRutinaria(n) ? null : tiraEnLinea(n)) || lineaDecision(n),
     pastillas,
     pastillas && pastillas.querySelector(".dv-s") ? ayudaSocial(n.etiquetas, estado.leyendaDV, "details") : null,
   ].filter(Boolean));
@@ -1805,6 +1805,16 @@ function tiraEnLinea(n) {
     }
   });
   return el("span", { clase: "tira-linea" }, ...hijos);
+}
+
+// Una norma del Gobierno sin nada fuera de lo normal (aprobada, sin votación, publicada y en vigor el mismo día, nada
+// después): en las listas basta «Del Gobierno o la Administración, sin votación»; los cuatro pasos iguales en cada fila
+// no informaban. Con una fecha de vigor distinta, algo pendiente o algo ocurrido después, la tira sigue. La ficha no cambia.
+function esRutinaria(n) {
+  if (n.decision !== "gobierno") return false;
+  const pasos = pasosRecorrido(n);
+  if (!pasos || (n.fecha_vigencia && n.fecha_vigencia !== n.fecha)) return false;
+  return pasos.every((p) => p.nombre === "Después" ? ["sin-dato", "neutro"].includes(p.estado) : ["hecho", "neutro"].includes(p.estado));
 }
 
 function recorrido(n, { compacto = false, destacado = false } = {}) {

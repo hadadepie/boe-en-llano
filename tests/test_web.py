@@ -694,7 +694,7 @@ def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
 
 def test_la_tarjeta_de_norma_es_una_sola_y_su_recorrido_no_se_parte():
     app = (WEB / "app.js").read_text(encoding="utf-8")
-    assert "function tarjetaNorma(" in app and "tiraEnLinea(n) || lineaDecision(n)" in app
+    assert "function tarjetaNorma(" in app and "(esRutinaria(n) ? null : tiraEnLinea(n)) || lineaDecision(n)" in app
     for script in ("explorar.js", "portada.js"):
         js = (WEB / script).read_text(encoding="utf-8")
         assert "tarjetaNorma(" in js and "tiraEnLinea(" not in js and "antetitulo" not in js, script
