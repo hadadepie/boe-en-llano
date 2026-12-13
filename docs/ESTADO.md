@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 13/12/2026 (portada, ticket 3b). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 13/12/2026 (cierre de T3 y de 3b). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -33,7 +33,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   sigue el filtro «Dinero»), banda «Sobre este dato» en 8 notas de método y color naranja `--info` solo en «Detalle y
   fuente» y las ayudas de «De un vistazo» (`52c17a86`; el resto de desplegables, color normal) (`web/estilos.css`).
 - **Publicado el 13/12/2026** (la autora lanzó la Action de datos completos y la de la web; `main` en `ff71cb14` más los datos de la Action). Pages ya no
-  está en `421b5ace`. Falta mirar que «Pruebas» pasó (primera vez que corren las pruebas JS) y validar en el móvil real (ticket 1). Lo publicado incluye: el plazo abierto de un
+  está en `421b5ace`. «Pruebas» pasó (incluidas las JS) y la autora lo validó en el móvil real el 13/12. Lo publicado incluye: el plazo abierto de un
   decreto-ley con 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; agosto cuenta; base: STC 32/2026; los
   60 días son solo ventana de búsqueda; la nota de «sin datos» sigue diciendo «60 días siguientes», cambiarla exige
   regenerar datos) y las normas autonómicas separadas de las estatales en portada y Explorar (pastilla «Solo
@@ -78,21 +78,13 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
-### 1 · T3 · Web publicada en el móvil real — lo hace la autora
-- Lanzar la Action de publicación (reclasificación del 13/12 y cambios móviles: «Afecta a…» primero, una pastilla por tarjeta, filtros plegados en Explorar, recorrido en renglones) y mirar que «Pruebas» pasó en la Action (incluidas las pruebas JS, nunca ejecutadas antes).
-- Móvil real, a 390 px y en oscuro: «Detalle y fuente» en azul y el naranja solo en la banda «Sobre este dato» y las ayudas de «De un vistazo»;
-  cuadro «El dinero, por tema» en La legislatura; titulares de 180 caracteres en las filas; desplegable «¿Qué es Social?»; la guía:
-  selector de nivel en ocre/magenta/verde azulado (G4), «No dice:» en naranja, «El dinero, por tema» en lista plegable (≤640 px) y gráfico apilado (escritorio), carril «Real decreto u orden» con «sin votación» (G5), cuadrados en grupos de 10 y «hasta el 7 de diciembre de 2026» (G6), «en dos imágenes» (G7).
-- Revisar el explicador «¿Quién decide qué?» (pendiente de T5).
-- Hecho cuando: revisada en el móvil y anotados los fallos.
-
-### 2 · Correcciones de datos y textos — no depende de T3
+### 1 · Correcciones de datos y textos — sin dependencias
 - Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
   regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
 - 13/12: congreso.es sigue en 403 (Akamai, todas las rutas); pendiente que la autora escriba a webmaster@congreso.es.
 - Después, lo de «Pendientes de corrección». Textos, con visto bueno.
 
-### 3 · T2 · Claridad, interés y gráficos
+### 2 · T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
 - Gráfico de escritorio de «El dinero, por tema» hecho y subido (`c54c0eea`; textos aprobados). Falta lanzar la Action de
   publicación y verlo en el móvil real (lista D) y en escritorio; «Correcciones» ya explica los cambios del 13/12 (sesión de simplificación).
@@ -113,12 +105,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   es casi idéntica en todas las normas del Gobierno. Sin medir: accesibilidad real (lector de pantalla, contraste en oscuro,
   `prefers-reduced-motion`) y uso real (GoatCounter).
 
-### 3b · Simplificar la web: portada — casi hecho
-- Barra inferior en móvil descartada (duplica el «Menú» de la cabecera fija y quita altura). Retomar solo si la autora lo dice.
-- Sin comprobar a 390 px ni en claro: buscador arriba, mosaico con iconos de 24 px y versalitas, tarjeta única de la legislatura, selector de semanas por meses.
-- Pendiente: lanzar la Action de publicación y verlo en el móvil real (lo cubre T3).
-
-### 4 · T4 · Rediseño móvil — después de T3
+### 4 · T4 · Rediseño móvil — sin dependencias previas
 - Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).
 - Decidir 7 (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) de «Analisis R1 y R2.md», y R3.
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.

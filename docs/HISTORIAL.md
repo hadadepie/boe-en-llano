@@ -3,6 +3,12 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026 (cierre de T3): web publicada en el móvil real
+
+- Action de publicación lanzada: «Pruebas» pasó, incluidas las pruebas JS (es la primera vez que corren en la Action).
+- Revisión de la autora en el móvil real: todo correcto, sin fallos.
+- Con T3 se dan por hechas la comprobación de la portada a 390 px en claro (y la Action) del ticket 3b, y la vista previa a 390 px en claro y oscuro sin desbordes.
+
 ## Hecho el 13/12/2026 (portada, ticket 3b)
 
 - Web (`76809c60`): iconos del mosaico de la portada a 24 px, con el color de su tema (la sección no llevaba la clase `tema-N`; `claseTema` en `app.js`), y nombres de tema en versalitas; columna de nombres más ancha.
