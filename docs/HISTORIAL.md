@@ -13,6 +13,7 @@ definición de «Social» visible. La revisión encontró falsos positivos (orga
 «temporal» por «ejercicio 2023») y se corrigieron; textos neutros («Trata de impuestos o tasas», «Menciona una emergencia»).
 Colectivos: 692 normas (18 %); sociales: 72. Suite: 514 pasadas, 28 omitidas (las JS nuevas, sin Node, solo corren en la Action).
 Explicado en «Cómo se ha hecho» y «Correcciones» (13/12/2026).
+La autora revisó 106 normas del prototipo: las 106 correctas (0 errores; cota aproximada ≈3 %); valida la precisión, no la cobertura ni las reglas corregidas después.
 
 ## Hecho el 09/12/2026
 

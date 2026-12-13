@@ -26,8 +26,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - **«De un vistazo» (13/12/2026, subido hasta `b565aa96`, sin publicar)**: `boe/etiquetas.py` (tras `boe.clasificar`, en
   `boe.principal`) guarda en cada norma `etiquetas` por reglas (qué hace, dinero, a quién llega, efecto, duración, social,
   con motivos); la web las pinta en ficha y Explorar (filtros) y las explica «Cómo se ha hecho» y «Correcciones».
-  **Reglas sin validar por la autora**: `exploracion_dinero/muestra_etiquetas.csv` (106 normas) sigue sin rellenar
-  (columnas «correcto» y «nota»); falsos positivos conocidos en «Trata de impuestos o tasas» (195; «tasa» suelta) y
+  **Validación**: la autora revisó 106 normas del prototipo (`exploracion_dinero/muestra_etiquetas.csv`): 0 errores
+  (cota aproximada ≈3 %). Faltan la cobertura (lo que las reglas no etiquetan) y las reglas ya corregidas; falsos positivos conocidos en «Trata de impuestos o tasas» (195; «tasa» suelta) y
   educación bajó al quitar «Universidad» suelto. Falta probar el desplegable «¿Qué es Social?» a 390 px.
 - `main` y GitHub al día hasta `70589c92` (subido el 09/12/2026; lo posterior, incluido arriba, también está subido). GitHub Pages sigue en `421b5ace`: **sin publicar**
   (lanzar la Action y mirar que pase «Pruebas»; el push no publica). Lo sin publicar incluye: el plazo abierto de un
@@ -90,6 +90,8 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Primera tanda (esta, en este puesto): gráficos de «Cómo leer» G4–G7 (backlog 1d). El resto de 1d, al final (puesto 7).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
+- Etiquetas (13/12, revisión de la autora): idea de etiqueta/colectivo «Juego» (tragaperras y similares; hoy no la cubre
+  ninguna regla) y afinar normas de transportes (BOE-A-2026-3979 «Modifica otra norma» no dice a quién afecta).
 - La ficha sin IA ya existe (`boe/extractos.py`: objeto, vigor y competencia copiados; «¿Por qué?» con el preámbulo literal).
   El objeto solo llega al 27 % de las normas (faltan órdenes, resoluciones, acuerdos internacionales).
 - Probado y descartado: una línea extra del preámbulo en la lista (35 % con frase dispositiva, repite el titular y da falsos
