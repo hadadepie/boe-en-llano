@@ -641,9 +641,9 @@ def test_la_cabecera_es_igual_en_todas_las_paginas_salvo_pastilla_y_pagina_actua
         # Mismo name: al abrir un panel se cierra el otro, también sin JavaScript.
         assert all('name="cabecera"' in d for d in re.findall(r"<details[^>]*>", html)), p.name
         comunes[p.name] = sin_pastilla.replace(' aria-current="page"', "")
-        # La página actual es la marcada en el menú; «Correcciones» no está en él.
+        # La página actual es la marcada en el menú.
         actual = re.findall(r'<a href="([\w.-]+)"[^>]*aria-current="page"', html)
-        assert actual == ([] if p.name == "correcciones.html" else [p.name]), p.name
+        assert actual == [p.name], p.name
     distintas = [n for n, c in comunes.items() if c != comunes["index.html"]]
     assert not distintas, distintas
     menu = comunes["index.html"]

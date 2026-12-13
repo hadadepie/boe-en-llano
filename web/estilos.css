@@ -1176,3 +1176,24 @@ html { scroll-padding-top: 64px; }
   .mancheta-fila .mancheta-nombre { margin-right: auto; }
   .panel-menu { right: auto; left: max(8px, calc((100% - 1120px) / 2 + 16px)); }
 }
+/* Escritorio ancho: las secciones en una fila visible bajo el nombre (el mismo contenido del «Menú», sin duplicarlo);
+   el botón «Menú» desaparece (solo si el navegador admite ::details-content; si no, sigue el desplegable). */
+@media (min-width: 900px) { @supports selector(::details-content) {
+  .mancheta { height: auto; }
+  .mancheta-fila { flex-wrap: wrap; height: auto; padding-top: 2px; row-gap: 0; }
+  .mancheta-fila .desplegable.menu, .mancheta-fila .panel-menu { display: contents; }
+  .mancheta-fila .desplegable.menu::details-content { content-visibility: visible; display: contents; }
+  .mancheta-fila .desplegable.menu > summary { display: none; }
+  .mancheta-fila .mancheta-nombre { order: 1; }
+  .mancheta-fila .pastilla { order: 2; }
+  .panel-menu .menu-buscador { order: 3; width: 260px; }
+  .panel-menu .menu-buscador input, .panel-menu .menu-buscador button { min-height: 36px; }
+  .panel-menu .navegacion { order: 4; flex: 1 1 100%; }
+  .panel-menu .navegacion .menu-grupo { display: none; }
+  .panel-menu .navegacion { display: flex; flex-wrap: wrap; gap: 0 2px; }
+  .panel-menu .navegacion a { min-height: 40px; padding: 0 8px; font-size: .9rem; border-left: 0; border-bottom: 3px solid transparent; }
+  .panel-menu .navegacion a[aria-current="page"] { border-bottom-color: var(--filete); background: transparent; font-weight: 700; }
+  .panel-menu .navegacion ul { display: contents; }
+  html { scroll-padding-top: 108px; }
+  .ficha { top: 112px; max-height: calc(100vh - 128px); }
+} }

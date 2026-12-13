@@ -381,8 +381,20 @@ function pintarQuien(I) {
     type: "bar",
     data: { labels: datos.map((c) => (estrecho() ? enLineas(c.etiqueta, 16) : c.etiqueta)),
       datasets: [{ label: "Normas", data: datos.map((c) => c.n), backgroundColor: variable("--s1"), borderRadius: 4, maxBarThickness: 22 }] },
+    // Cifra al final de cada barra: las pequeñas (36 leyes frente a miles de reales decretos) apenas se ven.
+    plugins: [{ id: "cifraFinal", afterDatasetsDraw(chart) {
+      const { ctx } = chart;
+      ctx.save();
+      ctx.fillStyle = variable("--tinta");
+      ctx.font = `600 12px ${Chart.defaults.font.family}`;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      chart.getDatasetMeta(0).data.forEach((barra, i) => ctx.fillText(miles(datos[i].n), barra.x + 6, barra.y));
+      ctx.restore();
+    } }],
     options: {
       indexAxis: "y", responsive: true, maintainAspectRatio: false,
+      layout: { padding: { right: 44 } },
       scales: { x: ejeValores(), y: ejeNombres() },
       plugins: { legend: { display: false },
         tooltip: { callbacks: { title: (items) => datos[items[0].dataIndex].etiqueta,

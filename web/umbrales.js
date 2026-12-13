@@ -21,9 +21,26 @@ function tablaUmbral(id, cabecera, filas) {
     el("tbody", {}, ...filas.map((f) => el("tr", {}, ...f.map((c) => el("td", {}, c))))));
 }
 
+// Leyenda con una entrada más, en el azul de las barras que no pasan el umbral (la de la serie sale en el color de las que sí).
+function leyendaConBajo(rotulo) {
+  const base = leyendaArriba();
+  base.labels.generateLabels = (chart) => {
+    const hechas = Chart.defaults.plugins.legend.labels.generateLabels(chart);
+    const barras = hechas.find((l) => l.datasetIndex === 0);
+    if (!barras) return hechas;
+    const bajo = { ...barras, text: rotulo, fillStyle: variable("--s1"), strokeStyle: variable("--s1"), datasetIndex: 0, hidden: false };
+    barras.text = "Decretos-ley por encima del umbral";
+    barras.fillStyle = barras.strokeStyle = variable("--s2");
+    return [barras, bajo, ...hechas.filter((l) => l !== barras)];
+  };
+  // Pulsar en la leyenda no oculta nada: la entrada añadida no es una serie.
+  base.onClick = () => {};
+  return base;
+}
+
 // Barras con la serie y una línea discontinua con el umbral; en otro color las que marca `destaca`
 // (por defecto, las que lo pasan).
-function graficoUmbral(clave, etiquetas, valores, umbral, serie, horizontal = false, destaca = valores.map((v) => v > umbral)) {
+function graficoUmbral(clave, etiquetas, valores, umbral, serie, horizontal = false, destaca = valores.map((v) => v > umbral), serieBajo = "") {
   const valoresEje = { ...ejeValores(), ticks: { precision: 0, color: variable("--tinta-2"), callback: (v) => miles(v) } };
   const nombresEje = { ticks: { color: variable("--tinta-2"), autoSkip: !horizontal, autoSkipPadding: 8, ...ticksConUltima(etiquetas) }, grid: { display: false } };
   nuevoGrafico(clave, $(clave), {
@@ -33,7 +50,7 @@ function graficoUmbral(clave, etiquetas, valores, umbral, serie, horizontal = fa
       { type: "line", label: "Umbral", data: etiquetas.map(() => umbral), order: 1, borderColor: variable("--tinta-2"),
         borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0 } ] },
     options: { indexAxis: horizontal ? "y" : "x", responsive: true, maintainAspectRatio: false,
-      plugins: { legend: leyendaArriba(),
+      plugins: { legend: serieBajo ? leyendaConBajo(serieBajo) : leyendaArriba(),
         tooltip: { callbacks: { title: (items) => String(items[0].label).replace(/\*$/, ""), label: (c) => `${c.dataset.label}: ${decimalEs(c.parsed[horizontal ? "x" : "y"])}` } } },
       scales: horizontal ? { x: valoresEje, y: nombresEje } : { x: nombresEje, y: valoresEje } },
   });
@@ -55,7 +72,7 @@ function pintarDecretos(D, hoy) {
     listaAnios(encima.map((f) => f.anio));
   if (window.Chart) graficoUmbral("grafico-umbral-decretos",
     marcarIncompleto($("grafico-umbral-decretos"), D.serie.map((f) => f.anio), D.serie[D.serie.length - 1].anio, hoy),
-    D.serie.map((f) => f.n), D.umbral, "Decretos-ley");
+    D.serie.map((f) => f.n), D.umbral, "Decretos-ley", false, undefined, "Decretos-ley por debajo del umbral");
   tablaUmbral("tabla-umbral-decretos", ["Año", "Decretos-ley", "Números sin encontrar en el BOE"],
     [...D.serie].reverse().map((f) => [String(f.anio), miles(f.n), f.faltan.join(", ")]));
   $("decretos").hidden = false;
