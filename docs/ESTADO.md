@@ -109,6 +109,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - ~~Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).~~ Hecho el 13/12 (ver HISTORIAL). Pendiente:
   - Lanzar la Action de la web (la lanza la autora; no hay `gh`).
   - Mirar G1 y G2 en el móvil real, sobre todo en oscuro (no comprobado).
+  - Sin ver con `--filete` (gris tinta en filetes y bordes): portada en oscuro, móvil real, y Dinero, Tribunales y Legislatura.
   - `.rol-justicia` sigue en la paleta vieja (opcional: gris de G2).
   - «Correcciones»: decisión de la autora; el texto va con su visto bueno.
   - Maqueta suelta `Maqueta graficos G1 G2 movil.html` sin versionar: borrar o archivar si no se usa.

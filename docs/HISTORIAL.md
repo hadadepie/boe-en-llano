@@ -12,6 +12,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 - Subido a GitHub (4 commits, `d4e781b9..cacfa973`). Pruebas: suite 519 passed, 28 skipped.
 - Continuación (commit local, sin subir): las clases `.rol-gobierno`, `.rol-cortes` y `.rol-boe` de «Cómo leer» usan los colores de G2 (`--fn-gob-b`, `--fn-voto-b`, `--fn-vigor-b`), con las variables `--fn-*` también en `:root` y en oscuro. La leyenda de G1 dice ahora «Lo propone el Gobierno o un grupo; lo aprueba el Gobierno». G3 no se rediseña: es un selector de botones (`decide.js`), no un gráfico.
 - Sin entrada en «Correcciones» (cambio de diseño; la autora decide).
+- Tema activo de «¿Quién decide qué?» (G3, `.decide-tema`) en neutro (tinta, texto claro, negrita) para que el azul no compita con el de «Cortes» (`08a79670`). Las tarjetas `nivel-*` conservan su paleta a propósito: los niveles de administración no son los papeles de G2.
+- Filetes y bordes en gris tinta: nueva variable `--filete` (= `--tinta-2`) en `web/estilos.css`, sustituye a `--acento` en 19 bordes; texto y enlaces siguen en azul (`fc30cd7e`). Motivo: a la autora le habían dicho que los filetes azules no se veían bien. Comprobado en guía, portada y Explorar en claro, y en oscuro solo en Explorar.
 
 ## Hecho el 13/12/2026: unidad a la vista en los gráficos de dinero
 
