@@ -1062,15 +1062,11 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
 .filtros-dv-campos { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-top: 8px; }
 @media (max-width: 480px) { .filtros-dv-campos label { flex: 1 1 140px; } }
 
-/* Desplegables que solo muestran información (no navegan): segundo color, distinto del de los enlaces. */
-.tabla-datos summary, .ficha .cita summary, .votacion-semana summary, .porque summary, .mas-detalles > summary,
-.modifica > summary, .cambio-norma > summary, .hecho-lista summary, .mas-detalle > summary,
-.detalle-fuente > summary, .decide-vias summary, .dv-ayuda summary, .dv-motivos summary,
+/* Naranja solo para los desplegables que explican el dato (método y fuente); el contenido que se lee (cifras, tablas,
+   esquemas, fichas, cambios de una norma) va en el color normal. */
+.detalle-fuente > summary, .dv-ayuda summary, .dv-motivos summary,
 .info-plegable > summary { color: var(--info); cursor: pointer; }
-.tabla-datos summary:focus-visible, .ficha .cita summary:focus-visible, .votacion-semana summary:focus-visible,
-.porque summary:focus-visible, .mas-detalles > summary:focus-visible, .modifica > summary:focus-visible,
-.cambio-norma > summary:focus-visible, .hecho-lista summary:focus-visible, .mas-detalle > summary:focus-visible,
-.detalle-fuente > summary:focus-visible, .decide-vias summary:focus-visible, .dv-ayuda summary:focus-visible,
+.detalle-fuente > summary:focus-visible, .dv-ayuda summary:focus-visible,
 .dv-motivos summary:focus-visible, .info-plegable > summary:focus-visible { outline: 3px solid var(--info); outline-offset: 2px; }
 
 /* Banda «Sobre este dato»: explica el dato (método, fuente), no es la información en sí */
