@@ -71,7 +71,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-12-07",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-14659",
     "entrada_en_vigor": null,
     "notas": [
@@ -89,15 +89,22 @@
         "relacion": "Corrección de errores",
         "texto": "en BOCT núm. 222 de 18 de noviembre de 2026",
         "id": "BOCT-c-2026-90274",
-        "fecha": "2026-11-18"
+        "fecha": "2026-11-18",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 300 de 3 de diciembre de 2026",
         "id": "BOE-A-2026-25361",
-        "fecha": "2026-12-03"
+        "fecha": "2026-12-03",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

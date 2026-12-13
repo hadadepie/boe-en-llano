@@ -81,7 +81,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-7295",
     "entrada_en_vigor": null,
     "notas": [
@@ -99,9 +99,15 @@
         "relacion": "Se dicta de conformidad",
         "texto": "con la disposición final 3.1 y se regula la solución pública de facturación electrónica: Orden HAC/1028/2026, de 2 de octubre",
         "id": "BOE-A-2026-20587",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

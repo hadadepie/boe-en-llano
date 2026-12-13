@@ -189,7 +189,7 @@
   ],
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-14112",
     "entrada_en_vigor": null,
     "notas": [],
@@ -235,27 +235,36 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 23 de julio de 2026",
         "id": "BOE-A-2026-16170",
-        "fecha": "2026-07-23"
+        "fecha": "2026-07-23",
+        "codigo": "301"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "con la disposición adicional 3 y se dictan instrucciones para la aplicación del régimen de gastos: Resolución de 10 de septiembre de 2026",
         "id": "BOE-A-2026-19104",
-        "fecha": "2026-09-10"
+        "fecha": "2026-09-10",
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": ": Orden TRM/1034/2026, de 1 de octubre",
         "id": "BOE-A-2026-20744",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se prorroga",
         "texto": "en la forma indicada, el art. 22, por Real Decreto-ley 25/2026, de 29 de septiembre",
         "id": "BOE-A-2026-20265",
-        "fecha": null
+        "fecha": null,
+        "codigo": "401"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

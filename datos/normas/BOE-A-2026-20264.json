@@ -56,7 +56,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20264",
     "entrada_en_vigor": null,
     "notas": [],
@@ -66,9 +66,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 16 de octubre de 2026",
         "id": "BOE-A-2026-21787",
-        "fecha": "2026-10-16"
+        "fecha": "2026-10-16",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "textos_oficiales": {
     "entrada_en_vigor": {

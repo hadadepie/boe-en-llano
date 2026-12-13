@@ -55,14 +55,19 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23763",
     "entrada_en_vigor": "Entrada en vigor: el 2 de enero de 2027, con la excepción indicada en la disposición final 3.2 que lo hará el 1 de enero del 2028.",
     "notas": [
       "Entrada en vigor: el 2 de enero de 2027, con la excepción indicada en la disposición final 3.2 que lo hará el 1 de enero del 2028."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "textos_oficiales": {
     "entrada_en_vigor": {

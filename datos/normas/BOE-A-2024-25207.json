@@ -81,7 +81,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-25207",
     "entrada_en_vigor": null,
     "notas": [],
@@ -112,15 +112,22 @@
         "relacion": "Se modifica",
         "texto": "el art. 8.1, por Real Decreto 190/2026, de 11 de marzo",
         "id": "BOE-A-2026-5876",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el anexo III, por Real Decreto 147/2026, de 25 de febrero",
         "id": "BOE-A-2026-4378",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

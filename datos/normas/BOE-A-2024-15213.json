@@ -56,7 +56,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15213",
     "entrada_en_vigor": null,
     "notas": [],
@@ -72,45 +72,57 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 210 de 30 de agosto de 2024",
         "id": "BOE-A-2024-17531",
-        "fecha": "2024-08-30"
+        "fecha": "2024-08-30",
+        "codigo": "201"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "y se crea el Comité Interministerial de seguimiento de la Estrategia de la Industria Farmacéutica: Real Decreto 664/2025, de 22 de julio",
         "id": "BOE-A-2025-15237",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "sobre delegación de competencias: Orden SND/147/2025, de 7 de febrero",
         "id": "BOE-A-2025-2862",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "y se crea y regula la Comisión Ministerial de Administración Digital: Orden SND/76/2025, de 27 de enero",
         "id": "BOE-A-2025-1641",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "y se crea el Comité Interministerial de seguimiento e impulso del Plan Estratégico Nacional para la Reducción de la Obesidad Infantil: Real Decreto 763/2024, de 30 de julio",
         "id": "BOE-A-2024-15708",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 2, 4, 5.1 y SE AÑADE la disposición adicional 9, por Real Decreto 1003/2026, de 18 de noviembre",
         "id": "BOE-A-2026-24299",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 4, 5.2 y 3, y 9.2.w), por Real Decreto 1137/2025, de 10 de diciembre",
         "id": "BOE-A-2025-25279",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios_recibidos": [
     {

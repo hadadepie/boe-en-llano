@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-4865",
     "entrada_en_vigor": null,
     "notas": [],
@@ -133,27 +133,36 @@
         "relacion": "Se añade",
         "texto": "el art. 17 y SE MODIFICA los arts. 1.2 y 2, por Real Decreto 981/2026, de 11 de noviembre",
         "id": "BOE-A-2026-23760",
-        "fecha": null
+        "fecha": null,
+        "codigo": "407"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "y se crea y regula el Comité de Asesoramiento Técnico del Sistema Ferroviario: Orden TRM/1232/2026, de 16 de noviembre",
         "id": "BOE-A-2026-24108",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 2 y 12, por Real Decreto 141/2026, de 25 de febrero",
         "id": "BOE-A-2026-4518",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 2.5 y 8, por Real Decreto 690/2025, de 29 de julio",
         "id": "BOE-A-2025-15753",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios_recibidos": [
     {

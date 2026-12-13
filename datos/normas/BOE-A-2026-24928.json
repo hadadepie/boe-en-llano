@@ -92,7 +92,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-12-07",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24928",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 4, el 2 de enero de 2027.",
     "notas": [
@@ -115,7 +115,12 @@
         "id": "BOE-A-2007-19744"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

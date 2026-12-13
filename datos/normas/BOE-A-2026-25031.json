@@ -64,7 +64,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-12-07",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-25031",
     "entrada_en_vigor": null,
     "notas": [
@@ -82,7 +82,12 @@
         "id": ""
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "competencias": {
     "a_quien": {

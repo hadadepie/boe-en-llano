@@ -134,7 +134,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-15683",
     "entrada_en_vigor": null,
     "notas": [
@@ -732,9 +732,15 @@
         "relacion": "Se deroga",
         "texto": "la disposición transitoria 3.3 y SE MODIFICA los arts. 131 y 133, por Ley 5/2026, de 31 de julio",
         "id": "BOE-A-2026-19331",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

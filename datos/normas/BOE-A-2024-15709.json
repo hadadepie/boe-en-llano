@@ -66,7 +66,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15709",
     "entrada_en_vigor": null,
     "notas": [
@@ -99,15 +99,22 @@
         "relacion": "Se modifica",
         "texto": "el art. 13 y la disposición adicional 1 y 7, por Decreto-ley 9/2026, de 9 de noviembre",
         "id": "BOC-j-2026-90264",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición adicional 8, por Ley 3/2024, de 23 de julio",
         "id": "BOE-A-2024-19892",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

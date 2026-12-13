@@ -123,7 +123,7 @@
   ],
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-9286",
     "entrada_en_vigor": null,
     "notas": [],
@@ -144,9 +144,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 20 de mayo de 2026",
         "id": "BOE-A-2026-10986",
-        "fecha": "2026-05-20"
+        "fecha": "2026-05-20",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

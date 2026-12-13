@@ -63,7 +63,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-5482",
     "entrada_en_vigor": null,
     "notas": [],
@@ -89,21 +89,29 @@
         "relacion": "Se dicta de conformidad",
         "texto": "y se crea y regula la Comisión Ministerial de Administración Digital: Orden EFD/978/2026, de 14 de septiembre",
         "id": "BOE-A-2026-19486",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 7.3 y 5, por Real Decreto 465/2026, de 10 de junio",
         "id": "BOE-A-2026-12710",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 2, 4 y 7, por Real Decreto 193/2026, de 11 de marzo",
         "id": "BOE-A-2026-5879",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios_recibidos": [
     {

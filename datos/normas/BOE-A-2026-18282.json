@@ -46,7 +46,7 @@
   "preambulo": null,
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18282",
     "entrada_en_vigor": null,
     "notas": [
@@ -70,9 +70,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOCM núm. 162, de 9 de julio de 2026",
         "id": "BOCM-m-2026-90181",
-        "fecha": "2026-07-09"
+        "fecha": "2026-07-09",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

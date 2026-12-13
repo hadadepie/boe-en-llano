@@ -73,7 +73,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-3188",
     "entrada_en_vigor": null,
     "notas": [],
@@ -89,9 +89,15 @@
         "relacion": "Se modifica",
         "texto": "los arts. 10.2, 12 y 13, por Real Decreto 561/2025, de 1 de julio",
         "id": "BOE-A-2025-13408",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

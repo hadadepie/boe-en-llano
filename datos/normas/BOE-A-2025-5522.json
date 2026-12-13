@@ -80,7 +80,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-5522",
     "entrada_en_vigor": null,
     "notas": [
@@ -153,9 +153,15 @@
         "relacion": "Se modifica",
         "texto": "con efectos desde el 7 de enero de 2027, el art. 5, por Ley 4/2026, de 2 de julio",
         "id": "BOE-A-2026-18282",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

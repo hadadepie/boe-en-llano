@@ -57,14 +57,19 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23824",
     "entrada_en_vigor": null,
     "notas": [
       "Aplicable a partir del curso 2027-2028."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "textos_oficiales": {
     "objeto": {

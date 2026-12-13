@@ -65,7 +65,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-945",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 18, el 1 de enero de 2026.",
     "notas": [
@@ -155,15 +155,22 @@
         "relacion": "Corrección de errores",
         "texto": "en BOJA núm. 18 de 28 de enero de 2026",
         "id": "BOJA-b-2026-90014",
-        "fecha": "2026-01-28"
+        "fecha": "2026-01-28",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 35 de 9 de febrero de 2026",
         "id": "BOE-A-2026-2887",
-        "fecha": "2026-02-09"
+        "fecha": "2026-02-09",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

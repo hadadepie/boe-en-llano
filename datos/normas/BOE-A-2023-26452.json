@@ -163,7 +163,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-26452",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 13, el 29 de diciembre de 2023.",
     "notas": [
@@ -398,87 +398,106 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 10 de enero de 2024",
         "id": "BOE-A-2024-666",
-        "fecha": "2024-01-10"
+        "fecha": "2024-01-10",
+        "codigo": "301"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 38.7 y 39.2 y se PRORROGA, en los términos señalados, los arts. 76.1 y 77, por Real Decreto-ley 4/2024, de 26 de junio de 2024",
         "id": "BOE-A-2024-12944",
-        "fecha": "2024-06-26"
+        "fecha": "2024-06-26",
+        "codigo": "270"
       },
       {
         "relacion": "Se deja sin efecto",
         "texto": "la modificación de los arts. 51 y 64, y la prorroga hasta el 30 de junio de 2025, de lo indicado de los arts. 64 al 73, en la redacción dada por el Real Decreto-ley 9/2024, de 23 de diciembre, por Resolución de 22 de enero de 2025",
         "id": "BOE-A-2025-1136",
-        "fecha": "2025-01-22"
+        "fecha": "2025-01-22",
+        "codigo": "230"
       },
       {
         "relacion": "Se deja sin efecto",
         "texto": "la modificación del art. 42, en la redacción dada por el Real Decreto-ley 7/2025, de 24 de junio, por Resolución de 22 de julio de 2025",
         "id": "BOE-A-2025-15313",
-        "fecha": "2025-07-22"
+        "fecha": "2025-07-22",
+        "codigo": "230"
       },
       {
         "relacion": "Se deja sin efecto",
         "texto": "la modificación del art. 86 y la adición del 86 bis, en la redacción dada por el Real Decreto-ley 26/2026, de 29 de septiembre, por Resolución de 2 de octubre de 2026",
         "id": "BOE-A-2026-20526",
-        "fecha": "2026-10-02"
+        "fecha": "2026-10-02",
+        "codigo": "230"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "con el art. 50.2 y se aplica a la demarcación hidrográfica del Júcar las exenciones indicadas: Orden TED/1463/2024, de 19 de diciembre",
         "id": "BOE-A-2024-26930",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 86 y SE AÑADE el 86 bis, por Real Decreto-ley 29/2026, de 6 de octubre",
         "id": "BOE-A-2026-20823",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 86 y SE AÑADE el 86 bis, por Real Decreto-ley 26/2026, de 29 de septiembre",
         "id": "BOE-A-2026-20266",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 42, por Real Decreto-ley 7/2026, de 20 de marzo",
         "id": "BOE-A-2026-6544",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 31, por Ley 9/2025, de 3 de diciembre",
         "id": "BOE-A-2025-24545",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 42, por Real Decreto-ley 7/2025, de 24 de junio",
         "id": "BOE-A-2025-12857",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 64.2, por Real Decreto-ley 5/2025, de 10 de junio",
         "id": "BOE-A-2025-11722",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 51 y 64 y SE PRORROGA, hasta el 30 de junio de 2025, lo indicado de los arts. 64 al 73, por Real Decreto-ley 9/2024, de 23 de diciembre",
         "id": "BOE-A-2024-26915",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se prorroga",
         "texto": "hasta el 30 de junio de 2025, lo indicado de los arts. 64 al 73, por Real Decreto-ley 1/2025, de 28 de enero",
         "id": "BOE-A-2025-1560",
-        "fecha": null
+        "fecha": null,
+        "codigo": "401"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "creditos": [
     {

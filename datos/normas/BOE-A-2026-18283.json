@@ -56,7 +56,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18283",
     "entrada_en_vigor": "Entrada en vigor: el 11 de julio de 2026, salvo lo indicado en la disposición final 3.2, que lo hará el 10 de enero de 2027.",
     "notas": [
@@ -70,7 +70,12 @@
         "id": "BOCM-m-2010-90068"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

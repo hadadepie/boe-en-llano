@@ -73,7 +73,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-12-07",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-15579",
     "entrada_en_vigor": null,
     "notas": [
@@ -511,15 +511,22 @@
         "relacion": "Corrección de errores",
         "texto": "en BOIB núm. 91 de 21 de julio de 2026",
         "id": "BOIB-i-2026-90195",
-        "fecha": "2026-07-21"
+        "fecha": "2026-07-21",
+        "codigo": "201"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 16.b) y SE AÑADE la disposición adicional 10, por Ley 5/2026, de 13 de noviembre",
         "id": "BOE-A-2026-25363",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

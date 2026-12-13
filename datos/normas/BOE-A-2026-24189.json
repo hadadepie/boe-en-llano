@@ -52,14 +52,19 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24189",
     "entrada_en_vigor": "Efectos desde el 1 de enero hasta el 31 de diciembre de 2027.",
     "notas": [
       "Efectos desde el 1 de enero hasta el 31 de diciembre de 2027."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "textos_oficiales": {
     "entrada_en_vigor": {

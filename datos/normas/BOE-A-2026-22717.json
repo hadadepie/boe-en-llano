@@ -51,7 +51,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-29",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-22717",
     "entrada_en_vigor": null,
     "notas": [],
@@ -61,9 +61,15 @@
         "relacion": "Se dicta de conformidad",
         "texto": "con el art. 5 , sobre retirada de aceite de oliva del mercado: Resolución de 4 de noviembre de 2026",
         "id": "BOE-A-2026-23330",
-        "fecha": "2026-11-04"
+        "fecha": "2026-11-04",
+        "codigo": "440"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "textos_oficiales": {
     "objeto": {

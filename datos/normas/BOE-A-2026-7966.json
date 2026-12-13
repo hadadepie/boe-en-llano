@@ -73,7 +73,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-7966",
     "entrada_en_vigor": null,
     "notas": [],
@@ -94,9 +94,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 88 de 10 de abril de 2026",
         "id": "BOE-A-2026-8020",
-        "fecha": "2026-04-10"
+        "fecha": "2026-04-10",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

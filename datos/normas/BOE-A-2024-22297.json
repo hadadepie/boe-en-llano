@@ -71,7 +71,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22297",
     "entrada_en_vigor": null,
     "notas": [],
@@ -87,9 +87,15 @@
         "relacion": "Se deroga",
         "texto": "por Real Decreto 422/2025, de 3 de junio",
         "id": "BOE-A-2025-11069",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [
     {

@@ -103,7 +103,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-16940",
     "entrada_en_vigor": null,
     "notas": [
@@ -371,15 +371,22 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 17 de junio de 2024",
         "id": "BOIB-i-2024-90121",
-        "fecha": "2024-06-17"
+        "fecha": "2024-06-17",
+        "codigo": "301"
       },
       {
         "relacion": "Se deroga",
         "texto": "por Ley 7/2024, de 11 de diciembre",
         "id": "BOE-A-2025-720",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [
     {

@@ -46,7 +46,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-12-07",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24437",
     "entrada_en_vigor": null,
     "notas": [],
@@ -92,9 +92,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 26 de noviembre de 2026",
         "id": "BOE-A-2026-25023",
-        "fecha": "2026-11-26"
+        "fecha": "2026-11-26",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

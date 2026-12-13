@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23604",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 10, el 12 de noviembre de 2026.",
     "notas": [
@@ -95,9 +95,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 18 de noviembre de 2026",
         "id": "BOE-A-2026-24296",
-        "fecha": "2026-11-18"
+        "fecha": "2026-11-18",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

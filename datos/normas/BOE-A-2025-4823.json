@@ -51,7 +51,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-4823",
     "entrada_en_vigor": null,
     "notas": [],
@@ -61,15 +61,22 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 70, de 22 de marzo de 2025",
         "id": "BOE-A-2025-5745",
-        "fecha": "2025-03-22"
+        "fecha": "2025-03-22",
+        "codigo": "201"
       },
       {
         "relacion": "Se publica el texto revisado",
         "texto": "por Resolución de 25 de junio de 2026",
         "id": "BOE-A-2026-14432",
-        "fecha": "2026-06-25"
+        "fecha": "2026-06-25",
+        "codigo": "303"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

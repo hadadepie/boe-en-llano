@@ -79,7 +79,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-25205",
     "entrada_en_vigor": null,
     "notas": [
@@ -122,9 +122,15 @@
         "relacion": "Se dicta de conformidad",
         "texto": "con la disposición final 6.3, sobre criterios y requisitos de seguridad nuclear y protección radiológica para el desmantelamiento de las instalaciones nucleares: Instrucción IS-49, de 14 de septiembre de 2026",
         "id": "BOE-A-2026-20917",
-        "fecha": "2026-09-14"
+        "fecha": "2026-09-14",
+        "codigo": "440"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

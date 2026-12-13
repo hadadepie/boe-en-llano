@@ -57,7 +57,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-14378",
     "entrada_en_vigor": null,
     "notas": [
@@ -75,9 +75,15 @@
         "relacion": "Se declara",
         "texto": "la inconstitucionalidad y nulidad del inciso indicado del art. 22.3 y la constitucionalidad, en los términos establecidos en el fj 7, de lo indicado del art. 22.3 y, en el sentido de los fj 6 y 8 a 11, de los arts. 13.3, 14, 23.6, 24, 28 y la disposición transitoria 2, por Sentencia 44/2026, de 10 de junio",
         "id": "BOE-A-2026-14760",
-        "fecha": null
+        "fecha": null,
+        "codigo": "470"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

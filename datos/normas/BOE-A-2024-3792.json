@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792",
     "entrada_en_vigor": null,
     "notas": [],
@@ -98,33 +98,43 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 76 de 27 de marzo de 2024",
         "id": "BOE-A-2024-6088",
-        "fecha": "2024-03-27"
+        "fecha": "2024-03-27",
+        "codigo": "201"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "y se crea el Comité de Integridad y se regula el Comité Antifraude y la Comisión del Sistema Interno de Información: Orden HAC/608/2026, de 10 de junio",
         "id": "BOE-A-2026-13108",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 12, por Real Decreto 1084/2025, de 3 de diciembre",
         "id": "BOE-A-2025-24839",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "las disposiciones adicional 7.3 y transitoria 7, por Real Decreto 1118/2024, de 5 de noviembre",
         "id": "BOE-A-2024-22929",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición transitoria 1, por Real Decreto 323/2024, de 26 de marzo",
         "id": "BOE-A-2024-6087",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

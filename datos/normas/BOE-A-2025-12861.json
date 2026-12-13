@@ -73,7 +73,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-12861",
     "entrada_en_vigor": null,
     "notas": [],
@@ -109,9 +109,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 184, de 1 de agosto de 2025",
         "id": "BOE-A-2025-15941",
-        "fecha": "2025-08-01"
+        "fecha": "2025-08-01",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

@@ -77,7 +77,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-16011",
     "entrada_en_vigor": "Efectos en la forma indicada en la disposición final 7.",
     "notas": [
@@ -115,27 +115,36 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 226, de 12 de septiembre de 2026",
         "id": "BOE-A-2026-19051",
-        "fecha": "2026-09-12"
+        "fecha": "2026-09-12",
+        "codigo": "201"
       },
       {
         "relacion": "Se deja sin efecto",
         "texto": "la modificación de la disposición final 7, en la redacción dada por el Real Decreto-ley 21/2026, de 25 de agosto, por Resolución de 16 de septiembre de 2026",
         "id": "BOE-A-2026-19419",
-        "fecha": "2026-09-16"
+        "fecha": "2026-09-16",
+        "codigo": "230"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición final 7, con cambio de la entrada en vigor a 24 de julio de 2026, por Real Decreto-ley 25/2026, de 29 de septiembre",
         "id": "BOE-A-2026-20265",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición final 7, con cambio de la entrada en vigor a 24 de julio de 2026, por Real Decreto-ley 21/2026, de 25 de agosto",
         "id": "BOE-A-2026-18148",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

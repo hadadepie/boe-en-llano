@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23104",
     "entrada_en_vigor": null,
     "notas": [],
@@ -83,9 +83,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 18 de noviembre de 2026",
         "id": "BOE-A-2026-24293",
-        "fecha": "2026-11-18"
+        "fecha": "2026-11-18",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

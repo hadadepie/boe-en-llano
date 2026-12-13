@@ -1,0 +1,115 @@
+{
+  "id": "BOE-A-2026-26109",
+  "fecha_publicacion": "2026-12-12",
+  "departamento_sumario": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+  "epigrafe": "Registradores de la Propiedad. Arancel",
+  "titulo": "Real Decreto 1092/2026, de 10 de diciembre, por el que se modifica el Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26109",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26109.pdf",
+  "rango": "Real Decreto",
+  "departamento": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "1092/2026",
+  "fecha_disposicion": "2026-12-10",
+  "fecha_vigencia": null,
+  "url_eli": null,
+  "materias": [],
+  "cambia": [],
+  "preambulo": {
+    "parrafos": [
+      "El presente real decreto tiene por objeto adaptar el régimen arancelario aplicable a la nota simple telemática y a la información continuada regulada en el artículo 354.a) del Reglamento Hipotecario, aprobado por el Decreto de 14 de febrero de 1947, a la realidad jurídica, tecnológica y económica derivada de la implantación del Registro Electrónico establecida por la Ley 11/2023, de 8 de mayo, de trasposición de Directivas de la Unión Europea en materia de accesibilidad de determinados productos y servicios, migración de personas altamente cualificadas, tributaria y digitalización de actuaciones notariales y registrales; y por la que se modifica la Ley 12/2011, de 27 de mayo, sobre responsabilidad civil por daños nucleares o producidos por materiales radiactivos.",
+      "La regulación actualmente vigente encuentra su origen en un contexto organizativo y tecnológico completamente distinto del actual.",
+      "Cuando fue aprobado el Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad, la publicidad registral se desarrollaba esencialmente mediante procedimientos presenciales, soporte papel y sistemas de comunicación telegráficos o postales.",
+      "La transformación digital experimentada por el sistema registral durante las últimas décadas y culminada con la entrada en vigor de la Ley 11/2023, de 8 de mayo, ha alterado profundamente la estructura de costes, los medios materiales y los procesos técnicos necesarios para la prestación de la publicidad formal.",
+      "Especialmente significativa resulta la evolución de la denominada información continuada, configurada actualmente como un servicio electrónico permanente de seguimiento registral, que exige la utilización de complejas infraestructuras tecnológicas, sistemas de comunicación seguros, procedimientos de control y elevados estándares de disponibilidad y ciberseguridad."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "objeto": {
+      "parrafo": 1,
+      "texto": "El presente real decreto tiene por objeto adaptar el régimen arancelario aplicable a la nota simple telemática y a la información continuada regulada en el artículo 354.a) del Reglamento Hipotecario, aprobado por el Decreto de 14 de febrero de 1947, a la realidad jurídica, tecnológica y económica derivada de la implantación del Registro Electrónico establecida por la Ley 11/2023, de 8 de mayo, de trasposición de Directivas de la Unión Europea en materia de accesibilidad de determinados productos y servicios, migración de personas altamente cualificadas, tributaria y digitalización de actuaciones notariales y registrales; y por la que se modifica la Ley 12/2011, de 27 de mayo, sobre responsabilidad civil por daños nucleares o producidos por materiales radiactivos."
+    },
+    "entrada_en_vigor": {
+      "parrafo": 30,
+      "texto": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    "competencia": {
+      "parrafo": 28,
+      "texto": "Este real decreto se dicta en virtud de la competencia exclusiva que atribuye al Estado el artículo 149.1.8.ª de la Constitución Española, en materia de ordenación de los registros e instrumentos públicos.",
+      "articulos": [
+        "149.1.8.ª"
+      ]
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "según su título competencial: 149.1.8.ª (legislación civil (con los derechos civiles forales o especiales)): depende, porque es del Estado, pero las comunidades con derecho civil propio legislan sobre él. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.8.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.8.ª",
+          "materia": "legislación civil (con los derechos civiles forales o especiales)",
+          "reparto": "depende",
+          "matiz": "es del Estado, pero las comunidades con derecho civil propio legislan sobre él"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    }
+  },
+  "tema": "Instituciones, ayudas e internacional",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "sin coincidencias: tema por defecto"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica",
+      "aprueba"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»",
+        "aprueba": "título: «se aprueba»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifica el Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26109",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-13"
+  }
+}

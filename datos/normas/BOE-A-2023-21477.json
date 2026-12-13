@@ -75,7 +75,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-21477",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 4, el 19 de octubre de 2023.",
     "notas": [
@@ -103,9 +103,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 256, de 26 de octubre de 2023",
         "id": "BOE-A-2023-21925",
-        "fecha": "2023-10-26"
+        "fecha": "2023-10-26",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

@@ -78,7 +78,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3212",
     "entrada_en_vigor": "Efectos en la forma indicada en la disposición final 9.",
     "notas": [
@@ -117,7 +117,7 @@
       },
       {
         "relacion": "Deroga",
-        "texto": "y MODIFICA determinados preceptos y el anexo del Real Decreto 1955/2000, de 1 de diciembre",
+        "texto": "determinados preceptos y MODIFICA los arts. 87, 101, 137, 186.1 y el anexo del Real Decreto 1955/2000, de 1 de diciembre",
         "id": "BOE-A-2000-24019"
       },
       {
@@ -131,7 +131,12 @@
         "id": "BOE-A-2020-7439"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

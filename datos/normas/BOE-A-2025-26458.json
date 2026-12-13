@@ -124,7 +124,7 @@
   ],
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-26458",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 5, el 25 de diciembre de 2025.",
     "notas": [
@@ -212,9 +212,15 @@
         "relacion": "Se deroga",
         "texto": "por Resolución de 27 de enero de 2026",
         "id": "BOE-A-2026-2024",
-        "fecha": "2026-01-27"
+        "fecha": "2026-01-27",
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [
     {

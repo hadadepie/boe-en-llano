@@ -59,7 +59,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23603",
     "entrada_en_vigor": "Entrada en vigor: el 11 de noviembre de 2026, salvo el art.1, que entrará en vigor el 11 de mayo de 2027.",
     "notas": [
@@ -82,9 +82,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 18 de noviembre de 2026",
         "id": "BOE-A-2026-24295",
-        "fecha": "2026-11-18"
+        "fecha": "2026-11-18",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

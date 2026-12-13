@@ -72,7 +72,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-29",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24912",
     "entrada_en_vigor": null,
     "notas": [],
@@ -83,7 +83,12 @@
         "id": "BOE-A-1999-10738"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "competencias": {
     "a_quien": {

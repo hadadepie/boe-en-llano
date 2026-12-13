@@ -72,7 +72,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-23272",
     "entrada_en_vigor": null,
     "notas": [
@@ -95,9 +95,15 @@
         "relacion": "Se dicta de conformidad",
         "texto": "con la disposición adicional 4 y se establece el coeficiente reductor de la edad de jubilación en favor de los bomberos al servicio de las administraciones y organismos públicos: Real Decreto 817/2025, de 16 de septiembre",
         "id": "BOE-A-2025-18347",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

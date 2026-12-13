@@ -57,7 +57,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-13371",
     "entrada_en_vigor": "Efectos desde el 1 de julio de 2026.",
     "notas": [
@@ -70,7 +70,12 @@
         "id": "BOE-A-2022-1127"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

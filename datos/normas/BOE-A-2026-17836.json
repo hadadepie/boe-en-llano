@@ -70,7 +70,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-17836",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 7, el 3 de octubre de 2026.",
     "notas": [
@@ -105,9 +105,15 @@
         "relacion": "Corrección de erratas",
         "texto": "con variación de preceptos modificadores, en DOGC núm. 9721, de 3 de agosto de 2026",
         "id": "DOGC-f-2026-90202",
-        "fecha": "2026-08-03"
+        "fecha": "2026-08-03",
+        "codigo": "202"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

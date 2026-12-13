@@ -77,8 +77,36 @@
     "motivo_pendiente": "no hay modelo de IA configurado"
   },
   "vida": {
-    "consolidada": false,
-    "consultado": "2026-12-07"
+    "consolidada": true,
+    "consultado": "2026-12-13",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-25579",
+    "entrada_en_vigor": null,
+    "notas": [
+      "Publicada en el DOCM núm. 194, del 8 de octubre de 2026."
+    ],
+    "modifica": [
+      {
+        "relacion": "Deroga",
+        "texto": "la Ley 7/2011, de 21 de marzo",
+        "id": "BOE-A-2011-7840"
+      },
+      {
+        "relacion": "Deroga",
+        "texto": "la Orden de 4 de enero de 1996 (DOCM núm. 2, de 12 de enero de 1996)",
+        "id": ""
+      },
+      {
+        "relacion": "Modifica",
+        "texto": "los arts. 8 y 10 del Reglamento aprobado por Decreto 38/2013, de 11 de julio (DOCM núm. 139, de 19 de julio de 2013)",
+        "id": ""
+      }
+    ],
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "etiquetas": {
     "acciones": [],

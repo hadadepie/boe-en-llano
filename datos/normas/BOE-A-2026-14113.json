@@ -106,7 +106,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-14113",
     "entrada_en_vigor": null,
     "notas": [],
@@ -116,9 +116,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 23 de julio de 2026",
         "id": "BOE-A-2026-16171",
-        "fecha": "2026-07-23"
+        "fecha": "2026-07-23",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

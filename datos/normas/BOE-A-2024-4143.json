@@ -64,7 +64,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-4143",
     "entrada_en_vigor": null,
     "notas": [
@@ -78,15 +78,22 @@
         "relacion": "Se corrigen errores",
         "texto": "por Resolución de 14 de marzo de 2024",
         "id": "BOE-A-2024-5484",
-        "fecha": "2024-03-14"
+        "fecha": "2024-03-14",
+        "codigo": "203"
       },
       {
         "relacion": "Se modifica",
         "texto": "con efectos desde el 9 de octubre de 2024, el anexo V, por Resolución de 17 de septiembre de 2024",
         "id": "BOE-A-2024-19395",
-        "fecha": "2024-09-17"
+        "fecha": "2024-09-17",
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [],
   "competencias": {

@@ -105,7 +105,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-11397",
     "entrada_en_vigor": null,
     "notas": [],
@@ -121,9 +121,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 18 de junio de 2026",
         "id": "BOE-A-2026-13461",
-        "fecha": "2026-06-18"
+        "fecha": "2026-06-18",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

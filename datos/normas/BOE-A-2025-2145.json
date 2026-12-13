@@ -97,7 +97,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-2145",
     "entrada_en_vigor": "Entrada en vigor: en la forma indicada en la disposición final 3.",
     "notas": [
@@ -401,33 +401,43 @@
         "relacion": "Corrección de errores",
         "texto": "en DOG núm. 26 de 7 de febrero de 2025",
         "id": "DOG-g-2025-90032",
-        "fecha": "2025-02-07"
+        "fecha": "2025-02-07",
+        "codigo": "201"
       },
       {
         "relacion": "Recurso",
         "texto": "6810/2025 planteado en relación con lo indicado del art. 30, apartados 2, 13 y 25, y del art. 45.5, en los términos contenidos en la Providencia de 12 de febrero de 2026",
         "id": "BOE-A-2026-3379",
-        "fecha": "2026-02-12"
+        "fecha": "2026-02-12",
+        "codigo": "694"
       },
       {
         "relacion": "Recurso",
         "texto": "6810/2025 planteado en relación con el art. 30, apartados 2, 13, 17, 19, 20, 21 y 25, y el art. 45.5, con suspensión, desde el 4 de febrero de 2026, de vigencia y aplicación de los preceptos impugnados y, desde el 30 de septiembre de 2025, para las partes legitimadas",
         "id": "BOE-A-2026-2549",
-        "fecha": null
+        "fecha": null,
+        "codigo": "694"
       },
       {
         "relacion": "Se declara",
         "texto": "en el Recurso 6810/2025, el levantamiento de la suspensión de la vigencia y aplicación en relación con los arts. 30, apartados 2, 13, 17, 19, 20, 21 y 25, y 45.5, por Auto 20/2026, de 24 de febrero",
         "id": "BOE-A-2026-7123",
-        "fecha": null
+        "fecha": null,
+        "codigo": "470"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 66, 67, 74, 77, la disposición final 3 y SE AÑADE el 67 bis, por Ley 5/2025, de 23 de diciembre",
         "id": "BOE-A-2026-3385",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

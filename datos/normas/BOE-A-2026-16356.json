@@ -64,7 +64,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-16356",
     "entrada_en_vigor": "Entrada en vigor: el 14 de julio de 2026, salvo lo indicado en la disposición final 2, que lo hará el 1 de enero de 2027.",
     "notas": [
@@ -78,7 +78,12 @@
         "id": "BOE-A-2010-8618"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

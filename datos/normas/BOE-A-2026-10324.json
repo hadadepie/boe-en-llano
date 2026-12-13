@@ -108,7 +108,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-10324",
     "entrada_en_vigor": null,
     "notas": [],
@@ -124,9 +124,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 28 de mayo de 2026",
         "id": "BOE-A-2026-11625",
-        "fecha": "2026-05-28"
+        "fecha": "2026-05-28",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

@@ -79,7 +79,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20266",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 11, el 1 de octubre de 2026.",
     "notas": [
@@ -167,21 +167,29 @@
         "relacion": "Se deja sin efecto",
         "texto": "la relación con la disposición final 5, en la redacción dada por el Real Decreto-ley 27/2026, de 29 de septiembre, por Resolución de 2 de octubre de 2026",
         "id": "BOE-A-2026-20527",
-        "fecha": "2026-10-02"
+        "fecha": "2026-10-02",
+        "codigo": "230"
       },
       {
         "relacion": "Se deroga",
         "texto": "por Resolución de 2 de octubre de 2026",
         "id": "BOE-A-2026-20526",
-        "fecha": "2026-10-02"
+        "fecha": "2026-10-02",
+        "codigo": "210"
       },
       {
         "relacion": "Se dicta en relación",
         "texto": "con la disposición final 5, sobre prórroga extraordinaria de los contratos de arrendamiento de vivienda habitual: Real Decreto-ley 27/2026, de 29 de septiembre",
         "id": "BOE-A-2026-20385",
-        "fecha": null
+        "fecha": null,
+        "codigo": "331"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambios": [
     {

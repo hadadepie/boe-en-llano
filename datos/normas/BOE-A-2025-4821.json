@@ -81,7 +81,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-4821",
     "entrada_en_vigor": null,
     "notas": [
@@ -99,15 +99,22 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 185, de 2 de agosto de 2025",
         "id": "BOE-A-2025-15985",
-        "fecha": "2025-08-02"
+        "fecha": "2025-08-02",
+        "codigo": "201"
       },
       {
         "relacion": "Se modifica",
         "texto": "con los efectos indicados, el art. 26.1, por Real Decreto 315/2026, de 15 de abril",
         "id": "BOE-A-2026-8366",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

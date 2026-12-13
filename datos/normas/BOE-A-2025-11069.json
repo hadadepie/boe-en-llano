@@ -74,7 +74,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-11069",
     "entrada_en_vigor": "Efectos en la forma indicada en la disposición final 3.",
     "notas": [
@@ -102,21 +102,29 @@
         "relacion": "Se deroga",
         "texto": "el art. 8 y el anexo II, por Real Decreto 560/2026, de 8 de julio",
         "id": "BOE-A-2026-14879",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 1.d) y 4, por Real Decreto 996/2026, de 16 de noviembre",
         "id": "BOE-A-2026-24004",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "lo indicado, por Real Decreto 559/2026, de 8 de julio",
         "id": "BOE-A-2026-14878",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

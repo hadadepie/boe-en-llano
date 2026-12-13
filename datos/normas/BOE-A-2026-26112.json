@@ -1,0 +1,88 @@
+{
+  "id": "BOE-A-2026-26112",
+  "fecha_publicacion": "2026-12-12",
+  "departamento_sumario": "MINISTERIO DE CULTURA",
+  "epigrafe": "Subvenciones",
+  "titulo": "Corrección de errores del Real Decreto 852/2026, de 21 de octubre, por el que se regula la concesión directa de subvenciones para gastos de funcionamiento de fundaciones y asociaciones vinculadas con partidos políticos con representación en las Cortes Generales que realicen actividades de estudio y desarrollo del pensamiento político y social.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26112",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26112.pdf",
+  "rango": "Corrección (errores o erratas)",
+  "departamento": "Ministerio de Cultura",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": null,
+  "fecha_disposicion": null,
+  "fecha_vigencia": null,
+  "url_eli": null,
+  "materias": [],
+  "cambia": [],
+  "preambulo": {
+    "parrafos": [
+      "Advertido error en el Real Decreto 852/2026, de 21 de octubre, por el que se regula la concesión directa de subvenciones para gastos de funcionamiento de fundaciones y asociaciones vinculadas con partidos políticos con representación en las Cortes Generales que realicen actividades de estudio y desarrollo del pensamiento político y social, publicado en el «Boletín Oficial del Estado» número 263, de 23 de octubre de 2026, se procede a efectuar la oportuna rectificación:"
+    ],
+    "recortado": false
+  },
+  "textos_oficiales": {},
+  "competencias": {
+    "a_quien": {
+      "valor": "corrige",
+      "motivo": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "texto": "Corrige otra norma"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Instituciones, ayudas e internacional",
+  "impacto": "Técnico",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "7 puntos",
+      "título: cortes generales",
+      "epígrafe: subvencion",
+      "título: subvencion"
+    ],
+    "motivos_impacto": [
+      "corrección de errores"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "ayudas",
+      "crea"
+    ],
+    "dinero": "concede",
+    "colectivos": [],
+    "efecto": "corrige",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)",
+        "ayudas": "título: «concesion directa»",
+        "crea": "título: «por el que se regula»"
+      },
+      "dinero": "título: «concesion directa»",
+      "colectivos": {},
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Corrección de errores: Real Decreto 852/2026, de 21 de octubre, por el que se regula la concesión directa de subvenciones para gastos de funcionamiento de fundaciones y asociaciones vinculadas con partidos políticos con representación en las Cortes Generales que realicen actividades de estudio y desarrollo del pensamiento político y social.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26112",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-13"
+  }
+}

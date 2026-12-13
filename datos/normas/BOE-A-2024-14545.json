@@ -82,7 +82,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-14545",
     "entrada_en_vigor": null,
     "notas": [],
@@ -103,15 +103,22 @@
         "relacion": "Se dicta de conformidad",
         "texto": "sobre envío de información a efectos de ventas y transportes de renovables: Resolución de 14 de mayo de 2025",
         "id": "BOE-A-2025-10670",
-        "fecha": "2025-05-14"
+        "fecha": "2025-05-14",
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "con efectos desde el 18 de marzo de 2025, los arts. 20.2 y 28.3, por Orden TED/211/2025, de 5 de marzo",
         "id": "BOE-A-2025-4410",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

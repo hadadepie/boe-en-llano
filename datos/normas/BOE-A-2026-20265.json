@@ -75,7 +75,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20265",
     "entrada_en_vigor": "Entrada en vigor, con las excepciones indicadas en la disposición final 9, el 1 de octubre de 2026.",
     "notas": [
@@ -179,9 +179,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 16 de octubre de 2026",
         "id": "BOE-A-2026-21788",
-        "fecha": "2026-10-16"
+        "fecha": "2026-10-16",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

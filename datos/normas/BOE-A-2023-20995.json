@@ -79,7 +79,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-20995",
     "entrada_en_vigor": null,
     "notas": [],
@@ -145,9 +145,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 269 de 10 de noviembre de 2023",
         "id": "BOE-A-2023-22805",
-        "fecha": "2023-11-10"
+        "fecha": "2023-11-10",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

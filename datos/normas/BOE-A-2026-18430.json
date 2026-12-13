@@ -52,7 +52,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18430",
     "entrada_en_vigor": "Efectos desde el 2 de septiembre de 2026.",
     "notas": [
@@ -65,7 +65,12 @@
         "id": "BOE-A-2026-18149"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

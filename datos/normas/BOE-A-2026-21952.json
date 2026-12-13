@@ -52,14 +52,19 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-21952",
     "entrada_en_vigor": "Efectos desde el 16 de octubre de 2026.",
     "notas": [
       "Efectos desde el 16 de octubre de 2026."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "textos_oficiales": {
     "objeto": {

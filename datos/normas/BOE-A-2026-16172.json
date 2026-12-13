@@ -70,7 +70,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-16172",
     "entrada_en_vigor": null,
     "notas": [],
@@ -116,9 +116,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 226, de 12 de septiembre de 2026",
         "id": "BOE-A-2026-19049",
-        "fecha": "2026-09-12"
+        "fecha": "2026-09-12",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

@@ -57,14 +57,19 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23174",
     "entrada_en_vigor": "Efectos en la forma indicada en la disposición final única.",
     "notas": [
       "Efectos en la forma indicada en la disposición final única."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "textos_oficiales": {
     "entrada_en_vigor": {

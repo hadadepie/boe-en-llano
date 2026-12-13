@@ -50,7 +50,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23384",
     "entrada_en_vigor": "Entrada en vigor: el 29 de noviembre de 2026, salvo lo indicado en la disposición final 3, que lo hará el 9 de noviembre de 2027.",
     "notas": [
@@ -93,7 +93,12 @@
         "id": "BOE-A-2008-1264"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "textos_oficiales": {
     "objeto": {

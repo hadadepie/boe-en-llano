@@ -71,7 +71,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-14879",
     "entrada_en_vigor": "Efectos desde el 31 de diciembre de 2026.",
     "notas": [
@@ -89,9 +89,15 @@
         "relacion": "Se deroga",
         "texto": "el art. 2 y el anexo, por Real Decreto 995/2026, de 16 de noviembre",
         "id": "BOE-A-2026-24003",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

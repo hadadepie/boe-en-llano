@@ -61,7 +61,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-19429",
     "entrada_en_vigor": null,
     "notas": [
@@ -84,21 +84,29 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 4 de septiembre de 2026",
         "id": "DOE-e-2026-90226",
-        "fecha": "2026-09-04"
+        "fecha": "2026-09-04",
+        "codigo": "301"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en DOE núm. 215 de 9 de noviembre de 2026",
         "id": "DOE-e-2026-90258",
-        "fecha": "2026-11-09"
+        "fecha": "2026-11-09",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 286 de 17 de noviembre de 2026",
         "id": "BOE-A-2026-24010",
-        "fecha": "2026-11-17"
+        "fecha": "2026-11-17",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

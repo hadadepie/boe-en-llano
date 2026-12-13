@@ -67,7 +67,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-14312",
     "entrada_en_vigor": null,
     "notas": [
@@ -95,33 +95,43 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 21 de marzo de 2024",
         "id": "BOC-j-2024-90065",
-        "fecha": "2024-03-21"
+        "fecha": "2024-03-21",
+        "codigo": "301"
       },
       {
         "relacion": "Se deroga",
         "texto": "el art. 24 y la disposición adicional 3, SE MODIFICA y SE AÑADE determinados preceptos, por Ley 7/2026, de 31 de julio",
         "id": "BOC-j-2026-90220",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se deroga",
         "texto": "el art. 24, la disposición adicional 3 y SE MODIFICA y SE AÑADE determinados preceptos, por Decreto-ley 3/2025, de 21 de abril",
         "id": "BOE-A-2025-11961",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 2, 4, 5.1, 7.1, 11.4, 24.1, 25.1, 28.1 y SE AÑADE la disposición adicional 5, por Ley 4/2024, de 26 de julio",
         "id": "BOE-A-2025-4912",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 2, 4, 5.1, 7.1, 11.4, 24.1, 25.1 y 28.1, por Decreto-ley 2/2024, de 11 de marzo",
         "id": "BOE-A-2024-14313",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

@@ -73,7 +73,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-10043",
     "entrada_en_vigor": null,
     "notas": [],
@@ -83,9 +83,15 @@
         "relacion": "Se modifica",
         "texto": "la disposición final 2, con cambio de la entrada en vigor a 28 de agosto de 2026, por Real Decreto 592/2026, de 15 de julio",
         "id": "BOE-A-2026-15460",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "cambios_recibidos": [

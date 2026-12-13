@@ -78,7 +78,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 11, el 8 de octubre de 2026.",
     "notas": [
@@ -166,21 +166,29 @@
         "relacion": "Se deja sin efecto",
         "texto": "la relación, con efectos desde el 15 de noviembre de 2026, con la disposición final 5, en la redacción dada por el Real Decreto-ley 28/2026, de 6 de octubre, por Resolución de 12 de noviembre de 2026",
         "id": "BOE-A-2026-23754",
-        "fecha": "2026-11-12"
+        "fecha": "2026-11-12",
+        "codigo": "230"
       },
       {
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 12 de noviembre de 2026",
         "id": "BOE-A-2026-23755",
-        "fecha": "2026-11-12"
+        "fecha": "2026-11-12",
+        "codigo": "301"
       },
       {
         "relacion": "Se dicta en relación",
         "texto": "con efectos desde el 15 de noviembre de 2026, la disposición final 5, sobre prórroga extraordinaria de los contratos de arrendamiento de vivienda habitual: Real Decreto-ley 28/2026, de 6 de octubre",
         "id": "BOE-A-2026-20822",
-        "fecha": null
+        "fecha": null,
+        "codigo": "331"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

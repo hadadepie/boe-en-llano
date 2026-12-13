@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-281",
     "entrada_en_vigor": null,
     "notas": [
@@ -80,15 +80,22 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución 897/XIV , de 20 de diciembre de 2023",
         "id": "DOGC-f-2023-90341",
-        "fecha": "2023-12-20"
+        "fecha": "2023-12-20",
+        "codigo": "301"
       },
       {
         "relacion": "Se declara",
         "texto": "en el Recurso 798/2024, su desestimación, por Sentencia 64/2025, de 13 de marzo",
         "id": "BOE-A-2025-7430",
-        "fecha": null
+        "fecha": null,
+        "codigo": "470"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

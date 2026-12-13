@@ -71,7 +71,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-13760",
     "entrada_en_vigor": "Efectos desde el 1 de enero de 2024.",
     "notas": [
@@ -84,7 +84,12 @@
         "id": "BOE-A-2023-16734"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

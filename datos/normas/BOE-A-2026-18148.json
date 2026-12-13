@@ -56,7 +56,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18148",
     "entrada_en_vigor": null,
     "notas": [
@@ -99,9 +99,15 @@
         "relacion": "Se deroga",
         "texto": "por Resolución de 16 de septiembre de 2026",
         "id": "BOE-A-2026-19419",
-        "fecha": "2026-09-16"
+        "fecha": "2026-09-16",
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambios": [
     {

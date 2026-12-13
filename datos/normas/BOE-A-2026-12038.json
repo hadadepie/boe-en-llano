@@ -70,7 +70,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12038",
     "entrada_en_vigor": null,
     "notas": [],
@@ -86,9 +86,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 170, de 14 de julio de 2026",
         "id": "BOE-A-2026-15301",
-        "fecha": "2026-07-14"
+        "fecha": "2026-07-14",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

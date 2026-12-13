@@ -64,7 +64,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-2251",
     "entrada_en_vigor": null,
     "notas": [
@@ -76,15 +76,22 @@
         "relacion": "Se deja sin efecto",
         "texto": "la prorroga, para el año 2025, en la forma indicada en el art. 87, en la redacción dada por el Real Decreto-ley 9/2024, de 23 de diciembre, por Resolución de 22 de enero de 2025",
         "id": "BOE-A-2025-1136",
-        "fecha": "2025-01-22"
+        "fecha": "2025-01-22",
+        "codigo": "230"
       },
       {
         "relacion": "Se prorroga",
         "texto": "para el año 2025, en la forma indicada en el art. 87, por Real Decreto-ley 9/2024, de 23 de diciembre",
         "id": "BOE-A-2024-26915",
-        "fecha": null
+        "fecha": null,
+        "codigo": "401"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [],
   "competencias": {

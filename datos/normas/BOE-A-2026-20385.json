@@ -54,7 +54,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-22",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20385",
     "entrada_en_vigor": null,
     "notas": [],
@@ -70,9 +70,15 @@
         "relacion": "Se deroga",
         "texto": "por Resolución de 2 de octubre de 2026",
         "id": "BOE-A-2026-20527",
-        "fecha": "2026-10-02"
+        "fecha": "2026-10-02",
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambios": [
     {

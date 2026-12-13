@@ -58,7 +58,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-1255",
     "entrada_en_vigor": null,
     "notas": [
@@ -70,21 +70,29 @@
         "relacion": "Se corrigen errores",
         "texto": "por Resolución de 19 de febrero de 2026",
         "id": "BOE-A-2026-4377",
-        "fecha": "2026-02-19"
+        "fecha": "2026-02-19",
+        "codigo": "203"
       },
       {
         "relacion": "Se corrigen errores",
         "texto": "por Resolución de 23 de marzo de 2026",
         "id": "BOE-A-2026-7127",
-        "fecha": "2026-03-23"
+        "fecha": "2026-03-23",
+        "codigo": "203"
       },
       {
         "relacion": "Se modifica",
         "texto": "los anexos I, II, IV y VIII, por Resolución de 16 de junio de 2026",
         "id": "BOE-A-2026-13892",
-        "fecha": "2026-06-16"
+        "fecha": "2026-06-16",
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "cambios_recibidos": [

@@ -65,7 +65,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-13",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-7661",
     "entrada_en_vigor": "Entrada en vigor: 1 de julio de 2025, con las salvedades y efectos señalados en las disposiciones transitoria 7 y final única.",
     "notas": [
@@ -83,9 +83,15 @@
         "relacion": "Se corrigen errores",
         "texto": "en BOE núm. 117, de 15 de mayo de 2025",
         "id": "BOE-A-2025-9480",
-        "fecha": "2025-05-15"
+        "fecha": "2025-05-15",
+        "codigo": "203"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {
