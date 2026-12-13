@@ -229,3 +229,9 @@ def test_temporal_acotado():
     for t in ("Orden por la que se aprueban los presupuestos del ejercicio 2026", "Orden vigente hasta el 5 de mayo",
               "Orden por la que se regula algo durante el año 2026"):
         assert etiquetas.etiquetar(norma(t))["duracion"] == "temporal", t
+
+
+def test_se_aprueban_medidas_no_es_aprobar_un_plan():
+    """«se aprueban medidas urgentes» no es «Aprueba un plan, convenio o modelo» (RDL 6/2023)."""
+    e = etiquetas.etiquetar(norma("Real Decreto-ley por el que se aprueban medidas urgentes en materia de justicia"))
+    assert "aprueba" not in e.get("a", [])

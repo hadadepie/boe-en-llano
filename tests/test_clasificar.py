@@ -134,3 +134,18 @@ def test_clasificar_carpeta_no_repite_llamadas_a_la_ia(tmp_path):
     assert cliente.llamadas == 1
     guardada = json.loads((tmp_path / "BOE-A-2026-00001.json").read_text(encoding="utf-8"))
     assert guardada["tema"] == "Derechos e igualdad" and guardada["clasificacion"]["metodo"] == "ia"
+
+
+def test_monedas_conmemorativas_no_son_movilidad():
+    """«emisión» suelta no es medio ambiente (monedas de Mérida); «emisiones» sí."""
+    n = norma(titulo="Orden por la que se dispone la emisión, acuñación y puesta en circulación de monedas conmemorativas", rango="Orden")
+    assert clasificar.clasificar(n)["tema"] != "Movilidad, energía y medio ambiente"
+    n = norma(titulo="Real Decreto sobre emisiones de gases de efecto invernadero", rango="Real Decreto")
+    assert clasificar.clasificar(n)["tema"] == "Movilidad, energía y medio ambiente"
+
+
+def test_planes_de_estudios_son_educacion():
+    n = norma(titulo="Resolución por la que se publica el Acuerdo sobre planes de estudios de la profesión regulada de Veterinaria",
+              rango="Resolución", materias=["Enseñanza Universitaria", "Planes de estudios", "Profesiones tituladas",
+                         "Títulos académicos y profesionales", "Veterinaria"])
+    assert clasificar.clasificar(n)["tema"] == "Educación, cultura y ciencia"

@@ -66,7 +66,7 @@ PALABRAS_TEMA = {
         "transporte", "ferrocarril", "ferroviari", "aereo", "aeropuerto", "buque",
         "maritim", "navegacion", "carretera", "circulacion vial", "vehiculo",
         "movilidad", "energ", "gas", "gases", "butano", "electric", "petrol", "combustible",
-        "emision", "efecto invernadero", "clima", "medio ambiente", "ambiental",
+        "emisiones", "efecto invernadero", "clima", "medio ambiente", "ambiental",
         "contaminacion", "residuos", "aguas", "hidraulic", "pesca", "pesquer",
         "centros de datos", "telecomunicacion", "inundaciones", "sequias",
     ],
@@ -78,7 +78,7 @@ PALABRAS_TEMA = {
         "asistencia juridica gratuita",
     ],
     "Educación, cultura y ciencia": [
-        "educacion", "ensenanza", "universi", "profesorado", "formacion profesional",
+        "educacion", "ensenanza", "universi", "planes de estudios", "profesorado", "formacion profesional",
         "investigacion", "ciencia", "cientific", "tecnolog", "cultura",
         "patrimonio cultural", "deporte", "curriculo", "becas", "docentes",
     ],

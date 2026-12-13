@@ -49,7 +49,7 @@ ACCIONES = [
     ("crea", "Crea o regula algo nuevo",
      r"por (la|el) que se (regula|establece|crea|aprueba el reglamento|aprueban? las? normas)|^ley (organica )?de "),
     ("modifica", "Modifica otra norma", r"por (la|el) que se (modifica|modifican|adapta)"),
-    ("aprueba", "Aprueba un plan, convenio o modelo", r"convenio|plan (estrategico|nacional|estatal)|modelo|se aprueba"),
+    ("aprueba", "Aprueba un plan, convenio o modelo", r"convenio|plan (estrategico|nacional|estatal)|modelo|se aprueban? (un |el |la |los |las )?(plan|planes|convenio)"),
     ("emergencia", "Menciona una emergencia", r"emergencia|catastrofe|calamidad|\bdana\b|incendio|volcan|inundacion"),
 ]
 RANGOS_JUDICIALES = ("Sentencia", "Providencia", "Auto")
