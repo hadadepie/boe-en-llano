@@ -29,8 +29,9 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
   **Validación**: la autora revisó 106 normas del prototipo (`exploracion_dinero/muestra_etiquetas.csv`): 0 errores
   (cota aproximada ≈3 %). Faltan la cobertura (lo que las reglas no etiquetan) y las reglas ya corregidas; falsos positivos conocidos en «Trata de impuestos o tasas» (195; «tasa» suelta) y
   educación bajó al quitar «Universidad» suelto. Falta probar el desplegable «¿Qué es Social?» a 390 px.
-- También sin publicar: cuadro «El dinero, por tema» en Explorar, banda «Sobre este dato» en 8 notas de método y color
-  naranja `--info` para desplegables que solo informan (`web/estilos.css`).
+- También sin publicar: cuadro «El dinero, por tema» en «La legislatura» (movido desde Explorar en `e4caec76`; en Explorar
+  sigue el filtro «Dinero»), banda «Sobre este dato» en 8 notas de método y color naranja `--info` solo en «Detalle y
+  fuente» y las ayudas de «De un vistazo» (`52c17a86`; el resto de desplegables, color normal) (`web/estilos.css`).
 - `main` y GitHub al día hasta `70589c92` (subido el 09/12/2026; lo posterior, incluido arriba, también está subido). GitHub Pages sigue en `421b5ace`: **sin publicar**
   (lanzar la Action y mirar que pase «Pruebas»; el push no publica). Lo sin publicar incluye: el plazo abierto de un
   decreto-ley con 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; agosto cuenta; base: STC 32/2026; los
@@ -102,7 +103,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   3.879 normas, scripts en `exploracion_titulares/`, sin versionar). Descartadas: dan titulares vagos («Modifica apartado quinto»)
   y el actual ya quita el ruido. Solo se subió el arreglo del corte por palabra (`_cortar`, `b6324897`). Si se retoma: v7 del
   informe `comparacion_v3_v6.md`; borrar la carpeta si no se usa.
-- Pendiente: 54 % de los titulares «Directo» cortados en «…» en las listas de Explorar (a 120 caracteres); la tira de 4 pasos
+- Pendiente: 22 % de los titulares «Directo» cortados en «…» en las listas de Explorar (a 180 caracteres, bajó del 54 %; el resto se corta en cláusula); la tira de 4 pasos
   es casi idéntica en todas las normas del Gobierno. Sin medir: accesibilidad real (lector de pantalla, contraste en oscuro,
   `prefers-reduced-motion`) y uso real (GoatCounter).
 
@@ -110,8 +111,8 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).
 - Decidir 7 (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) de «Analisis R1 y R2.md», y R3.
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
-- Pendientes del color y los bloques nuevos: revisar a 390 px y en oscuro el naranja `--info`, la banda «Sobre este dato» y
-  el cuadro «El dinero, por tema»; partir las 3 notas mixtas (datos «Cuanto más destaca…», legislatura «El tamaño no mide…»,
+- Pendientes del color y los bloques nuevos: revisar a 390 px y en oscuro el naranja `--info` (tras `52c17a86`), la banda
+  «Sobre este dato» y el cuadro «El dinero, por tema» (ahora en La legislatura); partir las 3 notas mixtas (datos «Cuanto más destaca…», legislatura «El tamaño no mide…»,
   umbrales «En naranja…») con visto bueno; decidir si la banda llega a las fichas.
 - Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
   389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
