@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 13/12/2026 (cierre, sesión de simplificación). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 13/12/2026 (cierre, sesión de simplificación y su revisión). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -95,7 +95,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 ### 3 · T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
 - Gráfico de escritorio de «El dinero, por tema» hecho y subido (`c54c0eea`; textos aprobados). Falta lanzar la Action de
-  publicación y verlo en el móvil real (lista D) y en escritorio; «Correcciones» sin entrada para los cambios del 13/12 por la noche.
+  publicación y verlo en el móvil real (lista D) y en escritorio; «Correcciones» ya explica los cambios del 13/12 (sesión de simplificación).
 - Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d). Lo que queda de 1d: G1–G3 en T4 y el resto de 1d, al final (puesto 7).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)

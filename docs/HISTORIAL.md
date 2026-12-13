@@ -10,6 +10,7 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 - Web (`3ddce43b`): Explorar separa «Para toda España» y «Solo en una comunidad» como la portada; los recuentos por tema coinciden.
 - Web (`05a345b5`, `786376ad`): buscador bajo el título de Explorar y lista de normas al principio (la prueba de orden de `test_web.py` se invirtió a propósito).
 - Web (`95c381d4`): `esRutinaria` en `app.js`: norma del Gobierno sin votación, en vigor el día de publicación y sin nada después, muestra la frase de decisión en vez de la tira de 4 pasos.
+- Cierre (`d889d261`, `07519235`): `revisor` halló 2 fallos en `esRutinaria` (ignoraba notas, «después» o entrada en vigor que la tira sí cuenta, y dejaba pasar normas sin `fecha_vigencia`); ahora exige `fecha_vigencia === fecha` y nada más, como `tiraEnLinea`. Entradas en «Correcciones» (mejora y corrección del 13/12). Pytest 519 ok; a 390 px y en oscuro sin desbordes ni errores de consola. Sin Node local: pruebas JS sin pasar.
 
 ## Hecho el 13/12/2026 (cierre): legibilidad móvil y reglas de clasificación
 
