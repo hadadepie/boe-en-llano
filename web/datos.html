@@ -92,12 +92,46 @@
       <button type="submit">Buscar</button>
     </form>
     <nav class="indice-pagina" aria-label="En esta página">
+      <a href="#normas">Todas las normas</a>
       <a href="#t-vistazo">La semana de un vistazo</a>
       <a href="#t-mosaico">Por tema</a>
       <a href="#t-piezas">La semana en datos</a>
       <a href="#t-dias">Qué se publica cada día</a>
-      <a href="#normas">Todas las normas</a>
     </nav>
+
+    <section class="bloque-periodico" aria-labelledby="normas">
+      <h2 id="normas" class="titulillo">Todas las normas de la semana</h2>
+      <form class="filtros" id="filtros" aria-label="Filtros de la lista">
+        <details class="filtros-caja" id="filtros-caja">
+          <summary>Filtrar <span id="filtros-activos"></span></summary>
+          <div class="filtros-campos">
+            <label>Día <select id="f-fecha"></select></label>
+            <label>Tema <select id="f-tema"></select></label>
+            <label>A quién afecta <select id="f-impacto"></select></label>
+            <label>Ámbito <select id="f-ambito"></select></label>
+            <label>¿Se votó? <select id="f-decision"></select></label>
+            <details class="filtros-dv" id="filtros-dv">
+              <summary>Filtrar «De un vistazo» (clasificado por reglas, no por IA)</summary>
+              <div class="filtros-dv-campos">
+                <label>Dinero <select id="f-dinero"></select></label>
+                <label>Qué hace <select id="f-accion"></select></label>
+                <label>A quién llega <select id="f-colectivo"></select></label>
+                <label>Social <select id="f-social"></select></label>
+              </div>
+            </details>
+            <button type="reset" class="boton-secundario">Quitar filtros</button>
+          </div>
+        </details>
+      </form>
+      <details class="nota-se-voto">
+        <summary>Qué significa «¿Se votó?»</summary>
+        <p class="nota">«¿Se votó?» dice si la norma pasó por una votación de las Cortes, no si es válida: un real decreto, una orden o una resolución valen sin votarse, porque la ley permite al Gobierno y a los ministerios aprobarlos. Solo las leyes y la convalidación de los reales decretos-ley se votan. Las fechas de cada norma (aprobación, publicación y entrada en vigor) están en su ficha.</p>
+      </details>
+      <p id="contador" class="contador" aria-live="polite"></p>
+      <ol id="lista" class="lista"></ol>
+      <button type="button" id="ver-normas" class="ver-todos ver-normas" aria-controls="lista" hidden></button>
+      <p class="como-calcula"><a href="como.html#clasificacion">Cómo se calcula</a></p>
+    </section>
 
     <section class="bloque-periodico" aria-labelledby="t-vistazo">
       <h2 id="t-vistazo" class="titulillo">La semana de un vistazo</h2>
@@ -151,40 +185,6 @@
         <p class="como-calcula"><a href="como.html#portada">Cómo se calcula</a></p>
         <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, legislación consolidada</a> y <a href="https://www.congreso.es/es/opendata/votaciones">Congreso, votaciones</a>, datos abiertos.</p>
       </details>
-    </section>
-
-    <section class="bloque-periodico" aria-labelledby="normas">
-      <h2 id="normas" class="titulillo">Todas las normas de la semana</h2>
-      <form class="filtros" id="filtros" aria-label="Filtros de la lista">
-        <details class="filtros-caja" id="filtros-caja">
-          <summary>Filtrar <span id="filtros-activos"></span></summary>
-          <div class="filtros-campos">
-            <label>Día <select id="f-fecha"></select></label>
-            <label>Tema <select id="f-tema"></select></label>
-            <label>A quién afecta <select id="f-impacto"></select></label>
-            <label>Ámbito <select id="f-ambito"></select></label>
-            <label>¿Se votó? <select id="f-decision"></select></label>
-            <details class="filtros-dv" id="filtros-dv">
-              <summary>Filtrar «De un vistazo» (clasificado por reglas, no por IA)</summary>
-              <div class="filtros-dv-campos">
-                <label>Dinero <select id="f-dinero"></select></label>
-                <label>Qué hace <select id="f-accion"></select></label>
-                <label>A quién llega <select id="f-colectivo"></select></label>
-                <label>Social <select id="f-social"></select></label>
-              </div>
-            </details>
-            <button type="reset" class="boton-secundario">Quitar filtros</button>
-          </div>
-        </details>
-      </form>
-      <details class="nota-se-voto">
-        <summary>Qué significa «¿Se votó?»</summary>
-        <p class="nota">«¿Se votó?» dice si la norma pasó por una votación de las Cortes, no si es válida: un real decreto, una orden o una resolución valen sin votarse, porque la ley permite al Gobierno y a los ministerios aprobarlos. Solo las leyes y la convalidación de los reales decretos-ley se votan. Las fechas de cada norma (aprobación, publicación y entrada en vigor) están en su ficha.</p>
-      </details>
-      <p id="contador" class="contador" aria-live="polite"></p>
-      <ol id="lista" class="lista"></ol>
-      <button type="button" id="ver-normas" class="ver-todos ver-normas" aria-controls="lista" hidden></button>
-      <p class="como-calcula"><a href="como.html#clasificacion">Cómo se calcula</a></p>
     </section>
   </main>
 

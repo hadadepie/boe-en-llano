@@ -687,7 +687,7 @@ def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
     assert f'id="{salto}"' in html
     assert 'class="no-dice"' not in html  # los dos de la portada solo repetían la línea del pie (08/12/2026)
     datos = (WEB / "datos.html").read_text(encoding="utf-8")
-    assert "t-seguimiento" not in html and datos.index('id="t-seguimiento"') < datos.index('id="normas"')
+    assert "t-seguimiento" not in html and datos.index('id="normas"') < datos.index('id="t-seguimiento"')
     js = (WEB / "portada.js").read_text(encoding="utf-8")
     assert '$("buscador").hidden = false' in js
 
