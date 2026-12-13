@@ -157,7 +157,7 @@ function pintarComparacion(D) {
     el("tbody", {}, ...filas.map(([c, x]) => fila(c, x))),
     el("tfoot", {}, fila("00", D.comunidades["00"], true)));
   $("cc-comparar-nota").textContent =
-    `Euros por habitante. * Presupuesto de ${AP} prorrogado. † Presupuesto de ${AL} prorrogado.`;
+    `Euros (€) por habitante. * Presupuesto de ${AP} prorrogado. † Presupuesto de ${AL} prorrogado.`;
   graficoComparacion(D);
 }
 
@@ -202,6 +202,9 @@ function ccBarras(clave, lienzo, etiquetas, series, unidad, extra = {}) {
 
 function graficosComunidad(D, C, ingresos) {
   const AP = D.año_presupuesto, AL = D.año_liquidacion, pl = C.presupuestado[AL], g = C.gastado[AL];
+  $("cc-unidad-ingresos").textContent = `Millones de euros, ${AP} (presupuesto).`;
+  $("cc-unidad-politicas").textContent = `Millones de euros, ${AL} (presupuestado y gastado).`;
+  $("cc-unidad-capitulos").textContent = `Millones de euros, ${AL} (presupuesto inicial y gastado).`;
   ccBarras("cc-ingresos", $("grafico-cc-ingresos"), ingresos.map((x) => x.nombre),
     [{ nombre: `Previsto para ${AP}`, datos: ingresos.map((x) => x.previsto), color: "--s1" }], "millones de euros");
 

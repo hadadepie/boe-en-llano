@@ -29,7 +29,7 @@
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=4e42bbfd59" defer></script>
   <script src="informe.js?v=57aa8d732f" defer></script>
-  <script src="comunidades.js?v=55b788ca6f" defer></script>
+  <script src="comunidades.js?v=f41fc15e6d" defer></script>
   <script src="dinero.js?v=cafc91dba7" defer></script>
 </head>
 <body>
@@ -101,7 +101,7 @@
       <summary>Detalle y fuente: año a año y normas</summary>
       <p id="lectura-sin-presupuestos" class="lectura"></p>
       <p class="nota">Si la ley de Presupuestos de un año no se aprueba a tiempo, se <span data-termino="prórroga presupuestaria">prorrogan solos</span> los del año anterior (artículo 134.4 de la Constitución). Para gastar en algo que el presupuesto no prevé se aprueba un <span data-termino="crédito extraordinario"><em>crédito extraordinario</em></span>; si lo previsto no basta, un <span data-termino="suplemento de crédito"><em>suplemento de crédito</em></span>.</p>
-      <h3 class="subtitulo-grafico">Decretos-ley que aprueban gasto nuevo, por año</h3>
+      <h3 class="subtitulo-grafico">Número de reales decretos-ley que aprueban gasto nuevo, por año</h3>
       <div class="grafico grafico-creditos"><canvas id="grafico-creditos" role="img" aria-label="Barras apiladas por año con los reales decretos-ley que conceden créditos extraordinarios o suplementos de crédito y los que no"></canvas></div>
       <details class="tabla-datos">
         <summary id="resumen-creditos">Ver las normas que conceden créditos</summary>
@@ -153,6 +153,7 @@
       <h3>¿De cuánto dispone?</h3>
       <p id="cc-dispone"></p>
       <div class="grafico grafico-cc-ingresos"><canvas id="grafico-cc-ingresos" role="img" aria-label="Barras horizontales: de dónde salen los ingresos previstos de la comunidad elegida, en millones de euros. Las cifras están en la tabla «Ver las cifras»."></canvas></div>
+      <p id="cc-unidad-ingresos" class="nota"></p>
       <details class="tabla-datos">
         <summary>Ver las cifras</summary>
         <div class="desplazable"><table id="tabla-cc-ingresos" class="tabla-legislatura"></table></div>
@@ -160,6 +161,7 @@
       <h3>¿A qué lo dedica?</h3>
       <p id="cc-dedica"></p>
       <div class="grafico grafico-cc-politicas"><canvas id="grafico-cc-politicas" role="img" aria-label="Barras horizontales por política de gasto: lo presupuestado y lo gastado de verdad, en millones de euros. Las cifras están en la tabla «Ver las cifras de todas las políticas»."></canvas></div>
+      <p id="cc-unidad-politicas" class="nota"></p>
       <details class="tabla-datos">
         <summary>Ver las cifras de todas las políticas</summary>
         <div class="desplazable"><table id="tabla-cc-politicas" class="tabla-legislatura"></table></div>
@@ -167,6 +169,7 @@
       <h3>¿Cuánto gastó de verdad?</h3>
       <p id="cc-gasto"></p>
       <div class="grafico grafico-cc-capitulos"><canvas id="grafico-cc-capitulos" role="img" aria-label="Barras horizontales por tipo de gasto: presupuesto inicial y gastado de verdad, en millones de euros. Las cifras están en la tabla «Ver las cifras»."></canvas></div>
+      <p id="cc-unidad-capitulos" class="nota"></p>
       <details class="tabla-datos">
         <summary>Ver las cifras</summary>
         <div class="desplazable"><table id="tabla-cc-capitulos" class="tabla-legislatura"></table></div>
@@ -189,7 +192,7 @@
         <button type="button" id="cc-vista-95" aria-pressed="false">Deuda</button>
       </div>
       <div class="grafico grafico-cc-comparar"><canvas id="grafico-cc-comparar" role="img" aria-label="Barras horizontales ordenadas: euros por habitante presupuestados en la política elegida en cada comunidad, con la media de las 17. Las cifras están en la tabla «Ver las cifras de las 17»."></canvas></div>
-      <p class="nota">En azul, la comunidad elegida arriba; en oscuro, la media de las 17.</p>
+      <p class="nota">Euros (€) por habitante. En azul, la comunidad elegida arriba; en oscuro, la media de las 17.</p>
       <details class="tabla-datos">
         <summary>Ver las cifras de las 17</summary>
         <div class="desplazable"><table id="tabla-cc-comparar" class="tabla-legislatura"></table></div>
