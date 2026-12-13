@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 13/12/2026 (cierre de la noche). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 13/12/2026 (cierre). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -79,7 +79,7 @@ Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, 
 Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
 ### 1 · T3 · Web publicada en el móvil real — lo hace la autora
-- Publicada el 13/12/2026. Mirar que «Pruebas» pasó en la Action (incluidas las pruebas JS, nunca ejecutadas antes).
+- Lanzar la Action de publicación (reclasificación del 13/12 y cambios móviles: «Afecta a…» primero, una pastilla por tarjeta, filtros plegados en Explorar, recorrido en renglones) y mirar que «Pruebas» pasó en la Action (incluidas las pruebas JS, nunca ejecutadas antes).
 - Móvil real, a 390 px y en oscuro: «Detalle y fuente» en azul y el naranja solo en la banda «Sobre este dato» y las ayudas de «De un vistazo»;
   cuadro «El dinero, por tema» en La legislatura; titulares de 180 caracteres en las filas; desplegable «¿Qué es Social?»; la guía:
   selector de nivel en ocre/magenta/verde azulado (G4), «No dice:» en naranja, «El dinero, por tema» en lista plegable (≤640 px) y gráfico apilado (escritorio), carril «Real decreto u orden» con «sin votación» (G5), cuadrados en grupos de 10 y «hasta el 7 de diciembre de 2026» (G6), «en dos imágenes» (G7).

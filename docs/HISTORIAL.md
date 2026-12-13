@@ -3,6 +3,13 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026 (cierre): legibilidad móvil y reglas de clasificación
+
+- Web (`02d21236`): recorrido en renglones a ≤600 px sin «…»; pastillas sin borde ni forma de botón; «Afecta a…» primero con cuadradito del mosaico (cabecera de ficha, portada y Explorar); una pastilla por tarjeta en listas, sin repetir el tema; en Explorar, filtros tras «Filtrar (N activos)» en ≤640 px y nota «¿Se votó?» plegada.
+- Reglas (`35511858`, `4430cea9`): «emision» → «emisiones» (Movilidad); «planes de estudios» en Educación; «moneda» y «acunacion» en Impuestos y dinero; «Aprueba un plan» exige «se aprueba(n) plan/planes/convenio». Tabaco (Directo + «Obliga a un sector») se deja y se explica en Correcciones (`ecf58e87`). RDL 6/2023 sigue en «Trabajo y empleo» (norma multitema, limitación del sistema de puntos).
+- Datos reclasificados (`e0290ad3`, 542 normas; 45 órdenes de monedas pasan a «Impuestos y dinero»; «Aprueba un plan…» baja de ~860 a ~76 coincidencias). Todo subido a `origin/main`.
+
+
 ## Hecho el 13/12/2026 (noche): ideas de la autora, dinero por tema en móvil y escritorio
 
 - «No dice:» en naranja `--info` (`c8a14efd`). Selector de nivel de «¿Quién decide qué?» con colores propios: ocre, magenta y verde azulado, con versión oscura (mismo commit).
