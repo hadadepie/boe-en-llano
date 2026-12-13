@@ -3,6 +3,18 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026 (tarde): azul en «Detalle y fuente», gráficos G4–G7 y congreso.es
+
+- «Detalle y fuente» vuelve a azul (color de acento, también el contorno de foco); el naranja `--info` queda en la banda «Sobre este dato» y las ayudas de «De un vistazo» (`1c689a87`).
+- Gráficos de «Cómo leer» G4–G7 (backlog 1d):
+  - G4: selector de nivel de «¿Quién decide qué?» en tinta neutra (`.nivel-*`; antes repetía los colores morado, verde y gris de los papeles) (`4a497c75`).
+  - G5: carril «Real decreto u orden» de «Ley o decreto-ley» con tres columnas y hueco «sin votación» alineado con la columna del voto (`c38f3dac`).
+  - G6: cuadrados de leyes y decretos-ley en grupos de 10 y subtítulo «En la XV legislatura, hasta el 7 de diciembre de 2026», leído de `informe.json` (`b6aa6dee`, `49d438a8`).
+  - G7: título «Cómo funciona, en dos imágenes» (`20c2a5be`).
+  - Los textos nuevos los aprobó la autora antes de escribirlos.
+  - Pruebas: `tests/test_web.py` pasa; la suite completa pasó tras G4 (516 pasadas). No se ha visto a 390 px.
+- congreso.es sigue devolviendo 403 (Akamai) el 13/12/2026 en `/es/opendata/votaciones`, `/opendata` y `/webpublica/opendata/votaciones/Leg15/`. datos.gob.es devuelve un desafío anti-bot (Incapsula). No se salta el bloqueo. La última descarga buena es de finales de noviembre (votaciones de leyes guardadas el 26/11). Vía abierta: escribir a webmaster@congreso.es (lo envía la autora).
+
 ## Hecho el 13/12/2026
 
 Ajustes de la tarde (subidos, sin publicar): (a) el naranja `--info` queda solo para «Detalle y fuente» y las ayudas de «De un vistazo» (`.detalle-fuente`, `.dv-ayuda`, `.dv-motivos`, `.info-plegable`, `52c17a86`); el resto de desplegables vuelve al color normal, porque los «Modifica…» no debían ser naranja. (b) `MAX_TITULAR_CORTO` sube de 120 a 180 caracteres en `boe/resumir.py` (`b8e4210e`): los titulares «Directo» cortados con «…» pasan de 483 de 902 (53,5 %) a 200 de 902 (22,2 %); buscar.json crece de 601 a 736 KB sin comprimir; 4 expectativas de `tests/test_resumir.py` actualizadas. (c) El cuadro «El dinero, por tema» pasa de Explorar a «La legislatura», entre «Quién decidió» y «Cuándo entran en vigor» (`e4caec76`, `web/legislatura.html`, `pintarDineroPorTema`); en Explorar sigue el filtro «Dinero». «Cómo se ha hecho» y «Correcciones» actualizados.

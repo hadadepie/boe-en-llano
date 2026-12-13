@@ -32,6 +32,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - También sin publicar: cuadro «El dinero, por tema» en «La legislatura» (movido desde Explorar en `e4caec76`; en Explorar
   sigue el filtro «Dinero»), banda «Sobre este dato» en 8 notas de método y color naranja `--info` solo en «Detalle y
   fuente» y las ayudas de «De un vistazo» (`52c17a86`; el resto de desplegables, color normal) (`web/estilos.css`).
+- Sin subir a `origin/main`: 7 commits locales, `723378c8` y después `1c689a87`, `4a497c75`, `c38f3dac`, `b6aa6dee`, `49d438a8`, `20c2a5be` (el push no publica; el commit de docs de hoy va aparte).
 - `main` y GitHub al día hasta `70589c92` (subido el 09/12/2026; lo posterior, incluido arriba, también está subido). GitHub Pages sigue en `421b5ace`: **sin publicar**
   (lanzar la Action y mirar que pase «Pruebas»; el push no publica). Lo sin publicar incluye: el plazo abierto de un
   decreto-ley con 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; agosto cuenta; base: STC 32/2026; los
@@ -86,11 +87,12 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 ### 2 · Correcciones de datos y textos — no depende de T3
 - Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
   regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
+- 13/12: congreso.es sigue en 403 (Akamai, todas las rutas); pendiente que la autora escriba a webmaster@congreso.es.
 - Después, lo de «Pendientes de corrección». Textos, con visto bueno.
 
 ### 3 · T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
-- Primera tanda (esta, en este puesto): gráficos de «Cómo leer» G4–G7 (backlog 1d). El resto de 1d, al final (puesto 7).
+- Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d). Lo que queda de 1d: G1–G3 en T4 y el resto de 1d, al final (puesto 7).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
 - Etiquetas (13/12, revisión de la autora): idea de etiqueta/colectivo «Juego» (tragaperras y similares; hoy no la cubre
