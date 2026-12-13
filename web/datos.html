@@ -28,7 +28,7 @@
   <script src="menu.js?v=6bb0b80657" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=844b07e870" defer></script>
-  <script src="explorar.js?v=45d0d7679b" defer></script>
+  <script src="explorar.js?v=ba1631776f" defer></script>
 </head>
 <body>
   <a class="saltar" href="#datos">Saltar a los datos</a>
@@ -104,7 +104,13 @@
       <h2 id="t-mosaico" class="titulillo">Las normas de la semana, por tema</h2>
       <p class="nota">Cada cuadrado es una norma, agrupada por tema. Cuanto más destaca el cuadrado, a más gente afecta. Pulsa uno para leer su ficha.</p>
       <ul id="mosaico-leyenda" class="mosaico-leyenda"></ul>
+      <h3 id="mosaico-estatal-titulo" class="mosaico-subtitulo" hidden>Para toda España</h3>
       <div id="mosaico" class="mosaico"></div>
+      <div id="mosaico-autonomico" class="mosaico-autonomico" hidden>
+        <h3 class="mosaico-subtitulo">Solo en una comunidad</h3>
+        <p class="ayuda">Normas de parlamentos autonómicos que el BOE también publica. Solo valen en su comunidad.</p>
+        <div id="mosaico-ccaa" class="mosaico"></div>
+      </div>
       <p id="mosaico-pista" class="mosaico-pista" aria-live="polite"></p>
       <p class="como-calcula"><a href="como.html#clasificacion">Cómo se calcula</a></p>
     </section>

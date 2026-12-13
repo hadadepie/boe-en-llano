@@ -724,6 +724,8 @@ def test_el_mosaico_es_uno_solo_y_explorar_no_repite_los_cuadrados():
         assert "pintarMosaicoPorTema(" in js and "mosaico-teselas" not in js, script
     assert "embudo-cuadro" not in explorar and "Pasa el ratón" not in explorar
     assert "Toca un cuadrado para ver de qué trata." in explorar
+    # Los recuentos por tema coinciden con la portada: las normas de una sola comunidad van aparte en las dos.
+    assert "pintarMosaicoPorComunidad(" in explorar and 'id="mosaico-ccaa"' in (WEB / "datos.html").read_text(encoding="utf-8")
     datos = (WEB / "datos.html").read_text(encoding="utf-8")
     assert re.search(r'<form class="menu-buscador buscador-lista" action="index.html" method="get"', datos)
     assert 'id="ver-normas"' in datos and "const NORMAS_A_LA_VISTA = 10;" in explorar

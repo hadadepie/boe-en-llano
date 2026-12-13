@@ -68,7 +68,13 @@ function pintarMosaico(normas) {
   $("mosaico-seccion").hidden = normas.length === 0;
   $("t-mosaico").textContent = `Las ${normas.length} normas de la semana, por tema`;
   $("mosaico-pista").textContent = "Toca un cuadrado para ver de qué trata.";
-  pintarMosaicoPorTema(normas, { contenedor: $("mosaico"), leyenda: $("mosaico-leyenda"), pista: $("mosaico-pista") });
+  // Igual que la portada: las normas de una sola comunidad van aparte, para que los recuentos por tema coincidan.
+  const autonomicas = normas.filter(esAutonomica);
+  const estatales = normas.filter((n) => !esAutonomica(n));
+  $("mosaico-estatal-titulo").hidden = !autonomicas.length || !estatales.length;
+  $("mosaico-autonomico").hidden = !autonomicas.length;
+  pintarMosaicoPorTema(estatales, { contenedor: $("mosaico"), leyenda: $("mosaico-leyenda"), pista: $("mosaico-pista"), nivel: autonomicas.length ? "h4" : "h3" });
+  pintarMosaicoPorComunidad(autonomicas, { contenedor: $("mosaico-ccaa"), pista: $("mosaico-pista"), nivel: "h4" });
 }
 
 // ---------- La semana en datos ----------
