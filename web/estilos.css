@@ -1072,3 +1072,7 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
 .cambio-norma > summary:focus-visible, .hecho-lista summary:focus-visible, .mas-detalle > summary:focus-visible,
 .detalle-fuente > summary:focus-visible, .decide-vias summary:focus-visible, .dv-ayuda summary:focus-visible,
 .dv-motivos summary:focus-visible, .info-plegable > summary:focus-visible { outline: 3px solid var(--info); outline-offset: 2px; }
+
+/* Banda «Sobre este dato»: explica el dato (método, fuente), no es la información en sí */
+.sobre-el-dato { background: var(--info-suave); border-left: 4px solid var(--info); border-radius: var(--radio); padding: 10px 12px; margin: 8px 0; color: var(--tinta-2); font-size: .9rem; }
+.sobre-el-dato-rotulo { display: block; font-size: .8rem; font-weight: 700; color: var(--info); margin-bottom: 2px; }
