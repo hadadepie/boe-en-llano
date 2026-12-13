@@ -126,6 +126,31 @@ h3 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
 .tabla-dinero-tema thead th:first-child, .tabla-dinero-tema tbody th { text-align: left; font-weight: 400; }
 .tabla-dinero-tema td { text-align: right; font-variant-numeric: tabular-nums; }
 .tabla-dinero-tema tfoot th, .tabla-dinero-tema tfoot td { font-weight: 700; }
+.dinero-movil { display: none; }
+.dinero-movil .leyenda-dinero { font-size: .8rem; color: var(--tinta-2); margin: 0 0 10px; }
+.mz { border: 1px solid var(--borde); border-radius: 12px; margin: 0 0 8px; padding: 0 12px; }
+.mz summary { list-style: none; cursor: pointer; padding: 10px 0; }
+.mz summary::-webkit-details-marker { display: none; }
+.mz summary:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; border-radius: 6px; }
+.mz .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.mz .cab b { font-size: 1.05rem; }
+.mz .cab .n { font-size: 1.2rem; }
+.mz .cab::after { content: "▾"; color: var(--tinta-2); margin-left: 6px; }
+.mz[open] .cab::after { content: "▴"; }
+.mz .n { font-variant-numeric: tabular-nums; font-weight: 600; }
+.mz .apil-marco { margin-top: 6px; }
+.mz .apil { display: flex; height: 6px; border-radius: 3px; overflow: hidden; background: var(--linea); gap: 1px; }
+.mz .apil i { display: block; height: 100%; }
+.mz .lin { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; font-size: .88rem; align-items: center; padding: 2px 0 10px; }
+.mz .barra { grid-column: 1 / -1; height: 5px; border-radius: 3px; background: var(--acento-suave); margin-bottom: 4px; }
+.mz .barra i { display: block; height: 100%; border-radius: 3px; background: var(--acento); }
+.mz .normas-tema { color: var(--tinta-2); }
+.dinero-movil .pt { display: inline-block; width: .7em; height: .7em; border-radius: 2px; margin-right: 6px; }
+.dinero-movil .c0 { background: var(--s1); } .dinero-movil .c1 { background: var(--s2); } .dinero-movil .c2 { background: var(--s7); } .dinero-movil .c3 { background: var(--s3); }
+@media (max-width: 640px) {
+  .dinero-escritorio { display: none; }
+  .dinero-movil { display: block; }
+}
 .lectura {font-size: 1.05rem; font-weight: 500; margin: 2px 0 8px; max-width: 75ch; }
 
 /* ---------- Filtros, lista y ficha ---------- */

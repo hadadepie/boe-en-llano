@@ -23,13 +23,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=d7e13433c5">
+  <link rel="stylesheet" href="estilos.css?v=dd1a006d62">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="menu.js?v=6bb0b80657" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=271624f6be" defer></script>
   <script src="informe.js?v=57aa8d732f" defer></script>
-  <script src="legislatura.js?v=de5029e0ea" defer></script>
+  <script src="legislatura.js?v=2f6d5e79f7" defer></script>
 </head>
 <body>
   <a class="saltar" href="#informe">Saltar a la legislatura</a>
@@ -129,9 +129,10 @@
       <h2 id="t-dinero-tema" class="titulillo">El dinero, por tema</h2>
       <p class="lectura">Cuántas normas, desde agosto de 2023, conceden dinero, recaudan, fijan presupuesto o pagos, según su tema.</p>
       <div class="sobre-el-dato"><span class="sobre-el-dato-rotulo">Sobre este dato</span>Clasificado por reglas sobre el título, no por IA; orientativo.</div>
-      <div class="desplazable">
+      <div class="desplazable dinero-escritorio">
         <table id="tabla-dinero-tema" class="tabla-dinero-tema"></table>
       </div>
+      <div id="lista-dinero-tema" class="dinero-movil"></div>
     </section>
 
     <section id="vigencia" class="bloque-periodico" aria-labelledby="t-vigencia" hidden>

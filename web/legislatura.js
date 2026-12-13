@@ -854,6 +854,33 @@ async function pintarDineroPorTema() {
       ...d.columnas.map((c) => el("td", { texto: miles(total(c)) })),
       el("td", { texto: miles(d.filas.reduce((s, f) => s + suma(f), 0)) }),
       el("td", { texto: miles(d.normas) }))));
+  // Vista de móvil (<=640 px): lista plegable, una por tema; la barra apilada se mide contra el mayor total con dinero
+  const maxTotal = Math.max(1, ...d.filas.map(suma));
+  const punto = (k) => el("span", { clase: `pt c${k}`, "aria-hidden": "true" });
+  $("lista-dinero-tema").replaceChildren(
+    el("p", { clase: "leyenda-dinero" }, ...d.columnas.flatMap((c, k) => [k ? " · " : null, punto(k), leyenda[c] || c])),
+    ...d.filas.map((f) => {
+      const t = suma(f);
+      const apil = el("div", { clase: "apil-marco", "aria-hidden": "true" });
+      const interior = el("div", { clase: "apil" });
+      interior.style.width = `${t / maxTotal * 100}%`;
+      for (const [k, c] of d.columnas.entries()) {
+        const seg = el("i", { clase: `c${k}` });
+        seg.style.width = `${(f.celdas[c] || 0) / (t || 1) * 100}%`;
+        interior.append(seg);
+      }
+      apil.append(interior);
+      return el("details", { clase: "mz" },
+        el("summary", {}, el("div", { clase: "cab" }, el("b", { texto: f.tema }), el("span", { clase: "n", texto: miles(t) })), apil),
+        el("div", { clase: "lin" },
+          ...d.columnas.flatMap((c, k) => {
+            const n = f.celdas[c] || 0;
+            const barra = el("span", { clase: "barra", "aria-hidden": "true" }, el("i"));
+            barra.firstChild.style.width = `${n / maximo * 100}%`;
+            return [el("span", {}, punto(k), leyenda[c] || c), el("span", { clase: "n", texto: miles(n) }), barra];
+          }),
+          el("span", { clase: "normas-tema", texto: "Normas del tema" }), el("span", { clase: "n", texto: miles(f.total) })));
+    }));
   seccion.hidden = false;
 }
 
