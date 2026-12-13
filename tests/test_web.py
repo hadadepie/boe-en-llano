@@ -993,3 +993,7 @@ def test_la_leyenda_de_un_vistazo_conoce_todos_los_codigos_de_las_semanas():
             for eje, valores in (("a", e["a"]), ("d", [e["d"]]), ("c", e["c"]), ("e", [e["e"]]), ("u", [e["u"]])):
                 desconocidos |= {(eje, v) for v in valores if v not in leyenda[eje]}
     assert not desconocidos, desconocidos
+
+
+def test_explorar_tiene_la_tabla_de_dinero_por_tema():
+    assert 'id="tabla-dinero-tema"' in (WEB / "datos.html").read_text(encoding="utf-8")

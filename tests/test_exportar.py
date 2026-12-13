@@ -718,3 +718,23 @@ def test_partir_lleva_los_encargos_al_indice():
     resumen = {"plazos": 1, "filas": []}
     assert exportar.partir({**_datos_partir(), "encargos": resumen})["indice.json"]["encargos"] == resumen
     assert "encargos" not in exportar.partir(_datos_partir())["indice.json"]
+
+
+def test_dinero_por_tema_suma_lo_mismo_que_las_etiquetas():
+    temas = ["A", "B"]
+    normas = [
+        {"tema": "A", "etiquetas": {"d": "concede"}},
+        {"tema": "A", "etiquetas": {"d": "nada"}},
+        {"tema": "A", "etiquetas": None},
+        {"tema": "B", "etiquetas": {"d": "recauda"}},
+        {"tema": "B", "etiquetas": {"d": "recauda"}},
+        {"tema": "otro", "etiquetas": {"d": "pagos"}},
+    ]
+    r = exportar.dinero_por_tema({"temas": temas, "normas": normas})
+    assert r["columnas"] == ["concede", "recauda", "presupuesto", "pagos"]
+    assert r["normas"] == 5
+    por_tema = {f["tema"]: f for f in r["filas"]}
+    assert por_tema["A"]["total"] == 3 and por_tema["A"]["celdas"]["concede"] == 1
+    assert por_tema["B"]["celdas"]["recauda"] == 2
+    con_dinero = sum(1 for n in normas[:5] if (n["etiquetas"] or {}).get("d") not in (None, "nada"))
+    assert sum(sum(f["celdas"].values()) for f in r["filas"]) == con_dinero

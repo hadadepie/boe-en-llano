@@ -119,7 +119,14 @@ h3 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
 .tabla-datos th, .tabla-datos td { padding: 4px 10px; border-bottom: 1px solid var(--linea); text-align: right; white-space: nowrap; }
 .tabla-datos th:first-child, .tabla-datos td:first-child { text-align: left; }
 
-.lectura { font-size: 1.05rem; font-weight: 500; margin: 2px 0 8px; max-width: 75ch; }
+.tabla-dinero-tema { border-collapse: collapse; font-size: .92rem; min-width: 560px; width: 100%; }
+.tabla-dinero-tema caption { text-align: left; font-size: .85rem; padding-bottom: 4px; }
+.tabla-dinero-tema th, .tabla-dinero-tema td { padding: 5px 8px; border-bottom: 1px solid var(--linea); }
+.tabla-dinero-tema thead th { text-align: right; vertical-align: bottom; }
+.tabla-dinero-tema thead th:first-child, .tabla-dinero-tema tbody th { text-align: left; font-weight: 400; }
+.tabla-dinero-tema td { text-align: right; font-variant-numeric: tabular-nums; }
+.tabla-dinero-tema tfoot th, .tabla-dinero-tema tfoot td { font-weight: 700; }
+.lectura {font-size: 1.05rem; font-weight: 500; margin: 2px 0 8px; max-width: 75ch; }
 
 /* ---------- Filtros, lista y ficha ---------- */
 .filtros { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; margin: 10px 0 8px; }

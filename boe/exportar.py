@@ -1086,6 +1086,24 @@ def indice_busqueda(datos):
 CAMPOS_EDICION_INDICE = ("id", "etiqueta", "desde", "hasta", "en_curso")
 
 
+def dinero_por_tema(datos):
+    """Cuántas normas de cada tema mueven dinero (etiqueta de dinero distinta de «nada»), de todas las guardadas.
+    Parte de las normas ya construidas, con las etiquetas compactas (clave «d»)."""
+    columnas = [c for c in etiquetas_boe.DINERO if c != "nada"]
+    cuentas = {t: dict.fromkeys(columnas, 0) for t in datos.get("temas") or []}
+    totales = dict.fromkeys(cuentas, 0)
+    for n in datos["normas"]:
+        t = n.get("tema")
+        if t not in cuentas:
+            continue
+        totales[t] += 1
+        d = (n.get("etiquetas") or {}).get("d")
+        if d in cuentas[t]:
+            cuentas[t][d] += 1
+    filas = [{"tema": t, "total": totales[t], "celdas": cuentas[t]} for t in cuentas]
+    return {"columnas": columnas, "filas": filas, "normas": sum(totales.values())}
+
+
 def partir(datos):
     """{ruta dentro de web/datos/: contenido} a partir de lo que devuelve construir()."""
     archivos = {}
@@ -1107,6 +1125,7 @@ def partir(datos):
     indice["num_normas"] = len(datos["normas"])
     if datos.get("informe"):
         indice["cifras_legislatura"] = cifras_portada(datos["informe"])
+    indice["dinero_por_tema"] = dinero_por_tema(datos)
     archivos["indice.json"] = indice
     archivos["buscar.json"] = indice_busqueda(datos)
     archivos["etiquetas.json"] = etiquetas_boe.leyenda()  # código → texto de «De un vistazo»
