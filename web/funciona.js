@@ -71,7 +71,7 @@ function funcionaPintarLey(caja) {
     '<h2 id="v-orden" class="vistazo-pregunta">Ley o decreto-ley: ¿se vota antes o después?</h2>' +
     '<p class="vistazo-idea">Una ley se vota antes de entrar en vigor. Un decreto-ley entra en vigor primero y se vota después.</p>' +
     `<div class="fn-carriles">${ley}${decretoLey}${decreto}</div>` +
-    '<p class="fn-leyenda"><i class="g" aria-hidden="true"></i>Se propone o aprueba el Gobierno<i class="c" aria-hidden="true"></i>Se vota<i class="q" aria-hidden="true"></i>Entra en vigor (BOE)</p>';
+    '<p class="fn-leyenda"><i class="g" aria-hidden="true"></i>Lo propone el Gobierno o un grupo; lo aprueba el Gobierno<i class="c" aria-hidden="true"></i>Se vota<i class="q" aria-hidden="true"></i>Entra en vigor (BOE)</p>';
 }
 
 document.querySelectorAll(".funciona-elige").forEach(funcionaPintarElige);

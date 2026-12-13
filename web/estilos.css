@@ -671,10 +671,10 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 
 /* Guía: esquemas de quién es quién (HTML y CSS, sin JS). Color por papel: --rol. */
 .rol-ciudadania { --rol: var(--tinta-tenue); }
-.rol-cortes { --rol: var(--s7); }
-.rol-gobierno { --rol: var(--s3); }
+.rol-cortes { --rol: var(--fn-voto-b); }
+.rol-gobierno { --rol: var(--fn-gob-b); }
 .rol-justicia { --rol: var(--s2); }
-.rol-boe { --rol: var(--s1); }
+.rol-boe { --rol: var(--fn-vigor-b); }
 .esquema-leyenda { display: flex; flex-wrap: wrap; gap: 6px 16px; list-style: none; margin: 4px 0 18px; padding: 0; font-size: .85rem; color: var(--tinta-2); }
 .esquema-leyenda li::before { content: ""; display: inline-block; width: .8em; height: .8em; border-radius: 3px; margin-right: 6px; vertical-align: -.05em; background: var(--rol); }
 .esquema { margin: 10px 0 14px; }
@@ -892,7 +892,8 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 /* «¿Quién elige a quién?» y «Ley o decreto-ley» (funciona.js): el mismo color por papel en las dos.
    Ámbar = Gobierno, azul = Cortes y «se vota», verde = BOE y «entra en vigor» (nodo cuadrado de 4 px), gris = Tú, tribunales y «sin voto» (discontinuo).
    Claro/oscuro como los .nivel-*: por el sistema (sin data-theme="light") o por data-theme="dark". */
-.funciona-ley, .funciona-elige {
+/* También en :root: las .rol-* de «Cómo leer» usan los mismos colores. */
+:root, .funciona-ley, .funciona-elige {
   --fn-gob-f: #fbeccb; --fn-gob-b: #d9a233; --fn-gob-t: #6b4a00;
   --fn-voto-f: #dbe8f8; --fn-voto-b: #5b8fd1; --fn-voto-t: #174a8a;
   --fn-vigor-f: #d7efdf; --fn-vigor-b: #4aa571; --fn-vigor-t: #17613a;
@@ -900,7 +901,7 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
   --fn-hilo: #b9b8b0;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .funciona-ley, :root:not([data-theme="light"]) .funciona-elige {
+  :root:not([data-theme="light"]), :root:not([data-theme="light"]) .funciona-ley, :root:not([data-theme="light"]) .funciona-elige {
     --fn-gob-f: #3a2d10; --fn-gob-b: #c98500; --fn-gob-t: #f2c76b;
     --fn-voto-f: #1c3352; --fn-voto-b: #5f98e0; --fn-voto-t: #b9d4f7;
     --fn-vigor-f: #15392a; --fn-vigor-b: #3fae78; --fn-vigor-t: #a8e2c1;
@@ -908,7 +909,7 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
     --fn-hilo: #5a5955;
   }
 }
-:root[data-theme="dark"] .funciona-ley, :root[data-theme="dark"] .funciona-elige {
+:root[data-theme="dark"], :root[data-theme="dark"] .funciona-ley, :root[data-theme="dark"] .funciona-elige {
   --fn-gob-f: #3a2d10; --fn-gob-b: #c98500; --fn-gob-t: #f2c76b;
   --fn-voto-f: #1c3352; --fn-voto-b: #5f98e0; --fn-voto-t: #b9d4f7;
   --fn-vigor-f: #15392a; --fn-vigor-b: #3fae78; --fn-vigor-t: #a8e2c1;
