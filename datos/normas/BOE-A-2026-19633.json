@@ -92,8 +92,7 @@
   "etiquetas": {
     "acciones": [
       "judicial",
-      "crea",
-      "aprueba"
+      "crea"
     ],
     "dinero": "nada",
     "colectivos": [
@@ -105,8 +104,7 @@
     "motivos": {
       "acciones": {
         "judicial": "rango: Sentencia",
-        "crea": "título: «por el que se aprueba el reglamento»",
-        "aprueba": "título: «se aprueba»"
+        "crea": "título: «por el que se aprueba el reglamento»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {

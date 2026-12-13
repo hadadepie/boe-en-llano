@@ -99,8 +99,7 @@
   "etiquetas": {
     "acciones": [
       "crea",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "recauda",
     "colectivos": [],
@@ -110,8 +109,7 @@
     "motivos": {
       "acciones": {
         "crea": "título: «por el que se aprueba el reglamento»",
-        "modifica": "título: «por la que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por la que se modifica»"
       },
       "dinero": "título: «tributaria»",
       "colectivos": {},

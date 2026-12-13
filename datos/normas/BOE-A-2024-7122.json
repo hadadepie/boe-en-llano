@@ -82,8 +82,7 @@
   "etiquetas": {
     "acciones": [
       "corrige",
-      "crea",
-      "aprueba"
+      "crea"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -93,8 +92,7 @@
     "motivos": {
       "acciones": {
         "corrige": "rango: Corrección (errores o erratas)",
-        "crea": "título: «por la que se aprueban las normas»",
-        "aprueba": "título: «se aprueba»"
+        "crea": "título: «por la que se aprueban las normas»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

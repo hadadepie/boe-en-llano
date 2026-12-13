@@ -86,8 +86,7 @@
   "etiquetas": {
     "acciones": [
       "ayudas",
-      "crea",
-      "aprueba"
+      "crea"
     ],
     "dinero": "concede",
     "colectivos": [],
@@ -97,8 +96,7 @@
     "motivos": {
       "acciones": {
         "ayudas": "título: «subvenci»",
-        "crea": "título: «por la que se aprueban las normas»",
-        "aprueba": "título: «se aprueba»"
+        "crea": "título: «por la que se aprueban las normas»"
       },
       "dinero": "título: «subvenci»",
       "colectivos": {},

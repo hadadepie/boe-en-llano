@@ -76,18 +76,14 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "aprueba"
-    ],
+    "acciones": [],
     "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "sin_dato",
     "duracion": "temporal",
     "social": false,
     "motivos": {
-      "acciones": {
-        "aprueba": "título: «se aprueba»"
-      },
+      "acciones": {},
       "dinero": "título: «presupuest»",
       "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",

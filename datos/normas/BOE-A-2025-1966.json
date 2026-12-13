@@ -37,12 +37,13 @@
   "clasificacion": {
     "metodo": "reglas",
     "motivos_tema": [
-      "8 puntos",
+      "9 puntos",
       "título: ensenanza",
       "título: universi",
       "título: curriculo",
       "materia: curriculo",
-      "materia: ensenanza militar"
+      "materia: ensenanza militar",
+      "materia: planes de estudios"
     ],
     "motivos_impacto": [
       "corrección de errores"
@@ -83,8 +84,7 @@
   "etiquetas": {
     "acciones": [
       "corrige",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "nada",
     "colectivos": [
@@ -97,8 +97,7 @@
     "motivos": {
       "acciones": {
         "corrige": "rango: Corrección (errores o erratas)",
-        "modifica": "título: «por la que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por la que se modifica»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {

@@ -86,8 +86,7 @@
     "acciones": [
       "corrige",
       "crea",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "recauda",
     "colectivos": [],
@@ -98,8 +97,7 @@
       "acciones": {
         "corrige": "rango: Corrección (errores o erratas)",
         "crea": "título: «por el que se aprueba el reglamento»",
-        "modifica": "título: «por la que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por la que se modifica»"
       },
       "dinero": "título: «tributaria»",
       "colectivos": {},

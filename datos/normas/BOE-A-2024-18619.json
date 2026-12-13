@@ -94,8 +94,7 @@
   "etiquetas": {
     "acciones": [
       "ayudas",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "concede",
     "colectivos": [],
@@ -105,8 +104,7 @@
     "motivos": {
       "acciones": {
         "ayudas": "título: «bases reguladoras»",
-        "modifica": "título: «por el que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por el que se modifica»"
       },
       "dinero": "título: «bases reguladoras»",
       "colectivos": {},

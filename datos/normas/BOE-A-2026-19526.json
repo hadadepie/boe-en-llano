@@ -26,10 +26,11 @@
   "clasificacion": {
     "metodo": "reglas",
     "motivos_tema": [
-      "5 puntos",
+      "6 puntos",
       "título: ensenanza",
       "título: curriculo",
-      "materia: curriculo"
+      "materia: curriculo",
+      "materia: planes de estudios"
     ],
     "motivos_impacto": [
       "regla por defecto"

@@ -1043,18 +1043,14 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "aprueba"
-    ],
+    "acciones": [],
     "dinero": "nada",
     "colectivos": [],
     "efecto": "administraciones",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
-      "acciones": {
-        "aprueba": "título: «se aprueba»"
-      },
+      "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "organización interna de la Administración (según el título)",

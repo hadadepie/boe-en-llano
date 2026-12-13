@@ -87,18 +87,14 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "aprueba"
-    ],
+    "acciones": [],
     "dinero": "recauda",
     "colectivos": [],
     "efecto": "general",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
-      "acciones": {
-        "aprueba": "título: «se aprueba»"
-      },
+      "acciones": {},
       "dinero": "título: «tributos»",
       "colectivos": {},
       "efecto": "norma con rango de ley (Decreto-ley)",

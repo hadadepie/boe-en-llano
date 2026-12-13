@@ -92,8 +92,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "judicial",
-      "aprueba"
+      "judicial"
     ],
     "dinero": "recauda",
     "colectivos": [
@@ -104,8 +103,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "judicial": "rango: Sentencia",
-        "aprueba": "título: «se aprueba»"
+        "judicial": "rango: Sentencia"
       },
       "dinero": "título: «tasa»",
       "colectivos": {

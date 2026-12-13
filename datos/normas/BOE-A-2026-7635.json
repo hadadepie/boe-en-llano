@@ -101,7 +101,6 @@
   },
   "etiquetas": {
     "acciones": [
-      "aprueba",
       "emergencia"
     ],
     "dinero": "nada",
@@ -111,7 +110,6 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "aprueba": "título: «se aprueba»",
         "emergencia": "título: «emergencia»"
       },
       "dinero": "sin palabras de dinero en el título",

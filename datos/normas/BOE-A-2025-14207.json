@@ -88,8 +88,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "recauda",
     "colectivos": [],
@@ -98,8 +97,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "modifica": "título: «por el que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por el que se modifica»"
       },
       "dinero": "título: «tributaria»",
       "colectivos": {},

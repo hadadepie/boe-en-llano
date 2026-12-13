@@ -93,8 +93,7 @@
   "etiquetas": {
     "acciones": [
       "ayudas",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "concede",
     "colectivos": [],
@@ -104,8 +103,7 @@
     "motivos": {
       "acciones": {
         "ayudas": "título: «concesion directa»",
-        "modifica": "título: «por el que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por el que se modifica»"
       },
       "dinero": "título: «concesion directa»",
       "colectivos": {},

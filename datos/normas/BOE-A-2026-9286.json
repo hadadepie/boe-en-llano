@@ -186,7 +186,6 @@
   },
   "etiquetas": {
     "acciones": [
-      "aprueba",
       "emergencia"
     ],
     "dinero": "recauda",
@@ -196,7 +195,6 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "aprueba": "título: «se aprueba»",
         "emergencia": "título: «dana»"
       },
       "dinero": "título: «tributarias»",

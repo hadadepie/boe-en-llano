@@ -100,8 +100,7 @@
     "acciones": [
       "ayudas",
       "crea",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "concede",
     "colectivos": [],
@@ -112,8 +111,7 @@
       "acciones": {
         "ayudas": "título: «bases reguladoras»",
         "crea": "título: «por el que se establece»",
-        "modifica": "título: «por el que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por el que se modifica»"
       },
       "dinero": "título: «bases reguladoras»",
       "colectivos": {},

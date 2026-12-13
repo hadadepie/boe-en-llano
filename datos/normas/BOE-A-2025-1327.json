@@ -88,8 +88,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "crea",
-      "aprueba"
+      "crea"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -98,8 +97,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "crea": "título: «por la que se regula»",
-        "aprueba": "título: «se aprueba»"
+        "crea": "título: «por la que se regula»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

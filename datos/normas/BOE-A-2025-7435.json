@@ -71,9 +71,7 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "aprueba"
-    ],
+    "acciones": [],
     "dinero": "nada",
     "colectivos": [
       "familias"
@@ -82,9 +80,7 @@
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
-      "acciones": {
-        "aprueba": "título: «se aprueba»"
-      },
+      "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {
         "familias": "título: «infancia»"

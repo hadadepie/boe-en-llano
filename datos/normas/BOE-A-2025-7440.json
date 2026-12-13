@@ -25,14 +25,18 @@
     "recortado": false
   },
   "textos_oficiales": {},
-  "tema": "Movilidad, energía y medio ambiente",
+  "tema": "Impuestos y dinero",
   "impacto": "Técnico",
   "ambito": "Estatal",
   "clasificacion": {
     "metodo": "reglas",
     "motivos_tema": [
-      "2 puntos",
-      "título: emision"
+      "11 puntos",
+      "epígrafe: moneda",
+      "título: moneda",
+      "epígrafe: acunacion",
+      "título: acunacion",
+      "materia: monedas conmemorativas"
     ],
     "motivos_impacto": [
       "corrección de errores"

@@ -84,18 +84,14 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "aprueba"
-    ],
+    "acciones": [],
     "dinero": "nada",
     "colectivos": [],
     "efecto": "sin_dato",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
-      "acciones": {
-        "aprueba": "título: «se aprueba»"
-      },
+      "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "el rango (Resolución) no basta para saberlo",

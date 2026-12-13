@@ -79,8 +79,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "corrige",
-      "aprueba"
+      "corrige"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -89,8 +88,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "corrige": "rango: Corrección (errores o erratas)",
-        "aprueba": "título: «se aprueba»"
+        "corrige": "rango: Corrección (errores o erratas)"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

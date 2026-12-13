@@ -93,8 +93,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "judicial",
-      "aprueba"
+      "judicial"
     ],
     "dinero": "nada",
     "colectivos": [
@@ -105,8 +104,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "judicial": "rango: Auto",
-        "aprueba": "título: «se aprueba»"
+        "judicial": "rango: Auto"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {

@@ -102,8 +102,7 @@
     "acciones": [
       "ayudas",
       "precios",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "concede",
     "colectivos": [],
@@ -114,8 +113,7 @@
       "acciones": {
         "ayudas": "título: «ayudas a»",
         "precios": "título: «tarifa»",
-        "modifica": "título: «por la que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por la que se modifica»"
       },
       "dinero": "título: «ayudas a»",
       "colectivos": {},

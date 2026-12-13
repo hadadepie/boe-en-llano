@@ -34,9 +34,13 @@
   "clasificacion": {
     "metodo": "reglas",
     "motivos_tema": [
-      "3 puntos",
+      "14 puntos",
       "título: tesoro",
-      "materia: tesoro publico"
+      "epígrafe: moneda",
+      "título: moneda",
+      "epígrafe: acunacion",
+      "título: acunacion",
+      "materia: monedas conmemorativas"
     ],
     "motivos_impacto": [
       "regla por defecto"

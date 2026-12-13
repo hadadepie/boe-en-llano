@@ -77,8 +77,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "precios",
-      "aprueba"
+      "precios"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -87,8 +86,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "precios": "título: «precios»",
-        "aprueba": "título: «se aprueba»"
+        "precios": "título: «precios»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

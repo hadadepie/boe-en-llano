@@ -83,8 +83,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "precios",
-      "aprueba"
+      "precios"
     ],
     "dinero": "pagos",
     "colectivos": [
@@ -96,8 +95,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "precios": "título: «cuantias»",
-        "aprueba": "título: «se aprueba»"
+        "precios": "título: «cuantias»"
       },
       "dinero": "título: «indemnizacion»",
       "colectivos": {

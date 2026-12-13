@@ -96,8 +96,7 @@
   "etiquetas": {
     "acciones": [
       "crea",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "recauda",
     "colectivos": [],
@@ -107,8 +106,7 @@
     "motivos": {
       "acciones": {
         "crea": "título: «por la que se regula»",
-        "modifica": "título: «por la que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por la que se modifica»"
       },
       "dinero": "título: «impuesto»",
       "colectivos": {},

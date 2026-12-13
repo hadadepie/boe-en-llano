@@ -36,17 +36,18 @@
       "texto": "1. La presente orden ministerial entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».\n2. Los currículos que se aprueban en esta orden ministerial se implementarán a partir del curso 2025-2026."
     }
   },
-  "tema": "Instituciones, ayudas e internacional",
+  "tema": "Educación, cultura y ciencia",
   "impacto": "Colectivos",
   "ambito": "Estatal",
   "clasificacion": {
     "metodo": "reglas",
     "motivos_tema": [
       "7 puntos",
-      "epígrafe: militar",
-      "título: militar",
-      "materia: academias militares",
-      "materia: ensenanza militar"
+      "título: ensenanza",
+      "título: curriculo",
+      "materia: curriculo",
+      "materia: ensenanza militar",
+      "materia: planes de estudios"
     ],
     "motivos_impacto": [
       "regla por defecto"
@@ -83,18 +84,14 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "aprueba"
-    ],
+    "acciones": [],
     "dinero": "nada",
     "colectivos": [],
     "efecto": "general",
     "duracion": "sin_plazo",
     "social": false,
     "motivos": {
-      "acciones": {
-        "aprueba": "título: «se aprueba»"
-      },
+      "acciones": {},
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
       "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",

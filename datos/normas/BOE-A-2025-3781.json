@@ -124,8 +124,7 @@
   "etiquetas": {
     "acciones": [
       "crea",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -135,8 +134,7 @@
     "motivos": {
       "acciones": {
         "crea": "título: «por el que se establece»",
-        "modifica": "título: «por el que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por el que se modifica»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

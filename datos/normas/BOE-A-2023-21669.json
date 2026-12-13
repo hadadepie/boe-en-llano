@@ -92,8 +92,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "ayudas",
-      "aprueba"
+      "ayudas"
     ],
     "dinero": "concede",
     "colectivos": [],
@@ -102,8 +101,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "ayudas": "título: «ayudas a»",
-        "aprueba": "título: «se aprueba»"
+        "ayudas": "título: «ayudas a»"
       },
       "dinero": "título: «ayudas a»",
       "colectivos": {},

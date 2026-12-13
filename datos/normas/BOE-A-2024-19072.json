@@ -78,8 +78,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -88,8 +87,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "modifica": "título: «por el que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por el que se modifica»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

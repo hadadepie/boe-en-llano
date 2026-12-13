@@ -96,8 +96,7 @@
   "etiquetas": {
     "acciones": [
       "ayudas",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "concede",
     "colectivos": [],
@@ -107,8 +106,7 @@
     "motivos": {
       "acciones": {
         "ayudas": "título: «ayudas de»",
-        "modifica": "título: «por el que se adapta»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por el que se adapta»"
       },
       "dinero": "título: «ayudas de»",
       "colectivos": {},

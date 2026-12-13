@@ -76,8 +76,7 @@
     "acciones": [
       "corrige",
       "crea",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -88,8 +87,7 @@
       "acciones": {
         "corrige": "rango: Corrección (errores o erratas)",
         "crea": "título: «por el que se aprueba el reglamento»",
-        "modifica": "título: «por el que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por el que se modifica»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

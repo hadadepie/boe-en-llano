@@ -39,8 +39,11 @@
   "clasificacion": {
     "metodo": "reglas",
     "motivos_tema": [
-      "2 puntos",
-      "título: tesoro"
+      "8 puntos",
+      "título: tesoro",
+      "epígrafe: moneda",
+      "título: moneda",
+      "materia: monedas conmemorativas"
     ],
     "motivos_impacto": [
       "afecta a mucha gente: precios de venta al publico"

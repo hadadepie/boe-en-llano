@@ -124,8 +124,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "precios",
-      "aprueba"
+      "precios"
     ],
     "dinero": "recauda",
     "colectivos": [],
@@ -134,8 +133,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "precios": "título: «precios»",
-        "aprueba": "título: «se aprueba»"
+        "precios": "título: «precios»"
       },
       "dinero": "título: «tasas»",
       "colectivos": {},

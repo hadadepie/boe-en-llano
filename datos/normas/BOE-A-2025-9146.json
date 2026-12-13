@@ -92,8 +92,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "judicial",
-      "aprueba"
+      "judicial"
     ],
     "dinero": "nada",
     "colectivos": [
@@ -104,8 +103,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "judicial": "rango: Providencia",
-        "aprueba": "título: «se aprueba»"
+        "judicial": "rango: Providencia"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {

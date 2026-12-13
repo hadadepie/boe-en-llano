@@ -85,8 +85,7 @@
   "etiquetas": {
     "acciones": [
       "crea",
-      "modifica",
-      "aprueba"
+      "modifica"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -96,8 +95,7 @@
     "motivos": {
       "acciones": {
         "crea": "título: «por la que se aprueban las normas»",
-        "modifica": "título: «por la que se modifica»",
-        "aprueba": "título: «se aprueba»"
+        "modifica": "título: «por la que se modifica»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

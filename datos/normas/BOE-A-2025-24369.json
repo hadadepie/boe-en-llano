@@ -127,8 +127,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "crea",
-      "aprueba"
+      "crea"
     ],
     "dinero": "recauda",
     "colectivos": [],
@@ -137,8 +136,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "crea": "título: «por la que se regula»",
-        "aprueba": "título: «se aprueba»"
+        "crea": "título: «por la que se regula»"
       },
       "dinero": "título: «tributarios»",
       "colectivos": {},

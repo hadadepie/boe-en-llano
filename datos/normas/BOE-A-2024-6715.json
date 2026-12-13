@@ -78,8 +78,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "tratado",
-      "aprueba"
+      "tratado"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -88,8 +87,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "tratado": "rango: Acuerdo Internacional",
-        "aprueba": "título: «se aprueba»"
+        "tratado": "rango: Acuerdo Internacional"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},

@@ -44,15 +44,18 @@
       "texto": "Sin dato"
     }
   },
-  "tema": "Salud, consumo y animales",
+  "tema": "Educación, cultura y ciencia",
   "impacto": "Colectivos",
   "ambito": "Estatal",
   "clasificacion": {
     "metodo": "reglas",
     "motivos_tema": [
-      "3 puntos",
-      "título: veterinari",
-      "materia: veterinaria"
+      "9 puntos",
+      "título: universi",
+      "epígrafe: planes de estudios",
+      "título: planes de estudios",
+      "materia: ensenanza universitaria",
+      "materia: planes de estudios"
     ],
     "motivos_impacto": [
       "regla por defecto"

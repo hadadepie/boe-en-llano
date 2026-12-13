@@ -83,8 +83,7 @@
   },
   "etiquetas": {
     "acciones": [
-      "prorroga",
-      "aprueba"
+      "prorroga"
     ],
     "dinero": "nada",
     "colectivos": [
@@ -95,8 +94,7 @@
     "social": false,
     "motivos": {
       "acciones": {
-        "prorroga": "título: «prorroga de»",
-        "aprueba": "título: «se aprueba»"
+        "prorroga": "título: «prorroga de»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {

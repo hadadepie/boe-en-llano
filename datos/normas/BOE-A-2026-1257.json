@@ -115,18 +115,14 @@
     }
   },
   "etiquetas": {
-    "acciones": [
-      "aprueba"
-    ],
+    "acciones": [],
     "dinero": "presupuesto",
     "colectivos": [],
     "efecto": "general",
     "duracion": "temporal",
     "social": false,
     "motivos": {
-      "acciones": {
-        "aprueba": "título: «se aprueba»"
-      },
+      "acciones": {},
       "dinero": "título: «presupuest»",
       "colectivos": {},
       "efecto": "norma con rango de ley (Ley)",

@@ -87,8 +87,7 @@
   "etiquetas": {
     "acciones": [
       "precios",
-      "crea",
-      "aprueba"
+      "crea"
     ],
     "dinero": "nada",
     "colectivos": [],
@@ -98,8 +97,7 @@
     "motivos": {
       "acciones": {
         "precios": "título: «precios»",
-        "crea": "título: «por la que se establece»",
-        "aprueba": "título: «se aprueba»"
+        "crea": "título: «por la que se establece»"
       },
       "dinero": "sin palabras de dinero en el título",
       "colectivos": {},
