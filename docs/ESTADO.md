@@ -108,12 +108,13 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 ### 4 · T4 · Rediseño móvil — sin dependencias previas
 - ~~Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).~~ Hecho el 13/12 (ver HISTORIAL). Pendiente:
   - Lanzar la Action de la web (la lanza la autora; no hay `gh`).
-  - Mirar G1 y G2 en el móvil real, sobre todo en oscuro (no comprobado).
-  - Sin ver con `--filete` (gris tinta en filetes y bordes): portada en oscuro, móvil real, y Dinero, Tribunales y Legislatura.
+  - Móvil real: G1, G2 y G3 (sin revisar en el móvil real).
+  - Sin ver con `--filete` (gris tinta en filetes y bordes) en el móvil real.
   - `.rol-justicia` sigue en la paleta vieja (opcional: gris de G2).
   - «Correcciones»: decisión de la autora; el texto va con su visto bueno.
   - Maqueta suelta `Maqueta graficos G1 G2 movil.html` sin versionar: borrar o archivar si no se usa.
-- Decidir 7 (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) de «Analisis R1 y R2.md», y R3.
+- R3: preguntar a la autora qué incluye; el análisis no lo define.
+- Hecho el 13/12 sin fallos: pruebas a 390 px y en oscuro de la portada, Dinero, Tribunales, Legislatura y G1/G2.
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
 - Pendientes del color y los bloques nuevos: revisar a 390 px y en oscuro el naranja `--info` (tras `52c17a86`), la banda
   «Sobre este dato» y el cuadro «El dinero, por tema» (ahora en La legislatura); partir las 3 notas mixtas (datos «Cuanto más destaca…», legislatura «El tamaño no mide…»,

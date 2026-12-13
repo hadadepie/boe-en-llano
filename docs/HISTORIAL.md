@@ -3,6 +3,15 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026 (T4, continuación): secciones en fila, «Correcciones» en el menú y leyenda del umbral
+
+- Menú (`9f2eefa2`): desde 900 px, las secciones del menú se ven en fila visible. Solo CSS, con `@supports selector(::details-content)`; en navegadores sin soporte sigue el desplegable.
+- «Correcciones» en el menú bajo «Método» en las 9 páginas; test de cabecera de `tests/test_web.py` ajustado.
+- Umbral: leyenda de decretos-ley con naranja «por encima del umbral» y azul «por debajo del umbral». «Quién decidió»: cifra al final de cada barra.
+- Pruebas de 390 px y en oscuro de la portada, Dinero, Tribunales, Legislatura y G1/G2: sin fallos.
+- Pendiente: estas novedades no están aún en «Correcciones» ni en «Cómo se ha hecho» (decisión de la autora; el texto va con su visto bueno).
+- Archivos: `web/estilos.css`, `web/umbrales.js`, `web/legislatura.js`, 9 HTML, `tests/test_web.py`.
+
 ## Hecho el 13/12/2026 (T4): gráficos de «Cómo leer» en móvil y rediseño de G1 y G2
 
 - Medidas a 390 px: G2 pasa de 978 a 553 px y G1 de 1.042 a 418 px (`46303c35`, `f462c06c`; letra de G1 a .85rem tras la revisión). G3 pasa de tira deslizable de 1.904 px a rejilla de 2 columnas con los 8 temas a la vista.
