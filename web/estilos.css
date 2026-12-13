@@ -606,9 +606,12 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .titular-semana { font-family: var(--serif); font-size: clamp(1.55rem, 3.6vw, 2.2rem); line-height: 1.18; margin: 0 0 4px; }
 .semana-resumen { margin: 0 0 10px; font-size: .9rem; color: var(--tinta-2); }
 .mosaico.mosaico-filas { display: block; }
-.mosaico-filas .mosaico-tema { display: grid; grid-template-columns: 8.8em minmax(0, 1fr); align-items: center; gap: 8px; padding: 4px 0; border-top: 1px solid var(--linea); }
+.mosaico-filas .mosaico-tema { display: grid; grid-template-columns: 11.5em minmax(0, 1fr); align-items: center; gap: 8px; padding: 4px 0; border-top: 1px solid var(--linea); }
 .mosaico-filas .mosaico-titulo { font-family: var(--fuente); font-size: .8rem; font-weight: 500; line-height: 1.2; margin: 0; padding: 0; border: 0; text-wrap: wrap; }
 .mosaico-filas .tesela { width: 24px; height: 24px; }
+/* Icono del tema: del tamaño de una tesela (24 px) y en el color del tema. */
+.mosaico-filas .mosaico-titulo { display: flex; align-items: center; gap: 6px; font-variant: small-caps; font-size: .9rem; letter-spacing: .01em; }
+.mosaico-filas .mosaico-titulo .icono-tema { flex: none; width: 24px; height: 24px; margin: 0; stroke-width: 1.75; }
 .mosaico-subtitulo { font-family: var(--fuente); font-size: .8rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--tinta-2); margin: 8px 0 2px; }
 .mosaico-autonomico { margin-top: 10px; }
 .mosaico-autonomico .ayuda { margin: 0 0 4px; font-size: .8rem; }
@@ -1063,7 +1066,7 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
 @media (max-width: 600px) {
   .portada { margin-top: 12px; gap: 18px; }
   .semana-resumen { margin-bottom: 6px; font-size: .85rem; line-height: 1.4; }
-  .mosaico-filas .mosaico-tema { grid-template-columns: 7.9em minmax(0, 1fr); padding: 3px 0; }
+  .mosaico-filas .mosaico-tema { grid-template-columns: 10em minmax(0, 1fr); padding: 3px 0; }
   .mosaico-portada .mosaico-leyenda { font-size: .75rem; line-height: 1.4; }
   .mosaico-portada .como-calcula { line-height: 1.4; }
   .portada-noticias > .titulillo { margin-top: 10px; }

@@ -550,7 +550,7 @@ function pintarMosaicoPorTema(normas, { contenedor, leyenda = null, pista = null
     .filter((t) => t.normas.length)
     .sort((a, b) => b.normas.length - a.normas.length);
   contenedor.replaceChildren(...temas.map(({ tema, normas: delTema }) =>
-    el("section", { clase: "mosaico-tema" },
+    el("section", { clase: `mosaico-tema ${claseTema({ tema })}`.trim() },
       el(nivel, { clase: "mosaico-titulo" }, iconoTema(tema), tema, el("span", { clase: "mosaico-cuenta", texto: ` ${delTema.length}` })),
       el("div", { clase: "mosaico-teselas" }, ...teselasOrdenadas(delTema, pista)))));
 }
