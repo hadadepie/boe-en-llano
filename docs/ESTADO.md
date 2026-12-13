@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 12/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 13/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -23,7 +23,13 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- `main` y GitHub al día hasta `70589c92` (subido el 09/12/2026). GitHub Pages sigue en `421b5ace`: **sin publicar**
+- **«De un vistazo» (13/12/2026, subido hasta `b565aa96`, sin publicar)**: `boe/etiquetas.py` (tras `boe.clasificar`, en
+  `boe.principal`) guarda en cada norma `etiquetas` por reglas (qué hace, dinero, a quién llega, efecto, duración, social,
+  con motivos); la web las pinta en ficha y Explorar (filtros) y las explica «Cómo se ha hecho» y «Correcciones».
+  **Reglas sin validar por la autora**: `exploracion_dinero/muestra_etiquetas.csv` (106 normas) sigue sin rellenar
+  (columnas «correcto» y «nota»); falsos positivos conocidos en «Trata de impuestos o tasas» (195; «tasa» suelta) y
+  educación bajó al quitar «Universidad» suelto. Falta probar el desplegable «¿Qué es Social?» a 390 px.
+- `main` y GitHub al día hasta `70589c92` (subido el 09/12/2026; lo posterior, incluido arriba, también está subido). GitHub Pages sigue en `421b5ace`: **sin publicar**
   (lanzar la Action y mirar que pase «Pruebas»; el push no publica). Lo sin publicar incluye: el plazo abierto de un
   decreto-ley con 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; agosto cuenta; base: STC 32/2026; los
   60 días son solo ventana de búsqueda; la nota de «sin datos» sigue diciendo «60 días siguientes», cambiarla exige

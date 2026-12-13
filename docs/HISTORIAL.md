@@ -3,6 +3,17 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026
+
+**«De un vistazo»: etiquetas de cada norma por reglas (commits `25494409` a `b565aa96`, subidos, sin publicar)**: medición previa
+(≈460 normas conceden dinero, 12 %; ≈900–1.250 de corte social según criterio) y prototipo en `exploracion_dinero/`.
+`boe/etiquetas.py` calcula 5 ejes (acciones, dinero, colectivos, efecto, duración) más `social` (colectivo en el título y
+efecto «Da ayuda o derechos») y motivos; web: pastillas y motivos en la ficha, hasta 3 pastillas y 4 filtros en Explorar,
+definición de «Social» visible. La revisión encontró falsos positivos (organismo emisor, «dar derechos» como dinero,
+«temporal» por «ejercicio 2023») y se corrigieron; textos neutros («Trata de impuestos o tasas», «Menciona una emergencia»).
+Colectivos: 692 normas (18 %); sociales: 72. Suite: 514 pasadas, 28 omitidas (las JS nuevas, sin Node, solo corren en la Action).
+Explicado en «Cómo se ha hecho» y «Correcciones» (13/12/2026).
+
 ## Hecho el 09/12/2026
 
 **Normas autonómicas separadas de las estatales en la portada y Explorar (commit `3529abb4`, sin subir ni publicar)**: en `web/app.js` (`tarjetaNorma`), las tarjetas no estatales llevan la pastilla «Solo {comunidad}». La portada (mosaico) muestra «Para toda España» y «Solo en una comunidad», agrupado por comunidad. Las destacadas son solo estatales (`web/portada.js`, `elegirDestacadas`) y el titular usa `titularSemana`. Entrada de tipo mejora en «Correcciones» (`web/correcciones.html`). Pendiente: las pruebas `test_titular_de_la_semana_con_y_sin_autonomicas` y la de la pastilla necesitan Node y no se han ejecutado en el portátil (comprobar en la Action). Sin comprobar el contraste en modo oscuro. «Mi comunidad» (selector que recuerda la comunidad) queda como idea futura.
