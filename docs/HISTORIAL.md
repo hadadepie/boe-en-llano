@@ -3,6 +3,15 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026 (portada, ticket 3b)
+
+- Web (`76809c60`): iconos del mosaico de la portada a 24 px, con el color de su tema (la sección no llevaba la clase `tema-N`; `claseTema` en `app.js`), y nombres de tema en versalitas; columna de nombres más ancha.
+- Web (`391b3492`): buscador de la portada siempre a la vista, encima del titular; selector de semanas agrupado por meses («Diciembre 2026») en vez de por años. `test_web.py` actualizado.
+- Web (`45a6e434`): «La legislatura en cifras» de la portada, en una sola tarjeta (leyes, RDL, RD, convalidados y derogados); dinero, tribunales y umbrales siguen en el menú.
+- Correcciones (`1a5db8d9`, `45a6e434`): entradas del 13/12/2026 en la web.
+- Barra inferior en móvil descartada: duplicaba el «Menú» de la cabecera fija y quitaba altura.
+- Pruebas: `tests/test_web.py` pasa (81). Comprobado en la vista previa en oscuro; no a 390 px ni en claro.
+
 ## Hecho el 13/12/2026 (sesión de simplificación)
 
 - Análisis de la web guardado en `Analisis web y simplificacion.md` (fortalezas, debilidades, propuestas A–H). Dos de sus puntos eran erróneos: los filtros de Explorar ya estaban plegados y la ficha ya estaba en dos niveles.
