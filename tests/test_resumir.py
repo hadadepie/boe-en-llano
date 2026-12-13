@@ -98,15 +98,16 @@ def test_titulo_simplificado_no_anade_palabras_nuevas_salvo_las_fijas():
      "la Asociación Pro Derechos Humanos de España, y Extranjeristas en Red, contra el Real Decreto 1155/2024, "
      "de 19 de noviembre, por el que se aprueba el Reglamento de extranjería.",
      "El Tribunal Supremo estima parcialmente el recurso contra el Real Decreto por el que se aprueba el "
-     "Reglamento…"),
+     "Reglamento de extranjería."),
     # Dónde y cuándo se firmó un acuerdo internacional.
     ("Acuerdo sobre Transporte Aéreo entre el Reino de España y la República Oriental del Uruguay, "
      "hecho en Kuala Lumpur el 22 de octubre de 2024.",
      "Acuerdo sobre Transporte Aéreo entre el Reino de España y la República Oriental del Uruguay."),
-    # Largo: se corta en una cláusula, sin acabar en «de», «la»…, y con «…».
+    # Hasta 180 caracteres cabe entero, sin «…».
     ("Se regula la concesión directa de una subvención a la Federación Española de Municipios y Provincias "
      "para la financiación de los gastos de funcionamiento de su actividad.",
-     "Se regula la concesión directa de una subvención a la Federación Española de Municipios…"),
+     "Se regula la concesión directa de una subvención a la Federación Española de Municipios y Provincias "
+     "para la financiación de los gastos de funcionamiento de su actividad."),
 ])
 def test_titular_corto(simplificado, esperado):
     assert resumir.titular_corto(simplificado) == esperado
@@ -120,7 +121,7 @@ def test_titular_corto(simplificado, esperado):
      "reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir "
      "y de nacimiento y cuidado del menor.",
      "Se modifican, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de "
-     "fallecimiento…"),
+     "fallecimiento, de prestación de ayuda para morir y de nacimiento…"),
     # Fuera «aprobado por…»; si ya cabe, no se reordena.
     ("Se modifica el Reglamento General de Circulación, aprobado por Real Decreto 1428/2003, de 21 de "
      "noviembre, en materia de protección a usuarios vulnerables de la vía.",
@@ -128,7 +129,7 @@ def test_titular_corto(simplificado, esperado):
     # Sin coma, «en materia de» es parte del nombre citado: no se mueve.
     ("Se modifica el texto refundido de las disposiciones legales de la Comunidad Autónoma de Galicia en materia "
      "de tributos cedidos por el Estado, para ampliar las deducciones autonómicas por alquiler de vivienda.",
-     "Se modifica el texto refundido de las disposiciones legales de la Comunidad Autónoma de Galicia en materia de tributos…"),
+     "Se modifica el texto refundido de las disposiciones legales de la Comunidad Autónoma de Galicia en materia de tributos cedidos por el Estado…"),
 ])
 def test_titular_corto_pone_delante_la_materia(simplificado, esperado):
     assert resumir.titular_corto(simplificado) == esperado
