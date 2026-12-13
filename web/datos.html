@@ -86,6 +86,11 @@
 
   <main class="contenedor" id="datos">
     <h1 class="titulo-pagina">Explorar los datos de la semana</h1>
+    <form class="menu-buscador buscador-lista" action="index.html" method="get" role="search" aria-label="Buscar en todas las semanas">
+      <label class="oculto" for="lista-q">Buscar una norma por palabras de su titular</label>
+      <input id="lista-q" name="q" type="search" placeholder="Buscar en todas las semanas" autocomplete="off" spellcheck="false">
+      <button type="submit">Buscar</button>
+    </form>
     <nav class="indice-pagina" aria-label="En esta página">
       <a href="#t-vistazo">La semana de un vistazo</a>
       <a href="#t-mosaico">Por tema</a>
@@ -150,11 +155,6 @@
 
     <section class="bloque-periodico" aria-labelledby="normas">
       <h2 id="normas" class="titulillo">Todas las normas de la semana</h2>
-      <form class="menu-buscador buscador-lista" action="index.html" method="get" role="search" aria-label="Buscar en todas las semanas">
-        <label class="oculto" for="lista-q">Buscar una norma por palabras de su titular</label>
-        <input id="lista-q" name="q" type="search" placeholder="Buscar en todas las semanas" autocomplete="off" spellcheck="false">
-        <button type="submit">Buscar</button>
-      </form>
       <form class="filtros" id="filtros" aria-label="Filtros de la lista">
         <details class="filtros-caja" id="filtros-caja">
           <summary>Filtrar <span id="filtros-activos"></span></summary>
