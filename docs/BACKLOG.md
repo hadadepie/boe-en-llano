@@ -444,7 +444,7 @@ mal ya se corrigieron. Las inconsistencias pequeñas están en `ESTADO.md`, «Pe
 | Propuesta | Qué hay hoy | Pegas antes de hacerla | Tamaño |
 |---|---|---|---|
 | Frase con cifra en «Las leyes: votación y Senado» | Solo gráfico y «No dice»; las cifras están en el detalle | Suma altura (Legislatura ya pasa de la meta a 390 px) | Pequeño |
-| Unidad a la vista en los gráficos de Dinero | Ningún eje la lleva; está en textos, tablas y etiquetas accesibles | Comprobar gráfico a gráfico cuál no la dice cerca | Pequeño |
+| ✅ Unidad a la vista en los gráficos de Dinero | (13/12/2026: **hecho**, `ffaba08c`; notas «Millones de euros, año» junto a los gráficos de comunidades, «Euros (€) por habitante» y subtítulo con «Número de reales decretos-ley») Antes: ningún eje la llevaba | Comprobar gráfico a gráfico cuál no la dice cerca | Pequeño |
 | Recorrido de las tarjetas en dos renglones en móvil | Una línea; recorta pasos intermedios con «…» | Reabre R2 rama A (el último paso y el del Congreso no se recortan) y alarga la portada, que ya pasa de 2,5 pantallas en semanas cargadas | Pequeño |
 | Frase hecha con reglas en cada ficha pendiente | «En resumen» y «¿Qué es?» ya dan tipo, quién aprueba, fechas y vigor; 2.631 de 3.879 normas tienen además frases copiadas | Lo nuevo sería sobre todo «qué norma cambia». No es un resumen: la ficha sigue «pendiente» | Medio |
 | Destacadas de portada más cercanas al lector | Regla fija (`portada.js`), ya explicada en «Cómo se ha hecho» y la guía | «Más cercano» no es una regla: hace falta proponer una concreta y neutral | Medio |
