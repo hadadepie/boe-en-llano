@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 13/12/2026. Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 13/12/2026 (cierre de la tarde). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -23,32 +23,31 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 ## Dónde está todo
 
-- **«De un vistazo» (13/12/2026, subido hasta `86b5d0ba`, sin publicar)**: `boe/etiquetas.py` (tras `boe.clasificar`, en
+- **«De un vistazo» (13/12/2026, publicado el 13/12/2026)**: `boe/etiquetas.py` (tras `boe.clasificar`, en
   `boe.principal`) guarda en cada norma `etiquetas` por reglas (qué hace, dinero, a quién llega, efecto, duración, social,
   con motivos); la web las pinta en ficha y Explorar (filtros) y las explica «Cómo se ha hecho» y «Correcciones».
   **Validación**: la autora revisó 106 normas del prototipo (`exploracion_dinero/muestra_etiquetas.csv`): 0 errores
   (cota aproximada ≈3 %). Faltan la cobertura (lo que las reglas no etiquetan) y las reglas ya corregidas; falsos positivos conocidos en «Trata de impuestos o tasas» (195; «tasa» suelta) y
   educación bajó al quitar «Universidad» suelto. Falta probar el desplegable «¿Qué es Social?» a 390 px.
-- También sin publicar: cuadro «El dinero, por tema» en «La legislatura» (movido desde Explorar en `e4caec76`; en Explorar
+- También publicado: cuadro «El dinero, por tema» en «La legislatura» (movido desde Explorar en `e4caec76`; en Explorar
   sigue el filtro «Dinero»), banda «Sobre este dato» en 8 notas de método y color naranja `--info` solo en «Detalle y
   fuente» y las ayudas de «De un vistazo» (`52c17a86`; el resto de desplegables, color normal) (`web/estilos.css`).
-- Sin subir a `origin/main`: 7 commits locales, `723378c8` y después `1c689a87`, `4a497c75`, `c38f3dac`, `b6aa6dee`, `49d438a8`, `20c2a5be` (el push no publica; el commit de docs de hoy va aparte).
-- `main` y GitHub al día hasta `70589c92` (subido el 09/12/2026; lo posterior, incluido arriba, también está subido). GitHub Pages sigue en `421b5ace`: **sin publicar**
-  (lanzar la Action y mirar que pase «Pruebas»; el push no publica). Lo sin publicar incluye: el plazo abierto de un
+- **Publicado el 13/12/2026** (la autora lanzó la Action de datos completos y la de la web; `main` en `ff71cb14` más los datos de la Action). Pages ya no
+  está en `421b5ace`. Falta mirar que «Pruebas» pasó (primera vez que corren las pruebas JS) y validar en el móvil real (ticket 1). Lo publicado incluye: el plazo abierto de un
   decreto-ley con 30 días hábiles reales (`fin_plazo_habiles`, `boe/congreso.py`; agosto cuenta; base: STC 32/2026; los
   60 días son solo ventana de búsqueda; la nota de «sin datos» sigue diciendo «60 días siguientes», cambiarla exige
   regenerar datos) y las normas autonómicas separadas de las estatales en portada y Explorar (pastilla «Solo
   {comunidad}», bloque «Solo en una comunidad», destacadas solo estatales).
-  También sin publicar (`70589c92`): las 3 destacadas de la portada muestran el titular largo (hasta 220 caracteres, `MAX_TITULAR_DESTACADA`
+  También publicado (`70589c92`): las 3 destacadas de la portada muestran el titular largo (hasta 220 caracteres, `MAX_TITULAR_DESTACADA`
   en `web/app.js`) en vez del corto de 120; Explorar y el buscador igual. En móvil la portada de la semana 1–5 dic pasó de 2,76 a
   ~2,94 pantallas (medido antes del último retoque).
-- Subido a GitHub y sin publicar (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
+- Publicado (hasta `a9eeed3e`): fechas de vigor imposibles, dos gráficos corregidos y las
   cuatro inconsistencias del 08/12/2026, con sus entradas en «Correcciones».
-- T1 (la XV cuenta hasta las nuevas Cortes) subido el 08/12/2026 (hasta `67142942`), **sin publicar**: lanzar la Action y
-  mirar que pase «Pruebas» (la prueba JS de la cabecera nunca ha corrido). En la Action, comprobar también que pasan las
+- T1 (la XV cuenta hasta las nuevas Cortes) publicado el 13/12/2026 (hasta `67142942`): mirar en la Action que
+  «Pruebas» pasó (la prueba JS de la cabecera nunca había corrido). En la Action, comprobar también que pasan las
   pruebas JS nuevas (`test_titular_de_la_semana_con_y_sin_autonomicas` y la de la pastilla): no se han ejecutado nunca
   (el portátil no tiene Node). Mirar el contraste de `.pastilla-ambito` en modo oscuro.
-- Subido también el 09/12/2026 (hasta `242d7718`), **sin publicar**: el plazo del Congreso dice siempre «30 días hábiles»
+- Publicado también (hasta `242d7718`): el plazo del Congreso dice siempre «30 días hábiles»
   (con su entrada en «Correcciones»).
 - A 390 px: Legislatura 6,23 (meta ≤6; se asumió al añadir las frases) y Con umbral fijo 3,90 (meta ≤3,6).
 - Informe «Analisis R1 y R2.md» (raíz, sin versionar). También sin versionar: `capturas-r1/` y los del encargo.
@@ -80,8 +79,11 @@ Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, 
 Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
 ### 1 · T3 · Web publicada en el móvil real — lo hace la autora
-- Primero: lanzar la Action y mirar que pase «Pruebas» (publica lo que ya está subido).
-- En la misma pasada: revisar el explicador «¿Quién decide qué?» (pendiente de T5).
+- Publicada el 13/12/2026. Mirar que «Pruebas» pasó en la Action (incluidas las pruebas JS, nunca ejecutadas antes).
+- Móvil real, a 390 px y en oscuro: «Detalle y fuente» en azul y el naranja solo en la banda «Sobre este dato» y las ayudas de «De un vistazo»;
+  cuadro «El dinero, por tema» en La legislatura; titulares de 180 caracteres en las filas; desplegable «¿Qué es Social?»; la guía:
+  selector de nivel en gris (G4), carril «Real decreto u orden» con «sin votación» (G5), cuadrados en grupos de 10 y «hasta el 7 de diciembre de 2026» (G6), «en dos imágenes» (G7).
+- Revisar el explicador «¿Quién decide qué?» (pendiente de T5).
 - Hecho cuando: revisada en el móvil y anotados los fallos.
 
 ### 2 · Correcciones de datos y textos — no depende de T3
