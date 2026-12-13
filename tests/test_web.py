@@ -682,14 +682,16 @@ def test_la_portada_empieza_por_la_semana_y_acaba_en_la_legislatura():
              'id="t-mas-alla"', 'id="informes-lista"', 'id="informes-capas"']
     posiciones = [html.index(x) for x in orden]
     assert posiciones == sorted(posiciones)
-    assert re.search(r'<form id="buscador"[^>]*\shidden>', html)
+    # El buscador está siempre a la vista (13/12/2026), antes del titular de la semana.
+    assert re.search(r'<form id="buscador"[^>]*>', html) and not re.search(r'<form id="buscador"[^>]*\shidden', html)
+    assert html.index('id="buscador"') < html.index('id="titular-semana"')
     salto = re.search(r'class="saltar" href="#([\w-]+)"', html).group(1)
     assert f'id="{salto}"' in html
     assert 'class="no-dice"' not in html  # los dos de la portada solo repetían la línea del pie (08/12/2026)
     datos = (WEB / "datos.html").read_text(encoding="utf-8")
     assert "t-seguimiento" not in html and datos.index('id="normas"') < datos.index('id="t-seguimiento"')
     js = (WEB / "portada.js").read_text(encoding="utf-8")
-    assert '$("buscador").hidden = false' in js
+    assert '$("buscador").hidden' not in js
 
 
 def test_la_tarjeta_de_norma_es_una_sola_y_su_recorrido_no_se_parte():

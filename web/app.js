@@ -621,16 +621,17 @@ function pintarMancheta() {
   const sel = $("f-edicion");
   // En pantallas estrechas, formato corto para que el nombre de la semana quepa entero.
   const corto = window.matchMedia("(max-width: 560px)").matches;
-  // Agrupadas por año (el de su último día), de la más reciente a la más antigua.
-  const porAnio = new Map();
+  // Agrupadas por mes (el de su último día), del más reciente al más antiguo: «Diciembre 2026».
+  const porMes = new Map();
   for (const x of ediciones) {
-    const anio = x.hasta.slice(0, 4);
-    if (!porAnio.has(anio)) porAnio.set(anio, []);
-    porAnio.get(anio).push(el("option", { value: x.id, texto: corto ? etiquetaCorta(x) : x.etiqueta }));
+    const mes = x.hasta.slice(0, 7);
+    if (!porMes.has(mes)) porMes.set(mes, []);
+    porMes.get(mes).push(el("option", { value: x.id, texto: corto ? etiquetaCorta(x) : x.etiqueta }));
   }
-  const grupos = [...porAnio].map(([anio, opciones]) => {
+  const grupos = [...porMes].map(([mes, opciones]) => {
     const g = document.createElement("optgroup");
-    g.label = anio;
+    const nombre = new Date(`${mes}-15T12:00:00`).toLocaleDateString("es-ES", { month: "long" });
+    g.label = `${mayusculaInicial(nombre)} ${mes.slice(0, 4)}`;
     g.append(...opciones);
     return g;
   });

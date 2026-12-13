@@ -236,12 +236,11 @@ function prepararBuscador() {
   $("buscador").addEventListener("submit", (e) => e.preventDefault());
 }
 
-// El buscador de la portada solo se ve si se llega con ?q= (el del menú, en cualquier página, o el de
-// «Explorar»): se rellena el campo y se busca; sin palabras, se deja el cursor en él.
+// El buscador de la portada está siempre a la vista. Si se llega con ?q= (el del menú, en cualquier
+// página, o el de «Explorar»): se rellena el campo y se busca; sin palabras, se deja el cursor en él.
 function buscarDesdeUrl() {
   const consulta = new URLSearchParams(location.search).get("q");
   if (consulta === null) return;
-  $("buscador").hidden = false;
   $("q").value = consulta;
   if (consulta) $("q").dispatchEvent(new Event("input"));
   else $("q").focus();
