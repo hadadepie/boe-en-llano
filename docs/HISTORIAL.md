@@ -10,6 +10,7 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 - Color por papel, igual en G1 y G2: ámbar = Gobierno, azul = Cortes/«se vota», verde = BOE/«entra en vigor», gris = Tú, tribunales, «sin voto». Sin rojo (sonaría a juicio). Tonos pastel en claro y oscuro (variables `--fn-*` en `web/estilos.css`).
 - Maqueta de revisión `Maqueta graficos G1 G2 movil.html` (raíz, sin versionar).
 - Subido a GitHub (4 commits, `d4e781b9..cacfa973`). Pruebas: suite 519 passed, 28 skipped.
+- Continuación (commit local, sin subir): las clases `.rol-gobierno`, `.rol-cortes` y `.rol-boe` de «Cómo leer» usan los colores de G2 (`--fn-gob-b`, `--fn-voto-b`, `--fn-vigor-b`), con las variables `--fn-*` también en `:root` y en oscuro. La leyenda de G1 dice ahora «Lo propone el Gobierno o un grupo; lo aprueba el Gobierno». G3 no se rediseña: es un selector de botones (`decide.js`), no un gráfico.
 - Sin entrada en «Correcciones» (cambio de diseño; la autora decide).
 
 ## Hecho el 13/12/2026: unidad a la vista en los gráficos de dinero

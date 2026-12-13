@@ -106,14 +106,12 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   `prefers-reduced-motion`) y uso real (GoatCounter).
 
 ### 4 · T4 · Rediseño móvil — sin dependencias previas
-- ~~Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).~~ Hecho el 13/12 (ver HISTORIAL). Pendiente de G1–G3:
+- ~~Gráficos de «Cómo leer» en móvil: G1–G3 (backlog 1d).~~ Hecho el 13/12 (ver HISTORIAL). Pendiente:
   - Lanzar la Action de la web (la lanza la autora; no hay `gh`).
-  - Mirar G1 y G2 en el móvil real, sobre todo en oscuro (no comprobado; G2 en oscuro tampoco visto en la vista previa).
-  - G3 (rejilla de 2 columnas) no tiene el rediseño nuevo ni los colores.
-  - Sin entrada en «Correcciones»: la autora decide; el texto va con su visto bueno.
-  - Leyenda de G1 dice «Se propone o aprueba el Gobierno», aunque «Se propone» incluye a los grupos (se dejó así; se puede añadir «o grupos»).
-  - Los colores por papel `.rol-*` siguen en otras secciones de «Cómo leer» y ya no coinciden con G2.
-  - Maqueta suelta sin versionar: borrar o archivar si no se usa.
+  - Mirar G1 y G2 en el móvil real, sobre todo en oscuro (no comprobado).
+  - `.rol-justicia` sigue en la paleta vieja (opcional: gris de G2).
+  - «Correcciones»: decisión de la autora; el texto va con su visto bueno.
+  - Maqueta suelta `Maqueta graficos G1 G2 movil.html` sin versionar: borrar o archivar si no se usa.
 - Decidir 7 (secciones visibles en escritorio), 8 («Correcciones» en «Menú») y 9 (gráficos) de «Analisis R1 y R2.md», y R3.
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
 - Pendientes del color y los bloques nuevos: revisar a 390 px y en oscuro el naranja `--info` (tras `52c17a86`), la banda
