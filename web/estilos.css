@@ -927,7 +927,7 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
   .funciona-ley .vistazo-fichas > .vistazo-flecha { display: none; }
   .funciona-ley .vistazo-ficha { padding: 10px 8px; overflow-wrap: anywhere; }
   .funciona-ley .vistazo-ficha strong { font-size: .9rem; letter-spacing: .02em; }
-  .funciona-ley .vistazo-ficha span { font-size: .8rem; }
+  .funciona-ley .vistazo-ficha span { font-size: .85rem; }
   .funciona-ley .vistazo-vigor { padding-left: 12px; }
   .funciona-ley .vistazo-carril-chico .vistazo-ficha { padding: 8px; }
   .funciona-ley .vistazo-carril-chico .vistazo-ficha strong { font-size: .85rem; }
