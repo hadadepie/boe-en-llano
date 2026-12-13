@@ -382,7 +382,8 @@ def test_decide_selector_en_la_guia():
 def test_funciona_js_se_carga_en_la_guia_antes_que_su_script():
     """funciona.js pinta «¿Quién elige a quién?» y los carriles de ley/decreto-ley en guia.html."""
     js = (WEB / "funciona.js").read_text(encoding="utf-8")
-    for texto in ("¿Quién elige a quién?", "Ley o decreto-ley: ¿se vota antes o después?", "EN VIGOR", "VOTO", "Ver el esquema completo →"):
+    for texto in ("¿Quién elige a quién?", "Ley o decreto-ley: ¿se vota antes o después?", "Entra en vigor", "Se vota",
+                  "Entra en vigor (BOE)", "eligen al presidente", "pueden anular", "Ver el esquema completo →"):
         assert texto in js, texto
     assert "En la legislatura" not in js  # sin cifras: son dibujos fijos
     guia = (WEB / "guia.html").read_text(encoding="utf-8")

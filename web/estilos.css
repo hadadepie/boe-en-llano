@@ -867,7 +867,7 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .grafico-umbral-organos { height: 460px; }
 @media (max-width: 700px) { .grafico-umbral { height: 260px; } }
 
-/* ---------- Las dos imágenes de «Cómo funciona» (funciona.js), en tarjetas. Colores: --rol de la guía. ---------- */
+/* ---------- Las dos imágenes de «Cómo funciona» (funciona.js), en tarjetas. Colores de «Quién decide qué»: --rol de la guía. ---------- */
 .vistazo-tarjeta { margin: 32px 0; padding: 32px 28px; background: var(--superficie); border: 1px solid var(--borde); border-radius: 16px; }
 .vistazo-pregunta { margin: 0 0 12px; font-size: 1.5rem; line-height: 1.25; }
 .vistazo-idea { margin: 0 0 32px; max-width: 46ch; font-size: 1.35rem; line-height: 1.4; font-weight: 600; }
@@ -875,30 +875,10 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .vistazo-nota { margin: 0 0 20px; max-width: 60ch; font-size: 1.05rem; color: var(--tinta-tenue); }
 .vistazo-enlace { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0 0 8px; font-size: 1.15rem; font-weight: 600; }
 .vistazo-icono { width: 44px; height: 44px; flex: none; }
-.vistazo-flecha { display: grid; place-items: center; flex: none; color: var(--tinta-tenue); list-style: none; }
-.vistazo-flecha-svg { width: 28px; height: 28px; }
-/* Tarjeta 1: cinco pasos en fila */
-.vistazo-cadena, .vistazo-fichas { display: flex; align-items: stretch; gap: 8px; margin: 0; padding: 0; list-style: none; }
+/* Tarjeta de pasos con color por papel (--rol), que usa «Quién decide qué» (decide.js) */
 .vistazo-paso { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 12px; text-align: center; color: var(--rol); background: color-mix(in srgb, var(--rol) 11%, var(--superficie)); border: 1px solid color-mix(in srgb, var(--rol) 45%, transparent); border-radius: 14px; }
 .vistazo-palabra { font-size: 1.4rem; line-height: 1.2; color: var(--tinta); }
 .vistazo-linea { font-size: 1rem; line-height: 1.4; color: var(--tinta); }
-/* Tarjeta 2: tres carriles */
-.funciona-ley { --sobre-rol: #fff; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .funciona-ley { --sobre-rol: #0b0b0b; } }
-:root[data-theme="dark"] .funciona-ley { --sobre-rol: #0b0b0b; }
-.vistazo-carriles { display: grid; gap: 20px; }
-.vistazo-carril-nombre { margin: 0 0 8px; font-size: 1.15rem; font-weight: 700; }
-.vistazo-ficha { flex: 1 1 0; display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 12px; line-height: 1.35; }
-.vistazo-ficha strong { font-size: 1.15rem; letter-spacing: .04em; }
-.vistazo-ficha span { font-size: .95rem; }
-.vistazo-neutra { border: 1px dashed var(--tinta-tenue); background: transparent; color: var(--tinta); }
-.vistazo-voto { background: var(--s7); color: var(--sobre-rol); }
-.vistazo-vigor { background: var(--s1); color: var(--sobre-rol); border-radius: 999px 12px 12px 999px; padding-left: 22px; }
-.vistazo-carril-chico { opacity: .85; }
-.vistazo-carril-chico .vistazo-ficha { padding: 8px 12px; }
-.vistazo-carril-chico .vistazo-ficha strong { font-size: 1rem; }
-.vistazo-sin-voto { border: 1px solid var(--linea); background: transparent; color: var(--tinta-tenue); justify-content: center; }
-.vistazo-sin-voto strong { font-weight: 600; letter-spacing: 0; }
 .vistazo-cifras { margin: 0 0 28px; padding: 20px; background: color-mix(in srgb, var(--tinta-tenue) 8%, var(--superficie)); border-radius: 12px; }
 .vistazo-cuadros { display: flex; flex-wrap: wrap; gap: 6px 12px; }
 .vistazo-grupo { display: flex; gap: 3px; }
@@ -909,33 +889,69 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .vistazo-cuadros-rdl i { background: var(--s3); }
 .vistazo-proporcion { margin: 8px 0 12px; font-size: 1.2rem; font-weight: 600; }
 .vistazo-fuente { margin: 16px 0 0; font-size: .85rem; color: var(--tinta-tenue); }
+/* «¿Quién elige a quién?» y «Ley o decreto-ley» (funciona.js): el mismo color por papel en las dos.
+   Ámbar = Gobierno, azul = Cortes y «se vota», verde = BOE y «entra en vigor» (nodo cuadrado de 4 px), gris = Tú, tribunales y «sin voto» (discontinuo).
+   Claro/oscuro como los .nivel-*: por el sistema (sin data-theme="light") o por data-theme="dark". */
+.funciona-ley, .funciona-elige {
+  --fn-gob-f: #fbeccb; --fn-gob-b: #d9a233; --fn-gob-t: #6b4a00;
+  --fn-voto-f: #dbe8f8; --fn-voto-b: #5b8fd1; --fn-voto-t: #174a8a;
+  --fn-vigor-f: #d7efdf; --fn-vigor-b: #4aa571; --fn-vigor-t: #17613a;
+  --fn-gris-f: #eeece6; --fn-gris-b: #b9b8b0; --fn-gris-t: #52514e;
+  --fn-hilo: #b9b8b0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .funciona-ley, :root:not([data-theme="light"]) .funciona-elige {
+    --fn-gob-f: #3a2d10; --fn-gob-b: #c98500; --fn-gob-t: #f2c76b;
+    --fn-voto-f: #1c3352; --fn-voto-b: #5f98e0; --fn-voto-t: #b9d4f7;
+    --fn-vigor-f: #15392a; --fn-vigor-b: #3fae78; --fn-vigor-t: #a8e2c1;
+    --fn-gris-f: #2c2c2a; --fn-gris-b: #5a5955; --fn-gris-t: #c3c2b7;
+    --fn-hilo: #5a5955;
+  }
+}
+:root[data-theme="dark"] .funciona-ley, :root[data-theme="dark"] .funciona-elige {
+  --fn-gob-f: #3a2d10; --fn-gob-b: #c98500; --fn-gob-t: #f2c76b;
+  --fn-voto-f: #1c3352; --fn-voto-b: #5f98e0; --fn-voto-t: #b9d4f7;
+  --fn-vigor-f: #15392a; --fn-vigor-b: #3fae78; --fn-vigor-t: #a8e2c1;
+  --fn-gris-f: #2c2c2a; --fn-gris-b: #5a5955; --fn-gris-t: #c3c2b7;
+  --fn-hilo: #5a5955;
+}
+.funciona-ley .fn-nodo, .funciona-elige .fn-nodo { flex: none; display: grid; place-items: center; box-sizing: border-box; border: 1.5px solid var(--fn-gris-b); background: var(--fn-gris-f); color: var(--fn-gris-t); font-weight: 700; border-radius: 50%; }
+.funciona-ley .fn-nodo.gob, .funciona-elige .fn-nodo.gob { background: var(--fn-gob-f); border-color: var(--fn-gob-b); color: var(--fn-gob-t); }
+.funciona-ley .fn-nodo.voto, .funciona-elige .fn-nodo.voto { background: var(--fn-voto-f); border-color: var(--fn-voto-b); color: var(--fn-voto-t); }
+.funciona-ley .fn-nodo.vigor, .funciona-elige .fn-nodo.vigor { background: var(--fn-vigor-f); border-color: var(--fn-vigor-b); color: var(--fn-vigor-t); border-radius: 4px; }
+.funciona-ley .fn-nodo.sin { border-style: dashed; }
+/* Ley o decreto-ley: tres carriles de tres nodos unidos por un hilo; ancho máximo para que no se estiren en escritorio. */
+.funciona-ley .fn-carriles { display: grid; gap: 22px; max-width: 560px; }
+.funciona-ley .fn-nombre { margin: 0 0 10px; font-size: 1.05rem; font-weight: 700; }
+.funciona-ley .fn-fila { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+.funciona-ley .fn-fila::before { content: ""; position: absolute; top: 11px; left: 16.67%; right: 16.67%; height: 1px; background: var(--fn-hilo); }
+.funciona-ley .fn-fila li { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 4px; min-width: 0; }
+.funciona-ley .fn-fila .fn-nodo { width: 22px; height: 22px; font-size: .72rem; line-height: 1; }
+.funciona-ley .fn-n { margin-top: 8px; font-size: 13px; font-weight: 600; line-height: 1.25; color: var(--tinta); }
+.funciona-ley .fn-d { margin-top: 3px; font-size: 12px; line-height: 1.3; color: var(--tinta-tenue); }
+.funciona-ley .fn-leyenda { max-width: 560px; margin: 20px 0 28px; font-size: .85rem; color: var(--tinta-2); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.funciona-ley .fn-leyenda i { flex: none; display: inline-block; width: 12px; height: 12px; }
+.funciona-ley .fn-leyenda i.g { border-radius: 50%; background: var(--fn-gob-f); border: 1.5px solid var(--fn-gob-b); }
+.funciona-ley .fn-leyenda i.c { border-radius: 50%; background: var(--fn-voto-f); border: 1.5px solid var(--fn-voto-b); margin-left: 8px; }
+.funciona-ley .fn-leyenda i.q { border-radius: 3px; background: var(--fn-vigor-f); border: 1.5px solid var(--fn-vigor-b); margin-left: 8px; }
+/* ¿Quién elige a quién?: cinco pasos en vertical, con un hilo y el verbo entre cada paso y el siguiente. */
+.funciona-elige .fn-cadena { position: relative; max-width: 560px; margin: 0; padding: 0; list-style: none; }
+.funciona-elige .fn-cadena::before { content: ""; position: absolute; left: 18px; top: 18px; bottom: 18px; width: 1px; background: var(--fn-hilo); }
+.funciona-elige .fn-paso { position: relative; display: flex; align-items: flex-start; gap: 12px; }
+.funciona-elige .fn-paso .fn-nodo { width: 36px; height: 36px; }
+.funciona-elige .fn-paso .fn-nodo svg { width: 22px; height: 22px; }
+.funciona-elige .fn-tx { padding-top: 1px; min-width: 0; }
+.funciona-elige .fn-tx b { display: block; font-size: 14px; font-weight: 600; line-height: 1.3; color: var(--tinta); }
+.funciona-elige .fn-tx span { display: block; font-size: 13px; line-height: 1.35; color: var(--tinta-tenue); }
+.funciona-elige .fn-verbo { position: relative; margin: 0; min-height: 30px; display: flex; align-items: center; padding-left: 48px; font-size: 12px; font-style: italic; color: var(--tinta-tenue); }
+@media (max-width: 640px) {
+  .funciona-ley .vistazo-pregunta, .funciona-elige .vistazo-pregunta { font-size: 1.3rem; }
+  .funciona-ley .vistazo-idea, .funciona-elige .vistazo-idea { font-size: 1.1rem; margin-bottom: 20px; }
+}
 @media (max-width: 640px) {
   .vistazo-tarjeta { padding: 24px 16px; }
-  .vistazo-cadena, .vistazo-fichas { flex-direction: column; }
   .vistazo-fila { flex-direction: column; align-items: flex-start; gap: 4px; }
   .vistazo-fila-nombre { width: auto; }
-  .vistazo-flecha-svg { transform: rotate(90deg); }
-  /* «¿Quién elige a quién?»: icono a la izquierda y texto a la derecha; flechas bajas entre pasos. */
-  .funciona-elige .vistazo-cadena { gap: 0; }
-  .funciona-elige .vistazo-paso { display: grid; grid-template-columns: 44px 1fr; column-gap: 12px; row-gap: 0; align-items: center; justify-items: start; padding: 10px 12px; text-align: left; }
-  .funciona-elige .vistazo-icono { grid-row: 1 / span 2; align-self: center; }
-  .funciona-elige .vistazo-flecha { height: 16px; }
-  .funciona-elige .vistazo-flecha-svg { width: 14px; height: 14px; }
-  /* «Ley o decreto-ley»: cada carril, una fila de tres casillas en el orden de la historia; flechas fuera. */
-  .funciona-ley .vistazo-carriles { gap: 14px; }
-  .funciona-ley .vistazo-fichas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-  .funciona-ley .vistazo-fichas > .vistazo-flecha { display: none; }
-  .funciona-ley .vistazo-ficha { padding: 10px 8px; overflow-wrap: anywhere; }
-  .funciona-ley .vistazo-ficha strong { font-size: .9rem; letter-spacing: .02em; }
-  .funciona-ley .vistazo-ficha span { font-size: .85rem; }
-  .funciona-ley .vistazo-vigor { padding-left: 12px; }
-  .funciona-ley .vistazo-carril-chico .vistazo-ficha { padding: 8px; }
-  .funciona-ley .vistazo-carril-chico .vistazo-ficha strong { font-size: .85rem; }
-}
-/* Los cinco pasos en fila no caben en pantallas medianas: en vertical. */
-@media (max-width: 900px) {
-  .vistazo-cadena { flex-direction: column; }
-  .vistazo-cadena .vistazo-flecha-svg { transform: rotate(90deg); }
 }
 
 /* Dibujos de «¿Hay Presupuestos nuevos?» y «¿Cuánto tarda el Constitucional?» (informe.js). */
