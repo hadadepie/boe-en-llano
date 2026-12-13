@@ -972,7 +972,7 @@ def test_un_vistazo_esta_en_la_ficha_y_en_explorar_pero_no_en_la_portada():
     datos = (WEB / "datos.html").read_text(encoding="utf-8")
     assert "Clasificado por reglas, no por IA; ver motivos" in app and "bloqueUnVistazo(n) ||" in app
     assert "unVistazo: true" in explorar and "unVistazo" not in portada  # la portada no crece con pastillas
-    assert "MAX_PASTILLAS_TARJETA = 3" in app and "etiquetas_motivos" in app
+    assert "MAX_PASTILLAS_TARJETA = 1" in app and "etiquetas_motivos" in app
     # Cada filtro de Explorar tiene su <select id="f-…"> (actualizar() los recorre por nombre, no por literal).
     for clave in re.search(r"filtros: \{([^}]*)\}", explorar).group(1).split(","):
         clave = clave.split(":")[0].strip()

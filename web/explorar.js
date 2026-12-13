@@ -351,7 +351,22 @@ function actualizar() {
   for (const [clave, valor] of Object.entries(explorar.filtros)) $(`f-${clave}`).value = valor;
   // Si hay un filtro de «De un vistazo» en marcha, su bloque se queda abierto para que se vea.
   if (["dinero", "accion", "colectivo", "social"].some((k) => explorar.filtros[k])) $("filtros-dv").open = true;
+  contarFiltrosActivos();
   pintarLista();
+}
+
+// «Filtrar (2 activos)»: en móvil los filtros van plegados y el botón dice cuántos hay en marcha.
+function contarFiltrosActivos() {
+  const n = Object.values(explorar.filtros).filter(Boolean).length;
+  $("filtros-activos").textContent = n ? `(${n} ${n === 1 ? "activo" : "activos"})` : "";
+}
+
+// En pantalla ancha los filtros están abiertos y fijos; en móvil, plegados salvo que la persona los abra.
+function ajustarCajaFiltros() {
+  const ancha = window.matchMedia("(min-width: 641px)");
+  const poner = () => { if (ancha.matches) $("filtros-caja").open = true; };
+  poner();
+  ancha.addEventListener("change", (e) => { $("filtros-caja").open = e.matches; });
 }
 
 // ---------- Lista ----------
@@ -379,6 +394,7 @@ function pintarLista() {
 
 window.PAGINA = {
   preparar() {
+    ajustarCajaFiltros();
     for (const clave of Object.keys(explorar.filtros)) {
       $(`f-${clave}`).addEventListener("change", (e) => { explorar.filtros[clave] = e.target.value; actualizar(); });
     }

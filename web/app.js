@@ -351,8 +351,11 @@ function etiquetas(n) {
 // «A quién afecta» lo decide una regla automática: la etiqueta lo dice y enlaza a su método.
 const EXPLICA_IMPACTO = "Estimación automática con reglas sobre el tipo de norma y su asunto, no una valoración. Cómo se calcula.";
 function enlaceImpacto(impacto) {
+  // El cuadradito repite el color del mosaico para ese nivel; es adorno (el texto ya lo dice), así que no se lee.
+  const cuadrito = ["Directo", "Colectivos", "Técnico"].includes(impacto)
+    ? el("span", { clase: `cuadrito cuadrito-${impacto}`, "aria-hidden": "true" }) : null;
   return el("a", { clase: `antetitulo-impacto impacto-${impacto}`, href: "como.html#clasificacion", title: EXPLICA_IMPACTO },
-    nombreImpacto(impacto), el("span", { clase: "estimacion", texto: " (estimación)" }));
+    cuadrito, nombreImpacto(impacto), el("span", { clase: "estimacion", texto: " (estimación)" }));
 }
 
 // Bajo cada titular, quién la decidió: lo que distingue esta web de un resumen del BOE. Si la norma
@@ -393,17 +396,20 @@ function cortarEnPalabra(texto, max) {
 // `unVistazo`: añade las pastillas de «De un vistazo» (máx. 3; solo «Explorar», la portada no las lleva).
 function tarjetaNorma(n, { largo = false, unVistazo = false } = {}) {
   const datos = [n.rango, fechaCorta(n.fecha)].filter(Boolean).join(" · ");
+  // En las listas, una sola pastilla; la ficha las tiene todas.
+  const pastillas = unVistazo ? pastillasUnVistazo(n.etiquetas, { max: MAX_PASTILLAS_TARJETA, tema: n.tema }) : null;
   return el("article", { clase: `tarjeta-norma ${claseTema(n)}` }, ...[
     el("p", { clase: "antetitulo" }, ...[
       esAutonomica(n) ? el("span", { clase: "pastilla-ambito", texto: `Solo ${n.ambito}` }) : null,
       esAutonomica(n) ? " " : null,
-      n.tema ? iconoTema(n.tema) : null, n.tema ? `${n.tema} · ` : null, `${datos} · `, enlaceImpacto(n.impacto),
+      enlaceImpacto(n.impacto), " · ",
+      n.tema ? iconoTema(n.tema) : null, n.tema ? `${n.tema} · ` : null, datos,
       n.ficha && n.ficha.estado === "ok" ? " · resumen automático" : null,
     ].filter(Boolean)),
     el("h3", { clase: "titular-tarjeta" }, enlaceNorma(n, "", [largo ? cortarEnPalabra(titularLargo(n), MAX_TITULAR_DESTACADA) : titular(n)])),
     tiraEnLinea(n) || lineaDecision(n),
-    unVistazo ? pastillasUnVistazo(n.etiquetas, { max: MAX_PASTILLAS_TARJETA }) : null,
-    unVistazo ? ayudaSocial(n.etiquetas, estado.leyendaDV, "details") : null,
+    pastillas,
+    pastillas && pastillas.querySelector(".dv-s") ? ayudaSocial(n.etiquetas, estado.leyendaDV, "details") : null,
   ].filter(Boolean));
 }
 
@@ -411,7 +417,10 @@ function tarjetaNorma(n, { largo = false, unVistazo = false } = {}) {
 // Cada norma lleva `etiquetas` = {a: acciones, d: dinero, c: colectivos, e: efecto, u: duración, s: 1 si es «social»} en
 // códigos; la leyenda código → texto está en datos/etiquetas.json. Es una clasificación por reglas sobre el título y
 // otros campos, no por IA: la ficha lo dice y enseña el motivo de cada etiqueta. Sin leyenda o sin etiquetas, no se pinta nada.
-const MAX_PASTILLAS_TARJETA = 3;
+const MAX_PASTILLAS_TARJETA = 1;
+// Colectivo de «A quién llega» que ya dice lo mismo que el tema de la tarjeta: en la lista no se repite.
+const TEMA_DEL_COLECTIVO = { empleo: "Trabajo y empleo", vivienda: "Vivienda y urbanismo", salud: "Salud, consumo y animales",
+  educacion: "Educación, cultura y ciencia", mujeres: "Derechos e igualdad" };
 const EJES_DV = { a: "Qué hace", d: "Dinero", c: "A quién llega", e: "Efecto", u: "Duración", s: "Social" };
 const DEFINICION_SOCIAL = "Social: la norma nombra un colectivo en su título (mayores, familias, vivienda…) y su efecto es «Da ayuda o derechos». Lo deciden reglas, no una valoración.";
 
@@ -452,8 +461,12 @@ function ayudaSocial(e, leyenda, forma) {
 // Orden de la ficha (todo lo que hay): qué hace, dinero, a quién llega, efecto, duración y «Social».
 const ORDEN_FICHA_DV = ["a", "d", "c", "e", "u", "s"];
 
-function pastillasUnVistazo(e, { max = Infinity, leyenda = estado.leyendaDV } = {}) {
+function pastillasUnVistazo(e, { max = Infinity, leyenda = estado.leyendaDV, tema = "" } = {}) {
   let hay = listaUnVistazo(e, leyenda);
+  if (tema) { // `c` guarda el texto de la leyenda; se descartan los colectivos cuyo tema ya está en la tarjeta
+    const repetidos = new Set(Object.entries(TEMA_DEL_COLECTIVO).filter(([, t]) => t === tema).map(([c]) => (leyenda.c || {})[c]));
+    hay = hay.filter((p) => !(p.eje === "c" && repetidos.has(p.texto)));
+  }
   if (max !== Infinity) hay = hay.slice(0, max);
   else hay.sort((x, y) => ORDEN_FICHA_DV.indexOf(x.eje) - ORDEN_FICHA_DV.indexOf(y.eje));
   if (!hay.length) return null;
