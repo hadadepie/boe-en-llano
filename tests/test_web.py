@@ -995,5 +995,8 @@ def test_la_leyenda_de_un_vistazo_conoce_todos_los_codigos_de_las_semanas():
     assert not desconocidos, desconocidos
 
 
-def test_explorar_tiene_la_tabla_de_dinero_por_tema():
-    assert 'id="tabla-dinero-tema"' in (WEB / "datos.html").read_text(encoding="utf-8")
+def test_legislatura_tiene_la_tabla_de_dinero_por_tema():
+    assert 'id="tabla-dinero-tema"' in (WEB / "legislatura.html").read_text(encoding="utf-8")
+    assert 'id="tabla-dinero-tema"' not in (WEB / "datos.html").read_text(encoding="utf-8")
+    js = (WEB / "legislatura.js").read_text(encoding="utf-8")
+    assert "function pintarDineroPorTema" in js and "pintarDineroPorTema()" in js

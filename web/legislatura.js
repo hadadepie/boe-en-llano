@@ -821,6 +821,42 @@ function pintarLeyes(I) {
       el("td", { texto: x.tema || "—" })))));
 }
 
+// ---------- El dinero, por tema (indice.dinero_por_tema, acumulado de todas las normas guardadas) ----------
+
+async function pintarDineroPorTema() {
+  const seccion = $("dinero-tema-seccion");
+  const d = estado.indice.dinero_por_tema;
+  seccion.hidden = true;
+  if (!d || !d.filas || !d.filas.length) return;
+  const leyenda = ((await cargarLeyendaUnVistazo()) || {}).d || {};
+  const maximo = Math.max(1, ...d.filas.flatMap((f) => d.columnas.map((c) => f.celdas[c] || 0)));
+  const total = (c) => d.filas.reduce((s, f) => s + (f.celdas[c] || 0), 0);
+  const suma = (f) => d.columnas.reduce((s, c) => s + (f.celdas[c] || 0), 0);
+  const celda = (n) => {
+    const td = el("td", { texto: miles(n) });
+    if (n) td.style.background = `color-mix(in srgb, var(--acento-suave) ${Math.round(25 + 75 * n / maximo)}%, transparent)`;
+    return td;
+  };
+  $("tabla-dinero-tema").replaceChildren(
+    el("caption", { texto: "Normas que mueven dinero, por tema y tipo de dinero" }),
+    el("thead", {}, el("tr", {},
+      el("th", { scope: "col", texto: "Tema" }),
+      ...d.columnas.map((c) => el("th", { scope: "col", texto: leyenda[c] || c })),
+      el("th", { scope: "col", texto: "Total con dinero" }),
+      el("th", { scope: "col", texto: "Normas del tema" }))),
+    el("tbody", {}, ...d.filas.map((f) => el("tr", {},
+      el("th", { scope: "row", texto: f.tema }),
+      ...d.columnas.map((c) => celda(f.celdas[c] || 0)),
+      el("td", { texto: miles(suma(f)) }),
+      el("td", { texto: miles(f.total) })))),
+    el("tfoot", {}, el("tr", {},
+      el("th", { scope: "row", texto: "Total" }),
+      ...d.columnas.map((c) => el("td", { texto: miles(total(c)) })),
+      el("td", { texto: miles(d.filas.reduce((s, f) => s + suma(f), 0)) }),
+      el("td", { texto: miles(d.normas) }))));
+  seccion.hidden = false;
+}
+
 window.PAGINA = {
   sinEdicion: true,
   preparar() {
@@ -830,6 +866,7 @@ window.PAGINA = {
     pintarEtiquetaLegislatura();
     pintarLegislatura();
     pintarEncargos();
+    pintarDineroPorTema();
     cargarInforme().then(pintarInforme).then(irAlAncla);
   },
 };
