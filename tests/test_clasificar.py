@@ -136,10 +136,11 @@ def test_clasificar_carpeta_no_repite_llamadas_a_la_ia(tmp_path):
     assert guardada["tema"] == "Derechos e igualdad" and guardada["clasificacion"]["metodo"] == "ia"
 
 
-def test_monedas_conmemorativas_no_son_movilidad():
-    """«emisión» suelta no es medio ambiente (monedas de Mérida); «emisiones» sí."""
-    n = norma(titulo="Orden por la que se dispone la emisión, acuñación y puesta en circulación de monedas conmemorativas", rango="Orden")
-    assert clasificar.clasificar(n)["tema"] != "Movilidad, energía y medio ambiente"
+def test_monedas_conmemorativas_son_dinero():
+    """Emitir moneda (Mérida) es «Impuestos y dinero», no medio ambiente; «emisiones» de gases sí lo es."""
+    n = norma(titulo="Orden por la que se acuerda la emisión, acuñación y puesta en circulación de monedas de 2 euro conmemorativas",
+              rango="Orden", epigrafe="Moneda metálica. Acuñación", materias=["Monedas conmemorativas"])
+    assert clasificar.clasificar(n)["tema"] == "Impuestos y dinero"
     n = norma(titulo="Real Decreto sobre emisiones de gases de efecto invernadero", rango="Real Decreto")
     assert clasificar.clasificar(n)["tema"] == "Movilidad, energía y medio ambiente"
 

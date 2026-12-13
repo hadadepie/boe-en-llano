@@ -50,7 +50,7 @@ PALABRAS_TEMA = {
         "impuesto", "tribut", "fiscal", "irpf", "iva", "tasas", "presupuest",
         "creditos extraordinarios", "creditos presupuestarios", "deuda publica", "tesoro",
         "financiacion de las comunidades", "financiacion territorial", "recaudacion",
-        "prestamo", "intereses", "hacienda", "catastro", "cesion de tributos",
+        "prestamo", "intereses", "hacienda", "catastro", "cesion de tributos", "moneda", "acunacion",
     ],
     "Vivienda y urbanismo": [
         "vivienda", "urbanis", "suelo", "arrendamientos urbanos", "alquiler",
