@@ -18,7 +18,7 @@ function funcionaIcono(trazos) {
 /* Paso de «¿Quién elige a quién?»; el verbo (texto real) va en su propio elemento de la lista, entre este paso y el siguiente. */
 function funcionaPaso(tipo, trazos, palabra, linea, verbo) {
   return `<li class="fn-paso">${funcionaNodo(tipo, funcionaIcono(trazos))}<div class="fn-tx"><b>${palabra}</b><span>${linea}</span></div></li>` +
-    (verbo ? `<li class="fn-verbo">${verbo}</li>` : "");
+    (verbo ? `<li class="fn-verbo" aria-hidden="true">${verbo}</li>` : "");
 }
 
 /* Carril de «Ley o decreto-ley»: pasos [tipo, nombre, detalle]; los tres nodos van en el orden de la historia. */
@@ -31,15 +31,15 @@ function funcionaCarril(etiqueta, nombre, pasos) {
 function funcionaPintarElige(caja) {
   const pasos = [
     funcionaPaso("", '<circle cx="12" cy="7" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/>', "Tú", "Votas en las elecciones generales.", "eliges"),
-    funcionaPaso("voto", '<path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.5 7H3.5z"/>', "Las Cortes", "Congreso y Senado votan las leyes.", "eligen al presidente"),
+    funcionaPaso("voto", '<path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20.5 7H3.5z"/>', "Las Cortes", "Congreso y Senado votan las leyes.", "el Congreso elige al presidente"),
     funcionaPaso("gob", '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>', "El Gobierno", "El Congreso elige al presidente. El Gobierno aprueba decretos y órdenes.", "publica"),
-    funcionaPaso("vigor", '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>', "El BOE", "Todo se publica aquí. Sin publicarse, ninguna norma se puede aplicar.", "pueden anular"),
+    funcionaPaso("vigor", '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>', "El BOE", "Todo se publica aquí. Sin publicarse, ninguna norma se puede aplicar.", "los tribunales pueden anular"),
     funcionaPaso("", '<path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>', "Los tribunales", "Pueden anular una norma que no respete la Constitución o la ley.", ""),
   ];
   caja.innerHTML =
     '<h2 id="v-quien" class="vistazo-pregunta">¿Quién elige a quién?</h2>' +
     '<p class="vistazo-idea">Tu voto elige las Cortes; el Congreso elige al presidente del Gobierno; lo que aprueban sale en el BOE, y los tribunales pueden anularlo.</p>' +
-    '<div class="vistazo-dibujo" role="group" aria-label="Cadena de cinco pasos: tú votas en las elecciones generales y eliges las Cortes; las Cortes (Congreso y Senado) votan las leyes y eligen al presidente del Gobierno; el Gobierno aprueba decretos y órdenes, y los publica; el BOE publica todo, y sin publicarse ninguna norma se puede aplicar; los tribunales pueden anular una norma que no respete la Constitución o la ley.">' +
+    '<div class="vistazo-dibujo" role="group" aria-label="Cadena de cinco pasos: tú votas en las elecciones generales y eliges las Cortes; las Cortes (Congreso y Senado) votan las leyes, y el Congreso elige al presidente del Gobierno; el Gobierno aprueba decretos y órdenes, y los publica; el BOE publica todo, y sin publicarse ninguna norma se puede aplicar; los tribunales pueden anular una norma que no respete la Constitución o la ley.">' +
     `<ol class="fn-cadena" role="list">${pasos.join("")}</ol></div>` +
     '<p class="vistazo-nota">El Rey firma las leyes y los decretos, pero no decide lo que dicen. Las comunidades autónomas tienen su propia cadena.</p>';
   const enlace = document.createElement("p");
