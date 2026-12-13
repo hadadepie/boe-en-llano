@@ -120,6 +120,8 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   umbrales «En naranja…») con visto bueno; decidir si la banda llega a las fichas.
 - Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
   389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
+- Ideas de la autora del 13/12 (por decidir, detalle en `.claude/HANDOFF.md`): «No dice:» en naranja; «El dinero, por tema» a 390 px
+  (sin scroll horizontal: tarjetas por tema); volver a colores en el selector de nivel de «¿Quién decide qué?» sin repetir los de los papeles.
 - Idea futura «Mi comunidad»: selector que recuerda la comunidad en el navegador y destaca sus normas; sin servidor.
 
 ### 5 · T7 · Comparar con la XIV legislatura — sin empezar
