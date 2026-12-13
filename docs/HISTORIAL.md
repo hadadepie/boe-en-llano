@@ -3,6 +3,13 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026: unidad a la vista en los gráficos de dinero
+
+- Web (`ffaba08c`, `web/comunidades.js`): la unidad queda a la vista en los gráficos de Dinero. Notas «Millones de euros, {año} (…)» bajo ¿De cuánto dispone?, ¿A qué lo dedica? y ¿Cuánto gastó de verdad? (años de `D.año_presupuesto` / `D.año_liquidacion`); «Euros (€) por habitante» en el gráfico de las 17 comunidades; subtítulo «Número de reales decretos-ley que aprueban gasto nuevo, por año».
+- Correcciones: entrada en «Correcciones» de la web sobre la unidad de los gráficos de dinero.
+- Backlog 1d: propuesta «Unidad a la vista en los gráficos de Dinero» resuelta.
+- Pruebas: suite 519 passed.
+
 ## Hecho el 13/12/2026 (cierre de T3): web publicada en el móvil real
 
 - Action de publicación lanzada: «Pruebas» pasó, incluidas las pruebas JS (es la primera vez que corren en la Action).

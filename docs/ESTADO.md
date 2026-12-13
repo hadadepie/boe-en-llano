@@ -88,7 +88,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
 - Gráfico de escritorio de «El dinero, por tema» hecho y subido (`c54c0eea`; textos aprobados). Falta lanzar la Action de
   publicación y verlo en el móvil real (lista D) y en escritorio; «Correcciones» ya explica los cambios del 13/12 (sesión de simplificación).
-- Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d). Lo que queda de 1d: G1–G3 en T4 y el resto de 1d, al final (puesto 7).
+- Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d) y unidad a la vista en los gráficos de Dinero (backlog 1d). Lo que queda de 1d: G1–G3 en T4 y el resto de 1d, al final (puesto 7).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
 - Etiquetas (13/12, revisión de la autora): idea de etiqueta/colectivo «Juego» (tragaperras y similares; hoy no la cubre
