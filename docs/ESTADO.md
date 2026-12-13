@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 13/12/2026 (cierre de la tarde). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 13/12/2026 (cierre de la noche). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -82,7 +82,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Publicada el 13/12/2026. Mirar que «Pruebas» pasó en la Action (incluidas las pruebas JS, nunca ejecutadas antes).
 - Móvil real, a 390 px y en oscuro: «Detalle y fuente» en azul y el naranja solo en la banda «Sobre este dato» y las ayudas de «De un vistazo»;
   cuadro «El dinero, por tema» en La legislatura; titulares de 180 caracteres en las filas; desplegable «¿Qué es Social?»; la guía:
-  selector de nivel en gris (G4), carril «Real decreto u orden» con «sin votación» (G5), cuadrados en grupos de 10 y «hasta el 7 de diciembre de 2026» (G6), «en dos imágenes» (G7).
+  selector de nivel en ocre/magenta/verde azulado (G4), «No dice:» en naranja, «El dinero, por tema» en lista plegable (≤640 px) y gráfico apilado (escritorio), carril «Real decreto u orden» con «sin votación» (G5), cuadrados en grupos de 10 y «hasta el 7 de diciembre de 2026» (G6), «en dos imágenes» (G7).
 - Revisar el explicador «¿Quién decide qué?» (pendiente de T5).
 - Hecho cuando: revisada en el móvil y anotados los fallos.
 
@@ -94,8 +94,8 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 
 ### 3 · T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
-- Gráfico de escritorio de «El dinero, por tema» hecho (`c54c0eea`, sin subir): pendiente el visto bueno de la autora a sus 2 textos nuevos
-  (línea «No dice:» y nota «La escala es la misma…») y verlo en el móvil real (lista D) y en escritorio.
+- Gráfico de escritorio de «El dinero, por tema» hecho y subido (`c54c0eea`; textos aprobados). Falta lanzar la Action de
+  publicación y verlo en el móvil real (lista D) y en escritorio; «Correcciones» sin entrada para los cambios del 13/12 por la noche.
 - Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d). Lo que queda de 1d: G1–G3 en T4 y el resto de 1d, al final (puesto 7).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
@@ -122,8 +122,6 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   umbrales «En naranja…») con visto bueno; decidir si la banda llega a las fichas.
 - Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
   389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
-- Ideas de la autora del 13/12 (por decidir, detalle en `.claude/HANDOFF.md`): «No dice:» en naranja; «El dinero, por tema» a 390 px
-  (sin scroll horizontal: tarjetas por tema); volver a colores en el selector de nivel de «¿Quién decide qué?» sin repetir los de los papeles.
 - Idea futura «Mi comunidad»: selector que recuerda la comunidad en el navegador y destaca sus normas; sin servidor.
 
 ### 5 · T7 · Comparar con la XIV legislatura — sin empezar

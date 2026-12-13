@@ -3,6 +3,12 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 13/12/2026 (noche): ideas de la autora, dinero por tema en móvil y escritorio
+
+- «No dice:» en naranja `--info` (`c8a14efd`). Selector de nivel de «¿Quién decide qué?» con colores propios: ocre, magenta y verde azulado, con versión oscura (mismo commit).
+- «El dinero, por tema» en móvil (≤640 px): lista plegable, todo cerrado al arrancar, con barra apilada por tipo de dinero a escala común (`a80b71bf`, `faa038b4`; maqueta en `Maqueta dinero por tema movil.html`, sin versionar).
+- Gráfico de barras apiladas del mismo cuadro en escritorio, con la tabla debajo, un «No dice:» y una nota de escala (textos aprobados) (`c54c0eea`). Subido todo a `origin/main`.
+
 ## Hecho el 13/12/2026 (tarde): azul en «Detalle y fuente», gráficos G4–G7 y congreso.es
 
 - «Detalle y fuente» vuelve a azul (color de acento, también el contorno de foco); el naranja `--info` queda en la banda «Sobre este dato» y las ayudas de «De un vistazo» (`1c689a87`).
