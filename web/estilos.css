@@ -915,6 +915,22 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
   .vistazo-fila { flex-direction: column; align-items: flex-start; gap: 4px; }
   .vistazo-fila-nombre { width: auto; }
   .vistazo-flecha-svg { transform: rotate(90deg); }
+  /* «¿Quién elige a quién?»: icono a la izquierda y texto a la derecha; flechas bajas entre pasos. */
+  .funciona-elige .vistazo-cadena { gap: 0; }
+  .funciona-elige .vistazo-paso { display: grid; grid-template-columns: 44px 1fr; column-gap: 12px; row-gap: 0; align-items: center; justify-items: start; padding: 10px 12px; text-align: left; }
+  .funciona-elige .vistazo-icono { grid-row: 1 / span 2; align-self: center; }
+  .funciona-elige .vistazo-flecha { height: 16px; }
+  .funciona-elige .vistazo-flecha-svg { width: 14px; height: 14px; }
+  /* «Ley o decreto-ley»: cada carril, una fila de tres casillas en el orden de la historia; flechas fuera. */
+  .funciona-ley .vistazo-carriles { gap: 14px; }
+  .funciona-ley .vistazo-fichas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .funciona-ley .vistazo-fichas > .vistazo-flecha { display: none; }
+  .funciona-ley .vistazo-ficha { padding: 10px 8px; overflow-wrap: anywhere; }
+  .funciona-ley .vistazo-ficha strong { font-size: .9rem; letter-spacing: .02em; }
+  .funciona-ley .vistazo-ficha span { font-size: .8rem; }
+  .funciona-ley .vistazo-vigor { padding-left: 12px; }
+  .funciona-ley .vistazo-carril-chico .vistazo-ficha { padding: 8px; }
+  .funciona-ley .vistazo-carril-chico .vistazo-ficha strong { font-size: .85rem; }
 }
 /* Los cinco pasos en fila no caben en pantallas medianas: en vertical. */
 @media (max-width: 900px) {
@@ -989,10 +1005,9 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .decide-choque { margin: 12px 0 0; }
 @media (max-width: 640px) {
   .decide-tarjetas { grid-template-columns: 1fr; }
-  /* Los 8 temas, en una tira que se desliza en horizontal (asoma el siguiente para que se vea que hay más). */
-  .decide-temas { position: relative; flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity;
-    margin-right: -16px; padding: 2px 16px 8px 2px; scrollbar-width: thin; }
-  .decide-tema { flex: none; white-space: nowrap; scroll-snap-align: start; padding: 6px 12px; font-size: .95rem; }
+  /* Los 8 temas, en una rejilla de 2 columnas: se ven todos, sin deslizar. */
+  .decide-temas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .decide-tema { justify-content: flex-start; padding: 8px 10px; font-size: .95rem; text-align: left; }
 }
 
 /* Lo esencial: barras sencillas (dinero.html, 06/12/2026). Una barra horizontal al 100 % partida en tramos; el ancho de
