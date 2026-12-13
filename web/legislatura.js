@@ -823,6 +823,9 @@ function pintarLeyes(I) {
 
 // ---------- El dinero, por tema (indice.dinero_por_tema, acumulado de todas las normas guardadas) ----------
 
+// Color de cada tipo de dinero, en el orden de columnas; los mismos que .dinero-movil .c0-.c3 en estilos.css
+const COLORES_DINERO = ["--s1", "--s2", "--s7", "--s3"];
+
 async function pintarDineroPorTema() {
   const seccion = $("dinero-tema-seccion");
   const d = estado.indice.dinero_por_tema;
@@ -881,13 +884,38 @@ async function pintarDineroPorTema() {
           }),
           el("span", { clase: "normas-tema", texto: "Normas del tema" }), el("span", { clase: "n", texto: miles(f.total) })));
     }));
+  // Gráfico de escritorio (>640 px; en móvil se oculta con CSS): barras apiladas, escala común en número de normas
+  const filasG = d.filas;
+  const nombre = (c) => leyenda[c] || c;
+  const mayor = filasG.reduce((a, f) => (suma(f) > suma(a) ? f : a), filasG[0]);
+  $("grafico-dinero-tema").setAttribute("aria-label",
+    `Barras horizontales apiladas: normas con dinero de cada uno de los ${filasG.length} temas, por tipo de dinero. El detalle está en la tabla de debajo.`);
+  $("caja-grafico-dinero-tema").style.height = `${Math.max(180, 90 + filasG.length * 36)}px`;
+  $("nota-grafico-dinero-tema").textContent =
+    `La escala es la misma para todos los temas: ${mayor.tema} es el que tiene más normas con dinero (${miles(suma(mayor))}) y marca el ancho; ` +
+    `los temas con pocas normas se ven muy cortos. Las cifras exactas están en la tabla.`;
+  nuevoGrafico("dineroTema", $("grafico-dinero-tema"), {
+    type: "bar",
+    data: { labels: filasG.map((f) => f.tema),
+      datasets: d.columnas.map((c, k) => ({ label: nombre(c), data: filasG.map((f) => f.celdas[c] || 0),
+        backgroundColor: variable(COLORES_DINERO[k % COLORES_DINERO.length]), borderColor: variable("--fondo"), borderWidth: { right: 2 }, maxBarThickness: 24 })) },
+    options: {
+      indexAxis: "y", responsive: true, maintainAspectRatio: false,
+      scales: { x: { stacked: true, ...ejeValores(), title: { display: true, text: "Normas con dinero", color: variable("--tinta-2") } },
+        y: { stacked: true, ...ejeNombres() } },
+      plugins: { legend: leyendaArriba(),
+        tooltip: { callbacks: { title: (items) => filasG[items[0].dataIndex].tema,
+          label: (item) => `${item.dataset.label}: ${plural(item.raw, "norma", "normas")}`,
+          footer: (items) => `Total con dinero: ${miles(suma(filasG[items[0].dataIndex]))} de ${plural(filasG[items[0].dataIndex].total, "norma", "normas")} del tema` } } },
+    },
+  });
   seccion.hidden = false;
 }
 
 window.PAGINA = {
   sinEdicion: true,
   preparar() {
-    repintarAlCambiar(() => { pintarLegislatura(); pintarEncargos(); cargarInforme().then(pintarInforme); });
+    repintarAlCambiar(() => { pintarLegislatura(); pintarEncargos(); pintarDineroPorTema(); cargarInforme().then(pintarInforme); });
   },
   pintar() {
     pintarEtiquetaLegislatura();

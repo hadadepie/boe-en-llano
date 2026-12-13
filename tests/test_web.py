@@ -423,7 +423,7 @@ def test_guia_empieza_por_las_imagenes_y_pliega_los_esquemas():
 
 
 # Pie de dato: filas «Detalle y fuente» y líneas «No dice:» de cada página (como.html y correcciones.html no lo usan).
-PIE_DE_DATO = {"index.html": (2, 0), "datos.html": (1, 1), "legislatura.html": (7, 6), "dinero.html": (3, 3),
+PIE_DE_DATO = {"index.html": (2, 0), "datos.html": (1, 1), "legislatura.html": (7, 7), "dinero.html": (3, 3),
                "tribunales.html": (2, 2), "umbrales.html": (3, 3), "guia.html": (0, 1)}
 # Lo que anuncia cada fila, en orden de aparición en la página.
 RESUMENES = {
@@ -436,8 +436,9 @@ RESUMENES = {
     "umbrales.html": ["año a año", "cada renovación", "cada reforma"],
     "guia.html": [],
 }
-# «La legislatura en pocas frases» no tiene detalle: su fuente sigue a la vista.
-SIN_DETALLE = {("legislatura.html", "pocas-frases")}
+# «La legislatura en pocas frases» no tiene detalle: su fuente sigue a la vista. «El dinero, por tema» tampoco
+# (solo el aviso «No dice:», sin fila de fuente).
+SIN_DETALLE = {("legislatura.html", "pocas-frases"), ("legislatura.html", "dinero-tema-seccion")}
 SIN_CIERRE = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
 
