@@ -82,30 +82,15 @@ function pintarCifrasLegislatura() {
   const C = estado.indice.cifras_legislatura;
   if (!C || !C.leyes) return;
   const L = (estado.indice.legislatura || {}).resumen;
-  const tarjetas = [
-    tarjetaCifra("legislatura.html#informe", plural(C.leyes, "ley", "leyes"),
-      `de las Cortes; del Gobierno, ${plural(C.rdl, "real decreto-ley", "reales decretos-ley")} y ${plural(C.rd, "real decreto", "reales decretos")}.`,
-      "Quién decidió"),
-  ];
+  // Una sola tarjeta (13/12/2026): leyes y decretos-ley; dinero y tribunales quedan en el menú y en «La legislatura».
+  let texto = `de las Cortes; del Gobierno, ${plural(C.rdl, "real decreto-ley", "reales decretos-ley")} y ${plural(C.rd, "real decreto", "reales decretos")}.`;
   if (L) {
     const sinVoto = decretosSinVotacion(estado.indice);
     const pendientes = !sinVoto ? "" : sinVoto === 1 ? " De otro aún no hay votación publicada." : ` De otros ${miles(sinVoto)} aún no hay votación publicada.`;
-    tarjetas.push(tarjetaCifra("legislatura.html#legislatura", `${miles(L.convalidado)} convalidados`,
-      `de los reales decretos-ley votados en el Congreso; ${miles(L.derogado)} derogados.${pendientes}`, "Los decretos-ley"));
+    texto += ` ${miles(L.convalidado)} convalidados de los reales decretos-ley votados en el Congreso; ${miles(L.derogado)} derogados.${pendientes}`;
   }
-  if (C.leyes_presupuestos === 0) {
-    tarjetas.push(tarjetaCifra("dinero.html", "Ninguna ley de Presupuestos",
-      "en la legislatura: siguieron prorrogados los de 2023.", "El dinero público"));
-  } else {
-    tarjetas.push(tarjetaCifra("dinero.html", "El dinero", "de dónde sale el dinero público y a dónde va.", "El dinero público"));
-  }
-  const tc = C.sentencias_tc;
-  tarjetas.push(tc.sentencias
-    ? tarjetaCifra("tribunales.html", plural(tc.nulidad, "vez", "veces"),
-      `declaró el Constitucional la nulidad, total o parcial, de lo juzgado en ${plural(tc.sentencias, "sentencia", "sentencias")} sobre normas.`, "Los tribunales")
-    : tarjetaCifra("tribunales.html", "Los tribunales", "qué normas se recurren y qué decidió el Constitucional.", "Los tribunales"));
   $("t-informes").textContent = `La legislatura en cifras, desde el ${fechaMedia(C.desde)}`;
-  $("informes-lista").replaceChildren(...tarjetas);
+  $("informes-lista").replaceChildren(tarjetaCifra("legislatura.html#informe", plural(C.leyes, "ley", "leyes"), texto, "La legislatura"));
   $("informes-lista").closest("nav").classList.add("informes-cifras");
   $("informes-capas").hidden = false; // «Detalle y fuente» de esas cifras (index.html)
 }
