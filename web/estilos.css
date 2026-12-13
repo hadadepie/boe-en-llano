@@ -132,10 +132,10 @@ h3 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
 .mz summary { list-style: none; cursor: pointer; padding: 10px 0; }
 .mz summary::-webkit-details-marker { display: none; }
 .mz summary:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; border-radius: 6px; }
-.mz .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.mz .cab { display: grid; grid-template-columns: 1fr auto 1em; align-items: baseline; gap: 8px; }
 .mz .cab b { font-size: 1.05rem; }
 .mz .cab .n { font-size: 1.2rem; }
-.mz .cab::after { content: "▾"; color: var(--tinta-2); margin-left: 6px; }
+.mz .cab::after { content: "▾"; color: var(--tinta-2); text-align: right; }
 .mz[open] .cab::after { content: "▴"; }
 .mz .n { font-variant-numeric: tabular-nums; font-weight: 600; }
 .mz .apil-marco { margin-top: 6px; }

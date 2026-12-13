@@ -94,6 +94,9 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 
 ### 3 · T2 · Claridad, interés y gráficos
 - Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
+- Gráfico de escritorio para «El dinero, por tema» (La legislatura), tras D móvil: barras horizontales apiladas por tema y tipo de dinero
+  (Chart.js), con la tabla debajo. Ojo: «Instituciones, ayudas e internacional» (444) aplasta al resto y casi todo es «Concede o reparte»;
+  llevar nota o «No dice:». Escala común entre temas, como en D. Textos, con visto bueno de la autora.
 - Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d). Lo que queda de 1d: G1–G3 en T4 y el resto de 1d, al final (puesto 7).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
