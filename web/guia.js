@@ -22,7 +22,8 @@
   const unos = (x) => (Number.isInteger(x) ? miles(x) : `unos ${miles(Math.round(x))}`);
   const porId = (id) => document.getElementById(id);
   try {
-    const cat = Object.fromEntries((await leer("informe.json")).categorias.map((c) => [c.clave, c]));
+    const informe = await leer("informe.json");
+    const cat = Object.fromEntries(informe.categorias.map((c) => [c.clave, c]));
     const leyes = cat.cortes ? cat.cortes.n : 0, rdl = cat.rdl ? cat.rdl.n : 0;
     if (!(leyes && rdl)) return;
     // Un cuadrado por norma, en grupos de 10 (cada grupo, un bloque que no se parte) para poder contarlos.
@@ -44,7 +45,12 @@
     porId("guia-cuadros").hidden = false;
     // El número de la legislatura del subtítulo es opcional: sin él queda «En la legislatura».
     const L = (await leer("indice.json")).legislatura;
-    if (L && L.legislatura) porId("vistazo-subtitulo").textContent = `En la ${L.legislatura} legislatura`;
+    if (L && L.legislatura) {
+      // «hasta el…» es el último día que cuentan las cifras (informe.json); sin fecha válida, queda sin ella.
+      const hasta = new Date(`${informe.hasta}T12:00:00`);
+      const cola = Number.isNaN(hasta.getTime()) ? "" : `, hasta el ${hasta.toLocaleDateString("es-ES", { dateStyle: "long" })}`;
+      porId("vistazo-subtitulo").textContent = `En la ${L.legislatura} legislatura${cola}`;
+    }
   } catch {
     /* Sin datos, la guía se lee igual. */
   }
