@@ -1013,9 +1013,9 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 }
 
 /* ======================================================================
-   Rediseño móvil: cabecera de una fila (52 px, no fija), pastilla y «Menú»
+   Rediseño móvil: cabecera de una fila (52 px, fija arriba), pastilla y «Menú»
    ====================================================================== */
-.mancheta { position: relative; z-index: 20; height: 52px; background: var(--superficie); border-bottom: 3px double var(--tinta); }
+.mancheta { position: sticky; top: 0; z-index: 20; height: 52px; background: var(--superficie); border-bottom: 3px double var(--tinta); }
 .mancheta-fila { display: flex; align-items: center; gap: 8px; height: 49px; }
 .mancheta-nombre { display: inline-flex; align-items: center; min-height: 44px; min-width: 0; margin-right: auto; line-height: 1.15;
   font-family: var(--serif); font-size: 1.1rem; font-weight: 700; color: var(--tinta); text-decoration: none; }
@@ -1129,3 +1129,14 @@ span.pastilla { padding: 4px 10px; border-radius: 999px; background: var(--super
 /* Banda «Sobre este dato»: explica el dato (método, fuente), no es la información en sí */
 .sobre-el-dato { background: var(--info-suave); border-left: 4px solid var(--info); border-radius: var(--radio); padding: 10px 12px; margin: 8px 0; color: var(--tinta-2); font-size: .9rem; }
 .sobre-el-dato-rotulo { display: block; font-size: .8rem; font-weight: 700; color: var(--info); margin-bottom: 2px; }
+
+/* Cabecera fija: los saltos a un ancla no quedan tapados y la ficha lateral baja bajo la cabecera. */
+html { scroll-padding-top: 64px; }
+.ficha { top: 68px; max-height: calc(100vh - 84px); }
+.cab-panel { max-height: calc(100vh - 64px); overflow-y: auto; }
+/* Escritorio: «Menú» a la izquierda, antes del nombre; su panel cuelga a la izquierda. */
+@media (min-width: 641px) {
+  .mancheta-fila .desplegable.menu { order: -1; }
+  .mancheta-fila .mancheta-nombre { margin-right: auto; }
+  .panel-menu { right: auto; left: max(8px, calc((100% - 1120px) / 2 + 16px)); }
+}
