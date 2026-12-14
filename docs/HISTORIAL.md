@@ -3,6 +3,15 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (exploración): grafo de instituciones y verificación de nombramientos
+
+- Maqueta `Maqueta grafo instituciones.html` (raíz, sin versionar, solo para entender): 13 instituciones, 5 tipos de flecha
+  (decide, propone, formaliza, opina sin voto, controla), 5 vistas con distribución propia y animación, y un caso del Fiscal General.
+- `investigador-fuentes` leyó en el BOE los nombramientos (CE, LOPJ, Ley 50/1981, LO 2/1982, LO 3/1981): `exploracion_grafo/fuentes.md`.
+  Corrigió la maqueta: las cuotas del TC, CGPJ y Tribunal de Cuentas son «decide», no «propone»; el Fiscal General lo decide el Gobierno
+  (informe del CGPJ no vinculante, comparecencia sin voto; requisitos del art. 29; STS 28/01/2025).
+- Propuesta 2.8 del backlog: fichas «Qué hace cada institución».
+
 ## Hecho el 14/12/2026 (T9): infografías más claras
 - «Cuánto dura cada mandato»: las barras llevan los años dentro; «+5, una sola vez» va en la parte opcional (relleno claro con borde discontinuo, no rayado); sin eje ni leyenda; línea a los 5 años y ancho completo = 10 años.
 - «Quién propone…»: esquema con iconos y color por función (Propone o elige = azul `--fn-voto-*`, Mayoría = gris, Nombra = ámbar `--fn-gob-*`, Mandato = verde `--fn-vigor-*`); 10 bloques `details.via.via-tri` con sprite SVG. En móvil (≤760 px) son plegables con el primero abierto; en escritorio, fila horizontal siempre abierta. JS `ajustarEsquemaQuienElige` (matchMedia 761 px) en `web/tribunales.js`. Commits `9a62c1a4` (esquema) y `df1f0985` (arreglo del tabulador). Motivo: la autora quería iconos y color como en G2; el gris fue decisión propia que se apartaba de la maqueta aprobada. Se borró el CSS `.esq-*` y `.br-eje`.

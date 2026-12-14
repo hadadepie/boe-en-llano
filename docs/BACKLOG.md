@@ -803,6 +803,26 @@ siempre.
 
 ---
 
+### 2.8 Qué hace cada institución: fichas de actores 💡 (14/12/2026, idea de la autora)
+
+- **Pregunta:** la web explica quién elige a los tribunales, cuánto dura su mandato y qué decidieron, pero no **qué hace
+  cada institución** (qué decide, sobre quién y qué no puede hacer). Hoy no hay una página para el Congreso, el Senado,
+  el Gobierno, el Rey, el TC, el CGPJ, el Supremo, el Tribunal de Cuentas, el Defensor del Pueblo ni el Fiscal General.
+- **Propuesta:** un bloque corto «Qué hace cada uno» (2-3 frases por institución, con el artículo de donde sale), como
+  tarjetas desplegables. Primero los de «Los tribunales»; después Congreso, Senado, Gobierno y Corona, enlazados con 2.5
+  (competencias) y 2.7 (Senado). Mejor texto que grafo: el grafo enseña relaciones, no funciones.
+- **Verbos comunes** (de la maqueta del grafo): decide, propone (otro decide después), formaliza (firma, sanciona,
+  publica), opina sin voto, controla o recurre. Mantener el mismo vocabulario en todas las fichas.
+- **Hecho como base (14/12/2026):** lectura del texto consolidado del BOE de los nombramientos del Fiscal General, TC, CGPJ,
+  Supremo, Defensor del Pueblo, Tribunal de Cuentas, Presidente del Gobierno y Rey, con artículo y cuota de cada uno:
+  `exploracion_grafo/fuentes.md` (sin versionar). Quedó sin confirmar quién formaliza el nombramiento del Defensor y del
+  presidente del Tribunal de Cuentas, el refrendo de los decretos de vocales del CGPJ y de magistrados del TC, y el art. 576
+  de la LOPJ. La maqueta `Maqueta grafo instituciones.html` (raíz, sin versionar) es solo para entender, no para la web.
+- **Cuidados:** solo fuente oficial (Constitución, ley orgánica de cada órgano, su web); decir «formaliza» y no «debe
+  firmar» (la Constitución no usa «acto debido»); sin juicios sobre si lo hacen bien o mal; los textos nuevos, con visto
+  bueno de la autora antes de escribirlos. Las tarjetas de «Los tribunales» y las del Congreso/Senado/Gobierno, en
+  sesiones aparte (un ticket por sesión).
+
 ## 3. Proyectos paralelos
 
 Proyectos con entidad propia: podrían vivir en otra carpeta de `main` o en
