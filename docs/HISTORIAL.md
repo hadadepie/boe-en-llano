@@ -3,6 +3,19 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (T8): control del poder judicial, exploración del CGPJ y de las fuentes europeas
+
+- Exploración (sin código de datos): PC-Axis del CGPJ (`BOL19952025.zip`, 64 MB, 533 tablas; tablas de apelación con «confirmando/revocando»), memorias
+  2021–2026 (quejas, sanciones) y serie «Comisión Disciplinaria 2005-2025». Hallazgos y cautelas en ESTADO, ticket 4b. Estado del arte: no hay una explicación
+  ciudadana neutral ni un panel abierto equivalente. Fuentes europeas leídas solo por copias (web de la Comisión caída).
+- Normas verificadas en el consolidado del BOE (LOPJ a 17/02/2025, LOTC a 02/08/2024, EOMF a 03/01/2025). Correcciones al plan: la reforma del CGPJ es la
+  LO 3/2024 (la LO 2/2024 solo trae la paridad); los 12 vocales judiciales los eligen las Cortes; la Fiscalía está integrada en el Poder Judicial (EOMF 2.1); el
+  art. 599.1 no fija tres quintos para el Supremo.
+- Web (sin commit): bloque `#control-judicial` en `web/tribunales.html` con 2 esquemas (nombramientos y escalera de faltas), reducido de ~1.350 a ~410
+  palabras visibles; estilos al final del bloque de esquemas de `web/estilos.css`. Revisado con `revisor` (7 hallazgos menores, corregidos); 81 passed;
+  sin desbordes a 375 px; oscuro y 806 px bien.
+- Descartado: etiqueta «político» y cruces por partido (sin fuente oficial, etiqueta editorial, cifras pequeñas).
+
 ## Hecho el 13/12/2026 (T4, continuación): secciones en fila, «Correcciones» en el menú y leyenda del umbral
 
 - Menú (`9f2eefa2`): desde 900 px, las secciones del menú se ven en fila visible. Solo CSS, con `@supports selector(::details-content)`; en navegadores sin soporte sigue el desplegable.

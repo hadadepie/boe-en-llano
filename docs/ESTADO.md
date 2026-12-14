@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 13/12/2026 (T4: gráficos G1–G3 de «Cómo leer» en móvil y rediseño de G1 y G2; T3 cerrado). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T8: bloque «Cómo se controla el poder judicial» en Tribunales, sin commit; exploración del CGPJ). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -122,6 +122,21 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
   389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
 - Idea futura «Mi comunidad»: selector que recuerda la comunidad en el navegador y destaca sus normas; sin servidor.
+
+### 4b · T8 · Control del poder judicial (14/12/2026) — texto hecho, sin commit
+- **En el árbol sin commitear** (pendiente del visto bueno de la autora al texto): `web/tribunales.html` (bloque `#control-judicial`: 2 esquemas siempre
+  visibles, 4 preguntas y «Normas citadas»; ~410 palabras visibles), `web/estilos.css` y el `?v=` de 9 HTML. Pruebas: 81 passed. Borrador verificado en BOE:
+  `exploracion/borrador_control_judicial.md` (carpeta fuera de Git).
+- Antes de subir: decidir si el texto va marcado como experimental (`.etiqueta.experimental`/`.aviso-ia`; `como.html` dice que no hay nada escrito por IA);
+  entradas de «Cómo se ha hecho» y «Correcciones» (con su visto bueno); enlace oficial de la Comisión Europea (SWD(2026) 909 y COM(2026) 273) cuando
+  commission.europa.eu responda (503 el 14/12; hay un comentario HTML); abrir en boe.es el historial de LOPJ, LOTC y EOMF (fichas actualizadas en 2026 sin
+  reforma atribuida; los artículos citados no cambian desde 02/2025). Mayoría para nombrar a los magistrados del Supremo: sin verificar, no se cita.
+- Fase 2, señales de funcionamiento (sin empezar; reglas congeladas desde el 05/12: tocar «Con umbral fijo» sube versión): mandatos caducados de CGPJ y TC,
+  vacantes y plazos de nombramiento, sanciones por gravedad e incoados por 100 jueces (CGPJ, «Series Comisión Disciplinaria 2005-2025.xlsx»; cambio de
+  quién incoa en 2014, 2021 no cuadra con la memoria, sin licencia). Revocación: OUJP091 fiable desde 2003; OCAP018 desde 2019 y con un valor extremo
+  (secc. 21 AP Barcelona, 2024). Sin licencia de reutilización del CGPJ (Aviso Legal vacío): escribir al buzón de la Sección de Estadística (borrador en la
+  conversación del 14/12) antes de publicar cifras. Descartado por regla: contar casos «políticos» o por partido (sin fuente oficial; etiqueta editorial).
+- Informes europeos (RoL 2026, Scoreboard 2026): leídos solo por copias; sin datos ni licencia confirmados.
 
 ### 5 · T7 · Comparar con la XIV legislatura — sin empezar
 - Objetivo: el mismo `boe.informe` sobre 2019–2023. Antes, llamada de prueba.
