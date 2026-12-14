@@ -91,11 +91,13 @@ const TIPO_A_TERMINO = {
 };
 let contadorTerminos = 0;
 
-// Tercer elemento opcional de una entrada: web oficial del órgano. Solo se pinta si pasa enlaceSeguro().
+// Tercer elemento opcional de una entrada: web oficial del órgano. Solo se pinta si es https y de DOMINIOS_GLOSARIO.
+// El href se pone aquí (no con el()), para que esos dominios no valgan para enlaces hechos con datos de normas.
 function enlaceOficial(def) {
-  if (!def[2] || !enlaceSeguro(def[2])) return null;
-  return el("p", { clase: "web-oficial" },
-    el("a", { href: def[2], target: "_blank", rel: "noopener noreferrer", "aria-label": `Web oficial: ${def[0]} (se abre en otra pestaña)`, texto: "Web oficial ↗" }));
+  if (!def[2] || !enlaceGlosarioSeguro(def[2])) return null;
+  const a = el("a", { target: "_blank", rel: "noopener noreferrer", "aria-label": `Web oficial: ${def[0]} (se abre en otra pestaña)`, texto: "Web oficial ↗" });
+  a.setAttribute("href", def[2]);
+  return el("p", { clase: "web-oficial" }, a);
 }
 
 function termino(texto, clave) {
@@ -111,9 +113,21 @@ function termino(texto, clave) {
 
 // ---------- Utilidades ----------
 
-// Webs a las que puede llevar un enlace construido con datos (además de las páginas de la propia web).
-const DOMINIOS_FUENTE = ["www.boe.es", "boe.es", "www.congreso.es", "congreso.es", "www.senado.es", "senado.es",
+// Webs a las que puede llevar un enlace construido con datos de normas (además de las páginas de la propia web).
+const DOMINIOS_FUENTE = ["www.boe.es", "boe.es", "www.congreso.es", "congreso.es", "www.senado.es", "senado.es"];
+
+// Webs oficiales a las que puede llevar un enlace del glosario (texto fijo del código, no datos): las anteriores y las de los órganos.
+const DOMINIOS_GLOSARIO = [...DOMINIOS_FUENTE,
   "www.tribunalconstitucional.es", "www.poderjudicial.es", "www.tcu.es", "www.defensordelpueblo.es", "www.fiscal.es"];
+
+function enlaceGlosarioSeguro(valor) {
+  try {
+    const url = new URL(valor);
+    return url.protocol === "https:" && DOMINIOS_GLOSARIO.includes(url.hostname);
+  } catch {
+    return false;
+  }
+}
 
 /* Un enlace hecho con datos solo puede ir a esta web o, por https, a una fuente oficial: así un dato
    alterado no puede meter un `javascript:` ni mandar a otra web. Si no cumple, el enlace queda sin href. */

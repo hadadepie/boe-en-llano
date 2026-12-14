@@ -419,6 +419,7 @@ a.antetitulo-impacto:hover, a.antetitulo-impacto:focus-visible { text-decoration
 .definicion { max-width: min(360px, calc(100vw - 32px)); margin: auto; padding: 12px 14px; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--superficie); color: var(--tinta); box-shadow: 0 8px 24px rgba(0,0,0,.18); font-size: .9rem; font-weight: 400; text-align: left; }
 .definicion strong { display: block; margin-bottom: 4px; }
 .definicion p { margin: 0; }
+.web-oficial { display: inline-block; margin-top: 6px; }
 .linea-tipo { margin: 0 0 10px; font-size: .88rem; color: var(--tinta-2); }
 .glosario dt { font-weight: 700; margin-top: 10px; }
 .glosario dd { margin: 2px 0 0; max-width: 75ch; color: var(--tinta-2); }

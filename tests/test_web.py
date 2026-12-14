@@ -1072,13 +1072,25 @@ def test_tribunales_tiene_esquema_barras_y_linea_sin_no_figura():
     assert 'matchMedia("(min-width: 761px)")' in js
 
 
-
 def test_las_entradas_del_glosario_con_enlace_usan_https_y_dominios_permitidos():
     js = (WEB / "app.js").read_text(encoding="utf-8")
-    dominios = set(re.findall(r'"([a-z0-9.-]+\.[a-z]{2,})"', re.search(r"DOMINIOS_FUENTE = \[(.*?)\];", js, re.S).group(1)))
+
+    def lista(nombre):
+        return set(re.findall(r'"([a-z0-9.-]+\.[a-z]{2,})"', re.search(nombre + r" = \[(.*?)\];", js, re.S).group(1)))
+
+    fuente = lista("DOMINIOS_FUENTE")
+    glosario = lista("DOMINIOS_GLOSARIO") | fuente  # DOMINIOS_GLOSARIO reutiliza DOMINIOS_FUENTE con `...`
+    nuevos = {"www.tribunalconstitucional.es", "www.poderjudicial.es", "www.tcu.es", "www.defensordelpueblo.es", "www.fiscal.es"}
+    assert not (fuente & nuevos), "los enlaces hechos con datos de normas no deben admitir estos dominios"
+    assert nuevos <= glosario
     bloque = js[js.index("const GLOSARIO"):js.index("const TIPO_A_TERMINO")]
+    esperadas = ["tribunal constitucional", "consejo general del poder judicial", "tribunal supremo",
+                 "tribunal de cuentas", "defensor del pueblo", "fiscal general del estado"]
     urls = re.findall(r'"(https?://[^"]+)"\]', bloque)
-    assert len(urls) >= 6
-    for u in urls:
-        assert u.startswith("https://"), u
-        assert u.split("/")[2] in dominios, u
+    assert len(urls) == len(esperadas)
+    for clave in esperadas:
+        linea = next(l for l in bloque.splitlines() if l.lstrip().startswith(f'"{clave}":'))
+        m = re.search(r'"(https?://[^"]+)"\],?\s*$', linea)
+        assert m, clave
+        assert m.group(1).startswith("https://"), clave
+        assert m.group(1).split("/")[2] in glosario, clave
