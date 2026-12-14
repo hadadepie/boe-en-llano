@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (T9 fase 2 en `7c105c60`, sin subir; falta lanzar la Action de la web; T10 y T11 apuntados). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T9 hecho, 3 commits sin subir hasta `c4f035f8`; falta lanzar la Action de la web; T10 y T11 apuntados). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -78,13 +78,14 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
-### 0 · T9 · Revisión de todos los tribunales — fase 3 hecha, falta subir (pedido por la autora el 14/12)
+### 0 · T9 · Revisión de todos los tribunales — hecho, falta subir y comprobar en el móvil (pedido por la autora el 14/12)
 - Fases 1 y 2 hechas (ver HISTORIAL). Fase 2: histórico de renovaciones sin nombres (CGPJ, Fiscal General, Tribunal de Cuentas, Defensor del Pueblo) desde 2012, en «Cuándo se han renovado desde 2012». Fase 1: seis fichas «Quién elige a cada tribunal». Contraste: `exploracion_tribunales/contraste.md` (sin versionar).
 - Mandato del presidente del TC: ya sale de LOTC art. 9.3 (3 años).
 - Fase 3 y 3b hechas (ver HISTORIAL): fichas de Supremo, AN y TSJ, correcciones de citas derogadas, esquema, barras y línea de tiempo. Sin comprobar en el móvil real ni publicado (falta lanzar la Action). Al subir, borrar T9 de aquí.
-- Sin comprobar: la sección «Cuándo se han renovado» en el móvil real y en la web publicada (falta lanzar la Action de la web).
+- Sin comprobar: esquema, barras y línea de tiempo en el móvil real y en la web publicada (falta lanzar la Action). Sin investigar: error de consola `reading 'sinEdicion'` en `app.js:1941`.
+- Sin cerrar (datos que la ley no dice o no rastreados): quién nombra a los consejeros del Tribunal de Cuentas, mayoría de su presidencia en 1.ª vuelta ya en la ficha pero no en el esquema, barrido del BOE 2012-2021 de consejeros (≈3.600 peticiones, descartado). Informes: `exploracion_tribunales/fase4` y `fase5` (sin versionar).
 - Sin probar: poderjudicial.es, fiscal.es y senado.es como fuentes; congreso.es sigue en 403. Textos nuevos, con visto bueno.
-- Pendiente de subir: 2 commits sin subir (`833dacbd` y `7c105c60`; ver `git log origin/main..main`); push solo con visto bueno de la autora.
+- Pendiente de subir: 3 commits (`b0cba2c5`, `15edb26f`, `c4f035f8`; ver `git log origin/main..main`); push solo con visto bueno de la autora. El Defensor del Pueblo está vacante desde el 18/11/2026: si se elige a alguien, añadir fila (lo cubrirá T10).
 
 ### 0b · T10 · Detección automática de renovaciones nuevas (después de T9, pedido el 14/12)
 - Paso barato en la Action del domingo, dentro del bloque de módulos del BOE de `boe/principal.py`: filtrar por título los sumarios de la semana (ya descargados, sin peticiones nuevas): «Real Decreto … nombran Vocales / nombra Presidente … Consejo General del Poder Judicial», «Real Decreto … (cese|nombra) … Fiscal General del Estado», «Acuerdo … del Pleno del (Congreso|Senado) … por el que se designan Consejeros de Cuentas», «Nombramiento por el Congreso … y el Senado … Defensor del Pueblo», más los del TC. Los filtros deben cubrir también el femenino («nombra Presidenta del Tribunal de Cuentas», «Presidenta del CGPJ»): el filtro de `scan.py` solo tenía «Presidente» y por eso no vio la presidencia de 2021.
