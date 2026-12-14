@@ -3,6 +3,27 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14-15/12/2026 (cierre): T2 despriorizado, 2.8 confirmada y reorientada, glosario de actores y estado del arte
+
+- T2 (claridad y gráficos, backlog 1d) despriorizado por decisión de la autora. Al retomarlo, revisar si aún aplica tras la renovación de la web.
+- 2.8 (fichas de actores) confirmada con el BOE: Defensor del Pueblo (firma conjunta de los Presidentes de Congreso y Senado, LO 3/1981 art. 4.Uno);
+  presidente del Tribunal de Cuentas (Rey, a propuesta del Pleno, LO 2/1982 art. 29); consejeros de cuentas (Acuerdo de cada Pleno firmado por el
+  Presidente de su Cámara, sin Rey ni refrendo; LO 2/1982 art. 30). Refrendo no uniforme: vocales del CGPJ, ministro de la Presidencia, Justicia y
+  Relaciones con las Cortes; presidencia del Supremo y del CGPJ, magistrados del TC y presidente del Tribunal de Cuentas, Presidente del Gobierno.
+  El art. 576 LOPJ solo regula la Junta Electoral de candidaturas judiciales.
+- 2.8 reorientada: el proceso cuelga de cada norma y el paso 1 pasa de fichas a entradas de glosario.
+- Estado del arte (informes sin versionar en `exploracion_grafo/`: `estado_del_arte_externo`, `diagnostico_interno_web`, `evidencia_comprension_proceso`,
+  `estado_del_arte_proceso_a_fondo`, `proceso_en_la_web_hoy`): la intuición de la autora (los medios no ponen en valor el proceso) está apoyada en
+  parte pero no medida en España; ninguna de las fuentes que se pudieron abrir muestra «por qué tarda» ni «quién puede frenar» con datos oficiales;
+  el contador GoatCounter existe pero sin cifras en el repositorio.
+- Glosario con 6 entradas (TC, CGPJ, Supremo, Tribunal de Cuentas, Defensor del Pueblo, Fiscal General) con enlace «Web oficial» (`0469a578`,
+  `70340e99`, `217c6b84`). Textos aprobados por la autora; citas de la Constitución y cifras verificadas en el BOE
+  (`exploracion_grafo/verificacion_glosario.md`). Lista de dominios aparte `DOMINIOS_GLOSARIO`, para no ampliar los enlaces de datos; prueba reforzada.
+  Matiz del Defensor añadido (LO 3/1981 art. 2.5) y entrada en «Correcciones» del 15/12. Suite: 602 pasadas, 28 omitidas.
+- Subido a GitHub el 15/12/2026 (hasta `217c6b84`); falta lanzar la Action.
+
+---
+
 ## Hecho el 14/12/2026 (exploración): grafo de instituciones y verificación de nombramientos
 
 - Maqueta `Maqueta grafo instituciones.html` (raíz, sin versionar, solo para entender): 13 instituciones, 5 tipos de flecha
