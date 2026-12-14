@@ -89,11 +89,23 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 - 13/12: congreso.es sigue en 403 (Akamai, todas las rutas); pendiente que la autora escriba a webmaster@congreso.es.
 - Después, lo de «Pendientes de corrección». Textos, con visto bueno.
 
-### 2 · T2 · Claridad, interés y gráficos
-- Objetivo y detalle: backlog 1d (con las pegas de cada propuesta). Elegir una por sesión.
-- Gráfico de escritorio de «El dinero, por tema» hecho y subido (`c54c0eea`; textos aprobados). Publicado y revisado en el móvil real (T3).
-  Las unidades a la vista (`ffaba08c`) se publican con la próxima Action; «Correcciones» ya las explica.
-- Hecho el 13/12: gráficos de «Cómo leer» G4–G7 (backlog 1d) y unidad a la vista en los gráficos de Dinero (backlog 1d). G1–G3 en móvil, hechos también el 13/12 (T4). Lo que queda de 1d: el resto, al final (puesto 7).
+### 2 · Fichas de actores: qué hace cada institución (backlog 2.8)
+- Primero «Los tribunales» (TC, CGPJ, Supremo, Tribunal de Cuentas, Defensor del Pueblo, Fiscal General); Congreso,
+  Senado, Gobierno y Corona, en sesiones aparte. Base leída: `exploracion_grafo/fuentes.md` (sin versionar).
+- Reorientada el 14/12/2026: que se entienda el «enjambre» de cada norma. Orden: (1) fichas de «Los tribunales» con cita
+  legal; (2) enlazar la tira de pasos de la ficha de norma con las fichas de actores; (3) «cuánto tardó» por proyecto de
+  ley con las copias locales del Congreso (hasta 26/11; no refrescables, 403); (4) probar un esquema con 2-3 personas.
+  Detalle y informes en backlog 2.8.
+- Confirmado el 14/12/2026 en el BOE (`exploracion_grafo/confirmaciones.md`, sin versionar): Defensor del Pueblo, firma
+  conjunta de los Presidentes del Congreso y del Senado (LO 3/1981, art. 4.Uno); presidente del Tribunal de Cuentas,
+  Rey a propuesta del Pleno (LO 2/1982, art. 29). Refrendo no uniforme: vocales del CGPJ, ministro de la Presidencia,
+  Justicia y Relaciones con las Cortes; presidencia del Supremo y CGPJ, TC y presidente del Tribunal de Cuentas,
+  Presidente del Gobierno. El art. 576 LOPJ solo regula la Junta Electoral de candidaturas judiciales: no citarlo como
+  «designación». Consejeros de cuentas: sin Rey ni refrendo; cada Pleno aprueba un Acuerdo firmado por el Presidente de su Cámara y
+  publicado en el BOE (LO 2/1982, art. 30; ej. BOE-A-2021-18906 y -18907). Sin leer aún: el art. 136 de la Constitución.
+  Textos con visto bueno de la autora.
+- T2 (claridad y gráficos, backlog 1d) queda despriorizado (14/12/2026, decisión de la autora): al retomarlo, revisar
+  primero si sus propuestas aún aplican tras la renovación posterior de la web.
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
 - Etiquetas (13/12, revisión de la autora): idea de etiqueta/colectivo «Juego» (tragaperras y similares; hoy no la cubre
@@ -150,7 +162,7 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 - Antes: aclarar por qué el inicial de 2023 de la Seguridad Social no cuadra (~4.960 M€).
 
 ### 7 · Después
-- Resto de T2 (backlog 1d), una propuesta por sesión.
+- T2 (backlog 1d): despriorizado; revisar si aún aplica antes de retomarlo.
 - «Leyes escoba» (2.6), iniciativas que nacen en el Senado (2.7), acortar la ventana de las no consolidadas en la
   Action y la fase 4 de T5.
 

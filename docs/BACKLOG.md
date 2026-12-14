@@ -440,6 +440,8 @@ Descargas, Errores) se decide en la reorganización (prioridad 7): «Limitacione
 Sale de un análisis hecho en otra sesión sobre la copia local y el móvil emulado (sin móvil real, Safari, teclado ni
 lector de pantalla), contrastado el 08/12/2026 con el código, los datos y la web local. Los dos gráficos que estaban
 mal ya se corrigieron. Las inconsistencias pequeñas están en `ESTADO.md`, «Pendientes de corrección».
+**Despriorizado el 14/12/2026** (decisión de la autora): la web se renovó después del análisis; antes de retomar una
+propuesta, comprobar que sigue aplicando.
 
 | Propuesta | Qué hay hoy | Pegas antes de hacerla | Tamaño |
 |---|---|---|---|
@@ -811,6 +813,18 @@ siempre.
 - **Propuesta:** un bloque corto «Qué hace cada uno» (2-3 frases por institución, con el artículo de donde sale), como
   tarjetas desplegables. Primero los de «Los tribunales»; después Congreso, Senado, Gobierno y Corona, enlazados con 2.5
   (competencias) y 2.7 (Senado). Mejor texto que grafo: el grafo enseña relaciones, no funciones.
+- **Reorientada el 14/12/2026 (decisión de la autora):** el objetivo es que se entienda el «enjambre» (cuántos actores y
+  pasos hay detrás de una norma, con sus trabas y facilidades) y no solo quién hace qué; la visita es secundaria. Las
+  fichas de actores pasan a ser el vocabulario común, y cada paso de la tira de la ficha de una norma enlaza con la ficha
+  de su actor, de modo que el proceso cuelgue de cada norma. Orden: (1) fichas de «Los tribunales», con cita legal en cada
+  frase; (2) enlazar la tira de pasos con las fichas; (3) «cuánto tardó» por proyecto de ley, con las copias locales de
+  `datos/crudo/congreso/iniciativas/` (hasta el 26/11/2026; no se puede refrescar con congreso.es en 403; hoy
+  `boe.tramitacion` solo resume los que vienen de un decreto-ley); (4) enseñar un esquema a 2-3 personas antes de
+  construir. Pautas de la evidencia: mismo formato para toda norma, hechos sin intención, mostrar también lo completado
+  (enseñar solo trabas puede leerse como «todo bloqueado»). Informes (sin versionar, en `exploracion_grafo/`):
+  `evidencia_comprension_proceso.md`, `estado_del_arte_proceso_a_fondo.md`, `estado_del_arte_externo.md`,
+  `diagnostico_interno_web.md`, `proceso_en_la_web_hoy.md`. Sin abrir aún: Bocal, El Congreso en tu mano, Iberley (403),
+  senado.es (403). No usar como fuente de la web las cifras de prensa (Infobae) ni las duraciones de Democrata.
 - **Verbos comunes** (de la maqueta del grafo): decide, propone (otro decide después), formaliza (firma, sanciona,
   publica), opina sin voto, controla o recurre. Mantener el mismo vocabulario en todas las fichas.
 - **Hecho como base (14/12/2026):** lectura del texto consolidado del BOE de los nombramientos del Fiscal General, TC, CGPJ,
@@ -818,6 +832,15 @@ siempre.
   `exploracion_grafo/fuentes.md` (sin versionar). Quedó sin confirmar quién formaliza el nombramiento del Defensor y del
   presidente del Tribunal de Cuentas, el refrendo de los decretos de vocales del CGPJ y de magistrados del TC, y el art. 576
   de la LOPJ. La maqueta `Maqueta grafo instituciones.html` (raíz, sin versionar) es solo para entender, no para la web.
+- **Confirmado el 14/12/2026** (`exploracion_grafo/confirmaciones.md`, sin versionar; ejemplos reales del BOE):
+  Defensor del Pueblo, lo acreditan con su firma conjunta los Presidentes del Congreso y del Senado (LO 3/1981, art. 4.Uno;
+  BOE-A-2021-18905); presidente del Tribunal de Cuentas, Rey a propuesta del Pleno, 3 años (LO 2/1982, art. 29;
+  BOE-A-2024-24221). **Refrendo no uniforme:** vocales del CGPJ, el ministro de la Presidencia, Justicia y Relaciones con
+  las Cortes (BOE-A-2024-15351 y -15352); presidencia del Supremo y CGPJ (BOE-A-2024-17786), magistrados del TC
+  (BOE-A-2024-15661) y presidente del Tribunal de Cuentas, el Presidente del Gobierno. El art. 576 LOPJ solo regula la
+  Junta Electoral de candidaturas judiciales al CGPJ: no es la designación. Consejeros de cuentas: sin Rey ni refrendo; cada Pleno
+  aprueba un Acuerdo firmado por el Presidente de su Cámara y publicado en el BOE (LO 2/1982, art. 30: 6 por Cámara, 3/5,
+  9 años; Ley 7/1988, art. 22; ej. BOE-A-2021-18906 y -18907, BOE-A-2012-9788 y -9789). Sin leer aún: art. 136 CE.
 - **Cuidados:** solo fuente oficial (Constitución, ley orgánica de cada órgano, su web); decir «formaliza» y no «debe
   firmar» (la Constitución no usa «acto debido»); sin juicios sobre si lo hacen bien o mal; los textos nuevos, con visto
   bueno de la autora antes de escribirlos. Las tarjetas de «Los tribunales» y las del Congreso/Senado/Gobierno, en
