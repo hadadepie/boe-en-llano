@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 15/12/2026 (glosario con 6 instituciones y enlaces oficiales, subido; 2.8 reorientada; grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -89,24 +89,14 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 - 13/12: congreso.es sigue en 403 (Akamai, todas las rutas); pendiente que la autora escriba a webmaster@congreso.es.
 - Después, lo de «Pendientes de corrección». Textos, con visto bueno.
 
-### 2 · Fichas de actores: qué hace cada institución (backlog 2.8)
-- Primero «Los tribunales» (TC, CGPJ, Supremo, Tribunal de Cuentas, Defensor del Pueblo, Fiscal General); Congreso,
-  Senado, Gobierno y Corona, en sesiones aparte. Base leída: `exploracion_grafo/fuentes.md` (sin versionar).
-- Reorientada el 14/12/2026: que se entienda el «enjambre» de cada norma. Orden: (1) entradas de glosario (no fichas; decisión del
-  15/12) para TC, CGPJ, Supremo, Tribunal de Cuentas, Defensor y Fiscal General, con cita legal y enlace oficial (textos
-  propuestos; falta el visto bueno de la autora y verificar las URL); (2) enlazar la tira de pasos de la ficha de norma con las fichas de actores; (3) «cuánto tardó» por proyecto de
-  ley con las copias locales del Congreso (hasta 26/11; no refrescables, 403); (4) probar un esquema con 2-3 personas.
-  Detalle y informes en backlog 2.8.
-- Confirmado el 14/12/2026 en el BOE (`exploracion_grafo/confirmaciones.md`, sin versionar): Defensor del Pueblo, firma
-  conjunta de los Presidentes del Congreso y del Senado (LO 3/1981, art. 4.Uno); presidente del Tribunal de Cuentas,
-  Rey a propuesta del Pleno (LO 2/1982, art. 29). Refrendo no uniforme: vocales del CGPJ, ministro de la Presidencia,
-  Justicia y Relaciones con las Cortes; presidencia del Supremo y CGPJ, TC y presidente del Tribunal de Cuentas,
-  Presidente del Gobierno. El art. 576 LOPJ solo regula la Junta Electoral de candidaturas judiciales: no citarlo como
-  «designación». Consejeros de cuentas: sin Rey ni refrendo; cada Pleno aprueba un Acuerdo firmado por el Presidente de su Cámara y
-  publicado en el BOE (LO 2/1982, art. 30; ej. BOE-A-2021-18906 y -18907). Sin leer aún: el art. 136 de la Constitución.
-  Textos con visto bueno de la autora.
-- T2 (claridad y gráficos, backlog 1d) queda despriorizado (14/12/2026, decisión de la autora): al retomarlo, revisar
-  primero si sus propuestas aún aplican tras la renovación posterior de la web.
+### 2 · Que el proceso cuelgue de cada norma (backlog 2.8, reorientada el 14/12/2026)
+- Objetivo de la autora: que se entienda el «enjambre» de actores, pasos, trabas y facilidades detrás de cada norma; las visitas son secundarias. Evidencia y estado del arte en `exploracion_grafo/` (sin versionar): `evidencia_comprension_proceso.md`, `estado_del_arte_proceso_a_fondo.md`, `estado_del_arte_externo.md`, `diagnostico_interno_web.md`, `proceso_en_la_web_hoy.md`.
+- (1) Hecho el 15/12: glosario con TC, CGPJ, Supremo, Tribunal de Cuentas, Defensor y Fiscal General, con enlace «Web oficial» y cifras verificadas en el BOE (`exploracion_grafo/verificacion_glosario.md`). Subido; falta lanzar la Action. Aún no hay ⓘ de estas entradas en ninguna página (solo salen en la lista de «Cómo se ha hecho»).
+- (2) Siguiente: enlazar cada paso de la tira de pasos de la ficha de norma (`web/app.js:1535-1566`) con estas entradas y poner `data-termino` donde ya se citan (guía, «Los tribunales»). Diseño y textos, con visto bueno de la autora antes de escribir.
+- (3) «Cuánto tardó» por proyecto de ley con las copias locales de `datos/crudo/congreso/iniciativas/` (hasta 26/11; no se pueden refrescar, congreso.es en 403; hoy `boe.tramitacion` solo resume los que vienen de un decreto-ley). Solo datos oficiales: ni Infobae ni Democrata.
+- (4) Antes de construir un esquema nuevo, enseñarlo a 2-3 personas (no hay evidencia de que estos diagramas ayuden). Pautas: mismo formato para toda norma, hechos sin intención, mostrar también lo completado.
+- Faltan abrir Bocal, El Congreso en tu mano y NosDéputés (403 en senado.es, iberley, parliament.uk, govtrack). Faltan Congreso, Senado, Gobierno y Corona en el glosario (sesión aparte).
+- T2 (claridad y gráficos, backlog 1d) despriorizado el 14/12/2026: al retomarlo, revisar si sus propuestas aún aplican tras la renovación de la web.
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
 - Etiquetas (13/12, revisión de la autora): idea de etiqueta/colectivo «Juego» (tragaperras y similares; hoy no la cubre
