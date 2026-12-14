@@ -3,13 +3,14 @@
 from datetime import date
 from pathlib import Path
 
-from boe import clasificar, congreso, consolidada, decretos_ley, exportar, guardar, ia, legislatura, principal, resumir, senado, sentencias_tc, tramitacion, versiones, votaciones_leyes
+from boe import clasificar, congreso, consolidada, decretos_ley, etiquetas, exportar, guardar, ia, legislatura, principal, resumir, senado, sentencias_tc, tramitacion, versiones, votaciones_leyes
 
 
 def test_ejecutar_llama_a_los_pasos_en_orden(monkeypatch):
     orden = []
     monkeypatch.setattr(guardar, "procesar_rango", lambda d, h: orden.append(("guardar", d, h)) or {"2026-11-20": "hecho"})
     monkeypatch.setattr(ia, "cliente_desde_entorno", lambda: None)
+    monkeypatch.setattr(etiquetas, "etiquetar_carpeta", lambda **k: [])  # si no, reescribe todos los JSON reales de datos/normas
     monkeypatch.setattr(clasificar, "clasificar_carpeta", lambda **k: orden.append(("clasificar", k.get("cliente_ia"))) or [])
     monkeypatch.setattr(resumir, "resumir_carpeta", lambda **k: orden.append(("resumir", k["cliente_ia"])) or [])
     monkeypatch.setattr(congreso, "procesar", lambda **k: orden.append(("congreso",)) or {})
@@ -70,6 +71,7 @@ def test_si_falla_el_congreso_la_web_se_exporta_igual(monkeypatch):
     orden = []
     monkeypatch.setattr(guardar, "procesar_rango", lambda d, h: {})
     monkeypatch.setattr(ia, "cliente_desde_entorno", lambda: None)
+    monkeypatch.setattr(etiquetas, "etiquetar_carpeta", lambda **k: [])
     monkeypatch.setattr(clasificar, "clasificar_carpeta", lambda **k: [])
     monkeypatch.setattr(resumir, "resumir_carpeta", lambda **k: [])
     def falla(**k):
