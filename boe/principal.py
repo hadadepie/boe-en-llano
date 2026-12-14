@@ -13,7 +13,7 @@ se quiera.
 import argparse
 from datetime import date, timedelta
 
-from boe import citadas, clasificar, congreso, consolidada, decretos_ley, etiquetas, exportar, guardar, ia, legislatura, resumir, senado, sentencias_tc, tramitacion, versiones, votaciones_leyes
+from boe import citadas, clasificar, congreso, consolidada, decretos_ley, etiquetas, exportar, guardar, ia, legislatura, renovaciones_detectar, resumir, senado, sentencias_tc, tramitacion, versiones, votaciones_leyes
 
 
 def ejecutar(desde, hasta):
@@ -58,6 +58,11 @@ def ejecutar(desde, hasta):
         citadas.procesar()  # título de las normas anteriores que más cambió la legislatura: solo las nuevas
     except Exception as error:  # fuente aparte: si falla, la web se publica igual
         print(f"  No se pudo consultar la legislación consolidada ({error.__class__.__name__}: {error}).")
+
+    try:  # aviso interno (T10): títulos de los sumarios ya guardados, sin peticiones; no publica nada
+        renovaciones_detectar.procesar(desde, hasta)
+    except Exception as error:  # si falla, la web se publica igual
+        print(f"  No se pudieron buscar renovaciones nuevas ({error.__class__.__name__}: {error}).")
 
     print("6/6 Exportando la web…")
     exportar.main()

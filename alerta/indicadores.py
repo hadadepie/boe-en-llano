@@ -12,6 +12,8 @@ import statistics
 from datetime import date
 from pathlib import Path
 
+from boe import renovaciones_detectar
+
 CARPETA_DATOS = Path("datos")
 VERSION = "0.2"
 PERIODO_UMBRAL = (1983, 2015)
@@ -108,8 +110,9 @@ def calcular(carpeta_datos=CARPETA_DATOS, hoy=None):
     leer = lambda nombre: json.loads((Path(carpeta_datos) / "alerta" / nombre).read_text(encoding="utf-8"))
     indicadores = [indicador_decretos(leer("decretos_ley_por_anio.json"), hoy),
                    indicador_organos(leer("organos.json")), indicador_reglas(leer("reglas.json"), hoy)]
+    # Aviso aparte (T10): no es un indicador y no cuenta para el estado. Solo lo que aún no está en las tablas curadas.
     return {"version": VERSION, "calculado": hoy.isoformat(), "estado": estado_general(indicadores),
-            "indicadores": indicadores}
+            "indicadores": indicadores, "posibles_renovaciones": renovaciones_detectar.pendientes(carpeta_datos)}
 
 
 # ---------- página local ----------
@@ -159,6 +162,22 @@ def _tabla_reglas(i):
             "<th>Votación final en el Congreso (solo XV, contexto)</th></tr></thead><tbody>" + filas + "</tbody></table>")
 
 
+def _bloque_posibles(posibles):
+    if not posibles:
+        return ""
+    filas = "".join(
+        f"<tr><td>{_e(fecha_es(p['fecha']))}</td><td>{_e(p['institucion'])}</td><td>{_e(p['tipo'])}</td>"
+        f"<td>{_enlace(p['id'])}</td><td>{_e(fecha_es(p['detectado']))}</td></tr>" for p in posibles)
+    return ("<section><h2>Posibles renovaciones nuevas <span class='estado vigilancia'>por revisar</span></h2>"
+            f"<p class=esencial>{len(posibles)} publicaciones del BOE parecen el nombramiento o el cese de una cabeza de "
+            "institución y no están en la tabla de renovaciones.</p>"
+            "<p class=nodice><strong>Lo que este dato no dice:</strong> solo mira el título de lo publicado. No sabe si es "
+            "una renovación completa ni si hay más nombramientos pendientes; hay que revisarlo a mano antes de añadirlo "
+            "a la tabla. Este aviso no cuenta para el estado general.</p>"
+            "<details open><summary>Más detalle</summary><table><thead><tr><th>Publicado</th><th>Institución</th><th>Tipo</th>"
+            "<th>BOE</th><th>Detectado</th></tr></thead><tbody>" + filas + "</tbody></table></details></section>")
+
+
 def pagina(datos):
     tablas = {"decretos": _tabla_decretos, "organos": _tabla_organos, "reglas": _tabla_reglas}
     bloques = "".join(
@@ -166,7 +185,7 @@ def pagina(datos):
         f"<p class=esencial>{_e(i['valor'])}.</p><p>Umbral: {_e(i['umbral'])}.</p>"
         f"<p class=nodice><strong>Lo que este dato no dice:</strong> {_e(i['no_dice'])}</p>"
         f"<details><summary>Más detalle</summary>{tablas[i['id']](i)}</details></section>"
-        for i in datos["indicadores"])
+        for i in datos["indicadores"]) + _bloque_posibles(datos.get("posibles_renovaciones"))
     return f"""<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alerta democrática (prueba)</title>

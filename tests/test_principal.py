@@ -3,7 +3,7 @@
 from datetime import date
 from pathlib import Path
 
-from boe import clasificar, congreso, consolidada, decretos_ley, etiquetas, exportar, guardar, ia, legislatura, principal, resumir, senado, sentencias_tc, tramitacion, versiones, votaciones_leyes
+from boe import clasificar, congreso, consolidada, decretos_ley, etiquetas, exportar, guardar, ia, legislatura, principal, renovaciones_detectar, resumir, senado, sentencias_tc, tramitacion, versiones, votaciones_leyes
 
 
 def test_ejecutar_llama_a_los_pasos_en_orden(monkeypatch):
@@ -23,6 +23,7 @@ def test_ejecutar_llama_a_los_pasos_en_orden(monkeypatch):
     monkeypatch.setattr(versiones, "procesar", lambda **k: orden.append(("versiones", k.get("desde"))) or 0)
     monkeypatch.setattr(versiones, "procesar_recibidos", lambda **k: 0)
     monkeypatch.setattr(sentencias_tc, "procesar", lambda: orden.append(("sentencias_tc",)) or 0)
+    monkeypatch.setattr(renovaciones_detectar, "procesar", lambda d, h: orden.append(("renovaciones", d, h)) or [])
     monkeypatch.setattr(exportar, "main", lambda: orden.append(("exportar",)))
 
     principal.ejecutar(date(2026, 11, 16), date(2026, 11, 22))
@@ -40,6 +41,7 @@ def test_ejecutar_llama_a_los_pasos_en_orden(monkeypatch):
         ("consolidada", "2026-05-26", True),  # solo recientes y las que ya tienen vida
         ("versiones", "2026-05-26"),
         ("sentencias_tc",),
+        ("renovaciones", date(2026, 11, 16), date(2026, 11, 22)),
         ("exportar",),
     ]
 
@@ -78,9 +80,32 @@ def test_si_falla_el_congreso_la_web_se_exporta_igual(monkeypatch):
         raise ConnectionError("congreso.es no responde")
     monkeypatch.setattr(congreso, "procesar", falla)
     monkeypatch.setattr(consolidada, "procesar", lambda **k: (_ for _ in ()).throw(ConnectionError("boe.es no responde")))
+    monkeypatch.setattr(renovaciones_detectar, "procesar", lambda d, h: [])
     monkeypatch.setattr(exportar, "main", lambda: orden.append("exportar"))
     principal.ejecutar(date(2026, 11, 16), date(2026, 11, 22))
     assert orden == ["exportar"]
+
+
+def test_si_falla_la_deteccion_de_renovaciones_la_web_se_exporta_igual(monkeypatch, capsys):
+    orden = []
+    monkeypatch.setattr(guardar, "procesar_rango", lambda d, h: {})
+    monkeypatch.setattr(ia, "cliente_desde_entorno", lambda: None)
+    monkeypatch.setattr(etiquetas, "etiquetar_carpeta", lambda **k: [])
+    monkeypatch.setattr(clasificar, "clasificar_carpeta", lambda **k: [])
+    monkeypatch.setattr(resumir, "resumir_carpeta", lambda **k: [])
+    for modulo in (congreso, consolidada, versiones):
+        monkeypatch.setattr(modulo, "procesar", lambda **k: 0)
+    for modulo in (tramitacion, legislatura, senado, votaciones_leyes, decretos_ley, sentencias_tc):
+        monkeypatch.setattr(modulo, "procesar", lambda: 0)
+    monkeypatch.setattr(versiones, "procesar_recibidos", lambda **k: 0)
+
+    def falla(d, h):
+        raise ValueError("sumario raro")
+    monkeypatch.setattr(renovaciones_detectar, "procesar", falla)
+    monkeypatch.setattr(exportar, "main", lambda: orden.append("exportar"))
+    principal.ejecutar(date(2026, 11, 16), date(2026, 11, 22))
+    assert orden == ["exportar"]
+    assert "renovaciones nuevas" in capsys.readouterr().out
 
 
 def test_si_falla_un_modulo_del_congreso_los_demas_siguen(monkeypatch, capsys):
@@ -94,6 +119,7 @@ def test_si_falla_un_modulo_del_congreso_los_demas_siguen(monkeypatch, capsys):
     monkeypatch.setattr(versiones, "procesar", lambda **k: 0)
     monkeypatch.setattr(versiones, "procesar_recibidos", lambda **k: 0)
     monkeypatch.setattr(sentencias_tc, "procesar", lambda: 0)
+    monkeypatch.setattr(renovaciones_detectar, "procesar", lambda d, h: [])
     monkeypatch.setattr(exportar, "main", lambda: orden.append("exportar"))
 
     def falla():
