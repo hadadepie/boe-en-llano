@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (T8 subido a main: `de10142d`, `b3db0dce`, `10c6ce82`; quedan pendientes de verificación visual y de versionado de carpetas sueltas). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T8 subido y verificado en móvil emulado y oscuro; arreglos de toque en móvil subidos hasta `2e577e53`; falta lanzar la Action de la web). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -78,6 +78,12 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
+### 0 · T9 · Revisión de todos los tribunales — siguiente al retomar (pedido por la autora el 14/12)
+- Objetivo: ver si se puede hacer una revisión de todos los tribunales: quién nombra a cada uno, renovaciones y nombramientos que ha habido, etc.
+  (hoy solo hay el histórico del TC en «Los tribunales» y el control del CGPJ en la guía).
+- Primer paso: `investigador-fuentes` antes de programar (qué órganos entran —TC, TS, Audiencia Nacional, TSJ, Tribunal de Cuentas, CGPJ, Fiscalía…—,
+  qué publica el BOE de nombramientos/ceses, qué fuente oficial da cada uno). Basarse solo en fuentes oficiales; sin nombres si no aporta (el histórico del TC va sin nombres).
+
 ### 1 · Correcciones de datos y textos — sin dependencias
 - Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
   regenerar `boe.legislatura` (faltan los RDL 42–45/2026).
@@ -116,7 +122,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - R3: preguntar a la autora qué incluye; el análisis no lo define.
 - Hecho el 13/12 sin fallos: pruebas a 390 px y en oscuro de la portada, Dinero, Tribunales, Legislatura y G1/G2.
 - Ojo: en semanas con más contenido la portada pasa de 2,5 pantallas.
-- Pendientes del color y los bloques nuevos: revisar a 390 px y en oscuro el naranja `--info` (tras `52c17a86`), la banda
+- Pendientes del color y los bloques nuevos: naranja `--info` y «¿Qué es Social?» revisados a 390 px y en oscuro (14/12, bien); falta la banda
   «Sobre este dato» y el cuadro «El dinero, por tema» (ahora en La legislatura); partir las 3 notas mixtas (datos «Cuanto más destaca…», legislatura «El tamaño no mide…»,
   umbrales «En naranja…») con visto bueno; decidir si la banda llega a las fichas.
 - Sin decidir: que las tarjetas distingan derogación total o parcial (`_derogada_entera`, `boe/informe.py`); en Dinero,
@@ -125,7 +131,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 
 ### 4b · T8 · Control del poder judicial (14/12/2026) — subido a main (`de10142d`, `b3db0dce`, `10c6ce82`)
 - **Pendiente (vivo):**
-  - Sin ver tema oscuro y móvil real (dedo) de las dos páginas nuevas (guía y «Los tribunales»).
+  - Tema oscuro y móvil emulado (375 px) de las dos páginas nuevas: sin fallos (14/12). Falta el móvil real (dedo).
   - Sin prueba automática de la lógica de «mixta» y «Salida sola» (no hay Node).
   - Ejes del gráfico del histórico fijos 2010–2027 (Math.max si hay renovación posterior).
   - En móvil el detalle del histórico solo sale al pulsar; con teclado, solo la tabla.

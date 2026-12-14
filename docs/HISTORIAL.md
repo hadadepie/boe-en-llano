@@ -3,6 +3,13 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (cierre): arreglos de móvil y verificación de T8
+
+- Cabecera fija al hacer scroll: no se reprodujo (portada, guía con ancla, 1024 y 375 px); la autora dejó de verlo; probable causa, el ancla (`scrollIntoView`, `guia.js:70`).
+- Botón «Cerrar» de la ficha en móvil: un `summary` con `position: relative` se pintaba encima y se llevaba el toque; `z-index: 10` en `.articulo-cerrar` (`a0ff3544`).
+- T8 verificado a 375 px en claro y oscuro (sin desbordes ni fallos de contraste). Desplegables pequeños a ≥44 px de alto: «Ver los mismos datos en tabla» (`a7cbbbbe`),
+  «¿Qué es Social?», «De un vistazo» y los filtros de Explorar (`dd1466f6`, `2e577e53`). `--info` y «¿Qué es Social?» revisados a 390 px: contraste correcto.
+
 ## Hecho el 14/12/2026 (T8): control del poder judicial, exploración del CGPJ y de las fuentes europeas
 
 - Exploración (sin código de datos): PC-Axis del CGPJ (`BOL19952025.zip`, 64 MB, 533 tablas; tablas de apelación con «confirmando/revocando»), memorias
