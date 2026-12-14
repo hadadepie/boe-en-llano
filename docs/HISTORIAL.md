@@ -5,7 +5,8 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 
 ## Hecho el 14/12/2026 (T9): infografías más claras
 - «Cuánto dura cada mandato»: las barras llevan los años dentro; «+5, una sola vez» va en la parte opcional (relleno claro con borde discontinuo, no rayado); sin eje ni leyenda; línea a los 5 años y ancho completo = 10 años.
-- «Quién propone…»: usa `.via`, `.pasos` y `.caja` de «Cómo leer», con cajas `rol-sin` (gris neutro: en la guía el color identifica al actor, no el paso); cadena vertical en móvil. Se borró el CSS `.esq-*` y `.br-eje`.
+- «Quién propone…»: esquema con iconos y color por función (Propone o elige = azul `--fn-voto-*`, Mayoría = gris, Nombra = ámbar `--fn-gob-*`, Mandato = verde `--fn-vigor-*`); 10 bloques `details.via.via-tri` con sprite SVG. En móvil (≤760 px) son plegables con el primero abierto; en escritorio, fila horizontal siempre abierta. JS `ajustarEsquemaQuienElige` (matchMedia 761 px) en `web/tribunales.js`. Commits `9a62c1a4` (esquema) y `df1f0985` (arreglo del tabulador). Motivo: la autora quería iconos y color como en G2; el gris fue decisión propia que se apartaba de la maqueta aprobada. Se borró el CSS `.esq-*` y `.br-eje`.
+  - Limitación conocida: el `h4` va dentro de `summary`; no se ha probado con lectores de pantalla.
 - `test_web.py` ajustado (selector `via`, 9 `br-barra` y 3 `br-ext`). Commits `8d4ace8e` y `516f9b98` (entrada en «Correcciones», subidos). Suite: 601 passed.
 
 ## Hecho el 14/12/2026 (T10): detección automática de renovaciones nuevas
