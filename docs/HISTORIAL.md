@@ -26,6 +26,7 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 - Prueba contra 1.172 sumarios: 31 coincidencias, 0 falsos positivos; 24 ya tabuladas y 7 sin tabular (3 ceses del Fiscal General de 2014, 2023 y 2025; ceses y nombramientos de Presidente y Vicepresidente del TC de 2021: BOE-A-2021-18897, 18899, 19202 y 19203). Las 7 quedan como posibles hasta que la autora decida añadirlas.
 - Limitaciones: no detecta «nombra Vocal» singular ni ceses de vocales; el filtro del Defensor y el de consejeros de 2012 se probó solo con títulos de 2021. Pendiente: el workflow no se ha podido probar en local.
 - Commits `87afb310` y `777da7c4` (sin subir); suite: 601 pasan, 28 se saltan.
+- Tabuladas las 7 posibles renovaciones (commits `40ce5b1d` y `f0411c88`): ceses del Fiscal General BOE-A-2014-13264, BOE-A-2023-26469 y BOE-A-2025-25142; TC: ceses BOE-A-2021-18897 y 18899 (publicados 18/11/2021) y nombramientos BOE-A-2021-19202 y 19203 (23/11/2021). Los ceses salen en la tabla pero no en la línea de tiempo. Mandato del TC: 3 años con una reelección (LOTC art. 9.3-9.4). Pendiente: entrada en «Correcciones» de la web, con visto bueno de la autora.
 
 ## Hecho el 14/12/2026 (tests): `test_principal` simula la etiquetación
 - `tests/test_principal.py` simula ahora `etiquetar_carpeta`. Antes reescribía los JSON reales de `datos/normas` (y tardaba unos 1 min, con fallos intermitentes). Commit `b1955f2f`.
