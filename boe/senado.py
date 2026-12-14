@@ -30,7 +30,8 @@ from pathlib import Path
 
 import requests
 
-LEGISLATURA = 15
+from boe.legislatura_config import LEGISLATURA_NUM as LEGISLATURA  # legislatura fija: ver legislatura_config
+
 BASE = "https://www.senado.es"
 URL_DATOS = BASE + "/web/ficopendataservlet"
 CARPETA_DATOS = Path("datos")

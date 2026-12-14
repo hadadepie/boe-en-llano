@@ -25,11 +25,9 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from boe import congreso
+from boe.legislatura_config import FIN_PLENO, INICIO_PLENO as INICIO, LEGISLATURA  # fechas y legislatura: ver legislatura_config
 
 CARPETA_DATOS = Path("datos")
-LEGISLATURA = "XV"
-INICIO = date(2023, 8, 17)      # constitución de las Cortes de la XV legislatura
-FIN_PLENO = date(2026, 10, 6)   # disolución: después, no hay votaciones del Pleno
 
 _SECCION = "Convalidación o derogación de Reales Decretos-leyes"
 _INICIO_PUNTO = re.compile(r"(Reales Decretos-leyes\.|Detalle(?:\s+XML)?(?:\s+JSON)?(?:\s+PDF)?)\s*$")

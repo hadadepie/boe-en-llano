@@ -44,6 +44,7 @@ from collections import Counter, defaultdict
 from datetime import date, timedelta
 
 from boe import consolidada, vigencia
+from boe.legislatura_config import FIN_XV
 
 CATEGORIAS = [
     ("cortes", "Leyes de las Cortes", "Leyes, leyes orgánicas y reformas de la Constitución, aprobadas por las Cortes Generales."),
@@ -57,9 +58,7 @@ CATEGORIAS = [
     ("tribunales", "Decisiones de tribunales", "Providencias, sentencias y autos del Tribunal Constitucional y del Supremo sobre normas."),
 ]
 DECIDEN_LEYES = ("cortes", "rdl", "rd")  # las tres vías que se comparan por mes y por tema
-# La XV acaba al constituirse las nuevas Cortes (Real Decreto 806/2026, art. 5: BOE-A-2026-20742).
-# Las cifras llegan como máximo al día anterior.
-FIN_XV = date(2026, 12, 23)
+# FIN_XV (fin de la legislatura; las cifras llegan como máximo al día anterior): ver legislatura_config.
 
 _RANGO = {"Ley": "cortes", "Ley Orgánica": "cortes", "Reforma": "cortes",
           "Real Decreto-ley": "rdl", "Real Decreto": "rd",

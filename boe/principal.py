@@ -33,15 +33,19 @@ def ejecutar(desde, hasta):
     normas = resumir.resumir_carpeta(cliente_ia=cliente, texto_de=guardar.texto_de_norma)
 
     print("4/6 Buscando las votaciones del Congreso…")
-    try:
-        congreso.procesar(desde=desde - timedelta(days=60))
-        tramitacion.procesar()
-        legislatura.procesar()  # índices ya guardados: solo consulta los días nuevos
-        senado.procesar()  # qué hizo el Senado con cada ley: la lista y las fichas sin terminar
-        votaciones_leyes.procesar()  # votación final de cada ley: solo las leyes nuevas
-        decretos_ley.procesar()  # tema y tamaño de cada decreto-ley: solo los que falten
-    except Exception as error:  # el Congreso es una fuente aparte: si falla, la web se publica igual
-        print(f"  No se pudieron consultar las votaciones del Congreso ({error.__class__.__name__}: {error}).")
+    pasos_congreso = [
+        ("congreso", lambda: congreso.procesar(desde=desde - timedelta(days=60))),
+        ("tramitacion", tramitacion.procesar),
+        ("legislatura", legislatura.procesar),  # índices ya guardados: solo consulta los días nuevos
+        ("senado", senado.procesar),  # qué hizo el Senado con cada ley: la lista y las fichas sin terminar
+        ("votaciones_leyes", votaciones_leyes.procesar),  # votación final de cada ley: solo las leyes nuevas
+        ("decretos_ley", decretos_ley.procesar),  # tema y tamaño de cada decreto-ley: solo los que falten
+    ]
+    for nombre, paso in pasos_congreso:
+        try:
+            paso()
+        except Exception as error:  # fuente aparte: si falla un módulo, los demás siguen y la web se publica igual
+            print(f"  No se pudieron consultar las votaciones del Congreso, módulo {nombre} ({error.__class__.__name__}: {error}).")
 
     print("5/6 Actualizando la vida de las normas y sus cambios (legislación consolidada)…")
     try:

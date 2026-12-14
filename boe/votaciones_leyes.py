@@ -38,10 +38,9 @@ import requests
 
 from boe import congreso, tramitacion
 from boe.clasificar import normalizar
+from boe.legislatura_config import FIN_PLENO as FIN, INICIO_PLENO as INICIO  # fechas fijas: ver legislatura_config
 
 CARPETA_DATOS = Path("datos")
-INICIO = date(2023, 8, 17)  # constitución de las Cortes de la XV legislatura
-FIN = date(2026, 10, 6)     # disolución
 _RE_EXPEDIENTE = re.compile(r"expte\.\s*(\d{3}/\d{6})")
 _RE_TOTALES = re.compile(r"Si:\s*(\d+)\s*No:\s*(\d+)\s*Abstenciones:\s*(\d+)")
 

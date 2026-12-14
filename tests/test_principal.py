@@ -81,3 +81,32 @@ def test_si_falla_el_congreso_la_web_se_exporta_igual(monkeypatch):
     monkeypatch.setattr(exportar, "main", lambda: orden.append("exportar"))
     principal.ejecutar(date(2026, 11, 16), date(2026, 11, 22))
     assert orden == ["exportar"]
+
+
+def test_si_falla_un_modulo_del_congreso_los_demas_siguen(monkeypatch, capsys):
+    orden = []
+    monkeypatch.setattr(guardar, "procesar_rango", lambda d, h: {})
+    monkeypatch.setattr(ia, "cliente_desde_entorno", lambda: None)
+    monkeypatch.setattr(etiquetas, "etiquetar_carpeta", lambda **k: [])
+    monkeypatch.setattr(clasificar, "clasificar_carpeta", lambda **k: [])
+    monkeypatch.setattr(resumir, "resumir_carpeta", lambda **k: [])
+    monkeypatch.setattr(consolidada, "procesar", lambda **k: 0)
+    monkeypatch.setattr(versiones, "procesar", lambda **k: 0)
+    monkeypatch.setattr(versiones, "procesar_recibidos", lambda **k: 0)
+    monkeypatch.setattr(sentencias_tc, "procesar", lambda: 0)
+    monkeypatch.setattr(exportar, "main", lambda: orden.append("exportar"))
+
+    def falla():
+        raise ConnectionError("senado.es no responde")
+    monkeypatch.setattr(congreso, "procesar", lambda **k: orden.append("congreso"))
+    monkeypatch.setattr(tramitacion, "procesar", lambda: orden.append("tramitacion"))
+    monkeypatch.setattr(legislatura, "procesar", falla)
+    monkeypatch.setattr(senado, "procesar", lambda: orden.append("senado"))
+    monkeypatch.setattr(votaciones_leyes, "procesar", lambda: orden.append("votaciones_leyes"))
+    monkeypatch.setattr(decretos_ley, "procesar", lambda: orden.append("decretos_ley"))
+
+    principal.ejecutar(date(2026, 11, 16), date(2026, 11, 22))
+
+    assert orden == ["congreso", "tramitacion", "senado", "votaciones_leyes", "decretos_ley", "exportar"]
+    salida = capsys.readouterr().out
+    assert "legislatura" in salida and "ConnectionError" in salida

@@ -35,6 +35,7 @@ from pathlib import Path
 
 from boe import descargar
 from boe.clasificar import normalizar
+from boe.legislatura_config import LEGISLATURA  # legislatura fija: ver legislatura_config
 
 BASE = "https://www.congreso.es"
 URL_INDICE = (BASE + "/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal"
@@ -44,7 +45,6 @@ CARPETA_DATOS = Path("datos")
 PAUSA_SEGUNDOS = 1.0
 CABECERAS = {"User-Agent": "boe-en-llano/0.1 (proyecto educativo)"}
 DIAS_PLAZO = 60  # solo margen de búsqueda de votaciones; el plazo legal son 30 días hábiles (STC 32/2026), ver fin_plazo_habiles
-LEGISLATURA = "XV"
 ASIENTO_TELEMATICO = "-1"  # así marca el Congreso el voto telemático
 
 _RE_JSON = re.compile(r"/webpublica/opendata/votaciones/Leg\d+/Sesion\d+/\d{8}/Votacion\d+/VOT_\d+\.json")
