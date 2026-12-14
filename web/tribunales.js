@@ -206,7 +206,7 @@ function pintarRenovacionesTc(R) {
 }
 
 // ---------- Cuándo se han renovado CGPJ, Fiscal General, Tribunal de Cuentas y Defensor del Pueblo (renovaciones_instituciones.json) ----------
-const TIPO_RENOVACION_INST = { presidencia: "Presidencia", vocales: "Vocales", consejeros: "Consejeros", nombramiento: "Nombramiento", vacante: "Vacante" };
+const TIPO_RENOVACION_INST = { presidencia: "Presidencia", vocales: "Vocales", consejeros: "Consejeros", nombramiento: "Nombramiento", cese: "Cese", vacante: "Vacante" };
 
 // Línea de tiempo. La banda (mandato teórico) solo se dibuja donde la ficha da una duración fija y una cadencia:
 // CGPJ (vocales, 5 años), consejeros del Tribunal de Cuentas (9) y Defensor del Pueblo (5). Fiscal General y presidencia
@@ -255,7 +255,7 @@ function pintarLineaRenovaciones(R, lista) {
       banda.style.width = `${pos(hasta) - pos(desde)}%`;
       pista.append(banda);
     });
-    orden.forEach((e) => {
+    orden.filter((e) => e.tipo !== "cese").forEach((e) => {
       const forma = FORMA_MARCA[e.tipo] || "";
       const d = descripcionRenovacion(i, e);
       const marca = colocar(el("button", { type: "button", clase: `lt-marca ${forma}`.trim(), "aria-label": d }), pos(COMO_ANIO(FECHA_UTC(e.fecha))), c.dos ? (e.tipo === "presidencia" ? "74%" : "28%") : "50%");
@@ -273,7 +273,7 @@ function pintarLineaRenovaciones(R, lista) {
     el("li", {}, el("span", { clase: "lt-banda lt-b" }), "Mandato teórico"));
   caja.replaceChildren(
     el("h3", { clase: "subtitulo-grafico", texto: "Línea de tiempo" }),
-    el("p", { clase: "nota", texto: `Cada marca es una disposición publicada en el BOE, sin nombres. La banda es el mandato teórico que dan las fichas, contado desde la fecha de la marca y cortado si llega un nuevo nombramiento de la misma serie, una vacante o al acabar ${fin}; solo se dibuja donde la ficha da una duración fija y una cadencia. El Fiscal General no lleva banda: cesa con el Gobierno que lo propuso.` }),
+    el("p", { clase: "nota", texto: `Cada marca es una disposición publicada en el BOE, sin nombres (los ceses solo figuran en la tabla). La banda es el mandato teórico que dan las fichas, contado desde la fecha de la marca y cortado si llega un nuevo nombramiento de la misma serie, una vacante o al acabar ${fin}; solo se dibuja donde la ficha da una duración fija y una cadencia. El Fiscal General no lleva banda: cesa con el Gobierno que lo propuso.` }),
     leyenda, eje, ...hijos, detalle,
     el("p", { clase: "nota", texto: "Los huecos entre bandas son tramos sin disposición localizada en el BOE: no se interpretan." }),
     ...filas.filter((i) => i.nota_tramos).map((i) => el("p", { clase: "nota", texto: `${i.nombre}: ${i.nota_tramos}` })),

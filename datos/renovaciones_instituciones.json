@@ -85,6 +85,16 @@
           ]
         },
         {
+          "fecha": "2014-12-20",
+          "tipo": "cese",
+          "boe": [
+            {
+              "id": "BOE-A-2014-13264",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-13264"
+            }
+          ]
+        },
+        {
           "fecha": "2015-01-10",
           "tipo": "nombramiento",
           "boe": [
@@ -146,11 +156,31 @@
         },
         {
           "fecha": "2023-12-28",
+          "tipo": "cese",
+          "boe": [
+            {
+              "id": "BOE-A-2023-26469",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26469"
+            }
+          ]
+        },
+        {
+          "fecha": "2023-12-28",
           "tipo": "nombramiento",
           "boe": [
             {
               "id": "BOE-A-2023-26470",
               "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26470"
+            }
+          ]
+        },
+        {
+          "fecha": "2025-12-10",
+          "tipo": "cese",
+          "boe": [
+            {
+              "id": "BOE-A-2025-25142",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25142"
             }
           ]
         },
