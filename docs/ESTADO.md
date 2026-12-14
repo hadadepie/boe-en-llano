@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (T9 pasado a HISTORIAL; falta lanzar la Action de la web; T10 y T11 apuntados). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 apuntado). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -20,6 +20,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Pruebas: no hay `pytest` global; `.venv/Scripts/python.exe -m pytest -q --tb=short`.
 - Vista previa: los guiones con iframes agotan el tiempo con el panel oculto; una página por llamada.
 - Al acabar una tarea, actualizar aquí solo lo vivo y llevar lo hecho a HISTORIAL.
+- `alerta/alerta.html` no se commitea (solo el JSON, `diario.yml:100,105-107`).
+- `boe.tc_renovaciones` no corre solo: `ULTIMA_CONOCIDA = 112` (`tc_renovaciones.py:45`) se sube a mano al entrar fichas nuevas.
 - Sin comprobar de T9 (Los tribunales): (a) esquema, barras y línea de tiempo sin ver en el móvil real ni publicados (falta lanzar la Action); (b) error de consola `reading 'sinEdicion'` (`app.js:1941`) sin reproducir: las 8 páginas definen `window.PAGINA` al cargar; (c) sin cerrar: quién nombra a los consejeros del Tribunal de Cuentas y la mayoría de su presidencia en el esquema (informes sin versionar en `exploracion_tribunales/fase4` y `fase5`); (d) el Defensor del Pueblo está vacante desde el 18/11/2026: si se elige a alguien, añadir fila (lo cubrirá T10).
 
 ## Dónde está todo
@@ -83,12 +85,6 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - Paso barato en la Action del domingo, dentro del bloque de módulos del BOE de `boe/principal.py`: filtrar por título los sumarios de la semana (ya descargados, sin peticiones nuevas): «Real Decreto … nombran Vocales / nombra Presidente … Consejo General del Poder Judicial», «Real Decreto … (cese|nombra) … Fiscal General del Estado», «Acuerdo … del Pleno del (Congreso|Senado) … por el que se designan Consejeros de Cuentas», «Nombramiento por el Congreso … y el Senado … Defensor del Pueblo», más los del TC. Los filtros deben cubrir también el femenino («nombra Presidenta del Tribunal de Cuentas», «Presidenta del CGPJ»): el filtro de `scan.py` solo tenía «Presidente» y por eso no vio la presidencia de 2021.
 - Si aparece uno, anotarlo en `datos/alerta/` como «posible renovación nueva» y mostrarlo en la alerta del domingo. No publica nada solo: el dato se añade a la tabla (`boe/renovaciones_instituciones.py`) con visto bueno de la autora. Filtros ya probados en `exploracion_tribunales/`.
 - Hoy los plazos vencidos sí avisan solos (`alerta/organos.py`, `date.today()`); lo que no avisa es que alguien haya sido nombrado.
-
-### 0c · T11 · Robustez de la cadena semanal y cambio de legislatura (después de T9, pedido el 14/12)
-- `boe/principal.py:36-44`: seis módulos (congreso, tramitacion, legislatura, senado, votaciones_leyes, decretos_ley) comparten un solo `try`; si congreso.es falla (403), se saltan Senado, votaciones y decretos-ley, que no dependen de él. Pasar a un `try` por módulo. Sin comprobar si los runners de GitHub también reciben 403.
-- Fechas y legislatura fijas repetidas en el código: `informe.py:62` `FIN_XV = 2026-12-23`; `INICIO`/`FIN_PLENO` en `legislatura.py:31-32` y `votaciones_leyes.py:43-44`; `LEGISLATURA = "XV"` en `congreso.py:47` y `legislatura.py:30`; `senado.py:33` `LEGISLATURA = 15`. Concentrarlas en un único archivo de configuración para cambiar de legislatura en un solo sitio (enlaza con el cierre de cifras de la XV del 23/12).
-- Rareza menor: `alerta/alerta.html` no se commitea (solo el JSON, `diario.yml:100,105-107`).
-- `boe.tc_renovaciones` no corre solo: `ULTIMA_CONOCIDA = 112` (`tc_renovaciones.py:45`) se sube a mano al entrar fichas nuevas.
 
 ### 1 · Correcciones de datos y textos — sin dependencias
 - Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y

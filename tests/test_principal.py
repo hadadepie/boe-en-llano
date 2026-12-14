@@ -97,7 +97,7 @@ def test_si_falla_un_modulo_del_congreso_los_demas_siguen(monkeypatch, capsys):
     monkeypatch.setattr(exportar, "main", lambda: orden.append("exportar"))
 
     def falla():
-        raise ConnectionError("senado.es no responde")
+        raise ConnectionError("congreso.es no responde")
     monkeypatch.setattr(congreso, "procesar", lambda **k: orden.append("congreso"))
     monkeypatch.setattr(tramitacion, "procesar", lambda: orden.append("tramitacion"))
     monkeypatch.setattr(legislatura, "procesar", falla)
