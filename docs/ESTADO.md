@@ -79,7 +79,7 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 ## Siguientes pasos (en este orden)
 
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
-Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
+Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AAAA-MM-DD`; 13/12 frente a 08/12: -16 % de caché leída y -40 % de salida con los mismos mensajes; el 05/12, con Opus de principal, triplicaba el coste por mensaje; carga fija ~76K); 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
 ### 0b · T10 · Detección automática de renovaciones nuevas (después de T9, pedido el 14/12)
 - Paso barato en la Action del domingo, dentro del bloque de módulos del BOE de `boe/principal.py`: filtrar por título los sumarios de la semana (ya descargados, sin peticiones nuevas): «Real Decreto … nombran Vocales / nombra Presidente … Consejo General del Poder Judicial», «Real Decreto … (cese|nombra) … Fiscal General del Estado», «Acuerdo … del Pleno del (Congreso|Senado) … por el que se designan Consejeros de Cuentas», «Nombramiento por el Congreso … y el Senado … Defensor del Pueblo», más los del TC. Los filtros deben cubrir también el femenino («nombra Presidenta del Tribunal de Cuentas», «Presidenta del CGPJ»): el filtro de `scan.py` solo tenía «Presidente» y por eso no vio la presidencia de 2021.
