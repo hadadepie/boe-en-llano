@@ -208,11 +208,85 @@ function pintarRenovacionesTc(R) {
 // ---------- Cuándo se han renovado CGPJ, Fiscal General, Tribunal de Cuentas y Defensor del Pueblo (renovaciones_instituciones.json) ----------
 const TIPO_RENOVACION_INST = { presidencia: "Presidencia", vocales: "Vocales", consejeros: "Consejeros", nombramiento: "Nombramiento", vacante: "Vacante" };
 
+// Línea de tiempo. La banda (mandato teórico) solo se dibuja donde la ficha da una duración fija y una cadencia:
+// CGPJ (vocales, 5 años), consejeros del Tribunal de Cuentas (9) y Defensor del Pueblo (5). Fiscal General y presidencia
+// del Tribunal de Cuentas, sin banda. «tipo» es el de los eventos que abren banda; «dos» separa en dos pistas vocales y presidencia.
+const LINEA_INST = {
+  cgpj: { orden: 0, banda: { tipo: "vocales", anios: 5 }, dos: true, nota: "mandato de 5 años" },
+  fiscal_general: { orden: 1, nota: "sin mandato fijo de 4 años: cesa con el Gobierno que lo propuso" },
+  tribunal_cuentas_consejeros: { orden: 2, banda: { tipo: "consejeros", anios: 9 }, nota: "mandato de 9 años" },
+  tribunal_cuentas_presidencia: { orden: 3, nota: "mandato de 3 años" },
+  defensor_pueblo: { orden: 4, banda: { tipo: "nombramiento", anios: 5 }, nota: "mandato de 5 años" },
+};
+const FORMA_MARCA = { presidencia: "pres", vacante: "vac" };
+const FECHA_UTC = (f) => new Date(`${f}T00:00:00Z`);
+const SUMA_ANIOS = (f, n) => { const d = FECHA_UTC(f); d.setUTCFullYear(d.getUTCFullYear() + n); return d; };
+const COMO_ANIO = (d) => d.getUTCFullYear() + (d - Date.UTC(d.getUTCFullYear(), 0, 1)) / (365.25 * 864e5);
+
+function descripcionRenovacion(inst, e) {
+  return `${inst.nombre} · ${fechaNumerica(e.fecha)} · ${TIPO_RENOVACION_INST[e.tipo] || e.tipo} · ${e.boe.map((b) => b.id).join(", ")}${e.nota ? ` · ${e.nota}` : ""}`;
+}
+
+function pintarLineaRenovaciones(R, lista) {
+  const caja = $("linea-renovaciones-inst");
+  const filas = lista.filter((i) => LINEA_INST[i.clave]).sort((a, b) => LINEA_INST[a.clave].orden - LINEA_INST[b.clave].orden);
+  if (!filas.length) { caja.replaceChildren(); return; }
+  const fechas = filas.flatMap((i) => i.eventos.map((e) => e.fecha));
+  const ini = Number((R.desde || fechas.slice().sort()[0]).slice(0, 4));
+  const fin = Math.max(new Date().getFullYear(), ...fechas.map((f) => Number(f.slice(0, 4))));
+  const FIN = fin + 1;
+  const pos = (a) => Math.max(0, Math.min(100, ((a - ini) / (FIN - ini)) * 100));
+  const colocar = (nodo, izq, arriba) => { nodo.style.left = `${izq}%`; if (arriba) nodo.style.top = arriba; return nodo; };
+  const detalle = el("p", { clase: "lt-detalle", "aria-live": "polite", texto: "Toca o enfoca una marca para ver la fecha y la disposición." });
+  const eje = el("div", { clase: "lt-eje", "aria-hidden": "true" });
+  for (let y = ini; y <= fin; y++) eje.append(colocar(el("span", { clase: y % 2 ? "impar" : "", texto: String(y) }), pos(y)));
+  const hijos = filas.map((i) => {
+    const c = LINEA_INST[i.clave];
+    const pista = el("div", { clase: `lt-pista${c.dos ? " dos" : ""}` });
+    for (let y = ini; y <= fin; y += 2) pista.append(colocar(el("i", { clase: "rej" }), pos(y)));
+    const orden = i.eventos.slice().sort((a, b) => a.fecha.localeCompare(b.fecha));
+    if (c.banda) orden.filter((e) => e.tipo === c.banda.tipo).forEach((e) => {
+      const siguiente = orden.find((x) => x.fecha > e.fecha && (x.tipo === c.banda.tipo || x.tipo === "vacante"));
+      const finTeorico = siguiente && siguiente.fecha < SUMA_ANIOS(e.fecha, c.banda.anios).toISOString().slice(0, 10) ? siguiente.fecha : SUMA_ANIOS(e.fecha, c.banda.anios).toISOString().slice(0, 10);
+      const hasta = Math.min(COMO_ANIO(FECHA_UTC(finTeorico)), FIN);
+      const rotuloBanda = `Mandato teórico de ${fechaNumerica(e.fecha)} a ${fechaNumerica(finTeorico)}`;
+      const desde = COMO_ANIO(FECHA_UTC(e.fecha));
+      const banda = colocar(el("span", { clase: "lt-banda", title: rotuloBanda, "aria-label": rotuloBanda, role: "img" }), pos(desde));
+      banda.style.width = `${pos(hasta) - pos(desde)}%`;
+      pista.append(banda);
+    });
+    orden.forEach((e) => {
+      const forma = FORMA_MARCA[e.tipo] || "";
+      const d = descripcionRenovacion(i, e);
+      const marca = colocar(el("button", { type: "button", clase: `lt-marca ${forma}`.trim(), "aria-label": d }), pos(COMO_ANIO(FECHA_UTC(e.fecha))), c.dos ? (e.tipo === "presidencia" ? "74%" : "28%") : "50%");
+      const mostrar = () => { caja.querySelectorAll(".lt-marca.sel").forEach((x) => x.classList.remove("sel")); marca.classList.add("sel"); detalle.textContent = d; };
+      marca.addEventListener("click", mostrar);
+      marca.addEventListener("focus", mostrar);
+      pista.append(marca);
+    });
+    return el("div", { clase: "lt-fila" }, el("p", { clase: "lt-nombre" }, i.nombre, el("small", { texto: ` (${c.nota})` })), pista);
+  });
+  const leyenda = el("ul", { clase: "esq-leyenda", "aria-label": "Leyenda" },
+    el("li", {}, el("span", { clase: "lt-marca lt-m" }), "Nombramiento o renovación de vocales o consejeros"),
+    el("li", {}, el("span", { clase: "lt-marca lt-m pres" }), "Presidencia"),
+    el("li", {}, el("span", { clase: "lt-marca lt-m vac" }), "Solo declara una vacante"),
+    el("li", {}, el("span", { clase: "lt-banda lt-b" }), "Mandato teórico"));
+  caja.replaceChildren(
+    el("h3", { clase: "subtitulo-grafico", texto: "Línea de tiempo" }),
+    el("p", { clase: "nota", texto: `Cada marca es una disposición publicada en el BOE, sin nombres. La banda es el mandato teórico que dan las fichas, contado desde la fecha de la marca y cortado si llega un nuevo nombramiento de la misma serie, una vacante o al acabar ${fin}; solo se dibuja donde la ficha da una duración fija y una cadencia. El Fiscal General no lleva banda: cesa con el Gobierno que lo propuso.` }),
+    leyenda, eje, ...hijos, detalle,
+    el("p", { clase: "nota", texto: "Los huecos entre bandas son tramos sin disposición localizada en el BOE: no se interpretan." }),
+    ...filas.filter((i) => i.nota_tramos).map((i) => el("p", { clase: "nota", texto: `${i.nombre}: ${i.nota_tramos}` })),
+    el("p", { clase: "nota", texto: "Fuente: BOE (las disposiciones citadas en la tabla)." }),
+    el("p", { clase: "nota", texto: "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }));
+}
+
 function pintarRenovacionesInstituciones(R) {
   const seccion = $("bloque-renovaciones-inst");
   const lista = R && R.instituciones ? R.instituciones.filter((i) => i.eventos.length) : [];
   seccion.hidden = !lista.length;
   if (!lista.length) return;
+  pintarLineaRenovaciones(R, lista);
   $("lista-renovaciones-inst").replaceChildren(...lista.map((i) => el("details", { clase: "tabla-datos ficha-organo" },
     el("summary", { texto: i.nombre }),
     el("p", { texto: i.mandato }), el("p", { texto: i.decide }),

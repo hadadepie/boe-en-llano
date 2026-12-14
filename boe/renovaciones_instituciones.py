@@ -28,6 +28,7 @@ INSTITUCIONES = [
     {"clave": "cgpj", "nombre": "Consejo General del Poder Judicial",
      "mandato": "«El Consejo General del Poder Judicial se renovará en su totalidad cada cinco años, contados desde la fecha de su constitución.» (LOPJ, art. 568.1)",
      "decide": "Los vocales los eligen las Cortes (10 cada Cámara, art. 567); el presidente, el propio Consejo (art. 586).",
+     "nota_tramos": "Entre 2018 y 2024 el Consejo siguió en funciones: el mandato de 5 años venció en diciembre de 2018 (LOPJ, art. 570.2) y la Ley Orgánica 4/2021 (BOE-A-2021-4907, 30/03/2021) limitó sus funciones.",
      "eventos": [
          _e("2012-07-21", "presidencia", "BOE-A-2012-9777"),
          _e("2013-12-03", "vocales", "BOE-A-2013-12634", "BOE-A-2013-12635"),
@@ -62,6 +63,7 @@ INSTITUCIONES = [
     {"clave": "tribunal_cuentas_consejeros", "nombre": "Tribunal de Cuentas: consejeros",
      "mandato": "Mandato de 9 años (LO 2/1982, art. 30).",
      "decide": "Los designan los Plenos del Congreso y del Senado, por acuerdo (no por Real Decreto).",
+     "nota_tramos": "El hueco hasta 2021 lo cubre el mandato de 9 años (LO 2/1982, art. 30); no se ha rastreado el BOE entre 2012 y 2021.",
      "eventos": [
          _e("2012-07-21", "consejeros", "BOE-A-2012-9788", "BOE-A-2012-9789"),
          _e("2021-11-18", "consejeros", "BOE-A-2021-18906", "BOE-A-2021-18907"),
@@ -69,6 +71,7 @@ INSTITUCIONES = [
     {"clave": "defensor_pueblo", "nombre": "Defensor del Pueblo",
      "mandato": "Mandato de 5 años (LO 3/1981, art. 2.1).",
      "decide": "Lo eligen las Cortes.",
+     "nota_tramos": "Entre 2017 y 2021 el cargo estuvo vacante (BOE-A-2017-8477) y el Adjunto primero lo ejerció en funciones hasta el 18/11/2021.",
      "eventos": [
          _e("2012-07-21", "nombramiento", "BOE-A-2012-9790"),
          _e("2017-07-20", "vacante", "BOE-A-2017-8477", nota="Solo declara la vacante; no es una renovación."),
@@ -89,8 +92,11 @@ def construir():
             if ev.get("nota"):
                 fila["nota"] = ev["nota"]
             eventos.append(fila)
-        salida.append({"clave": inst["clave"], "nombre": inst["nombre"], "mandato": inst["mandato"],
-                       "decide": inst["decide"], "eventos": sorted(eventos, key=lambda e: e["fecha"])})
+        fila_inst = {"clave": inst["clave"], "nombre": inst["nombre"], "mandato": inst["mandato"],
+                     "decide": inst["decide"], "eventos": sorted(eventos, key=lambda e: e["fecha"])}
+        if inst.get("nota_tramos"):
+            fila_inst["nota_tramos"] = inst["nota_tramos"]
+        salida.append(fila_inst)
     return {"desde": DESDE, "instituciones": salida}
 
 

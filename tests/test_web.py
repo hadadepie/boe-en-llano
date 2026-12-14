@@ -1036,3 +1036,28 @@ def test_tribunales_tiene_la_seccion_de_renovaciones_de_instituciones():
     inicio = html.index('id="bloque-renovaciones-inst"')
     seccion = html[inicio:html.index("</section>", inicio)]
     assert "Resumen orientativo" in seccion
+
+
+def test_tribunales_tiene_esquema_barras_y_linea_sin_no_figura():
+    """«Los tribunales»: el esquema «Quién elige» y las barras de duración van encima de las fichas (plegadas en un
+    solo detalle), la línea de tiempo la pinta el JS, y ningún texto publica «no figura» ni usa estilos en línea."""
+    html = (WEB / "tribunales.html").read_text(encoding="utf-8")
+    js = (WEB / "tribunales.js").read_text(encoding="utf-8")
+    inicio = html.index('id="bloque-quien-elige"')
+    seccion = html[inicio:html.index("</section>\n\n    <section", inicio)]
+    assert seccion.index('id="esq-titulo"') < seccion.index('id="br-titulo"') < seccion.index("Ver el detalle y la norma de cada institución")
+    assert seccion.count('class="esq-inst"') == 10 and seccion.count('class="br-fila"') == 9
+    assert seccion.count("Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.") >= 2 + 9
+    aviso = "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial."
+    esquema = seccion[seccion.index('id="esq-titulo"'):seccion.index('id="br-titulo"')]
+    barras = seccion[seccion.index('id="br-titulo"'):seccion.index("Ver el detalle y la norma")]
+    assert aviso in esquema.split('class="esq-inst"')[-1] and aviso in barras.split('class="br-fila"')[-1]
+    assert "15 años de servicios" in esquema and "15 años en la categoría" not in html
+    assert "Mandato teórico de" in js and aviso in js[js.index("function pintarLineaRenovaciones"):js.index("function pintarRenovacionesInstituciones")]
+    assert "Fiscal General" not in seccion[seccion.index('id="br-titulo"'):seccion.index("Ver el detalle")].split("No entran")[0]
+    assert 'id="linea-renovaciones-inst"' in html and "Ver los mismos datos en tabla" in html
+    assert "pintarLineaRenovaciones(" in js and "defensor_pueblo" in js and "2026-11-18" not in js
+    for texto in (html, js):
+        assert "no figura" not in texto.lower()
+    assert "style=" not in seccion and "setAttribute(\"style\"" not in js
+

@@ -23,13 +23,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=2224ac1539">
+  <link rel="stylesheet" href="estilos.css?v=8b66463856">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="menu.js?v=6bb0b80657" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=4e42bbfd59" defer></script>
   <script src="informe.js?v=57aa8d732f" defer></script>
-  <script src="tribunales.js?v=c98d34d5e6" defer></script>
+  <script src="tribunales.js?v=3c51fc8f23" defer></script>
 </head>
 <body>
   <a class="saltar" href="#tribunales">Saltar al contenido</a>
@@ -88,68 +88,218 @@
 
     <section id="bloque-quien-elige" class="bloque-periodico" aria-labelledby="quien-elige">
       <h2 id="quien-elige" class="titulillo">Quién elige a cada tribunal</h2>
-      <details class="tabla-datos ficha-organo">
-        <summary>Tribunal Constitucional</summary>
-        <p>12 miembros, que nombra el Rey: 4 por propuesta del Congreso y 4 del Senado (cada uno por mayoría de 3/5), 2 del Gobierno y 2 del Consejo General del Poder Judicial (CGPJ). Mandato de 9 años; se renueva por tercios cada 3 años. No hay reelección inmediata, salvo haber ejercido 3 años o menos.</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 159.1; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709">Ley Orgánica del Tribunal Constitucional</a>, arts. 5 y 16.</p>
+      <section class="pieza-tri" aria-labelledby="esq-titulo">
+        <h3 id="esq-titulo" class="subtitulo-grafico">Quién propone, con qué mayoría y quién nombra</h3>
+        <p class="nota">Para cada institución, de izquierda a derecha (en el móvil, de arriba abajo): quién propone o elige, con qué mayoría, quién nombra y cuánto dura el mandato. Solo aparece lo que dice la ficha de cada institución.</p>
+        <div class="esq-inst">
+          <h4>Tribunal Constitucional</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>12 miembros: 4 por propuesta del Congreso y 4 del Senado, 2 del Gobierno y 2 del Consejo General del Poder Judicial (CGPJ).</li>
+          <li class="esq-caja mayoria"><span class="esq-rot">Mayoría exigida</span>3/5, para los propuestos por el Congreso y por el Senado.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>El Rey.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>9 años; se renueva por tercios cada 3 años. No hay reelección inmediata, salvo haber ejercido 3 años o menos.</li>
+          </ol>
+        </div>
+        <div class="esq-inst">
+          <h4>Consejo General del Poder Judicial</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>20 vocales elegidos por las Cortes: cada Cámara elige 10.</li>
+          <li class="esq-caja mayoria"><span class="esq-rot">Mayoría exigida</span>3/5, en cada Cámara.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>El Rey, mediante Real Decreto.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>5 años; se renueva entero.</li>
+          </ol>
+          <p class="nota">Nota: la Constitución (art. 122.3) dice que 8 vocales son juristas propuestos por las Cámaras y deja los otros 12 a la ley orgánica: los 12 son jueces y magistrados; la LOPJ hace que cada Cámara elija 6.</p>
+        </div>
+        <div class="esq-inst">
+          <h4>Fiscal General del Estado</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>El Gobierno, oído el CGPJ.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>El Rey.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>4 años, sin renovación salvo que haya ejercido menos de 2 años; cesa también si cesa el Gobierno que lo propuso.</li>
+          </ol>
+        </div>
+        <div class="esq-inst">
+          <h4>Tribunal de Cuentas: consejeros</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>12 consejeros: 6 los designa el Congreso y 6 el Senado.</li>
+          <li class="esq-caja mayoria"><span class="esq-rot">Mayoría exigida</span>3/5, en cada Cámara.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>9 años.</li>
+          </ol>
+        </div>
+        <div class="esq-inst">
+          <h4>Tribunal de Cuentas: presidencia</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>El Pleno del Tribunal, por votación secreta.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>El Rey.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>3 años.</li>
+          </ol>
+        </div>
+        <div class="esq-inst">
+          <h4>Defensor del Pueblo</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>Lo eligen las Cortes Generales. Una Comisión Mixta Congreso-Senado propone candidatos (por mayoría simple).</li>
+          <li class="esq-caja mayoria"><span class="esq-rot">Mayoría exigida</span>El Pleno del Congreso debe aprobarlo por 3/5 y, en un máximo de 20 días, el Senado lo ratifica por 3/5. Si no se alcanzan esas mayorías, la Comisión formula nuevas propuestas en un plazo máximo de un mes; si el Congreso ya ha logrado los 3/5, basta la mayoría absoluta del Senado.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>El nombramiento lo acreditan con sus firmas los Presidentes del Congreso y del Senado.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>5 años.</li>
+          </ol>
+        </div>
+        <div class="esq-inst">
+          <h4>Presidencia del Tribunal Supremo</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>El Pleno del CGPJ.</li>
+          <li class="esq-caja mayoria"><span class="esq-rot">Mayoría exigida</span>3/5 de sus miembros.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>El Rey, por Real Decreto refrendado por el Presidente del Gobierno.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>5 años, igual que el del Consejo; se puede repetir una sola vez.</li>
+          </ol>
+          <p class="nota">Los magistrados del Supremo también los propone el CGPJ por mayoría de 3/5 de los miembros presentes.</p>
+        </div>
+        <div class="esq-inst">
+          <h4>Presidencias de Sala del Tribunal Supremo</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>El CGPJ, entre magistrados del Supremo con 3 años en la categoría.</li>
+          <li class="esq-caja mayoria"><span class="esq-rot">Mayoría exigida</span>3/5 de los miembros presentes del Pleno del CGPJ.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>Real Decreto firmado por el Rey y refrendado por el Ministro de Justicia.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>5 años.</li>
+          </ol>
+        </div>
+        <div class="esq-inst">
+          <h4>Audiencia Nacional</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>El CGPJ provee la presidencia entre magistrados con 15 años de servicios.</li>
+          <li class="esq-caja mayoria"><span class="esq-rot">Mayoría exigida</span>3/5 de los miembros presentes del Pleno del CGPJ.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>Real Decreto firmado por el Rey y refrendado por el Ministro de Justicia.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>5 años, renovable por un único mandato de otros 5. Las presidencias de Sala, igual: 5 años, renovables una vez.</li>
+          </ol>
+          <p class="nota">Los magistrados se proveen por concurso, por regla general según el escalafón (la ley prevé excepciones).</p>
+        </div>
+        <div class="esq-inst">
+          <h4>Presidencias de los Tribunales Superiores de Justicia</h4>
+          <ol class="esq-cadena">
+          <li class="esq-caja propone"><span class="esq-rot">Propone o elige</span>El CGPJ.</li>
+          <li class="esq-caja mayoria"><span class="esq-rot">Mayoría exigida</span>3/5 de los miembros presentes del Pleno del CGPJ.</li>
+          <li class="esq-caja nombra"><span class="esq-rot">Nombra</span>Real Decreto firmado por el Rey y refrendado por el Ministro de Justicia. Los efectos son desde su publicación en el BOE.</li>
+          <li class="esq-caja mandato"><span class="esq-rot">Mandato</span>5 años, renovable por un único mandato de otros 5.</li>
+          </ol>
+        </div>
+        <p class="nota">Fuente: la Constitución y las leyes orgánicas citadas en el detalle de cada institución, texto consolidado del <a href="https://www.boe.es/">BOE</a>.</p>
         <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
-      </details>
-      <details class="tabla-datos ficha-organo">
-        <summary>Consejo General del Poder Judicial</summary>
-        <p>20 vocales elegidos por las Cortes: cada Cámara elige 10 por mayoría de 3/5. Los nombra el Rey mediante Real Decreto. Mandato de 5 años; se renueva entero.</p>
-        <p>Nota: la Constitución (art. 122.3) dice que 8 vocales son juristas propuestos por las Cámaras y deja los otros 12 a la ley orgánica: los 12 son jueces y magistrados; la LOPJ hace que cada Cámara elija 6.</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 122; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, arts. 567-568 y 569.1.</p>
+      </section>
+
+      <section class="pieza-tri" aria-labelledby="br-titulo">
+        <h3 id="br-titulo" class="subtitulo-grafico">Cuánto dura cada mandato</h3>
+        <p class="nota">Años de mandato que dicen las fichas, de más a menos. La parte rayada es la renovación posible por un único mandato más, cuando la ficha la prevé.</p>
+        <ul class="esq-leyenda" aria-label="Leyenda"><li><span class="br-barra br-muestra"></span>Mandato</li><li><span class="br-ext br-muestra"></span>Un mandato más, una sola vez</li></ul>
+        <div class="br-eje" aria-hidden="true"><span class="br-e0">0 años</span><span class="br-e5">5</span><span class="br-e10">10 años</span></div>
+        <div class="br-fila">
+          <p class="br-t"><b>Tribunal Constitucional</b><span>9 años · se renueva por tercios cada 3 años</span></p>
+          <div class="br-pista" role="img" aria-label="Tribunal Constitucional: 9 años · se renueva por tercios cada 3 años"><span class="br-barra br-a9"></span></div>
+        </div>
+        <div class="br-fila">
+          <p class="br-t"><b>Tribunal de Cuentas: consejeros</b><span>9 años</span></p>
+          <div class="br-pista" role="img" aria-label="Tribunal de Cuentas: consejeros: 9 años"><span class="br-barra br-a9"></span></div>
+        </div>
+        <div class="br-fila">
+          <p class="br-t"><b>Consejo General del Poder Judicial</b><span>5 años · se renueva entero</span></p>
+          <div class="br-pista" role="img" aria-label="Consejo General del Poder Judicial: 5 años · se renueva entero"><span class="br-barra br-a5"></span></div>
+        </div>
+        <div class="br-fila">
+          <p class="br-t"><b>Defensor del Pueblo</b><span>5 años</span></p>
+          <div class="br-pista" role="img" aria-label="Defensor del Pueblo: 5 años"><span class="br-barra br-a5"></span></div>
+        </div>
+        <div class="br-fila">
+          <p class="br-t"><b>Presidencia del Tribunal Supremo</b><span>5 años · se puede repetir una sola vez</span></p>
+          <div class="br-pista" role="img" aria-label="Presidencia del Tribunal Supremo: 5 años · se puede repetir una sola vez"><span class="br-barra br-a5"></span><span class="br-ext br-d5"></span></div>
+        </div>
+        <div class="br-fila">
+          <p class="br-t"><b>Presidencias de Sala del Tribunal Supremo</b><span>5 años</span></p>
+          <div class="br-pista" role="img" aria-label="Presidencias de Sala del Tribunal Supremo: 5 años"><span class="br-barra br-a5"></span></div>
+        </div>
+        <div class="br-fila">
+          <p class="br-t"><b>Audiencia Nacional</b><span>5 años + 5 (una sola vez) · las presidencias de Sala, igual</span></p>
+          <div class="br-pista" role="img" aria-label="Audiencia Nacional: 5 años + 5 (una sola vez) · las presidencias de Sala, igual"><span class="br-barra br-a5"></span><span class="br-ext br-d5"></span></div>
+        </div>
+        <div class="br-fila">
+          <p class="br-t"><b>Presidencias de los Tribunales Superiores de Justicia</b><span>5 años + 5 (una sola vez)</span></p>
+          <div class="br-pista" role="img" aria-label="Presidencias de los Tribunales Superiores de Justicia: 5 años + 5 (una sola vez)"><span class="br-barra br-a5"></span><span class="br-ext br-d5"></span></div>
+        </div>
+        <div class="br-fila">
+          <p class="br-t"><b>Tribunal de Cuentas: presidencia</b><span>3 años</span></p>
+          <div class="br-pista" role="img" aria-label="Tribunal de Cuentas: presidencia: 3 años"><span class="br-barra br-a3"></span></div>
+        </div>
+        <p class="nota">No entran los cargos sin mandato fijo: el Fiscal General del Estado (cesa con el Gobierno que lo propuso) y los magistrados.</p>
+        <p class="nota">Fuente: las fichas de arriba (Constitución y leyes orgánicas), texto consolidado del <a href="https://www.boe.es/">BOE</a>.</p>
         <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
-      </details>
-      <details class="tabla-datos ficha-organo">
-        <summary>Fiscal General del Estado</summary>
-        <p>Lo nombra el Rey, a propuesta del Gobierno, oído el CGPJ. Mandato de 4 años, sin renovación salvo que haya ejercido menos de 2 años; cesa también si cesa el Gobierno que lo propuso.</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 124; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1982-837">Estatuto Orgánico del Ministerio Fiscal</a>, arts. 29 y 31.</p>
-        <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
-      </details>
-      <details class="tabla-datos ficha-organo">
-        <summary>Tribunal de Cuentas</summary>
-        <p>12 consejeros: 6 los designa el Congreso y 6 el Senado, cada uno por 3/5. 9 años. La presidencia la nombra el Rey a propuesta del Pleno del Tribunal, por votación secreta, por 3 años.</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 136; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584">Ley Orgánica 2/1982, del Tribunal de Cuentas</a>, arts. 29-30; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678">Ley 7/1988, de funcionamiento del Tribunal de Cuentas</a>, art. 21.</p>
-        <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
-      </details>
-      <details class="tabla-datos ficha-organo">
-        <summary>Defensor del Pueblo</summary>
-        <p>Lo eligen las Cortes Generales. Una Comisión Mixta Congreso-Senado propone candidatos (por mayoría simple). El Pleno del Congreso debe aprobarlo por 3/5 y, en un máximo de 20 días, el Senado lo ratifica por 3/5. Si no se alcanzan esas mayorías, la Comisión formula nuevas propuestas en un plazo máximo de un mes; si el Congreso ya ha logrado los 3/5, basta la mayoría absoluta del Senado. Mandato de 5 años. El nombramiento lo acreditan con sus firmas los Presidentes del Congreso y del Senado.</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 54; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325">Ley Orgánica 3/1981, del Defensor del Pueblo</a>, arts. 2 y 4.</p>
-        <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
-      </details>
-      <details class="tabla-datos ficha-organo">
-        <summary>Presidencia del Tribunal Supremo</summary>
-        <p>La elige el Pleno del CGPJ por mayoría de 3/5 de sus miembros y la nombra el Rey por Real Decreto refrendado por el Presidente del Gobierno. El mandato coincide con el del Consejo (5 años) y se puede repetir una sola vez.</p>
-        <p>Los magistrados del Supremo también los propone el CGPJ por mayoría de 3/5 de los miembros presentes.</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, arts. 586-587 (presidencia), 630.1 (mayoría) y 343-347 (requisitos de los magistrados).</p>
-        <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
-      </details>
-      <details class="tabla-datos ficha-organo">
-        <summary>Presidencias de Sala del Tribunal Supremo</summary>
-        <p>Las propone el CGPJ, entre magistrados del Supremo con 3 años en la categoría. Mandato de 5 años. Las eligen 3/5 de los miembros presentes del Pleno del CGPJ y se nombran por Real Decreto firmados por el Rey y refrendado por el Ministro de Justicia.</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, arts. 342, 630.1 y 634.</p>
-        <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
-      </details>
-      <details class="tabla-datos ficha-organo">
-        <summary>Audiencia Nacional</summary>
-        <p>La presidencia la provee el CGPJ entre magistrados con 15 años en la categoría. Mandato de 5 años, renovable por un único mandato de otros 5. Las presidencias de Sala, igual: 5 años, renovables una vez. La eligen 3/5 de los miembros presentes del Pleno del CGPJ y se nombra por Real Decreto firmado por el Rey y refrendado por el Ministro de Justicia.</p>
-        <p>Los magistrados se proveen por concurso, por regla general según el escalafón (la ley prevé excepciones).</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, arts. 330 (magistrados), 333, 335 y 338; 630.1 y 634 (elección y nombramiento).</p>
-        <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
-      </details>
-      <details class="tabla-datos ficha-organo">
-        <summary>Presidencias de los Tribunales Superiores de Justicia</summary>
-        <p>Las propone el CGPJ. Mandato de 5 años, renovable por un único mandato de otros 5. Los efectos son desde su publicación en el BOE. La eligen 3/5 de los miembros presentes del Pleno del CGPJ y se nombra por Real Decreto firmado por el Rey y refrendado por el Ministro de Justicia.</p>
-        <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, art. 336 (nombramiento), art. 338 (cese) y arts. 630.1 y 634.</p>
-        <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+      </section>
+
+      <details class="tabla-datos detalle-instituciones">
+        <summary>Ver el detalle y la norma de cada institución</summary>
+        <details class="tabla-datos ficha-organo">
+          <summary>Tribunal Constitucional</summary>
+          <p>12 miembros, que nombra el Rey: 4 por propuesta del Congreso y 4 del Senado (cada uno por mayoría de 3/5), 2 del Gobierno y 2 del Consejo General del Poder Judicial (CGPJ). Mandato de 9 años; se renueva por tercios cada 3 años. No hay reelección inmediata, salvo haber ejercido 3 años o menos.</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 159.1; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709">Ley Orgánica del Tribunal Constitucional</a>, arts. 5 y 16.</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
+        <details class="tabla-datos ficha-organo">
+          <summary>Consejo General del Poder Judicial</summary>
+          <p>20 vocales elegidos por las Cortes: cada Cámara elige 10 por mayoría de 3/5. Los nombra el Rey mediante Real Decreto. Mandato de 5 años; se renueva entero.</p>
+          <p>Nota: la Constitución (art. 122.3) dice que 8 vocales son juristas propuestos por las Cámaras y deja los otros 12 a la ley orgánica: los 12 son jueces y magistrados; la LOPJ hace que cada Cámara elija 6.</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 122; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, arts. 567-568 y 569.1.</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
+        <details class="tabla-datos ficha-organo">
+          <summary>Fiscal General del Estado</summary>
+          <p>Lo nombra el Rey, a propuesta del Gobierno, oído el CGPJ. Mandato de 4 años, sin renovación salvo que haya ejercido menos de 2 años; cesa también si cesa el Gobierno que lo propuso.</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 124; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1982-837">Estatuto Orgánico del Ministerio Fiscal</a>, arts. 29 y 31.</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
+        <details class="tabla-datos ficha-organo">
+          <summary>Tribunal de Cuentas</summary>
+          <p>12 consejeros: 6 los designa el Congreso y 6 el Senado, cada uno por 3/5. 9 años. La presidencia la nombra el Rey a propuesta del Pleno del Tribunal, por votación secreta, por 3 años.</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 136; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584">Ley Orgánica 2/1982, del Tribunal de Cuentas</a>, arts. 29-30; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678">Ley 7/1988, de funcionamiento del Tribunal de Cuentas</a>, art. 21.</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
+        <details class="tabla-datos ficha-organo">
+          <summary>Defensor del Pueblo</summary>
+          <p>Lo eligen las Cortes Generales. Una Comisión Mixta Congreso-Senado propone candidatos (por mayoría simple). El Pleno del Congreso debe aprobarlo por 3/5 y, en un máximo de 20 días, el Senado lo ratifica por 3/5. Si no se alcanzan esas mayorías, la Comisión formula nuevas propuestas en un plazo máximo de un mes; si el Congreso ya ha logrado los 3/5, basta la mayoría absoluta del Senado. Mandato de 5 años. El nombramiento lo acreditan con sus firmas los Presidentes del Congreso y del Senado.</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229">Constitución</a>, art. 54; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325">Ley Orgánica 3/1981, del Defensor del Pueblo</a>, arts. 2 y 4.</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
+        <details class="tabla-datos ficha-organo">
+          <summary>Presidencia del Tribunal Supremo</summary>
+          <p>La elige el Pleno del CGPJ por mayoría de 3/5 de sus miembros y la nombra el Rey por Real Decreto refrendado por el Presidente del Gobierno. El mandato coincide con el del Consejo (5 años) y se puede repetir una sola vez.</p>
+          <p>Los magistrados del Supremo también los propone el CGPJ por mayoría de 3/5 de los miembros presentes.</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, arts. 586-587 (presidencia), 630.1 (mayoría) y 343-347 (requisitos de los magistrados).</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
+        <details class="tabla-datos ficha-organo">
+          <summary>Presidencias de Sala del Tribunal Supremo</summary>
+          <p>Las propone el CGPJ, entre magistrados del Supremo con 3 años en la categoría. Mandato de 5 años. Las eligen 3/5 de los miembros presentes del Pleno del CGPJ y se nombran por Real Decreto firmados por el Rey y refrendado por el Ministro de Justicia.</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, arts. 342, 630.1 y 634.</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
+        <details class="tabla-datos ficha-organo">
+          <summary>Audiencia Nacional</summary>
+          <p>La presidencia la provee el CGPJ entre magistrados con 15 años de servicios. Mandato de 5 años, renovable por un único mandato de otros 5. Las presidencias de Sala, igual: 5 años, renovables una vez. La eligen 3/5 de los miembros presentes del Pleno del CGPJ y se nombra por Real Decreto firmado por el Rey y refrendado por el Ministro de Justicia.</p>
+          <p>Los magistrados se proveen por concurso, por regla general según el escalafón (la ley prevé excepciones).</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, arts. 330 (magistrados), 333, 335 y 338; 630.1 y 634 (elección y nombramiento).</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
+        <details class="tabla-datos ficha-organo">
+          <summary>Presidencias de los Tribunales Superiores de Justicia</summary>
+          <p>Las propone el CGPJ. Mandato de 5 años, renovable por un único mandato de otros 5. Los efectos son desde su publicación en el BOE. La eligen 3/5 de los miembros presentes del Pleno del CGPJ y se nombra por Real Decreto firmado por el Rey y refrendado por el Ministro de Justicia.</p>
+          <p class="nota">Norma: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666">Ley Orgánica del Poder Judicial</a>, art. 336 (nombramiento), art. 338 (cese) y arts. 630.1 y 634.</p>
+          <p class="nota">Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+        </details>
       </details>
     </section>
 
     <section id="bloque-renovaciones-inst" class="bloque-periodico" aria-labelledby="renovaciones-inst" hidden>
       <h2 id="renovaciones-inst" class="titulillo">Cuándo se han renovado desde 2012</h2>
-      <div id="lista-renovaciones-inst"></div>
+      <div id="linea-renovaciones-inst"></div>
+      <details class="tabla-datos">
+        <summary>Ver los mismos datos en tabla</summary>
+        <div id="lista-renovaciones-inst"></div>
+      </details>
       <p class="nota">Fechas de publicación en el BOE. Sin nombres. Recoge las disposiciones localizadas en el BOE desde 2012; puede no estar completo. Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
     </section>
 

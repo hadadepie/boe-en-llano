@@ -11,7 +11,7 @@ def test_ids_fechas_y_sin_nombres():
     assert [i["clave"] for i in r["instituciones"]] == [
         "cgpj", "fiscal_general", "tribunal_cuentas_presidencia", "tribunal_cuentas_consejeros", "defensor_pueblo"]
     for inst in r["instituciones"]:
-        assert set(inst) == {"clave", "nombre", "mandato", "decide", "eventos"}
+        assert set(inst) == {"clave", "nombre", "mandato", "decide", "eventos"} | ({"nota_tramos"} & set(inst))
         fechas = [e["fecha"] for e in inst["eventos"]]
         assert fechas == sorted(fechas) and all(f >= "2012-01-01" for f in fechas)
         for e in inst["eventos"]:
