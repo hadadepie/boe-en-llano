@@ -3,6 +3,15 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (T10): detección automática de renovaciones nuevas
+- `boe/renovaciones_detectar.py`: filtra por título los sumarios de la semana ya descargados (`datos/crudo/sumarios/`, sin peticiones). Filtros anclados al inicio del título, en masculino y femenino, de CGPJ, Fiscal General, Tribunal de Cuentas, Defensor del Pueblo y TC. Se engancha en `boe/principal.py` con un `try` propio tras el bloque 5.
+- Anota en `datos/alerta/renovaciones_posibles.json` solo fecha, id, institución, tipo, url y fecha de detección (sin título, por llevar nombres). `alerta/indicadores.py` añade `posibles_renovaciones` y una sección en la alerta local, solo con lo no tabulado; no cuenta para el estado general y no llega a `web/`.
+- `diario.yml`: paso nuevo que recalcula `alerta.indicadores` tras `principal` (`continue-on-error`). El JSON se versiona a propósito (`git add datos`).
+- Los plazos vencidos ya avisaban (`alerta/organos.py`); lo nuevo es avisar de nombramientos.
+- Prueba contra 1.172 sumarios: 31 coincidencias, 0 falsos positivos; 24 ya tabuladas y 7 sin tabular (3 ceses del Fiscal General de 2014, 2023 y 2025; ceses y nombramientos de Presidente y Vicepresidente del TC de 2021: BOE-A-2021-18897, 18899, 19202 y 19203). Las 7 quedan como posibles hasta que la autora decida añadirlas.
+- Limitaciones: no detecta «nombra Vocal» singular ni ceses de vocales; el filtro del Defensor y el de consejeros de 2012 se probó solo con títulos de 2021. Pendiente: el workflow no se ha podido probar en local.
+- Commits `87afb310` y `777da7c4` (sin subir); suite: 601 pasan, 28 se saltan.
+
 ## Hecho el 14/12/2026 (tests): `test_principal` simula la etiquetación
 - `tests/test_principal.py` simula ahora `etiquetar_carpeta`. Antes reescribía los JSON reales de `datos/normas` (y tardaba unos 1 min, con fallos intermitentes). Commit `b1955f2f`.
 

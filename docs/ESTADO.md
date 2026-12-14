@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 apuntado). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -22,7 +22,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Al acabar una tarea, actualizar aquí solo lo vivo y llevar lo hecho a HISTORIAL.
 - `alerta/alerta.html` no se commitea (solo el JSON, `diario.yml:100,105-107`).
 - `boe.tc_renovaciones` no corre solo: `ULTIMA_CONOCIDA = 112` (`tc_renovaciones.py:45`) se sube a mano al entrar fichas nuevas.
-- Sin comprobar de T9 (Los tribunales): (a) esquema, barras y línea de tiempo sin ver en el móvil real ni publicados (falta lanzar la Action); (b) error de consola `reading 'sinEdicion'` (`app.js:1941`) sin reproducir: las 8 páginas definen `window.PAGINA` al cargar; (c) sin cerrar: quién nombra a los consejeros del Tribunal de Cuentas y la mayoría de su presidencia en el esquema (informes sin versionar en `exploracion_tribunales/fase4` y `fase5`); (d) el Defensor del Pueblo está vacante desde el 18/11/2026: si se elige a alguien, añadir fila (lo cubrirá T10).
+- Sin comprobar de T9 (Los tribunales): (a) esquema, barras y línea de tiempo sin ver en el móvil real ni publicados (falta lanzar la Action); (b) error de consola `reading 'sinEdicion'` (`app.js:1941`) sin reproducir: las 8 páginas definen `window.PAGINA` al cargar; (c) sin cerrar: quién nombra a los consejeros del Tribunal de Cuentas y la mayoría de su presidencia en el esquema (informes sin versionar en `exploracion_tribunales/fase4` y `fase5`); (d) el Defensor del Pueblo está vacante desde el 18/11/2026: si se elige a alguien, la detección automática (T10) lo avisa; la fila de la tabla se añade con visto bueno.
+- Renovaciones (T10): 7 posibles renovaciones en `datos/alerta/renovaciones_posibles.json` sin tabular (3 ceses del Fiscal General 2014/2023/2025; Presidente y Vicepresidente del TC de 2021: BOE-A-2021-18897, 18899, 19202, 19203); la autora decide si se añaden. El filtro no cubre «nombra Vocal» singular ni ceses de vocales, y el del Defensor y el de consejeros de 2012 solo se probó con títulos de 2021.
 
 ## Dónde está todo
 
@@ -80,11 +81,6 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AAAA-MM-DD`; 13/12 frente a 08/12: -16 % de caché leída y -40 % de salida con los mismos mensajes; el 05/12, con Opus de principal, triplicaba el coste por mensaje; carga fija ~76K); 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
-
-### 0b · T10 · Detección automática de renovaciones nuevas (después de T9, pedido el 14/12)
-- Paso barato en la Action del domingo, dentro del bloque de módulos del BOE de `boe/principal.py`: filtrar por título los sumarios de la semana (ya descargados, sin peticiones nuevas): «Real Decreto … nombran Vocales / nombra Presidente … Consejo General del Poder Judicial», «Real Decreto … (cese|nombra) … Fiscal General del Estado», «Acuerdo … del Pleno del (Congreso|Senado) … por el que se designan Consejeros de Cuentas», «Nombramiento por el Congreso … y el Senado … Defensor del Pueblo», más los del TC. Los filtros deben cubrir también el femenino («nombra Presidenta del Tribunal de Cuentas», «Presidenta del CGPJ»): el filtro de `scan.py` solo tenía «Presidente» y por eso no vio la presidencia de 2021.
-- Si aparece uno, anotarlo en `datos/alerta/` como «posible renovación nueva» y mostrarlo en la alerta del domingo. No publica nada solo: el dato se añade a la tabla (`boe/renovaciones_instituciones.py`) con visto bueno de la autora. Filtros ya probados en `exploracion_tribunales/`.
-- Hoy los plazos vencidos sí avisan solos (`alerta/organos.py`, `date.today()`); lo que no avisa es que alguien haya sido nombrado.
 
 ### 1 · Correcciones de datos y textos — sin dependencias
 - Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
