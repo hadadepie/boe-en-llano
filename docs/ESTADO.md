@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (T8: histórico de renovaciones del TC commiteado; reparto web acordado, bloque judicial aún sin commit; maquetas). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T8 subido a main: `de10142d`, `b3db0dce`, `10c6ce82`; quedan pendientes de verificación visual y de versionado de carpetas sueltas). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -123,36 +123,17 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
 - Idea futura «Mi comunidad»: selector que recuerda la comunidad en el navegador y destaca sus normas; sin servidor.
 
-### 4b · T8 · Control del poder judicial (14/12/2026) — texto hecho, sin commit; reparto nuevo acordado
-- **Decisión de la autora (14/12):** lo didáctico (quién nombra a quién, mandatos, recorrido de una decisión, Tribunal de Cuentas, presidentes de
-  tribunales) va a la página de la guía, que se renombrará (propuesta «Para entender»; nombre sin decidir; cambia el menú de todas las páginas), bajo
-  «¿Quién es quién?». «Los tribunales» se queda con los datos: el histórico de nombramientos del TC (gráfico + tabla desplegable, sin tarjetas). «Con umbral
-  fijo» ya tiene los retrasos: enlazar, no repetir. NO commitear el bloque donde está: trasladarlo (commit 1: traslado + menú + `?v=`; commit 2: histórico).
-- **En el árbol sin commitear:** `web/tribunales.html` (bloque `#control-judicial`), `web/estilos.css` y el `?v=` de 9 HTML. Borrador verificado en BOE:
-  `exploracion/borrador_control_judicial.md` (fuera de Git).
-- **Maquetas sueltas en la raíz (sin versionar; textos sin visto bueno):** `Maqueta control judicial recorrido y mandatos.html` (recorrido de una decisión con
-  recursos, nulidad y amparo en 30 días —sin «hábiles»—; mandatos en lenguaje llano; 4 renovaciones del TC por órgano proponente; Tribunal de Cuentas;
-  presidentes de tribunales y Fiscal General) y `Maqueta historico renovaciones TC.html` (burbujas: horizontal en escritorio, vertical en móvil con el nº dentro y
-  clic para el detalle; tabla desplegable; sirve `python -m http.server 8011` en la raíz). Aprobada por la autora la del histórico.
-- **Histórico del TC (commit `8b1e913e`):** `boe/lector_decretos.py`, `boe/tc_renovaciones.py` (`python -m boe.tc_renovaciones [--sin-red]`), datos en
-  `datos/tc_renovaciones*.json`, sin nombres. Avisos para la web («Cómo se ha hecho»/«Correcciones»): «salen» solo cuenta ceses por RD (en 2012/2017/2021 entran
-  4 y salen 3: no se explica); fichas con años desfasados (97-100, 47) y la 3 con órgano distinto entre RD y cabecera; el detalle por ficha no se muestra
-  ordenado por permanencia (sin rankings). 43 fichas no leídas (15 «inexistentes»: página vacía, causa desconocida). Cruce independiente con el BOE hecho (14/12): los 51 RD de
-  Magistrado desde 2010 (27 nombramientos, 24 ceses) coinciden uno a uno con el JSON; 0 faltan, 0 sobran (buscador de títulos + 1.583 sumarios diarios; solo es
-  exhaustivo de 08/2023 a 11/2026 y en las ventanas de las 11 fechas; informe en `exploracion/verificar_tc_decretos.md`). Los 22 RD de Presidente/Vicepresidente
-  no están en el histórico (decirlo en la web). Pendiente: toma de posesión de los de 2017 y de 2 de 2022 (solo por prensa), fin del mandato del que
-  renunció en 2022, si el nombramiento de 2014 cubría una vacante.
-- Sin comprobar: tema oscuro y móvil real de las maquetas; mayoría reforzada del art. 630 LOPJ; reelección de consejeros del Tribunal de Cuentas; «hábiles» del plazo
-  de amparo. Histórico de los otros órganos (Cuentas, Supremo, Fiscal General): exploración superficial, sin datos fiables.
-- Antes de subir: decidir si el texto va marcado como experimental (`.etiqueta.experimental`/`.aviso-ia`; `como.html` dice que no hay nada escrito por IA);
-  entradas de «Cómo se ha hecho» y «Correcciones» (con su visto bueno); enlace oficial de la Comisión Europea (SWD(2026) 909 y COM(2026) 273) cuando
-  commission.europa.eu responda (503 el 14/12; hay un comentario HTML); abrir en boe.es el historial de LOPJ, LOTC y EOMF (fichas actualizadas en 2026 sin
-  reforma atribuida; los artículos citados no cambian desde 02/2025). Mayoría para nombrar a los magistrados del Supremo: sin verificar, no se cita.
+### 4b · T8 · Control del poder judicial (14/12/2026) — subido a main (`de10142d`, `b3db0dce`, `10c6ce82`)
+- **Pendiente (vivo):**
+  - Sin ver tema oscuro y móvil real (dedo) de las dos páginas nuevas (guía y «Los tribunales»).
+  - Sin prueba automática de la lógica de «mixta» y «Salida sola» (no hay Node).
+  - Ejes del gráfico del histórico fijos 2010–2027 (Math.max si hay renovación posterior).
+  - En móvil el detalle del histórico solo sale al pulsar; con teclado, solo la tabla.
+  - Los PDF de la Comisión (`13_2_coun_chap_spain_es.pdf`, `2026_eu_justice_scoreboard.pdf`) están en la raíz sin versionar: decidir carpeta ignorada o borrar.
+  - Carpetas y maquetas sueltas sin versionar (`Maqueta*.html`, `capturas-r1/`, `exploracion_dinero/`, `exploracion_titulares/`, `gasto_hoy.py`, etc.): archivar o borrar.
+- **Histórico del TC, por cerrar:** toma de posesión de los de 2017 y de 2 de 2022 (solo por prensa), fin del mandato del que renunció en 2022, si el nombramiento de 2014 cubría una vacante. Los 22 RD de Presidente/Vicepresidente no están en el histórico (la web lo dice). Otros órganos (Cuentas, Supremo, Fiscal General): exploración superficial, sin datos fiables.
+- **Sin comprobar aún:** mayoría reforzada del art. 630 LOPJ; reelección de consejeros del Tribunal de Cuentas; «hábiles» del plazo de amparo; abrir en boe.es el historial de LOPJ, LOTC y EOMF (fichas actualizadas en 2026 sin reforma atribuida; los artículos citados no cambian desde 02/2025). Mayoría para nombrar a los magistrados del Supremo: sin verificar, no se cita.
 - Fase 2, señales de funcionamiento (sin empezar; reglas congeladas desde el 05/12: tocar «Con umbral fijo» sube versión): mandatos caducados de CGPJ y TC,
-  vacantes y plazos de nombramiento, sanciones por gravedad e incoados por 100 jueces (CGPJ, «Series Comisión Disciplinaria 2005-2025.xlsx»; cambio de
-  quién incoa en 2014, 2021 no cuadra con la memoria, sin licencia). Revocación: OUJP091 fiable desde 2003; OCAP018 desde 2019 y con un valor extremo
-  (secc. 21 AP Barcelona, 2024). Sin licencia de reutilización del CGPJ (Aviso Legal vacío): escribir al buzón de la Sección de Estadística (borrador en la
-  conversación del 14/12) antes de publicar cifras. Descartado por regla: contar casos «políticos» o por partido (sin fuente oficial; etiqueta editorial).
 - Informes europeos (RoL 2026, Scoreboard 2026): leídos solo por copias; sin datos ni licencia confirmados.
 
 ### 5 · T7 · Comparar con la XIV legislatura — sin empezar
