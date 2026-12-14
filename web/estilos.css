@@ -115,7 +115,7 @@ h3 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
 
 .grafico { position: relative; height: 320px; }
 .tabla-datos { margin-top: 12px; }
-.tabla-datos summary { cursor: pointer; }
+.tabla-datos summary { cursor: pointer; padding: 10px 0; }
 .tabla-datos table { border-collapse: collapse; margin-top: 8px; font-size: .9rem; font-variant-numeric: tabular-nums; }
 .tabla-datos th, .tabla-datos td { padding: 4px 10px; border-bottom: 1px solid var(--linea); text-align: right; white-space: nowrap; }
 .tabla-datos th:first-child, .tabla-datos td:first-child { text-align: left; }
