@@ -36,7 +36,7 @@ INSTITUCIONES = [
          _e("2024-09-04", "presidencia", "BOE-A-2024-17786"),
      ]},
     {"clave": "fiscal_general", "nombre": "Fiscal General del Estado",
-     "mandato": "Mandato de 4 años (EOMF, art. 29).",
+     "mandato": "Mandato de 4 años (EOMF, art. 31). Cesa cuando cesa el Gobierno que lo propuso y no es renovable salvo que haya ejercido menos de 2 años.",
      "decide": "El Gobierno propone, oído el Consejo General del Poder Judicial, y el Rey nombra por Real Decreto.",
      "eventos": [
          _e("2012-01-28", "nombramiento", "BOE-A-2012-1321"),
@@ -73,6 +73,7 @@ INSTITUCIONES = [
          _e("2012-07-21", "nombramiento", "BOE-A-2012-9790"),
          _e("2017-07-20", "vacante", "BOE-A-2017-8477", nota="Solo declara la vacante; no es una renovación."),
          _e("2021-11-18", "nombramiento", "BOE-A-2021-18905"),
+         _e("2026-11-18", "vacante", "BOE-A-2026-24124", nota="La Presidencia del Congreso declara la vacante por expiración del plazo; los Adjuntos asumen el cargo de forma interina."),
      ]},
 ]
 

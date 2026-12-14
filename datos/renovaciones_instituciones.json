@@ -70,7 +70,7 @@
     {
       "clave": "fiscal_general",
       "nombre": "Fiscal General del Estado",
-      "mandato": "Mandato de 4 años (EOMF, art. 29).",
+      "mandato": "Mandato de 4 años (EOMF, art. 31). Cesa cuando cesa el Gobierno que lo propuso y no es renovable salvo que haya ejercido menos de 2 años.",
       "decide": "El Gobierno propone, oído el Consejo General del Poder Judicial, y el Rey nombra por Real Decreto.",
       "eventos": [
         {
@@ -295,6 +295,17 @@
               "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-18905"
             }
           ]
+        },
+        {
+          "fecha": "2026-11-18",
+          "tipo": "vacante",
+          "boe": [
+            {
+              "id": "BOE-A-2026-24124",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24124"
+            }
+          ],
+          "nota": "La Presidencia del Congreso declara la vacante por expiración del plazo; los Adjuntos asumen el cargo de forma interina."
         }
       ]
     }
