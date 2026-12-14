@@ -1027,3 +1027,12 @@ def test_legislatura_tiene_la_tabla_de_dinero_por_tema():
     assert 'id="tabla-dinero-tema"' not in (WEB / "datos.html").read_text(encoding="utf-8")
     js = (WEB / "legislatura.js").read_text(encoding="utf-8")
     assert "function pintarDineroPorTema" in js and "pintarDineroPorTema()" in js
+
+
+def test_tribunales_tiene_la_seccion_de_renovaciones_de_instituciones():
+    html = (WEB / "tribunales.html").read_text(encoding="utf-8")
+    for id_ in ("bloque-renovaciones-inst", "lista-renovaciones-inst"):
+        assert f'id="{id_}"' in html
+    inicio = html.index('id="bloque-renovaciones-inst"')
+    seccion = html[inicio:html.index("</section>", inicio)]
+    assert "Resumen orientativo" in seccion

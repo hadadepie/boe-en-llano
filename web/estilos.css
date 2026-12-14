@@ -121,6 +121,7 @@ h3 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
 .ficha-organo > summary { padding: 12px 0; font-weight: 600; color: var(--acento); }
 .ficha-organo[open] { padding-bottom: 8px; }
 .ficha-organo p { max-width: 75ch; margin: 6px 0; }
+.ficha-organo td a { display: inline-block; padding: 12px 6px; margin-right: 8px; min-height: 44px; box-sizing: border-box; }
 .tabla-datos th, .tabla-datos td { padding: 4px 10px; border-bottom: 1px solid var(--linea); text-align: right; white-space: nowrap; }
 .tabla-datos th:first-child, .tabla-datos td:first-child { text-align: left; }
 

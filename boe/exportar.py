@@ -523,6 +523,14 @@ def leer_tc_renovaciones(carpeta_datos):
         for r in a["renovaciones"]]}
 
 
+def leer_renovaciones_instituciones(carpeta_datos):
+    """Renovaciones de CGPJ, Fiscal General, Tribunal de Cuentas y Defensor del Pueblo (datos/renovaciones_instituciones.json), o None."""
+    archivo = Path(carpeta_datos) / "renovaciones_instituciones.json"
+    if not archivo.exists():
+        return None
+    return json.loads(archivo.read_text(encoding="utf-8"))
+
+
 def leer_presupuestos(carpeta_datos):
     """Presupuestos Generales del Estado para el Sankey (boe.hacienda), o None."""
     archivo = Path(carpeta_datos) / "hacienda" / "presupuestos.json"
@@ -1035,6 +1043,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
         "autonomicas": leer_autonomicas(carpeta_datos),
         "umbrales": leer_umbrales(carpeta_datos),
         "tc_renovaciones": leer_tc_renovaciones(carpeta_datos),
+        "renovaciones_instituciones": leer_renovaciones_instituciones(carpeta_datos),
         **({"encargos": encargos} if encargos else {}),
         "dias": dias,
         "normas": normas,
@@ -1139,7 +1148,7 @@ def partir(datos):
         archivos[f"normas/{n['id']}.json"] = norma_detalle(n)
     # Sin «dias» ni el mapa norma → semana: la web deduce la semana de una norma por
     # su fecha (en buscar.json) y las fechas de cada edición.
-    indice = {k: v for k, v in datos.items() if k not in ("normas", "ediciones", "dias", "informe", "presupuestos", "autonomicas", "umbrales", "tc_renovaciones")}
+    indice = {k: v for k, v in datos.items() if k not in ("normas", "ediciones", "dias", "informe", "presupuestos", "autonomicas", "umbrales", "tc_renovaciones", "renovaciones_instituciones")}
     indice["ediciones"] = ediciones
     indice["num_normas"] = len(datos["normas"])
     if datos.get("informe"):
@@ -1158,6 +1167,8 @@ def partir(datos):
         archivos["umbrales.json"] = datos["umbrales"]
     if datos.get("tc_renovaciones"):
         archivos["tc_renovaciones.json"] = datos["tc_renovaciones"]
+    if datos.get("renovaciones_instituciones"):
+        archivos["renovaciones_instituciones.json"] = datos["renovaciones_instituciones"]
     archivos["feed.xml"] = canal_rss(datos)
     return archivos
 

@@ -451,6 +451,17 @@ def test_renovaciones_del_tc_van_en_su_archivo_sin_fichas_ni_nombres(tmp_path):
     assert "tc_renovaciones.json" not in exportar.partir(_datos_partir())
 
 
+def test_renovaciones_de_instituciones_van_en_su_archivo(tmp_path):
+    assert exportar.leer_renovaciones_instituciones(tmp_path) is None
+    d = {"desde": "2012-01-01", "instituciones": [{"clave": "x", "eventos": []}]}
+    (tmp_path / "renovaciones_instituciones.json").write_text(json.dumps(d), encoding="utf-8")
+    r = exportar.leer_renovaciones_instituciones(tmp_path)
+    assert r == d
+    archivos = exportar.partir({**_datos_partir(), "renovaciones_instituciones": r})
+    assert archivos["renovaciones_instituciones.json"] == r and "renovaciones_instituciones" not in archivos["indice.json"]
+    assert "renovaciones_instituciones.json" not in exportar.partir(_datos_partir())
+
+
 def test_presupuestos_van_en_su_archivo_y_no_en_el_indice(tmp_path):
     datos = {**_datos_partir(), "presupuestos": {"edicion": "2025-P", "unidad": "millones de euros"}}
     archivos = exportar.partir(datos)

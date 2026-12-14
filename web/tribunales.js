@@ -205,13 +205,34 @@ function pintarRenovacionesTc(R) {
   });
 }
 
+// ---------- Cuándo se han renovado CGPJ, Fiscal General, Tribunal de Cuentas y Defensor del Pueblo (renovaciones_instituciones.json) ----------
+const TIPO_RENOVACION_INST = { presidencia: "Presidencia", vocales: "Vocales", consejeros: "Consejeros", nombramiento: "Nombramiento", vacante: "Vacante" };
+
+function pintarRenovacionesInstituciones(R) {
+  const seccion = $("bloque-renovaciones-inst");
+  const lista = R && R.instituciones ? R.instituciones.filter((i) => i.eventos.length) : [];
+  seccion.hidden = !lista.length;
+  if (!lista.length) return;
+  $("lista-renovaciones-inst").replaceChildren(...lista.map((i) => el("details", { clase: "tabla-datos ficha-organo" },
+    el("summary", { texto: i.nombre }),
+    el("p", { texto: i.mandato }), el("p", { texto: i.decide }),
+    el("div", { clase: "desplazable" }, el("table", { clase: "tabla-legislatura" },
+      el("thead", {}, el("tr", {}, ...["Fecha", "Tipo", "BOE"].map((x) => el("th", { scope: "col", texto: x })))),
+      el("tbody", {}, ...i.eventos.map((e) => el("tr", {},
+        el("td", { texto: fechaNumerica(e.fecha) }),
+        el("td", { texto: TIPO_RENOVACION_INST[e.tipo] || e.tipo }),
+        el("td", {}, ...e.boe.map((b) => el("a", { href: b.url, texto: b.id })), ...(e.nota ? [el("span", { clase: "nota", texto: ` ${e.nota}` })] : []))))))))));
+}
+
 // Devuelve la promesa del histórico de renovaciones: irAlAncla espera a que esa sección ya no esté oculta.
 function pintarPaginaTribunales(I) {
-  const renovaciones = cargarRenovacionesTc().then((R) => { if (!window.Chart) $("bloque-renovaciones-tc").hidden = true; else pintarRenovacionesTc(R); });
-  if (!I) return renovaciones;
+  const instituciones = cargarJson("renovaciones_instituciones.json").catch(() => null).then(pintarRenovacionesInstituciones).catch(() => { $("bloque-renovaciones-inst").hidden = true; });
+  const renovaciones = cargarRenovacionesTc().then((R) => { if (!window.Chart) $("bloque-renovaciones-tc").hidden = true; else pintarRenovacionesTc(R); }).catch(() => {});
+  const ambas = Promise.all([instituciones, renovaciones]);
+  if (!I) return ambas;
   pintarTribunales(I);
   if (window.Chart) pintarPromotores(I);
-  return renovaciones;
+  return ambas;
 }
 
 window.PAGINA = {

@@ -1,0 +1,302 @@
+{
+  "desde": "2012-01-01",
+  "instituciones": [
+    {
+      "clave": "cgpj",
+      "nombre": "Consejo General del Poder Judicial",
+      "mandato": "«El Consejo General del Poder Judicial se renovará en su totalidad cada cinco años, contados desde la fecha de su constitución.» (LOPJ, art. 568.1)",
+      "decide": "Los vocales los eligen las Cortes (10 cada Cámara, art. 567); el presidente, el propio Consejo (art. 586).",
+      "eventos": [
+        {
+          "fecha": "2012-07-21",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2012-9777",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-9777"
+            }
+          ]
+        },
+        {
+          "fecha": "2013-12-03",
+          "tipo": "vocales",
+          "boe": [
+            {
+              "id": "BOE-A-2013-12634",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2013-12634"
+            },
+            {
+              "id": "BOE-A-2013-12635",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2013-12635"
+            }
+          ]
+        },
+        {
+          "fecha": "2013-12-11",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2013-12919",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2013-12919"
+            }
+          ]
+        },
+        {
+          "fecha": "2024-07-25",
+          "tipo": "vocales",
+          "boe": [
+            {
+              "id": "BOE-A-2024-15351",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15351"
+            },
+            {
+              "id": "BOE-A-2024-15352",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15352"
+            }
+          ]
+        },
+        {
+          "fecha": "2024-09-04",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2024-17786",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-17786"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clave": "fiscal_general",
+      "nombre": "Fiscal General del Estado",
+      "mandato": "Mandato de 4 años (EOMF, art. 29).",
+      "decide": "El Gobierno propone, oído el Consejo General del Poder Judicial, y el Rey nombra por Real Decreto.",
+      "eventos": [
+        {
+          "fecha": "2012-01-28",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2012-1321",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-1321"
+            }
+          ]
+        },
+        {
+          "fecha": "2015-01-10",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2015-225",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-225"
+            }
+          ]
+        },
+        {
+          "fecha": "2016-11-26",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2016-11134",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2016-11134"
+            }
+          ]
+        },
+        {
+          "fecha": "2017-12-08",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2017-14419",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-14419"
+            }
+          ]
+        },
+        {
+          "fecha": "2018-07-03",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2018-9225",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9225"
+            }
+          ]
+        },
+        {
+          "fecha": "2020-02-26",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2020-2672",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-2672"
+            }
+          ]
+        },
+        {
+          "fecha": "2022-08-02",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2022-12946",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-12946"
+            }
+          ]
+        },
+        {
+          "fecha": "2023-12-28",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2023-26470",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26470"
+            }
+          ]
+        },
+        {
+          "fecha": "2025-12-10",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2025-25144",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25144"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clave": "tribunal_cuentas_presidencia",
+      "nombre": "Tribunal de Cuentas: presidencia",
+      "mandato": "Mandato de 3 años (LO 2/1982, art. 29).",
+      "decide": "Se nombra por Real Decreto.",
+      "eventos": [
+        {
+          "fecha": "2012-07-26",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2012-9986",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-9986"
+            }
+          ]
+        },
+        {
+          "fecha": "2015-07-25",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2015-8344",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-8344"
+            }
+          ]
+        },
+        {
+          "fecha": "2018-07-25",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2018-10463",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-10463"
+            }
+          ]
+        },
+        {
+          "fecha": "2021-11-20",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2021-19074",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-19074"
+            }
+          ]
+        },
+        {
+          "fecha": "2024-11-21",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2024-24221",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24221"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clave": "tribunal_cuentas_consejeros",
+      "nombre": "Tribunal de Cuentas: consejeros",
+      "mandato": "Mandato de 9 años (LO 2/1982, art. 30).",
+      "decide": "Los designan los Plenos del Congreso y del Senado, por acuerdo (no por Real Decreto).",
+      "eventos": [
+        {
+          "fecha": "2012-07-21",
+          "tipo": "consejeros",
+          "boe": [
+            {
+              "id": "BOE-A-2012-9788",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-9788"
+            },
+            {
+              "id": "BOE-A-2012-9789",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-9789"
+            }
+          ]
+        },
+        {
+          "fecha": "2021-11-18",
+          "tipo": "consejeros",
+          "boe": [
+            {
+              "id": "BOE-A-2021-18906",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-18906"
+            },
+            {
+              "id": "BOE-A-2021-18907",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-18907"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clave": "defensor_pueblo",
+      "nombre": "Defensor del Pueblo",
+      "mandato": "Mandato de 5 años (LO 3/1981, art. 2.1).",
+      "decide": "Lo eligen las Cortes.",
+      "eventos": [
+        {
+          "fecha": "2012-07-21",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2012-9790",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-9790"
+            }
+          ]
+        },
+        {
+          "fecha": "2017-07-20",
+          "tipo": "vacante",
+          "boe": [
+            {
+              "id": "BOE-A-2017-8477",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-8477"
+            }
+          ],
+          "nota": "Solo declara la vacante; no es una renovación."
+        },
+        {
+          "fecha": "2021-11-18",
+          "tipo": "nombramiento",
+          "boe": [
+            {
+              "id": "BOE-A-2021-18905",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-18905"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
