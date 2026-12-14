@@ -81,6 +81,15 @@ INSTITUCIONES = [
          _e("2021-11-18", "nombramiento", "BOE-A-2021-18905"),
          _e("2026-11-18", "vacante", "BOE-A-2026-24124", nota="La Presidencia del Congreso declara la vacante por expiración del plazo; los Adjuntos asumen el cargo de forma interina."),
      ]},
+    {"clave": "tc_presidencia", "nombre": "Tribunal Constitucional: presidencia y vicepresidencia",
+     "mandato": "Mandato de 3 años, con una sola reelección (LOTC, art. 9.3 y 9.4).",
+     "decide": "El Pleno del Tribunal los elige entre sus miembros y los nombra el Rey.",
+     "nota_tramos": "Solo se recogen los Reales Decretos de noviembre de 2021 (cese de la presidencia y la vicepresidencia, y nombramiento de las nuevas); no se ha rastreado el BOE para otras fechas.",
+     "eventos": [
+         _e("2021-11-18", "cese", "BOE-A-2021-18897", "BOE-A-2021-18899"),
+         _e("2021-11-23", "presidencia", "BOE-A-2021-19202", "BOE-A-2021-19203",
+            nota="Un Real Decreto nombra al Presidente y otro al Vicepresidente."),
+     ]},
 ]
 
 

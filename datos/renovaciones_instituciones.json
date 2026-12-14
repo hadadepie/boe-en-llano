@@ -341,6 +341,44 @@
         }
       ],
       "nota_tramos": "Entre 2017 y 2021 el cargo estuvo vacante (BOE-A-2017-8477) y el Adjunto primero lo ejerció en funciones hasta el 18/11/2021."
+    },
+    {
+      "clave": "tc_presidencia",
+      "nombre": "Tribunal Constitucional: presidencia y vicepresidencia",
+      "mandato": "Mandato de 3 años, con una sola reelección (LOTC, art. 9.3 y 9.4).",
+      "decide": "El Pleno del Tribunal los elige entre sus miembros y los nombra el Rey.",
+      "eventos": [
+        {
+          "fecha": "2021-11-18",
+          "tipo": "cese",
+          "boe": [
+            {
+              "id": "BOE-A-2021-18897",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-18897"
+            },
+            {
+              "id": "BOE-A-2021-18899",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-18899"
+            }
+          ]
+        },
+        {
+          "fecha": "2021-11-23",
+          "tipo": "presidencia",
+          "boe": [
+            {
+              "id": "BOE-A-2021-19202",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-19202"
+            },
+            {
+              "id": "BOE-A-2021-19203",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-19203"
+            }
+          ],
+          "nota": "Un Real Decreto nombra al Presidente y otro al Vicepresidente."
+        }
+      ],
+      "nota_tramos": "Solo se recogen los Reales Decretos de noviembre de 2021 (cese de la presidencia y la vicepresidencia, y nombramiento de las nuevas); no se ha rastreado el BOE para otras fechas."
     }
   ]
 }

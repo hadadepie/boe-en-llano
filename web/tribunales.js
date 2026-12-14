@@ -217,6 +217,7 @@ const LINEA_INST = {
   tribunal_cuentas_consejeros: { orden: 2, banda: { tipo: "consejeros", anios: 9 }, nota: "mandato de 9 años" },
   tribunal_cuentas_presidencia: { orden: 3, nota: "mandato de 3 años" },
   defensor_pueblo: { orden: 4, banda: { tipo: "nombramiento", anios: 5 }, nota: "mandato de 5 años" },
+  tc_presidencia: { orden: 5, nota: "mandato de 3 años" },
 };
 const FORMA_MARCA = { presidencia: "pres", vacante: "vac" };
 const FECHA_UTC = (f) => new Date(`${f}T00:00:00Z`);

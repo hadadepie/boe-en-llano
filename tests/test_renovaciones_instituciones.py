@@ -9,7 +9,7 @@ from boe import renovaciones_instituciones as ri
 def test_ids_fechas_y_sin_nombres():
     r = ri.construir()
     assert [i["clave"] for i in r["instituciones"]] == [
-        "cgpj", "fiscal_general", "tribunal_cuentas_presidencia", "tribunal_cuentas_consejeros", "defensor_pueblo"]
+        "cgpj", "fiscal_general", "tribunal_cuentas_presidencia", "tribunal_cuentas_consejeros", "defensor_pueblo", "tc_presidencia"]
     for inst in r["instituciones"]:
         assert set(inst) == {"clave", "nombre", "mandato", "decide", "eventos"} | ({"nota_tramos"} & set(inst))
         fechas = [e["fecha"] for e in inst["eventos"]]
