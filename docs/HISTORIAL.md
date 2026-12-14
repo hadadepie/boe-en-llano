@@ -3,6 +3,13 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (T9, fase 2): histórico de renovaciones sin nombres de CGPJ, Fiscal General, Tribunal de Cuentas y Defensor del Pueblo desde 2012
+
+- Tabla curada en `boe/renovaciones_instituciones.py` → `datos/renovaciones_instituciones.json` → sección «Cuándo se han renovado desde 2012» en `web/tribunales.js`. Ids del BOE comprobados con `xml.php`. Explicada en «Cómo se ha hecho» (`#quien-elige`). Solo recoge nombramientos: no lista el cese de 2014.
+- Vía de búsqueda: API de sumario por día (`/datosabiertos/api/boe/sumario/AAAAMMDD`). Scripts y caché en `exploracion_tribunales/hist/` (sin versionar). El filtro de `scan.py` no veía «Presidenta», por eso faltaba 2021.
+- Incidencia: un paréntesis sobrante en `tribunales.js` rompió el JS; pytest no lo detectó (no hay node) y se vio en la vista previa.
+- Commit `7c105c60`.
+
 ## Hecho el 14/12/2026 (T9, fase 1): «Quién elige a cada tribunal»
 
 - Exploración de fuentes (API de sumarios del BOE) y contraste con el texto consolidado de CE, LOTC, LOPJ, EOMF, LOTCu y ley del Defensor del Pueblo. Corrigió el borrador: el Fiscal General se nombra «oído el CGPJ» (sin «Real Decreto»); la presidencia de la Audiencia Nacional la provee el CGPJ y la de los TSJ se nombra a su propuesta (LOPJ 335-336); el Tribunal de Cuentas no lleva renovación por tercios (no confirmada).

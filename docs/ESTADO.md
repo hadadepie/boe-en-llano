@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (T9 fase 1 subida hasta `483870a0`; falta lanzar la Action de la web; T10 y T11 apuntados). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T9 fase 2 en `7c105c60`, sin subir; falta lanzar la Action de la web; T10 y T11 apuntados). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -78,11 +78,13 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
-### 0 · T9 · Revisión de todos los tribunales — fase 2 siguiente (pedido por la autora el 14/12)
-- Fase 1 hecha y subida (ver HISTORIAL): seis fichas «Quién elige a cada tribunal» en «Los tribunales». Datos contrastados con el BOE consolidado: `exploracion_tribunales/contraste.md` (sin versionar).
-- Fase 2: histórico de renovaciones, sin nombres, de CGPJ, Fiscal General, Tribunal de Cuentas y Defensor del Pueblo (reutilizar `boe/tc_renovaciones.py`: sumarios + `xml.php?id=`, filtrando por palabras del título).
-  Falta confirmar la renovación del Tribunal de Cuentas (no está en el texto) y el mandato de los presidentes del TC y del Tribunal de Cuentas. Fase 3, al final: Supremo, Audiencia Nacional y TSJ (mucho ruido de nombramientos individuales).
+### 0 · T9 · Revisión de todos los tribunales — fase 3 siguiente (pedido por la autora el 14/12)
+- Fases 1 y 2 hechas (ver HISTORIAL). Fase 2: histórico de renovaciones sin nombres (CGPJ, Fiscal General, Tribunal de Cuentas, Defensor del Pueblo) desde 2012, en «Cuándo se han renovado desde 2012». Fase 1: seis fichas «Quién elige a cada tribunal». Contraste: `exploracion_tribunales/contraste.md` (sin versionar).
+- Mandato del presidente del TC: ya sale de LOTC art. 9.3 (3 años).
+- Fase 3, al final: Supremo, Audiencia Nacional y TSJ (mucho ruido de nombramientos individuales).
+- Sin comprobar: la sección «Cuándo se han renovado» en el móvil real y en la web publicada (falta lanzar la Action de la web).
 - Sin probar: poderjudicial.es, fiscal.es y senado.es como fuentes; congreso.es sigue en 403. Textos nuevos, con visto bueno.
+- Pendiente de subir: 2 commits sin subir (`833dacbd` y `7c105c60`; ver `git log origin/main..main`); push solo con visto bueno de la autora.
 
 ### 0b · T10 · Detección automática de renovaciones nuevas (después de T9, pedido el 14/12)
 - Paso barato en la Action del domingo, dentro del bloque de módulos del BOE de `boe/principal.py`: filtrar por título los sumarios de la semana (ya descargados, sin peticiones nuevas): «Real Decreto … nombran Vocales / nombra Presidente … Consejo General del Poder Judicial», «Real Decreto … (cese|nombra) … Fiscal General del Estado», «Acuerdo … del Pleno del (Congreso|Senado) … por el que se designan Consejeros de Cuentas», «Nombramiento por el Congreso … y el Senado … Defensor del Pueblo», más los del TC. Los filtros deben cubrir también el femenino («nombra Presidenta del Tribunal de Cuentas», «Presidenta del CGPJ»): el filtro de `scan.py` solo tenía «Presidente» y por eso no vio la presidencia de 2021.
