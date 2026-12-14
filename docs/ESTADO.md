@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (T8: bloque «Cómo se controla el poder judicial» en Tribunales, sin commit; exploración del CGPJ). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T8: histórico de renovaciones del TC commiteado; reparto web acordado, bloque judicial aún sin commit; maquetas). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -123,10 +123,25 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   389.927 + 90.698 no suma 480.626 (parece redondeo) y la frase habla de 2025.
 - Idea futura «Mi comunidad»: selector que recuerda la comunidad en el navegador y destaca sus normas; sin servidor.
 
-### 4b · T8 · Control del poder judicial (14/12/2026) — texto hecho, sin commit
-- **En el árbol sin commitear** (pendiente del visto bueno de la autora al texto): `web/tribunales.html` (bloque `#control-judicial`: 2 esquemas siempre
-  visibles, 4 preguntas y «Normas citadas»; ~410 palabras visibles), `web/estilos.css` y el `?v=` de 9 HTML. Pruebas: 81 passed. Borrador verificado en BOE:
-  `exploracion/borrador_control_judicial.md` (carpeta fuera de Git).
+### 4b · T8 · Control del poder judicial (14/12/2026) — texto hecho, sin commit; reparto nuevo acordado
+- **Decisión de la autora (14/12):** lo didáctico (quién nombra a quién, mandatos, recorrido de una decisión, Tribunal de Cuentas, presidentes de
+  tribunales) va a la página de la guía, que se renombrará (propuesta «Para entender»; nombre sin decidir; cambia el menú de todas las páginas), bajo
+  «¿Quién es quién?». «Los tribunales» se queda con los datos: el histórico de nombramientos del TC (gráfico + tabla desplegable, sin tarjetas). «Con umbral
+  fijo» ya tiene los retrasos: enlazar, no repetir. NO commitear el bloque donde está: trasladarlo (commit 1: traslado + menú + `?v=`; commit 2: histórico).
+- **En el árbol sin commitear:** `web/tribunales.html` (bloque `#control-judicial`), `web/estilos.css` y el `?v=` de 9 HTML. Borrador verificado en BOE:
+  `exploracion/borrador_control_judicial.md` (fuera de Git).
+- **Maquetas sueltas en la raíz (sin versionar; textos sin visto bueno):** `Maqueta control judicial recorrido y mandatos.html` (recorrido de una decisión con
+  recursos, nulidad y amparo en 30 días —sin «hábiles»—; mandatos en lenguaje llano; 4 renovaciones del TC por órgano proponente; Tribunal de Cuentas;
+  presidentes de tribunales y Fiscal General) y `Maqueta historico renovaciones TC.html` (burbujas: horizontal en escritorio, vertical en móvil con el nº dentro y
+  clic para el detalle; tabla desplegable; sirve `python -m http.server 8011` en la raíz). Aprobada por la autora la del histórico.
+- **Histórico del TC (commit `8b1e913e`):** `boe/lector_decretos.py`, `boe/tc_renovaciones.py` (`python -m boe.tc_renovaciones [--sin-red]`), datos en
+  `datos/tc_renovaciones*.json`, sin nombres. Avisos para la web («Cómo se ha hecho»/«Correcciones»): «salen» solo cuenta ceses por RD (en 2012/2017/2021 entran
+  4 y salen 3: no se explica); fichas con años desfasados (97-100, 47) y la 3 con órgano distinto entre RD y cabecera; el detalle por ficha no se muestra
+  ordenado por permanencia (sin rankings). 43 fichas no leídas (15 «inexistentes»: página vacía, causa desconocida). Pendiente: cruce independiente con el BOE
+  (`exploracion/verificar_tc_decretos.py` y `.md`, si llegó a terminar), toma de posesión de los de 2017 y de 2 de 2022 (solo por prensa), fin del mandato del que
+  renunció en 2022, si el nombramiento de 2014 cubría una vacante.
+- Sin comprobar: tema oscuro y móvil real de las maquetas; mayoría reforzada del art. 630 LOPJ; reelección de consejeros del Tribunal de Cuentas; «hábiles» del plazo
+  de amparo. Histórico de los otros órganos (Cuentas, Supremo, Fiscal General): exploración superficial, sin datos fiables.
 - Antes de subir: decidir si el texto va marcado como experimental (`.etiqueta.experimental`/`.aviso-ia`; `como.html` dice que no hay nada escrito por IA);
   entradas de «Cómo se ha hecho» y «Correcciones» (con su visto bueno); enlace oficial de la Comisión Europea (SWD(2026) 909 y COM(2026) 273) cuando
   commission.europa.eu responda (503 el 14/12; hay un comentario HTML); abrir en boe.es el historial de LOPJ, LOTC y EOMF (fichas actualizadas en 2026 sin
