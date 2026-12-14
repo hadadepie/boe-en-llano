@@ -437,6 +437,20 @@ def test_discrepancia_de_la_legislatura_corrige_la_votacion_por_grupos():
     assert r["estado"] == r["convalidacion"]["resultado"] == "convalidado" and r["discrepancia"].startswith("Los datos")
 
 
+def test_renovaciones_del_tc_van_en_su_archivo_sin_fichas_ni_nombres(tmp_path):
+    assert exportar.leer_tc_renovaciones(tmp_path) is None
+    fila = {"fecha": "2013-06-12", "tipo": "renovacion", "reelegidos_mismo_dia": 0, "entran_nuevos": 4,
+            "entran": {"n": 4, "por_organo": {"CGPJ": 2, "Gobierno": 2}, "fichas": [1, 2, 3, 4]},
+            "salen": {"n": 4, "por_organo": {"Senado": 4}, "fichas": [5, 6, 7, 8], "decretos": ["BOE-A-2013-1"]}}
+    (tmp_path / "tc_renovaciones.json").write_text(json.dumps({"nota": "x", "renovaciones": [fila], "fichas_magistrado": {"1": {}}}), encoding="utf-8")
+    r = exportar.leer_tc_renovaciones(tmp_path)
+    assert r == {"renovaciones": [{"fecha": "2013-06-12", "tipo": "renovacion",
+                                   "entran": {"n": 4, "por_organo": {"CGPJ": 2, "Gobierno": 2}}, "salen": {"n": 4}}]}
+    archivos = exportar.partir({**_datos_partir(), "tc_renovaciones": r})
+    assert archivos["tc_renovaciones.json"] == r and "tc_renovaciones" not in archivos["indice.json"]
+    assert "tc_renovaciones.json" not in exportar.partir(_datos_partir())
+
+
 def test_presupuestos_van_en_su_archivo_y_no_en_el_indice(tmp_path):
     datos = {**_datos_partir(), "presupuestos": {"edicion": "2025-P", "unidad": "millones de euros"}}
     archivos = exportar.partir(datos)

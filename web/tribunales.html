@@ -23,13 +23,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mosaico de cuadrados azules: cada uno es una norma del BOE y los más oscuros son los que afectan a más gente.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="estilos.css?v=59fd631da9">
+  <link rel="stylesheet" href="estilos.css?v=a7ec1e0719">
   <script src="contador.js?v=d8a83b79f6" defer></script>
   <script src="menu.js?v=6bb0b80657" defer></script>
   <script src="chart-4.4.1.umd.js?v=3402f6dead" integrity="sha256-dEAdc43T4D7l37O2hBIQ/ixOrYqWDEARykugt4qf2PM=" defer></script>
   <script src="app.js?v=4e42bbfd59" defer></script>
   <script src="informe.js?v=57aa8d732f" defer></script>
-  <script src="tribunales.js?v=0f0bfcca42" defer></script>
+  <script src="tribunales.js?v=19e8867a68" defer></script>
 </head>
 <body>
   <a class="saltar" href="#tribunales">Saltar al contenido</a>
@@ -81,6 +81,7 @@
     <nav class="indice-pagina" aria-label="En esta página">
       <a href="#tribunales">Qué dijeron los tribunales</a>
       <a href="#sentencias-tc">Qué decidió el Tribunal Constitucional</a>
+      <a href="#renovaciones-tc">Cómo se ha renovado el Tribunal Constitucional</a>
     </nav>
 
     <section id="tribunales" class="bloque-periodico" aria-labelledby="t-tribunales" hidden>
@@ -137,6 +138,28 @@
         <p class="como-calcula"><a href="como.html#votaciones">Cómo se calcula</a></p>
         <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE, secciones I y T</a>.</p>
       </details>
+    </section>
+
+    <section id="bloque-renovaciones-tc" class="bloque-periodico" aria-labelledby="renovaciones-tc" hidden>
+      <h2 id="renovaciones-tc" class="titulillo">Cómo se ha renovado el Tribunal Constitucional desde 2010</h2>
+      <h3 class="subtitulo-grafico">Gráfico en el tiempo</h3>
+      <ul class="esquema-leyenda leyenda-renovaciones" aria-label="Leyenda del gráfico">
+        <li class="rol-cortes"><span class="l-largo">Senado (círculo)</span><span class="l-corto">Senado</span></li>
+        <li class="rol-cortes tri"><span class="l-largo">Congreso (triángulo)</span><span class="l-corto">Congreso</span></li>
+        <li class="rol-gobierno">Gobierno</li>
+        <li class="rol-justicia">CGPJ</li>
+        <li class="rol-cortes hueco"><span class="l-largo">Hueco: nombramiento individual</span><span class="l-corto">Hueco: individual</span></li>
+        <li class="rol-sin cruz"><span class="l-largo">Cruz gris: sale 1, sin nombramiento</span><span class="l-corto">Cruz: solo sale</span></li>
+      </ul>
+      <div class="grafico grafico-renovaciones"><canvas id="grafico-renovaciones" role="img" aria-label="Gráfico de burbujas con las renovaciones del Tribunal Constitucional desde 2010. Cada burbuja es un órgano que propone; su tamaño es el número de magistrados que entran. Los mismos datos están en la tabla de debajo."></canvas></div>
+      <p id="detalle-renovaciones" class="detalle-renovaciones" aria-live="polite">Toca una burbuja para ver el detalle.</p>
+      <details class="tabla-datos">
+        <summary>Ver los mismos datos en tabla</summary>
+        <div class="desplazable"><table id="tabla-renovaciones" class="tabla-legislatura"></table></div>
+      </details>
+      <p class="nota">Fechas del Real Decreto de nombramiento o cese (BOE); no son las de toma de posesión. Quién propone lo dice cada decreto. Sin nombres. Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.</p>
+      <p class="nota">Los retrasos de cada renovación, en <a href="umbrales.html#organos">Con umbral fijo</a>.</p>
+      <p class="fuente">Fuente: <a href="https://www.boe.es/datosabiertos/">BOE</a>, reales decretos de nombramiento y cese (sección II), y fichas de los magistrados en <a href="https://www.tribunalconstitucional.es/">tribunalconstitucional.es</a>.</p>
     </section>
   </main>
 

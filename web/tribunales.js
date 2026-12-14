@@ -1,6 +1,6 @@
 /* El BOE en llano — los tribunales (tribunales.html): qué publicó el BOE de los tribunales sobre
    normas (sección I) y qué decidió el Tribunal Constitucional (sección T), de datos/informe.json.
-   Estaba en «La legislatura» hasta el 25/11/2026. Cada bloque va en dos capas: «lo esencial» (frase, barra o dibujo,
+   Más abajo, el histórico de renovaciones del Constitucional (tc_renovaciones.json). Estaba en «La legislatura» hasta el 25/11/2026. Cada bloque va en dos capas: «lo esencial» (frase, barra o dibujo,
    este último en informe.js) y «Detalle y fuente». Usa lo común de app.js e informe.js. */
 
 "use strict";
@@ -106,15 +106,120 @@ function pintarPromotores(I) {
   });
 }
 
+// ---------- Cómo se ha renovado el Tribunal Constitucional (datos/tc_renovaciones.json, de boe.tc_renovaciones) ----------
+// Una burbuja por órgano que propone y fecha de Real Decreto; el tamaño es cuántos magistrados entran. Sin nombres.
+const ORGANOS_RENOVACION = ["Senado", "Congreso", "Gobierno", "CGPJ", "Salida sola"];
+// Los mismos colores por papel que la guía (variables de estilos.css; todas en hexadecimal de 6 cifras, para añadir la transparencia).
+const COLOR_ORGANO_RENOVACION = { Senado: "--fn-voto-b", Congreso: "--fn-voto-b", Gobierno: "--fn-gob-b", CGPJ: "--s2", "Salida sola": "--tinta-tenue" };
+const TIPO_RENOVACION = { renovacion: "Renovación", nombramiento_individual: "Nombramiento individual", cese_sin_nombramiento: "Cese sin nombramiento" };
+const CORTE_RENOVACIONES = "(max-width: 640px)"; // el mismo corte que el CSS del bloque: por debajo, el gráfico se gira
+const verticalRenovaciones = () => window.matchMedia(CORTE_RENOVACIONES).matches;
+const anioFraccion = (iso) => { const d = new Date(`${iso}T00:00:00Z`); return d.getUTCFullYear() + (d - Date.UTC(d.getUTCFullYear(), 0, 1)) / (365.25 * 864e5); };
+const propuestoPor = (n, o) => `${n === 1 ? "propuesto" : "propuestos"} por ${o === "CGPJ" ? "el CGPJ" : o === "Gobierno" ? "el Gobierno" : o === "Senado" ? "el Senado" : "el Congreso"}`;
+
+let renovacionesCargadas; // la promesa, como el informe: se descarga una sola vez
+function cargarRenovacionesTc() {
+  if (renovacionesCargadas === undefined) renovacionesCargadas = cargarJson("tc_renovaciones.json").catch(() => null);
+  return renovacionesCargadas;
+}
+
+// Una fila por órgano y fecha. «mixta»: el decreto nombra a propuestos de más de un órgano; entonces «salen» es el total del decreto.
+function filasRenovaciones(R) {
+  const filas = [];
+  for (const r of R.renovaciones) {
+    const por = r.entran.por_organo, organos = Object.keys(por), mixta = organos.length > 1;
+    if (!organos.length) filas.push({ fecha: r.fecha, organo: "Salida sola", entran: 0, salen: r.salen.n, tipo: r.tipo, mixta });
+    for (const o of organos) filas.push({ fecha: r.fecha, organo: o, entran: por[o], salen: r.salen.n, tipo: r.tipo, mixta });
+  }
+  return filas;
+}
+const salenRenovacion = (f) => (f.mixta ? `${f.salen} (total del decreto)` : String(f.salen));
+function textoDetalleRenovacion(f) {
+  if (f.organo === "Salida sola") return `${fechaNumerica(f.fecha)} · ${TIPO_RENOVACION[f.tipo]} · sale ${f.salen} · sin nombramiento`;
+  return `${fechaNumerica(f.fecha)} · ${TIPO_RENOVACION[f.tipo]} · ${propuestoPor(f.entran, f.organo)} · entran ${f.entran} · salen ${salenRenovacion(f)}`;
+}
+
+// Números dentro de las burbujas y año junto a las cruces (sin depender del hover).
+const etiquetasRenovaciones = { id: "etiquetasRenovaciones", afterDatasetsDraw(ch) {
+  const c = ch.ctx, tinta = variable("--tinta"), fondo = variable("--superficie"), vertical = ch.options.vertical;
+  c.save(); c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round";
+  const escribir = (t, x, y) => { c.strokeStyle = fondo; c.lineWidth = 3; c.strokeText(t, x, y); c.fillStyle = tinta; c.fillText(t, x, y); };
+  ch.getDatasetMeta(0).data.forEach((punto, i) => {
+    const q = ch.data.datasets[0].data[i];
+    c.font = `700 ${q.sin ? 11 : 12}px system-ui,sans-serif`;
+    if (q.sin) {
+      const anio = String(Math.floor(anioFraccion(q.f.fecha)));
+      if (vertical) { c.textAlign = "left"; escribir(anio, punto.x + 9, punto.y); c.textAlign = "center"; } else escribir(anio, punto.x, punto.y - 13);
+      return;
+    }
+    escribir(String(q.f.entran), punto.x, punto.y + (q.f.organo === "Congreso" ? 2 : 0));
+  });
+  c.restore();
+} };
+
+function pintarRenovacionesTc(R) {
+  const seccion = $("bloque-renovaciones-tc");
+  const filas = R && R.renovaciones && R.renovaciones.length ? filasRenovaciones(R) : [];
+  seccion.hidden = !filas.length;
+  if (!filas.length) return;
+  $("tabla-renovaciones").replaceChildren(
+    el("caption", { clase: "nota", texto: "Una fila por órgano y fecha." }),
+    el("thead", {}, el("tr", {}, ...["Fecha", "Órgano", "Entran", "Salen", "Tipo"].map((x) => el("th", { scope: "col", texto: x })))),
+    el("tbody", {}, ...filas.map((f) => el("tr", {},
+      el("td", { texto: fechaNumerica(f.fecha) }), el("td", { texto: f.organo === "Salida sola" ? "— (solo sale)" : f.organo }),
+      el("td", { texto: String(f.entran) }), el("td", { texto: salenRenovacion(f) }), el("td", { texto: TIPO_RENOVACION[f.tipo] })))));
+  const vertical = verticalRenovaciones(), detalle = $("detalle-renovaciones");
+  detalle.textContent = "Toca una burbuja para ver el detalle.";
+  const color = (o) => variable(COLOR_ORGANO_RENOVACION[o]);
+  const puntos = filas.map((f) => {
+    const t = anioFraccion(f.fecha), k = ORGANOS_RENOVACION.indexOf(f.organo);
+    return { x: vertical ? k : t, y: vertical ? t : k, r: f.organo === "Salida sola" ? 5 : 4 + 3.2 * f.entran, f,
+      ind: f.tipo === "nombramiento_individual", sin: f.organo === "Salida sola" };
+  });
+  const tinta2 = variable("--tinta-2"), filete = variable("--filete");
+  const marcas = (eje) => { eje.ticks = []; for (let v = 2010; v <= 2026; v += 2) eje.ticks.push({ value: v }); };
+  const ejeTiempo = { type: "linear", afterBuildTicks: marcas, ticks: { color: tinta2, stepSize: 2, callback: (v) => (Number.isInteger(v) ? v : ""), maxRotation: 0 }, grid: { color: filete } };
+  const rotulo = (o) => (o === "Salida sola" ? ["Salida", "sola"] : o);
+  const ejeOrganos = { type: "linear", afterBuildTicks: (eje) => { eje.ticks = [0, 1, 2, 3, 4].map((value) => ({ value })); },
+    ticks: { color: tinta2, stepSize: 1, callback: (v) => rotulo(ORGANOS_RENOVACION[v]) || "", font: { size: vertical ? 10 : 13 }, maxRotation: 0 }, grid: { color: filete } };
+  const scales = vertical
+    ? { x: { ...ejeOrganos, min: -0.5, max: 4.5, position: "top" }, y: { ...ejeTiempo, min: 2009.3, max: 2026.7, reverse: true } }
+    : { x: { ...ejeTiempo, min: 2010, max: 2027 }, y: { ...ejeOrganos, min: -0.6, max: 4.6, reverse: true } };
+  nuevoGrafico("renovaciones", $("grafico-renovaciones"), {
+    type: "bubble", plugins: [etiquetasRenovaciones],
+    data: { datasets: [{
+      data: puntos, hitRadius: 22, hoverRadius: 0,
+      backgroundColor: (p) => { const q = p.raw; return !q || q.ind ? "#0000" : q.sin ? color("Salida sola") : `${color(q.f.organo)}b3`; },
+      borderColor: (p) => (p.raw ? color(p.raw.f.organo) : "#0000"),
+      borderWidth: (p) => (p.raw && p.raw.ind ? 2.5 : 1.5),
+      pointStyle: (p) => { const q = p.raw; return !q ? "circle" : q.sin ? "crossRot" : q.f.organo === "Congreso" ? "triangle" : "circle"; },
+    }] },
+    options: { vertical, responsive: true, maintainAspectRatio: false, animation: false,
+      layout: { padding: { right: vertical ? 30 : 12, top: 8 } },
+      interaction: { mode: "nearest", intersect: true },
+      onClick: (e, elementos, ch) => { if (elementos.length) detalle.textContent = textoDetalleRenovacion(ch.data.datasets[0].data[elementos[0].index].f); },
+      scales,
+      plugins: { legend: { display: false }, tooltip: { enabled: !vertical, callbacks: {
+        title: (items) => { const f = items[0].raw.f; return `${fechaNumerica(f.fecha)} · ${f.organo === "Salida sola" ? "solo sale" : f.organo}`; },
+        label: (item) => { const f = item.raw.f; return [`Entran ${f.entran}`, `Salen ${salenRenovacion(f)}`, TIPO_RENOVACION[f.tipo]]; } } } } },
+  });
+}
+
+// Devuelve la promesa del histórico de renovaciones: irAlAncla espera a que esa sección ya no esté oculta.
 function pintarPaginaTribunales(I) {
-  if (!I) return;
+  const renovaciones = cargarRenovacionesTc().then((R) => { if (!window.Chart) $("bloque-renovaciones-tc").hidden = true; else pintarRenovacionesTc(R); });
+  if (!I) return renovaciones;
   pintarTribunales(I);
   if (window.Chart) pintarPromotores(I);
+  return renovaciones;
 }
 
 window.PAGINA = {
   sinEdicion: true,
-  preparar() { repintarAlCambiar(() => cargarInforme().then(pintarPaginaTribunales)); },
+  preparar() {
+    repintarAlCambiar(() => cargarInforme().then(pintarPaginaTribunales));
+    window.matchMedia(CORTE_RENOVACIONES).addEventListener("change", () => window.Chart && cargarRenovacionesTc().then(pintarRenovacionesTc)); // gira el gráfico
+  },
   pintar() {
     pintarEtiquetaLegislatura();
     cargarInforme().then(pintarPaginaTribunales).then(irAlAncla);

@@ -29,6 +29,8 @@ Para que la portada cargue poco, el resultado se parte en tres niveles:
   para «El dinero público».
 - web/datos/umbrales.json: los indicadores con umbral fijo (alerta/, libro de códigos), para umbrales.html:
   solo «por encima / por debajo del umbral», sin «alerta» ni estado general (decisión del 05/12/2026).
+- web/datos/tc_renovaciones.json: el histórico agregado de renovaciones del Tribunal Constitucional desde 2010
+  (boe.tc_renovaciones) para tribunales.html: solo fecha, tipo, quién propone y cuántos entran y salen; sin fichas ni nombres.
 - web/datos/feed.xml: canal RSS con las últimas normas, para seguir la web sin entrar.
 La carpeta web/datos/ es generada: no se versiona (está en .gitignore).
 """
@@ -503,6 +505,22 @@ def leer_umbrales(carpeta_datos):
                    "filas": [{**{k: f.get(k) for k in ("norma", "id", "vigor", "elecciones", "dias_antes", "cerca")},
                               "votacion": votacion(f.get("votacion"))} for f in r["filas"]]},
     }
+
+
+def leer_tc_renovaciones(carpeta_datos):
+    """Histórico de renovaciones del Tribunal Constitucional para tribunales.html (datos/tc_renovaciones.json), o None.
+
+    Solo lo que pinta la web: fecha del Real Decreto, tipo, cuántos entran (y por qué órgano) y cuántos salen.
+    Sin fichas, enlaces ni nombres.
+    """
+    archivo = Path(carpeta_datos) / "tc_renovaciones.json"
+    if not archivo.exists():
+        return None
+    a = json.loads(archivo.read_text(encoding="utf-8"))
+    return {"renovaciones": [
+        {"fecha": r["fecha"], "tipo": r["tipo"],
+         "entran": {"n": r["entran"]["n"], "por_organo": r["entran"]["por_organo"]}, "salen": {"n": r["salen"]["n"]}}
+        for r in a["renovaciones"]]}
 
 
 def leer_presupuestos(carpeta_datos):
@@ -1016,6 +1034,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
         "presupuestos": leer_presupuestos(carpeta_datos),
         "autonomicas": leer_autonomicas(carpeta_datos),
         "umbrales": leer_umbrales(carpeta_datos),
+        "tc_renovaciones": leer_tc_renovaciones(carpeta_datos),
         **({"encargos": encargos} if encargos else {}),
         "dias": dias,
         "normas": normas,
@@ -1120,7 +1139,7 @@ def partir(datos):
         archivos[f"normas/{n['id']}.json"] = norma_detalle(n)
     # Sin «dias» ni el mapa norma → semana: la web deduce la semana de una norma por
     # su fecha (en buscar.json) y las fechas de cada edición.
-    indice = {k: v for k, v in datos.items() if k not in ("normas", "ediciones", "dias", "informe", "presupuestos", "autonomicas", "umbrales")}
+    indice = {k: v for k, v in datos.items() if k not in ("normas", "ediciones", "dias", "informe", "presupuestos", "autonomicas", "umbrales", "tc_renovaciones")}
     indice["ediciones"] = ediciones
     indice["num_normas"] = len(datos["normas"])
     if datos.get("informe"):
@@ -1137,6 +1156,8 @@ def partir(datos):
         archivos["autonomicas.json"] = datos["autonomicas"]
     if datos.get("umbrales"):
         archivos["umbrales.json"] = datos["umbrales"]
+    if datos.get("tc_renovaciones"):
+        archivos["tc_renovaciones.json"] = datos["tc_renovaciones"]
     archivos["feed.xml"] = canal_rss(datos)
     return archivos
 

@@ -439,7 +439,9 @@ RESUMENES = {
 }
 # «La legislatura en pocas frases» no tiene detalle: su fuente sigue a la vista. «El dinero, por tema» tampoco
 # (solo el aviso «No dice:», sin fila de fuente).
-SIN_DETALLE = {("legislatura.html", "pocas-frases"), ("legislatura.html", "dinero-tema-seccion")}
+# El histórico de renovaciones del Constitucional tampoco: gráfico y tabla a la vista, con su fuente al pie.
+SIN_DETALLE = {("legislatura.html", "pocas-frases"), ("legislatura.html", "dinero-tema-seccion"),
+               ("tribunales.html", "bloque-renovaciones-tc")}
 SIN_CIERRE = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
 
@@ -599,6 +601,25 @@ def test_tribunales_se_lee_en_dos_capas():
     informe = (WEB / "informe.js").read_text(encoding="utf-8")
     assert "function pintarImagenTribunales(" in informe
     assert "pintarImagenTribunales(" in (WEB / "tribunales.js").read_text(encoding="utf-8")
+
+
+def test_renovaciones_del_tc_tienen_grafico_tabla_alternativa_aviso_y_fuente():
+    """«Cómo se ha renovado el Tribunal Constitucional»: sección enlazada desde el índice, con el gráfico descrito, la tabla
+    con los mismos datos, el aviso completo y la fuente; sin nombres de magistrados y con «Salen» aclarado en las mixtas."""
+    html = (WEB / "tribunales.html").read_text(encoding="utf-8")
+    assert '<a href="#renovaciones-tc">' in re.search(r'<nav class="indice-pagina".*?</nav>', html, re.S).group(0)
+    m = re.search(r'<section id="bloque-renovaciones-tc".*?</section>', html, re.S)
+    assert m
+    bloque = m.group(0)
+    assert 'aria-labelledby="renovaciones-tc"' in bloque and '<h2 id="renovaciones-tc"' in bloque and " hidden>" in bloque.split(">")[0] + ">"
+    assert re.search(r'<canvas id="grafico-renovaciones" role="img" aria-label="[^"]{80,}"', bloque)
+    assert 'id="tabla-renovaciones"' in bloque and "Ver los mismos datos en tabla" in bloque
+    assert "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." in bloque
+    assert 'href="umbrales.html#organos"' in bloque and re.search(r'<p class="fuente">Fuente: .*BOE', bloque)
+    assert "style=" not in bloque
+    js = (WEB / "tribunales.js").read_text(encoding="utf-8")
+    assert 'cargarJson("tc_renovaciones.json")' in js and "(total del decreto)" in js
+    assert "ficha" not in js[js.index("function filasRenovaciones"):js.index("function pintarRenovacionesTc")]
 
 
 def test_quien_aprueba_una_norma_autonomica_depende_de_su_rango():
