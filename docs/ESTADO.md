@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 15/12/2026 (glosario con 6 instituciones y enlaces oficiales, subido; 2.8 reorientada; grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 15/12/2026 (informe de distancia hecho y lo suelto apartado en `old/`; glosario con 6 instituciones y enlaces oficiales, subido; 2.8 reorientada; grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -78,10 +78,17 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 - Sin pruebas: `marcarIncompleto` y `ticksConUltima` (gráficos por mes y año; no hay pruebas que cubran esas funciones).
 - «Cómo leer»: «43 de los 53 convalidados» está escrito a mano (guia.html:223); 43 y 53 coinciden con los datos (08/12/2026) y una prueba de `tests/test_web.py` los cruza con `informe.json` (09/12/2026). Revisar al regenerar con los RDL 42–45.
 
+- `old/` (sin versionar, 15/12): maquetas, `exploracion_*/` (grafo, tribunales, dinero, renovaciones, titulares), `capturas-r1/` y los informes sueltos; en la raíz queda solo lo que se da por bueno (`Informe distancia y diagnostico 15-12-2026.md`). Las rutas de este documento a esas carpetas ahora cuelgan de `old/`; `gasto_hoy.py` sigue en la raíz.
+
 ## Siguientes pasos (en este orden)
 
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AAAA-MM-DD`; 13/12 frente a 08/12: -16 % de caché leída y -40 % de salida con los mismos mensajes; el 05/12, con Opus de principal, triplicaba el coste por mensaje; carga fija ~76K); 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
+
+### 0 · Decidir la promesa del proyecto (de `Informe distancia y diagnostico 15-12-2026.md`) — antes que la 2.8
+- Las 3.892 fichas están «pendientes» (0 resúmenes); 3.307 tienen titular en llano por reglas. README y portada prometen «explicar en lenguaje sencillo»; solo `como.html:211` lo reconoce.
+- Decide la autora: (a) ajustar README y portada a «clasificación y titular en llano», o (b) invertir en resúmenes con IA experimental (caro: avisar antes de lanzar Ollama).
+- Después: congelar alcance unas semanas, tabla mantener/pausar/recortar por área, enseñar la web a 2-3 personas y cerrar 4 puntos de neutralidad (`dinero.js:18` sin cita en la frase; cifras sin enlace en `como.html:130`, `guia.html:225` y `:419`; enfoque de las alertas T10).
 
 ### 1 · Correcciones de datos y textos — sin dependencias
 - Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y
