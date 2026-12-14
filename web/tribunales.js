@@ -313,10 +313,21 @@ function pintarPaginaTribunales(I) {
 function ajustarEsquemaQuienElige() {
   const ancho = window.matchMedia("(min-width: 761px)");
   const detalles = Array.from(document.querySelectorAll("details.via-tri"));
-  const ajustar = () => detalles.forEach((d, i) => { d.open = ancho.matches || i === 0; });
+  const ajustar = () => detalles.forEach((d, i) => {
+    d.open = ancho.matches || i === 0;
+    const s = d.querySelector("summary");
+    if (!s) return;
+    if (ancho.matches) s.tabIndex = -1; else s.removeAttribute("tabindex");
+  });
   ajustar();
   ancho.addEventListener("change", ajustar);
-  detalles.forEach((d) => d.addEventListener("toggle", () => { if (ancho.matches && !d.open) d.open = true; }));
+  detalles.forEach((d) => {
+    d.addEventListener("toggle", () => { if (ancho.matches && !d.open) d.open = true; });
+    const s = d.querySelector("summary");
+    if (!s) return;
+    s.addEventListener("click", (e) => { if (ancho.matches) e.preventDefault(); });
+    s.addEventListener("keydown", (e) => { if (ancho.matches && (e.key === "Enter" || e.key === " ")) e.preventDefault(); });
+  });
 }
 
 window.PAGINA = {
