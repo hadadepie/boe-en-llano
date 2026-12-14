@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 14/12/2026 (T8 subido y verificado en móvil emulado y oscuro; arreglos de toque en móvil subidos hasta `2e577e53`; falta lanzar la Action de la web). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 14/12/2026 (T9 fase 1 subida hasta `483870a0`; falta lanzar la Action de la web). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -78,11 +78,11 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
-### 0 · T9 · Revisión de todos los tribunales — siguiente al retomar (pedido por la autora el 14/12)
-- Objetivo: ver si se puede hacer una revisión de todos los tribunales: quién nombra a cada uno, renovaciones y nombramientos que ha habido, etc.
-  (hoy solo hay el histórico del TC en «Los tribunales» y el control del CGPJ en la guía).
-- Primer paso: `investigador-fuentes` antes de programar (qué órganos entran —TC, TS, Audiencia Nacional, TSJ, Tribunal de Cuentas, CGPJ, Fiscalía…—,
-  qué publica el BOE de nombramientos/ceses, qué fuente oficial da cada uno). Basarse solo en fuentes oficiales; sin nombres si no aporta (el histórico del TC va sin nombres).
+### 0 · T9 · Revisión de todos los tribunales — fase 2 siguiente (pedido por la autora el 14/12)
+- Fase 1 hecha y subida (ver HISTORIAL): seis fichas «Quién elige a cada tribunal» en «Los tribunales». Datos contrastados con el BOE consolidado: `exploracion_tribunales/contraste.md` (sin versionar).
+- Fase 2: histórico de renovaciones, sin nombres, de CGPJ, Fiscal General, Tribunal de Cuentas y Defensor del Pueblo (reutilizar `boe/tc_renovaciones.py`: sumarios + `xml.php?id=`, filtrando por palabras del título).
+  Falta confirmar la renovación del Tribunal de Cuentas (no está en el texto) y el mandato de los presidentes del TC y del Tribunal de Cuentas. Fase 3, al final: Supremo, Audiencia Nacional y TSJ (mucho ruido de nombramientos individuales).
+- Sin probar: poderjudicial.es, fiscal.es y senado.es como fuentes; congreso.es sigue en 403. Textos nuevos, con visto bueno.
 
 ### 1 · Correcciones de datos y textos — sin dependencias
 - Desde el 26/11/2026, lo que necesita congreso.es (backlog 2.7): votaciones de las 2 reformas de la Constitución y

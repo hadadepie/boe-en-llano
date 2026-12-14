@@ -3,6 +3,11 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (T9, fase 1): «Quién elige a cada tribunal»
+
+- Exploración de fuentes (API de sumarios del BOE) y contraste con el texto consolidado de CE, LOTC, LOPJ, EOMF, LOTCu y ley del Defensor del Pueblo. Corrigió el borrador: el Fiscal General se nombra «oído el CGPJ» (sin «Real Decreto»); la presidencia de la Audiencia Nacional la provee el CGPJ y la de los TSJ se nombra a su propuesta (LOPJ 335-336); el Tribunal de Cuentas no lleva renovación por tercios (no confirmada).
+- Seis fichas plegables en `web/tribunales.html` (`b3ab6900`, textos corregidos en `483870a0`) y nota en «Cómo se ha hecho». Desplegables de 49 px en móvil, sin errores de consola. Subido a `main`.
+
 ## Hecho el 14/12/2026 (cierre): arreglos de móvil y verificación de T8
 
 - Cabecera fija al hacer scroll: no se reprodujo (portada, guía con ancla, 1024 y 375 px); la autora dejó de verlo; probable causa, el ancla (`scrollIntoView`, `guia.js:70`).
