@@ -647,7 +647,7 @@ def test_la_cabecera_es_igual_en_todas_las_paginas_salvo_pastilla_y_pagina_actua
     distintas = [n for n, c in comunes.items() if c != comunes["index.html"]]
     assert not distintas, distintas
     menu = comunes["index.html"]
-    assert re.findall(r'class="menu-grupo">([^<]+)<', menu) == ["Semana", "Legislatura", "Entender", "Método"]
+    assert re.findall(r'class="menu-grupo">([^<]+)<', menu) == ["Semana", "Legislatura", "Para entender", "Método"]
     assert '<form class="menu-buscador" action="index.html" method="get" role="search">' in menu and 'name="q"' in menu
     for p in CON_CABECERA:
         assert re.search(r'src="menu\.js\?v=\w+" defer', p.read_text(encoding="utf-8")), p.name
