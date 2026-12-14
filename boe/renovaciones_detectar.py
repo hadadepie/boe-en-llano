@@ -28,6 +28,7 @@ Criterios (todos anclados al inicio del título y con masculino y femenino):
 
 import argparse
 import json
+import os
 import re
 from datetime import date, timedelta
 from pathlib import Path
@@ -94,7 +95,16 @@ def leer(carpeta_datos=CARPETA_DATOS):
     archivo = Path(carpeta_datos) / "alerta" / NOMBRE_ARCHIVO
     if not archivo.exists():
         return []
-    return json.loads(archivo.read_text(encoding="utf-8")).get("posibles", [])
+    try:
+        posibles = json.loads(archivo.read_text(encoding="utf-8")).get("posibles", [])
+        if not isinstance(posibles, list):
+            raise TypeError("«posibles» no es una lista")
+        for p in posibles:
+            p["id"]
+        return posibles
+    except (ValueError, KeyError, TypeError, AttributeError, OSError) as e:
+        print(f"Aviso: {archivo} no se puede leer ({type(e).__name__}); se ignora.")
+        return []
 
 
 def pendientes(carpeta_datos=CARPETA_DATOS):
@@ -128,8 +138,10 @@ def procesar(desde, hasta, carpeta_datos=CARPETA_DATOS, hoy=None):
         destino = carpeta_datos / "alerta" / NOMBRE_ARCHIVO
         destino.parent.mkdir(parents=True, exist_ok=True)
         todos = sorted(anotados + nuevos, key=lambda p: (p["fecha"], p["id"]))
-        destino.write_text(json.dumps({"nota": NOTA, "posibles": todos}, ensure_ascii=False, indent=1) + "\n",
-                           encoding="utf-8")
+        temporal = destino.with_suffix(".json.tmp")
+        temporal.write_text(json.dumps({"nota": NOTA, "posibles": todos}, ensure_ascii=False, indent=1) + "\n",
+                            encoding="utf-8")
+        os.replace(temporal, destino)
     conocidos = ids_conocidos(carpeta_datos)
     for p in nuevos:
         marca = "ya está en las tablas" if p["id"] in conocidos else ESTADO.upper()

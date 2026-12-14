@@ -85,11 +85,14 @@ jobs:
       - name: Avisar de relaciones y marcas del BOE que la web no trata
         if: ${{ !inputs.solo_publicar }}
         # Solo lee datos/ y deja avisos en la ejecución: nunca para la actualización.
-        # Después se recalcula la alerta para que enseñe las posibles renovaciones que acaba de anotar boe.principal.
         continue-on-error: true
-        run: |
-          python -m boe.avisos
-          python -m alerta.indicadores
+        run: python -m boe.avisos
+
+      - name: Recalcular la alerta con las posibles renovaciones recién anotadas
+        if: ${{ !inputs.solo_publicar }}
+        # Paso propio para que se ejecute aunque boe.avisos falle; boe.principal acaba de anotar posibles renovaciones.
+        continue-on-error: true
+        run: python -m alerta.indicadores
 
       - name: Exportar la web con los datos ya guardados
         if: ${{ inputs.solo_publicar }}

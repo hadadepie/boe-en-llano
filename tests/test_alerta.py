@@ -129,3 +129,42 @@ def test_la_web_recibe_por_encima_o_por_debajo_sin_estado_general(tmp_path):
     assert "grupos" not in u["reglas"]["filas"][0]["votacion"]  # solo cifras agregadas
     texto = json.dumps(u, ensure_ascii=False)
     assert not any(p in texto for p in ("rojo", "alerta", "vigilancia"))
+
+
+def test_la_web_no_recibe_las_posibles_renovaciones(tmp_path):
+    from boe import exportar
+    alerta = {"version": "0.2", "calculado": "2026-12-05", "posibles_renovaciones": [{"id": "BOE-A-2026-1"}], "indicadores": [
+        {"id": "decretos", "estado": "sin alerta", "umbral_valor": 21.6, "serie": []},
+        {"id": "organos", "estado": "sin alerta", "filas": []},
+        {"id": "reglas", "estado": "sin alerta", "filas": []}]}
+    (tmp_path / "alerta").mkdir()
+    (tmp_path / "alerta" / "alerta.json").write_text(json.dumps(alerta), encoding="utf-8")
+    assert "BOE-A-2026-1" not in json.dumps(exportar.leer_umbrales(tmp_path))
+
+
+def _calcular_sin_indicadores(monkeypatch, tmp_path):
+    ind = {"estado": "sin alerta"}
+    monkeypatch.setattr(indicadores, "indicador_decretos", lambda *a: ind)
+    monkeypatch.setattr(indicadores, "indicador_organos", lambda *a: ind)
+    monkeypatch.setattr(indicadores, "indicador_reglas", lambda *a: ind)
+    (tmp_path / "alerta").mkdir(exist_ok=True)
+    for n in ("decretos_ley_por_anio", "organos", "reglas"):
+        (tmp_path / "alerta" / f"{n}.json").write_text("{}", encoding="utf-8")
+    return indicadores.calcular(tmp_path, date(2026, 12, 14))
+
+
+def test_calcular_con_posibles_renovaciones_ausentes_o_corruptos(monkeypatch, tmp_path):
+    assert _calcular_sin_indicadores(monkeypatch, tmp_path)["posibles_renovaciones"] == []
+    archivo = tmp_path / "alerta" / "renovaciones_posibles.json"
+    for malo in ("{no es json", '{"posibles": 3}', '{"posibles": [{"fecha": "2026-01-01"}]}', '{"posibles": [7]}'):
+        archivo.write_text(malo, encoding="utf-8")
+        assert _calcular_sin_indicadores(monkeypatch, tmp_path)["posibles_renovaciones"] == []
+    archivo.write_text('{"posibles": [{"id": "BOE-A-2099-1"}]}', encoding="utf-8")
+    assert _calcular_sin_indicadores(monkeypatch, tmp_path)["posibles_renovaciones"] == [{"id": "BOE-A-2099-1"}]
+
+
+def test_calcular_sigue_si_falla_pendientes(monkeypatch, tmp_path):
+    def falla(*a):
+        raise RuntimeError("x")
+    monkeypatch.setattr(indicadores.renovaciones_detectar, "pendientes", falla)
+    assert _calcular_sin_indicadores(monkeypatch, tmp_path)["posibles_renovaciones"] == []

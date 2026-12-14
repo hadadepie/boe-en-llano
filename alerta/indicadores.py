@@ -111,8 +111,13 @@ def calcular(carpeta_datos=CARPETA_DATOS, hoy=None):
     indicadores = [indicador_decretos(leer("decretos_ley_por_anio.json"), hoy),
                    indicador_organos(leer("organos.json")), indicador_reglas(leer("reglas.json"), hoy)]
     # Aviso aparte (T10): no es un indicador y no cuenta para el estado. Solo lo que aún no está en las tablas curadas.
+    try:
+        posibles = renovaciones_detectar.pendientes(carpeta_datos)
+    except Exception as e:  # el aviso nunca impide generar el resto de la alerta
+        print(f"Aviso: no se pudieron calcular las posibles renovaciones ({type(e).__name__}).")
+        posibles = []
     return {"version": VERSION, "calculado": hoy.isoformat(), "estado": estado_general(indicadores),
-            "indicadores": indicadores, "posibles_renovaciones": renovaciones_detectar.pendientes(carpeta_datos)}
+            "indicadores": indicadores, "posibles_renovaciones": posibles}
 
 
 # ---------- página local ----------
