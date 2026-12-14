@@ -137,8 +137,10 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
 - **Histórico del TC (commit `8b1e913e`):** `boe/lector_decretos.py`, `boe/tc_renovaciones.py` (`python -m boe.tc_renovaciones [--sin-red]`), datos en
   `datos/tc_renovaciones*.json`, sin nombres. Avisos para la web («Cómo se ha hecho»/«Correcciones»): «salen» solo cuenta ceses por RD (en 2012/2017/2021 entran
   4 y salen 3: no se explica); fichas con años desfasados (97-100, 47) y la 3 con órgano distinto entre RD y cabecera; el detalle por ficha no se muestra
-  ordenado por permanencia (sin rankings). 43 fichas no leídas (15 «inexistentes»: página vacía, causa desconocida). Pendiente: cruce independiente con el BOE
-  (`exploracion/verificar_tc_decretos.py` y `.md`, si llegó a terminar), toma de posesión de los de 2017 y de 2 de 2022 (solo por prensa), fin del mandato del que
+  ordenado por permanencia (sin rankings). 43 fichas no leídas (15 «inexistentes»: página vacía, causa desconocida). Cruce independiente con el BOE hecho (14/12): los 51 RD de
+  Magistrado desde 2010 (27 nombramientos, 24 ceses) coinciden uno a uno con el JSON; 0 faltan, 0 sobran (buscador de títulos + 1.583 sumarios diarios; solo es
+  exhaustivo de 08/2023 a 11/2026 y en las ventanas de las 11 fechas; informe en `exploracion/verificar_tc_decretos.md`). Los 22 RD de Presidente/Vicepresidente
+  no están en el histórico (decirlo en la web). Pendiente: toma de posesión de los de 2017 y de 2 de 2022 (solo por prensa), fin del mandato del que
   renunció en 2022, si el nombramiento de 2014 cubría una vacante.
 - Sin comprobar: tema oscuro y móvil real de las maquetas; mayoría reforzada del art. 630 LOPJ; reelección de consejeros del Tribunal de Cuentas; «hábiles» del plazo
   de amparo. Histórico de los otros órganos (Cuentas, Supremo, Fiscal General): exploración superficial, sin datos fiables.
