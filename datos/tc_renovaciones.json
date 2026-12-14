@@ -1,0 +1,853 @@
+{
+ "nota": "Histórico agregado de renovaciones del Tribunal Constitucional desde 2010. Sin nombres: ficha = ListItemId de la web del Tribunal. Fechas de Real Decreto; duración de fecha de RD a fecha de RD (no es el tiempo exacto en el cargo).",
+ "fuentes": {
+  "fichas": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=N",
+  "decretos": "https://www.boe.es (xml.php?id=BOE-A-… y sumarios de la API de datos abiertos)"
+ },
+ "criterio": {
+  "renovacion": "fecha con dos o más nombramientos de Magistrado",
+  "nombramiento_individual": "un solo nombramiento ese día",
+  "cese_sin_nombramiento": "solo ceses ese día",
+  "organo": "del texto del Real Decreto; la cabecera de la ficha, solo de respaldo",
+  "vacantes": "LOTC art. 16.5: las vacantes por causa distinta de la expiración del plazo se cubren con el mismo procedimiento y por el tiempo que restaba al Magistrado anterior; qué vacante cubre cada nombramiento individual no se deduce aquí (pendiente).",
+  "salen": "`salen` solo cuenta ceses por Real Decreto (no fallecimientos ni renuncias sin él); que entren más de los que salen en una fecha no significa nada por sí mismo; no se afirma qué vacante cubre cada entrada (LOTC, art. 16.5)"
+ },
+ "renovaciones": [
+  {
+   "fecha": "2010-12-29",
+   "tipo": "renovacion",
+   "entran": {
+    "n": 4,
+    "por_organo": {
+     "Senado": 4
+    },
+    "fichas": [
+     46,
+     47,
+     65,
+     66
+    ],
+    "decretos": [
+     {
+      "ficha": 46,
+      "numero": "1786/2010",
+      "boe_id": "BOE-A-2011-478",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-478",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 47,
+      "numero": "1785/2010",
+      "boe_id": "BOE-A-2011-477",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-477",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 65,
+      "numero": "1787/2010",
+      "boe_id": "BOE-A-2011-479",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-479",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 66,
+      "numero": "1784/2010",
+      "boe_id": "BOE-A-2011-476",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-476",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 4,
+    "por_organo": {
+     "Senado": 4
+    },
+    "fichas": [
+     1,
+     2,
+     7,
+     75
+    ],
+    "decretos": [
+     {
+      "ficha": 1,
+      "numero": "1780/2010",
+      "boe_id": "BOE-A-2011-472",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-472",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 2,
+      "numero": "1779/2010",
+      "boe_id": "BOE-A-2011-471",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-471",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 7,
+      "numero": "1781/2010",
+      "boe_id": "BOE-A-2011-473",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-473",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 75,
+      "numero": "1778/2010",
+      "boe_id": "BOE-A-2011-470",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-470",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 4
+  },
+  {
+   "fecha": "2012-07-20",
+   "tipo": "renovacion",
+   "entran": {
+    "n": 4,
+    "por_organo": {
+     "Congreso": 4
+    },
+    "fichas": [
+     67,
+     68,
+     69,
+     70
+    ],
+    "decretos": [
+     {
+      "ficha": 67,
+      "numero": "1117/2012",
+      "boe_id": "BOE-A-2012-9784",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9784",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 68,
+      "numero": "1116/2012",
+      "boe_id": "BOE-A-2012-9783",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9783",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 69,
+      "numero": "1118/2012",
+      "boe_id": "BOE-A-2012-9785",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9785",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 70,
+      "numero": "1115/2012",
+      "boe_id": "BOE-A-2012-9782",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9782",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 3,
+    "por_organo": {
+     "Congreso": 3
+    },
+    "fichas": [
+     3,
+     4,
+     6
+    ],
+    "decretos": [
+     {
+      "ficha": 3,
+      "numero": "1111/2012",
+      "boe_id": "BOE-A-2012-9778",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9778",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 4,
+      "numero": "1113/2012",
+      "boe_id": "BOE-A-2012-9780",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9780",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 6,
+      "numero": "1112/2012",
+      "boe_id": "BOE-A-2012-9779",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9779",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 4
+  },
+  {
+   "fecha": "2013-06-12",
+   "tipo": "renovacion",
+   "entran": {
+    "n": 4,
+    "por_organo": {
+     "CGPJ": 2,
+     "Gobierno": 2
+    },
+    "fichas": [
+     48,
+     71,
+     72,
+     73
+    ],
+    "decretos": [
+     {
+      "ficha": 48,
+      "numero": "422/2013",
+      "boe_id": "BOE-A-2013-6331",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6331",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 71,
+      "numero": "424/2013",
+      "boe_id": "BOE-A-2013-6333",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6333",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 72,
+      "numero": "423/2013",
+      "boe_id": "BOE-A-2013-6332",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6332",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 73,
+      "numero": "421/2013",
+      "boe_id": "BOE-A-2013-6330",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6330",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 4,
+    "por_organo": {
+     "CGPJ": 2,
+     "Gobierno": 2
+    },
+    "fichas": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "decretos": [
+     {
+      "ficha": 8,
+      "numero": "417/2013",
+      "boe_id": "BOE-A-2013-6326",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6326",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 9,
+      "numero": "418/2013",
+      "boe_id": "BOE-A-2013-6327",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6327",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 10,
+      "numero": "415/2013",
+      "boe_id": "BOE-A-2013-6324",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6324",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 11,
+      "numero": "416/2013",
+      "boe_id": "BOE-A-2013-6325",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6325",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 4
+  },
+  {
+   "fecha": "2014-03-17",
+   "tipo": "nombramiento_individual",
+   "entran": {
+    "n": 1,
+    "por_organo": {
+     "Senado": 1
+    },
+    "fichas": [
+     74
+    ],
+    "decretos": [
+     {
+      "ficha": 74,
+      "numero": "175/2014",
+      "boe_id": "BOE-A-2014-2873",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-2873",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 0,
+    "por_organo": {},
+    "fichas": [],
+    "decretos": []
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 1
+  },
+  {
+   "fecha": "2014-07-08",
+   "tipo": "nombramiento_individual",
+   "entran": {
+    "n": 1,
+    "por_organo": {
+     "Gobierno": 1
+    },
+    "fichas": [
+     64
+    ],
+    "decretos": [
+     {
+      "ficha": 64,
+      "numero": "589/2014",
+      "boe_id": "BOE-A-2014-7198",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7198",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 1,
+    "por_organo": {
+     "Gobierno": 1
+    },
+    "fichas": [
+     48
+    ],
+    "decretos": [
+     {
+      "ficha": 48,
+      "numero": "588/2014",
+      "boe_id": "BOE-A-2014-7197",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7197",
+      "organo_fuente": "rd_boe",
+      "causa": "por renuncia al cargo"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 1
+  },
+  {
+   "fecha": "2017-03-10",
+   "tipo": "renovacion",
+   "entran": {
+    "n": 4,
+    "por_organo": {
+     "Senado": 4
+    },
+    "fichas": [
+     74,
+     84,
+     85,
+     86
+    ],
+    "decretos": [
+     {
+      "ficha": 74,
+      "numero": "260/2017",
+      "boe_id": "BOE-A-2017-2632",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2632",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 84,
+      "numero": "263/2017",
+      "boe_id": "BOE-A-2017-2635",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2635",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 85,
+      "numero": "261/2017",
+      "boe_id": "BOE-A-2017-2633",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2633",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 86,
+      "numero": "262/2017",
+      "boe_id": "BOE-A-2017-2634",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2634",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 3,
+    "por_organo": {
+     "Senado": 3
+    },
+    "fichas": [
+     65,
+     66,
+     74
+    ],
+    "decretos": [
+     {
+      "ficha": 65,
+      "numero": "255/2017",
+      "boe_id": "BOE-A-2017-2627",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2627",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 66,
+      "numero": "257/2017",
+      "boe_id": "BOE-A-2017-2629",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2629",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 74,
+      "numero": "259/2017",
+      "boe_id": "BOE-A-2017-2631",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2631",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [
+    74
+   ],
+   "entran_nuevos": 3
+  },
+  {
+   "fecha": "2020-10-15",
+   "tipo": "cese_sin_nombramiento",
+   "entran": {
+    "n": 0,
+    "por_organo": {},
+    "fichas": [],
+    "decretos": []
+   },
+   "salen": {
+    "n": 1,
+    "por_organo": {
+     "Congreso": 1
+    },
+    "fichas": [
+     69
+    ],
+    "decretos": [
+     {
+      "ficha": 69,
+      "numero": "913/2020",
+      "boe_id": "BOE-A-2020-12363",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-12363",
+      "organo_fuente": "rd_boe",
+      "causa": "por renuncia al cargo aceptada por el Presidente del Tribunal"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 0
+  },
+  {
+   "fecha": "2021-11-17",
+   "tipo": "renovacion",
+   "entran": {
+    "n": 4,
+    "por_organo": {
+     "Congreso": 4
+    },
+    "fichas": [
+     91,
+     92,
+     93,
+     94
+    ],
+    "decretos": [
+     {
+      "ficha": 91,
+      "numero": "1034/2021",
+      "boe_id": "BOE-A-2021-18902",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18902",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 92,
+      "numero": "1033/2021",
+      "boe_id": "BOE-A-2021-18901",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18901",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 93,
+      "numero": "1035/2021",
+      "boe_id": "BOE-A-2021-18903",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18903",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 94,
+      "numero": "1036/2021",
+      "boe_id": "BOE-A-2021-18904",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18904",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 3,
+    "por_organo": {
+     "Congreso": 3
+    },
+    "fichas": [
+     67,
+     68,
+     70
+    ],
+    "decretos": [
+     {
+      "ficha": 67,
+      "numero": "1030/2021",
+      "boe_id": "BOE-A-2021-18898",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18898",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 68,
+      "numero": "1032/2021",
+      "boe_id": "BOE-A-2021-18900",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18900",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 70,
+      "numero": "1028/2021",
+      "boe_id": "BOE-A-2021-18896",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18896",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 4
+  },
+  {
+   "fecha": "2022-07-28",
+   "tipo": "cese_sin_nombramiento",
+   "entran": {
+    "n": 0,
+    "por_organo": {},
+    "fichas": [],
+    "decretos": []
+   },
+   "salen": {
+    "n": 1,
+    "por_organo": {
+     "Senado": 1
+    },
+    "fichas": [
+     85
+    ],
+    "decretos": [
+     {
+      "ficha": 85,
+      "numero": "661/2022",
+      "boe_id": "BOE-A-2022-12651",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12651",
+      "organo_fuente": "rd_boe",
+      "causa": "por renuncia al cargo aceptada por el Presidente del Tribunal"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 0
+  },
+  {
+   "fecha": "2022-12-30",
+   "tipo": "renovacion",
+   "entran": {
+    "n": 4,
+    "por_organo": {
+     "CGPJ": 2,
+     "Gobierno": 2
+    },
+    "fichas": [
+     97,
+     98,
+     99,
+     100
+    ],
+    "decretos": [
+     {
+      "ficha": 97,
+      "numero": "1092/2022",
+      "boe_id": "BOE-A-2022-24441",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24441",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 98,
+      "numero": "1093/2022",
+      "boe_id": "BOE-A-2022-24442",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24442",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 99,
+      "numero": "1094/2022",
+      "boe_id": "BOE-A-2022-24443",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24443",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     },
+     {
+      "ficha": 100,
+      "numero": "1095/2022",
+      "boe_id": "BOE-A-2022-24444",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24444",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 4,
+    "por_organo": {
+     "CGPJ": 2,
+     "Gobierno": 2
+    },
+    "fichas": [
+     64,
+     71,
+     72,
+     73
+    ],
+    "decretos": [
+     {
+      "ficha": 64,
+      "numero": "1091/2022",
+      "boe_id": "BOE-A-2022-24440",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24440",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 71,
+      "numero": "1090/2022",
+      "boe_id": "BOE-A-2022-24439",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24439",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 72,
+      "numero": "1088/2022",
+      "boe_id": "BOE-A-2022-24437",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24437",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     },
+     {
+      "ficha": 73,
+      "numero": "1086/2022",
+      "boe_id": "BOE-A-2022-24435",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24435",
+      "organo_fuente": "rd_boe",
+      "causa": "por expiración del plazo de nombramiento"
+     }
+    ]
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 4
+  },
+  {
+   "fecha": "2024-07-29",
+   "tipo": "nombramiento_individual",
+   "entran": {
+    "n": 1,
+    "por_organo": {
+     "Senado": 1
+    },
+    "fichas": [
+     107
+    ],
+    "decretos": [
+     {
+      "ficha": 107,
+      "numero": "757/2024",
+      "boe_id": "BOE-A-2024-15661",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-15661",
+      "organo_fuente": "rd_boe",
+      "causa": null
+     }
+    ]
+   },
+   "salen": {
+    "n": 0,
+    "por_organo": {},
+    "fichas": [],
+    "decretos": []
+   },
+   "reelegidos_mismo_dia": [],
+   "entran_nuevos": 1
+  }
+ ],
+ "salidas_sin_real_decreto": [
+  {
+   "ficha": 46,
+   "tipo": "fallecimiento",
+   "fecha": "2015-04-15",
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=46"
+  },
+  {
+   "ficha": 47,
+   "tipo": "fallecimiento",
+   "fecha": "2013-11-29",
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=47"
+  },
+  {
+   "ficha": 48,
+   "tipo": "renuncia",
+   "fecha": null,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=48"
+  }
+ ],
+ "en_cargo": {
+  "n": 12,
+  "por_organo": {
+   "CGPJ": 2,
+   "Congreso": 4,
+   "Gobierno": 2,
+   "Senado": 4
+  },
+  "fichas": [
+   74,
+   84,
+   86,
+   91,
+   92,
+   93,
+   94,
+   97,
+   98,
+   99,
+   100,
+   107
+  ]
+ },
+ "fichas_magistrado": 72,
+ "fichas_no_parseadas": {
+  "n": 43,
+  "por_motivo": {
+   "fiscal": [
+    76
+   ],
+   "inexistente": [
+    50,
+    51,
+    56,
+    57,
+    58,
+    61,
+    88,
+    89,
+    102,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ],
+   "personal_tribunal": [
+    52,
+    53,
+    54,
+    55,
+    59,
+    60,
+    62,
+    63,
+    87,
+    90,
+    103,
+    105,
+    106,
+    108
+   ],
+   "sin_datos": [
+    49,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    95,
+    96,
+    101,
+    104,
+    109
+   ]
+  }
+ },
+ "avisos": 11
+}

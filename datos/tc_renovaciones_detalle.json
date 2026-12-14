@@ -1,0 +1,4753 @@
+{
+ "nota": "Histórico agregado de renovaciones del Tribunal Constitucional desde 2010. Sin nombres: ficha = ListItemId de la web del Tribunal. Fechas de Real Decreto; duración de fecha de RD a fecha de RD (no es el tiempo exacto en el cargo).",
+ "fichas": [
+  {
+   "ficha": 1,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=1",
+   "cargos_ficha": [
+    "Vicepresidente (2004-2010)",
+    "Magistrado (1998-2010)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1998-12-16",
+     "evento_desde": "1-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=1",
+     "hasta": "2010-12-29",
+     "evento_hasta": "1-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-472",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "1-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 4396,
+     "anios_entre_fechas_rd": 12.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "2716/1998",
+     "fecha": "1998-12-16",
+     "id": "1-1",
+     "boe_id_enlace": null,
+     "ficha": 1,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=1",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "1471/2004",
+     "fecha": "2004-06-15",
+     "id": "1-2",
+     "boe_id_enlace": null,
+     "ficha": 1,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=1",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1780/2010",
+     "fecha": "2010-12-29",
+     "id": "1-3",
+     "boe_id_enlace": null,
+     "ficha": 1,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=1",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2011-472",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-472",
+     "fecha_publicacion": "2011-01-10",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "1783/2010",
+     "fecha": "2010-12-29",
+     "id": "1-4",
+     "boe_id_enlace": null,
+     "ficha": 1,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=1",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 2,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=2",
+   "cargos_ficha": [
+    "Magistrado (1998-2010)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1998-12-16",
+     "evento_desde": "2-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=2",
+     "hasta": "2010-12-29",
+     "evento_hasta": "2-2",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-471",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "2-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 4396,
+     "anios_entre_fechas_rd": 12.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "2714/1998",
+     "fecha": "1998-12-16",
+     "id": "2-1",
+     "boe_id_enlace": null,
+     "ficha": 2,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=2",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1779/2010",
+     "fecha": "2010-12-29",
+     "id": "2-2",
+     "boe_id_enlace": null,
+     "ficha": 2,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=2",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2011-471",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-471",
+     "fecha_publicacion": "2011-01-10",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    }
+   ]
+  },
+  {
+   "ficha": 3,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=3",
+   "cargos_ficha": [
+    "Magistrado (1995-1996) - Magistrado (2001-2012)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1995-04-07",
+     "evento_desde": "3-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=3",
+     "hasta": "1996-07-24",
+     "evento_hasta": "3-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=3",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "3-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 474,
+     "anios_entre_fechas_rd": 1.3
+    },
+    {
+     "desde": "2001-11-06",
+     "evento_desde": "3-3",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=3",
+     "hasta": "2012-07-20",
+     "evento_hasta": "3-4",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9778",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "3-m2",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3909,
+     "anios_entre_fechas_rd": 10.7
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "530/1995",
+     "fecha": "1995-04-07",
+     "id": "3-1",
+     "boe_id_enlace": null,
+     "ficha": 3,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=3",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1839/1996",
+     "fecha": "1996-07-24",
+     "id": "3-2",
+     "boe_id_enlace": null,
+     "ficha": 3,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=3",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1218/2001",
+     "fecha": "2001-11-06",
+     "id": "3-3",
+     "boe_id_enlace": null,
+     "ficha": 3,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=3",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1111/2012",
+     "fecha": "2012-07-20",
+     "id": "3-4",
+     "boe_id_enlace": null,
+     "ficha": 3,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=3",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2012-9778",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9778",
+     "fecha_publicacion": "2012-07-21",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    }
+   ]
+  },
+  {
+   "ficha": 4,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=4",
+   "cargos_ficha": [
+    "Magistrada (2001-2012)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2001-11-06",
+     "evento_desde": "4-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=4",
+     "hasta": "2012-07-20",
+     "evento_hasta": "4-2",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9780",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "4-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3909,
+     "anios_entre_fechas_rd": 10.7
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1221/2001",
+     "fecha": "2001-11-06",
+     "id": "4-1",
+     "boe_id_enlace": null,
+     "ficha": 4,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=4",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1113/2012",
+     "fecha": "2012-07-20",
+     "id": "4-2",
+     "boe_id_enlace": null,
+     "ficha": 4,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=4",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2012-9780",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9780",
+     "fecha_publicacion": "2012-07-21",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    }
+   ]
+  },
+  {
+   "ficha": 5,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=5",
+   "cargos_ficha": [
+    "Magistrado (2001-2008)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2001-11-06",
+     "evento_desde": "5-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=5",
+     "hasta": "2008-05-17",
+     "evento_hasta": "5-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=5",
+     "fin": "fallecimiento",
+     "id": "5-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2384,
+     "anios_entre_fechas_rd": 6.5
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1219/2001",
+     "fecha": "2001-11-06",
+     "id": "5-1",
+     "boe_id_enlace": null,
+     "ficha": 5,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=5",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "fallecimiento",
+     "cargo": "magistrado",
+     "numero": null,
+     "fecha": "2008-05-17",
+     "id": "5-2",
+     "boe_id_enlace": null,
+     "ficha": 5,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=5",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 6,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=6",
+   "cargos_ficha": [
+    "Vicepresidente (2011-2012)",
+    "Magistrado (2001-2012)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2001-11-06",
+     "evento_desde": "6-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=6",
+     "hasta": "2012-07-20",
+     "evento_hasta": "6-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9779",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "6-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3909,
+     "anios_entre_fechas_rd": 10.7
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1220/2001",
+     "fecha": "2001-11-06",
+     "id": "6-1",
+     "boe_id_enlace": null,
+     "ficha": 6,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=6",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "59/2011",
+     "fecha": "2011-01-21",
+     "id": "6-2",
+     "boe_id_enlace": null,
+     "ficha": 6,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=6",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1112/2012",
+     "fecha": "2012-07-20",
+     "id": "6-3",
+     "boe_id_enlace": null,
+     "ficha": 6,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=6",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2012-9779",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9779",
+     "fecha_publicacion": "2012-07-21",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "1114/2012",
+     "fecha": "2012-07-20",
+     "id": "6-4",
+     "boe_id_enlace": null,
+     "ficha": 6,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=6",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 7,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=7",
+   "cargos_ficha": [
+    "Magistrado (2002-2010)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2002-12-18",
+     "evento_desde": "7-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=7",
+     "hasta": "2010-12-29",
+     "evento_hasta": "7-2",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-473",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "7-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2933,
+     "anios_entre_fechas_rd": 8.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1372/2002",
+     "fecha": "2002-12-18",
+     "id": "7-1",
+     "boe_id_enlace": null,
+     "ficha": 7,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=7",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1781/2010",
+     "fecha": "2010-12-29",
+     "id": "7-2",
+     "boe_id_enlace": null,
+     "ficha": 7,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=7",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2011-473",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-473",
+     "fecha_publicacion": "2011-01-10",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    }
+   ]
+  },
+  {
+   "ficha": 8,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=8",
+   "cargos_ficha": [
+    "Vicepresidente (2012-2013)",
+    "Magistrado (2004-2013)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "2004-06-08",
+     "evento_desde": "8-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=8",
+     "hasta": "2013-06-12",
+     "evento_hasta": "8-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6326",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "8-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3291,
+     "anios_entre_fechas_rd": 9.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1406/2004",
+     "fecha": "2004-06-08",
+     "id": "8-1",
+     "boe_id_enlace": "BOE-A-2004-10674",
+     "ficha": 8,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=8",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "1139/2012",
+     "fecha": "2012-07-24",
+     "id": "8-2",
+     "boe_id_enlace": null,
+     "ficha": 8,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=8",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "417/2013",
+     "fecha": "2013-06-12",
+     "id": "8-3",
+     "boe_id_enlace": null,
+     "ficha": 8,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=8",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2013-6326",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6326",
+     "fecha_publicacion": "2013-06-13",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "420/2013",
+     "fecha": "2013-06-12",
+     "id": "8-4",
+     "boe_id_enlace": null,
+     "ficha": 8,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=8",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 9,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=9",
+   "cargos_ficha": [
+    "Presidente (2011-2013)",
+    "Magistrado (2004-2013)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "2004-06-08",
+     "evento_desde": "9-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=9",
+     "hasta": "2013-06-12",
+     "evento_hasta": "9-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6327",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "9-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3291,
+     "anios_entre_fechas_rd": 9.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1407/2004",
+     "fecha": "2004-06-08",
+     "id": "9-1",
+     "boe_id_enlace": "BOE-A-2004-10677",
+     "ficha": 9,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=9",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "58/2011",
+     "fecha": "2011-01-21",
+     "id": "9-2",
+     "boe_id_enlace": "BOE-A-2011-1234",
+     "ficha": 9,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=9",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "418/2013",
+     "fecha": "2013-06-12",
+     "id": "9-3",
+     "boe_id_enlace": null,
+     "ficha": 9,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=9",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2013-6327",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6327",
+     "fecha_publicacion": "2013-06-13",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "419/2013",
+     "fecha": "2013-06-12",
+     "id": "9-4",
+     "boe_id_enlace": null,
+     "ficha": 9,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=9",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 10,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=10",
+   "cargos_ficha": [
+    "Magistrado (2004-2013)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "2004-06-08",
+     "evento_desde": "10-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=10",
+     "hasta": "2013-06-12",
+     "evento_hasta": "10-2",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6324",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "10-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3291,
+     "anios_entre_fechas_rd": 9.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1404/2004",
+     "fecha": "2004-06-08",
+     "id": "10-1",
+     "boe_id_enlace": "BOE-A-2004-10672",
+     "ficha": 10,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=10",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "415/2013",
+     "fecha": "2013-06-12",
+     "id": "10-2",
+     "boe_id_enlace": null,
+     "ficha": 10,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=10",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2013-6324",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6324",
+     "fecha_publicacion": "2013-06-13",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    }
+   ]
+  },
+  {
+   "ficha": 11,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=11",
+   "cargos_ficha": [
+    "Magistrado (2004-2013)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "2004-06-08",
+     "evento_desde": "11-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=11",
+     "hasta": "2013-06-12",
+     "evento_hasta": "11-2",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6325",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "11-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3291,
+     "anios_entre_fechas_rd": 9.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1405/2004",
+     "fecha": "2004-06-08",
+     "id": "11-1",
+     "boe_id_enlace": "BOE-A-2004-10673",
+     "ficha": 11,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=11",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "416/2013",
+     "fecha": "2013-06-12",
+     "id": "11-2",
+     "boe_id_enlace": null,
+     "ficha": 11,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=11",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2013-6325",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6325",
+     "fecha_publicacion": "2013-06-13",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    }
+   ]
+  },
+  {
+   "ficha": 12,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=12",
+   "cargos_ficha": [
+    "Vicepresidente (1980-1986)",
+    "Magistrado (1980-1986)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "12-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=12",
+     "hasta": "1986-02-21",
+     "evento_hasta": "12-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=12",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "12-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2199,
+     "anios_entre_fechas_rd": 6.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "301/1980",
+     "fecha": "1980-02-14",
+     "id": "12-1",
+     "boe_id_enlace": null,
+     "ficha": 12,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=12",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "1323/1980",
+     "fecha": "1980-07-04",
+     "id": "12-2",
+     "boe_id_enlace": null,
+     "ficha": 12,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=12",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "355/1986",
+     "fecha": "1986-02-21",
+     "id": "12-3",
+     "boe_id_enlace": null,
+     "ficha": 12,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=12",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "360/1986",
+     "fecha": "1986-02-21",
+     "id": "12-4",
+     "boe_id_enlace": null,
+     "ficha": 12,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=12",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 13,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=13",
+   "cargos_ficha": [
+    "Vicepresidenta (1986-1989)",
+    "Magistrada (1980-1989)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "13-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=13",
+     "hasta": "1989-02-21",
+     "evento_hasta": "13-4",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=13",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "13-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3295,
+     "anios_entre_fechas_rd": 9.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "302/1980",
+     "fecha": "1980-02-14",
+     "id": "13-1",
+     "boe_id_enlace": null,
+     "ficha": 13,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=13",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "461/1986",
+     "fecha": "1986-03-04",
+     "id": "13-2",
+     "boe_id_enlace": null,
+     "ficha": 13,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=13",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "172/1989",
+     "fecha": "1989-02-21",
+     "id": "13-3",
+     "boe_id_enlace": null,
+     "ficha": 13,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=13",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "173/1989",
+     "fecha": "1989-02-21",
+     "id": "13-4",
+     "boe_id_enlace": null,
+     "ficha": 13,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=13",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 14,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=14",
+   "cargos_ficha": [
+    "Magistrado (1980-1986)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "14-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=14",
+     "hasta": "1986-02-21",
+     "evento_hasta": "14-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=14",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "14-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2199,
+     "anios_entre_fechas_rd": 6.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "303/1980",
+     "fecha": "1980-02-14",
+     "id": "14-1",
+     "boe_id_enlace": null,
+     "ficha": 14,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=14",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "353/1986",
+     "fecha": "1986-02-21",
+     "id": "14-2",
+     "boe_id_enlace": null,
+     "ficha": 14,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=14",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 15,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=15",
+   "cargos_ficha": [
+    "Magistrado (1980-1989)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "15-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=15",
+     "hasta": "1989-02-21",
+     "evento_hasta": "15-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=15",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "15-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3295,
+     "anios_entre_fechas_rd": 9.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "304/1980",
+     "fecha": "1980-02-14",
+     "id": "15-1",
+     "boe_id_enlace": null,
+     "ficha": 15,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=15",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "174/1989",
+     "fecha": "1989-02-21",
+     "id": "15-2",
+     "boe_id_enlace": null,
+     "ficha": 15,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=15",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 16,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=16",
+   "cargos_ficha": [
+    "Presidente (1980-1986)",
+    "Magistrado (1980-1986)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "16-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=16",
+     "hasta": "1986-02-21",
+     "evento_hasta": "16-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=16",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "16-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2199,
+     "anios_entre_fechas_rd": 6.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "305/1980",
+     "fecha": "1980-02-14",
+     "id": "16-1",
+     "boe_id_enlace": null,
+     "ficha": 16,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=16",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "1322/1980",
+     "fecha": "1980-07-04",
+     "id": "16-2",
+     "boe_id_enlace": null,
+     "ficha": 16,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=16",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "354/1986",
+     "fecha": "1986-02-21",
+     "id": "16-3",
+     "boe_id_enlace": null,
+     "ficha": 16,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=16",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "359/1986",
+     "fecha": "1986-02-21",
+     "id": "16-4",
+     "boe_id_enlace": null,
+     "ficha": 16,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=16",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 17,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=17",
+   "cargos_ficha": [
+    "Magistrado (1980-1986)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "17-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=17",
+     "hasta": "1986-02-21",
+     "evento_hasta": "17-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=17",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "17-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2199,
+     "anios_entre_fechas_rd": 6.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "306/1980",
+     "fecha": "1980-02-14",
+     "id": "17-1",
+     "boe_id_enlace": null,
+     "ficha": 17,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=17",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "356/1986",
+     "fecha": "1986-02-21",
+     "id": "17-2",
+     "boe_id_enlace": null,
+     "ficha": 17,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=17",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 18,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=18",
+   "cargos_ficha": [
+    "Magistrado (1980-1989)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "18-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=18",
+     "hasta": "1989-02-21",
+     "evento_hasta": "18-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=18",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "18-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3295,
+     "anios_entre_fechas_rd": 9.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "307/1980",
+     "fecha": "1980-02-14",
+     "id": "18-1",
+     "boe_id_enlace": null,
+     "ficha": 18,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=18",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "175/1989",
+     "fecha": "1989-02-21",
+     "id": "18-2",
+     "boe_id_enlace": null,
+     "ficha": 18,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=18",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 19,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=19",
+   "cargos_ficha": [
+    "Magistrado (1980-1980)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "19-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=19",
+     "hasta": null,
+     "evento_hasta": "19-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=19",
+     "fin": "renuncia",
+     "id": "19-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "306/1980",
+     "fecha": "1980-02-14",
+     "id": "19-1",
+     "boe_id_enlace": null,
+     "ficha": 19,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=19",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "renuncia",
+     "cargo": "magistrado",
+     "numero": null,
+     "fecha": null,
+     "id": "19-2",
+     "boe_id_enlace": null,
+     "ficha": 19,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=19",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 20,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=20",
+   "cargos_ficha": [
+    "Vicepresidente (1989-1992)",
+    "Magistrado (1980-1992)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "20-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=20",
+     "hasta": "1992-07-02",
+     "evento_hasta": "20-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=20",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "20-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 4522,
+     "anios_entre_fechas_rd": 12.4
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "309/1980",
+     "fecha": "1980-02-14",
+     "id": "20-1",
+     "boe_id_enlace": null,
+     "ficha": 20,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=20",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "221/1989",
+     "fecha": "1989-03-06",
+     "id": "20-2",
+     "boe_id_enlace": null,
+     "ficha": 20,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=20",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "810/1992",
+     "fecha": "1992-07-02",
+     "id": "20-3",
+     "boe_id_enlace": null,
+     "ficha": 20,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=20",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "815/1992",
+     "fecha": "1992-07-02",
+     "id": "20-4",
+     "boe_id_enlace": null,
+     "ficha": 20,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=20",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 21,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=21",
+   "cargos_ficha": [
+    "Presidente (1986-1992)",
+    "Magistrado (1980-1992)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1980-02-14",
+     "evento_desde": "21-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=21",
+     "hasta": "1992-07-02",
+     "evento_hasta": "21-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=21",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "21-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 4522,
+     "anios_entre_fechas_rd": 12.4
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "310/1980",
+     "fecha": "1980-02-14",
+     "id": "21-1",
+     "boe_id_enlace": null,
+     "ficha": 21,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=21",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "460/1986",
+     "fecha": "1986-03-04",
+     "id": "21-2",
+     "boe_id_enlace": null,
+     "ficha": 21,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=21",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "809/1992",
+     "fecha": "1992-07-02",
+     "id": "21-3",
+     "boe_id_enlace": null,
+     "ficha": 21,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=21",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "814/1992",
+     "fecha": "1992-07-02",
+     "id": "21-4",
+     "boe_id_enlace": null,
+     "ficha": 21,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=21",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 22,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=22",
+   "cargos_ficha": [
+    "Magistrado (1980-1986)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1980-11-07",
+     "evento_desde": "22-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=22",
+     "hasta": "1986-02-21",
+     "evento_hasta": "22-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=22",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "22-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1932,
+     "anios_entre_fechas_rd": 5.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "2514/1980",
+     "fecha": "1980-11-07",
+     "id": "22-1",
+     "boe_id_enlace": null,
+     "ficha": 22,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=22",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "357/1986",
+     "fecha": "1986-02-21",
+     "id": "22-2",
+     "boe_id_enlace": null,
+     "ficha": 22,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=22",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 23,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=23",
+   "cargos_ficha": [
+    "Magistrado (1980-1982)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1980-11-07",
+     "evento_desde": "23-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=23",
+     "hasta": "1982-12-09",
+     "evento_hasta": "23-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=23",
+     "fin": "fallecimiento",
+     "id": "23-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 762,
+     "anios_entre_fechas_rd": 2.1
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "2515/1980",
+     "fecha": "1980-11-07",
+     "id": "23-1",
+     "boe_id_enlace": null,
+     "ficha": 23,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=23",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "fallecimiento",
+     "cargo": "magistrado",
+     "numero": null,
+     "fecha": "1982-12-09",
+     "id": "23-2",
+     "boe_id_enlace": null,
+     "ficha": 23,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=23",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 24,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=24",
+   "cargos_ficha": [
+    "Magistrado (1981-1990)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1981-01-09",
+     "evento_desde": "24-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=24",
+     "hasta": "1990-06-28",
+     "evento_hasta": "24-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=24",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "24-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3457,
+     "anios_entre_fechas_rd": 9.5
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "52/1981",
+     "fecha": "1981-01-09",
+     "id": "24-1",
+     "boe_id_enlace": null,
+     "ficha": 24,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=24",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "849/1990",
+     "fecha": "1990-06-28",
+     "id": "24-2",
+     "boe_id_enlace": null,
+     "ficha": 24,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=24",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 25,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=25",
+   "cargos_ficha": [
+    "Magistrado (1983-1986)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1983-01-15",
+     "evento_desde": "25-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=25",
+     "hasta": "1986-02-21",
+     "evento_hasta": "25-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=25",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "25-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1133,
+     "anios_entre_fechas_rd": 3.1
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "59/1983",
+     "fecha": "1983-01-15",
+     "id": "25-1",
+     "boe_id_enlace": null,
+     "ficha": 25,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=25",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "358/1986",
+     "fecha": "1986-02-21",
+     "id": "25-2",
+     "boe_id_enlace": null,
+     "ficha": 25,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=25",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 26,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=26",
+   "cargos_ficha": [
+    "Magistrado (1986-1992)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1986-02-21",
+     "evento_desde": "26-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=26",
+     "hasta": "1992-07-02",
+     "evento_hasta": "26-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=26",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "26-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2323,
+     "anios_entre_fechas_rd": 6.4
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "361/1986",
+     "fecha": "1986-02-21",
+     "id": "26-1",
+     "boe_id_enlace": null,
+     "ficha": 26,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=26",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "811/1992",
+     "fecha": "1992-07-02",
+     "id": "26-2",
+     "boe_id_enlace": null,
+     "ficha": 26,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=26",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 27,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=27",
+   "cargos_ficha": [
+    "Magistrado (1986-1998)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1986-02-21",
+     "evento_desde": "27-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=27",
+     "hasta": "1998-12-16",
+     "evento_hasta": "27-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=27",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "27-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 4681,
+     "anios_entre_fechas_rd": 12.8
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "362/1986",
+     "fecha": "1986-02-21",
+     "id": "27-1",
+     "boe_id_enlace": null,
+     "ficha": 27,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=27",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "2709/1998",
+     "fecha": "1998-12-16",
+     "id": "27-2",
+     "boe_id_enlace": null,
+     "ficha": 27,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=27",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 28,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=28",
+   "cargos_ficha": [
+    "Vicepresidente (1992-1995)",
+    "Magistrado (1986-1995)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "1986-02-21",
+     "evento_desde": "28-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=28",
+     "hasta": "1995-04-07",
+     "evento_hasta": "28-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=28",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "28-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3332,
+     "anios_entre_fechas_rd": 9.1
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "363/1986",
+     "fecha": "1986-02-21",
+     "id": "28-1",
+     "boe_id_enlace": null,
+     "ficha": 28,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=28",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "907/1992",
+     "fecha": "1992-07-15",
+     "id": "28-2",
+     "boe_id_enlace": null,
+     "ficha": 28,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=28",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "523/1995",
+     "fecha": "1995-04-07",
+     "id": "28-3",
+     "boe_id_enlace": null,
+     "ficha": 28,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=28",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "527/1995",
+     "fecha": "1995-04-07",
+     "id": "28-4",
+     "boe_id_enlace": null,
+     "ficha": 28,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=28",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 29,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=29",
+   "cargos_ficha": [
+    "Presidente (1992-1995)",
+    "Magistrado (1986-1995)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "1986-02-21",
+     "evento_desde": "29-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=29",
+     "hasta": "1995-04-07",
+     "evento_hasta": "29-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=29",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "29-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3332,
+     "anios_entre_fechas_rd": 9.1
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "364/1986",
+     "fecha": "1986-02-21",
+     "id": "29-1",
+     "boe_id_enlace": null,
+     "ficha": 29,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=29",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "906/1992",
+     "fecha": "1992-07-15",
+     "id": "29-2",
+     "boe_id_enlace": null,
+     "ficha": 29,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=29",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "522/1995",
+     "fecha": "1995-04-07",
+     "id": "29-3",
+     "boe_id_enlace": null,
+     "ficha": 29,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=29",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "526/1995",
+     "fecha": "1995-04-07",
+     "id": "29-4",
+     "boe_id_enlace": null,
+     "ficha": 29,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=29",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 30,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=30",
+   "cargos_ficha": [
+    "Magistrado (1986-1995)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1986-02-21",
+     "evento_desde": "30-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=30",
+     "hasta": "1995-04-07",
+     "evento_hasta": "30-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=30",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "30-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3332,
+     "anios_entre_fechas_rd": 9.1
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "365/1986",
+     "fecha": "1986-02-21",
+     "id": "30-1",
+     "boe_id_enlace": null,
+     "ficha": 30,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=30",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "525/1995",
+     "fecha": "1995-04-07",
+     "id": "30-2",
+     "boe_id_enlace": null,
+     "ficha": 30,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=30",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 31,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=31",
+   "cargos_ficha": [
+    "Magistrado (1986-1995)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1986-02-21",
+     "evento_desde": "31-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=31",
+     "hasta": "1995-04-07",
+     "evento_hasta": "31-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=31",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "31-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3332,
+     "anios_entre_fechas_rd": 9.1
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "366/1986",
+     "fecha": "1986-02-21",
+     "id": "31-1",
+     "boe_id_enlace": null,
+     "ficha": 31,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=31",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "524/1995",
+     "fecha": "1995-04-07",
+     "id": "31-2",
+     "boe_id_enlace": null,
+     "ficha": 31,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=31",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 32,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=32",
+   "cargos_ficha": [
+    "Magistrado (1989-1992)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1989-02-21",
+     "evento_desde": "32-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=32",
+     "hasta": "1992-07-02",
+     "evento_hasta": "32-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=32",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "32-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1227,
+     "anios_entre_fechas_rd": 3.4
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "177/1989",
+     "fecha": "1989-02-21",
+     "id": "32-1",
+     "boe_id_enlace": null,
+     "ficha": 32,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=32",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "813/1992",
+     "fecha": "1992-07-02",
+     "id": "32-2",
+     "boe_id_enlace": null,
+     "ficha": 32,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=32",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 33,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=33",
+   "cargos_ficha": [
+    "Magistrado (1989-1998)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1989-02-21",
+     "evento_desde": "33-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=33",
+     "hasta": "1998-12-16",
+     "evento_hasta": "33-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=33",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "33-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3585,
+     "anios_entre_fechas_rd": 9.8
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "178/1989",
+     "fecha": "1989-02-21",
+     "id": "33-1",
+     "boe_id_enlace": null,
+     "ficha": 33,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=33",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "2710/1998",
+     "fecha": "1998-12-16",
+     "id": "33-2",
+     "boe_id_enlace": null,
+     "ficha": 33,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=33",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 34,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=34",
+   "cargos_ficha": [
+    "Presidente (1995-1998)",
+    "Magistrado (1989-1998)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1989-02-21",
+     "evento_desde": "34-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=34",
+     "hasta": "1998-12-16",
+     "evento_hasta": "34-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=34",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "34-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3585,
+     "anios_entre_fechas_rd": 9.8
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "179/1989",
+     "fecha": "1989-02-21",
+     "id": "34-1",
+     "boe_id_enlace": null,
+     "ficha": 34,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=34",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "612/1995",
+     "fecha": "1995-04-21",
+     "id": "34-2",
+     "boe_id_enlace": null,
+     "ficha": 34,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=34",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "2707/1998",
+     "fecha": "1998-12-16",
+     "id": "34-3",
+     "boe_id_enlace": null,
+     "ficha": 34,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=34",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "2711/1998",
+     "fecha": "1998-12-16",
+     "id": "34-4",
+     "boe_id_enlace": null,
+     "ficha": 34,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=34",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 35,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+   "cargos_ficha": [
+    "Vicepresidente (1995-1998)",
+    "Magistrado (1990-1998)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1990-06-28",
+     "evento_desde": "35-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "hasta": "1992-07-02",
+     "evento_hasta": "35-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "35-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 735,
+     "anios_entre_fechas_rd": 2.0
+    },
+    {
+     "desde": "1992-07-02",
+     "evento_desde": "35-3",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "hasta": "1998-12-16",
+     "evento_hasta": "35-5",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "35-m2",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2358,
+     "anios_entre_fechas_rd": 6.5
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "850/1990",
+     "fecha": "1990-06-28",
+     "id": "35-1",
+     "boe_id_enlace": null,
+     "ficha": 35,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "812/1992",
+     "fecha": "1992-07-02",
+     "id": "35-2",
+     "boe_id_enlace": null,
+     "ficha": 35,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "820/1992",
+     "fecha": "1992-07-02",
+     "id": "35-3",
+     "boe_id_enlace": null,
+     "ficha": 35,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "613/1995",
+     "fecha": "1995-04-21",
+     "id": "35-4",
+     "boe_id_enlace": null,
+     "ficha": 35,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "2708/1998",
+     "fecha": "1998-12-16",
+     "id": "35-5",
+     "boe_id_enlace": null,
+     "ficha": 35,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "2712/1998",
+     "fecha": "1998-12-16",
+     "id": "35-6",
+     "boe_id_enlace": null,
+     "ficha": 35,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=35",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 36,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=36",
+   "cargos_ficha": [
+    "Presidente (1998-2001)",
+    "Magistrado (1992-2001)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1992-07-02",
+     "evento_desde": "36-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=36",
+     "hasta": "2001-11-06",
+     "evento_hasta": "36-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=36",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "36-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3414,
+     "anios_entre_fechas_rd": 9.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "816/1992",
+     "fecha": "1992-07-02",
+     "id": "36-1",
+     "boe_id_enlace": null,
+     "ficha": 36,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=36",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "2808/1998",
+     "fecha": "1998-12-21",
+     "id": "36-2",
+     "boe_id_enlace": null,
+     "ficha": 36,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=36",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1212/2001",
+     "fecha": "2001-11-06",
+     "id": "36-3",
+     "boe_id_enlace": null,
+     "ficha": 36,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=36",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "1216/2001",
+     "fecha": "2001-11-06",
+     "id": "36-4",
+     "boe_id_enlace": null,
+     "ficha": 36,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=36",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 37,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=37",
+   "cargos_ficha": [
+    "Magistrado (1992-2001)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1992-07-02",
+     "evento_desde": "37-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=37",
+     "hasta": "2001-11-06",
+     "evento_hasta": "37-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=37",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "37-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3414,
+     "anios_entre_fechas_rd": 9.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "817/1992",
+     "fecha": "1992-07-02",
+     "id": "37-1",
+     "boe_id_enlace": null,
+     "ficha": 37,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=37",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1213/2001",
+     "fecha": "2001-11-06",
+     "id": "37-2",
+     "boe_id_enlace": null,
+     "ficha": 37,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=37",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 38,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=38",
+   "cargos_ficha": [
+    "Magistrado (1992-2001)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1992-07-02",
+     "evento_desde": "38-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=38",
+     "hasta": "2001-11-06",
+     "evento_hasta": "38-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=38",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "38-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3414,
+     "anios_entre_fechas_rd": 9.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "818/1992",
+     "fecha": "1992-07-02",
+     "id": "38-1",
+     "boe_id_enlace": null,
+     "ficha": 38,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=38",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1214/2001",
+     "fecha": "2001-11-06",
+     "id": "38-2",
+     "boe_id_enlace": null,
+     "ficha": 38,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=38",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 39,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=39",
+   "cargos_ficha": [
+    "Vicepresidente (1998-2001)",
+    "Magistrado (1992-2001)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "1992-07-02",
+     "evento_desde": "39-2",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=39",
+     "hasta": "2001-11-06",
+     "evento_hasta": "39-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=39",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "39-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3414,
+     "anios_entre_fechas_rd": 9.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "2809/1998",
+     "fecha": "1998-12-22",
+     "id": "39-1",
+     "boe_id_enlace": null,
+     "ficha": 39,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=39",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "819/1992",
+     "fecha": "1992-07-02",
+     "id": "39-2",
+     "boe_id_enlace": null,
+     "ficha": 39,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=39",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1215/2001",
+     "fecha": "2001-11-06",
+     "id": "39-3",
+     "boe_id_enlace": null,
+     "ficha": 39,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=39",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "1217/2001",
+     "fecha": "2001-11-06",
+     "id": "39-4",
+     "boe_id_enlace": null,
+     "ficha": 39,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=39",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 40,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=40",
+   "cargos_ficha": [
+    "Magistrado (1995-1998)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1995-04-07",
+     "evento_desde": "40-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=40",
+     "hasta": "1998-05-16",
+     "evento_hasta": "40-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=40",
+     "fin": "fallecimiento",
+     "id": "40-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1135,
+     "anios_entre_fechas_rd": 3.1
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "531/1995",
+     "fecha": "1995-04-07",
+     "id": "40-1",
+     "boe_id_enlace": null,
+     "ficha": 40,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=40",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "fallecimiento",
+     "cargo": "magistrado",
+     "numero": null,
+     "fecha": "1998-05-16",
+     "id": "40-2",
+     "boe_id_enlace": null,
+     "ficha": 40,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=40",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 41,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=41",
+   "cargos_ficha": [
+    "Presidente (2001-2004)",
+    "Magistrado (1995-2004)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "1995-04-07",
+     "evento_desde": "41-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=41",
+     "hasta": "2004-06-08",
+     "evento_hasta": "41-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=41",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "41-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3350,
+     "anios_entre_fechas_rd": 9.2
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "528/1995",
+     "fecha": "1995-04-07",
+     "id": "41-1",
+     "boe_id_enlace": null,
+     "ficha": 41,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=41",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "1244/2001",
+     "fecha": "2001-12-13",
+     "id": "41-2",
+     "boe_id_enlace": null,
+     "ficha": 41,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=41",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1398/2004",
+     "fecha": "2004-06-08",
+     "id": "41-3",
+     "boe_id_enlace": null,
+     "ficha": 41,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=41",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "1402/2004",
+     "fecha": "2004-06-08",
+     "id": "41-4",
+     "boe_id_enlace": null,
+     "ficha": 41,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=41",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 42,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=42",
+   "cargos_ficha": [
+    "Vicepresidente (2001-2004)",
+    "Magistrado (1995-2004)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "1995-04-07",
+     "evento_desde": "42-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=42",
+     "hasta": "2004-06-08",
+     "evento_hasta": "42-3",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=42",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "42-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3350,
+     "anios_entre_fechas_rd": 9.2
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "529/1995",
+     "fecha": "1995-04-07",
+     "id": "42-1",
+     "boe_id_enlace": null,
+     "ficha": 42,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=42",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "1245/2001",
+     "fecha": "2001-11-13",
+     "id": "42-2",
+     "boe_id_enlace": null,
+     "ficha": 42,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=42",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1399/2004",
+     "fecha": "2004-06-08",
+     "id": "42-3",
+     "boe_id_enlace": null,
+     "ficha": 42,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=42",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "1403/2004",
+     "fecha": "2004-06-08",
+     "id": "42-4",
+     "boe_id_enlace": null,
+     "ficha": 42,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=42",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 43,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=43",
+   "cargos_ficha": [
+    "Magistrado (1996-2004)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1996-09-13",
+     "evento_desde": "43-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=43",
+     "hasta": "2004-06-08",
+     "evento_hasta": "43-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=43",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "43-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2825,
+     "anios_entre_fechas_rd": 7.7
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "2064/1996",
+     "fecha": "1996-09-13",
+     "id": "43-1",
+     "boe_id_enlace": null,
+     "ficha": 43,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=43",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1400/2004",
+     "fecha": "2004-06-08",
+     "id": "43-2",
+     "boe_id_enlace": null,
+     "ficha": 43,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=43",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 44,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=44",
+   "cargos_ficha": [
+    "Magistrado (1998-2002)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1998-12-16",
+     "evento_desde": "44-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=44",
+     "hasta": "2002-12-09",
+     "evento_hasta": "44-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=44",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "44-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1454,
+     "anios_entre_fechas_rd": 4.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "2715/1998",
+     "fecha": "1998-12-16",
+     "id": "44-1",
+     "boe_id_enlace": null,
+     "ficha": 44,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=44",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1316/2002",
+     "fecha": "2002-12-09",
+     "id": "44-2",
+     "boe_id_enlace": null,
+     "ficha": 44,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=44",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 45,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=45",
+   "cargos_ficha": [
+    "Magistrado (1998-2004)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "1998-10-06",
+     "evento_desde": "45-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=45",
+     "hasta": "2004-06-08",
+     "evento_hasta": "45-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=45",
+     "fin": "cese_rd",
+     "causa_cese": null,
+     "id": "45-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2072,
+     "anios_entre_fechas_rd": 5.7
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "2166/1998",
+     "fecha": "1998-10-06",
+     "id": "45-1",
+     "boe_id_enlace": null,
+     "ficha": 45,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=45",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1401/2004",
+     "fecha": "2004-06-08",
+     "id": "45-2",
+     "boe_id_enlace": null,
+     "ficha": 45,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=45",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 46,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=46",
+   "cargos_ficha": [
+    "Magistrado (2010-2015)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2010-12-29",
+     "evento_desde": "46-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-478",
+     "hasta": "2015-04-15",
+     "evento_hasta": "46-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=46",
+     "fin": "fallecimiento",
+     "id": "46-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1568,
+     "anios_entre_fechas_rd": 4.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1786/2010",
+     "fecha": "2010-12-29",
+     "id": "46-1",
+     "boe_id_enlace": null,
+     "ficha": 46,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=46",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2011-478",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-478",
+     "fecha_publicacion": "2011-01-10",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    },
+    {
+     "tipo": "fallecimiento",
+     "cargo": "magistrado",
+     "numero": null,
+     "fecha": "2015-04-15",
+     "id": "46-2",
+     "boe_id_enlace": null,
+     "ficha": 46,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=46",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 47,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=47",
+   "cargos_ficha": [
+    "Magistrado (2011-2013)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2010-12-29",
+     "evento_desde": "47-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-477",
+     "hasta": "2013-11-29",
+     "evento_hasta": "47-2",
+     "url_hasta": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=47",
+     "fin": "fallecimiento",
+     "id": "47-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1066,
+     "anios_entre_fechas_rd": 2.9
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1785/2010",
+     "fecha": "2010-12-29",
+     "id": "47-1",
+     "boe_id_enlace": "BOE-A-2011-477",
+     "ficha": 47,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=47",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2011-477",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-477",
+     "fecha_publicacion": "2011-01-10",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    },
+    {
+     "tipo": "fallecimiento",
+     "cargo": "magistrado",
+     "numero": null,
+     "fecha": "2013-11-29",
+     "id": "47-2",
+     "boe_id_enlace": null,
+     "ficha": 47,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=47",
+     "organo_proponente": null,
+     "fuente_organo": null
+    }
+   ]
+  },
+  {
+   "ficha": 48,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=48",
+   "cargos_ficha": [
+    "Magistrado (2013-2014)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "2013-06-12",
+     "evento_desde": "48-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6331",
+     "hasta": "2014-07-08",
+     "evento_hasta": "48-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7197",
+     "fin": "cese_rd",
+     "causa_cese": "por renuncia al cargo",
+     "salidas_sin_rd": [
+      {
+       "tipo": "renuncia",
+       "fecha": null,
+       "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=48"
+      }
+     ],
+     "id": "48-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 391,
+     "anios_entre_fechas_rd": 1.1
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "422/2013",
+     "fecha": "2013-06-12",
+     "id": "48-1",
+     "boe_id_enlace": null,
+     "ficha": 48,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=48",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2013-6331",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6331",
+     "fecha_publicacion": "2013-06-13",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Gobierno,",
+     "causa": null
+    },
+    {
+     "tipo": "renuncia",
+     "cargo": "magistrado",
+     "numero": null,
+     "fecha": null,
+     "id": "48-2",
+     "boe_id_enlace": null,
+     "ficha": 48,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=48",
+     "organo_proponente": null,
+     "fuente_organo": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "588/2014",
+     "fecha": "2014-07-08",
+     "id": "48-3",
+     "boe_id_enlace": "BOE-A-2014-7197",
+     "ficha": 48,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=48",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2014-7197",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7197",
+     "fecha_publicacion": "2014-07-09",
+     "formula": "De conformidad con lo dispuesto en el artículo 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por renuncia al cargo,",
+     "causa": "por renuncia al cargo"
+    }
+   ]
+  },
+  {
+   "ficha": 64,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=64",
+   "cargos_ficha": [
+    "Magistrado (2014-2022)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "2014-07-08",
+     "evento_desde": "64-2",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7198",
+     "hasta": "2022-12-30",
+     "evento_hasta": "64-1",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24440",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "64-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3097,
+     "anios_entre_fechas_rd": 8.5
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1091/2022",
+     "fecha": "2022-12-30",
+     "id": "64-1",
+     "boe_id_enlace": null,
+     "ficha": 64,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=64",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-24440",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24440",
+     "fecha_publicacion": "2022-12-31",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "589/2014",
+     "fecha": "2014-07-08",
+     "id": "64-2",
+     "boe_id_enlace": "BOE-A-2014-7198",
+     "ficha": 64,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=64",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2014-7198",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7198",
+     "fecha_publicacion": "2014-07-09",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Gobierno,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 65,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=65",
+   "cargos_ficha": [
+    "Presidente (2013-2017)",
+    "Magistrado (2010-2017)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2010-12-29",
+     "evento_desde": "65-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-479",
+     "hasta": "2017-03-10",
+     "evento_hasta": "65-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2627",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "65-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2263,
+     "anios_entre_fechas_rd": 6.2
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1787/2010",
+     "fecha": "2010-12-29",
+     "id": "65-1",
+     "boe_id_enlace": null,
+     "ficha": 65,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=65",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2011-479",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-479",
+     "fecha_publicacion": "2011-01-10",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "473/2013",
+     "fecha": "2013-06-19",
+     "id": "65-2",
+     "boe_id_enlace": null,
+     "ficha": 65,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=65",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "255/2017",
+     "fecha": "2017-03-10",
+     "id": "65-3",
+     "boe_id_enlace": null,
+     "ficha": 65,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=65",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2017-2627",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2627",
+     "fecha_publicacion": "2017-03-11",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "256/2017",
+     "fecha": "2017-03-10",
+     "id": "65-4",
+     "boe_id_enlace": null,
+     "ficha": 65,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=65",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 66,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=66",
+   "cargos_ficha": [
+    "Vicepresidenta (2013-2017)",
+    "Magistrada (2010-2017)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2010-12-29",
+     "evento_desde": "66-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-476",
+     "hasta": "2017-03-10",
+     "evento_hasta": "66-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2629",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "66-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 2263,
+     "anios_entre_fechas_rd": 6.2
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1784/2010",
+     "fecha": "2010-12-29",
+     "id": "66-1",
+     "boe_id_enlace": "BOE-A-2011-476",
+     "ficha": 66,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=66",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2011-476",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-476",
+     "fecha_publicacion": "2011-01-10",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "474/2013",
+     "fecha": "2013-06-19",
+     "id": "66-2",
+     "boe_id_enlace": null,
+     "ficha": 66,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=66",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "257/2017",
+     "fecha": "2017-03-10",
+     "id": "66-3",
+     "boe_id_enlace": null,
+     "ficha": 66,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=66",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2017-2629",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2629",
+     "fecha_publicacion": "2017-03-11",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "258/2017",
+     "fecha": "2017-03-10",
+     "id": "66-4",
+     "boe_id_enlace": null,
+     "ficha": 66,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=66",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 67,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=67",
+   "cargos_ficha": [],
+   "organo_cabecera": null,
+   "mandatos": [
+    {
+     "desde": "2012-07-20",
+     "evento_desde": "67-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9784",
+     "hasta": "2021-11-17",
+     "evento_hasta": "67-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18898",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "67-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3407,
+     "anios_entre_fechas_rd": 9.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1117/2012",
+     "fecha": "2012-07-20",
+     "id": "67-1",
+     "boe_id_enlace": null,
+     "ficha": 67,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=67",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2012-9784",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9784",
+     "fecha_publicacion": "2012-07-21",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica del Tribunal Constitucional, y a propuesta del Congreso de los Diputados,",
+     "causa": null
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "282/2017",
+     "fecha": "2017-03-22",
+     "id": "67-2",
+     "boe_id_enlace": null,
+     "ficha": 67,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=67",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1030/2021",
+     "fecha": "2021-11-17",
+     "id": "67-3",
+     "boe_id_enlace": null,
+     "ficha": 67,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=67",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2021-18898",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18898",
+     "fecha_publicacion": "2021-11-18",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "1031/2021",
+     "fecha": "2021-11-17",
+     "id": "67-4",
+     "boe_id_enlace": null,
+     "ficha": 67,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=67",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 68,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=68",
+   "cargos_ficha": [
+    "Magistrado (2012-2021)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2012-07-20",
+     "evento_desde": "68-2",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9783",
+     "hasta": "2021-11-17",
+     "evento_hasta": "68-1",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18900",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "68-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3407,
+     "anios_entre_fechas_rd": 9.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1032/2021",
+     "fecha": "2021-11-17",
+     "id": "68-1",
+     "boe_id_enlace": null,
+     "ficha": 68,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=68",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2021-18900",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18900",
+     "fecha_publicacion": "2021-11-18",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1116/2012",
+     "fecha": "2012-07-20",
+     "id": "68-2",
+     "boe_id_enlace": null,
+     "ficha": 68,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=68",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2012-9783",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9783",
+     "fecha_publicacion": "2012-07-21",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Congreso de los Diputados,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 69,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=69",
+   "cargos_ficha": [
+    "Magistrado (2012-2020)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2012-07-20",
+     "evento_desde": "69-2",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9785",
+     "hasta": "2020-10-15",
+     "evento_hasta": "69-1",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-12363",
+     "fin": "cese_rd",
+     "causa_cese": "por renuncia al cargo aceptada por el Presidente del Tribunal",
+     "id": "69-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3009,
+     "anios_entre_fechas_rd": 8.2
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "913/2020",
+     "fecha": "2020-10-15",
+     "id": "69-1",
+     "boe_id_enlace": "BOE-A-2020-12363",
+     "ficha": 69,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=69",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2020-12363",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-12363",
+     "fecha_publicacion": "2020-10-16",
+     "formula": "De conformidad con lo dispuesto en el artículo 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por renuncia al cargo aceptada por el Presidente del Tribunal,",
+     "causa": "por renuncia al cargo aceptada por el Presidente del Tribunal"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1118/2012",
+     "fecha": "2012-07-20",
+     "id": "69-2",
+     "boe_id_enlace": null,
+     "ficha": 69,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=69",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2012-9785",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9785",
+     "fecha_publicacion": "2012-07-21",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica del Tribunal Constitucional, y a propuesta del Congreso de los Diputados,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 70,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=70",
+   "cargos_ficha": [
+    "Presidente (2017-2021)",
+    "Magistrado (2012-2021)"
+   ],
+   "organo_cabecera": null,
+   "mandatos": [
+    {
+     "desde": "2012-07-20",
+     "evento_desde": "70-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9782",
+     "hasta": "2021-11-17",
+     "evento_hasta": "70-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18896",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "70-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3407,
+     "anios_entre_fechas_rd": 9.3
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1115/2012",
+     "fecha": "2012-07-20",
+     "id": "70-1",
+     "boe_id_enlace": null,
+     "ficha": 70,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=70",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2012-9782",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9782",
+     "fecha_publicacion": "2012-07-21",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Congreso de los Diputados,",
+     "causa": null
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "281/2017",
+     "fecha": "2017-03-22",
+     "id": "70-2",
+     "boe_id_enlace": null,
+     "ficha": 70,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=70",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1028/2021",
+     "fecha": "2021-11-17",
+     "id": "70-3",
+     "boe_id_enlace": null,
+     "ficha": 70,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=70",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2021-18896",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18896",
+     "fecha_publicacion": "2021-11-18",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "1029/2021",
+     "fecha": "2021-11-17",
+     "id": "70-4",
+     "boe_id_enlace": null,
+     "ficha": 70,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=70",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 71,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=71",
+   "cargos_ficha": [
+    "Magistrado (2013-2022)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "2013-06-12",
+     "evento_desde": "71-2",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6333",
+     "hasta": "2022-12-30",
+     "evento_hasta": "71-1",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24439",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "71-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3488,
+     "anios_entre_fechas_rd": 9.5
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1090/2022",
+     "fecha": "2022-12-30",
+     "id": "71-1",
+     "boe_id_enlace": null,
+     "ficha": 71,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=71",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-24439",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24439",
+     "fecha_publicacion": "2022-12-31",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "424/2013",
+     "fecha": "2013-06-12",
+     "id": "71-2",
+     "boe_id_enlace": null,
+     "ficha": 71,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=71",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2013-6333",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6333",
+     "fecha_publicacion": "2013-06-13",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Consejo General del Poder Judicial,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 72,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=72",
+   "cargos_ficha": [
+    "Vicepresidente (2021-2022)",
+    "Magistrado (2013-2022)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "2013-06-12",
+     "evento_desde": "72-4",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6332",
+     "hasta": "2022-12-30",
+     "evento_hasta": "72-1",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24437",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "72-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3488,
+     "anios_entre_fechas_rd": 9.5
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1088/2022",
+     "fecha": "2022-12-30",
+     "id": "72-1",
+     "boe_id_enlace": null,
+     "ficha": 72,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=72",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-24437",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24437",
+     "fecha_publicacion": "2022-12-31",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "vicepresidente",
+     "numero": "1089/2022",
+     "fecha": "2022-12-30",
+     "id": "72-2",
+     "boe_id_enlace": null,
+     "ficha": 72,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=72",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "1039/2021",
+     "fecha": "2021-11-22",
+     "id": "72-3",
+     "boe_id_enlace": "BOE-A-2021-19203",
+     "ficha": 72,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=72",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "423/2013",
+     "fecha": "2013-06-12",
+     "id": "72-4",
+     "boe_id_enlace": null,
+     "ficha": 72,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=72",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2013-6332",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6332",
+     "fecha_publicacion": "2013-06-13",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Consejo General del Poder Judicial,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 73,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=73",
+   "cargos_ficha": [
+    "Presidente (2021-2022)",
+    "Magistrado (2013-2022)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "2013-06-12",
+     "evento_desde": "73-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6330",
+     "hasta": "2022-12-30",
+     "evento_hasta": "73-4",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24435",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "73-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 3488,
+     "anios_entre_fechas_rd": 9.5
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "421/2013",
+     "fecha": "2013-06-12",
+     "id": "73-1",
+     "boe_id_enlace": null,
+     "ficha": 73,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=73",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2013-6330",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-6330",
+     "fecha_publicacion": "2013-06-13",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Gobierno,",
+     "causa": null
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "1038/2021",
+     "fecha": "2021-11-22",
+     "id": "73-2",
+     "boe_id_enlace": "BOE-A-2021-19202",
+     "ficha": 73,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=73",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "1087/2022",
+     "fecha": "2022-12-30",
+     "id": "73-3",
+     "boe_id_enlace": null,
+     "ficha": 73,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=73",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1086/2022",
+     "fecha": "2022-12-30",
+     "id": "73-4",
+     "boe_id_enlace": null,
+     "ficha": 73,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=73",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-24435",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24435",
+     "fecha_publicacion": "2022-12-31",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    }
+   ]
+  },
+  {
+   "ficha": 74,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=74",
+   "cargos_ficha": [
+    "Magistrado (2014-2017 y 2017)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2014-03-17",
+     "evento_desde": "74-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-2873",
+     "hasta": "2017-03-10",
+     "evento_hasta": "74-2",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2631",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "74-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1089,
+     "anios_entre_fechas_rd": 3.0
+    },
+    {
+     "desde": "2017-03-10",
+     "evento_desde": "74-3",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2632",
+     "id": "74-m2",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "175/2014",
+     "fecha": "2014-03-17",
+     "id": "74-1",
+     "boe_id_enlace": "BOE-A-2014-2873",
+     "ficha": 74,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=74",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2014-2873",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-2873",
+     "fecha_publicacion": "2014-03-18",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "259/2017",
+     "fecha": "2017-03-10",
+     "id": "74-2",
+     "boe_id_enlace": null,
+     "ficha": 74,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=74",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2017-2631",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2631",
+     "fecha_publicacion": "2017-03-11",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "260/2017",
+     "fecha": "2017-03-10",
+     "id": "74-3",
+     "boe_id_enlace": null,
+     "ficha": 74,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=74",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2017-2632",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2632",
+     "fecha_publicacion": "2017-03-11",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 75,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=75",
+   "cargos_ficha": [
+    "Presidenta (2004-2010)",
+    "Magistrada (1998-2010)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "1998-12-16",
+     "evento_desde": "75-1",
+     "url_desde": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=75",
+     "hasta": "2010-12-29",
+     "evento_hasta": "75-3",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-470",
+     "fin": "cese_rd",
+     "causa_cese": "por expiración del plazo de nombramiento",
+     "id": "75-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 4396,
+     "anios_entre_fechas_rd": 12.0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "2713/1998",
+     "fecha": "1998-12-16",
+     "id": "75-1",
+     "boe_id_enlace": null,
+     "ficha": 75,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=75",
+     "organo_proponente": "Senado",
+     "fuente_organo": "ficha"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "1470/2004",
+     "fecha": "2004-06-15",
+     "id": "75-2",
+     "boe_id_enlace": null,
+     "ficha": 75,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=75",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "1778/2010",
+     "fecha": "2010-12-29",
+     "id": "75-3",
+     "boe_id_enlace": null,
+     "ficha": 75,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=75",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2011-470",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-470",
+     "fecha_publicacion": "2011-01-10",
+     "formula": "De conformidad con lo dispuesto en los artículos 17.2 y 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por expiración del plazo de nombramiento,",
+     "causa": "por expiración del plazo de nombramiento"
+    },
+    {
+     "tipo": "cese",
+     "cargo": "presidente",
+     "numero": "1782/2010",
+     "fecha": "2010-12-29",
+     "id": "75-4",
+     "boe_id_enlace": null,
+     "ficha": 75,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=75",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    }
+   ]
+  },
+  {
+   "ficha": 84,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=84",
+   "cargos_ficha": [
+    "Magistrada (2017)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2017-03-10",
+     "evento_desde": "84-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2635",
+     "id": "84-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "263/2017",
+     "fecha": "2017-03-10",
+     "id": "84-1",
+     "boe_id_enlace": null,
+     "ficha": 84,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=84",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2017-2635",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2635",
+     "fecha_publicacion": "2017-03-11",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 85,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=85",
+   "cargos_ficha": [
+    "Magistrado (2017-2022)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2017-03-10",
+     "evento_desde": "85-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2633",
+     "hasta": "2022-07-28",
+     "evento_hasta": "85-2",
+     "url_hasta": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12651",
+     "fin": "cese_rd",
+     "causa_cese": "por renuncia al cargo aceptada por el Presidente del Tribunal",
+     "id": "85-m1",
+     "en_cargo": false,
+     "dias_entre_fechas_rd": 1966,
+     "anios_entre_fechas_rd": 5.4
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "261/2017",
+     "fecha": "2017-03-10",
+     "id": "85-1",
+     "boe_id_enlace": null,
+     "ficha": 85,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=85",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2017-2633",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2633",
+     "fecha_publicacion": "2017-03-11",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    },
+    {
+     "tipo": "cese",
+     "cargo": "magistrado",
+     "numero": "661/2022",
+     "fecha": "2022-07-28",
+     "id": "85-2",
+     "boe_id_enlace": null,
+     "ficha": 85,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=85",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-12651",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12651",
+     "fecha_publicacion": "2022-07-29",
+     "formula": "De conformidad con lo dispuesto en el artículo 23 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y por renuncia al cargo aceptada por el Presidente del Tribunal,",
+     "causa": "por renuncia al cargo aceptada por el Presidente del Tribunal"
+    }
+   ]
+  },
+  {
+   "ficha": 86,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=86",
+   "cargos_ficha": [
+    "Presidente (2023)",
+    "Magistrado (2017)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2017-03-10",
+     "evento_desde": "86-2",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2634",
+     "id": "86-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "presidente",
+     "numero": "10/2023",
+     "fecha": "2023-01-11",
+     "id": "86-1",
+     "boe_id_enlace": null,
+     "ficha": 86,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=86",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "262/2017",
+     "fecha": "2017-03-10",
+     "id": "86-2",
+     "boe_id_enlace": null,
+     "ficha": 86,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=86",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2017-2634",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2634",
+     "fecha_publicacion": "2017-03-11",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 91,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=91",
+   "cargos_ficha": [
+    "Magistrado (2021)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2021-11-17",
+     "evento_desde": "91-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18902",
+     "id": "91-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1034/2021",
+     "fecha": "2021-11-17",
+     "id": "91-1",
+     "boe_id_enlace": null,
+     "ficha": 91,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=91",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2021-18902",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18902",
+     "fecha_publicacion": "2021-11-18",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Congreso de los Diputados,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 92,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=92",
+   "cargos_ficha": [
+    "Magistrado (2021)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2021-11-17",
+     "evento_desde": "92-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18901",
+     "id": "92-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1033/2021",
+     "fecha": "2021-11-17",
+     "id": "92-1",
+     "boe_id_enlace": null,
+     "ficha": 92,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=92",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2021-18901",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18901",
+     "fecha_publicacion": "2021-11-18",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Congreso de los Diputados,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 93,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=93",
+   "cargos_ficha": [
+    "Magistrada (2021)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2021-11-17",
+     "evento_desde": "93-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18903",
+     "id": "93-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1035/2021",
+     "fecha": "2021-11-17",
+     "id": "93-1",
+     "boe_id_enlace": null,
+     "ficha": 93,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=93",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2021-18903",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18903",
+     "fecha_publicacion": "2021-11-18",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Congreso de los Diputados,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 94,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=94",
+   "cargos_ficha": [
+    "Vicepresidenta (2023)",
+    "Magistrada (2021)"
+   ],
+   "organo_cabecera": "Congreso",
+   "mandatos": [
+    {
+     "desde": "2021-11-17",
+     "evento_desde": "94-2",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18904",
+     "id": "94-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "vicepresidente",
+     "numero": "11/2023",
+     "fecha": "2023-01-11",
+     "id": "94-1",
+     "boe_id_enlace": null,
+     "ficha": 94,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=94",
+     "organo_proponente": null,
+     "fuente_organo": null,
+     "fuera_de_recuento": "Presidente/Vicepresidente: cargo dentro del Tribunal, no entrada ni salida"
+    },
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1036/2021",
+     "fecha": "2021-11-17",
+     "id": "94-2",
+     "boe_id_enlace": null,
+     "ficha": 94,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=94",
+     "organo_proponente": "Congreso",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2021-18904",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-18904",
+     "fecha_publicacion": "2021-11-18",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Congreso de los Diputados,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 97,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=97",
+   "cargos_ficha": [
+    "Magistrado (2023)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "2022-12-30",
+     "evento_desde": "97-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24441",
+     "id": "97-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1092/2022",
+     "fecha": "2022-12-30",
+     "id": "97-1",
+     "boe_id_enlace": null,
+     "ficha": 97,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=97",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-24441",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24441",
+     "fecha_publicacion": "2022-12-31",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Gobierno,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 98,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=98",
+   "cargos_ficha": [
+    "Magistrada (2023)"
+   ],
+   "organo_cabecera": "Gobierno",
+   "mandatos": [
+    {
+     "desde": "2022-12-30",
+     "evento_desde": "98-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24442",
+     "id": "98-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1093/2022",
+     "fecha": "2022-12-30",
+     "id": "98-1",
+     "boe_id_enlace": null,
+     "ficha": 98,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=98",
+     "organo_proponente": "Gobierno",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-24442",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24442",
+     "fecha_publicacion": "2022-12-31",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Gobierno,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 99,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=99",
+   "cargos_ficha": [
+    "Magistrada (2023)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "2022-12-30",
+     "evento_desde": "99-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24443",
+     "id": "99-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1094/2022",
+     "fecha": "2022-12-30",
+     "id": "99-1",
+     "boe_id_enlace": null,
+     "ficha": 99,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=99",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-24443",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24443",
+     "fecha_publicacion": "2022-12-31",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Consejo General del Poder Judicial,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 100,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=100",
+   "cargos_ficha": [
+    "Magistrado (2023)"
+   ],
+   "organo_cabecera": "Consejo General del Poder Judicial",
+   "mandatos": [
+    {
+     "desde": "2022-12-30",
+     "evento_desde": "100-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24444",
+     "id": "100-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "1095/2022",
+     "fecha": "2022-12-30",
+     "id": "100-1",
+     "boe_id_enlace": null,
+     "ficha": 100,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=100",
+     "organo_proponente": "Consejo General del Poder Judicial",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2022-24444",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-24444",
+     "fecha_publicacion": "2022-12-31",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Consejo General del Poder Judicial,",
+     "causa": null
+    }
+   ]
+  },
+  {
+   "ficha": 107,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=107",
+   "cargos_ficha": [
+    "Magistrado (2024)"
+   ],
+   "organo_cabecera": "Senado",
+   "mandatos": [
+    {
+     "desde": "2024-07-29",
+     "evento_desde": "107-1",
+     "url_desde": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-15661",
+     "id": "107-m1",
+     "hasta": null,
+     "fin": null,
+     "en_cargo": true,
+     "dias_entre_fechas_rd": null,
+     "anios_entre_fechas_rd": null
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "nombramiento",
+     "cargo": "magistrado",
+     "numero": "757/2024",
+     "fecha": "2024-07-29",
+     "id": "107-1",
+     "boe_id_enlace": null,
+     "ficha": 107,
+     "url_ficha": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=107",
+     "organo_proponente": "Senado",
+     "fuente_organo": "rd_boe",
+     "boe_id": "BOE-A-2024-15661",
+     "url_boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-15661",
+     "fecha_publicacion": "2024-07-30",
+     "formula": "De conformidad con lo dispuesto en los artículos 159 de la Constitución y 16 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, y a propuesta del Senado,",
+     "causa": null
+    }
+   ]
+  }
+ ],
+ "no_parseadas": [
+  {
+   "ficha": 49,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=49",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 50,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=50",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 51,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=51",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 52,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=52",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 53,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=53",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 54,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=54",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 55,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=55",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 56,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=56",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 57,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=57",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 58,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=58",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 59,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=59",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 60,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=60",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 61,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=61",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 62,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=62",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 63,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=63",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 76,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=76",
+   "motivo": "fiscal",
+   "explicacion": "Fiscal Jefe de la Fiscalía ante el Tribunal Constitucional: no es Magistrado"
+  },
+  {
+   "ficha": 77,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=77",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 78,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=78",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 79,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=79",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 80,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=80",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 81,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=81",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 82,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=82",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 83,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=83",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 87,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=87",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 88,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=88",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 89,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=89",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 90,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=90",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 95,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=95",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 96,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=96",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 101,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=101",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 102,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=102",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 103,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=103",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 104,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=104",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 105,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=105",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 106,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=106",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 108,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=108",
+   "motivo": "personal_tribunal",
+   "explicacion": "Personal del Tribunal (nombramiento por Resolución, Orden o Acuerdo): no es Magistrado"
+  },
+  {
+   "ficha": 109,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=109",
+   "motivo": "sin_datos",
+   "explicacion": "La ficha existe (hay cabecera) pero sin cargo ni nombramientos publicados"
+  },
+  {
+   "ficha": 110,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=110",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 111,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=111",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 112,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=112",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 113,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=113",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 114,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=114",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  },
+  {
+   "ficha": 115,
+   "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/paginas/magistrados-detalle.aspx?ListItemId=115",
+   "motivo": "inexistente",
+   "explicacion": "La página no devuelve ficha (sin cabecera ni nombramientos)"
+  }
+ ],
+ "avisos": [
+  "ficha 3: la cabecera dice Consejo General del Poder Judicial y el Real Decreto 1111/2012 dice Congreso; se usa el del Real Decreto",
+  "ficha 19: algún mandato sin fecha completa; años de la cabecera no comprobables",
+  "ficha 35: años de la cabecera [1990, 1998] y de los Reales Decretos [1990, 1992, 1992, 1998] no coinciden",
+  "ficha 47: años de la cabecera [2011, 2013] y de los Reales Decretos [2010, 2013] no coinciden",
+  "ficha 67: la cabecera no trae «A propuesta del…»",
+  "ficha 67: sin cabecera con los años del cargo; solo se usan los Reales Decretos",
+  "ficha 70: la cabecera no trae «A propuesta del…»",
+  "ficha 97: años de la cabecera [2023] y de los Reales Decretos [2022] no coinciden",
+  "ficha 98: años de la cabecera [2023] y de los Reales Decretos [2022] no coinciden",
+  "ficha 99: años de la cabecera [2023] y de los Reales Decretos [2022] no coinciden",
+  "ficha 100: años de la cabecera [2023] y de los Reales Decretos [2022] no coinciden"
+ ]
+}
