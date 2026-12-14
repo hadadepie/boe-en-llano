@@ -816,8 +816,10 @@ siempre.
 - **Reorientada el 14/12/2026 (decisión de la autora):** el objetivo es que se entienda el «enjambre» (cuántos actores y
   pasos hay detrás de una norma, con sus trabas y facilidades) y no solo quién hace qué; la visita es secundaria. Las
   fichas de actores pasan a ser el vocabulario común, y cada paso de la tira de la ficha de una norma enlaza con la ficha
-  de su actor, de modo que el proceso cuelgue de cada norma. Orden: (1) fichas de «Los tribunales», con cita legal en cada
-  frase; (2) enlazar la tira de pasos con las fichas; (3) «cuánto tardó» por proyecto de ley, con las copias locales de
+  de su actor, de modo que el proceso cuelgue de cada norma. Orden: (1) en lugar de fichas, entradas de glosario (decisión de la
+  autora, 15/12/2026: lo demás, que se busque en la web oficial) para TC, CGPJ, Supremo, Tribunal de Cuentas, Defensor
+  del Pueblo y Fiscal General, con cita legal y enlace a la web oficial del órgano (hace falta un tercer elemento en cada
+  entrada de `GLOSARIO` y ampliar los dominios permitidos); «Los tribunales» se queda como está; (2) enlazar la tira de pasos con las fichas; (3) «cuánto tardó» por proyecto de ley, con las copias locales de
   `datos/crudo/congreso/iniciativas/` (hasta el 26/11/2026; no se puede refrescar con congreso.es en 403; hoy
   `boe.tramitacion` solo resume los que vienen de un decreto-ley); (4) enseñar un esquema a 2-3 personas antes de
   construir. Pautas de la evidencia: mismo formato para toda norma, hechos sin intención, mostrar también lo completado

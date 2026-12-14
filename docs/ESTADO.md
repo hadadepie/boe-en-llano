@@ -92,8 +92,9 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 ### 2 · Fichas de actores: qué hace cada institución (backlog 2.8)
 - Primero «Los tribunales» (TC, CGPJ, Supremo, Tribunal de Cuentas, Defensor del Pueblo, Fiscal General); Congreso,
   Senado, Gobierno y Corona, en sesiones aparte. Base leída: `exploracion_grafo/fuentes.md` (sin versionar).
-- Reorientada el 14/12/2026: que se entienda el «enjambre» de cada norma. Orden: (1) fichas de «Los tribunales» con cita
-  legal; (2) enlazar la tira de pasos de la ficha de norma con las fichas de actores; (3) «cuánto tardó» por proyecto de
+- Reorientada el 14/12/2026: que se entienda el «enjambre» de cada norma. Orden: (1) entradas de glosario (no fichas; decisión del
+  15/12) para TC, CGPJ, Supremo, Tribunal de Cuentas, Defensor y Fiscal General, con cita legal y enlace oficial (textos
+  propuestos; falta el visto bueno de la autora y verificar las URL); (2) enlazar la tira de pasos de la ficha de norma con las fichas de actores; (3) «cuánto tardó» por proyecto de
   ley con las copias locales del Congreso (hasta 26/11; no refrescables, 403); (4) probar un esquema con 2-3 personas.
   Detalle y informes en backlog 2.8.
 - Confirmado el 14/12/2026 en el BOE (`exploracion_grafo/confirmaciones.md`, sin versionar): Defensor del Pueblo, firma
