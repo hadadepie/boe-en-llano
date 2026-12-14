@@ -77,6 +77,12 @@ const GLOSARIO = {
   "cuestión de inconstitucionalidad": ["Cuestión de inconstitucionalidad", "Consulta que un juez o tribunal hace al Tribunal Constitucional cuando duda de que una ley que tiene que aplicar en un caso sea constitucional."],
   "conflicto entre órganos constitucionales": ["Conflicto entre órganos constitucionales", "Disputa ante el Tribunal Constitucional entre el Gobierno, el Congreso, el Senado o el Consejo General del Poder Judicial cuando uno cree que otro ha invadido sus atribuciones o no ha cumplido las suyas."],
   "grupo mixto": ["Grupo Mixto", "Grupo parlamentario que reúne a diputados de partidos que no tienen grupo propio. Sus miembros suelen votar de forma distinta entre sí."],
+  "tribunal constitucional": ["Tribunal Constitucional", "Decide si una ley respeta la Constitución, resuelve los conflictos de competencia entre el Estado y las comunidades y ampara los derechos fundamentales cuando una persona recurre (artículo 161 de la Constitución). Lo forman 12 magistrados nombrados por el Rey: cuatro a propuesta del Congreso y cuatro del Senado (ambos por 3/5), dos del Gobierno y dos del Consejo General del Poder Judicial. Mandato de 9 años, con renovación por tercios cada tres (artículo 159).", "https://www.tribunalconstitucional.es/"],
+  "consejo general del poder judicial": ["Consejo General del Poder Judicial", "Órgano de gobierno de los jueces: nombramientos, ascensos y sanciones (artículo 122 de la Constitución). No dicta sentencias. Lo forman el presidente y 20 vocales: 12 jueces y magistrados, y 8 juristas elegidos por el Congreso y el Senado (4 cada uno, por 3/5). Mandato de 5 años.", "https://www.poderjudicial.es/cgpj/"],
+  "tribunal supremo": ["Tribunal Supremo", "Órgano judicial superior en todos los órdenes, salvo en materia de garantías constitucionales, que corresponde al Tribunal Constitucional (artículo 123.1 de la Constitución). Su presidente preside también el Consejo General del Poder Judicial.", "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo"],
+  "tribunal de cuentas": ["Tribunal de Cuentas", "Controla las cuentas y la gestión económica del Estado y del sector público, y depende directamente de las Cortes Generales (artículo 136 de la Constitución). Tiene 12 consejeros: seis elegidos por el Congreso y seis por el Senado, cada uno por 3/5, para 9 años.", "https://www.tcu.es/"],
+  "defensor del pueblo": ["Defensor del Pueblo", "Alto comisionado de las Cortes Generales para defender los derechos del título I de la Constitución y supervisar la actividad de la Administración (artículo 54). Lo elige el Congreso por 3/5 y lo ratifica el Senado por 3/5. Mandato de 5 años. Puede presentar recurso de inconstitucionalidad.", "https://www.defensordelpueblo.es/"],
+  "fiscal general del estado": ["Fiscal General del Estado", "Jefe del Ministerio Fiscal, que defiende la legalidad y el interés público ante los tribunales (artículo 124 de la Constitución). Lo nombra el Rey a propuesta del Gobierno, oído el Consejo General del Poder Judicial.", "https://www.fiscal.es/"],
 };
 const TIPO_A_TERMINO = {
   "Ley": "ley", "Ley Orgánica": "ley orgánica", "Real Decreto-ley": "real decreto-ley", "Decreto-ley": "real decreto-ley",
@@ -85,6 +91,13 @@ const TIPO_A_TERMINO = {
 };
 let contadorTerminos = 0;
 
+// Tercer elemento opcional de una entrada: web oficial del órgano. Solo se pinta si pasa enlaceSeguro().
+function enlaceOficial(def) {
+  if (!def[2] || !enlaceSeguro(def[2])) return null;
+  return el("p", { clase: "web-oficial" },
+    el("a", { href: def[2], target: "_blank", rel: "noopener noreferrer", "aria-label": `Web oficial: ${def[0]} (se abre en otra pestaña)`, texto: "Web oficial ↗" }));
+}
+
 function termino(texto, clave) {
   // Texto con un botón ⓘ que abre la definición (popover nativo; accesible con teclado).
   const def = GLOSARIO[clave];
@@ -92,14 +105,15 @@ function termino(texto, clave) {
   const id = `def-${++contadorTerminos}`;
   const boton = el("button", { type: "button", clase: "boton-termino", popovertarget: id, "aria-label": `Qué significa «${def[0]}»`, texto: "ⓘ" });
   const caja = el("div", { id, popover: "auto", clase: "definicion", role: "note" },
-    el("strong", { texto: def[0] }), el("p", { texto: def[1] }));
+    el("strong", { texto: def[0] }), el("p", { texto: def[1] }), enlaceOficial(def));
   return el("span", { clase: "termino" }, texto, texto ? " " : "", boton, caja);
 }
 
 // ---------- Utilidades ----------
 
 // Webs a las que puede llevar un enlace construido con datos (además de las páginas de la propia web).
-const DOMINIOS_FUENTE = ["www.boe.es", "boe.es", "www.congreso.es", "congreso.es", "www.senado.es", "senado.es"];
+const DOMINIOS_FUENTE = ["www.boe.es", "boe.es", "www.congreso.es", "congreso.es", "www.senado.es", "senado.es",
+  "www.tribunalconstitucional.es", "www.poderjudicial.es", "www.tcu.es", "www.defensordelpueblo.es", "www.fiscal.es"];
 
 /* Un enlace hecho con datos solo puede ir a esta web o, por https, a una fuente oficial: así un dato
    alterado no puede meter un `javascript:` ni mandar a otra web. Si no cumple, el enlace queda sin href. */

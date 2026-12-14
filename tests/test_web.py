@@ -1071,3 +1071,14 @@ def test_tribunales_tiene_esquema_barras_y_linea_sin_no_figura():
         assert 3 <= len(rotulos) <= 4 and set(rotulos) <= permitidos
     assert 'matchMedia("(min-width: 761px)")' in js
 
+
+
+def test_las_entradas_del_glosario_con_enlace_usan_https_y_dominios_permitidos():
+    js = (WEB / "app.js").read_text(encoding="utf-8")
+    dominios = set(re.findall(r'"([a-z0-9.-]+\.[a-z]{2,})"', re.search(r"DOMINIOS_FUENTE = \[(.*?)\];", js, re.S).group(1)))
+    bloque = js[js.index("const GLOSARIO"):js.index("const TIPO_A_TERMINO")]
+    urls = re.findall(r'"(https?://[^"]+)"\]', bloque)
+    assert len(urls) >= 6
+    for u in urls:
+        assert u.startswith("https://"), u
+        assert u.split("/")[2] in dominios, u

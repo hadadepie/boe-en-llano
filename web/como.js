@@ -6,7 +6,7 @@
 function pintarGlosario() {
   $("glosario-lista").replaceChildren(...Object.values(GLOSARIO)
     .sort((a, b) => a[0].localeCompare(b[0], "es"))
-    .flatMap(([t, d]) => [el("dt", { texto: t }), el("dd", { texto: d })]));
+    .flatMap((def) => [el("dt", { texto: def[0] }), el("dd", { texto: def[1] }, enlaceOficial(def))]));
 }
 
 function pintarEstadoFichas() {
