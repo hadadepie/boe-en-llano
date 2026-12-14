@@ -129,7 +129,7 @@ Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; 
   - Sin prueba automática de la lógica de «mixta» y «Salida sola» (no hay Node).
   - Ejes del gráfico del histórico fijos 2010–2027 (Math.max si hay renovación posterior).
   - En móvil el detalle del histórico solo sale al pulsar; con teclado, solo la tabla.
-  - Los PDF de la Comisión (`13_2_coun_chap_spain_es.pdf`, `2026_eu_justice_scoreboard.pdf`) están en la raíz sin versionar: decidir carpeta ignorada o borrar.
+  - Los PDF de la Comisión (capítulo de España y Scoreboard 2026) están en `exploracion/fuentes_ce/` (ignorada por Git); borrar si ya no hacen falta.
   - Carpetas y maquetas sueltas sin versionar (`Maqueta*.html`, `capturas-r1/`, `exploracion_dinero/`, `exploracion_titulares/`, `gasto_hoy.py`, etc.): archivar o borrar.
 - **Histórico del TC, por cerrar:** toma de posesión de los de 2017 y de 2 de 2022 (solo por prensa), fin del mandato del que renunció en 2022, si el nombramiento de 2014 cubría una vacante. Los 22 RD de Presidente/Vicepresidente no están en el histórico (la web lo dice). Otros órganos (Cuentas, Supremo, Fiscal General): exploración superficial, sin datos fiables.
 - **Sin comprobar aún:** mayoría reforzada del art. 630 LOPJ; reelección de consejeros del Tribunal de Cuentas; «hábiles» del plazo de amparo; abrir en boe.es el historial de LOPJ, LOTC y EOMF (fichas actualizadas en 2026 sin reforma atribuida; los artículos citados no cambian desde 02/2025). Mayoría para nombrar a los magistrados del Supremo: sin verificar, no se cita.
