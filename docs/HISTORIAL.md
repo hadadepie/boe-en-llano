@@ -3,6 +3,9 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (T9, fase 3): fichas del Supremo, Audiencia Nacional y TSJ
+- Cuatro fichas en «Quién elige a cada tribunal» (Presidencia del Supremo, Presidencias de Sala del Supremo, Audiencia Nacional, Presidencias de TSJ), solo estructura según la LOPJ, sin nombres; la ficha antigua de AN y TSJ se eliminó por duplicada. La revisión quitó dos «no tienen mandato» no respaldados por los artículos. Fuera, por no confirmado: mayoría de la presidencia de la AN, quién firma los nombramientos y duración del mandato de la presidencia del Supremo. Informe: `exploracion_tribunales/fase3.md` (sin versionar).
+
 ## Hecho el 14/12/2026 (T9, fase 2): histórico de renovaciones sin nombres de CGPJ, Fiscal General, Tribunal de Cuentas y Defensor del Pueblo desde 2012
 
 - Tabla curada en `boe/renovaciones_instituciones.py` → `datos/renovaciones_instituciones.json` → sección «Cuándo se han renovado desde 2012» en `web/tribunales.js`. Ids del BOE comprobados con `xml.php`. Explicada en «Cómo se ha hecho» (`#quien-elige`). Solo recoge nombramientos: no lista el cese de 2014.

@@ -78,10 +78,10 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: 15/12, medir el ahorro de tokens; 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
-### 0 · T9 · Revisión de todos los tribunales — fase 3 siguiente (pedido por la autora el 14/12)
+### 0 · T9 · Revisión de todos los tribunales — fase 3 hecha, falta subir (pedido por la autora el 14/12)
 - Fases 1 y 2 hechas (ver HISTORIAL). Fase 2: histórico de renovaciones sin nombres (CGPJ, Fiscal General, Tribunal de Cuentas, Defensor del Pueblo) desde 2012, en «Cuándo se han renovado desde 2012». Fase 1: seis fichas «Quién elige a cada tribunal». Contraste: `exploracion_tribunales/contraste.md` (sin versionar).
 - Mandato del presidente del TC: ya sale de LOTC art. 9.3 (3 años).
-- Fase 3, al final: Supremo, Audiencia Nacional y TSJ (mucho ruido de nombramientos individuales).
+- Fase 3 hecha: cuatro fichas de estructura (Supremo, Salas del Supremo, Audiencia Nacional, TSJ), sin nombres, ni histórico. Falta abrir el art. 333 LOPJ en el BOE (no estaba en el texto descargado). Al subir, pasar T9 a HISTORIAL.
 - Sin comprobar: la sección «Cuándo se han renovado» en el móvil real y en la web publicada (falta lanzar la Action de la web).
 - Sin probar: poderjudicial.es, fiscal.es y senado.es como fuentes; congreso.es sigue en 403. Textos nuevos, con visto bueno.
 - Pendiente de subir: 2 commits sin subir (`833dacbd` y `7c105c60`; ver `git log origin/main..main`); push solo con visto bueno de la autora.
