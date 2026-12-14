@@ -309,6 +309,16 @@ function pintarPaginaTribunales(I) {
   return ambas;
 }
 
+// Esquema «Quién elige»: en escritorio todos los detalles abiertos; en móvil cerrados salvo el primero.
+function ajustarEsquemaQuienElige() {
+  const ancho = window.matchMedia("(min-width: 761px)");
+  const detalles = Array.from(document.querySelectorAll("details.via-tri"));
+  const ajustar = () => detalles.forEach((d, i) => { d.open = ancho.matches || i === 0; });
+  ajustar();
+  ancho.addEventListener("change", ajustar);
+  detalles.forEach((d) => d.addEventListener("toggle", () => { if (ancho.matches && !d.open) d.open = true; }));
+}
+
 window.PAGINA = {
   sinEdicion: true,
   preparar() {
@@ -316,6 +326,7 @@ window.PAGINA = {
     window.matchMedia(CORTE_RENOVACIONES).addEventListener("change", () => window.Chart && cargarRenovacionesTc().then(pintarRenovacionesTc)); // gira el gráfico
   },
   pintar() {
+    ajustarEsquemaQuienElige();
     pintarEtiquetaLegislatura();
     cargarInforme().then(pintarPaginaTribunales).then(irAlAncla);
   },

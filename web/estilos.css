@@ -1244,6 +1244,50 @@ html { scroll-padding-top: 64px; }
 .esq-leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 4px 0 10px; padding: 0; list-style: none; font-size: .8rem; color: var(--tinta-2); }
 .esq-leyenda li { display: flex; align-items: center; gap: 6px; }
 
+/* Esquema «Quién elige»: un <details> por institución con iconos y color por función (tribunales.html + tribunales.js).
+   Móvil: plegable, con hilo vertical. Escritorio (>760px): siempre abierto, en fila horizontal. */
+.tri-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.tri-leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 4px 0 12px; padding: 0; list-style: none; font-size: .8rem; color: var(--tinta-2); }
+.tri-leyenda li { display: flex; align-items: center; gap: 6px; }
+.tri-pt { display: inline-block; width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid var(--fn-gris-b); background: var(--fn-gris-f); }
+.tri-pt.voto { background: var(--fn-voto-f); border-color: var(--fn-voto-b); }
+.tri-pt.gob { background: var(--fn-gob-f); border-color: var(--fn-gob-b); }
+.tri-pt.vigor { background: var(--fn-vigor-f); border-color: var(--fn-vigor-b); }
+.tri-nodo { flex: none; display: grid; place-items: center; box-sizing: border-box; width: 36px; height: 36px; border: 1.5px solid var(--fn-gris-b); background: var(--fn-gris-f); color: var(--fn-gris-t); border-radius: 50%; }
+.tri-nodo svg { width: 22px; height: 22px; }
+.tri-nodo.voto { background: var(--fn-voto-f); border-color: var(--fn-voto-b); color: var(--fn-voto-t); }
+.tri-nodo.gob { background: var(--fn-gob-f); border-color: var(--fn-gob-b); color: var(--fn-gob-t); }
+.tri-nodo.vigor { background: var(--fn-vigor-f); border-color: var(--fn-vigor-b); color: var(--fn-vigor-t); }
+.tri-nodo.mini { width: 26px; height: 26px; }
+.tri-nodo.mini svg { width: 16px; height: 16px; }
+.via-tri { border-style: solid; padding: 0; background: var(--superficie); }
+.via-tri > summary { display: flex; align-items: center; gap: 10px; padding: 10px 12px; cursor: pointer; list-style: none; border-radius: 12px; }
+.via-tri > summary::-webkit-details-marker { display: none; }
+.via-tri > summary:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+.via-tri > summary h4 { margin: 0; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.tri-minis { display: flex; gap: 4px; flex: none; }
+.via-tri > summary::after { content: "+"; flex: none; width: 1em; text-align: center; font-size: 1.2rem; color: var(--tinta-tenue); }
+.via-tri[open] > summary::after { content: "–"; }
+.via-tri[open] .tri-minis { display: none; }
+.tri-pasos { position: relative; margin: 0; padding: 4px 12px 14px; list-style: none; }
+.tri-pasos::before { content: ""; position: absolute; left: 30px; top: 22px; bottom: 32px; width: 1px; background: var(--fn-hilo); }
+.tri-pasos li { position: relative; display: flex; gap: 12px; margin: 0 0 14px; min-width: 0; }
+.tri-pasos li:last-child { margin-bottom: 0; }
+.tri-pasos li > div { min-width: 0; overflow-wrap: anywhere; }
+.tri-pasos strong { display: block; font-size: .9rem; line-height: 1.3; }
+.tri-pasos p { margin: 0; font-size: .9rem; line-height: 1.35; }
+.via-tri > .nota { margin: 0; padding: 0 12px 12px; }
+@media (min-width: 761px) {
+  .via-tri > summary { cursor: default; pointer-events: none; padding-bottom: 6px; }
+  .via-tri > summary::after, .via-tri .tri-minis { display: none; }
+  .tri-pasos { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); padding: 4px 12px 14px; }
+  .tri-pasos::before { display: none; }
+  .tri-pasos li { display: block; margin: 0; padding-right: 14px; }
+  .tri-pasos .tri-nodo { margin-bottom: 8px; position: relative; z-index: 1; }
+  .tri-pasos li::before { content: ""; position: absolute; top: 18px; left: 36px; right: 0; height: 1px; background: var(--fn-hilo); }
+  .tri-pasos li:last-child::before { display: none; }
+}
+
 /* Barras de duración (sin estilos en línea: la política de seguridad no los admite) */
 .br-fila { margin: 0 0 10px; }
 .br-t { font-size: .88rem; margin: 0 0 3px; }

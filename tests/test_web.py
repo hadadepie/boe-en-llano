@@ -1046,12 +1046,13 @@ def test_tribunales_tiene_esquema_barras_y_linea_sin_no_figura():
     inicio = html.index('id="bloque-quien-elige"')
     seccion = html[inicio:html.index("</section>\n\n    <section", inicio)]
     assert seccion.index('id="esq-titulo"') < seccion.index('id="br-titulo"') < seccion.index("Ver el detalle y la norma de cada institución")
-    assert seccion.count('class="via"') == 10 and seccion.count('class="br-fila"') == 9
+    assert seccion.count('class="via via-tri"') == 10 and seccion.count('class="br-fila"') == 9
+    assert seccion.count('<details class="via via-tri" open>') == 10 and "rol-sin" not in seccion
     assert seccion.count("Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.") >= 2 + 9
     aviso = "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial."
     esquema = seccion[seccion.index('id="esq-titulo"'):seccion.index('id="br-titulo"')]
     barras = seccion[seccion.index('id="br-titulo"'):seccion.index("Ver el detalle y la norma")]
-    assert aviso in esquema.split('class="via"')[-1] and aviso in barras.split('class="br-fila"')[-1]
+    assert aviso in esquema.split('class="via via-tri"')[-1] and aviso in barras.split('class="br-fila"')[-1]
     assert barras.count('class="br-barra') == 9 and barras.count('class="br-ext') == 3
     assert "15 años de servicios" in esquema and "15 años en la categoría" not in html
     assert "Mandato teórico de" in js and aviso in js[js.index("function pintarLineaRenovaciones"):js.index("function pintarRenovacionesInstituciones")]
@@ -1061,4 +1062,12 @@ def test_tribunales_tiene_esquema_barras_y_linea_sin_no_figura():
     for texto in (html, js):
         assert "no figura" not in texto.lower()
     assert "style=" not in seccion and "setAttribute(\"style\"" not in js
+    permitidos = {"Propone o elige", "Mayoría exigida", "Nombra", "Mandato"}
+    detalles = re.findall(r'<details class="via via-tri" open>(.*?)</details>', esquema, re.S)
+    assert len(detalles) == 10
+    for d in detalles:
+        assert "<summary>" in d and "<h4>" in d
+        rotulos = re.findall(r"<li><span class=\"tri-nodo.*?<strong>(.*?)</strong>", d, re.S)
+        assert 3 <= len(rotulos) <= 4 and set(rotulos) <= permitidos
+    assert 'matchMedia("(min-width: 761px)")' in js
 
