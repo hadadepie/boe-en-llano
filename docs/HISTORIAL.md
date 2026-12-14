@@ -3,6 +3,11 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (T9): infografías más claras
+- «Cuánto dura cada mandato»: las barras llevan los años dentro; «+5, una sola vez» va en la parte opcional (relleno claro con borde discontinuo, no rayado); sin eje ni leyenda; línea a los 5 años y ancho completo = 10 años.
+- «Quién propone…»: usa `.via`, `.pasos` y `.caja` de «Cómo leer», con cajas `rol-sin` (gris neutro: en la guía el color identifica al actor, no el paso); cadena vertical en móvil. Se borró el CSS `.esq-*` y `.br-eje`.
+- `test_web.py` ajustado (selector `via`, 9 `br-barra` y 3 `br-ext`). Commits `8d4ace8e` y `516f9b98` (entrada en «Correcciones», subidos). Suite: 601 passed.
+
 ## Hecho el 14/12/2026 (T10): detección automática de renovaciones nuevas
 - `boe/renovaciones_detectar.py`: filtra por título los sumarios de la semana ya descargados (`datos/crudo/sumarios/`, sin peticiones). Filtros anclados al inicio del título, en masculino y femenino, de CGPJ, Fiscal General, Tribunal de Cuentas, Defensor del Pueblo y TC. Se engancha en `boe/principal.py` con un `try` propio tras el bloque 5.
 - Anota en `datos/alerta/renovaciones_posibles.json` solo fecha, id, institución, tipo, url y fecha de detección (sin título, por llevar nombres). `alerta/indicadores.py` añade `posibles_renovaciones` y una sección en la alerta local, solo con lo no tabulado; no cuenta para el estado general y no llega a `web/`.
