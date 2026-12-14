@@ -693,6 +693,7 @@ details.pregunta[open] .pregunta-r { -webkit-line-clamp: unset; line-clamp: unse
 .esquema .flecha::before { content: "↓"; display: block; font-size: 1.2rem; line-height: 1.1; }
 .via { border: 1px dashed var(--linea); border-radius: 12px; padding: 12px; margin: 0 0 12px; }
 .via h4 { margin: 0 0 10px; font-size: 1rem; }
+.via .nota { margin: 10px 0 0; font-size: .8rem; }
 .via h4 span { font-weight: 400; color: var(--tinta-2); }
 .pasos { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 24px; list-style: none; margin: 0; padding: 0; counter-reset: paso; }
 .pasos li { position: relative; display: flex; counter-increment: paso; }
@@ -1235,48 +1236,27 @@ html { scroll-padding-top: 64px; }
   .grafico-renovaciones { height: 560px; }
 }
 
-/* Los tribunales: esquema «Quién elige», barras de duración y línea de tiempo de renovaciones (tribunales.js).
+/* Los tribunales: esquema «Quién elige» (usa .via, .pasos y .caja de la guía), barras de duración y línea de tiempo de renovaciones (tribunales.js).
    Colores: los de «Quién decide qué» (--fn-*). Cada caja lleva su rótulo, así que no depende solo del color. */
 .pieza-tri { container-type: inline-size; margin: 0 0 28px; }
 .detalle-instituciones { margin-top: 8px; }
 .detalle-instituciones > summary { font-weight: 700; color: var(--acento); }
-.esq-inst { margin: 0 0 14px; padding: 10px 12px 12px; border: 1px solid var(--linea); border-radius: 10px; background: var(--superficie); }
-.esq-inst h4 { margin: 0 0 8px; font-size: 1rem; }
-.esq-inst .nota { margin: 8px 0 0; font-size: .8rem; }
-.esq-cadena { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0 22px; margin: 0; padding: 0; list-style: none; }
-.esq-caja { position: relative; border: 1.5px solid var(--tinta-tenue); border-radius: 8px; padding: 6px 8px 8px; font-size: .84rem; line-height: 1.35; background: var(--fn-gris-f); color: var(--tinta); }
-.esq-rot { display: block; margin-bottom: 3px; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--fn-gris-t); }
-.esq-caja.propone { background: var(--fn-voto-f); border-color: var(--fn-voto-b); }
-.esq-caja.propone .esq-rot { color: var(--fn-voto-t); }
-.esq-caja.nombra { background: var(--fn-gob-f); border-color: var(--fn-gob-b); }
-.esq-caja.nombra .esq-rot { color: var(--fn-gob-t); }
-.esq-caja.mandato { background: var(--fn-vigor-f); border-color: var(--fn-vigor-b); }
-.esq-caja.mandato .esq-rot { color: var(--fn-vigor-t); }
-.esq-caja:not(:last-child)::after { content: "→"; position: absolute; right: -19px; top: 50%; transform: translateY(-50%); font-weight: 700; color: var(--tinta-2); }
-@container (max-width: 620px) {
-  .esq-cadena { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); gap: 18px 0; }
-  .esq-caja:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -17px; transform: translateX(-50%); }
-}
 .esq-leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 4px 0 10px; padding: 0; list-style: none; font-size: .8rem; color: var(--tinta-2); }
 .esq-leyenda li { display: flex; align-items: center; gap: 6px; }
 
 /* Barras de duración (sin estilos en línea: la política de seguridad no los admite) */
-.br-eje { position: relative; height: 18px; font-size: .74rem; color: var(--tinta-2); }
-.br-eje span { position: absolute; top: 0; white-space: nowrap; }
-.br-e0 { left: 0; }
-.br-e5 { left: 50%; transform: translateX(-50%); }
-.br-e10 { right: 0; }
 .br-fila { margin: 0 0 10px; }
-.br-t { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 10px; font-size: .88rem; margin: 0 0 3px; }
-.br-t span { color: var(--tinta-2); font-size: .82rem; }
-.br-pista { position: relative; height: 18px; border-left: 1px solid var(--tinta-2);
-  background: repeating-linear-gradient(90deg, transparent 0, transparent calc(10% - 1px), var(--linea) calc(10% - 1px), var(--linea) 10%); }
-.br-barra { position: absolute; top: 2px; bottom: 2px; left: 0; background: var(--fn-voto-b); border: 1.5px solid var(--fn-voto-t); border-radius: 0 3px 3px 0; box-sizing: border-box; }
+.br-t { font-size: .88rem; margin: 0 0 3px; }
+.br-t span { display: block; color: var(--tinta-2); font-size: .8rem; margin-top: 1px; }
+.br-pista { position: relative; height: 24px; border-left: 1px solid var(--tinta-2);
+  background: repeating-linear-gradient(90deg, transparent 0, transparent calc(50% - 1px), var(--linea) calc(50% - 1px), var(--linea) 50%); }
+.br-barra { position: absolute; top: 2px; bottom: 2px; left: 0; background: var(--fn-voto-b); border: 1.5px solid var(--fn-voto-t); border-radius: 0 3px 3px 0; box-sizing: border-box;
+  display: flex; align-items: center; padding: 0 7px; font-size: .76rem; font-weight: 600; color: var(--fn-voto-t); white-space: nowrap; overflow: hidden; }
 .br-ext { position: absolute; top: 2px; bottom: 2px; border: 1.5px dashed var(--fn-voto-t); border-left: 0; border-radius: 0 3px 3px 0; box-sizing: border-box;
-  background: repeating-linear-gradient(45deg, transparent 0, transparent 4px, var(--fn-voto-b) 4px, var(--fn-voto-b) 6px); }
+  display: flex; align-items: center; padding: 0 7px; font-size: .72rem; font-weight: 600; color: var(--fn-voto-t); white-space: nowrap; overflow: hidden;
+  background: color-mix(in srgb, var(--fn-voto-b) 35%, transparent); }
 .br-a3 { width: 30%; } .br-a5 { width: 50%; } .br-a9 { width: 90%; }
 .br-d5 { left: 50%; width: 50%; }
-.br-muestra { position: static; display: inline-block; width: 26px; height: 12px; flex: none; }
 
 /* Línea de tiempo (marcas y bandas colocadas por JS con CSSOM) */
 .lt-eje { position: relative; height: 18px; margin: 0 0 2px; font-size: .74rem; color: var(--tinta-2); }
