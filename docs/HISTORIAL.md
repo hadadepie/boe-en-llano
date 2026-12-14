@@ -3,6 +3,9 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 14/12/2026 (tests): `test_principal` simula la etiquetación
+- `tests/test_principal.py` simula ahora `etiquetar_carpeta`. Antes reescribía los JSON reales de `datos/normas` (y tardaba unos 1 min, con fallos intermitentes). Commit `b1955f2f`.
+
 ## Hecho el 14/12/2026 (T9, fase 3b): esquema, barras y línea de tiempo en Los tribunales; correcciones de citas derogadas
 - Corregida la cita derogada de la presidencia del Supremo (LOPJ 123 y 127 → 586, 587 y 630.1) y reescrita la ficha del Defensor (LO 3/1981); fichas completadas con quién nombra y mayoría (verificado en el BOE: `exploracion_tribunales/fase4` y `fase5`, sin versionar). Fiscal General: mandato en el art. 31 EOMF. Vacante del Defensor (18/11/2026, BOE-A-2026-24124) en la tabla.
 - Tres piezas nuevas: esquema «quién propone, con qué mayoría y quién nombra», barras de duración de mandato y línea de tiempo 2012-2026 (lee `renovaciones_instituciones.json`; notas de tramos en `nota_tramos`). Sin banda para el Fiscal General. Sin verificar: barrido del Tribunal de Cuentas 2012-2021 (unas 3.600 peticiones, descartado).
