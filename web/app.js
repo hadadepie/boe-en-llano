@@ -1519,6 +1519,36 @@ function botonCompartir(n) {
   return el("p", { clase: "compartir" }, boton, aviso);
 }
 
+// Identificador del BOE (enlazado a la norma) y botón para copiarlo.
+async function copiarTexto(texto) {
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(texto); return true; }
+  } catch (e) { /* se prueba el respaldo */ }
+  const t = el("textarea", { readonly: "", "aria-hidden": "true", style: "position:fixed;opacity:0" });
+  t.value = texto;
+  document.body.appendChild(t);
+  t.select();
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+  t.remove();
+  return ok;
+}
+
+function identificadorBoe(n, enlace) {
+  const boton = el("button", { type: "button", clase: "boton-compartir", "aria-live": "polite", texto: "Copiar" });
+  let espera;
+  boton.onclick = async () => {
+    if (!await copiarTexto(n.id)) return;
+    boton.textContent = "Copiado";
+    clearTimeout(espera);
+    espera = setTimeout(() => { boton.textContent = "Copiar"; }, 2000);
+  };
+  return el("p", { clase: "compartir" },
+    el("span", { texto: "Identificador BOE: " }),
+    el("a", { href: enlace, target: "_blank", rel: "noopener", texto: n.id }),
+    boton);
+}
+
 // ---------- El recorrido de la norma ----------
 // Una tira de pasos (quién la aprueba, el BOE, la entrada en vigor, el Congreso…) para ver de un vistazo
 // lo que la ficha cuenta con palabras. Solo hechos con fecha o estado de los datos; lo que no sabemos se
@@ -1875,6 +1905,7 @@ function pintarFicha(n) {
     botonCompartir(n),
     listaPreguntas(preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n), preguntaEncargos(n)),
     el("a", { clase: "enlace", href: ficha.enlace || n.url_html, target: "_blank", rel: "noopener", texto: "Leer el texto oficial en boe.es →" }),
+    identificadorBoe(n, ficha.enlace || n.url_html),
     el("p", { clase: "aviso", texto: ficha.aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }),
   );
 }
