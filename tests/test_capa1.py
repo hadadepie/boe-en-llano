@@ -217,3 +217,23 @@ def test_cuando_descarta_los_efectos_de_una_resolucion_y_sigue_buscando():
     assert capa1.extraer(None, "\n".join(base + [ajena]))["cuando"] is None
     propia = "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
     assert capa1.extraer(None, "\n".join(base + [ajena, propia]))["cuando"]["cita"].startswith("Este real decreto entrará")
+
+
+def test_cuanto_descarta_el_valor_facial_de_monedas_y_billetes():
+    assert capa1.importes("Se acuña una serie de monedas de 2 euros conmemorativas.") == []
+    assert capa1.importes("Se emiten billetes de cincuenta euros.") == []
+    p = "Se emiten piezas de 10 euros; el límite de gasto es de 1.440.000 euros."
+    assert [p[a:b] for a, b in capa1.importes(p)] == ["1.440.000 euros"]
+
+
+def test_cuanto_conserva_un_importe_de_gasto():
+    p = "El gasto asciende a 1.440.000 euros."
+    assert [p[a:b] for a, b in capa1.importes(p)] == ["1.440.000 euros"]
+
+
+def test_cuanto_descarta_valor_facial_lejos_de_la_moneda_y_aleaciones():
+    for p in ("Monedas destinadas a la circulación de 1 y 2 euros, se acuerda.",
+              "Moneda de 1,5 € de valor facial (Cupro-níquel).",
+              "Encima figura el valor facial de la pieza, 60 EURO; debajo, la marca.",
+              "Aleación: 25 % ± 1 % de Níquel siendo el resto de Cobre."):
+        assert capa1.importes(p) == [], p
