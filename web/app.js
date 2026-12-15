@@ -1913,9 +1913,11 @@ function bloqueLecturaPorCapas(n) {
     el("p", { clase: "nota", texto: "Extraído del texto por reglas, no por IA: son citas literales del BOE." }),
     el("dl", { clase: "capa1-filas" }, ...filas.map(([clave, etiqueta]) => {
       const f = c[clave];
+      // Cuánto enseña solo el importe (trozo literal de la cita), como en la maqueta; las demás filas, la frase.
+      const literal = clave === "cuanto" && f.importe ? f.importe : `${f.cita}${f.truncada && !/[.;:]$/.test(f.cita) ? " […]" : ""}`;
       return el("div", { clase: "capa1-fila" },
         el("dt", { texto: etiqueta }),
-        el("dd", {}, `«${f.cita}${f.truncada && !/[.;:]$/.test(f.cita) ? " […]" : ""}»`, " ", el("span", { clase: "capa1-parrafo", texto: `párrafo ${f.parrafo}` })));
+        el("dd", {}, `«${literal}»`, " ", el("span", { clase: "capa1-parrafo", texto: `párrafo ${f.parrafo}` })));
     })),
     el("p", { clase: "aviso", texto: (n.ficha || {}).aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }));
 }

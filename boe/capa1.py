@@ -13,6 +13,7 @@ import re
 from boe import resumir
 
 MIN_TEXTO = 1500        # por debajo, «sin texto suficiente»: no se intenta
+MIN_CITA = 15           # una «cita» más corta (la celda «80 %» de una tabla) no dice nada
 MIN_FILAS = 3           # filas con cita literal para publicar el bloque
 CAP_CITA = 320          # una cita más larga se recorta (siempre un trozo literal del párrafo)
 FILAS = ["que", "a_quien", "cuando", "cuanto", "plazo"]
@@ -65,7 +66,7 @@ _ABREV = {"art", "arts", "núm", "núms", "apdo", "apdos", "ap", "sr", "sra", "s
           "sa", "sl", "slu", "sau", "sme", "sres", "excmos", "avda", "pza", "admón", "cía", "tel", "dr", "dra"}
 _SIGLAS = re.compile(r"(?:[a-zñ]\.)+[a-zñ]?")  # «s.a», «s.m.e», «u.t.e»: siglas con puntos
 _CORTE_FRASE = re.compile(r"\.\s+(?=[A-ZÁÉÍÓÚÑ«\"(¿])")
-_ENUMERADOR = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[a-z]\))\s+")
+_ENUMERADOR = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[a-z]\))\s+(?![%€])")  # «80 %» no es una enumeración
 
 
 def frases(p):
@@ -384,13 +385,15 @@ def cita_literal(texto, f):
 # ---------- Lo que se guarda y se publica ----------
 
 def capa1(norma, texto):
-    """Campo «capa1» de una norma: {fila: {"cita", "parrafo", "truncada"}} solo con las filas que tienen cita,
+    """Campo «capa1» de una norma: {fila: {"cita", "parrafo", "truncada"}} (Cuánto, además, el "importe" literal que
+    muestra la ficha) solo con las filas que tienen cita,
     o None si no se publica: texto corto, sentencia o decisión de un tribunal, corrección de errores,
     o menos de MIN_FILAS filas con cita literal. `A quién` cuenta solo si viene de un encabezado de ámbito."""
     norma = norma or {}
     if len(texto or "") < MIN_TEXTO or norma.get("tribunal") or (norma.get("rango") or "").startswith("Corrección"):
         return None
     filas = extraer(None, texto)  # sin norma: nada de «clasificado» (no es cita)
-    res = {k: {"cita": f["cita"], "parrafo": f["parrafo"], "truncada": f["truncada"]}
-           for k in FILAS if (f := filas.get(k)) and f.get("cita")}
+    res = {k: {"cita": f["cita"], "parrafo": f["parrafo"], "truncada": f["truncada"],
+               **({"importe": f["importe"]} if k == "cuanto" and f.get("importe") else {})}  # trozo literal de la cita
+           for k in FILAS if (f := filas.get(k)) and len(f.get("cita") or "") >= MIN_CITA}
     return res if len(res) >= MIN_FILAS else None

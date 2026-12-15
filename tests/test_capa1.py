@@ -34,7 +34,9 @@ DOS_FILAS = "\n".join([
 def test_con_tres_filas_o_mas_se_guarda_solo_lo_citado():
     c = capa1.capa1({"rango": "Real Decreto"}, DECRETO)
     assert set(c) == {"que", "a_quien", "cuando", "cuanto", "plazo"}
-    assert all(set(f) == {"cita", "parrafo", "truncada"} for f in c.values())  # nada de «importe», «tipo» ni «clasificado»
+    # Nada de «tipo» ni «clasificado»; solo Cuánto lleva además el «importe».
+    assert all(set(f) == {"cita", "parrafo", "truncada"} | ({"importe"} if k == "cuanto" else set()) for k, f in c.items())
+    assert c["cuanto"]["importe"] == "cincuenta y nueve mil trescientos diez euros"
     assert c["que"]["cita"].startswith("Este real decreto tiene por objeto regular")
     assert c["a_quien"]["cita"] == "La entidad beneficiaria de la subvención será la Fundación Ejemplo."
 
@@ -43,6 +45,7 @@ def test_cada_cita_es_un_trozo_literal_del_parrafo_que_dice():
     lista = DECRETO.splitlines()
     for f in capa1.capa1({}, DECRETO).values():
         assert f["cita"] in lista[f["parrafo"] - 1]
+        assert f.get("importe", "") in lista[f["parrafo"] - 1]  # el importe es un trozo literal del párrafo
 
 
 def test_con_menos_de_tres_filas_no_hay_bloque():
@@ -108,3 +111,12 @@ def test_exportar_lleva_capa1_al_detalle_y_no_a_la_semana():
     assert exportar.norma_detalle(web)["capa1"] == lectura
     sin = exportar.norma_para_web({k: v for k, v in n.items() if k != "capa1"})
     assert "capa1" not in exportar.norma_detalle(sin)  # sin bloque: el campo no existe (no una lista vacía)
+
+
+def test_una_celda_de_tabla_con_un_porcentaje_no_es_una_cita():
+    # «80 %» no es una enumeración («1. »): antes la cita quedaba en «%» y la fila se publicaba.
+    assert capa1.cita_en("80\u202f%", 0) == ("80\u202f%", False)
+    texto = DECRETO.replace("El importe máximo asciende a cincuenta y nueve mil trescientos diez euros (59.310,00 €), con cargo al presupuesto.",
+                            "80\u202f%")
+    assert capa1.extraer(None, texto)["cuanto"]["importe"] == "80\u202f%"
+    assert "cuanto" not in capa1.capa1({}, texto)  # cita de 4 caracteres: la fila no se publica
