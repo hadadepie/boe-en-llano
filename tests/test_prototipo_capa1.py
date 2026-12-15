@@ -298,3 +298,33 @@ def test_ejecutar_de_principio_a_fin_solo_escribe_en_la_salida(tmp_path):
     assert json.loads(base.with_suffix(".json").read_text(encoding="utf-8"))["cobertura"]["global"]["normas"] == 3
     assert "Cobertura" in base.with_suffix(".md").read_text(encoding="utf-8")
     assert len(datos["ejemplos"]) == 3
+
+
+def test_a_quien_no_salta_un_parrafo_que_empieza_como_encabezado_pero_es_frase():
+    lista = ["Artículo 2. Ámbito de aplicación.", "Primero. Será de aplicación a todas las personas empleadas."]
+    a = p1.fila_a_quien(lista, 0, {})
+    assert a and a["parrafo"] == 2
+
+
+def test_a_quien_con_beneficiarios_sin_articulo():
+    a = p1.fila_a_quien(["Primero. Beneficiarios.", "Podrán ser beneficiarias las entidades locales de la provincia."], 0, {})
+    assert a and a["parrafo"] == 2 and a["cita"].startswith("Podrán ser beneficiarias")
+
+
+def test_anexo_modelo_solo_por_titulo():
+    cuantias = ["ANEXO I", "Cuantías de las ayudas", "Según el modelo de financiación vigente, la ayuda será de 5.000 euros.",
+                "ANEXO II", "Modelo de solicitud", "Texto tipo.", "ANEXO III", "Cuantías finales", "Total 3.000 euros."]
+    assert p1.parrafos_modelo(cuantias) == {3, 4, 5}
+    assert p1.parrafos_modelo(["ANEXO", "Convenio marco de colaboración", "texto"]) == set()
+    assert p1.parrafos_modelo(["ANEXO", "Convenio tipo de colaboración", "texto"]) == {0, 1, 2}
+
+
+def test_arranque_articulado_art_con_punto_y_sin_articulos():
+    assert p1.inicio_cuanto_plazo(["Preámbulo largo.", "Art. 1. Objeto."], 0) == 1
+    assert p1.inicio_cuanto_plazo(["Texto sin articulado.", "Otro texto."], 0) == 0
+
+
+def test_cita_recortada_no_empieza_por_siglas():
+    p = "Empresa Pública Ejemplo, SA, a través del servicio de ayudas " + "con relleno de palabras " * 30 + "abonará 12,5 euros."
+    cita, trunc = p1.cita_en(p, p.index("12,5"))
+    assert trunc and not cita.startswith("SA,") and "12,5" in cita and cita in p

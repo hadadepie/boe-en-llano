@@ -227,9 +227,7 @@ _AMBITO = re.compile(
 _TITULO_AMBITO = re.compile(r"\b(?:[aá]mbito (?:de aplicaci[oó]n|subjetivo|personal)|destinatari|beneficiari)", re.I)
 
 
-# Título de una disposición que modifica otra norma: su «condiciones de aplicación…» no es el ámbito de esta norma.
-_DISPOSICION_MODIFICA = re.compile(
-    r"^\s*Disposici[oó]n\s+(?:adicional|transitoria|derogatoria|final)\s+\S+(?:\s+\S+)?\s*\.\s*Modifica", re.I)
+# (Una disposición que modifica otra norma no se filtra aparte: sin encabezado de ámbito, fila_a_quien no la mira.)
 
 
 def fila_a_quien(lista, inicio, norma=None):
@@ -242,7 +240,7 @@ def fila_a_quien(lista, inicio, norma=None):
         if es_encabezado(lista[i]) and _TITULO_AMBITO.search(lista[i]):
             for j in range(i + 1, min(i + 3, fin)):
                 p = lista[j]
-                if len(p) < 30 or es_encabezado(p) or _ENCABEZADO.match(p) and len(p) <= 100:
+                if len(p) < 30 or es_encabezado(p):
                     continue  # otro encabezado, no el contenido
                 r = fila(lista, j, 0)
                 if r and not r["cita"].rstrip().endswith(":"):
@@ -370,14 +368,16 @@ def fila_plazo(lista, inicio, cuando=None, excluir=()):
 
 # ---------- Preámbulo y convenios modelo (no cuentan en Cuánto y Plazo) ----------
 
-_ARRANQUE_ARTICULADO = re.compile(r"^(Art[ií]culo|Disposici[oó]n|T[IÍ]TULO|CAP[IÍ]TULO|Primero|Art\.)\b", re.I)
+_ARRANQUE_ARTICULADO = re.compile(r"^(Art[ií]culo|Disposici[oó]n|T[IÍ]TULO|CAP[IÍ]TULO|Primero)\b|^Art\.(?=\s)", re.I)
 _ANEXO = re.compile(r"^ANEXO\b", re.I)
-_MODELO = re.compile(r"\bmodelo\b|\bconvenio (?:tipo|marco|modelo)\b|\bconvenio\b.{0,40}\btipo\b", re.I)
+# Solo si el título del anexo (su línea o la siguiente) empieza por «modelo de…» o «convenio tipo»; «convenio marco» o «modelo» suelto no excluyen.
+_MODELO = re.compile(r"^(?:ANEXO\b[^.:]{0,30}[.:\-–]?\s*)?(?:modelo de|convenio tipo)\b", re.I)
 
 
 def inicio_cuanto_plazo(lista, inicio):
     """Dónde empieza lo que cuenta para Cuánto y Plazo: sin fórmula «resuelve:»/«dispongo» que marque el fin
-    del preámbulo (inicio 0), se empieza en el primer artículo/disposición/título, no en la exposición de motivos."""
+    del preámbulo (inicio 0), se empieza en el primer artículo/disposición/título, no en la exposición de motivos.
+    Si con inicio 0 no hay ninguno, se devuelve 0 (se analiza todo el texto)."""
     if inicio == 0:
         for i, p in enumerate(lista):
             if len(p) <= 140 and _ARRANQUE_ARTICULADO.match(p):
@@ -390,7 +390,7 @@ def parrafos_modelo(lista):
     excl, dentro = set(), False
     for i, p in enumerate(lista):
         if _ANEXO.match(p) and len(p) <= 160:
-            dentro = any(_MODELO.search(q) and len(q) <= 200 for q in lista[i:i + 3])
+            dentro = any(_MODELO.search(q) and len(q) <= 200 for q in lista[i:i + 2])
         if dentro:
             excl.add(i)
     return excl
