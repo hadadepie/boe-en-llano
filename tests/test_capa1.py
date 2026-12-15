@@ -113,6 +113,40 @@ def test_exportar_lleva_capa1_al_detalle_y_no_a_la_semana():
     assert "capa1" not in exportar.norma_detalle(sin)  # sin bloque: el campo no existe (no una lista vacía)
 
 
+def test_capa1_nunca_guarda_clasificado_de_a_quien():
+    norma = {"rango": "Real Decreto", "competencias": {"a_quien": {"valor": "empresas", "texto": "x"}}}
+    c = capa1.capa1(norma, DECRETO)
+    assert all("clasificado" not in f for f in c.values())
+    d = guardar.derivados_de_texto({"id": "X", "rango": "Real Decreto"}, DECRETO)
+    assert all("clasificado" not in f for f in d["capa1"].values())
+
+
+def test_completar_textos_oficiales_quita_capa1_si_ya_no_sale(tmp_path, monkeypatch):
+    monkeypatch.setattr(descargar, "descargar_norma_xml", lambda *a, **k: _xml(DOS_FILAS))
+    ruta = tmp_path / "normas" / "BOE-A-2026-0000A.json"
+    guardar.escribir_json(ruta, {"id": "BOE-A-2026-0000A", "rango": "Real Decreto",
+                                 "capa1": {"que": {"cita": "obsoleta", "parrafo": 1, "truncada": False}}})
+    guardar.completar_textos_oficiales(tmp_path, rehacer=True)
+    assert "capa1" not in json.loads(ruta.read_text(encoding="utf-8"))
+
+
+def test_completar_capa1_cuenta_las_omitidas_sin_xml(tmp_path, capsys):
+    guardar.escribir_json(tmp_path / "normas" / "BOE-A-2026-0000C.json", {"id": "BOE-A-2026-0000C"})
+    assert guardar.completar_capa1(tmp_path) == 0
+    assert "Omitidas por no tener el XML en crudo (conservan su capa1, si la tenían): 1" in capsys.readouterr().out
+
+
+def test_el_importe_de_cuanto_es_subcadena_de_su_cita_en_los_datos():
+    carpeta = guardar.CARPETA_DATOS / "normas"
+    vistas = 0
+    for archivo in carpeta.glob("*.json"):
+        f = (json.loads(archivo.read_text(encoding="utf-8")).get("capa1") or {}).get("cuanto")
+        if f:
+            vistas += 1
+            assert f.get("importe", "") in f["cita"], archivo.name
+    assert vistas > 0
+
+
 def test_una_celda_de_tabla_con_un_porcentaje_no_es_una_cita():
     # «80 %» no es una enumeración («1. »): antes la cita quedaba en «%» y la fila se publicaba.
     assert capa1.cita_en("80\u202f%", 0) == ("80\u202f%", False)

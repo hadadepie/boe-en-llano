@@ -399,10 +399,12 @@ def completar_capa1(carpeta_datos=CARPETA_DATOS):
     ya no cumple las reglas, se le quita. Devuelve cuántas cambia."""
     carpeta_datos = Path(carpeta_datos)
     cambiadas = 0
+    omitidas = 0
     for archivo in sorted((carpeta_datos / "normas").glob("*.json")):
         norma = json.loads(archivo.read_text(encoding="utf-8"))
         xml = carpeta_datos / "crudo" / "normas" / f"{norma['id']}.xml"
         if not xml.exists():
+            omitidas += 1
             continue
         lectura = capa1.capa1(norma, texto_de_xml(xml.read_text(encoding="utf-8")))
         if lectura == norma.get("capa1"):
@@ -412,6 +414,8 @@ def completar_capa1(carpeta_datos=CARPETA_DATOS):
             actualizada["capa1"] = lectura
         escribir_json(archivo, actualizada)
         cambiadas += 1
+    if omitidas:
+        print(f"Omitidas por no tener el XML en crudo (conservan su capa1, si la tenían): {omitidas}")
     return cambiadas
 
 

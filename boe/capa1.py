@@ -394,6 +394,6 @@ def capa1(norma, texto):
         return None
     filas = extraer(None, texto)  # sin norma: nada de «clasificado» (no es cita)
     res = {k: {"cita": f["cita"], "parrafo": f["parrafo"], "truncada": f["truncada"],
-               **({"importe": f["importe"]} if k == "cuanto" and f.get("importe") else {})}  # trozo literal de la cita
+               **({"importe": f["importe"]} if k == "cuanto" and f.get("importe") and f["importe"] in f["cita"] else {})}  # trozo literal de la cita (si la cita recortada lo deja fuera, no se guarda)
            for k in FILAS if (f := filas.get(k)) and len(f.get("cita") or "") >= MIN_CITA}
     return res if len(res) >= MIN_FILAS else None
