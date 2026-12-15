@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 72,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuota a la que se refiere el segundo párrafo del apartado 2 de la disposición adicional decimonovena, a satisfacer por los mutualistas, se incrementará progresivamente hasta alcanzar el 100 por ciento en 2028, de forma que en 2026 ascenderá al 86 por ciento y en 2027 al 93 por ciento de la cuota resultante de",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Reglamentariamente, en el plazo máximo de tres meses desde la aprobación de la ley, se establecerán los términos y condiciones que deban concurrir para solicitar la transferencia de derechos económicos acumulados mencionados en el primer párrafo del apartado 1 de esta disposición transitoria, y para la conversión de",
+      "parrafo": 54,
+      "truncada": true
+    }
   }
 }

@@ -278,5 +278,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Ayudas directas para jóvenes en los servicios de transporte público colectivo durante el periodo estival de 2026",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 130,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Renfe Viajeros S.M.E., SA, aplicará a las personas que cumplan los requisitos establecidos en el artículo anterior, durante el periodo y con las condiciones establecidas en dicho artículo, un descuento del 90 % sobre el precio del billete sencillo y el billete de ida y vuelta en los servicios de transporte ferroviario",
+      "parrafo": 70,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las empresas ferroviarias que decidan aplicar este descuento en los servicios comerciales deberán comunicarlo mediante escrito remitido en el plazo máximo de diez días desde la entrada en vigor de este real decreto-ley, a la Dirección General de Transporte por Carretera y Ferrocarril del Ministerio de Transportes y",
+      "parrafo": 82,
+      "truncada": true
+    }
   }
 }

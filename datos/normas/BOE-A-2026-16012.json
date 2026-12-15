@@ -117,5 +117,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a favor de la Universidad Politécnica de Madrid, para las actividades que desarrolla el Laboratorio Oficial José María de Madariaga, con el fin de contribuir al desarrollo de actividades en materia de seguridad minera y explosivos, para",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Universidad Politécnica de Madrid, para las actividades que desarrolla el Laboratorio Oficial José María de Madariaga.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La subvención a la Universidad Politécnica de Madrid, para las actividades que desarrolla el Laboratorio Oficial José María de Madariaga, ascenderá a la cuantía de 1.200.000,00 euros, que se financiará con cargo a la partida presupuestaria 23.09.423N.751 del presupuesto de gastos del Ministerio para la Transición",
+      "parrafo": 62,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "No será necesario aportar nuevas certificaciones si las aportadas con carácter previo a la formalización del convenio, no han rebasado el plazo de seis meses de validez según prevé el artículo 88 del Reglamento de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 67,
+      "truncada": false
+    }
   }
 }

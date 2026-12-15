@@ -127,5 +127,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobación de los Estatutos del Consejo General de Colegios Oficiales de Farmacéuticos de España.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La aprobación de la moción de censura determinará el cese del mandato de los cargos, cuyos titulares permanecerán en funciones, y la inmediata convocatoria del proceso electoral, que se celebrarán en el plazo máximo de tres meses.",
+      "parrafo": 265,
+      "truncada": false
+    }
   }
 }

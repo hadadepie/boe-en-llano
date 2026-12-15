@@ -86,5 +86,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban por la presente ley los Presupuestos Generales de la Comunidad Autónoma de Cantabria para el año 2026, que están integrados por:",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente apartado, igualmente, surtirá efectos para los nombramientos de los funcionarios en prácticas de cuerpos docentes no universitarios otorgados a partir del curso escolar 2024/2025.",
+      "parrafo": 505,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para la ejecución de los programas integrados en el estado de gastos del Presupuesto del párrafo a), del artículo anterior, se aprueban créditos por importe de tres mil novecientos veinticinco millones trescientos cuarenta y cuatro mil ochocientos treinta y seis euros (3.925.344.836 €), cuya distribución por política",
+      "parrafo": 64,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El informe, que en el supuesto de proyectos de convenios o acuerdos colectivos será evacuado en el plazo máximo de diez días a contar desde la fecha de recepción del proyecto y de su valoración, que remitirá el órgano competente, versará sobre aquellos extremos de los que se deriven consecuencias directas o indirectas",
+      "parrafo": 640,
+      "truncada": true
+    }
   }
 }

@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional, por razones de interés público y social, a la Fundación Partnership for Research and Innovation in the Mediterranean Area (PRIMA), al Centro de Regulación Genómica (CRG), a la Universidad de Zaragoza (UZ), al",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Fundación PRIMA, para sufragar gastos de funcionamiento y corrientes en los que incurra en el cumplimiento de sus fines, entre los que se encuentran los gastos correspondientes al alquiler, mantenimiento y suministros de su sede en Barcelona.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 141,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El presupuesto de gastos a que hace referencia el artículo 5 y su distribución por conceptos, a la que deberá ajustarse la ejecución salvo desviaciones justificadas que como máximo podrán alcanzar el 15 % del presupuesto total.",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas deberán presentar la siguiente documentación por medios electrónicos, dirigida al órgano instructor del procedimiento, en el plazo de quince días hábiles, contados desde el día siguiente al de la entrada en vigor de este real decreto:",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

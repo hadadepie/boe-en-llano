@@ -96,5 +96,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea la Comisión Interministerial de Inmigración (en adelante, la Comisión Interministerial), para el impulso y coordinación de las medidas que hayan de adoptarse por la Administración General del Estado con el fin de atender los flujos inmigratorios irregulares en territorio español.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión Interministerial se constituirá en el plazo de un mes desde la entrada en vigor de este real decreto.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

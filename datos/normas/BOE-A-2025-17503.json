@@ -114,5 +114,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1157/2021, de 28 de diciembre, por el que se regulan los medicamentos veterinarios fabricados industrialmente.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución se dictará en un plazo máximo de seis meses desde la entrada de la solicitud en el registro electrónico de la Agencia.",
+      "parrafo": 99,
+      "truncada": false
+    }
   }
 }

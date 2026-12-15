@@ -127,5 +127,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la organización y funcionamiento de la Cámara Oficial de Comercio, Industria, Servicios y Navegación en la Ciudad de Melilla.",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 214,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La adopción de acuerdos referentes a la adquisición y disposición de bienes, pudiendo delegar esta facultad en el Comité Ejecutivo, para importes inferiores al 25 por ciento del activo fijo de la Cámara, sin perjuicio de lo indicado en el artículo 17 de este real decreto.",
+      "parrafo": 117,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las personas candidatas podrán presentar su candidatura por escrito en el plazo de quince días hábiles, contado desde el día siguiente al de la publicación de este real decreto en el «Boletín Oficial del Estado».",
+      "parrafo": 194,
+      "truncada": false
+    }
   }
 }

@@ -149,5 +149,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente Ley tiene por objeto regular la ordenación del transporte marítimo de pasajeros y mercancías, que se desarrolle entre puertos o puntos de la Comunidad Autónoma de Cantabria, sin conexión con puertos o puntos de otros ámbitos territoriales, realizado por armadores comunitarios que utilicen embarcaciones",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La actividad de transporte marítimo, de pasaje y de mercancías, realizado dentro del ámbito territorial de la Comunidad Autónoma de Cantabria en embarcaciones despachadas para estos fines por la autoridad marítima y a cambio de una contraprestación económica, con independencia de la finalidad que tenga y del carácter",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días siguientes al de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 251,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La compensación será igual al 50% del coste del billete por un retraso superior a media hora e inferior a dos horas a la hora de llegada y del 200% del importe del billete cuando sea superior a dos horas respecto de la hora de llegada prevista, con independencia del resto de derechos que le asistan a la persona usuaria",
+      "parrafo": 111,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las empresas registradas tendrán que comunicar en el plazo máximo de veinticuatro horas, a través del registro electrónico común de Cantabria, los cambios en las personas responsables a las que se refiere el artículo 7.3 y, con carácter previo a su aplicación, las variaciones que se realicen sobre los servicios que",
+      "parrafo": 75,
+      "truncada": true
+    }
   }
 }

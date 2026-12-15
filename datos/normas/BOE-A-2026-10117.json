@@ -130,5 +130,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es establecer los principios generales de la simplificación administrativa y adoptar las medidas organizativas, procedimentales y de mejora regulatoria, con el fin de conseguir una Administración más sencilla y cercana, que ponga el foco en la ciudadanía, contribuyendo además a lograr condiciones",
+      "parrafo": 54,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley será de aplicación a la Administración General de la Comunidad Autónoma de La Rioja, a sus organismos públicos y a los demás entes integrantes de su sector público cuando ejerzan potestades administrativas.",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de La Rioja».",
+      "parrafo": 615,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las infracciones leves se sancionarán con multas de 600 euros a 3.000 euros.",
+      "parrafo": 395,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Transcurrido el plazo máximo fijado para la emisión de los informes y dictámenes preceptivos necesarios para la resolución de un procedimiento administrativo sin que estos se hayan evacuado, y habiéndose superado el plazo máximo de tres meses de suspensión del procedimiento al amparo de lo establecido en la ley de",
+      "parrafo": 155,
+      "truncada": true
+    }
   }
 }

@@ -80,5 +80,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobar los Estatutos de la Universidad de La Rioja y disponer la publicación de su texto íntegro en el «Boletín Oficial de La Rioja».",
+      "parrafo": 2,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente modificación de Estatutos entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de La Rioja».",
+      "parrafo": 1537,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Personal de los cuerpos docentes universitarios funcionarios y profesorado permanente laboral: Cincuenta y uno por ciento.",
+      "parrafo": 342,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el supuesto extraordinario previsto en el artículo 57.c) de estos Estatutos, la iniciativa será presentada ante la mesa del Claustro Universitario, la cual deberá convocar al Pleno de dicho órgano, en sesión extraordinaria, en el plazo máximo de treinta días.",
+      "parrafo": 481,
+      "truncada": false
+    }
   }
 }

@@ -128,5 +128,22 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la orden es determinar para el periodo comprendido entre el 1 octubre de 2023 y el 30 de septiembre de 2024, en adelante año de gas 2024, el valor concreto de los cargos unitarios del sistema gasista destinados a financiar los costes regulados no asociados al uso de las instalaciones, así como la",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "De acuerdo con lo dispuesto en el apartado I.4.1.segundo.e) del anexo de la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia (CNMC), la tasa de la CNMC será de 0,140 por ciento de la facturación de peajes, cánones y cargos.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "– Los sujetos que comuniquen mediante declaración responsable a la comercializadora, en un plazo máximo de treinta días desde la entrada en vigor de la orden, experimentar dificultades de naturaleza técnica o administrativa que les impide el cumplimiento del plazo previsto en el apartado anterior, deberán instalar",
+      "parrafo": 51,
+      "truncada": true
+    }
   }
 }

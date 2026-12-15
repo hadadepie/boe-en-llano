@@ -87,5 +87,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La financiación de los servicios postales necesarios con motivo de las elecciones objeto de este acuerdo y que deba ser asumida por el Ministerio del Interior, se llevará a cabo con cargo al crédito 16.01.924M.227.05 «Procesos Electorales y Consultas populares», que tiene la consideración de crédito ampliable según se",
+      "parrafo": 112,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "De conformidad con lo previsto en la Orden Ministerial de 3 de mayo de 1977 por la que se fijan las tarifas postales especiales para los envíos de impresos de propaganda electoral, la tarifa postal especial aplicable será de 0,006 euros, correspondiendo el pago del resto del importe hasta alcanzar el precio del",
+      "parrafo": 67,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Cualquiera que sea el procedimiento utilizado, sea manual o de otra naturaleza, en los sobres con la documentación electoral que deben llegar a cada Mesa electoral debe constar la fecha de su certificación, de manera que permita a dicha Mesa comprobar que se ha hecho dentro del plazo legalmente previsto.",
+      "parrafo": 89,
+      "truncada": false
+    }
   }
 }

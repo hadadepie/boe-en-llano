@@ -512,5 +512,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento de las medidas que, de acuerdo con lo dispuesto en los artículos 40 y 41 de la Ley 17/2011, de 5 de julio, de seguridad alimentaria y nutrición, deben adoptarse en el ámbito escolar para garantizar una alimentación saludable y sostenible.",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente real decreto se aplica a los centros educativos públicos, a los centros concertados y a los centros privados, que imparten educación infantil (2.º ciclo), primaria, educación especial, educación secundaria obligatoria, bachillerato o ciclos formativos de formación profesional de grado básico o medio.",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los doce meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 142,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Al menos el 45 % de las raciones de frutas y hortalizas que se oferten serán de temporada.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

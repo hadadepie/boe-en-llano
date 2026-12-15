@@ -227,5 +227,32 @@
       "duracion": "título: «incendio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este reglamento tiene por objeto establecer los requisitos que deben cumplir los establecimientos industriales en lo relativo a su seguridad en caso de incendio, para prevenir la aparición de incendios y para dar una respuesta adecuada en caso de producirse, estableciendo medidas para facilitar su rápida detección,",
+      "parrafo": 900,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de este Reglamento son los establecimientos industriales, entendiendo como tales a aquellos cuyo uso principal es industrial.",
+      "parrafo": 903,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor al mes de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 891,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que resulten daños materiales superiores a 30.000 euros.",
+      "parrafo": 1024,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si se opta por aplicar el Reglamento aprobado por el Real Decreto 2267/2004, de 3 de diciembre, dichos establecimientos dispondrán de un plazo máximo de cuatro años desde la entrada en vigor de este real decreto para finalizar la construcción y ponerse en marcha.",
+      "parrafo": 42,
+      "truncada": false
+    }
   }
 }

@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención con carácter excepcional y por razones de interés público, económico y social a la Asociación de Diseño Industrial ADI-FAD para desarrollar una guía que sirva como herramienta de soporte a la industria para el progreso en la transición",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será la Asociación de Diseño Industrial ADI-FAD.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 111,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención es de cien mil euros.",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria, en el plazo de siete días desde la publicación de este real decreto presentará la solicitud y la documentación correspondiente en el registro electrónico, accesible a través de la sede electrónica asociada al Ministerio de Industria y Turismo, dirigida a la Dirección General de Industria y de",
+      "parrafo": 33,
+      "truncada": true
+    }
   }
 }

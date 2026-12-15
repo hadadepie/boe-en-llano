@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional, por razones de interés público, a la Fundación Partnership for Research and Innovation in the Mediterranean Area (PRIMA), a la Fundación Centro de Regulación Genómica (CRG), a la Universidad de Zaragoza (UNIZAR) y",
+      "parrafo": 33,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Fundación Partnership for Research and Innovation in the Mediterranean Area (Fundación PRIMA), fundación privada sin ánimo de lucro constituida al amparo de la Ley 50/2002, de 26 de diciembre, de Fundaciones, para sufragar gastos de funcionamiento y corrientes en los que incurra en el cumplimiento de sus fines,",
+      "parrafo": 59,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 140,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Será considerado como gasto subvencionable, por un importe máximo de 2.000 euros, el correspondiente al informe de un auditor de cuentas inscrito como ejerciente en el Registro Oficial de Auditores de Cuentas, dependiente del Instituto de Contabilidad y Auditoría de Cuentas, de acuerdo con el artículo 74 del Reglamento",
+      "parrafo": 69,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas deberán presentar la siguiente documentación, dirigida al órgano instructor del procedimiento, en el plazo de quince días hábiles, contados desde el día siguiente al de la entrada en vigor de este real decreto:",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

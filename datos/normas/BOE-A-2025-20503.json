@@ -91,5 +91,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto crear la sede electrónica del organismo autónomo Agencia Española de Seguridad Alimentaria y Nutrición, de acuerdo con lo dispuesto en el artículo 38 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, así como en el Real Decreto 203/2021, de 30 de marzo,",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución producirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La sede electrónica de la Agencia estará operativa en el plazo máximo de doce meses desde la fecha de producción de efectos de esta resolución.",
+      "parrafo": 47,
+      "truncada": false
+    }
   }
 }

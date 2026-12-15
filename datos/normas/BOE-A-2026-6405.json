@@ -101,5 +101,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto la creación de la Comisión Interministerial para la transformación y sostenibilidad de los cuidados de larga duración (en adelante, la Comisión Interministerial) y regular sus atribuciones, composición y funcionamiento.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La Comisión Interministerial se configura como el órgano colegiado de coordinación estratégica de la Administración General del Estado, con el fin de garantizar la sostenibilidad, la coherencia y la eficacia de las políticas públicas en materia de cuidados de larga duración.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión Interministerial se constituirá en el plazo máximo de dos meses desde la entrada en vigor de este real decreto.",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

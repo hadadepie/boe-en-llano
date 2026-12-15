@@ -135,5 +135,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden DSA/1029/2021, de 20 de septiembre, por la que se establecen para el período 2021-2027 las bases reguladoras para la concesión de subvenciones en el marco del Programa europeo «Erasmus+», para los capítulos de educación no formal, modificada por Orden DSA/619/2023, de 6 de junio.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para subvenciones de importe superior a 30.000 euros, a acreditar el cumplimiento de lo previsto en el artículo 13.3bis de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.»",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Estar legalmente constituidas y en su caso, debidamente inscritas en el correspondiente registro público, dentro del plazo de presentación de las solicitudes.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

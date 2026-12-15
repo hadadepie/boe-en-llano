@@ -122,5 +122,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto la regulación de los servicios y las prestaciones económicas por grado de dependencia, y los criterios para determinar las intensidades de protección de los servicios del catálogo establecidos en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a",
+      "parrafo": 84,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 129,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Asimismo, la cuantía del nivel mínimo de protección garantizado por la Administración General del Estado para cada persona beneficiaria del Sistema para la Autonomía y Atención a la Dependencia, incluida en el Grado III+, de dependencia extrema se fija en 4.930 euros al mes.",
+      "parrafo": 66,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El derecho de acceso a las prestaciones derivadas del reconocimiento de la situación de dependencia se generará desde la fecha de la resolución de reconocimiento de las prestaciones o, en su caso, cuando haya transcurrido el plazo de tres meses desde la presentación de la solicitud sin haberse dictado y notificado",
+      "parrafo": 79,
+      "truncada": true
+    }
   }
 }

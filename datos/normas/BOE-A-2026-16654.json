@@ -552,5 +552,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Gobierno, en el plazo de doce meses desde la entrada en vigor de esta Ley, actualizará el Documento Marco de Cribado Poblacional, en el marco del Consejo Interterritorial del Sistema Nacional de Salud, de tal manera que desarrolle el procedimiento, los criterios y los requisitos de evaluación a verificar, así como",
+      "parrafo": 54,
+      "truncada": true
+    }
   }
 }

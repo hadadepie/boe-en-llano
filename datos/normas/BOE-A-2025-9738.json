@@ -163,5 +163,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es establecer las normas de calidad aplicables a la producción y comercialización de aceites vegetales comestibles, con excepción de los aceites de oliva y de orujo de oliva, regulados por su norma específica.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta norma es de aplicación a todos los aceites vegetales comestibles distintos de los de oliva y de orujo de oliva, elaborados y comercializados en España, sin perjuicio de lo establecido en la cláusula de reconocimiento mutuo contenida en la disposición adicional única.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 108,
+      "truncada": false
+    }
   }
 }

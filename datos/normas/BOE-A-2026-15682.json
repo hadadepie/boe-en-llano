@@ -100,5 +100,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este decreto-ley es determinar las actuaciones indispensables que deben llevar a cabo las empresas concesionarias de los servicios interurbanos de transporte de viajeros por carretera, consistentes en la descarbonización de la flota de vehículos destinados al servicio y la adecuación de los sistemas de",
+      "parrafo": 102,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El objeto de este decreto-ley es determinar las actuaciones indispensables que deben llevar a cabo las empresas concesionarias de los servicios interurbanos de transporte de viajeros por carretera, consistentes en la descarbonización de la flota de vehículos destinados al servicio y la adecuación de los sistemas de",
+      "parrafo": 102,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor al día siguiente de la publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 163,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– Vehículos 100 % eléctricos (BEV).",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Compromiso de disponer, en un plazo máximo de ocho meses, de un sistema de ayuda a la explotación e información (SAE) para dar respuesta a las crecientes necesidades de información de los usuarios de transporte público con respecto a las previsiones de llegadas, y posicionamiento de los vehículos.",
+      "parrafo": 123,
+      "truncada": false
+    }
   }
 }

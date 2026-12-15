@@ -174,5 +174,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto promover el desarrollo sostenible del territorio gallego mediante la regulación y promoción de las siguientes actuaciones e instrumentos:",
+      "parrafo": 118,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "A fin de contribuir a regular y preservar el ambiente, y especialmente velar por la gestión racional y sostenible del litoral, teniendo en cuenta sus extraordinarios valores ambientales, con carácter de ingreso compensatorio y naturaleza impositiva extrafiscal y real, se crea el canon a las infraestructuras necesarias",
+      "parrafo": 355,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 595,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "4.° El suministro de la energía incluida en el contrato o contratos de suministro de energía (PPA) suponga, al menos, el 50 % de la energía producida por el proyecto.",
+      "parrafo": 242,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se establece un plazo de dos meses desde la indicada publicación como periodo de desistimiento en caso de que las entidades no estén de acuerdo con las nuevas condiciones, debiendo remitir a la Sociedade Galega do Medio Ambiente, SA, dentro de dicho plazo el acuerdo adoptado por el órgano competente de la entidad local",
+      "parrafo": 540,
+      "truncada": true
+    }
   }
 }

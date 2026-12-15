@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por «mecanismo de gestión basado en áreas» se entiende un mecanismo, incluida un área marina protegida, para una zona definida geográficamente, mediante el cual se gestionan uno o varios sectores o actividades con el fin de alcanzar determinados objetivos de conservación y uso sostenible de conformidad con el presente",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente Acuerdo se aplicará a las zonas situadas fuera de la jurisdicción nacional.",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Las decisiones adoptadas en virtud de la presente parte entrarán en vigor 120 días después de la reunión de la Conferencia de las Partes en la que se hayan adoptado y serán vinculantes para todas las Partes.",
+      "parrafo": 256,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Tras la entrada en vigor del presente Acuerdo, las Partes desarrolladas pagarán contribuciones anuales al fondo especial mencionado en el artículo 52. La tasa de contribución de una Parte será el 50 % de la cuota que esa Parte deba aportar al presupuesto aprobado por la Conferencia de las Partes con arreglo al artículo",
+      "parrafo": 153,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las Partes se asegurarán de que se notifique al Mecanismo de Intercambio de Información la siguiente información, junto con el identificador estandarizado de lote «BBNJ», en cuanto esté disponible, pero en un plazo máximo de un año desde la recolección in situ de recursos genéticos marinos de las zonas situadas fuera",
+      "parrafo": 120,
+      "truncada": true
+    }
   }
 }

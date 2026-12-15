@@ -96,5 +96,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La realización y la difusión de publicidad por cualquier medio, siempre que sean autorizadas de acuerdo con lo que se establece en el plan director respectivo.»",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor al día siguiente de su publicación en el «Butlletí Oficial de las Illes Balears».",
+      "parrafo": 157,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– Será inferior al 16 % de la lámina de agua comprendida por los diques del puerto.",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En dicho expediente se incorporará, preceptivamente, el informe urbanístico del municipio, que se debe emitir en el plazo de un mes.",
+      "parrafo": 39,
+      "truncada": false
+    }
   }
 }

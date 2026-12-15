@@ -123,5 +123,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Estatuto de la Agencia Estatal de Evaluación de Políticas Públicas, creada en virtud del artículo 29 de la Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración General del Estado, cuyo texto se inserta a continuación.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La efectiva puesta en funcionamiento de la Agencia Estatal de Evaluación de Políticas Públicas se producirá con la celebración de la sesión constitutiva de su Consejo Rector, que tendrá lugar en el plazo máximo de tres meses desde la entrada en vigor de este real decreto.",
+      "parrafo": 48,
+      "truncada": false
+    }
   }
 }

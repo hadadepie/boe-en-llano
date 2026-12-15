@@ -114,5 +114,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En el estado de gastos del Presupuesto de la Asamblea de Madrid se aprueban créditos por un importe total de 40.190.190 euros, que se financiarán con los derechos económicos a reconocer durante el ejercicio del año 2024 de igual cuantía.",
+      "parrafo": 206,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día 1 de enero de 2024, salvo lo dispuesto en la disposición final tercera, que entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 1380,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que el patrimonio de la fundación esté integrado en más de un 50 por ciento por bienes o derechos aportados o cedidos por sujetos integrantes del sector público institucional autonómico con carácter permanente.",
+      "parrafo": 203,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El mencionado informe será evacuado en el plazo máximo de quince días, a contar desde la fecha de recepción del proyecto, y versará sobre todos aquellos extremos de los que se deriven consecuencias directas o indirectas en materia de gasto público, tanto para el año 2024 como para ejercicios futuros y, especialmente,",
+      "parrafo": 941,
+      "truncada": true
+    }
   }
 }

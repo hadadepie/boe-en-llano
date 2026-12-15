@@ -131,5 +131,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden es establecer una instrucción técnica complementaria para determinar bajo qué circunstancias un vertedero clausurado ya no constituye un riesgo significativo para el medio ambiente en cumplimiento de lo previsto en el artículo 16.5 del Real Decreto 646/2020, de 7 de julio, por el que se regula",
+      "parrafo": 33,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta orden se aplica a todas las clases de vertederos señalados en el artículo 5 del Real Decreto 646/2020, de 7 de julio, que hayan completado el periodo de vigilancia postclausura señalado en el artículo 16.3 del mismo real decreto.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En la selección de dichos parámetros habrá también que tener en cuenta que no podrán incluirse entre éstos, ni en piezómetros de referencia ni en piezómetros de control, aquellos que presenten valores por debajo del límite de cuantificación o detección con frecuencias superiores al 50 %.",
+      "parrafo": 106,
+      "truncada": false
+    }
   }
 }

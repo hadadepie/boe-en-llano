@@ -109,5 +109,22 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En el estado de gastos del Presupuesto de la Asamblea de Madrid se aprueban créditos por un importe total de 38.985.500 euros, que se financiarán con los derechos económicos a reconocer durante el ejercicio del año 2025 de igual cuantía.",
+      "parrafo": 190,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que el patrimonio de la fundación esté integrado en más de un 50 por ciento por bienes o derechos aportados o cedidos por sujetos integrantes del sector público institucional autonómico con carácter permanente.",
+      "parrafo": 187,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El mencionado informe será evacuado en el plazo máximo de quince días, a contar desde la fecha de recepción del proyecto, y versará sobre todos aquellos extremos de los que se deriven consecuencias directas o indirectas en materia de gasto público, tanto para el año 2025 como para ejercicios futuros y, especialmente,",
+      "parrafo": 917,
+      "truncada": true
+    }
   }
 }

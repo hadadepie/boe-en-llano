@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene como objeto regular el procedimiento para reconocer como acreditado al profesorado de universidades de Estados miembros de la Unión Europea, conforme a lo establecido en el artículo 88 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, y el artículo 24 del Real",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si faltara algún documento preceptivo, o los aportados no reunieran los requisitos necesarios, se comunicará a la persona interesada esta circunstancia y se le concederá un plazo de diez días hábiles para su subsanación.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

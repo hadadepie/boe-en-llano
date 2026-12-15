@@ -161,5 +161,27 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Mediante este real decreto-ley, se regula el Programa de incentivos ligados a la movilidad eléctrica (MOVES III) para el año 2025.",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo dispuesto en el artículo 2.",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para subvenciones concedidas por importe inferior a cien mil (100.000) euros y de manera opcional, podrá entregarse, por tener carácter de documento con validez jurídica para la justificación de la subvención, una cuenta justificativa simplificada según lo previsto en el artículo 75 del Reglamento de la Ley 38/2003, de",
+      "parrafo": 60,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las solicitudes presentadas entre el 1 de enero de 2025 y el 31 de diciembre de 2025 tendrán como plazo máximo de justificación de las actuaciones el 31 de diciembre de 2026.",
+      "parrafo": 58,
+      "truncada": false
+    }
   }
 }

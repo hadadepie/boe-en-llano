@@ -111,5 +111,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto el desarrollo del artículo 4.1.c) y d) del Real Decreto 1362/2012, de 27 de septiembre, por el que se regula la Comisión Consultiva Nacional de Convenios Colectivos (en adelante, la Comisión), en lo que se refiere al procedimiento de renovación de las vocalías que la integran en",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Dirección General de Trabajo remitirá la solicitud a todas las organizaciones del grupo de representación afectado, para que en el plazo de diez días aleguen lo que consideren oportuno, e informará favorable o desfavorablemente la solicitud.",
+      "parrafo": 11,
+      "truncada": false
+    }
   }
 }

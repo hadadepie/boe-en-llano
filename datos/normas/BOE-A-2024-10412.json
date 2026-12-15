@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": ".1 prevenir las explosiones, los incendios y otras condiciones inseguras garantizando que se establecen, mantienen y vigilan procedimientos y condiciones de seguridad para trabajos en caliente a lo largo de todo el reciclaje de buques;",
+      "parrafo": 342,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Convenio entrará en vigor, con carácter general y para España, el 25 de junio de 2025, de conformidad con lo dispuesto en apartado 1 de su artículo 17.",
+      "parrafo": 856,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No obstante la regla 14.2 y lo prescrito en la regla 10.1.2, cuando el reconocimiento de renovación se efectúe dentro de los tres meses anteriores a la fecha de expiración del certificado existente, el nuevo certificado será válido a partir de la fecha en que finalice el reconocimiento de renovación, por un periodo que",
+      "parrafo": 280,
+      "truncada": true
+    }
   }
 }

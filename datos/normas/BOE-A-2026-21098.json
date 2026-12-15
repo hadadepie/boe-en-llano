@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Acuerdo tiene por objeto el establecimiento de relaciones de cooperación entre las Partes en el ámbito de la seguridad y la lucha contra la delincuencia.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor en la fecha de la recepción de la última notificación por escrito de cada una de las Partes, mediante la cual comunique a la otra, por vía diplomática, sobre el cumplimiento de las formalidades legales nacionales para su entrada en vigor.",
+      "parrafo": 119,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En casos urgentes, la solicitud podrá ser formulada oralmente, debiendo ser confirmada posteriormente por escrito, en el plazo de (07) siete días.",
+      "parrafo": 75,
+      "truncada": false
+    }
   }
 }

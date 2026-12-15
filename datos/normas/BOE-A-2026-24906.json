@@ -117,5 +117,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto desarrollar el artículo 8 de la Ley Orgánica 7/1980, de 5 de julio, de Libertad Religiosa, en relación a las competencias, composición, organización y funcionamiento de la Comisión Asesora de Libertad Religiosa.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 178,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los votos particulares deberán ser anunciados antes de que se levante la sesión y se formularán en el plazo de cinco días.",
+      "parrafo": 103,
+      "truncada": false
+    }
   }
 }

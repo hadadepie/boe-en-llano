@@ -114,5 +114,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 266/2021, de 13 de abril, por el que se aprueba la concesión directa de ayudas a las comunidades autónomas y a las ciudades de Ceuta y Melilla para la ejecución de incentivos ligados a la movilidad eléctrica (MOVES III) en el marco del Plan de Recuperación, Transformación y Resiliencia",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo dispuesto en la disposición transitoria.",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«El límite de ayuda será de ochocientos mil euros (800.000 €) por expediente, salvo para los destinatarios últimos definidos en el artículo 11.1, ordinal 1.º y aquellas pequeñas o medianas empresas que prefieran acoger su solicitud de ayuda al régimen de minimis, que tendrán el límite por solicitante de la normativa",
+      "parrafo": 43,
+      "truncada": true
+    }
   }
 }

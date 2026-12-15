@@ -149,5 +149,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Además, se procede a la adaptación de nuestro ordenamiento al Reglamento (UE) 2019/816, del Parlamento Europeo y del Consejo, de 17 de abril de 2019, por el que se establece un sistema centralizado para la identificación de los Estados miembros que poseen información sobre condenas de nacionales de terceros países y",
+      "parrafo": 89,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley orgánica entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 91,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. Las notificaciones de las condenas penales relativas a nacionales de los países miembros de la Unión Europea dictadas por los jueces y tribunales españoles se comunicarán cuanto antes y como máximo en el plazo de dos meses contados a partir del momento en que hayan sido remitidas al Registro Central de Penados.",
+      "parrafo": 47,
+      "truncada": false
+    }
   }
 }

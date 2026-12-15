@@ -125,5 +125,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta sección tiene por objeto el establecimiento de los requisitos generales aplicables a los precintos reglamentarios de cualquier tipo con independencia de su tipología, tamaño, material de fabricación u otros parámetros semejantes, que sean utilizados por los organismos autorizados de verificación metrológica o los",
+      "parrafo": 140,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente anexo tiene por objeto la regulación del software legalmente relevante de los instrumentos de medida (o de subconjuntos de los mismos) durante el proceso de evaluación de conformidad, garantizando el cumplimiento de los requisitos esenciales comunes de los instrumentos de medida, así como, en su caso, los",
+      "parrafo": 173,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 247,
+      "truncada": false
+    }
   }
 }

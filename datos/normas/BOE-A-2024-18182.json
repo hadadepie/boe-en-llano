@@ -159,5 +159,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la protección de la seguridad y la salud en el trabajo de las personas trabajadoras en el ámbito de la relación laboral de carácter especial del servicio del hogar familiar, de acuerdo con lo previsto en la disposición adicional decimoctava de la Ley 31/1995, de 8 de",
+      "parrafo": 39,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo dispuesto en los apartados siguientes.",
+      "parrafo": 135,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Instituto Nacional de Seguridad y Salud en el Trabajo, en el plazo de diez meses desde la publicación de esta norma, elaborará y pondrá a disposición de todas las personas empleadoras, a través de la página web del Ministerio de Trabajo y Economía Social, una herramienta que facilite el cumplimiento de las",
+      "parrafo": 94,
+      "truncada": true
+    }
   }
 }

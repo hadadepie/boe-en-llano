@@ -176,5 +176,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley establece medidas urgentes para garantizar el acceso a la vivienda en el País Vasco mediante la movilización de suelo, la agilización de procedimientos y la regulación del mercado inmobiliario.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 261,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "No obstante, los reajustes de la ordenación estructural no supondrán una variación superior al 10 % de la superficie del ámbito, de la edificabilidad urbanística total o, en su caso, de la cuantía máxima de los usos compatibles, estando referido en este último caso el porcentaje de posible variación a la edificabilidad",
+      "parrafo": 56,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Si el Gobierno Vasco no solicita licencia de edificación o, en su caso, no aprueba el proyecto de edificación de las parcelas de resultado correspondientes a esta cesión en el plazo de un año, computado desde la recepción de sus obras de urbanización, el ayuntamiento podrá requerir la cesión, que deberá llevarse a",
+      "parrafo": 93,
+      "truncada": true
+    }
   }
 }

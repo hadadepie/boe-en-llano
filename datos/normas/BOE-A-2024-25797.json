@@ -114,5 +114,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención de carácter singular a la Comunidad Autónoma de Canarias, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en el artículo 28, apartados 2",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Atención a niños, niñas y adolescentes migrantes no acompañados acogidos en centros gestionados en la Comunidad Autónoma de Canarias.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 94,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dicha propuesta será notificada a la entidad interesada, que dispondrá de un plazo de diez días para aceptar la propuesta de resolución o formular alegaciones, en su caso.",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

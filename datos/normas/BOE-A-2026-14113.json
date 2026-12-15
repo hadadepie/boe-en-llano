@@ -170,5 +170,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Régimen aplicable a los contratos de relevo en la jubilación parcial del personal laboral de las Administraciones Públicas.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Gobierno revisará en el plazo de seis meses las cuantías de las indemnizaciones por residencia del personal del sector público estatal destinado en la Comunidad Autónoma de las Illes Balears y, previa negociación colectiva, aprobará la modificación de las cuantías vigentes para adaptarlas a la situación actual.",
+      "parrafo": 71,
+      "truncada": false
+    }
   }
 }

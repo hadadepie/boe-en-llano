@@ -201,5 +201,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este reglamento, en desarrollo de la Ley 40/2006, de 14 de diciembre, del Estatuto de la ciudadanía española en el exterior, es concretar la acción protectora del Estado, para mejorar las condiciones de vida de las personas referidas en el artículo 2, especialmente en los ámbitos en que sea preciso",
+      "parrafo": 266,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Artículo 4. Actuaciones a favor de las víctimas españolas de violencia contra las mujeres residentes en el exterior y en el retorno.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto y el reglamento que por él se aprueba entrarán en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 255,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– Que, al menos, el 50 por ciento de las personas asociadas tengan nacionalidad española o, en su defecto, que al menos figuren inscritos 50 asociados de nacionalidad española.",
+      "parrafo": 332,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Además de esta necesidad de actualización normativa, resulta indispensable atender a la realidad de la emigración española más reciente, duplicada cuantitativamente en el plazo de diecisiete años.",
+      "parrafo": 178,
+      "truncada": false
+    }
   }
 }

@@ -123,5 +123,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de los anexos I y III del Real Decreto 818/2018, de 6 de julio, sobre medidas para la reducción de las emisiones nacionales de determinados contaminantes atmosféricos.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 31 de diciembre de 2024.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "(3) En caso de errores, debe presentarse nueva información en un plazo de cuatro semanas, con una explicación clara de los cambios realizados.»",
+      "parrafo": 45,
+      "truncada": false
+    }
   }
 }

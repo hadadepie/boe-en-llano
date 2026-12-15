@@ -130,5 +130,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 479/2004, de 26 de marzo, por el que se establece y regula el Registro general de explotaciones ganaderas.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 2 de enero de 2025.",
+      "parrafo": 250,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El compartimento destinado al transpondedor será estanco en un 100 %.",
+      "parrafo": 117,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dicho certificado deberá ser emitido por la autoridad competente de origen, por medio de veterinarios oficiales, y tendrá un plazo máximo de validez de siete días.",
+      "parrafo": 98,
+      "truncada": false
+    }
   }
 }

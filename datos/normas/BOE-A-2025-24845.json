@@ -106,5 +106,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Considerando que por el Reglamento Orgánico de la Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias, aprobado por Decreto 446/2023, de 27 de diciembre, se establece en su artículo 6, que dentro de las competencias atribuidas en materia de servicios y políticas sociales, le corresponde a dicha",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Es objeto del presente Decreto-ley regular los procedimientos administrativos para reconocer a las personas con discapacidad, con plena igualdad de condiciones de género, el grado que les corresponda, a fin de que puedan acceder a los beneficios, derechos económicos y servicios que otorguen los distintos organismos",
+      "parrafo": 72,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 257,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "1.º) Emitir la propuesta de reconocimiento a aquellas solicitudes que alcancen un grado mínimo de discapacidad del 33 %, si la solicitud cumple los requisitos previstos en la presente norma.",
+      "parrafo": 98,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Plan de actuación urgente para la resolución de los expedientes que exceden el plazo máximo de resolución.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

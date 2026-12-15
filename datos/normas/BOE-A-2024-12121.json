@@ -169,5 +169,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es desarrollar los servicios de sanidad marítima y concretamente:",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Toda ciudadana y ciudadano español o de otra nacionalidad, para la obtención del certificado médico de aptitud para el embarque cuando sea preciso para ejercer una actividad profesional a bordo de un buque de bandera española.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de julio de 2024.",
+      "parrafo": 198,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Pérdida auditiva binaural superior al 20 por ciento según la Academia Americana de Otorrinolaringología (A.A.O.O.).",
+      "parrafo": 303,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si el recurso se presenta ante la dirección provincial, esta remitirá en un plazo de diez días a la Subdirección General de Acción Social Marítima del Instituto Social de la Marina una copia completa del expediente, en el que se incluirá un informe motivado de la médica o médico reconocedor.",
+      "parrafo": 119,
+      "truncada": false
+    }
   }
 }

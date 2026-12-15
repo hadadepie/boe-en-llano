@@ -115,5 +115,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 692/2021, de 3 de agosto, por el que se regula la concesión directa de ayudas para inversiones a proyectos singulares locales de energía limpia en municipios de reto demográfico (PROGRAMA DUS 5000), en el marco del Programa de Regeneración y Reto Demográfico del Plan de Recuperación,",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. Todas las justificaciones de gasto por parte de los beneficiarios acreditativas de la realización de las inversiones subvencionables y de la ejecución del proyecto objeto de ayuda deberán realizarse ante el órgano instructor en un plazo máximo de dos meses contados a partir de la fecha en que expire el plazo máximo",
+      "parrafo": 18,
+      "truncada": true
+    }
   }
 }

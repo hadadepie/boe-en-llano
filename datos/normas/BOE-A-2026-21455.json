@@ -121,5 +121,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones de carácter singular y por razones de interés público, social y humanitario a las entidades que se indican en el artículo 3, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones,",
+      "parrafo": 62,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias, para obtener dicha condición, deberán cumplir necesariamente con los requisitos previstos en el artículo 13 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 219,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El gasto derivado de la revisión de la cuenta justificativa podrá ser subvencionable hasta un límite de diez mil euros.",
+      "parrafo": 99,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias recogidas en el artículo 3 presentarán la solicitud junto con el resto de documentación exigida en este real decreto en el plazo máximo de diez días hábiles desde su entrada en vigor.",
+      "parrafo": 131,
+      "truncada": false
+    }
   }
 }

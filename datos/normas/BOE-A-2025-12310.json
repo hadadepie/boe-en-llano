@@ -101,5 +101,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Acuerdo establece que ambas Partes tomarán las medidas apropiadas para garantizar la protección de la Información Clasificada intercambiada o generada conforme a este Acuerdo, con arreglo a sus leyes y reglamentos nacionales y en relación a la seguridad y los intereses nacionales.",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente Acuerdo establece los procedimientos para la protección de la Información Clasificada intercambiada o generada entre las Partes o por entidades públicas o privadas bajo su jurisdicción.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor en la fecha de recepción de la última notificación entre las Partes, por conducto diplomático, por la que se confirme el cumplimiento de los procedimientos jurídicos internos necesarios a tal fin.",
+      "parrafo": 100,
+      "truncada": false
+    }
   }
 }

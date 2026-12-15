@@ -88,5 +88,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se reconoce a la entidad Instituto de Empresa, SL, como universidad privada con la denominación de «IE Universidad Madrid».",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor al día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "De conformidad con el artículo 11 del Real Decreto 640/2021, de 27 de julio, el Consejo de Gobierno de la Comunidad de Madrid deberá resolver, en el plazo de seis meses desde la presentación de la solicitud, el procedimiento de autorización del inicio de actividades.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

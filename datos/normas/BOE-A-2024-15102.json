@@ -120,5 +120,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer el régimen jurídico de la gestión del Patrimonio Cultural de Castilla y León, entendida esta como el conocimiento, investigación, protección, acrecentamiento, conservación, disfrute, uso y difusión de los bienes que lo integran.",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor a los tres meses de su publicación en el «Boletín Oficial de Castilla y León».",
+      "parrafo": 650,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las infracciones leves con multa de hasta 10.000 euros.",
+      "parrafo": 566,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si alguno de los informes no hubieran sido emitidos en el plazo de dos meses desde su petición, se entenderán en sentido favorable.",
+      "parrafo": 228,
+      "truncada": false
+    }
   }
 }

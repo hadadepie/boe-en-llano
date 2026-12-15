@@ -133,5 +133,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es objeto de este Decreto-ley, la aprobación con carácter extraordinario de:",
+      "parrafo": 114,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "− Todos los recintos de la explotación agraria deberán figurar en situación regular en el Registro Vitícola a fecha de publicación del listado provisional a que se refiere el artículo 5.1 b).",
+      "parrafo": 125,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 291,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las beneficiarias que tengan reconocida por la Consejería de Agricultura, Ganadería y Desarrollo Sostenible la condición de Agricultor a título principal (en adelante, ATP) a fecha de 31 de diciembre de 2023, recibirán 110 euros por hectárea.",
+      "parrafo": 131,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El órgano instructor publicará en el plazo máximo de quince días hábiles computados desde la publicación en el «Diario Oficial de Extremadura» de este Decreto-ley, en el portal web Juntaex https://www.juntaex.es/temas/agricultura-ganaderia/gestion-agricola, la relación provisional de personas titulares de explotaciones",
+      "parrafo": 139,
+      "truncada": true
+    }
   }
 }

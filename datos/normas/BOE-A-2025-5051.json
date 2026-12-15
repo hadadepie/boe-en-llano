@@ -97,5 +97,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se incluye una disposición transitoria que prevé el plazo de que se dispone para adaptar los anuncios y ofertas a las previsiones que contiene la norma.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor al día siguiente que se publique en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 102,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Establecer en el contrato de arrendamiento de una vivienda sujeta al régimen de contención de precios del alquiler una renta que rebase el importe máximo permitido, si la diferencia de rentas es superior al treinta por ciento.",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El contenido de los anuncios y ofertas de arrendamiento de vivienda publicados antes de la entrada en vigor de este decreto-ley debe adaptarse a las previsiones de lo que prevé en el plazo de cinco días.",
+      "parrafo": 98,
+      "truncada": false
+    }
   }
 }

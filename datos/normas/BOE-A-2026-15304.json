@@ -99,5 +99,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto regular en el ámbito territorial de Euskadi los festejos taurinos tradicionales de fomento.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley tiene por objeto regular en el ámbito territorial de Euskadi los festejos taurinos tradicionales de fomento.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 131,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Infracciones leves: multa de 150 euros a 1.500 euros.",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se entenderá como tal la comisión en el plazo de un año de una o varias infracciones, de la misma o distinta naturaleza y gravedad, sancionadas por resolución firme en vía administrativa.",
+      "parrafo": 102,
+      "truncada": false
+    }
   }
 }

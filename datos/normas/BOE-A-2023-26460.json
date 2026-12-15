@@ -128,5 +128,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1045/2022, de 27 de diciembre, sobre derechos de ayuda básica a la renta para la sostenibilidad de la Política Agrícola Común.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día 1 de julio de 2023, con las siguientes salvedades:",
+      "parrafo": 1533,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«a) Ningún derecho de ayuda básica a la renta en 2023 tendrá un valor unitario inferior al 76 % del valor medio regional en 2026.»",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«En el caso de las comunidades autónomas que elaboren su ortofotografía de acuerdo con el PNOA y por tanto estén acogidas al artículo 134.2, la resolución definitiva se emitirá en el plazo de un mes desde la certificación de la entrega.»",
+      "parrafo": 111,
+      "truncada": false
+    }
   }
 }

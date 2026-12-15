@@ -116,5 +116,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Si hubiera optado por la bonificación del 100 por cien que es objeto de este capítulo, al finalizar esta podrá optar de nuevo por aquella o aquellas a las que tuviera derecho.",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las bonificaciones de cuotas establecidas en la disposición final trigésima cuarta de la Ley 31/2022, de 23 de diciembre, serán aplicables a las personas jurídicas que cuenten con un domicilio en España y hayan sido constituidas con motivo del acontecimiento de la XXXVII Copa América, tanto por la propia entidad",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

@@ -127,5 +127,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto establecer las medidas aplicables a los buques que utilicen sistemas de limpieza de gases de escape, con el fin de prevenir la contaminación del medio marino derivada de la descarga al mar de las aguas resultantes de su funcionamiento.",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto se aplica a los buques civiles, con independencia de su pabellón, que dispongan de sistemas de limpieza de gases de escape instalados como método de reducción de emisiones de óxidos de azufre y que se encuentren en los espacios marítimos a que se refiere el artículo 3.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día 1 de julio de 2027.",
+      "parrafo": 82,
+      "truncada": false
+    }
   }
 }

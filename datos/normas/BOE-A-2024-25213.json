@@ -110,5 +110,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1040/2021, de 23 de noviembre, por el que se regula la concesión directa de una subvención a centros y fundaciones públicos de investigación y universidades públicas españolas para la realización de proyectos innovadores en el despliegue de las tecnologías 5G avanzado y 6G, en el marco del",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«5. Adicionalmente, se realizará una justificación científico-técnica final en el plazo de tres meses a contar desde que finalice la ejecución de la actuación, teniendo en cuenta la fecha límite de 30 de junio de 2026 para la ejecución de la actuación.»",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

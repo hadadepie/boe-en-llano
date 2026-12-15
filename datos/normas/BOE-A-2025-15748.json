@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 675/2014, de 1 de agosto, por el que se establecen las bases reguladoras de ayudas para el impulso económico de las comarcas mineras del carbón, mediante el desarrollo de proyectos de infraestructuras y proyectos de restauración de zonas degradadas a causa de la actividad minera.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«a) La ejecución del proyecto dentro del plazo máximo fijado en el convenio, que no podrá ser posterior al 30 de junio de 2026.»",
+      "parrafo": 25,
+      "truncada": false
+    }
   }
 }

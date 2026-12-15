@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Universidad Pública de Navarra para la elaboración del inventario de edificaciones y obras realizadas por personas sometidas a trabajos forzados bajo el franquismo en el ámbito penitenciario y concentracionario así como de la",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria estará sujeta a las obligaciones previstas en el artículo 14 de la Ley 38/2003, de 17 de noviembre, así como a las que resulten de lo establecido en este real decreto y en la resolución de concesión.",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de la subvención asciende a 600.000 euros, que se financiarán con cargo a aplicaciones presupuestarias de nueva creación en el capítulo IV y capítulo VII correspondientes al presupuesto de gastos del Ministerio de Política Territorial y Memoria Democrática para el año corriente, tras la tramitación de",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El procedimiento se iniciará de oficio con la entrada en vigor de este real decreto, tras lo cual la entidad beneficiaria presentará una solicitud en el plazo máximo de diez días desde la mencionada entrada en vigor, a través del registro electrónico accesible en la sede electrónica asociada del Ministerio de Política",
+      "parrafo": 53,
+      "truncada": true
+    }
   }
 }

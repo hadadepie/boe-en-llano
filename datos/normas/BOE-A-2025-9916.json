@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En el Reino de España: el Ministerio de Hacienda, sin perjuicio de las competencias que correspondan a otros Ministerios;",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las autoridades aduaneras de las Partes se prestarán asistencia mutua, en las condiciones previstas en el presente Acuerdo, con el fin de facilitar el tráfico legal de mercancías, y a garantizar la correcta aplicación de la legislación aduanera, a prevenir, investigar y combatir las infracciones en materia aduanera,",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La correcciones o modificaciones del presente Acuerdo se realizarán por consenso muto de las Partes y entrarán en vigor de acuerdo con las disposiciones del artículo 22.",
+      "parrafo": 135,
+      "truncada": false
+    }
   }
 }

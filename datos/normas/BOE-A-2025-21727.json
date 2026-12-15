@@ -149,5 +149,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 240, «Comunicación de la entidad constitutiva declarante de la declaración informativa del Impuesto Complementario», que figura como anexo I, que habrá de presentarse por cada periodo impositivo por los obligados a su presentación, y remitirse a la Agencia Estatal de Administración Tributaria por",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», y será aplicable, por primera vez, a los modelos 240, «Comunicación de la entidad constitutiva declarante de la declaración informativa del Impuesto Complementario», 241, «Declaración informativa del Impuesto",
+      "parrafo": 113,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La presentación del modelo 242, «Autoliquidación del Impuesto Complementario», deberá realizarse en el plazo de los 25 días naturales siguientes al decimoquinto mes posterior a la conclusión del período impositivo de acuerdo con lo dispuesto en el artículo 32.1 del Reglamento del Impuesto Complementario para garantizar",
+      "parrafo": 73,
+      "truncada": true
+    }
   }
 }

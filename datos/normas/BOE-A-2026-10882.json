@@ -129,5 +129,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Estatuto del Organismo Autónomo Mutualidad General Judicial, cuyo texto se inserta a continuación.",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 119,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En atención al principio de representación equilibrada entre mujeres y hombres, la composición de este órgano colegiado asegurará que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento.",
+      "parrafo": 176,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de un año, desde la expiración del mandato del Consejo General, deberá designarse al nuevo Consejo General hasta cuya constitución, el anterior actuará en funciones.",
+      "parrafo": 280,
+      "truncada": false
+    }
   }
 }

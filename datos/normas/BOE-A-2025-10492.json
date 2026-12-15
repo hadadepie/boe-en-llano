@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Fundación Fraunhofer Spain Research para su establecimiento en España.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la Fundación Fraunhofer Spain Research, para su establecimiento en España y la realización de las actividades previstas en los artículos 1 y 5 del presente real decreto.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 103,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Será considerado como gasto subvencionable el derivado de la realización del informe de evaluación externa para calificar el valor de estas licencias a precios de mercado, hasta un límite máximo de 3.000 euros.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad interesada deberá presentar la siguiente documentación, en el plazo de quince días hábiles, contados desde el día siguiente a la publicación del presente real decreto en el «Boletín Oficial del Estado»:",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

@@ -179,5 +179,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La orden tiene por objeto la regulación del mecanismo de fomento de biocarburantes y otros combustibles renovables con fines de transporte; el establecimiento de las fórmulas de cálculo relativas a las obligaciones y límites establecidos en la normativa española en relación con el objetivo de venta o consumo de",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta orden será de aplicación para los sujetos obligados a cumplir con la obligación de venta o consumo de biocarburantes y otros combustibles renovables con fines de transporte, así como para el resto de los sujetos participantes en el mecanismo de fomento de biocarburantes y otros combustibles renovables.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 454,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para que pueda ser computado como certificable, la reducción mínima de las emisiones de gases de efecto invernadero deberá ser, al menos, de un 70 por ciento sobre el valor del carburante fósil de referencia de 94 g CO2 eq/MJ, exigido para los combustibles renovables de origen no biológico en la Directiva (UE)",
+      "parrafo": 98,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Para obtener la titularidad de una cuenta de certificación, los sujetos obligados deberán presentar ante la entidad de certificación, en el plazo máximo de quince días desde que adquieran tal condición, la solicitud de apertura de una cuenta de certificación debidamente firmada y cumplimentada en formato digital, según",
+      "parrafo": 202,
+      "truncada": true
+    }
   }
 }

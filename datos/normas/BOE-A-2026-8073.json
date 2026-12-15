@@ -144,5 +144,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto:",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor a los veinte días de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 770,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las infracciones leves, con una multa de entre 300 y 10.000 euros.",
+      "parrafo": 677,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La comisión reincidente o reiterada en el plazo de un año de una infracción de la misma naturaleza, cuando así se haya declarado por resolución firme.",
+      "parrafo": 709,
+      "truncada": false
+    }
   }
 }

@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1110/2015, de 11 de diciembre, por el que se regula el Registro Central de Delincuentes Sexuales.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 71,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando la víctima fuera menor de edad y el condenado mayor de edad, la cancelación se realizará cuando haya transcurrido el plazo de treinta años, sin haber cometido el inscrito otro delito contra la libertad sexual o de trata de seres humanos.",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

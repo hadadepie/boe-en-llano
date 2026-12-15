@@ -139,5 +139,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las condiciones y limitaciones que deben cumplir los buques y embarcaciones, tanto de bandera española como extranjera, para la navegación marítima en el Mar Menor, con la finalidad de contribuir a su protección y recuperación.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto establecer las condiciones y limitaciones que deben cumplir los buques y embarcaciones, tanto de bandera española como extranjera, para la navegación marítima en el Mar Menor, con la finalidad de contribuir a su protección y recuperación.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 69,
+      "truncada": false
+    }
   }
 }

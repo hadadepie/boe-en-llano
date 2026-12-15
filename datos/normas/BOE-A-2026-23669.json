@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es el de regular la concesión directa, con carácter excepcional, de una subvención a la Asociación Española de Normalización (UNE), que se aplicará para soporte a secretaría, actividad de normalización y acción internacional en comités de tecnologías digitales y digitalización, así como",
+      "parrafo": 48,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será la Asociación Española de Normalización (UNE), asociación con personalidad jurídica propia, carente de ánimo de lucro y reconocida legalmente como de utilidad pública, al ser designada en 1986 por el entonces Ministerio de Industria y Energía, como entidad reconocida para",
+      "parrafo": 57,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 174,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La financiación de la subvención regulada en este real decreto asciende a un total de 300.000 euros, de los cuales 150.000 euros se realizarán con cargo a la partida presupuestaria 33.04.467I.485 de la Secretaría de Estado de Digitalización e Inteligencia Artificial y 150.000 euros con cargo a la partida presupuestaria",
+      "parrafo": 125,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el plazo de diez días hábiles desde la entrada en vigor de este real decreto UNE deberá presentar la solicitud de la subvención dirigida tanto a la Secretaría de Estado de Digitalización e Inteligencia Artificial como a la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales.",
+      "parrafo": 99,
+      "truncada": false
+    }
   }
 }

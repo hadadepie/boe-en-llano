@@ -128,5 +128,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto del presente real decreto el desarrollo reglamentario de las comunidades de energías renovables y de las comunidades ciudadanas de energía, reguladas en los artículos 6.1, 12 bis y 12 ter de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 237,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«Pequeña empresa»: empresa que emplea a menos de cincuenta personas y cuyo volumen de negocios anual o balance anual total no superan los 10 millones de euros, tal como se define en el artículo 2.2 del anexo de la Recomendación 2003/361/CE de la Comisión, de 6 de mayo de 2003.",
+      "parrafo": 61,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La modificación de cualquier dato o circunstancia contenidos en la declaración responsable remitida requerirá la presentación, en el plazo máximo de un mes a partir del momento en que esta se produzca, de una declaración complementaria por parte del interesado ante la Dirección General de Política Energética y Minas.",
+      "parrafo": 120,
+      "truncada": false
+    }
   }
 }

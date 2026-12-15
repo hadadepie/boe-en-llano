@@ -121,5 +121,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, que permitan la realización de las actividades previstas en los convenios que se suscriban y las resoluciones que se dicten por el Ministerio de Vivienda y",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Comunidad Autónoma de Madrid.",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 194,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención concedida a la Comunidad Autónoma de Madrid será de 8.375.000,00 euros.",
+      "parrafo": 118,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "De conformidad con lo previsto en el artículo 31 de la Ley 38/2003, de 17 de noviembre, tendrán la consideración de gastos subvencionables aquellos que respondan a la naturaleza de dichas actuaciones y se realicen dentro del plazo siguiente y con las siguientes características:",
+      "parrafo": 108,
+      "truncada": false
+    }
   }
 }

@@ -90,5 +90,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Agencia de transición energética de Navarra ha sido creada por la Ley Foral 4/2022, de 22 de marzo, de Cambio Climático y Transición Energética, en cuyo artículo 6.2 además de la creación de la Agencia se dispone que la misma está sometida a las directrices de planificación y política global del departamento del",
+      "parrafo": 4,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Gobierno de Navarra, en el plazo de un año desde la entrada en vigor de esta ley foral, aprobará el plan de actuación inicial y los Estatutos de la Agencia de transición energética de Navarra, de acuerdo con lo establecido en la Ley Foral 11/2019, de 11 de marzo, de la Administración de la Comunidad Foral de Navarra",
+      "parrafo": 53,
+      "truncada": true
+    }
   }
 }

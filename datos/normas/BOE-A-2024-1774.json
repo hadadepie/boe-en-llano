@@ -175,5 +175,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto el desarrollo de los procedimientos contemplados en el Real Decreto 571/2023, de 4 de julio, sobre inversiones exteriores, aplicables a las declaraciones de inversiones exteriores, su desinversión y las memorias anuales relativas a su evolución.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta orden se aplica a todas las declaraciones de inversiones exteriores que han de ser presentadas en el Registro de Inversiones de la Subdirección General de Inversiones Exteriores, dependiente de la Dirección General de Comercio Internacional e Inversiones de la Secretaría de Estado de Comercio, Ministerio de",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Dichas declaraciones deberán efectuarse en el plazo máximo de un mes a contar desde la fecha de formalización del cambio de domicilio social o del traslado de residencia.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

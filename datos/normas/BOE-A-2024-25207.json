@@ -194,5 +194,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto establecer las bases reguladoras para la concesión, en régimen de concurrencia competitiva, de subvenciones a inversiones materiales o inmateriales en transformación, comercialización o desarrollo de productos agrarios, para el fomento de la integración de entidades asociativas",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Podrán acogerse a las ayudas previstas en este real decreto las entidades asociativas prioritarias reconocidas, a fecha de cierre del plazo de solicitud fijado en la correspondiente convocatoria, de acuerdo con el Real Decreto 550/2014, de 27 de junio, que realicen inversiones encaminadas a las finalidades previstas en",
+      "parrafo": 53,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 322,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "No obstante, para las inversiones que puedan recibir apoyo, de acuerdo con lo previsto en el artículo 58.1.b) del Reglamento UE 2021/2115 del Parlamento Europeo y del Consejo, de 2 de diciembre de 2021, solamente se admitirán aquellas inversiones con un presupuesto inferior a 100.000 euros.",
+      "parrafo": 94,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No se admitirán modificaciones que supongan superar el plazo máximo de ejecución previsto en la convocatoria ni afecten al alza la subvención aprobada.",
+      "parrafo": 217,
+      "truncada": false
+    }
   }
 }

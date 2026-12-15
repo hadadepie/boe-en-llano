@@ -132,5 +132,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden es establecer los criterios generales para determinar las adaptaciones de medios y tiempos, así como la realización de otros ajustes razonables en los ejercicios correspondientes a las pruebas selectivas en las que participen personas con discapacidad, en el ámbito del personal civil de la",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente orden se aplicará en los procedimientos de acceso al empleo público al personal civil de la Administración del Estado.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A los efectos de esta norma, se entiende por personas con discapacidad beneficiarias aquellas que tengan reconocido un grado de discapacidad igual o superior al 33 por ciento descritas en el primer párrafo del apartado 2 del artículo 4 del texto refundido de la Ley General de Derechos de las Personas con Discapacidad y",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Los órganos técnicos correspondientes deberán remitir estos dictámenes o informes, en el plazo de diez días hábiles desde la recepción de la solicitud.",
+      "parrafo": 57,
+      "truncada": false
+    }
   }
 }

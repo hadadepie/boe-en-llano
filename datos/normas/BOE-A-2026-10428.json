@@ -107,5 +107,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El 22 de octubre de 2025 se publicó el Real Decreto-ley 11/2025, de 21 de octubre, por el que se establecen medidas para el fortalecimiento del Sistema para la Autonomía y Atención a la Dependencia y cumplir con las obligaciones establecidas en la Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de las",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las prestaciones a las que se refiere el artículo 1 de este decreto-ley son aplicables a las resoluciones de reconocimiento de prestaciones que se dicten a partir de la entrada en vigor de este decreto-ley.",
+      "parrafo": 80,
+      "truncada": false
+    }
   }
 }

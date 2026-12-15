@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a entidades relacionadas con la investigación y el conocimiento.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Institut d’Estudis Catalans, para gastos de funcionamiento.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Al Institut d’Estudis Catalans: 333.170,00 euros.",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas deberán presentar la siguiente documentación, en el plazo de 15 días hábiles, contados desde el día siguiente al de la publicación de este real decreto en el «Boletín Oficial del Estado»:",
+      "parrafo": 23,
+      "truncada": false
+    }
   }
 }

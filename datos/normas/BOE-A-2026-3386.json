@@ -156,5 +156,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto regular las actuaciones e iniciativas a desarrollar en el ámbito de la Comunidad Autónoma de Galicia para prevenir las conductas adictivas en las personas menores de edad.",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las disposiciones contenidas en la presente ley serán de aplicación a las diferentes actuaciones previstas en la misma, tanto individuales como colectivas, públicas o privadas, que se realicen en el territorio de la Comunidad Autónoma de Galicia y en el marco de sus competencias.",
+      "parrafo": 73,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los dos meses de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 635,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Bebida alcohólica: aquella bebida que contiene etanol en una proporción superior al 1,2 por ciento de su volumen.",
+      "parrafo": 91,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La comisión de una infracción grave, cuando, en el plazo de los cinco años anteriores, el mismo sujeto ya hubiera sido sancionado por la comisión de una infracción grave mediante resolución firme en vía administrativa.",
+      "parrafo": 515,
+      "truncada": false
+    }
   }
 }

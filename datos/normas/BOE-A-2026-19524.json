@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La distribución de la jornada y la fijación de los horarios se determinará a través del calendario laboral que, con carácter anual, se aprobará por el órgano competente del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes y las Comunidades Autónomas con competencias asumidas, en sus respectivos",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente resolución será de aplicación al personal al servicio de la Administración de Justicia que se regula en el artículo 470 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

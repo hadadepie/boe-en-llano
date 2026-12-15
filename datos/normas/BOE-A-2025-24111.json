@@ -133,5 +133,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de subvenciones a los ayuntamientos de los términos municipales que se regulan en el apartado 2 de este artículo, para la ejecución de actuaciones complementarias de saneamiento y depuración",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de subvenciones a los ayuntamientos de los términos municipales que se regulan en el apartado 2 de este artículo, para la ejecución de actuaciones complementarias de saneamiento y depuración",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 123,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Al Ayuntamiento de San Javier: 3.750.000 euros.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cada Ayuntamiento beneficiario, con anterioridad al dictado de la resolución de concesión, deberá acreditar, en el plazo de quince (15) días hábiles desde la publicación de este real decreto, mediante declaración responsable, el cumplimiento de las obligaciones por reintegro de subvenciones, así como de que no está",
+      "parrafo": 56,
+      "truncada": true
+    }
   }
 }

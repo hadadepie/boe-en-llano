@@ -123,5 +123,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de unas subvenciones a favor de las entidades Médicos del Mundo, Mujeres en Zona de Conflicto, Obra Social de Adoratrices en España (Fundación de Solidaridad Amaranta y la Congregación",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de unas subvenciones a favor de las entidades Médicos del Mundo, Mujeres en Zona de Conflicto, Obra Social de Adoratrices en España (Fundación de Solidaridad Amaranta y la Congregación",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 187,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las entidades beneficiarias podrán subcontratar hasta un máximo del 25 %, en los términos establecidos en este real decreto, la realización de las actividades subvencionadas.",
+      "parrafo": 81,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Con carácter previo a la concesión y al pago de la subvención, las entidades beneficiarias deberán presentar, en el plazo de diez días hábiles desde la entrada en vigor de este real decreto, la correspondiente solicitud de subvención a través de la sede electrónica asociada del Ministerio de Igualdad, conforme a lo",
+      "parrafo": 105,
+      "truncada": true
+    }
   }
 }

@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a favor de determinadas entidades locales y de la Federación Española de Municipios y Provincias (FEMP), para la realización de actuaciones de búsqueda, exhumación y en su caso identificación de restos de personas víctimas de la Guerra de",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias estarán sujeta a las obligaciones previstas en el artículo 14 de la Ley 38/2003, de 17 de noviembre, así como a las que resulten de lo establecido en este real decreto.",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 123,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Diputación Provincial de Cáceres, para la exhumación de diversas fosas, por importe de 100.000 euros.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes deberán presentarse a través del registro electrónico accesible en la sede electrónica asociada del Ministerio de Política Territorial y Memoria Democrática en el plazo máximo de 10 días desde la entrada en vigor de este real decreto.",
+      "parrafo": 72,
+      "truncada": false
+    }
   }
 }

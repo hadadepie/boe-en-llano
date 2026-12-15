@@ -131,5 +131,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto regular los Bienes de Interés Turístico de la Región de Murcia (en adelante Bienes de Interés Turístico), el procedimiento para su declaración, modificación y revocación, sus efectos, publicidad y registro.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su completa publicación en el «Boletín Oficial de la Región de Murcia».",
+      "parrafo": 169,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud y documentación presentada no reúnen los requisitos establecidos en la presente ley, el ente competente para tramitar el procedimiento requerirá al solicitante para que, en el plazo de diez días hábiles, subsane la falta o acompañe los documentos necesarios, con la indicación expresa de que, si así no",
+      "parrafo": 110,
+      "truncada": true
+    }
   }
 }

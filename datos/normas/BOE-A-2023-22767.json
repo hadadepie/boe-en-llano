@@ -133,5 +133,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto establecer un entorno controlado de pruebas para ensayar el cumplimiento de ciertos requisitos por parte de algunos sistemas de inteligencia artificial que puedan suponer riesgos para la seguridad, la salud y los derechos fundamentales de las personas.",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente real decreto es de aplicación tanto a las administraciones públicas y entidades del sector público institucional, tal y como se define en el artículo 3.14, como a entidades privadas seleccionadas en el entorno controlado de pruebas de inteligencia artificial.",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 288,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los proveedores IA solicitantes y, en su caso, usuarios solicitantes podrán presentar en el plazo de diez días hábiles a contar desde la notificación de la propuesta las alegaciones oportunas.",
+      "parrafo": 145,
+      "truncada": false
+    }
   }
 }

@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El SUpM reconoce que los privilegios e inmunidades previstos en el presente acuerdo se conceden en interés del SUpM para asegurar su buen funcionamiento y la completa independencia de sus funcionarios en cualquier circunstancia y no para garantizar a sus beneficiarios ventajas personales.",
+      "parrafo": 183,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor a partir de la fecha en que se reciba la última de las notificaciones escritas por la que las Partes se comuniquen que han cumplido los procedimientos exigidos por sus respectivas leyes y disposiciones constitutivas para la conclusión de tratados internacionales.",
+      "parrafo": 220,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este derecho subsistirá durante un plazo de un año, desde que su toma de posesión sea definitiva.",
+      "parrafo": 165,
+      "truncada": false
+    }
   }
 }

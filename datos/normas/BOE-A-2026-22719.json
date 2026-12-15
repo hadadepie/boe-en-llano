@@ -117,5 +117,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de una subvención al Comité Paralímpico Español, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de una subvención al Comité Paralímpico Español, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 161,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los costes indirectos no podrán superar el 5 por ciento del total de costes directos imputables a la actividad subvencionada, sin que sea preciso su justificación documental.",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Otros costes no contemplados en los anteriores apartados que de forma indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen en el plazo de ejecución de la actividad.",
+      "parrafo": 57,
+      "truncada": false
+    }
   }
 }

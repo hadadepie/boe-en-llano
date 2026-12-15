@@ -107,5 +107,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 990/2021, de 16 de noviembre, por el que se aprueba la concesión directa de ayudas a las comunidades autónomas y a las ciudades de Ceuta y Melilla para la ejecución de diversas actuaciones de mejora de las infraestructuras de telecomunicaciones en edificios, en el marco del Plan de",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 235,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La intensidad máxima de la ayuda la fijará cada comunidad autónoma y ciudades de Ceuta y Melilla si bien no podrá ser inferior al 50 por ciento ni superar el 100 por ciento de los costes subvencionables que consten en las facturas, con los límites que se señalan para cada tipo de actuación en el anexo IV.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Para el pago de la subvención en el año 2024, las comunidades autónomas y ciudades de Ceuta y Melilla deberán presentar, en el plazo de tres días hábiles desde la notificación de la correspondiente propuesta de resolución de concesión, la aceptación de la ayuda propuesta con indicación de la cuantía aceptada.",
+      "parrafo": 225,
+      "truncada": false
+    }
   }
 }

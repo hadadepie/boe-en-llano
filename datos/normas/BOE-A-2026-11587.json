@@ -134,5 +134,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las directrices metodológicas de carácter no normativo aprobadas por el Consejo de ETS incluirán situaciones y condiciones de uso de datos clínicos en vida real en relación con el objeto de este real decreto, respetando las directrices sobre interoperabilidad del dato sanitario y su calidad que establezca el Consejo",
+      "parrafo": 210,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 357,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando el expediente presentado por el desarrollador no cumpla con las instrucciones normativas o las directrices metodológicas no normativas aplicables, este contará con un plazo de diez días para la subsanación.",
+      "parrafo": 121,
+      "truncada": false
+    }
   }
 }

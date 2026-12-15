@@ -110,5 +110,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El crédito correspondiente al Fondo Social Comarcal se consigna en la sección 53 y tiene por objeto incrementar las prestaciones de servicios sociales generales que, en el ámbito de sus competencias, desarrollan las comarcas.",
+      "parrafo": 734,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "No obstante, la modificación prevista en el apartado uno del artículo 64 de esta ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 1256,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En este sentido, el Gobierno de Aragón acordó el pasado 23 de octubre el límite de gasto no financiero para el ejercicio 2024, que asciende a 7.523.539.204,42 euros, disponiendo así de los elementos necesarios para la elaboración de los presupuestos de la Comunidad, tal como establece el artículo 13 de la Ley 5/2012,",
+      "parrafo": 149,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el caso de que en alguna sección presupuestaria se advierta que los créditos disponibles resultaran insuficientes para atender las obligaciones estimadas a cierre del ejercicio en el capítulo II de gastos, en el plazo de un mes el departamento afectado deberá elevar un informe-propuesta al Gobierno de Aragón en el",
+      "parrafo": 336,
+      "truncada": true
+    }
   }
 }

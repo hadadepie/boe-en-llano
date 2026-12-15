@@ -119,5 +119,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de subvenciones a las entidades del Tercer Sector detalladas en el artículo 6 para la realización de proyectos de actividades extraescolares de formación a infancia, adolescencia y juventud vulnerable, en el marco del programa «Competencias",
+      "parrafo": 52,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades del Tercer Sector beneficiarias de las subvenciones son las detalladas a continuación.",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 336,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "De conformidad con lo dispuesto en el artículo 83.3 del Reglamento de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, los gastos indirectos subvencionables no podrán superar, en conjunto, el límite máximo del diez por ciento de los gastos directos justificados, sin que sea precisa su justificación",
+      "parrafo": 141,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las solicitudes se presentarán en los formularios de solicitud que figuran en los anexos en el plazo de 12 días a partir de la entrada en vigor de este real decreto y se ajustarán, en sus diversos aspectos, a las previsiones contenidas en los artículos 14.2, 16 y 28, y cualesquiera otros que pudieran resultar de",
+      "parrafo": 91,
+      "truncada": true
+    }
   }
 }

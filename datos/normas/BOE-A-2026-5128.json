@@ -137,5 +137,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto regular los requisitos y condiciones de funcionamiento del Registro Electrónico de Colaboradores de Extranjería, de conformidad con lo previsto en el artículo 197.4.c) del Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente orden afecta a los procedimientos en materia de extranjería regulados en la Ley Orgánica 4/2000, de 11 de enero, y en su reglamento de desarrollo, que pueda tramitar la persona extranjera o su familiar, siempre que el sujeto legitimado se encuentre en territorio nacional.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 94,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Presentada la solicitud junto a la documentación correspondiente, la inscripción deberá realizarse en el plazo de dos meses desde la entrada de dicha solicitud en el registro de la Dirección General de Gestión Migratoria.",
+      "parrafo": 57,
+      "truncada": false
+    }
   }
 }

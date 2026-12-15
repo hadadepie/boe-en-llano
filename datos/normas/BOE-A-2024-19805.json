@@ -127,5 +127,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Ministerio de Asuntos Exteriores, Unión Europea y Cooperación, a través de las Oficinas Consulares de carrera de España en el extranjero, llevará un Registro de Matrícula de las personas de nacionalidad española que habiten en sus respectivas demarcaciones consulares, ya sean estas residentes habituales o se",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los seis meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin embargo, la implantación de este real decreto podrá realizarse de manera progresiva de acuerdo a consideraciones de carácter técnico, durante el plazo máximo de un año desde su entrada en vigor.",
+      "parrafo": 101,
+      "truncada": false
+    }
   }
 }

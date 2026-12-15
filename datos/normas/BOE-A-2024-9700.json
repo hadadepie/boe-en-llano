@@ -129,5 +129,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de adquisición y pérdida de la condición de guardia civil y de situaciones administrativas del personal de la Guardia Civil, aprobado por el Real Decreto 728/2017, de 21 de julio.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud se dirigirá, por conducto de la Jefatura de Personal, a la persona titular de la Dirección General de la Guardia Civil, quien resolverá en el plazo de dos meses.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

@@ -161,5 +161,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este reglamento tiene por objeto regular la definición, la organización y el funcionamiento de los museos de titularidad estatal, tanto en lo relativo a la custodia de sus colecciones y el desarrollo de sus funciones como a las relaciones de estas instituciones con la sociedad.",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este reglamento resulta de aplicación a todos los museos de titularidad estatal.",
+      "parrafo": 130,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor al mes de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El informe se emitirá en el plazo de tres meses desde la recepción de dicha documentación.",
+      "parrafo": 194,
+      "truncada": false
+    }
   }
 }

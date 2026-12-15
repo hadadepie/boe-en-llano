@@ -122,5 +122,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto regular las condiciones de la indemnización por razón de vestuario del personal de la Policía Nacional que presta servicio en el ámbito de la Dirección General de la Policía, obligado de manera inexcusable a utilizar vestimenta de paisano por exigencias del servicio que presta, en",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cantidad a percibir será de 153,84 euros anuales, cuya adjudicación quedará condicionada a la existencia de crédito adecuado y suficiente en la Ley de Presupuestos Generales del Estado de cada año.",
+      "parrafo": 29,
+      "truncada": false
+    }
   }
 }

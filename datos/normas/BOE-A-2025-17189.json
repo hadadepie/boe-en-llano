@@ -127,5 +127,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer la composición y funciones del Consejo Superior de Enseñanzas Artísticas y regular su organización y funcionamiento.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 151,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los informes del Pleno y de la Comisión Permanente del Consejo Superior de Enseñanzas Artísticas serán emitidos y notificados al Ministerio competente en materia de educación en el plazo máximo de un mes, salvo disposición legal en contrario.",
+      "parrafo": 131,
+      "truncada": false
+    }
   }
 }

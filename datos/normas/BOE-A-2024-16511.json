@@ -137,5 +137,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente ley es regular la libertad de elección de lengua y el uso de las lenguas cooficiales en los centros docentes no universitarios de la Comunitat Valenciana.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley se aplicará en los centros docentes públicos y privados concertados de la Comunitat Valenciana que impartan enseñanzas no universitarias reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de educación.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el mismo día de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 199,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En la etapa de Educación Infantil, se introducirá la enseñanza del valenciano durante un 10 % del tiempo lectivo, sin perjuicio de lo previsto en el artículo 14 de esta ley y en la Ley 4/1983, de 23 de noviembre, de uso y enseñanza del valenciano.",
+      "parrafo": 53,
+      "truncada": false
+    }
   }
 }

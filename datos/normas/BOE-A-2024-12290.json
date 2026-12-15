@@ -117,5 +117,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de los anexos I, II, III, VI y VII del Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 349,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las comunidades autónomas y las ciudades de Ceuta y Melilla en coordinación con el Instituto Nacional de Gestión Sanitaria y las mutualidades de funcionarios adaptarán sus respectivas carteras de servicios a lo dispuesto en esta orden, en el plazo de un año desde su entrada en vigor, para los programas de cribado",
+      "parrafo": 345,
+      "truncada": true
+    }
   }
 }

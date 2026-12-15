@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De acuerdo con lo previsto en el artículo 12.3 del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, el objeto de la presente orden es la aprobación de la PSI en el ámbito de la Administración Electrónica del Ministerio de Derechos Sociales, Consumo y Agenda 2030, así como el",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta política se aplica y será de obligado cumplimiento para todos los órganos del Ministerio de Derechos Sociales, Consumo y Agenda 2030, así como a todos los organismos públicos y entidades de derecho público vinculados o dependientes que no tengan establecida su propia política de seguridad.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 217,
+      "truncada": false
+    }
   }
 }

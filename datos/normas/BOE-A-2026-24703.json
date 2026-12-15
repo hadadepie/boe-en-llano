@@ -164,5 +164,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Disposiciones relativas a los concesionarios de servicios públicos de transporte regular de viajeros por carretera competencia de la Administración General del Estado",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los beneficiarios del sistema de ayudas serán las comunidades autónomas y entidades locales, que ostenten la titularidad de los servicios de transporte público colectivo urbano o interurbano, así como los entes locales supramunicipales que agrupen varios municipios, creados por normas de rango legal y que presten",
+      "parrafo": 165,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 412,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "2.º Un abono de 10 viajes con un 40 % de descuento sobre el precio del billete calculado sobre la tarifa máxima admisible para el origen-destino que se haya adquirido.",
+      "parrafo": 107,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En dicha declaración responsable también se hará constar que el beneficiario se compromete, desde la recepción de la cuantía total de la subvención o del anticipo, a compensar en un plazo máximo de dos meses a las entidades u operadores de transporte que realicen los descuentos efectivos por la merma de ingresos y por",
+      "parrafo": 192,
+      "truncada": true
+    }
   }
 }

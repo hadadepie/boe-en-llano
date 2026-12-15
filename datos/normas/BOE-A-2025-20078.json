@@ -117,5 +117,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social que dificultan su convocatoria pública, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo",
+      "parrafo": 68,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán beneficiarias de las subvenciones las siguientes entidades, con la cuantía y destino que se indica en cada caso.",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 287,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Fundación Víctimas del Terrorismo, para el sostenimiento económico-financiero de su estructura central: ciento cinco mil euros (105.000 euros).",
+      "parrafo": 79,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias deberán presentar su solicitud de subvención a través de la sede electrónica asociada del Ministerio de Derechos Sociales, Consumo y Agenda 2030, conforme al formulario disponible en el anexo I, en el plazo de quince días desde la entrada en vigor de este real decreto.",
+      "parrafo": 167,
+      "truncada": false
+    }
   }
 }

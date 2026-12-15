@@ -99,5 +99,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban las normas para la elaboración y seguimiento de los planes de acción del Departamento derivados del ejercicio del control financiero permanente y de la auditoría pública de la gestión económica-financiera del Ministerio de Defensa, cuyo texto se inserta a continuación.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de esta orden ministerial se circunscribe al Ministerio de Defensa, así como a los organismos y entidades públicas dependientes, adscritas y vinculadas al mismo.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Con la periodicidad que establezca la normativa en vigor, los planes de acción se elaborarán en el plazo de tres meses a contar desde la recepción, por la persona titular del Departamento, de los informes de control emitidos, de acuerdo con lo establecido en el artículo 161.2 de la Ley 47/2003, de 26 de noviembre.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

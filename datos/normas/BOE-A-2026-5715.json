@@ -130,5 +130,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La administración electoral de la Universidad tiene por finalidad garantizar, en los términos de la legislación general y de estos estatutos, la transparencia y objetividad del proceso electoral y el principio de igualdad.",
+      "parrafo": 1653,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La Universidad destinará el 40 por ciento de los ingresos totales correspondientes a los precios públicos de enseñanzas oficiales a la financiación de sus centros asociados.",
+      "parrafo": 402,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las facultades y escuelas, las escuelas de doctorado y los departamentos e institutos universitarios de investigación deberán elaborar y presentar a la aprobación del Consejo de Gobierno un proyecto de reglamento de régimen interior en el plazo máximo de seis meses a partir del momento de su creación o constitución.",
+      "parrafo": 249,
+      "truncada": false
+    }
   }
 }

@@ -135,5 +135,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es desarrollar lo dispuesto en el Real Decreto-ley 2/2025, de 18 de marzo, por el que se aprueban medidas urgentes para la garantía del interés superior de la infancia y la adolescencia ante situaciones de contingencias migratorias extraordinarias para la protección del interés superior",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Antes de la propuesta de resolución de ubicación y traslado, se comunicará el expediente a la persona menor de edad interesada y a la comunidad autónoma de destino, para que aleguen lo que estimen oportuno en un plazo de tres días naturales.",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

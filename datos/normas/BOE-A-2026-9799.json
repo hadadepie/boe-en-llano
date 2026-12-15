@@ -115,5 +115,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El título III tiene por objeto regular la prestación económica, la cual se abonará en un máximo de 12 mensualidades al año, sin perjuicio de que proceda el abono de atrasos.",
+      "parrafo": 173,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Personas destinatarias: incluye a las personas titulares y a las beneficiarias.",
+      "parrafo": 208,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor a los seis meses de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 804,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La Encuesta de condiciones de vida del Instituto Nacional de Estadística, tomando los datos económicos de año 2023, muestra que el 29,9 % de la población residente en Comunitat Valenciana en 2024 estaba en riesgo de pobreza o exclusión social, alcanzando el cuarto valor más elevado comparado con el resto de las",
+      "parrafo": 144,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Así mismo, si la convivencia se mantiene una vez transcurrido el plazo de dos años, estas personas dejarán de tener la consideración de unidades de convivencia diferenciadas.",
+      "parrafo": 238,
+      "truncada": false
+    }
   }
 }

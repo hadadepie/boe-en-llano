@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del anexo III de la Resolución de 18 de marzo de 2022, de la Dirección General de Transporte Terrestre, por la que se establecen los controles mínimos sobre las jornadas de trabajo de los conductores en el transporte por carretera.",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Superación del tiempo diario de conducción de 9 horas en un 50 % o más.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Imposibilidad de presentar los registros manuales y documentos de impresión del día en curso y de los 56 días anteriores (a partir del 31 de diciembre de 2024).",
+      "parrafo": 344,
+      "truncada": false
+    }
   }
 }

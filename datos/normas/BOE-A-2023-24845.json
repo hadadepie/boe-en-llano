@@ -114,5 +114,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones con carácter excepcional y por razones de interés público, social y económico para la rehabilitación y mejora de bienes de patrimonio histórico, y en concreto para la rehabilitación y mejora de bienes de interés cultural de titularidad",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Cumplir el objetivo, realizar la actividad y adoptar el comportamiento en que se fundamenta la concesión de subvención, en la forma, condiciones y plazo establecidos en la respectiva resolución de concesión, aportando los datos cuantitativos necesarios para la correcta evaluación de las actuaciones a la Secretaría de",
+      "parrafo": 92,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 160,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Al menos el 70 % (en peso) de los residuos de construcción y demolición no peligrosos (excluido el material natural mencionado en la categoría 17 05 04 en la Lista europea de residuos establecida por la Decisión 2000/532/EC) generados, en las actuaciones previstas en esta inversión, será preparado para su",
+      "parrafo": 68,
+      "truncada": true
+    }
   }
 }

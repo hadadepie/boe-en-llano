@@ -121,5 +121,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto el desarrollo del artículo 5 del Real Decreto 221/2008, de 15 de febrero, por el que se crea y regula el Consejo Estatal de Responsabilidad Social de las Empresas (en adelante, CERSE), en lo que se refiere al procedimiento de asignación de las vocalías, así como al nombramiento y cese de sus",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 74,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Distribuidas las vocalías, la Dirección General de la Economía Social y de la Responsabilidad Social de las Empresas dará a conocer la propuesta de asignación de vocalía concediendo un plazo de diez días hábiles para presentar alegaciones, en virtud del artículo 82 de la Ley 39/2015, de 1 de octubre.",
+      "parrafo": 53,
+      "truncada": false
+    }
   }
 }

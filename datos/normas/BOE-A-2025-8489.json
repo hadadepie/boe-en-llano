@@ -141,5 +141,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto la regulación del régimen jurídico de las tasas y los precios públicos que se exijan por la Administración general e institucional de la Comunidad Autónoma del País Vasco.",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta ley tiene por objeto la regulación del régimen jurídico de las tasas y los precios públicos que se exijan por la Administración general e institucional de la Comunidad Autónoma del País Vasco.",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto Legislativo y el Texto Refundido que aprueba entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Si la presentación de la autoliquidación o declaración se efectúa durante los tres meses siguientes al término del plazo establecido para la presentación e ingreso, el recargo será del 5 % con exclusión de los intereses de demora y sanciones que hubieran podido exigirse.",
+      "parrafo": 148,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la obligada al pago no justificase que ha presentado el recurso pertinente dentro del plazo legal, las cantidades consignadas o resultantes de hacer efectiva la fianza se ingresarán definitivamente en la Tesorería General de la Administración de la Comunidad Autónoma del País Vasco.",
+      "parrafo": 156,
+      "truncada": false
+    }
   }
 }

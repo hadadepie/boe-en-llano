@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto adaptar los procedimientos de provisión de libre designación al nombramiento del personal directivo público, de acuerdo con el artículo 125.2 del Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación,",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden ministerial entra en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El nombramiento deberá efectuarse en el plazo máximo de un mes contado desde la finalización del de presentación de solicitudes.",
+      "parrafo": 40,
+      "truncada": false
+    }
   }
 }

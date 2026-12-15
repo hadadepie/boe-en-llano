@@ -125,5 +125,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente reglamento tiene por objeto regular la provisión de plazas de nombramiento discrecional en los órganos judiciales.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Presidencias de Sala y Magistrados y Magistradas del Tribunal Supremo.",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 282,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Todos los nombramientos o las propuestas de nombramientos deben garantizar el principio de presencia equilibrada de mujeres y hombres, de tal manera que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento.",
+      "parrafo": 205,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes se dirigirán a la Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial y se presentarán en el plazo de veinte días naturales a contar desde el día siguiente al de la publicación del acuerdo de convocatoria en el «Boletín Oficial del Estado».",
+      "parrafo": 142,
+      "truncada": false
+    }
   }
 }

@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por concurrir razones de interés público, social, económico y humanitario, con la finalidad de financiar los gastos de funcionamiento de las plantas desalinizadoras o desalobradoras en las ciudades de Ceuta y",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias de las subvenciones, en las cuantías desglosadas que se recogen en el artículo 6, serán la Ciudad de Ceuta y la Ciudad de Melilla.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "37.02.942N.464 «Financiación de los costes de funcionamiento de las plantas desalinizadoras de las Ciudades de Ceuta y Melilla», por importe de 8.000.000 euros.",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de cinco días desde la fecha de entrada en vigor de este Real Decreto, cada entidad beneficiaria prevista en el artículo 3, deberá presentar una solicitud en el registro electrónico accesible a través de la sede electrónica asociada del Ministerio Hacienda.",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

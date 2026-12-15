@@ -107,5 +107,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal.",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 98,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses, computados desde la entrada en vigor de la presente ley orgánica, el Consejo General del Poder Judicial elaborará un informe con objeto de examinar los sistemas europeos de elección de los miembros de los Consejos de la Magistratura análogos al Consejo español y una propuesta de reforma del",
+      "parrafo": 90,
+      "truncada": true
+    }
   }
 }

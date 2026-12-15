@@ -94,5 +94,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los centros de investigación tienen por objeto la realización de actividades de investigación científica, técnica y humanística o la creación artística y, en su caso, actividades de transferencia e intercambio del conocimiento y de la cultura al conjunto de la sociedad.",
+      "parrafo": 409,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto entrará en vigor el día siguiente al de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El mandato de la valedora o valedor finalizará por el transcurso de su plazo máximo de duración, por dimisión o por cese acordado por moción de dos terceras partes del Claustro, a propuesta del veinte por ciento (20 %) de las personas claustrales, en el caso de incumplimiento de sus obligaciones y deberes inherentes al",
+      "parrafo": 712,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El mandato de la valedora o valedor finalizará por el transcurso de su plazo máximo de duración, por dimisión o por cese acordado por moción de dos terceras partes del Claustro, a propuesta del veinte por ciento (20 %) de las personas claustrales, en el caso de incumplimiento de sus obligaciones y deberes inherentes al",
+      "parrafo": 712,
+      "truncada": true
+    }
   }
 }

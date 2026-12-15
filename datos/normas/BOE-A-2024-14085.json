@@ -137,5 +137,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la ayuda económica prevista en el artículo 41 de la Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad sexual, dirigida a las víctimas de violencias sexuales que carezcan de rentas suficientes.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Podrán ser beneficiarias de la ayuda las víctimas de violencias sexuales que, en el momento de la solicitud, carezcan de rentas superiores, en cómputo mensual, al salario mínimo interprofesional, excluida la parte proporcional de dos pagas extraordinarias.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 147,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Cuando la víctima tuviera reconocido oficialmente un grado de discapacidad igual o superior al 33 por ciento, el importe de la ayuda será equivalente a:",
+      "parrafo": 82,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud de la ayuda deberá realizarse en un plazo de cinco años, a contar desde el último de los títulos emitidos a favor de la víctima acreditativo de esa condición.",
+      "parrafo": 59,
+      "truncada": false
+    }
   }
 }

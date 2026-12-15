@@ -104,5 +104,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se concede un suplemento de crédito en los programas 6128 «Fondo de Gastos de Personal» y 6129 «Fondo de Contingencia» del presupuesto de la Comunidad Autónoma de Aragón para 2025 (prórroga del presupuesto para 2024) por un importe máximo de 119.000.000 euros en la partida presupuestaria 30020 G/6128/171000/91002, y de",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se autoriza al Consejero de Hacienda, Interior y Administración Pública del Gobierno de Aragón para concertar operaciones de crédito o de préstamo a largo plazo por un importe máximo de hasta 138.000.000 euros, destinadas a financiar el incremento retributivo aplicable al Sector Público autonómico, así como al personal",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Los actos de concesión de las subvenciones contenidas en el anexo que incorpora este Decreto-ley se dictarán a partir de su entrada en vigor y se notificarán con el plazo suficiente para que los documentos de reconocimiento de la obligación se contabilicen en el presupuesto del ejercicio 2025.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

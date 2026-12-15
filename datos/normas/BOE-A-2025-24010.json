@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión de una subvención directa, con carácter excepcional y por razones de interés público y social, que permita la realización durante el año 2025 de las actividades del Observatorio de la Movilidad Metropolitana que lleva a cabo la Universidad Politécnica de Madrid,",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención es la Universidad Politécnica de Madrid.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 96,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención concedida a la Universidad Politécnica de Madrid para el desarrollo de las actividades del Observatorio de la Movilidad Metropolitana será de 120.000 euros.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria presentará una solicitud en el plazo de quince días desde la entrada en vigor de este real decreto, a través del Registro Electrónico General de la Administración General del Estado (REG-AGE), dirigido a la Secretaría de Estado de Transportes y Movilidad Sostenible del Ministerio de Transportes",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

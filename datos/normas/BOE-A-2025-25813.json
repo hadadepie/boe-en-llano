@@ -106,5 +106,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobación del Estatuto de la Fundación para la Internacionalización de las Administraciones Públicas, F.S.P.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los beneficiarios de la Fundación serán las personas e instituciones, en particular de los países socios, que participen en las actividades, u obtengan frutos de los programas de cooperación técnica, o cualquiera otra actividad desarrollada conforme al objeto y a los fines de la Fundación, previstos en los artículos 7",
+      "parrafo": 79,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto y el Estatuto que se aprueba entrarán en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A la realización de los fines fundacionales deberá ser destinado, al menos, el setenta por ciento de los resultados de las explotaciones económicas que se desarrollen y de los ingresos que se obtengan por cualquier otro concepto, deducidos los gastos realizados para la obtención de tales resultados o ingresos, debiendo",
+      "parrafo": 82,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La Presidencia efectuará dicha convocatoria en el plazo de quince días.",
+      "parrafo": 201,
+      "truncada": false
+    }
   }
 }

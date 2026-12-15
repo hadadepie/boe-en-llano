@@ -111,5 +111,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto:",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta ley será de aplicación a las actividades de voluntariado, a las personas voluntarias, a las personas destinatarias de la acción voluntaria y a las entidades de voluntariado que participen, se beneficien o lleven a cabo programas de voluntariado, así como a aquellas entidades que sin tener la consideración de",
+      "parrafo": 82,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 434,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dichos informes y dictámenes deberán emitirse en el plazo de un mes tras su solicitud y serán preceptivos para disposiciones legales que afecten al voluntariado, para los criterios de concesión de las subvenciones y para aprobar el Plan del Voluntariado de la Comunitat Valenciana.",
+      "parrafo": 379,
+      "truncada": false
+    }
   }
 }

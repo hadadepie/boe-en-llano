@@ -219,5 +219,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De conformidad con lo previsto en el artículo 39.2 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, cuyo texto se inserta a continuación.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Corresponde a la Presidencia del Consejo autorizar las variaciones presupuestarias que impliquen hasta un tres por ciento de la cifra inicial de su presupuesto total de gastos, siempre que no se incrementen los créditos para gastos de personal.",
+      "parrafo": 242,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La persona titular de la Presidencia formulará las cuentas anuales en un plazo de tres meses desde el cierre del ejercicio económico.",
+      "parrafo": 255,
+      "truncada": false
+    }
   }
 }

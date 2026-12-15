@@ -132,5 +132,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto:",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Establecer el procedimiento nacional para la tramitación de las solicitudes de inscripción en el Registro de la Unión de las indicaciones geográficas que designan productos artesanales e industriales.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 430,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La OEPM trasladará las solicitudes de registro a los órganos autonómicos competentes afectados en el plazo de diez días hábiles, para su informe en el plazo de un mes desde la fecha de petición del informe, en cumplimiento del deber de colaboración entre administraciones públicas.",
+      "parrafo": 111,
+      "truncada": false
+    }
   }
 }

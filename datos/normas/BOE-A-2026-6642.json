@@ -114,5 +114,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los ingresos derivados de los recargos a que se refieren los artículos 34 bis y 34 ter no se integran en el Fondo para el Fomento del Turismo y, por tanto, no quedan afectados a las finalidades que en él se determinan.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El 25 % de la recaudación total se afecta a políticas de la Generalidad en los ámbitos de la vivienda.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La aprobación tiene efectos a partir del primer día del período de liquidación inmediatamente posterior a la publicación de la ordenanza municipal correspondiente en el «Butlletí Oficial de la Província de Barcelona».",
+      "parrafo": 102,
+      "truncada": false
+    }
   }
 }

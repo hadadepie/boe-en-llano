@@ -298,5 +298,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobación del Estatuto del Organismo Autónomo Agencia Nacional de Evaluación de la Calidad y Acreditación.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En los términos que se establecen en la Ley 47/2003, de 26 de noviembre, las cuentas anuales de ANECA, O.A., se formulan por la persona titular de la Dirección, en el plazo de tres meses desde el cierre del ejercicio económico, poniéndolas a disposición de la Intervención General de la Administración General del Estado",
+      "parrafo": 362,
+      "truncada": true
+    }
   }
 }

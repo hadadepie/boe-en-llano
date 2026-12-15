@@ -107,5 +107,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Expedición de certificaciones por recursos no tributarios del Presupuesto de Ingresos del Estado.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Sólo podrán remitirse deudas de importe pendiente de recaudar superior a 6 euros.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A tal efecto, se dará traslado de copia del escrito de interposición advirtiendo de que se formará el expediente administrativo con los antecedentes disponibles y que se dará traslado al Tribunal dentro del plazo de un mes previsto en el artículo 235.3 de la Ley 58/2003, de 17 de diciembre, General Tributaria,",
+      "parrafo": 45,
+      "truncada": true
+    }
   }
 }

@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de una subvención de carácter singular a la Generalitat de Cataluña para la organización del Congreso Internacional de Archivos de 2025, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de la correspondiente subvención la Generalitat de Cataluña, que habrá de destinarla a la celebración del Congreso Internacional de Archivos en Barcelona.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 95,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de la subvención regulada en el presente real decreto asciende a 373.000 euros.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La administración beneficiaria presentará su solicitud en el plazo máximo de veinte días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de Cultura, mediante el formulario habilitado a tal efecto, conforme a lo dispuesto en el",
+      "parrafo": 30,
+      "truncada": true
+    }
   }
 }

@@ -114,5 +114,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1024/2022, de 13 de diciembre, por el que se regula la concesión directa de subvenciones a asociaciones de autónomos y empresarios para la realización de actuaciones de difusión y acompañamiento entre los colectivos de autónomos, jóvenes empresarios y agricultores y ganaderos en el marco",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«La financiación de las subvenciones reguladas en este real decreto se realizará por la Entidad Pública Empresarial Red.es con cargo a la inversión 3 del componente 13 “Impulso a la pyme” del Plan de Recuperación, Transformación y Resiliencia, por un importe máximo de 3.900.000 euros.»",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. Las solicitudes se dirigirán al titular del órgano concedente y se deberán presentar en el plazo máximo de un mes a contar desde el 1 de octubre de 2025 a las 11:00 horas.",
+      "parrafo": 105,
+      "truncada": false
+    }
   }
 }

@@ -136,5 +136,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 188/2025, de 11 de marzo, por el que se regulan las subvenciones y ayudas en el ámbito de la cooperación para el desarrollo sostenible y la solidaridad global.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. Serán subvencionables todos los gastos directamente relacionados con el objeto de la subvención o ayuda, cuando se lleven a cabo en el plazo de ejecución establecido en la resolución de concesión, sin perjuicio de lo dispuesto en este apartado para los gastos que se realicen con anterioridad o posterioridad al",
+      "parrafo": 25,
+      "truncada": true
+    }
   }
 }

@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a las personas titulares de salas de exhibición cinematográfica para sufragar parte del precio de las entradas destinadas a las personas de 65 o más años, de manera que puedan acceder al visionado de una película por el precio de 2 euros,",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Podrán ser beneficiarias las personas físicas o jurídicas, incluidas las entidades sin ánimo de lucro, titulares de salas de exhibición cinematográfica o de complejos cinematográficos, en España, de acuerdo con la definición que de dichos conceptos establecen los párrafos l) y m) del artículo 4 de la Ley 55/2007, de 28",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 189,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La actividad subvencionable es el establecimiento de un sistema de precio reducido durante el plazo de ejecución, que permita que las personas de 65 o más años puedan acceder al visionado de una película por el precio de 2 euros un día de la semana, a establecer por las salas, en cualquiera de las películas y sesiones",
+      "parrafo": 52,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las personas interesadas presentarán su solicitud en el plazo máximo de siete días desde la entrada en vigor del presente real decreto en el registro electrónico accesible a través de la sede electrónica asociada del Ministerio de Cultura, conforme a los requisitos que la rigen, mediante el modelo normalizado",
+      "parrafo": 89,
+      "truncada": true
+    }
   }
 }

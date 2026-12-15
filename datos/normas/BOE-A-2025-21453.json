@@ -91,5 +91,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por tanto, la presente ley se aprueba en el ejercicio de las competencias que a la Comunidad Autónoma de Extremadura le corresponden sobre desarrollo legislativo y la ejecución en materia de enseñanza, en toda la extensión, niveles, grados, modalidades y especialidades previstas en el artículo 10.4 del Estatuto de",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Consejo de Gobierno de la Junta de Extremadura deberá motivar la resolución del procedimiento de inicio y dispondrá de un plazo de 6 meses para resolver y notificar dicha resolución.",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

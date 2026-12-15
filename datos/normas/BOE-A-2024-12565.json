@@ -104,5 +104,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se concede un crédito extraordinario, por importe total de 338.000 euros en el presupuesto para 2024, para la financiación de las necesidades de varios Departamentos del Gobierno de Navarra.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se deroga el artículo 3 de la Ley Foral 3/2024, de 25 de abril, de concesión de un crédito extraordinario por un importe total de 539.000 euros en varios departamentos del Gobierno de Navarra en el Presupuesto de 2024.",
+      "parrafo": 9,
+      "truncada": false
+    }
   }
 }

@@ -117,5 +117,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Estatuto del Instituto de Crédito Oficial, cuyo texto se inserta a continuación.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Fondo de Provisión del Instituto de Crédito Oficial, creado por la disposición adicional sexta del Real Decreto-ley 12/1995, de 28 de diciembre, con una dotación inicial de 150.253.026,05 euros (25.000 millones de pesetas), será dotado en el futuro además de por los ingresos generados por su remuneración o por las",
+      "parrafo": 319,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La Comisión se pronunciará dentro del plazo que establezcan los instrumentos aprobados conforme al artículo 10.1.l), que no podrá exceder de un mes desde la recepción del expediente completo.",
+      "parrafo": 265,
+      "truncada": false
+    }
   }
 }

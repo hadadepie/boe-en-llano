@@ -113,5 +113,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden ministerial tiene por objeto establecer las pruebas físicas y marcas exigibles para el ingreso a los diferentes Centros Docentes Militares de Formación (CDMF), la superación de los diferentes planes de estudios y las pruebas físicas de evaluación periódica establecidas para el personal militar profesional.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta orden ministerial será de aplicación a todos los miembros de las Fuerzas Armadas que adquieren la condición militar desde su incorporación a las mismas y que se encuentren en la situación de servicio activo, así como a los que ingresen como alumnos en centros docentes militares de formación.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 111,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Siempre que no supere el plazo de cinco años, conforme a lo establecido en el Real Decreto 944/2001, de 3 de agosto, por el que se aprueba el Reglamento para la determinación de la aptitud psicofísica del personal de las Fuerzas Armadas.",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

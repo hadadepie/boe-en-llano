@@ -115,5 +115,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, social y humanitario, de nueve subvenciones distribuidas de la siguiente forma:",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las personas destinatarias de las actuaciones objeto de las subvenciones previstas en el artículo 1.1.a) serán las que se encuentren residiendo en algún asentamiento informal de España y pertenezcan a algún grupo étnico de los que sufre con más asiduidad la discriminación racial con el fin de evitar cualquier acto de",
+      "parrafo": 98,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 270,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "11.º El gasto derivado del informe realizado por un auditor o empresa de auditoría inscrita en el Registro Oficial de Auditores de Cuentas hasta un máximo de 1500 euros.",
+      "parrafo": 115,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud deberá presentarse en el plazo máximo de diez días hábiles desde la entrada en vigor de este real decreto a través de medios electrónicos, de acuerdo con lo dispuesto en el artículo 14.2 de la Ley 39/2015, de 1 de octubre, a través de la sede electrónica asociada del Ministerio de Igualdad, y deberá",
+      "parrafo": 159,
+      "truncada": true
+    }
   }
 }

@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es la regulación de las políticas públicas para la memoria histórica y democrática de Euskadi con el fin de promover la reparación integral de las víctimas y la recuperación de la memoria personal y colectiva, familiar y social de quienes padecieron persecución o violencia por razones políticas,",
+      "parrafo": 61,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "A los efectos de esta ley, se considera víctima y, por tanto, destinataria, a toda persona, con independencia de su nacionalidad, que haya sufrido, individual o colectivamente, daño físico, moral o psicológico, daños patrimoniales o menoscabo sustancial de sus derechos fundamentales, como consecuencia de acciones u",
+      "parrafo": 76,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 381,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para infracciones muy graves: multa entre 10.001 y 150.000 euros.",
+      "parrafo": 344,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El ayuntamiento lo pondrá en conocimiento de la diputación foral en el plazo de 48 horas.",
+      "parrafo": 187,
+      "truncada": false
+    }
   }
 }

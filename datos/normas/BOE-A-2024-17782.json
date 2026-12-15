@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de una subvención a Cobra Solutions, SLU, para la ejecución del proyecto «Green Cobra».",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiario de la subvención objeto de este real decreto Cobra Solutions, SLU, subsidiaria de Cobra Instalaciones y Servicios, SA, y participada en su totalidad por ésta, como promotor del proyecto «Green Cobra».",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 350,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de la subvención regulada en el presente real decreto asciende a 150 millones de euros para el proyecto «Green Cobra», correspondiendo en su totalidad a 2024.",
+      "parrafo": 78,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En los casos indicados en el artículo 7.3 de dicha Orden HFP/55/2023, de 24 de enero, el órgano competente para resolver puede requerir a los solicitantes información adicional de su titularidad real que deberá aportarse en el plazo de cinco días hábiles desde que se formule la solicitud de información.",
+      "parrafo": 168,
+      "truncada": false
+    }
   }
 }

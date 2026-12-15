@@ -108,5 +108,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 988/2021, de 16 de noviembre, por el que se aprueba la concesión directa de ayudas a las comunidades autónomas y a las ciudades de Ceuta y Melilla para la ejecución de diversas acciones de refuerzo de la conectividad en polígonos industriales y centros logísticos, en el marco del Plan de",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Para el pago de la subvención correspondiente a la anualidad 2024 las comunidades autónomas y ciudades de Ceuta y Melilla deberán presentar, en el plazo de tres días hábiles desde la notificación de la correspondiente propuesta de resolución de concesión, la aceptación de la ayuda propuesta con indicación de la cuantía",
+      "parrafo": 23,
+      "truncada": true
+    }
   }
 }

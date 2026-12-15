@@ -110,5 +110,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden EDU/2026/2010, de 19 de julio, por la que se establecen los requisitos y convocatoria para el reconocimiento de centros de prácticas y profesores tutores de los estudiantes del Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Para cubrir las especialidades establecidas en el apartado anterior, la Dirección Provincial publicará en su portal de internet la convocatoria para la presentación de solicitudes, estableciendo un plazo de diez días hábiles a partir del día siguiente al de su publicación.",
+      "parrafo": 39,
+      "truncada": false
+    }
   }
 }

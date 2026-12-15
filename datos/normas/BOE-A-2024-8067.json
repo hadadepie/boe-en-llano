@@ -136,5 +136,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de esta orden:",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta orden será de aplicación a las instalaciones tipo aprobadas en desarrollo del Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos, cuyos costes de explotación dependan esencialmente del precio",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 126,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La estimación del precio del gas natural en el Punto Virtual de Balance para el segundo semestre del año 2023, que es de 48,95 €/MWhPCS.",
+      "parrafo": 48,
+      "truncada": false
+    }
   }
 }

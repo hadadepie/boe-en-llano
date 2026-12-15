@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de desarrollo de la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias, en las materias referentes a los incentivos fiscales en la imposición indirecta, la reserva para inversiones en Canarias y la Zona Especial Canaria, aprobado por el Real",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 81,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La diferencia de cuota que resulta de aplicar el tipo reducido del 4 por ciento a la parte de la base imponible del impuesto que tributa a ese tipo reducido, en vez del tipo que resultaría aplicable a la entidad beneficiaria si no tuviera la consideración de entidad de la Zona Especial Canaria.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

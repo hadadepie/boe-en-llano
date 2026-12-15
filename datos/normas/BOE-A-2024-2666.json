@@ -311,5 +311,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La utilización de los espacios objeto de esta tasa por las personas usuarias estará condicionada a las prioridades que establezca el IVAM al objeto de no interferir el desarrollo de su fin básico como institución cultural.",
+      "parrafo": 402,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El apartado 8 del artículo 4 de este decreto ley entrará en vigor el 1 de julio de 2024, y será aplicable a todas las delegaciones realizadas en el marco del programa Edificant, independientemente de la fecha en la que fueron acordadas.»",
+      "parrafo": 1622,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A tal efecto se acomete una reducción de los tributos en el momento de la adquisición de una vivienda para determinados colectivos vulnerables, como consecuencia se rebaja del 8 al 6 % el tipo de gravamen de las adquisiciones destinadas a constituir la vivienda habitual de jóvenes menores de treinta y cinco años o de",
+      "parrafo": 105,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "A los efectos de la aplicación de los tipos de gravamen a los que se refieren los apartados dos, tres, cuatro y cinco de este artículo, será requisito imprescindible que la adquisición se efectúe en documento público o que se formalice de este modo dentro del plazo de declaración del impuesto.",
+      "parrafo": 893,
+      "truncada": false
+    }
   }
 }

@@ -134,5 +134,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El pasaporte de servicio es un documento especial de viaje expedido para facilitar a sus titulares el ejercicio de la Acción Exterior del Estado, en aquellos casos en que no corresponda la expedición de pasaporte diplomático.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La persona titular del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación comunicará a la persona titular del Ministerio del Interior, en el plazo de dos meses, la expedición de dichos pasaportes, que serán autorizados por la persona titular de la Subsecretaría de Asuntos Exteriores, Unión Europea y",
+      "parrafo": 16,
+      "truncada": true
+    }
   }
 }

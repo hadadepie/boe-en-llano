@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Anexo A: Documento de Proyecto y Presupuesto para el Proyecto en el área temática de reasentamiento denominado Proyecto de apoyo a la ejecución del programa de reasentamiento en España para el año 2026.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este Acuerdo entrará en vigor una vez firmado por los representantes de ambas Partes.",
+      "parrafo": 102,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Área temática de Reasentamiento: EUR 1.900.000,00 (un millón novecientos mil euros).",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

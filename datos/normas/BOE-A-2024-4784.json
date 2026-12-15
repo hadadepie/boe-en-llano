@@ -132,5 +132,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es objeto de la presente ley:",
+      "parrafo": 241,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las previsiones contempladas en este título serán aplicables a las personas menores de edad en conflicto con la ley penal, entendiendo por tales a aquellas que deban responder, en aplicación de la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores, de la comisión de hechos",
+      "parrafo": 2548,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "En estos casos, los efectos de la resolución por la que se declare el desamparo y la asunción de la tutela se demorarán hasta la fecha del nacimiento, y la resolución surtirá efectos desde ese momento.",
+      "parrafo": 1876,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Causar daños de cuantía superior a trescientos euros, de forma deliberada, en las dependencias, materiales u objetos que el centro ponga a disposición de las personas menores o en las pertenencias de otras personas.",
+      "parrafo": 2662,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El plazo máximo de resolución será de seis meses, a contar desde la fecha de recepción del caso en el servicio territorial de protección a la infancia y la adolescencia o, en su caso, a contar desde la fecha en que se tenga conocimiento de que concurren circunstancias susceptibles de determinar el desamparo, y podrá",
+      "parrafo": 1878,
+      "truncada": true
+    }
   }
 }

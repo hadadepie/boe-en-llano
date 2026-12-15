@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, institucional y social, de una subvención al Centro Internacional de Toledo para la Paz (CITpax) para el desarrollo de actividades en el marco de los objetivos de la política exterior de",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad que será beneficiaria de esta subvención es el Centro Internacional de Toledo para la Paz (CITpax).",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 114,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención al Centro Internacional de Toledo para la Paz (CITpax), asciende a quinientos mil euros (500.000,00 €) que se financiarán con cargo a la aplicación presupuestaria 12.04.06.142A.481.09 del Presupuesto de Gastos de la Secretaría de Estado de Estado de Asuntos Exteriores y Globales.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria presentará una solicitud en el plazo de veinte días a partir de dicha entrada en vigor, a través de la sede electrónica asociada del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

@@ -113,5 +113,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1044/2022, de 27 de diciembre, de ordenación de la flota pesquera.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 286,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Censos con importante exceso de capacidad (10 % del porcentaje de la aportación del mismo censo o equivalente)",
+      "parrafo": 117,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de la letra c), la persona propietaria del buque deberá iniciar el procedimiento de baja definitiva ante la autoridad pesquera competente, que dictará resolución en el plazo máximo de tres meses y notificará la resolución de baja definitiva a los interesados conforme a lo dispuesto en la disposición",
+      "parrafo": 94,
+      "truncada": true
+    }
   }
 }

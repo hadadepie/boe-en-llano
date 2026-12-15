@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente acuerdo tiene por objeto establecer un conjunto de normas y procedimientos legales que respalden y simplifiquen la ejecución de los programas/proyectos en el marco del presente acuerdo.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente acuerdo tiene por objeto establecer un conjunto de normas y procedimientos legales que respalden y simplifiquen la ejecución de los programas/proyectos en el marco del presente acuerdo.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo se celebra por una duración indefinida y entrará en vigor en la fecha en que se reciba, por conducto diplomático, la última notificación escrita por la que las Partes se comuniquen mutuamente la conclusión de sus procedimientos internos.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

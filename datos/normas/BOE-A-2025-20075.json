@@ -117,5 +117,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público y social, la concesión directa de subvenciones a universidades públicas para la financiación del incremento y del mantenimiento de plazas de Grado en Medicina en el curso académico 2025-2026, en aplicación de lo previsto",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán entidades beneficiarias de estas subvenciones las universidades públicas españolas que imparten estudios de Grado en Medicina y se encuentren relacionadas en el anexo I.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 140,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía de las subvenciones reguladas en este real decreto es de veintiséis millones setecientos cuarenta y cinco mil euros (26.745.000 €) para el periodo 2025-2026, distribuidos entre las entidades beneficiarias del modo que se especifica en el anexo I. Las cuantías están destinadas a financiar los gastos",
+      "parrafo": 91,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Cuando la documentación aportada no reuniera los requisitos exigidos, se requerirá a la entidad beneficiaria para que, en el plazo de diez días hábiles a contar desde el siguiente al de recepción del requerimiento, subsane la falta o acompañe los documentos preceptivos.",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

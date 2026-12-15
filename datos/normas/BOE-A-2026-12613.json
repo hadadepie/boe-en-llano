@@ -131,5 +131,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Fase de diseño, en la que se identifican los activos de información conforme a series documentales y procedimientos administrativos, se determina su clasificación de acuerdo a las funciones con las que se corresponden, estableciendo sus plazos de conservación y acceso, así como determinando su posible carácter",
+      "parrafo": 516,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Administración de la Comunidad Foral de Navarra y el sector público institucional foral.",
+      "parrafo": 82,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor a los dos meses de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 761,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta comunicación deberá ser hecha en el plazo máximo de un año a contar desde que se produzca la incidencia.",
+      "parrafo": 306,
+      "truncada": false
+    }
   }
 }

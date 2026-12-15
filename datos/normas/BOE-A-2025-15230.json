@@ -114,5 +114,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 390/2021, de 1 de junio, por el que se aprueba el procedimiento básico para la certificación de la eficiencia energética de los edificios.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los doce meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 410,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Dirección General de Planificación y Coordinación Energética del Ministerio para la Transición Ecológica y el Reto Demográfico realizará en el plazo de dos años desde la desde la publicación en el «Boletín Oficial del Estado» de este real decreto una evaluación de la calidad de los certificados de eficiencia",
+      "parrafo": 400,
+      "truncada": true
+    }
   }
 }

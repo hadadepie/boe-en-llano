@@ -95,5 +95,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta disposición fue desarrollada posteriormente mediante el artículo 13 del Real Decreto 949/2001, de 3 de agosto, por el que se regula el acceso de terceros a las instalaciones gasistas y se establece un sistema económico integrado del sector de gas natural, que otorgó a las Normas de Gestión Técnica del Sistema",
+      "parrafo": 1,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir del 1 de noviembre",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

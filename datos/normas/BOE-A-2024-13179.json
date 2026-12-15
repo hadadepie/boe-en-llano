@@ -337,5 +337,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto determinar el currículo y determinados aspectos organizativos de los ciclos formativos de grado medio correspondientes al título de Técnico en diferentes especialidades.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El currículo y aspectos organizativos establecidos en esta orden serán de aplicación en el ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes.",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 388,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En ningún caso, podrá desarrollarse un módulo profesional del currículo básico en su totalidad en la empresa, ni asignarse a la estancia el equivalente a más del 65 % de las horas de duración total de un módulo profesional.",
+      "parrafo": 183,
+      "truncada": false
+    }
   }
 }

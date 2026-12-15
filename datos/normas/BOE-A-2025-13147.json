@@ -128,5 +128,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto:",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los estándares de competencias profesionales integrados en el CNECP tienen validez y son de aplicación en todo el territorio nacional.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 58,
+      "truncada": false
+    }
   }
 }

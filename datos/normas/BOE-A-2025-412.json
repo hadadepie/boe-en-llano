@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es definir y establecer el marco jurídico de la participación institucional de las organizaciones sindicales y empresariales intersectoriales más representativas en el ámbito de la Comunidad Autónoma de Andalucía.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El régimen de la participación institucional regulado en la presente ley será de aplicación a los órganos colegiados consultivos, de asesoramiento o de participación de la Administración de la Junta de Andalucía y de sus entidades instrumentales públicas que tengan atribuidas o desarrollen competencias en materia de",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses desde la entrada en vigor de la presente ley, se revisarán y adaptarán, en su caso, los órganos de participación institucional existentes en el ámbito de la Administración de la Junta de Andalucía y sus entidades instrumentales públicas al objeto de dar cumplimiento a esta ley.",
+      "parrafo": 93,
+      "truncada": false
+    }
   }
 }

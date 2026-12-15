@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras de la concesión directa de un préstamo al Consorcio Español para el Desarrollo Industrial del Programa Eurofighter (CEDIEF A.I.E.) en relación con el programa de modernización, evolución y apoyo logístico del avión EF 2000 (III), de acuerdo con lo",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El consorcio CEDIEF A.I.E. será el beneficiario del préstamo, y deberá cumplir los requisitos previstos en el artículo 13 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 125,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El préstamo a CEDIEF A.E.I. se concede por un importe de mil setecientos cincuenta millones de euros (1.750.000.000 €) y tiene carácter plurianual.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La concesión del préstamo deberá ser aceptada de forma expresa por el beneficiario en el plazo máximo de diez días hábiles.",
+      "parrafo": 90,
+      "truncada": false
+    }
   }
 }

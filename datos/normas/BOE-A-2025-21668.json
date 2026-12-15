@@ -114,5 +114,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto establecer los criterios de activación y de funcionamiento de la norma de comercialización del aceite de oliva recogida en el Real Decreto 84/2021, de 9 de febrero, por el que se establecen las normas básicas para la aplicación del artículo 167 bis del Reglamento (UE) n.º 1308/2013",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para llevar a cabo la retirada de aceite de oliva del mercado, será necesario que se alcance, para la campaña 2025/2026, un nivel de existencias iniciales más estimaciones de producción igual o superior al 120% del nivel medio de este sumatorio de las seis campañas anteriores.",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

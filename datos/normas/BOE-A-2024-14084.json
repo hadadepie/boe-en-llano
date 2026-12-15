@@ -119,5 +119,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional, y por razones de interés público, social y económico, de subvenciones de carácter singular a favor de las entidades beneficiarias que se referencian en el apartado 3 de este artículo, por su participación en la ejecución de los",
+      "parrafo": 113,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias de las subvenciones reguladas en el artículo 1.3 de este real decreto, son las entidades promotoras de los siguientes proyectos o actuaciones subvencionadas, autorizadas y contempladas por la Comisión Europea en el marco de los Proyectos Importantes de Interés Común Europeo (PIICE) para el",
+      "parrafo": 185,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 427,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Conforme al artículo 13.3 bis de la Ley 38/2003, de 17 de noviembre, para subvenciones de importe superior a 30.000 euros, las personas físicas y jurídicas, distintas de las entidades de derecho público, con ánimo de lucro sujetas a la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la",
+      "parrafo": 154,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Adicionalmente, en el plazo de seis meses desde la publicación de la resolución definitiva, deberán aportar la decisión final de inversión del proyecto (i.e. Final Investment Decision) emitida por el correspondiente órgano de gobierno de la entidad solicitante de acuerdo con sus estatutos (ej: Consejo de Administración",
+      "parrafo": 164,
+      "truncada": true
+    }
   }
 }

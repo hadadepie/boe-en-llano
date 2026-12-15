@@ -132,5 +132,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley foral tiene por objeto la regulación del arrendamiento de habitación destinado a satisfacer la necesidad de vivienda habitual de la persona arrendataria, del arrendamiento de habitación de temporada, y del hospedaje.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley foral será de aplicación a los contratos de arrendamiento y otras formas de cesión de uso de viviendas ubicadas en Navarra.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor al día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 121,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No obstante, las previsiones relativas al Registro de Contratos de Arrendamiento de Vivienda de Navarra producirán efectos a partir del día 1 de enero de 2027.",
+      "parrafo": 122,
+      "truncada": false
+    }
   }
 }

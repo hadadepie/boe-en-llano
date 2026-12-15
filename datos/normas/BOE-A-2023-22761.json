@@ -104,5 +104,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "La presente decisión entrará en vigor el 1 de enero de 2019.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "(2) La tasa de recurso se reembolsará al 75 % si, en respuesta a una comunicación de la Cámara de Recursos manifestando su intención de iniciar el examen sobre el fondo de la cuestión, el recurso se retira en los dos meses siguientes a dicha comunicación.",
+      "parrafo": 197,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«(1) Cualquier agente autorizado quedará excluido de la lista de agentes autorizados a petición propia o si, a pesar de requerimientos reiterados, no hubiera satisfecho la cuota anual aplicable al instituto, en el plazo de cinco meses a contar desde:",
+      "parrafo": 6,
+      "truncada": false
+    }
   }
 }

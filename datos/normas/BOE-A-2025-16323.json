@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "– Parte 21 publicada como anexo I del Real Decreto 660/2001, de 22 de junio, por el que se regula la certificación de las aeronaves civiles y de los productos y piezas relacionados con ellas., modificado por el Real Decreto 728/2022, de 6 de septiembre.",
+      "parrafo": 3,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta resolución es aplicable a las aeronaves excluidas de la aplicación del Reglamento (UE) n.º 2018/1139, del Parlamento Europeo y del Consejo de 4 de julio de 2018, conforme a su artículo 2.3 a).",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta actualización afecta tanto a los puntos de referencia indicados como a los formatos utilizados para el registro de la revisión de aeronavegabilidad que a partir de la fecha de publicación estarán incluidos en los procedimientos de AESA, lo que permite adaptarlos y actualizados en todo momento con respecto de la",
+      "parrafo": 26,
+      "truncada": true
+    }
   }
 }

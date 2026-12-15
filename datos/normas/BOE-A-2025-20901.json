@@ -99,5 +99,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Una asignación con cargo a la Comunidad Autónoma de Canarias, que se añadirá a la transferencia ordinaria que, en concepto de financiación básica, se establece anualmente para la universidad, de acuerdo con los criterios regulados en el contrato-programa o instrumento de financiación que corresponda.",
+      "parrafo": 191,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 294,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Como máximo, el 50 por ciento de dicha cantidad deberá ser suficiente para dar cobertura económica a los costes totales del personal adscrito al Consejo Social autorizados por la consejería competente en materia de universidades según lo descrito en el artículo 14.2 de esta ley.",
+      "parrafo": 191,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Una vez aprobado, el Consejo Social debe enviar el presupuesto de la universidad a la consejería competente en materia de universidades en el plazo máximo de un mes, a contar desde la fecha de su aprobación.",
+      "parrafo": 79,
+      "truncada": false
+    }
   }
 }

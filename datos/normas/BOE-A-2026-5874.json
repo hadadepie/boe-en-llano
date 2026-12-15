@@ -120,5 +120,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de la Ley 38/1994, de 30 de diciembre, reguladora de las organizaciones interprofesionales agroalimentarias, aprobado por Real Decreto 705/1997, de 16 de mayo.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Estos, en un plazo máximo de quince días, podrán alegar y presentar los documentos y justificaciones que estimen pertinentes.",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

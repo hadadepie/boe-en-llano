@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Comunidad Autónoma de Canarias, con carácter excepcional y por razones de interés público, social y económico, para la financiación de los costes de funcionamiento de plantas potabilizadoras de agua situadas en su territorio, de",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención es la Comunidad Autónoma de Canarias.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención prevista ascenderá a 8.500.000 euros y se abonará con cargo a la aplicación presupuestaria 23.04.452M.450: «Subvención a la CA de Canarias para financiar el funcionamiento de plantas potabilizadoras de agua situadas en su territorio» del presupuesto del Ministerio para la Transición",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "No será necesario aportar nuevas certificaciones si las aportadas con carácter previo a la adopción de la resolución no han rebasado el plazo de seis meses de validez, según prevé el artículo 88 del Reglamento de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 46,
+      "truncada": false
+    }
   }
 }

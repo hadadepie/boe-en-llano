@@ -108,5 +108,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Administración de la Comunidad Autónoma de Aragón, con cargo al presupuesto de 2025 del Ministerio de Política Territorial y Memoria Democrática, para la financiación de proyectos de inversión que promuevan directa o indirectamente",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Administración de la Comunidad Autónoma de Aragón, como entidad beneficiaria de esta subvención, deberá dar cumplimiento a las obligaciones contenidas en este real decreto, a las establecidas en los artículos 14 y concordantes de la Ley 38/2003, de 17 de noviembre, así como al régimen de contratación establecido en",
+      "parrafo": 44,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 79,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El coste mínimo de cada proyecto será de 125.000 euros.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

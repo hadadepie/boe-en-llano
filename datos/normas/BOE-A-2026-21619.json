@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se averiguan con prontitud las causas de los defectos de funcionamiento de la maquinaria, y las medidas que se toman tienen por objeto garantizar la seguridad general del buque y de las instalaciones, habida cuenta de las circunstancias y condiciones reinantes.",
+      "parrafo": 1735,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": ".19 Eslora (L): el 96 % de la eslora total en una flotación correspondiente al 85 % del puntal de trazado mínimo medido desde la línea de quilla, o la eslora que haya de la cara proel de la roda al eje de la mecha del timón en esa flotación, si esta es mayor.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Parte que en un plazo de 24 meses a contar a partir de la fecha de entrada en vigor del Convenio para dicha Parte no haya comunicado la información prevista en el artículo 4 perderá el derecho a invocar el presente convenio hasta tanto reciba el Secretario General la referida información.",
+      "parrafo": 87,
+      "truncada": false
+    }
   }
 }

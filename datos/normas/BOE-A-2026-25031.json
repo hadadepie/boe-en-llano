@@ -120,5 +120,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley foral tiene por objeto establecer el marco normativo y competencial de las políticas de juventud en el ámbito de la Comunidad Foral de Navarra.",
+      "parrafo": 154,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley foral ordena la organización institucional básica del sector público de juventud en Navarra, como actores públicos especializados.",
+      "parrafo": 164,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 745,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las infracciones leves se sancionarán con apercibimiento escrito o multa de 200 a 2.000 euros.",
+      "parrafo": 706,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de adopción de medidas cautelares, se dará audiencia previa a las personas interesadas por un plazo de cinco días hábiles contados desde la notificación, salvo que la situación de riesgo considerada haga necesaria la ejecución inmediata de tales medidas, lo que se indicará en la notificación de la resolución",
+      "parrafo": 703,
+      "truncada": true
+    }
   }
 }

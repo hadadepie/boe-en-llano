@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente Circular tiene por objeto dar instrucciones a los operadores obligados a facilitar la información sobre sus abonados y a las entidades receptoras de la misma, en relación con el procedimiento de suministro de los datos de los abonados a través del Sistema de Gestión de Datos de Abonado (SGDA), para la",
+      "parrafo": 31,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta Circular entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 171,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los servicios prestados por las entidades con derecho a obtener la información de los abonados deberán iniciarse en el plazo máximo de seis meses desde la resolución de la Comisión Nacional de los Mercados y la Competencia otorgando el suministro, y se prestarán con las características, el contenido y en las",
+      "parrafo": 97,
+      "truncada": true
+    }
   }
 }

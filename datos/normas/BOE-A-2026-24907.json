@@ -312,5 +312,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es regular la inclusión en el sistema de la Seguridad Social de las personas acogedoras especializadas de dedicación exclusiva que perciban una compensación por esta actividad, según lo previsto en la disposición adicional novena de la Ley Orgánica 8/2021, de 4 de junio, de protección",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto se aplicará a las personas designadas como acogedoras especializadas de dedicación exclusiva, conforme a lo establecido en el artículo 20.1 de la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los seis meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 70,
+      "truncada": false
+    }
   }
 }

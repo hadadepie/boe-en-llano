@@ -108,5 +108,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este párrafo no tiene por objeto otorgar acceso a las facilidades del prestamista de última instancia de una Parte.",
+      "parrafo": 1167,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Salvo disposición en contrario en este Acuerdo, este Capítulo se aplicará al comercio de mercancías entre las Partes.",
+      "parrafo": 194,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor entre un País Andino candidato y cada Parte el primer día del mes siguiente a la fecha de recepción por el Depositario de la última notificación cursada por el País Andino candidato y la Parte correspondiente, del cumplimiento de los procedimientos internos requeridos para la",
+      "parrafo": 2266,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Esa otra Parte podrá pedir que se convoque una reunión urgente entre las Partes concernidas en un plazo de quince días, a fin de proceder a un examen detallado de la situación con el objeto de buscar una solución aceptable.",
+      "parrafo": 94,
+      "truncada": false
+    }
   }
 }

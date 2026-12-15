@@ -115,5 +115,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto autorizar y regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, para la financiación de las actuaciones previstas en los contratos de concesión de obras para la promoción de vivienda y su explotación en régimen",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Tendrán la condición de beneficiarias, a los efectos del artículo 11.1 de la Ley 38/2003, de 17 de noviembre, las personas físicas o jurídicas que resulten adjudicatarias de los contratos de concesión de obras para la promoción de vivienda y su explotación en régimen de alquiler asequible licitados por CASA 47 Entidad",
+      "parrafo": 44,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 119,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe global máximo de las subvenciones que podrán concederse al amparo de este real decreto será de 201.700.000 euros.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La justificación final y acreditación de la aplicación de la subvención se realizará mediante cuenta justificativa que se presentará, como máximo, en el plazo de tres meses desde la finalización de la construcción y que deberá incluir una memoria de actuación que justifique el cumplimiento de las actuaciones y una",
+      "parrafo": 92,
+      "truncada": true
+    }
   }
 }

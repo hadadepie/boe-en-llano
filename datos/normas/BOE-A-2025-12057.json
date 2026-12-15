@@ -89,5 +89,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de esta orden la creación de la sede electrónica del Ministerio de Política Territorial y Memoria Democrática (SEMPTMD), como sede asociada al Punto de Acceso General electrónico (PAGe) de la Administración General del Estado, de acuerdo con lo establecido en el artículo 38 de la Ley 40/2015, de 1",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Constituye el objeto de esta orden la creación de la sede electrónica del Ministerio de Política Territorial y Memoria Democrática (SEMPTMD), como sede asociada al Punto de Acceso General electrónico (PAGe) de la Administración General del Estado, de acuerdo con lo establecido en el artículo 38 de la Ley 40/2015, de 1",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden producirá efectos el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La sede comenzará a operar en el momento que determine su titular, dentro del plazo máximo de seis meses a contar desde la fecha de producción de efectos.",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

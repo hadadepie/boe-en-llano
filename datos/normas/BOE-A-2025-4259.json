@@ -92,5 +92,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta media móvil tiene por objeto excluir las variaciones bruscas de las tasas de contribución.",
+      "parrafo": 852,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Una «mayoría simple» significa una mayoría de más del 50 % de los votos de los miembros representados en la reunión y no más de la mitad de los miembros con voto en contra.",
+      "parrafo": 267,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin demoras injustificadas, y en cualquier caso en un plazo de diez días a partir de la adopción de la decisión de liquidar el CTAO ERIC, este notificará la decisión a la Comisión.",
+      "parrafo": 133,
+      "truncada": false
+    }
   }
 }

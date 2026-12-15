@@ -114,5 +114,32 @@
       "duracion": "título: «incendio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente decreto-ley tiene por objeto establecer un régimen extraordinario de ayudas directas, la adopción de otras medidas destinadas a paliar los daños ocasionados por los incendios forestales del verano de 2026 en Extremadura, así como medidas preventivas en materia de incendios forestales, con la finalidad de",
+      "parrafo": 115,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán beneficiarias de estas ayudas las personas y entidades que figuren en el Registro de Explotaciones Agrarias (REA), cuya solicitud de inscripción sea anterior a la fecha de aprobación del presente decreto-ley, y que cuenten en su explotación con superficies productivas de cultivos permanentes –cerezo, olivar,",
+      "parrafo": 136,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 507,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía será de 3.000 euros por hectárea de cultivo permanente afectada por los incendios.",
+      "parrafo": 142,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de diez días hábiles computados desde el siguiente al de la publicación de dicha relación provisional, las personas y entidades comprendidas en la misma, podrán comunicar su renuncia a la ayuda y solicitar su exclusión del procedimiento utilizando para ello el modelo normalizado previsto en el anexo II, de",
+      "parrafo": 174,
+      "truncada": true
+    }
   }
 }

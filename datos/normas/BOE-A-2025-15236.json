@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a las administraciones públicas y entidades culturales que se indican en el artículo 3, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en",
+      "parrafo": 74,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Fundación Real Instituto Elcano de Estudios Internacionales y Estratégicos, para sus gastos de funcionamiento y de actividades culturales, por un importe de 45.000 euros.",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 257,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Fundación Real Instituto Elcano de Estudios Internacionales y Estratégicos, para sus gastos de funcionamiento y de actividades culturales, por un importe de 45.000 euros.",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La propuesta de resolución será notificada a las entidades interesadas, que dispondrán de un plazo de diez días para formular alegaciones, en su caso.",
+      "parrafo": 169,
+      "truncada": false
+    }
   }
 }

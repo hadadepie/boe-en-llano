@@ -156,5 +156,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer dos cualificaciones profesionales, que se incluyen en el Catálogo Nacional de Cualificaciones Profesionales.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto establecer dos cualificaciones profesionales, que se incluyen en el Catálogo Nacional de Cualificaciones Profesionales.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El sobredimensionado del tamaño de la envolvente según la previsión de futuras ampliaciones de la instalación (nunca debe ser inferior a un 20%).",
+      "parrafo": 4300,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En un supuesto práctico de reparación de un equipo con circuitos de electrónica digital microprogramable con avería o disfunción, subsanando los fallos a partir del diagnóstico:",
+      "parrafo": 7191,
+      "truncada": false
+    }
   }
 }

@@ -92,5 +92,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se reconoce la Universidad Tecnológica Atlántico-Mediterráneo como universidad privada del sistema universitario andaluz, con personalidad jurídica propia y forma de sociedad de responsabilidad limitada, que ofrecerá enseñanzas universitarias no presenciales, y ejercerá las demás funciones que le corresponde como",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Consejo de Gobierno de la Junta de Andalucía deberá resolver el procedimiento de autorización del inicio de actividades en el plazo de seis meses desde la fecha de entrada de la solicitud en el Registro Electrónico Único de la Administración de la Junta de Andalucía, transcurrido el cual, sin que se haya dictado la",
+      "parrafo": 46,
+      "truncada": true
+    }
   }
 }

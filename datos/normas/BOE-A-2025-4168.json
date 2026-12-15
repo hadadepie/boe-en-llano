@@ -98,5 +98,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto la creación de la Junta de contratación y de la Mesa única de contratación del Ministerio de Sanidad, así como la regulación de sus respectivos ámbitos de actuación, composiciones, funciones y regímenes de funcionamiento.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta orden tiene por objeto la creación de la Junta de contratación y de la Mesa única de contratación del Ministerio de Sanidad, así como la regulación de sus respectivos ámbitos de actuación, composiciones, funciones y regímenes de funcionamiento.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 133,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la aprobación de estos modelos de pliegos tipo por la Junta de contratación, su uso será preceptivo en todos los expedientes de contratación de su ámbito de actuación, sin perjuicio de que las condiciones concretas de cada contrato serán aprobadas por la Junta de contratación.",
+      "parrafo": 62,
+      "truncada": false
+    }
   }
 }

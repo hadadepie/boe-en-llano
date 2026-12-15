@@ -134,5 +134,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 278/1995, de 24 de febrero, por el que crea en España el Registro previsto en el Convenio de 12 de noviembre de 1974 de la Asamblea General de las Naciones Unidas.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 226,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud de inscripción, o de modificación de la inscripción vigente, deberá realizarse por la entidad que ostente la propiedad, o titularidad del objeto espacial, o que dirija o promueva el lanzamiento, en el plazo máximo de tres meses a contar desde la fecha de lanzamiento del objeto al espacio ultraterrestre.",
+      "parrafo": 59,
+      "truncada": false
+    }
   }
 }

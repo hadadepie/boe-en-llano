@@ -153,5 +153,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular el distintivo «Igualdad en la empresa y por una sociedad libre de violencia de género» en desarrollo del artículo 50 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, relativo al distintivo empresarial en materia de igualdad,",
+      "parrafo": 50,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 242,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Excepcionalmente, la persona titular del Ministerio de Igualdad podrá acordar una ampliación del referido plazo máximo de resolución y notificación, en los términos y con las limitaciones establecidas en el artículo 23 de la Ley 39/2015, de 1 de octubre, comunicándose dicho acuerdo a las entidades o empresas",
+      "parrafo": 117,
+      "truncada": true
+    }
   }
 }

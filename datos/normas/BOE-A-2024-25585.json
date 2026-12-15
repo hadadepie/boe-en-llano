@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "La presente adenda entró en vigor el 15 de julio de 2024, según se establece en la cláusula 7 de la misma.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Junto con la parte correspondiente de los pasillos, las escaleras y las salas de uso compartido, la superficie disponible asciende a unos 152 m², lo que representa el 7,59 % de la superficie total de oficinas arrendada por la Delegación.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los pagos se realizarán sobre la base de notas de adeudo y se harán efectivos en el plazo de treinta (30) días a partir de la recepción de aquellas en la siguiente cuenta bancaria y en la moneda indicada:",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

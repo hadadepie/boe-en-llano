@@ -128,5 +128,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Asimismo, será objeto de esta ley el impulso de medidas dirigidas a procurar la implantación general de los planes de igualdad establecidos por la normativa vigente poniendo en valor el desarrollo de la carrera profesional de todas las personas trabajadoras, al incorporar de manera sistemática y transversal la",
+      "parrafo": 99,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta ley será aplicable, con el alcance que se prevé, tanto en el ámbito del sector público de la comunidad autónoma de las Illes Balears como en el ámbito del sector privado, y tendrá por destinatarios finales los ciudadanos y las ciudadanas de la comunidad autónoma de las Illes Balears.",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor al día siguiente de haberse publicado en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 335,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«6. Cuando el contribuyente sea menor de 36 años, tenga reconocido un grado de discapacidad igual o superior al 33 %, tenga derecho al mínimo por discapacidad de ascendientes o descendientes en el impuesto sobre la renta de las personas físicas, o sea el padre, madre o padres que convivan con el hijo o hijos sometidos",
+      "parrafo": 326,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de doce meses desde la entrada en vigor de esta ley, el Gobierno de las Illes Balears aprobará el plan autonómico de apoyo a la conciliación de la vida personal, familiar y laboral previsto en el artículo 10 de esta ley.",
+      "parrafo": 310,
+      "truncada": false
+    }
   }
 }

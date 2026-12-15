@@ -115,5 +115,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de dos subvenciones en materia comercial por razones de interés público, social y económico, de acuerdo con lo dispuesto en el artículo 22.2 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con el artículo 28.2 y 3 de dicha ley y",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Cámara Oficial de Comercio, Industria, Servicios y Navegación de España para financiar los costes humanos y materiales derivados de la realización de las funciones encomendadas a la Cámara Oficial de Comercio, Industria, Servicios y Navegación de España en calidad de Organismo Intermedio en virtud de los siguientes",
+      "parrafo": 52,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 124,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención a la Cámara Oficial de Comercio, Industria, Servicios y Navegación de España será de un millón de euros (1.000.000 €) con cargo a la aplicación presupuestaria 27.10.923Q.482 del presupuesto de gastos del Ministerio de Economía, Comercio y Empresa, que está consignada en la prórroga para 2025",
+      "parrafo": 70,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de un mes desde la entrada en vigor del mismo, las entidades beneficiarias deberán presentar una solicitud que acredite su voluntad de obtener la subvención a través del registro electrónico accesible en la sede asociada del Ministerio de Economía, Comercio y Empresa, de acuerdo con lo previsto en el",
+      "parrafo": 34,
+      "truncada": true
+    }
   }
 }

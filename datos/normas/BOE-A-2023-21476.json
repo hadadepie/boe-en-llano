@@ -129,5 +129,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Medidas aplicables a las regiones afectadas por los fenómenos meteorológicos adversos de la primavera de 2023 que determinen las comunidades autónomas en su ámbito territorial",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las disposiciones contenidas en capítulo II serán de aplicación a las regiones afectadas por fenómenos meteorológicos adversos en la primavera de 2023 que determinen las comunidades autónomas en su ámbito territorial.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Las excepciones contenidas en este artículo surtirán efectos desde el 26 de junio de 2023, fecha en la que se publicó el Reglamento Delegado (EU) 2023/1225 de la Comisión de 22 de junio de 2023.",
+      "parrafo": 96,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La solicitud de ayuda correspondiente al fondo operativo anual 2023 recogida en el artículo 24, se limitará al 60 % de los gastos reales efectuados, aunque no podrá superar la ayuda aprobada para el fondo operativo de 2023 de cada programa operativo.",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dicha comunidad resolverá la solicitud en el plazo de dos meses desde la presentación de la solicitud de ampliación del plazo de arranque, debiendo informar al solicitante de los motivos en caso de que se deniegue la solicitud.",
+      "parrafo": 43,
+      "truncada": false
+    }
   }
 }

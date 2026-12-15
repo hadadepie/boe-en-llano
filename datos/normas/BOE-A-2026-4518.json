@@ -143,5 +143,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Autoridad estará sometida al control de eficacia y supervisión continua, que tiene por finalidad comprobar el grado de cumplimiento de los objetivos encomendados y la adecuada gestión de los recursos públicos asignados, en los términos establecidos en el artículo 85 de la Ley 40/2015, de 1 de octubre.",
+      "parrafo": 629,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 99,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La constitución y entrada en funcionamiento efectivo de la Autoridad se producirá con la celebración de la sesión constitutiva de su Consejo, que tendrá lugar en el plazo máximo de un mes desde el nombramiento de los miembros del Consejo, de conformidad con el procedimiento previsto en el artículo 32 de la Ley 2/2024,",
+      "parrafo": 25,
+      "truncada": true
+    }
   }
 }

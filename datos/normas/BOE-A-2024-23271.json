@@ -164,5 +164,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es por ello por lo que el objeto de esta ley es el establecimiento de un régimen jurídico para los agentes forestales y medioambientales independientemente de la administración a la que se encuentren adscritos.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta ley tiene por objeto establecer el régimen jurídico básico de las personas funcionarias que tengan la condición de agentes forestales y medioambientales, sin perjuicio de su dependencia, adscripción y denominación corporativa específica que establezcan las respectivas administraciones de las que dependan.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 135,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las administraciones públicas competentes elaborarán, en el plazo máximo de un año, un plan de igualdad específico para los agentes forestales y medioambientales en el que se evalúen y se propongan medidas concretas en relación con los medios materiales, uniformidad, medidas de conciliación y corresponsabilidad,",
+      "parrafo": 109,
+      "truncada": true
+    }
   }
 }

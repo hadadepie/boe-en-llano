@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico por parte de la Administración General del Estado, a favor de los Ayuntamientos de Zaragoza, Burgos, Mollet del Vallès, Arrasate-Mondragón, Oiartzun, Hernani,",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las subvenciones a las que se refiere este real decreto se otorgarán a favor de los Ayuntamientos de Zaragoza, Burgos, Mollet del Vallès, Arrasate-Mondragón, Oiartzun, Hernani, Zarautz, Algeciras y Puente Genil y la Mancomunidad de la Comarca de Pamplona.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 84,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Un certificado del alcalde o presidente de la mancomunidad acreditativo de la aplicación de un descuento de al menos un 50 por ciento sobre el precio habitual de los abonos y títulos multiviaje, excluido el billete de ida y vuelta, de los servicios de transporte colectivo urbano de su competencia, durante el periodo",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el plazo de un mes desde la entrada en vigor del real decreto, las entidades beneficiarias deberán remitir a la Dirección General de Transporte por Carretera y Ferrocarril, a través de la sede electrónica asociada del Ministerio de Transportes y Movilidad Sostenible, los siguientes documentos:",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

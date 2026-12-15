@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Plan Integral de la Actividad Física y el Deporte en las Fuerzas Armadas, cuyo texto se inserta a continuación.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El Plan Integral de la Actividad Física y el Deporte será de aplicación a todo el personal militar de las FAS.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

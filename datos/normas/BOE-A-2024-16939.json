@@ -97,5 +97,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se concede un crédito extraordinario al presupuesto de gastos vigente de la Junta de Comunidades de Castilla-La Mancha para el ejercicio 2024 por un importe de doscientos cincuenta y ocho mil quinientos veinticuatro con cincuenta y tres céntimos (258.524,53 euros), que será aplicado a la sección 15 «Consejería de",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Diario Oficial de Castilla-La Mancha».",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "830.399,85 euros.",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

@@ -122,5 +122,32 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, por el Servicio Público de Empleo Estatal, de subvenciones a las corporaciones locales previstas en el anexo del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la Depresión",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de este real decreto se extiende a los municipios de las tres comunidades autónomas que han sufrido los daños causados por la DANA, y que están relacionados en el anexo del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por",
+      "parrafo": 39,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 113,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En todo caso, se garantiza a cada municipio una financiación mínima de 64.102,56 euros, distribuyéndose el resto de la inversión en proporción al peso relativo de los tres factores indicados en el párrafo anterior y la cuantía total de la subvención asignada a cada uno de ellos.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes de subvención se dirigirán a la Dirección General del Servicio Público de Empleo Estatal, en el plazo de dos meses a contar desde el día siguiente al de publicación de este real decreto.",
+      "parrafo": 73,
+      "truncada": false
+    }
   }
 }

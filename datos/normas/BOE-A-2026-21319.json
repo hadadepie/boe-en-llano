@@ -154,5 +154,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente orden es modificar la estrategia de lucha frente a la lengua azul y establecer medidas específicas de protección contra la enfermedad, de aplicación a todo el territorio nacional.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El objeto de la presente orden es modificar la estrategia de lucha frente a la lengua azul y establecer medidas específicas de protección contra la enfermedad, de aplicación a todo el territorio nacional.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 1 de noviembre de 2026.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los datos necesarios para el registro de la vacunación referidos en los apartados a), b) y c) anteriores deberán notificarse a la autoridad competente por el veterinario correspondiente o, en su caso, por el titular de la explotación, en un plazo máximo de siete días desde la aplicación de cada dosis vacunal.",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

@@ -117,5 +117,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1179/2018, de 21 de septiembre, por el que se regulan los fondos y programas operativos de las organizaciones de productores del sector de frutas y hortalizas.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 577,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– Se limitará anualmente al 10 % de la superficie de la organización de productores para la variedad en cuestión.",
+      "parrafo": 77,
+      "truncada": false
+    }
   }
 }

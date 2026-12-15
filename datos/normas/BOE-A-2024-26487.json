@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Fundación Real Instituto Elcano de Estudios Internacionales y Estratégicos (en adelante, Real Instituto Elcano) para sufragar sus gastos de funcionamiento y actividades en el marco de sus fines fundacionales en dentro de su Plan de",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será el Real Instituto Elcano.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 98,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención, que ascenderá a 220.000 euros, con cargo a la aplicación presupuestaria 27.03.931M.484 del presupuesto de gastos del Ministerio de Economía, Comercio y Empresa, aprobado por la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023, y prorrogado para 2024, se",
+      "parrafo": 59,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de un mes desde la entrada en vigor de este real decreto, la entidad interesada presentará en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de Economía, Comercio y Empresa, una solicitud con la siguiente documentación:",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

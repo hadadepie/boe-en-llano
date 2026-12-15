@@ -105,5 +105,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención de carácter singular a Spain Film Commission en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y en los apartados 2 y 3 del artículo 28 de dicha ley, para la atracción de",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la asociación sin ánimo de lucro Spain Film Commission.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 143,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención regulada en este real decreto asciende a un total de 500.000 euros.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Artificial en la que se detallará, en todo caso, el objeto, las actuaciones concretas subvencionables y el plazo máximo de ejecución, el crédito presupuestario y la cuantía, el pago y el plazo y la forma de la justificación de las correspondientes subvenciones, con base en lo determinado en este real decreto.",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

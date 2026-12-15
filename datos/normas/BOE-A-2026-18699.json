@@ -124,5 +124,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De acuerdo con la disposición adicional cuarta del Real Decreto 1199/1999, de 9 de julio, por el que se desarrolla la Ley 13/1998, de 4 de mayo, de Ordenación del Mercado de Tabacos y Normativa Tributaria, y se regula el estatuto concesional de la red de expendedurías de tabaco y timbre, la presentación y tramitación",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente orden aprueba los modelos de autoliquidación de la tasa y liquidación del canon previstos en los artículos 5.Ocho.a) y 4.Seis de la Ley 13/1998, de 4 de mayo, de Ordenación del Mercado de Tabacos y Normativa Tributaria, de acuerdo con lo previsto en la Orden de 4 de junio de 1998 por la que se regulan",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

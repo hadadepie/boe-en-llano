@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 185, «Declaración informativa mensual de cotizaciones de afiliados y mutualistas», cuyos diseños de registro figuran en el anexo.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 1 de enero de 2026, y será de aplicación por primera vez para las declaraciones del modelo 185 relativas al mes de enero de 2026, que se presentarán en el mes de febrero de 2026.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La presentación del modelo 185 «Declaración informativa mensual de cotizaciones de afiliados y mutualistas» tendrá carácter mensual, y se realizará en el plazo de los diez días naturales siguientes a la finalización del mes al que se refiera la declaración.",
+      "parrafo": 32,
+      "truncada": false
+    }
   }
 }

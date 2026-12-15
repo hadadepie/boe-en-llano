@@ -182,5 +182,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer dos cualificaciones profesionales, que se incluyen en el Catálogo Nacional de Cualificaciones Profesionales, actualizar y modificar parcialmente determinadas cualificaciones profesionales, en los términos que establecen los artículos 2 a 16.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto establecer dos cualificaciones profesionales, que se incluyen en el Catálogo Nacional de Cualificaciones Profesionales, actualizar y modificar parcialmente determinadas cualificaciones profesionales, en los términos que establecen los artículos 2 a 16.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 129,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cantidad de digestato a retirar se coordina con la cantidad de materias primas a alimentar, garantizando los parámetros de operación, asegurando no retirar más del 15% del volumen del digestor/post-digestor, evitando así la perdida de bacterias anaerobias.",
+      "parrafo": 1437,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La dibujos o proyectos se presentan, realizándolos dentro del plazo indicado y en el formato de soporte que simplifique la asimilación de las líneas del trabajo encargado, según las exigencias establecidas en él, adoptando las medidas preventivas de seguridad necesarias (ergonomía, iluminación, ventilación, entre",
+      "parrafo": 5226,
+      "truncada": true
+    }
   }
 }

@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular las condiciones de transformación de la Sociedad Estatal de Microelectrónica y Semiconductores, SA, S.M.E. (SEMYS SA-SME) en la Entidad Pública Empresarial Sociedad Española para la Transformación Tecnológica (SETT E.P.E.), que pasará a estar adscrita al Ministerio para la",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Consejo Rector deberá quedar constituido en el plazo de dos meses contados desde la entrada en vigor de este real decreto.",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

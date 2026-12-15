@@ -98,5 +98,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "(a) Por «información clasificada» se entenderá toda la información a la que las Partes hayan asignado un grado de clasificación de seguridad, y que requiera protección contra su divulgación, acceso o destrucción no autorizados, en interés de la seguridad nacional y de conformidad con sus leyes y reglamentos nacionales.",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente acuerdo establece las normas y procedimientos para la protección de la información clasificada que se proporcione o se divulgue, en un contexto de seguridad industrial o de defensa, por una Parte a la otra Parte, o por una Parte a un contratista de la otra Parte, o bien por un contratista de una Parte a un",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor en la fecha de recepción de la última de estas notificaciones.",
+      "parrafo": 155,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La autoridad de seguridad que reciba una solicitud de garantía de seguridad responderá en un plazo de cinco días laborables, salvo que las Partes determinen conjuntamente otro plazo.",
+      "parrafo": 125,
+      "truncada": false
+    }
   }
 }

@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de una subvención a la Fundación Princesa de Asturias para la celebración de la convocatoria 2025 de los Premios Princesa de Asturias, de acuerdo con lo previsto en el artículo 22.2.c) de",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención estará sujeta a las obligaciones previstas en el artículo 14 de la Ley 38/2003, de 17 de noviembre, así como a las que resulten de lo establecido en este real decreto.",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 91,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de 300.000,00 euros.",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La presentación de la justificación de los gastos se realizará, como máximo, en el plazo de un mes desde la finalización de las actuaciones relacionadas con la convocatoria de los Premios Princesa de Asturias del año 2025, y en cualquier caso antes del 30 de noviembre de 2025.",
+      "parrafo": 67,
+      "truncada": false
+    }
   }
 }

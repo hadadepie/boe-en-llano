@@ -104,5 +104,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 390/2025, de 13 de mayo, por el que se regula la concesión directa de subvenciones a salas de exhibición cinematográfica para fomentar el acceso al cine de las personas de 65 o más años durante el periodo 2025-2026.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«1. La cuantía máxima de las ayudas será de 8.500.000 euros, de los cuales 8.150.000 euros se destinarán específicamente a las ayudas y 350.000 euros a la compensación económica para la entidad colaboradora.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes para la ampliación de la dotación se podrán efectuar en el plazo máximo de siete días contados a partir del último indicado en el artículo 15.3.c) para el tercer periodo de justificación, mediante su presentación en el registro electrónico accesible a través de la sede electrónica asociada del",
+      "parrafo": 29,
+      "truncada": true
+    }
   }
 }

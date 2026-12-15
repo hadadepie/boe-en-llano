@@ -115,5 +115,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente título tiene por objeto regular aspectos específicos de la circulación en el ámbito urbano, sin perjuicio de lo dispuesto en otros preceptos que sean de aplicación en lo no regulado en este título.",
+      "parrafo": 195,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de octubre de 2026.",
+      "parrafo": 273,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las motocicletas, los vehículos de tres ruedas y los ciclomotores podrán arrastrar un remolque o semirremolque, siempre que no superen el 50 por ciento de la masa en vacío del vehículo tractor y se cumplan las siguientes condiciones:",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de un año desde la entrada en vigor del presente real decreto, el Organismo Autónomo Jefatura Central de Tráfico constituirá grupos técnicos de expertos con objeto de establecer las recomendaciones técnicas relativas a los caminos, rutas y entornos escolares.",
+      "parrafo": 246,
+      "truncada": false
+    }
   }
 }

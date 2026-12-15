@@ -460,5 +460,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el artículo 10 de la Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos, cuyo apartado 1 ha sido modificado por el artículo 3.Ocho del Real Decreto-ley 26/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando el arrendatario rechace de forma expresa o tácita una oferta fehaciente de formalización de un nuevo contrato de arrendamiento de vivienda habitual sobre la misma vivienda, formulada por el arrendador dentro del plazo de preaviso previsto en el apartado 1.",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

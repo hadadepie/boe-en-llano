@@ -185,5 +185,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es establecer los requisitos de sostenibilidad energética, medioambiental y de resiliencia y soberanía digital aplicables a los centros de datos, conforme a lo establecido en la disposición adicional primera del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan",
+      "parrafo": 75,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto se aplicará a las entidades operadoras o, cuando no exista una entidad operadora distinta, a los titulares de centros de datos que hayan solicitado o vayan a solicitar el otorgamiento de los permisos de acceso y conexión a las redes de transporte y distribución de energía eléctrica de conformidad con",
+      "parrafo": 78,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 317,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Cuando el centro de datos cuente con generación renovable adicional inferior al 20 por ciento del consumo anual, la compensación será el resultado de multiplicar el valor de 25 €/MWh por la energía consumida por el centro de datos.",
+      "parrafo": 173,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En tales casos, el sujeto obligado lo comunicará al Ministerio para la Transformación Digital y de la Función Pública en el plazo de diez días desde que tenga conocimiento del incumplimiento y adoptará las medidas previstas en la letra c) para hacerlo cesar.",
+      "parrafo": 124,
+      "truncada": false
+    }
   }
 }

@@ -127,5 +127,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Sin perjuicio de las definiciones contenidas en la legislación básica estatal que deberán ser tenidas en cuenta a la hora de interpretar los términos recogidos en la presente ley, se establecen de forma adicional las siguientes definiciones:",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta ley será de aplicación a todos los productos o servicios que incidan en la consecución de sus objetivos, así como todo tipo de residuos, salvo los exceptuados por la legislación básica del Estado.",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 446,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se exigirá el empleo de un porcentaje mínimo del 10 % sobre el total de áridos utilizado en el proyecto.",
+      "parrafo": 145,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Estos informes en el procedimiento de autorización deberán emitirse en el plazo máximo de dos meses.",
+      "parrafo": 301,
+      "truncada": false
+    }
   }
 }

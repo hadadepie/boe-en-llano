@@ -123,5 +123,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1004/2010, de 5 de agosto, por el que se desarrolla la Ley 8/2009, de 28 de agosto, de financiación de la Corporación de Radio y Televisión Española.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Mientras las leyes de Presupuestos Generales del Estado no establezcan un porcentaje o importe diferente sobre el rendimiento de la tasa sobre reserva de dominio público radioeléctrico, el importe anual queda fijado en 480 millones de euros.",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

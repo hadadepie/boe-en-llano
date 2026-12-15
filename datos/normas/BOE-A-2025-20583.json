@@ -142,5 +142,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 532/2017, de 26 de mayo, por el que se regulan el reconocimiento y el funcionamiento de las organizaciones de productores del sector de frutas y hortalizas.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 677,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«3. Las autoridades competentes de las comunidades autónomas deberán seleccionar una muestra del 1 % de los beneficiarios sobre los que realizar un control reforzado de la documentación acreditativa del derecho de uso de los recintos donde se ubiquen las parcelas declaradas.",
+      "parrafo": 144,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución establecerá la parte a cofinanciar por parte de la comunidad autónoma, correspondiente al coste de generación de la ortofoto y que debe ser abonado como un pago complementario en el plazo máximo de dos meses tras la certificación de la entrega de la ortofoto provisional a la comunidad autónoma.",
+      "parrafo": 175,
+      "truncada": false
+    }
   }
 }

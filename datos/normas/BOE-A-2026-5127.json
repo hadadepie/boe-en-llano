@@ -96,5 +96,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto la regulación del Observatorio Estatal del Voluntariado (en adelante, el Observatorio) como órgano colegiado de participación de las comunidades autónomas, las ciudades de Ceuta y Melilla, la Federación Española de Municipios y Provincias y las federaciones, confederaciones, y uniones de",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 106,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El pleno del Observatorio se constituirá en el plazo de seis meses desde la entrada en vigor de esta orden.",
+      "parrafo": 104,
+      "truncada": false
+    }
   }
 }

@@ -139,5 +139,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento del Impuesto sobre la Renta de las Personas Físicas, aprobado por el Real Decreto 439/2007, de 30 de marzo.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 181,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El abono de la deducción de forma anticipada se efectuará, mediante transferencia bancaria, por la Agencia Estatal de Administración Tributaria mensualmente y sin prorrateos por un importe de 100 euros por cada hijo.",
+      "parrafo": 61,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este informe, de carácter preceptivo, será evacuado en el plazo de diez días hábiles desde que ENISA reciba la correspondiente solicitud.",
+      "parrafo": 91,
+      "truncada": false
+    }
   }
 }

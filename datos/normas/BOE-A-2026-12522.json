@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por otra parte, se produjo un error en la modificación del Decreto 66/2014, de 30 de octubre, por el que se regula la Reserva Regional de Caza Saja, que se introdujo en el artículo 87 de la Ley 2/2025, de 2 de abril, de Simplificación Administrativa de Cantabria, en lo referente a la composición de las cuadrillas de",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La constitución del coto de caza se producirá mediante resolución del titular de la consejería competente, que dispone del plazo máximo de tres meses para resolver y notificar.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

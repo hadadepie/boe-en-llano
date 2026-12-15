@@ -116,5 +116,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto el desarrollo del régimen jurídico al que deben quedar sometidas las autorizaciones y concesiones administrativas que habilitan para la puesta en servicio de instalaciones solares fotovoltaicas flotantes ubicadas en embalses situados en el dominio público hidráulico, de acuerdo",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto tiene por objeto el desarrollo del régimen jurídico al que deben quedar sometidas las autorizaciones y concesiones administrativas que habilitan para la puesta en servicio de instalaciones solares fotovoltaicas flotantes ubicadas en embalses situados en el dominio público hidráulico, de acuerdo",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 98,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En los embalses clasificados como no eutróficos, se concederá, como máximo, una superficie igual al 5 % de la superficie útil total del embalse.",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La concesión tendrá carácter temporal y su plazo máximo de duración, incluidas las prórrogas, no podrá ser superior a veinticinco años.",
+      "parrafo": 56,
+      "truncada": false
+    }
   }
 }

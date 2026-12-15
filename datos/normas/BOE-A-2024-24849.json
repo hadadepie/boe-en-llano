@@ -118,5 +118,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 633/2022, de 26 de julio, por el que se regula la concesión directa de subvenciones a las comunidades autónomas para financiar su incorporación a programas de los Planes Complementarios de I+D+I, que forman parte del componente 17 del Plan de Recuperación, Transformación y Resiliencia,",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta información deberá aportarse al órgano de contratación o de concesión de subvenciones en el plazo de cinco días hábiles desde que se formule la solicitud de información.",
+      "parrafo": 10,
+      "truncada": false
+    }
   }
 }

@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, institucional y económico, de subvenciones a las ciudades de Ceuta y Melilla, de acuerdo con lo dispuesto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiaras de estas subvenciones son las ciudades de Ceuta y de Melilla, a través de la Consejería de Comercio, Turismo y Empleo de la Ciudad de Ceuta, y de la Consejería de Economía, Comercio, Innovación Tecnológica, Turismo y de Fomento de la Ciudad de Melilla.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de las subvenciones a las ciudades de Ceuta y de Melilla será de 950.000 euros a cada una.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias deberán justificar la realización de las actuaciones objeto de la subvención ante la Secretaría de Estado de Comercio en el plazo de tres meses a contar desde el día siguiente al de la conclusión del plazo de ejecución.",
+      "parrafo": 62,
+      "truncada": false
+    }
   }
 }

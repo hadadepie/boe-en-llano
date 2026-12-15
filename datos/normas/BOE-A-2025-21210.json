@@ -160,5 +160,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es regular el procedimiento y las condiciones para la integración en la condición de personal estatutario fijo de los funcionarios de carrera y del personal laboral fijo, así como la integración en la condición de personal estatutario temporal de determinado personal laboral temporal,",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Tendrá derecho a solicitar su integración voluntaria en el régimen estatutario, dentro de las equivalencias establecidas en el anexo, el personal funcionario de carrera y el personal laboral fijo que, en la fecha de la publicación de la convocatoria del procedimiento de integración, preste servicio en alguna de las",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las personas solicitantes dispondrán de un plazo de diez días hábiles, a contar desde el siguiente a su publicación, a los efectos de realizar las alegaciones que consideren oportunas y de subsanar las solicitudes que hayan sido provisionalmente excluidas, teniendo en cuenta que en ningún caso se permitirá la",
+      "parrafo": 46,
+      "truncada": true
+    }
   }
 }

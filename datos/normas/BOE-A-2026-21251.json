@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden HAC/66/2024, de 25 de enero, por la que se aprueban las normas de desarrollo de las marcas fiscales previstas para todas las labores del tabaco.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Todas las existencias de marcas fiscales anteriores no adheridas, a partir del 1 de abril de 2027, deberán ser comunicadas a la Oficina Gestora de impuestos especiales correspondiente al establecimiento solicitante y devueltas a la misma en el plazo de los tres meses siguientes a dicha fecha.",
+      "parrafo": 28,
+      "truncada": false
+    }
   }
 }

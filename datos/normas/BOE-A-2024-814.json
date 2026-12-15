@@ -168,5 +168,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Reglamento de los centros docentes de la Policía Nacional, cuyo texto se incluye a continuación.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente reglamento tiene como objeto regular la organización y funcionamiento de los centros docentes dependientes de la División de Formación y Perfeccionamiento de la Dirección General de la Policía, así como el régimen aplicable al personal docente adscrito a aquéllos y al alumnado que cursa estudios en dichos",
+      "parrafo": 98,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el resto de cursos, la elección se realizará, entre los candidatos y candidatas que se presenten, mediante votación igual, libre, directa y secreta, en el plazo de quince días desde el inicio del curso.",
+      "parrafo": 375,
+      "truncada": false
+    }
   }
 }

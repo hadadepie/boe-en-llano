@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Modificación de la Ley 4/2017, de 13 de julio, del Suelo y de los Espacios Naturales Protegidos de Canarias.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Transcurrido el plazo de dos años adicionales concedidos en la prórroga sin que se hubiera procedido a la aprobación del instrumento de ordenación, plan o programa, el promotor deberá iniciar nuevamente el procedimiento de evaluación ambiental estratégica.",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

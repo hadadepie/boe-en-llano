@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea el apartado 17 en el artículo 32, redactado en los siguientes términos:",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de La Rioja», excepto los apartados uno y tres de su artículo único, que entrarán en vigor el día 1 de enero de 2023.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Con efectos desde el 1 de enero de 2023, los gastos de la unidad familiar en servicios relativos al ejercicio físico y la práctica deportiva darán derecho a una deducción del 30 % o del 100 % en el caso de mayores de 65 años y quienes acrediten un grado de discapacidad igual o superior al 33 %.",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

@@ -132,5 +132,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Revisión de la tarifa fija unitaria relativa a la prestación patrimonial de carácter público no tributario mediante la que se financia el servicio de Enresa a las centrales nucleares en explotación.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día 1 de julio de 2024.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se modifica el valor de la tarifa fija unitaria T establecida en el apartado 9.Segundo.e) de la disposición adicional sexta de la Ley 54/1997, de 27 de noviembre, del Sector Eléctrico, fijándose dicho valor en 1,036 céntimos de €/kWh.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

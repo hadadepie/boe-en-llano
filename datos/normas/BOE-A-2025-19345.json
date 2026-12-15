@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "Lo dispuesto en esta ley entrará en vigor el primer día del mes siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "II de parentesco de los previstos en el artículo 20.2.a) de la Ley 29/1987, de 18 de diciembre, del Impuesto sobre Sucesiones y Donaciones, o sea un colateral de segundo grado por consanguinidad del donante, se podrá aplicar una reducción del 100 por cien de la donación recibida, con el límite máximo de 250.000 euros.",
+      "parrafo": 33,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La reducción prevista en el apartado anterior se aplicará sobre las donaciones en metálico en las que el importe donado se destine por el donatario, en el plazo de un año desde la donación, a uno de los siguientes fines:",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

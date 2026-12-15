@@ -105,5 +105,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, económico y social, de una subvención al Comité Olímpico Español para financiar los gastos vinculados con la creación de un programa de espacios de datos sectoriales en el ámbito del deporte, y la",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será entidad beneficiaria de la subvención el Comité Olímpico Español, asociación sin fines de lucro, con personalidad jurídica, plena capacidad de obrar, patrimonio propio y duración ilimitada, declarado de utilidad pública por la legislación española.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Demora en la presentación de justificación: deberá ser reintegrado el 10 % del importe de la subvención.",
+      "parrafo": 70,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud de la entidad interesada, dirigida a la presidencia del Consejo Superior de Deportes, O.A. y acompañada de la documentación prevista en el apartado 5, deberá presentarse en el plazo máximo de quince días desde la entrada en vigor del presente real decreto en el registro electrónico accesible a través de la",
+      "parrafo": 19,
+      "truncada": true
+    }
   }
 }

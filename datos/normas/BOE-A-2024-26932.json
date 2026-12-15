@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Federación Española de Centros Tecnológicos (FEDIT) para el desarrollo de sus funciones de fomento de la contribución de los Centros Tecnológicos a la transferencia del conocimiento y la innovación.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de la subvención es la Federación Española de Centros Tecnológicos (FEDIT).",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 94,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención será de 100.000 euros, que se financiará con cargo a la aplicación presupuestaria que se establezca al efecto en el presupuesto de gastos del Ministerio de Ciencia, Innovación y Universidades.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La justificación se presentará, sin perjuicio del sometimiento a la comprobación y el control que fueran pertinentes, en el plazo de tres meses tras la finalización del plazo de ejecución.",
+      "parrafo": 72,
+      "truncada": false
+    }
   }
 }

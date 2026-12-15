@@ -232,5 +232,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la devolución y destrucción, por parte de las oficinas de farmacia y de los servicios de farmacia, de:",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Sustancias estupefacientes.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de julio de 2026.",
+      "parrafo": 85,
+      "truncada": false
+    }
   }
 }

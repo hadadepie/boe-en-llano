@@ -115,5 +115,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene como finalidad regular la concesión directa para el otorgamiento de varias subvenciones para la colaboración entre entidades de acreditada excelencia en el ámbito de las comunicaciones cuánticas a los centros de investigación públicos de acreditada excelencia en esta área recogidos en el",
+      "parrafo": 50,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Instituto de Ciencias Fotónicas (ICFO), con CIF G62819537.",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 320,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En aras de asegurar el despliegue y uso de la infraestructura adquirida a través de la presente ayuda, se establece como obligación, la ejecución de al menos un 20 % del valor del presupuesto financiado de cada beneficiario en costes de personal, de acuerdo al artículo 6.5.b) del presente real decreto.",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El procedimiento de concesión se iniciará mediante solicitud individual de cada una de las entidades recogidas en el artículo 4. La solicitud por parte de cada beneficiario deberá ser presentada en el plazo de quince días hábiles desde la entrada en vigor de este real decreto.",
+      "parrafo": 229,
+      "truncada": false
+    }
   }
 }

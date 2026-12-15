@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de subvenciones de carácter singular a las entidades que se indican en el artículo 4.1, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los",
+      "parrafo": 87,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias de cada una de las subvenciones establecidas en este real decreto estarán sujetas a las obligaciones previstas en el artículo 14 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 139,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 268,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Aplicación presupuestaria 23.12.451O.487.01 – A Amigos de la Tierra para fomentar su participación en el Consejo Asesor de Medioambiente (CAMA) por un importe de 250.000 euros.",
+      "parrafo": 148,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas presentarán su solicitud en el plazo máximo de diez días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio para la Transición Ecológica y el Reto Demográfico.",
+      "parrafo": 92,
+      "truncada": false
+    }
   }
 }

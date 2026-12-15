@@ -116,5 +116,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto aprobar el programa formativo de la especialidad de Medicina Nuclear, los criterios de evaluación de sus especialistas en formación y los requisitos de acreditación de las unidades docentes de Medicina Nuclear, cuyo contenido se publican como anexos I y II a esta orden.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El programa formativo de la especialidad de Medicina Nuclear, los criterios de evaluación de sus especialistas en formación y los requisitos de acreditación de las unidades docentes de Medicina Nuclear serán de aplicación a los residentes de la especialidad de Medicina Nuclear que obtengan plaza en formación en",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para aumentar la capacidad docente inicial a dos residentes/año se deberá contar con el doble de especialistas establecidos en el apartado 3.2 y con, al menos, un 75 % más de los recursos y criterios de actividad establecidos en los apartados 3.4 y 3.5.",
+      "parrafo": 957,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el supuesto de que se produzca el acuerdo previsto en el párrafo anterior, la Comisión de docencia notificará en el plazo de quince días al Registro Nacional de Especialistas en Formación, mediante registro electrónico oficial y, en su caso y de manera complementaria, por otros medios electrónicos, la aplicación del",
+      "parrafo": 20,
+      "truncada": true
+    }
   }
 }

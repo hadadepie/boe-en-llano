@@ -96,5 +96,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En este acuerdo se establece el incremento adicional del 0,5 % de las retribuciones respecto de las vigentes el 31 de diciembre de 2023, en términos de homogeneidad para los dos periodos de comparación, tanto en cuanto a efectivos de personal como su antigüedad, si la variación del IPCA de los años 2022, 2023 y 2024",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2025, por un importe máximo de 912.971.998,67 euros al servicio presupuestario DD09 «Gastos varios departamentos.",
+      "parrafo": 25,
+      "truncada": false
+    }
   }
 }

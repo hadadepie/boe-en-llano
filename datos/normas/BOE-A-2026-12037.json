@@ -105,5 +105,22 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los programas instrumentales y de gestión son los que tienen por objeto alguna de las siguientes finalidades: la administración de los recursos necesarios para la ejecución de actividades generales de ordenación, regulación y planificación; la ejecución de una actividad que se perfecciona por su propia realización, sin",
+      "parrafo": 81,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 175,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades a que se hace referencia en el artículo 2.2.b) de esta orden remitirán a la Dirección General de Presupuestos en el plazo de un mes desde su aprobación por el órgano correspondiente, y por los medios electrónicos mencionados en la disposición final segunda, copia de las cuentas anuales y del informe de",
+      "parrafo": 165,
+      "truncada": true
+    }
   }
 }

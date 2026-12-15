@@ -160,5 +160,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer dos cualificaciones profesionales, que se incluyen en el Catálogo Nacional de Cualificaciones Profesionales.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto establecer dos cualificaciones profesionales, que se incluyen en el Catálogo Nacional de Cualificaciones Profesionales.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– Establecer una velocidad continua de entre trescientas y trescientas veinticinco pulsaciones por minuto, detectando un nivel de error máximo del cinco por ciento.",
+      "parrafo": 3721,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "CR1.5 El proceso de selección se organiza, convocando a los asistentes dentro del plazo establecido por la organización, para que una vez concluido, las decisiones de contratación queden facilitadas.",
+      "parrafo": 1685,
+      "truncada": false
+    }
   }
 }

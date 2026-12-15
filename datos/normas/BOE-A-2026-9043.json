@@ -115,5 +115,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La prestación económica de asistencia personal (PEAP) consiste en una cuantía económica de periodicidad mensual, que tiene por finalidad contribuir a la contratación de una asistencia personal durante un número de horas, que facilite a la persona en situación de dependencia el acceso a la educación y al trabajo, así",
+      "parrafo": 31,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 65,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Grado III: 900,00 euros.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

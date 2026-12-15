@@ -703,5 +703,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta sección tiene por objeto establecer una ayuda directa a la Cámara Oficial de Comercio, Industria, Servicios y Navegación de Ceuta para financiar actuaciones urgentes de apoyo, recuperación y dinamización del comercio minorista y de las actividades de hostelería y turismo, afectados por las circunstancias",
+      "parrafo": 187,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de la ayuda directa prevista en esta sección es la Cámara Oficial de Comercio, Industria, Servicios y Navegación de Ceuta.",
+      "parrafo": 190,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La resolución surtirá efectos desde la fecha del hecho causante de la fuerza mayor, y hasta la fecha determinada en la misma resolución.",
+      "parrafo": 494,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los empresarios o profesionales personas físicas percibirán un importe único de 5.000 euros.",
+      "parrafo": 131,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El acuerdo de inicio del procedimiento de reintegro incorporará una propuesta de resolución, concediendo al interesado un plazo de diez días para alegar y presentar los documentos y justificantes que considere pertinentes.",
+      "parrafo": 154,
+      "truncada": false
+    }
   }
 }

@@ -181,5 +181,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer, de conformidad con lo dispuesto en el artículo 188.2 del Estatuto de Autonomía para Andalucía, el régimen jurídico de los bienes y derechos que integran el Patrimonio de la Comunidad Autónoma de Andalucía en el marco de la normativa de aplicación general y básica sobre",
+      "parrafo": 356,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Artículo 4. Representación y ejercicio de facultades sobre el Patrimonio de la Comunidad Autónoma de Andalucía.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 1924,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Cuando fuese declarado desierto el procedimiento promovido con publicidad para la adquisición, y siempre que no se modificasen las condiciones originales del contrato, salvo el precio y la superficie, que podrán alterarse en un 10% y no hubiera transcurrido el plazo de un año, a contar desde la adopción del",
+      "parrafo": 926,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Si los bienes o derechos no fuesen destinados a la finalidad establecida dentro del plazo que, en su caso, se hubiese fijado, dejasen de estarlo posteriormente, se negase su inspección, no se remitiesen los informes de seguimiento, se incumpliese cualquiera de las condiciones establecidas en la mutación demanial o",
+      "parrafo": 521,
+      "truncada": true
+    }
   }
 }

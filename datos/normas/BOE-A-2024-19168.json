@@ -110,5 +110,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención, con carácter excepcional y por razones de interés público, social y económico, a la Organización Marítima Internacional, en relación con los gastos que corresponda asumir al Reino de España por la celebración del Evento Paralelo del Día",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 74,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la contribución española por la celebración del Evento Paralelo del Día Marítimo Mundial, en Barcelona, en octubre de 2024 será de 150.000 euros.",
+      "parrafo": 43,
+      "truncada": false
+    }
   }
 }

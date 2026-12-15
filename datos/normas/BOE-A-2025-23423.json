@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto del presente real decreto es crear la Comisión Interministerial de seguimiento e impulso del Plan de Acción Estatal para la Implementación de la Garantía Infantil Europea, así como establecer su composición y régimen de funcionamiento.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La composición de la comisión, salvo por razones fundadas y objetivas debidamente motivadas, deberá respetar el principio de presencia equilibrada de mujeres y hombres, de forma que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión se constituirá en el plazo de tres meses desde la entrada en vigor de este real decreto.",
+      "parrafo": 54,
+      "truncada": false
+    }
   }
 }

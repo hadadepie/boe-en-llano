@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de acuerdo con lo establecido en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2 y 3 del",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será la entidad ConELA.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 162,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los gastos subvencionables contemplados en los apartados b) a h) del presente artículo no podrán superar la cuantía máxima de trescientos mil euros.",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando la documentación aportada no reuniera los requisitos exigidos, se requerirá a la entidad beneficiaria para que, en el plazo de diez días hábiles a contar desde el día siguiente al de recepción del requerimiento, subsane la falta o acompañe los documentos preceptivos, indicándole que si no lo hiciese se le tendrá",
+      "parrafo": 55,
+      "truncada": true
+    }
   }
 }

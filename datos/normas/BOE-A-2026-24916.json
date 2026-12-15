@@ -5263,5 +5263,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la garantía de calidad de los centros privados autorizados para impartir ofertas de grados D y E del Sistema de Formación Profesional, así como las condiciones básicas y requisitos mínimos exigibles para su autorización administrativa, seguimiento, control y supervisión.",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 2 de enero de 2027.",
+      "parrafo": 838,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Entre dichos indicadores se incluirá el porcentaje de personas que finalizan las acciones formativas, que deberá ser, con carácter general, igual o superior al 75 por ciento durante los tres años anteriores a la convocatoria.",
+      "parrafo": 201,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Asimismo, resolverán y notificarán la resolución dentro del plazo máximo que establezca la normativa aplicable, de conformidad con los límites previstos en la legislación del procedimiento administrativo común.",
+      "parrafo": 153,
+      "truncada": false
+    }
   }
 }

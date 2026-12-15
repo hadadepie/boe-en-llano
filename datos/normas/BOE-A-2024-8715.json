@@ -129,5 +129,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Esquema Nacional de Seguridad de las redes y servicios 5G, que se inserta a continuación.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Operadores 5G, definidos en el artículo 3.1, apartado a) del Real Decreto-ley 7/2022, de 29 de marzo.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto y el esquema que aprueba entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Una vez efectuados estos trámites, el Gobierno, mediante acuerdo adoptado en Consejo de Ministros, previo informe del Consejo de Seguridad Nacional, adoptará una decisión en el plazo de seis meses a contar desde la incoación del procedimiento.",
+      "parrafo": 140,
+      "truncada": false
+    }
   }
 }

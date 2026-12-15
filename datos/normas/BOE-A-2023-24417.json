@@ -141,5 +141,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por lo tanto, en el ámbito educativo, este decreto-ley tiene por objeto regular determinadas medidas de rango legal para establecer los módulos para el sostenimiento de las aulas de primer ciclo de educación infantil de las escoletes tanto de la red pública de escuelas infantiles de las Illes Balears cómo de la red",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor y surte efectos el mismo día de la publicación en el «Boletín Oficial de las Illes Balears».",
+      "parrafo": 307,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se aprueba un módulo de 45.000 euros para el sostenimiento de unidades de primer ciclo de educación infantil de la red de escoletes públicas de primer ciclo de educación infantil de las Illes Balears, a partir del curso 2023-2024, con las siguientes condiciones:",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Estas personas disponen de un plazo máximo de ocho años, contados desde el 28 de julio de 2019, fecha de entrada en vigor del Decreto 58/2019, para cumplir los requisitos exigidos en la presente normativa.»",
+      "parrafo": 300,
+      "truncada": false
+    }
   }
 }

@@ -87,5 +87,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se autoriza al Gobierno para que dicte las disposiciones reglamentarias necesarias para desarrollar la presente ley.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los preceptos que conllevan gastos con cargo a los presupuestos de la Generalitat producen efectos a partir de la entrada en vigor de la ley de presupuestos correspondiente al ejercicio presupuestario inmediatamente posterior a la entrada en vigor de la presente ley.",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

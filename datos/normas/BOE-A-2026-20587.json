@@ -119,5 +119,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto regular los elementos técnicos y funcionales de la solución pública de facturación electrónica previstos en la disposición final tercera, apartado 1 del Real Decreto 238/2026, de 25 de marzo, por el que se desarrolla el sistema de facturación electrónica obligatoria entre empresarios",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de la presente orden será el que se establece en el artículo 3 del Real Decreto 238/2026, de 25 de marzo, sin perjuicio de las excepciones o particularidades previstas en el artículo 4 y disposición adicional segunda del mismo real decreto y en el apartado séptimo de la disposición adicional",
+      "parrafo": 51,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», dándose inicio al cómputo de los plazos previstos en la disposición final octava de la Ley 18/2022, de 28 de septiembre, de creación y crecimiento de empresas, y en las disposiciones transitorias primera a tercera y",
+      "parrafo": 131,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Bienes con tipo impositivo 0 %.",
+      "parrafo": 1418,
+      "truncada": false
+    }
   }
 }

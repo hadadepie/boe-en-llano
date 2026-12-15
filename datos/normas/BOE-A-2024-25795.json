@@ -123,5 +123,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 103/2019, de 1 de marzo, por el que se aprueba el Estatuto del personal investigador predoctoral en formación.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», si bien el apartado ocho del artículo único producirá sus efectos desde el 1 de septiembre de 2023.",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución deberá dictarse y notificarse en el plazo máximo de tres meses.",
+      "parrafo": 33,
+      "truncada": false
+    }
   }
 }

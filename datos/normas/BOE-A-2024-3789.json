@@ -134,5 +134,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este real decreto regular determinados aspectos relativos a la aplicación en España del régimen de comercio de derechos de emisión de gases de efecto invernadero en el periodo de asignación 2026-2030 de acuerdo con la normativa de la Unión Europea, en relación con la asignación gratuita de",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 152,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "%",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Finalizados los trámites anteriores, el órgano autonómico competente dictará resolución expresa en el plazo de tres meses.",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

@@ -106,5 +106,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de las siguientes subvenciones a las universidades españolas públicas y privadas que se integran en las alianzas seleccionadas por la Comisión Europea en el marco de la Convocatoria de propuestas 2023 (ERASMUS-EDU-2023-EUR-UNIV), publicada en el portal de",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias deberán acreditar ante el órgano competente la realización de la actividad objeto de subvención, según lo dispuesto en el artículo 12.",
+      "parrafo": 102,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 197,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las entidades beneficiarias podrán subcontratar únicamente actividades de tipo instrumental hasta un porcentaje que no exceda del 50 por ciento del importe de las actividades necesarias para el mejor cumplimiento de los objetivos que motivan el otorgamiento directo de estas subvenciones, quedando fuera de este concepto",
+      "parrafo": 111,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias relacionadas en el artículo 5 dispondrán de un plazo de diez días, a contar desde la entrada en vigor del real decreto, para presentar la solicitud de la concesión ante el órgano concedente mediante un formulario que se les facilitará previamente identificando como organismo destinatario la",
+      "parrafo": 56,
+      "truncada": true
+    }
   }
 }

@@ -118,5 +118,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los Estatutos del Colegio Oficial de Ingenieros Aeronáuticos de España, autorizado por Decreto 928/1965, de 8 de abril, y constituido por Orden del Ministro del Aire de 24 de mayo de 1966, mediante la que se aprobaron los Estatutos Generales del Colegio Oficial de Ingenieros Aeronáuticos, que se insertan a",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las convocatorias de las Juntas Generales extraordinarias corresponden a la Junta Directiva, quien las efectuará, con indicación expresa del orden del día de la reunión, por iniciativa propia o cuando lo soliciten, al menos, el diez por ciento de los miembros de número para un objeto determinado.",
+      "parrafo": 161,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Tomar, en caso de urgencia, resoluciones de la competencia de la Junta General, dando cuenta de ellas a la misma en el plazo máximo de treinta días naturales, la cual ratificará o no dichas resoluciones, sin perjuicio de los acuerdos a que haya lugar sobre el proceder de la Junta Directiva.",
+      "parrafo": 228,
+      "truncada": false
+    }
   }
 }

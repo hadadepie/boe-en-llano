@@ -148,5 +148,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 691/2021, de 3 de agosto, por el que se regulan las subvenciones a otorgar a actuaciones de rehabilitación energética en edificios existentes, en ejecución del Programa de rehabilitación energética para edificios existentes en municipios de reto demográfico (Programa PREE 5000), incluido",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo dispuesto en la disposición transitoria única.",
+      "parrafo": 229,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La acreditación correcta del cumplimiento de la valorización del 70 % de los residuos de construcción y demolición generados en las obras civiles realizadas, en caso de que hubiera, mediante la presentación de una memoria resumen donde se recoja la cantidad total de residuo generado, clasificados por códigos LER, y los",
+      "parrafo": 72,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Tal reintegro deberá hacerse efectivo en el plazo máximo de tres meses a contar desde la fecha de notificación correspondiente.»",
+      "parrafo": 46,
+      "truncada": false
+    }
   }
 }

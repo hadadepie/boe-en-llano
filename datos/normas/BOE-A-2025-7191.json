@@ -91,5 +91,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de los Estatutos de la Fundación Instituto Iberoamericano de Mercados de Valores F.S.P., aprobados el 20 de mayo de 1999.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 61,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las cuentas anuales serán formuladas por la persona titular de la Dirección de la Fundación en el plazo máximo de tres meses desde el cierre del ejercicio y serán aprobadas por el Patronato de la Fundación en el plazo máximo de seis meses desde el cierre del ejercicio, presentándose al Protectorado, para su examen y",
+      "parrafo": 50,
+      "truncada": true
+    }
   }
 }

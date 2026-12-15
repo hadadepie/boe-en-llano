@@ -105,5 +105,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "O bien, actuaciones y medidas relacionadas con los regímenes aduaneros especiales previstos en el anexo 21.",
+      "parrafo": 489,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo Administrativo entró en vigor el 25 de junio de 2026, fecha de su firma, y se aplicará desde la fecha de la entrada en vigor del acuerdo con respecto a Gibraltar entre la Unión Europea y la Comunidad Europea de la Energía Atómica, por una parte, y el Reino Unido de Gran Bretaña e Irlanda del Norte",
+      "parrafo": 618,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "«distorsión efectiva significativa» significa un impacto efectivo superior al 10 % en el volumen de negocios mensual de un comerciante en comparación con su volumen de negocios mensual medio correspondiente a los tres años naturales inmediatamente anteriores al informe o solicitud pertinente, que no pueda explicarse",
+      "parrafo": 513,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Tras la notificación prevista en el artículo 4, apartado 1, de los presentes TdR, el punto de contacto del Reino Unido, con respecto a Gibraltar, confirmará, en el plazo de un mes, al punto de contacto del Reino de España y a la Comisión Europea que las modificaciones que se hayan considerado necesarias para evitar las",
+      "parrafo": 582,
+      "truncada": true
+    }
   }
 }

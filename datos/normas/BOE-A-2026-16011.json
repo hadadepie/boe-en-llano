@@ -2417,5 +2417,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este real decreto:",
+      "parrafo": 131,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Están incluidos en el ámbito de aplicación de este real decreto los combustibles renovables e hipocarbónicos líquidos y gaseosos, y la energía eléctrica de origen renovable utilizados con fines de transporte en el territorio nacional, independientemente del origen geográfico de estos combustibles.",
+      "parrafo": 140,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de enero de 2027, a excepción de lo previsto en el capítulo I del título IV y el anexo I que entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 957,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«Combustibles fósiles»: combustibles utilizados en el sector del transporte producidos a partir de fuentes no renovables ni hipocarbónicas, que no consigan reducir emisiones GEI al menos en un 70 por ciento con respecto al comparador fósil de referencia.",
+      "parrafo": 157,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad de verificación excluida del listado deberá enviar en el plazo máximo de 15 días tras la petición del operador económico, la información confidencial guardada durante las auditorías externas previas al operador económico a la nueva entidad de verificación designada por el operador económico.",
+      "parrafo": 647,
+      "truncada": false
+    }
   }
 }

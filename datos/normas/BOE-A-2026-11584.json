@@ -144,5 +144,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las características de la formación sobre competencias para el desempeño de la función directiva prevista en el artículo 135 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Lo previsto en este real decreto será de aplicación a los programas de formación a los que se refiere el artículo 135.6 de la Ley Orgánica 2/2006, de 3 de mayo, así como a los programas de formación sobre el desarrollo de la función directiva establecidos en el artículo 135.1 de dicha ley, con validez en todo el",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de julio de 2026, implantándose a partir del curso escolar 2026-2027.",
+      "parrafo": 79,
+      "truncada": false
+    }
   }
 }

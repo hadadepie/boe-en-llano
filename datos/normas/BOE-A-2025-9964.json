@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, de subvenciones de carácter singular a favor de las entidades beneficiarias que figuran en el artículo 3 y para las actuaciones que se mencionan en los dos capítulos I y II del título II de este",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Fundación Francisco Giner de los Ríos (Institución Libre de Enseñanza), para colaborar con los fines de la entidad y sufragar los gastos de las actividades formativas, de carácter editorial, celebración de conmemoraciones y difusión y asesoramiento que se determinen en la resolución de concesión.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 129,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de las subvenciones asciende a 4.184.760,00 euros, cuantía que se financiará con cargo a los créditos habilitados en el presupuesto del Ministerio de Educación, Formación Profesional y Deportes del ejercicio 2025. El desglose de este importe máximo por subvención individual es el siguiente:",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes y documentación correspondientes deberán presentarse en el plazo máximo de diez días hábiles desde la misma.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

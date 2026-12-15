@@ -110,5 +110,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por finalidad regular, en el marco de las obligaciones y competencias de la Administración del Principado de Asturias, los principios, medidas y procedimientos destinados a garantizar y promover el derecho a la igualdad real y efectiva de las personas lesbianas, gais, trans, bisexuales e intersexuales",
+      "parrafo": 58,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta ley reconoce derechos a las personas físicas que residen o se encuentran en el territorio del Principado de Asturias, cualquiera que fuera su nacionalidad, origen racial o étnico, religión, convicción u opinión, lengua, domicilio, residencia, edad, estado civil o situación administrativa, enfermedad o condición de",
+      "parrafo": 64,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los dos meses de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 679,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Administración está obligada a confirmar la recepción de la denuncia en un plazo máximo de quince días.",
+      "parrafo": 650,
+      "truncada": false
+    }
   }
 }

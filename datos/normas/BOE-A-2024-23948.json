@@ -148,5 +148,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto regular los requisitos y condiciones de funcionamiento del Registro Electrónico de Apoderamientos de la Inspección de Trabajo y Seguridad Social (REA-ITSS), así como la adopción de medidas de cooperación por parte de las autoridades competentes que intervienen en el procedimiento sancionador",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "En el Registro Electrónico de Apoderamientos del Organismo Estatal Inspección de Trabajo y Seguridad Social (REA-ITSS), se inscribirán los poderes otorgados «apud acta» a favor de representante, por quien ostente la condición de persona denunciante, de persona inspeccionada o de persona interesada, para actuar en su",
+      "parrafo": 56,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La persona apoderada deberá aceptar expresamente el apoderamiento, o en su caso, la persona poderdante deberá confirmar el otorgamiento, en el plazo máximo de un mes desde la solicitud.",
+      "parrafo": 89,
+      "truncada": false
+    }
   }
 }

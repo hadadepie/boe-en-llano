@@ -101,5 +101,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "La presente adenda entró en vigor el 9 de diciembre de 2024, fecha de la última de sus firmas, según se establece en su apartado tercero.",
+      "parrafo": 72,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En esta ocasión, la sociedad Línea Figueras Perpignan, SA, reduce los cánones de los trenes de mercancías en un 90 %.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Importe máximo durante la vigencia del Convenio (4 años a partir de la Fecha de Entrada en Vigor del Convenio) (el «Importe Máximo Acumulado»): 19.200.000 euros.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

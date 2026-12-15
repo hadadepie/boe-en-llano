@@ -96,5 +96,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En el año 2023, mediante el Decreto Supremo N.º 042-2023-PCM, se aprueba la Política General de Gobierno para el presente mandato presidencial.",
+      "parrafo": 265,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Acta entró en vigor el 22 de noviembre, fecha de su firma.",
+      "parrafo": 1238,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se estima una previsión presupuestaria de aproximadamente 160 millones de euros para el periodo 2024-2027.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sistema de monitoreo, evaluación y aprendizaje: En el plazo máximo de un año tras la puesta en vigor del presente MAP, se desarrollará un sistema de monitoreo, evaluación y aprendizaje que permita a través de sus procesos, herramientas y recursos, identificar la manera en que las diferentes intervenciones en su",
+      "parrafo": 585,
+      "truncada": true
+    }
   }
 }

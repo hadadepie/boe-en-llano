@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "a_quien": {
+      "cita": "El objeto del presente Tratado es regular la asistencia judicial mutua entre las Autoridades Competentes de ambas Partes en materia penal.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Tratado entrará en vigor treinta (30) días después de la fecha de la última de las dos notificaciones.",
+      "parrafo": 194,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No abandona el territorio de la Parte requirente en el plazo de treinta (30) días a partir del momento en que se le haya informado oficialmente de que su presencia ya no es necesaria.",
+      "parrafo": 122,
+      "truncada": false
+    }
   }
 }

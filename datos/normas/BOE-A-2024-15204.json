@@ -158,5 +158,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto implantar las actuaciones a realizar en los servicios de control oficial en frontera sobre los animales y mercancías cuando se introduzcan en la Unión en el marco del Reglamento (UE) 2017/625 del Parlamento Europeo y del Consejo, de 15 de marzo de 2017, relativo a los controles y otras",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "– – – Con un contenido de azúcares superior al 13 % en peso.",
+      "parrafo": 1294,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión se constituirá en el plazo de un mes desde la entrada en vigor de esta orden, debiendo reunirse cada seis meses.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

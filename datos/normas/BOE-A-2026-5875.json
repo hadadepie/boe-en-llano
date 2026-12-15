@@ -346,5 +346,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto:",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Regular el procedimiento nacional para la inscripción en el Registro de indicaciones geográficas de la Unión, de las denominaciones de origen protegidas y de las indicaciones geográficas protegidas de los vinos y de los productos agrícolas y de las indicaciones geográficas de las bebidas espirituosas.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día 1 de mayo de 2026.",
+      "parrafo": 580,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La oposición deberá incluir una declaración expresa de oposición al registro de la indicación geográfica solicitada y habrá de presentarse en el plazo de un mes contado a partir del día siguiente al de la publicación del acuerdo de apertura del procedimiento nacional de oposición.",
+      "parrafo": 96,
+      "truncada": false
+    }
   }
 }

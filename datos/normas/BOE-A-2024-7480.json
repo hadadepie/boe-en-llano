@@ -116,5 +116,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto regular los procesos selectivos para el acceso al curso de capacitación para el ascenso al empleo de Cabo de la Escala de Cabos y Guardias de la Guardia Civil, así como las normas generales del curso de capacitación y su plan de estudios.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Lo dispuesto en esta orden será de aplicación al personal de la Guardia Civil que participe en el proceso selectivo para asistir al curso de capacitación para ascender al empleo de Cabo de la Guardia Civil por el sistema de concurso-oposición y en su posterior curso de capacitación.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 120,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La puntuación máxima que se podrá alcanzar en esta prueba, que se obtendrá de los test de aptitudes intelectuales, tendrá una incidencia del veinte por ciento sobre la fase de oposición.",
+      "parrafo": 80,
+      "truncada": false
+    }
   }
 }

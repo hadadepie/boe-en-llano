@@ -107,5 +107,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de una subvención de carácter singular, a favor de la entidad beneficiaria para actuaciones extraordinarias que tendrán lugar en el año 2023.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será entidad beneficiaria de esta subvención el COE para gastos vinculados a las siguientes actuaciones descritas en el artículo 5.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de 1.600.000 euros, entendiendo como tal el importe fijo de la aportación pública, siendo por cuenta del beneficiario la diferencia de financiación necesaria para la total ejecución de la actividad subvencionada, debiendo ser reintegrada en tal caso la financiación pública",
+      "parrafo": 80,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La solicitud y documentación correspondientes deberán presentarse en el plazo máximo de diez días desde la publicación del presente Real Decreto.",
+      "parrafo": 66,
+      "truncada": false
+    }
   }
 }

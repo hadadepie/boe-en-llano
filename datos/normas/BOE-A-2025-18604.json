@@ -95,5 +95,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto regular la obligación del operador designado para la prestación del servicio postal universal de llevar una contabilidad analítica que permita conocer el coste de la prestación de los diferentes servicios y la obligación de separación de ingresos que deben observar el resto de los operadores",
+      "parrafo": 31,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 200,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La citada Comisión decidirá de forma motivada sobre la solicitud de confidencialidad en el plazo de un mes a partir de su recepción, siendo aplicables a esta solicitud las reglas generales en materia de silencio administrativo establecidas en la Ley 39/2015, de 1 de octubre del Procedimiento Administrativo Común de las",
+      "parrafo": 191,
+      "truncada": true
+    }
   }
 }

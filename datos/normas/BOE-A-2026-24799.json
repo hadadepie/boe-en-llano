@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención al Colegio de Ingenieros de Caminos, Canales y Puertos, con carácter excepcional y por razones de interés público, de tipo social y económico, para la realización de actividades de promoción de la ingeniería de Caminos, Canales y Puertos,",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El Colegio de Ingenieros de Caminos, Canales y Puertos es la entidad beneficiaria de la subvención.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 113,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de quinientos mil euros (500.000 €), sin perjuicio de que la entidad beneficiaria pueda cofinanciar parte de la actividad subvencionada con sus propios recursos.",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria presentará una solicitud en el plazo de quince días desde dicha entrada en vigor, a través de la sede electrónica asociada del Ministerio de Transportes y Movilidad Sostenible.",
+      "parrafo": 32,
+      "truncada": false
+    }
   }
 }

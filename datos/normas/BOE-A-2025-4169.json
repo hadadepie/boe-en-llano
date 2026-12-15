@@ -140,5 +140,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es objeto de la presente ley:",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "A la Administración de la Junta de Comunidades de Castilla-La Mancha y a los organismos autónomos y entidades públicas dependientes de aquella.",
+      "parrafo": 91,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor al mes de su publicación en el «Diario Oficial de Castilla-La Mancha».",
+      "parrafo": 319,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Constatada la existencia de alguna irregularidad, se podrá abrir procedimiento de comprobación y verificación, concretando el objeto del mismo, que será notificado al interesado, concediéndole un plazo de quince días para que formule las alegaciones y presente las justificaciones que convengan a sus intereses.",
+      "parrafo": 155,
+      "truncada": false
+    }
   }
 }

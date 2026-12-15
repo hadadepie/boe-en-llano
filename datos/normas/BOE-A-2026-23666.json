@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de dos subvenciones, una de ellas a la Comunidad Autónoma de las Illes Balears y la otra a la Comunidad Autónoma de Canarias, por razones de interés público, social y económico, para financiar un plan global de inversiones relativas al ciclo integral del",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán entidades beneficiarias de estas dos subvenciones la Comunidad Autónoma de las Illes Balears y la Comunidad Autónoma de Canarias, respectivamente.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 136,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Porcentaje a reintegrar: cien por ciento.",
+      "parrafo": 114,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cada Comunidad Autónoma beneficiaria, con anterioridad al dictado de la resolución de concesión, deberá presentar, en el plazo de quince (15) días hábiles desde la publicación de este real decreto, una declaración responsable en la que se manifieste el cumplimiento de las obligaciones por reintegro de subvenciones, así",
+      "parrafo": 75,
+      "truncada": true
+    }
   }
 }

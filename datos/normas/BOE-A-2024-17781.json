@@ -110,5 +110,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, económico y social, de dieciséis subvenciones de carácter singular, a favor de las entidades beneficiarias y para las actuaciones que figuran en el artículo 4, destinadas al fomento de la",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "A Circuits de Catalunya, SL, para gastos de funcionamiento y posicionamiento del Gran Premio de España del Campeonato del Mundo de Fórmula 1.",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 143,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de las subvenciones asciende a 17.850.500 euros, cuantía que se financiará con cargo a los créditos que al efecto se habiliten en el presupuesto del Consejo Superior de Deportes, O.A., del ejercicio 2024. El desglose de este importe por subvención individual es el siguiente:",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes de las entidades interesadas, dirigidas a la presidencia del Consejo Superior de Deportes, O.A., y acompañadas de la documentación prevista en el apartado 5, deberán presentarse en el plazo máximo de quince días desde la entrada en vigor del presente real decreto en el registro electrónico accesible a",
+      "parrafo": 26,
+      "truncada": true
+    }
   }
 }

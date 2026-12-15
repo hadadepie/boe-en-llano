@@ -128,5 +128,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1146/2006, de 6 de octubre, por el que se regula la relación laboral especial de residencia para la formación de especialistas en Ciencias de la Salud.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de:",
+      "parrafo": 114,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "1.º Personas residentes de primer curso: 18 por ciento.",
+      "parrafo": 74,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses desde la entrada en vigor de este real decreto, el Consejo Interterritorial del Sistema Nacional de Salud analizará y valorará la adopción de criterios homogéneos para el establecimiento de un plus de residencia aplicable al personal en formación sanitaria especializada.",
+      "parrafo": 106,
+      "truncada": false
+    }
   }
 }

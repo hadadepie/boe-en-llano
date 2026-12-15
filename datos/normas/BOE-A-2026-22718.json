@@ -115,5 +115,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público y social la concesión directa, de acuerdo con lo establecido en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2 y 3 de su",
+      "parrafo": 51,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será la «Associació pels Drets Sexuals i Reproductius».",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 183,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "No podrá superar el 15 % del total de los costes directos subvencionados.",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria presentará su solicitud en el plazo máximo de diez días desde la entrada en vigor del presente real decreto, en el registro electrónico accesible en la sede electrónica asociada del Ministerio de Sanidad, utilizando el modelo establecido a tal fin en el anexo I. La solicitud deberá dirigirse a",
+      "parrafo": 66,
+      "truncada": true
+    }
   }
 }

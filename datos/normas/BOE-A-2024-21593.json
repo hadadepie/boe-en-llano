@@ -131,5 +131,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley foral tiene por objeto establecer el sistema de carrera profesional aplicable al personal sanitario del Departamento de Salud y sus organismos autónomos incluido en su ámbito de aplicación.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El sistema de carrera profesional regulado en la presente ley foral será de aplicación al personal adscrito al Departamento de Salud y sus organismos autónomos incluido en alguno de los estamentos sanitarios comprendidos, o que se incorporen en el futuro, en el apartado A del anexo de la Ley Foral 11/1992, de 20 de",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El encuadramiento inicial previsto en esta disposición transitoria surtirá efectos económicos desde el 1 de enero de 2024.",
+      "parrafo": 103,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Nivel I: 1.652,98 euros.",
+      "parrafo": 71,
+      "truncada": false
+    }
   }
 }

@@ -93,5 +93,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Si el presupuesto no se aprueba antes del 1 de enero del año al que corresponde el ejercicio, el presupuesto del año anterior se prorrogará automáticamente, hasta que se apruebe el nuevo presupuesto.",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El rector o rectora es el órgano de contratación de la Universidad de Lleida y tiene la facultad para suscribir, en su nombre y representación, los contratos en los que intervenga la Universidad, salvo aquellos que impliquen un gasto superior al 10 % de los recursos ordinarios del presupuesto de la Universidad.",
+      "parrafo": 149,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La propuesta de los órganos de selección del profesorado funcionario puede ser impugnada por los candidatos ante el rector o rectora en el plazo de diez días hábiles desde la notificación personal o la publicación.",
+      "parrafo": 251,
+      "truncada": false
+    }
   }
 }

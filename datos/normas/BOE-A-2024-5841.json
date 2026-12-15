@@ -95,5 +95,27 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Para el año 2024 se establece un objetivo de ahorro de energía final del Sistema Nacional de Obligaciones de Eficiencia Energética de 375 ktep o 4.361,25 GWh.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden surtirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La equivalencia financiera para el año 2024 se establece en 2,121 millones de euros por ktep ahorrado (2,121 M€/ktep), lo que equivale a 182.373,17 euros por GWh ahorrado (182.373,17 €/GWh), en base al coste medio estimado para movilizar en todos los sectores de actuación las inversiones necesarias para alcanzar el",
+      "parrafo": 31,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Cabe señalar que, en aquellos casos en los que los sujetos obligados no hubieran remitido la información solicitada dentro del plazo legalmente establecido, se ha tenido en cuenta la información disponible en la Comisión Nacional de los Mercados y la Competencia (CNMC) y en la Corporación de Reservas Estratégicas de",
+      "parrafo": 64,
+      "truncada": true
+    }
   }
 }

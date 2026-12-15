@@ -100,5 +100,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto la regulación de la concesión directa de una subvención a la Federación Española de Municipios y Provincias (FEMP), que tendrá el carácter de base reguladora de la subvención a efectos de lo dispuesto en la Ley 38/2003, de 17 de noviembre, General de Subvenciones.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la FEMP.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 66,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención será de 2.625.000,00 euros, con cargo a la aplicación presupuestaria 22.02.942A.480 del presupuesto de gastos del Ministerio de Política Territorial y Memoria Democrática.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En aplicación de lo previsto en el artículo 80 del Reglamento de la Ley General de Subvenciones, la justificación se realizará, como máximo, en el plazo de tres meses siguientes a la finalización del plazo para la realización de la actividad, debiendo aportar a tal efecto, certificación de los estados contables",
+      "parrafo": 44,
+      "truncada": true
+    }
   }
 }

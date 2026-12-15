@@ -220,5 +220,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este reglamento tiene por objeto la regulación del régimen del control reglamentario, tanto para las instalaciones nucleares y radiactivas, como para otras entidades y actividades relacionadas con las radiaciones ionizantes.",
+      "parrafo": 286,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Material nuclear: El plutonio, excepto aquél cuyo contenido en el isótopo plutonio-238 exceda del 80 %, el uranio-233, el uranio enriquecido en los isótopos 235 ó 233, el uranio que contenga la mezcla de isótopos presentes en su estado natural, pero no en forma de mineral o de residuos de mineral, y cualquier material",
+      "parrafo": 321,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Si la autoridad competente apreciase que la documentación presentada es incompleta o su contenido insuficiente, requerirá al solicitante que la complete, aclare o amplíe, concediéndole un plazo de diez días, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su solicitud, previa resolución que",
+      "parrafo": 353,
+      "truncada": true
+    }
   }
 }

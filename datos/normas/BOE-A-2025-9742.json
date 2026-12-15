@@ -128,5 +128,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer medidas extraordinarias en materia de personal del Sistema Valenciano de Salud y de organización, gestión y prestación de servicios sanitarios y educativos, para dar respuesta y favorecer la recuperación con la debida eficacia y celeridad las necesidades provocadas por las",
+      "parrafo": 87,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley tiene por objeto establecer medidas extraordinarias en materia de personal del Sistema Valenciano de Salud y de organización, gestión y prestación de servicios sanitarios y educativos, para dar respuesta y favorecer la recuperación con la debida eficacia y celeridad las necesidades provocadas por las",
+      "parrafo": 87,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día de su publicación en el «Diari Oficial de la Generalitat Valenciana», sin perjuicio de lo previsto en el artículo 10.",
+      "parrafo": 311,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A tal efecto, el personal laboral a extinguir habrá de optar por uno de ellos dentro del plazo de toma de posesión.»",
+      "parrafo": 190,
+      "truncada": false
+    }
   }
 }

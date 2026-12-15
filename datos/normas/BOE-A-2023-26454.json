@@ -136,5 +136,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento del Impuesto sobre el Valor Añadido, aprobado por el Real Decreto 1624/1992, de 29 de diciembre.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día 1 de enero de 2024.",
+      "parrafo": 267,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin perjuicio, en su caso, de lo dispuesto en la letra d) del párrafo cuarto del número 3.º siguiente, los bienes deberán conducirse a la aduana en el plazo de un mes siguiente a su puesta a disposición, donde se presentará por el adquirente el correspondiente documento aduanero de exportación.",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es regular el establecimiento de medidas dirigidas a lograr la modernización y la correcta gestión de las áreas de promoción industrial de las Illes Balears para mejorar la calidad e incrementar la competitividad territorial y la de las empresas que desarrollan su actividad.",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta ley es aplicable en las áreas de promoción industrial de las Illes Balears.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor al día siguiente de su publicación en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 225,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes se resolverán en el plazo de tres meses.",
+      "parrafo": 198,
+      "truncada": false
+    }
   }
 }

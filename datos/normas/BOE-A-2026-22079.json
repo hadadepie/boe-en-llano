@@ -292,5 +292,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Normas para la aplicación del Reglamento (UE) 2024/1252 del Parlamento Europeo y del Consejo, de 11 de abril de 2024, por el que se establece un marco para garantizar un suministro seguro y sostenible de materias primas fundamentales y por el que se modifican los Reglamentos (UE) n.º 168/2013, (UE) 2018/858, (UE)",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta norma entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 271,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los Programas Nacionales de Circularidad incluirán, al menos, las medidas enumeradas en el artículo 26.1 del referido reglamento, y se revisarán en un plazo de cinco años desde su adopción y se actualizarán en caso necesario.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

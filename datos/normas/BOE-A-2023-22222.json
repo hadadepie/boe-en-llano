@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de subvenciones para gastos de funcionamiento, llevados a cabo en el año 2023, de las fundaciones y asociaciones vinculadas a los partidos políticos, federaciones, coaliciones y agrupaciones electorales que han obtenido representación parlamentaria",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Son entidades beneficiarias de estas subvenciones las fundaciones y asociaciones vinculadas a los partidos políticos, federaciones y agrupaciones electorales que han obtenido representación parlamentaria en las Cortes Generales.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 147,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los gastos protocolarios y de representación están supeditados a su inexcusable relación con el funcionamiento y actividades objeto de subvención, y en ningún caso podrán superar el 5 % del importe de la subvención concedida.",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias deberán presentar una solicitud, conforme al modelo del anexo a este real decreto, en el plazo máximo de diez días desde su entrada en vigor.",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

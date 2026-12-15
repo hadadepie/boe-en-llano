@@ -100,5 +100,22 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La cantidad de 3.000.000 de euros prevista en la disposición adicional octogésima de la Ley de Presupuestos Generales del Estado vigente, para compensar la existencia de bases militares en función del Convenio de Cooperación para la Defensa suscrito entre el Reino de España y los Estados Unidos de América, y consignada",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden se publicará en el «Boletín Oficial del Estado» y entrará en vigor a partir del día siguiente al de su publicación.",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se destina la cantidad de 1.700.000 euros a compensar a los municipios de Rota (Cádiz) y Arahal (Sevilla), en cuyo término municipal se encuentran las bases militares.",
+      "parrafo": 9,
+      "truncada": false
+    }
   }
 }

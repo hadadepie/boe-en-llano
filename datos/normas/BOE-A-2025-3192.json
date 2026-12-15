@@ -117,5 +117,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1179/2024, de 28 de noviembre, por el que se regula la concesión directa de subvenciones a favor de determinadas entidades locales y de la Federación Española de Municipios y Provincias para la realización de actuaciones de búsqueda, localización, exhumación y, en su caso, identificación",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«1. El importe total de las subvenciones asciende a 970.000 euros, que se financiarán con cargo a aplicaciones presupuestarias de nueva creación en el capítulo IV y capítulo VII correspondientes al presupuesto de gastos del Ministerio de Política Territorial y Memoria Democrática para 2025, tras la tramitación de la",
+      "parrafo": 13,
+      "truncada": true
+    }
   }
 }

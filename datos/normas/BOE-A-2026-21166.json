@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto regular el ejercicio de las funciones atribuidas a la Subdirección General de Control de Calidad e Inspección Técnica del Ministerio de Transportes y Movilidad Sostenible por el artículo 15.1.t) del Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Subdirección General de Control de Calidad e Inspección Técnica informará en el plazo máximo de diez días hábiles desde su recepción, los actos de los órganos de los servicios centrales y periféricos del Ministerio y de todos los organismos públicos, entidades de derecho público y sociedades mercantiles estatales",
+      "parrafo": 72,
+      "truncada": true
+    }
   }
 }

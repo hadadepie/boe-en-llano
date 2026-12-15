@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea el Registro Riojano de Especies Silvestres en Régimen de Protección Especial, que incluirá especies, subespecies y poblaciones que, en el contexto de La Rioja, sean merecedoras de una atención y protección particular en función de su valor científico, ecológico, cultural, por su singularidad, rareza o grado de",
+      "parrafo": 40,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de La Rioja».",
+      "parrafo": 704,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de que la solicitud fuera defectuosa o incompleta, se requerirá a la persona solicitante para que subsane los defectos advertidos o aporte la documentación complementaria en el plazo de tres meses.",
+      "parrafo": 48,
+      "truncada": false
+    }
   }
 }

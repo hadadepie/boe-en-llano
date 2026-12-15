@@ -142,5 +142,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Modificación del Reglamento unificado de puntos de medida del sistema eléctrico, aprobado por el Real Decreto 1110/2007, de 24 de agosto.",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», salvo la disposición adicional tercera, que producirá efectos desde la entrada en vigor de la norma reglamentaria a la que se refiere su apartado 4.",
+      "parrafo": 184,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En cómputo anual, la energía consumida por dichos servicios auxiliares de producción sea inferior al 1 % de la energía neta generada por la instalación.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La empresa distribuidora, o en su caso la empresa transportista, dispondrá de un plazo de diez días desde la recepción de dicha comunicación para modificar el correspondiente contrato de acceso existente, de acuerdo con la normativa de aplicación, para reflejar este hecho y para su remisión al consumidor.",
+      "parrafo": 106,
+      "truncada": false
+    }
   }
 }

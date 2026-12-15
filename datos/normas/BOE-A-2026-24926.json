@@ -143,5 +143,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad de las instalaciones que se conecten a la red de transporte, así como de las instalaciones de generación, demanda, almacenamiento, sistemas de alta tensión en corriente continua (HVDC) y de cualquier",
+      "parrafo": 39,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de enero de 2027.",
+      "parrafo": 267,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "1.º Si la modificación implica un incremento de potencia superior al 20 % de la capacidad máxima del módulo de generación de electricidad.",
+      "parrafo": 82,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El gestor de la red pertinente, en coordinación con el operador del sistema, deberá pronunciarse en el plazo de tres meses desde la recepción de la solicitud.",
+      "parrafo": 107,
+      "truncada": false
+    }
   }
 }

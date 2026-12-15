@@ -160,5 +160,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este reglamento es la regulación de los requisitos y las condiciones en los que debe prestarse el servicio universal de telecomunicaciones, así como la imposición de otras obligaciones de servicio público en el suministro de redes y en la prestación de servicios de comunicaciones electrónicas en desarrollo",
+      "parrafo": 56,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Los servicios que integran el servicio universal deberán ser prestados a los consumidores y a los usuarios finales que sean microempresas y pequeñas y medianas empresas y organizaciones sin ánimo de lucro.",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día 1 de enero de 2027.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En relación con cada usuario, el operador u operadores obligados garantizará la citada velocidad global de datos que debe proporcionar la conexión, promediada a lo largo de cualquier periodo de 24 horas, para el 95 por ciento de los casos, teniendo en cuenta las funciones específicas de la tecnología de acceso",
+      "parrafo": 105,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Artículo 13. Solicitudes de acceso a una conexión subyacente en una ubicación fija y plazo máximo de suministro.",
+      "parrafo": 124,
+      "truncada": false
+    }
   }
 }

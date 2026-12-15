@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de esta orden la creación de un órgano colegiado interministerial gestor del acontecimiento de excepcional interés público «Año de Investigación contra el Cáncer 2026», como órgano encargado de la ejecución del programa de apoyo a la celebración del acontecimiento de excepcional interés público, en",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 81,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Una vez aprobadas las operaciones de liquidación y cumplidas las funciones que determinan su creación, el órgano colegiado se considerará extinguido, y en todo caso, se extinguirá en el en el plazo máximo de seis meses desde la finalización del programa de apoyo al acontecimiento de excepcional interés público «Año de",
+      "parrafo": 71,
+      "truncada": true
+    }
   }
 }

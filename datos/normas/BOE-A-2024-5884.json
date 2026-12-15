@@ -120,5 +120,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Con independencia de los regímenes especiales de recogida de viajeros, regulados en el artículo anterior, se pueden constituir áreas territoriales de prestación conjunta para el transporte discrecional de viajeros en vehículos de turismo, según las normas que se determinan a continuación.",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entra en vigor al día siguiente de su publicación en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 172,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En caso de proponer la extensión del área a otros municipios diferentes de los solicitantes, se tendrá que disponer del acuerdo favorable de al menos las dos terceras partes de los municipios que se proponga incluir y que representen al menos el 75 % de la población total de los municipios propuestos.",
+      "parrafo": 90,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La acreditación del plazo máximo de deslocalización se hará documentalmente con la presentación, si se requiere, de los billetes de desplazamiento de ida y vuelta.",
+      "parrafo": 116,
+      "truncada": false
+    }
   }
 }

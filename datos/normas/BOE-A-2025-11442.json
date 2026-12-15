@@ -180,5 +180,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Sistema de Gestión de Documentos de la Junta de Comunidades tiene por finalidad garantizar la autenticidad, integridad, seguridad, confidencialidad, calidad, protección a largo plazo, recuperación, accesibilidad, consulta y trazabilidad de los documentos de titularidad autonómica en soporte digital y en soporte",
+      "parrafo": 88,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el Diario Oficial de Castilla-La Mancha.",
+      "parrafo": 435,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que el patrimonio de la fundación esté integrado en más de un cincuenta por ciento por bienes o derechos aportados o cedidos por sujetos integrantes del sector público regional con carácter permanente.",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Junta de Comunidades de Castilla-La Mancha y los municipios se darán traslado respectivamente, en el plazo de un mes, de las comprobaciones efectuadas siendo útiles para que una y otros puedan proceder a la liquidación definitiva del canon.",
+      "parrafo": 302,
+      "truncada": false
+    }
   }
 }

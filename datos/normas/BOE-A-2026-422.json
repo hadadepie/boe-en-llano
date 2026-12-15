@@ -123,5 +123,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es la regulación de medidas y figuras jurídicas de nueva creación para impulsar la implantación de un nuevo modelo de espacio productivo para Andalucía, como entorno propicio para las empresas y las personas, donde se ofrezcan recursos y servicios que faciliten un desarrollo innovador y sostenible",
+      "parrafo": 213,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta ley se aplica a los espacios productivos situados dentro del ámbito territorial de la Comunidad Autónoma de Andalucía, excluidos aquellos que sean de competencia estatal, tanto a los polígonos industriales localizados bajo un modelo de asentamiento ordenado y concentrado como a los que se desarrollan bajo un",
+      "parrafo": 224,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los noventa días naturales de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 1212,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Asimismo, en el supuesto de que lo acuerde así al menos el 51 % de los integrantes del polígono industrial.",
+      "parrafo": 176,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de existir, las Administraciones competentes adoptarán, preferentemente mediante acuerdos voluntarios, las medidas necesarias para su eliminación, o adaptación de la actividad, dentro del plazo que se establezca de acuerdo con los procedimientos y garantías contemplados por el ordenamiento jurídico.",
+      "parrafo": 577,
+      "truncada": false
+    }
   }
 }

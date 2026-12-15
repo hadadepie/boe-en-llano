@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente ley es la regulación de la organización y funcionamiento del Consejo Social de la Universidad de Castilla-la Mancha.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Diario Oficial de Castilla-La Mancha».",
+      "parrafo": 179,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Aquellas personas que, en el momento de entrada en vigor de la presente ley, ostenten la condición de miembro del Consejo Social, permanecerán en dicha condición hasta que se proceda a realizar los nuevos nombramientos.",
+      "parrafo": 150,
+      "truncada": false
+    }
   }
 }

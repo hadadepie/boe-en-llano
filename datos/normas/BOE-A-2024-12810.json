@@ -107,5 +107,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este Reglamento tiene por objeto regular los criterios de distribución y de fijación de las cuantías individualizadas de los incentivos al rendimiento para retribuir al personal sujeto al ámbito de aplicación, de conformidad con las disposiciones que regulan las retribuciones de las Fuerzas y Cuerpos de Seguridad del",
+      "parrafo": 53,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El alumnado del sistema de enseñanza de la Guardia Civil o de las Fuerzas Armadas, tengan o no la condición de guardia civil, se regirán por lo establecido en los correspondientes planes de estudios, en la normativa que regula el régimen del alumnado y el régimen interior de los centros docentes, así como en lo",
+      "parrafo": 58,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día uno del mes siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cantidad correspondiente a cada modalidad será la resultante de aplicar un porcentaje predeterminado para cada una, que no podrá superar el 100 %, sobre la CVE.",
+      "parrafo": 107,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los efectos retributivos que se deriven de la aplicación de esta orden no tendrán carácter retroactivo, de forma que se aplicarán sobre los periodos de devengo previstos a partir de su entrada en vigor.",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

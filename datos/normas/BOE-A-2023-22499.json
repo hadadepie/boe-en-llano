@@ -284,5 +284,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El registro de explotaciones de los animales objeto de este real decreto estará integrado en el Registro general de las explotaciones ganaderas (REGA) establecido en el artículo 3 del Real Decreto 479/2004, de 26 de marzo, al que se atendrá en lo referente a su contenido y funcionamiento.",
+      "parrafo": 184,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 2 de enero de 2024.",
+      "parrafo": 443,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El compartimento destinado al transpondedor será estanco en un 100 %.",
+      "parrafo": 529,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dicho certificado deberá ser emitido por la autoridad competente de origen, por medio de veterinarios oficiales, y tendrá un plazo máximo de validez de siete días.",
+      "parrafo": 167,
+      "truncada": false
+    }
   }
 }

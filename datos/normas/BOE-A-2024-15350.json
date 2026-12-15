@@ -143,5 +143,32 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto establecer y regular el Sistema de Protección Civil y Gestión de Emergencias de Aragón, regular las actuaciones del sector público de la Comunidad Autónoma de Aragón en materia de protección civil y establecer tanto la coordinación necesaria con el sector público estatal como con el sector",
+      "parrafo": 38,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las actuaciones en materia de protección civil van destinadas a la anticipación, prevención, planificación, intervención y protección de las personas, los animales y los bienes ante situaciones de riesgos colectivos graves, catástrofes y calamidades públicas, la recuperación y rehabilitación de los servicios",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 863,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las infracciones muy graves se sancionarán con multa de 30.001 a 600.000 euros.",
+      "parrafo": 754,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La administración que tramite el instrumento de planeamiento tendrá el plazo de un mes para la adopción de medidas correctoras precisas para la prevención de riesgos de protección civil y la reducción de sus consecuencias, o hacer compatible el uso del suelo previsto con los riesgos de protección civil advertidos.",
+      "parrafo": 402,
+      "truncada": false
+    }
   }
 }

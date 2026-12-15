@@ -253,5 +253,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular:",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto será de aplicación a las sociedades que desarrollan la actividad de transporte o distribución de energía eléctrica.",
+      "parrafo": 61,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 512,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El límite máximo del volumen de inversión en la red de distribución en el año n que tendrá derecho a retribución con cargo al sistema eléctrico será igual al 0,13 por ciento del PIB nominal de España previsto para ese año.",
+      "parrafo": 91,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En estos casos, la empresa distribuidora deberá remitir junto con el plan de inversión el justificante que pruebe que dentro del plazo establecido en el apartado 2 fue solicitado informe a las comunidades o ciudades de Ceuta y Melilla que correspondan en cada caso.",
+      "parrafo": 118,
+      "truncada": false
+    }
   }
 }

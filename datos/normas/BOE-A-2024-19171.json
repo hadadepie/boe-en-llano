@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene como objeto establecer las bases reguladoras para la concesión de subvenciones directas destinadas a compensar los perjuicios económicos producidos en las explotaciones ganaderas a consecuencia de la Enfermedad Hemorrágica Epizoótica.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Podrán ser beneficiarios de las ayudas previstas en este real decreto las personas físicas o jurídicas, o entes sin personalidad jurídica, titulares de explotaciones de ganado bovino inscritas en el Registro General de Explotaciones Ganaderas (REGA), cualquiera que sea su clasificación conforme al Real",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 94,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se podrá sufragar hasta el 100 % de los costes subvencionables.",
+      "parrafo": 74,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si no se ha dictado y publicado resolución expresa en dicho plazo de cuatro meses, los interesados podrán entender desestimada su solicitud conforme al artículo 25.5 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 65,
+      "truncada": false
+    }
   }
 }

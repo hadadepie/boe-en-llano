@@ -126,5 +126,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto el impulso y la promoción de la producción ecológica, así como de otras producciones agrarias, pesqueras y acuícolas certificadas en Andalucía, mejorando su conocimiento y consumo.",
+      "parrafo": 87,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los productos ecológicos que tengan su origen en la agricultura, ganadería, agroindustria, pesca y acuicultura, cuando dichos productos se produzcan, preparen, transformen, etiqueten, distribuyan o comercialicen en el territorio de la Comunidad Autónoma de Andalucía, de acuerdo con el Reglamento (UE) 2018/848, del",
+      "parrafo": 98,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 270,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La superficie de esta producción diferenciada está en torno a los 1,5 millones de hectáreas, lo que supone aproximadamente el 30 % de la superficie agraria de la comunidad autónoma.",
+      "parrafo": 57,
+      "truncada": false
+    }
   }
 }

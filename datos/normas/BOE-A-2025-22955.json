@@ -119,5 +119,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 668/2025, de 22 de julio, por el que se regula la concesión directa de una subvención a la Federación Española de Municipios y Provincias para la prestación del Servicio de teleasistencia móvil a víctimas de violencia contra las mujeres (servicio ATENPRO).",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Esta subvención se financiará con las dotaciones existentes en los Presupuestos Generales del Estado para el año 2023, prorrogados para 2025, del Ministerio de Igualdad, y su importe total ascenderá, como máximo, 9.700.000 euros.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

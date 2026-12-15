@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden ISM/386/2024, de 29 de abril, por la que se regula la suscripción de convenio especial con la Seguridad Social a efectos del cómputo de la cotización por los períodos de prácticas formativas y de prácticas académicas externas reguladas en la disposición adicional quincuagésima segunda del texto",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La certificación acreditativa de las prácticas realizadas y de sus períodos de duración deberá aportarse junto con la solicitud de suscripción del convenio especial, dentro del plazo indicado en el párrafo anterior.»",
+      "parrafo": 36,
+      "truncada": false
+    }
   }
 }

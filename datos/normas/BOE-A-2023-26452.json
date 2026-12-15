@@ -1073,5 +1073,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Fondo tiene por objeto promover la atracción de inversión extranjera para impulsar inversiones en territorio español que contribuyan al fortalecimiento del crecimiento potencial de la economía española, incluyendo la creación de empleo, el impulso de la inversión pública y privada, la modernización del tejido",
+      "parrafo": 409,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "En virtud de lo dispuesto en el artículo 126 del texto refundido de la Ley reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, procede revisar a 1 de enero de 2024 el conjunto de municipios que se incluirán en cada uno de los modelos de participación de las entidades",
+      "parrafo": 623,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», excepto los artículos 31, 48 y las disposiciones transitorias tercera a sexta que entrarán en vigor el mismo día de su publicación en el «Boletín Oficial del Estado»; las disposiciones contenidas en",
+      "parrafo": 1484,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Los proveedores de servicios de pago no podrán establecer comisiones para la prestación del servicio de retirada de efectivo en ventanilla cuando se trate de personas mayores de sesenta y cinco años o con discapacidad reconocida igual o superior al 33 por ciento.",
+      "parrafo": 397,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A los efectos de acreditar el cumplimiento de los requisitos exigidos para la práctica de estas deducciones serán válidos los certificados expedidos antes del inicio de las obras siempre que no hubiera transcurrido un plazo de dos años entre la fecha de su expedición y la del inicio de estas.",
+      "parrafo": 501,
+      "truncada": false
+    }
   }
 }

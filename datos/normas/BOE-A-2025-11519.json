@@ -111,5 +111,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto establecer la obligatoriedad de relacionarse con la Agencia Estatal Comisión Española para La Lucha Antidopaje en el Deporte (en adelante, CELAD) por medios electrónicos en los siguientes trámites y actuaciones:",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Lo dispuesto en esta orden se aplicará a las personas y entidades incluidas en el ámbito de aplicación de la Ley Orgánica 11/2021, de 28 de diciembre, de lucha contra el dopaje en el deporte, indicadas en los apartados a), c) y d) del artículo 3.2 de la citada ley.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si alguna de las personas interesadas presentase su solicitud por otros medios distintos a los electrónicos, como el correo postal, la CELAD requerirá a la persona interesada para que, en el plazo máximo de diez días, la subsane a través de su presentación electrónica, indicándole que, si así no lo hiciera, se le",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

@@ -110,5 +110,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por su parte, el Decreto 85/2015, de 14 de mayo, por el que se aprueba el Reglamento de la Ley de renovación y modernización turística de Canarias, tampoco aporta mayor justificación al respecto, pues tan solo señala que «El Título II se dedica a desarrollar, en dos capítulos y 15 artículos (22 a 36), el deber de",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 121,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El plazo de dos años establecido como máximo para la duración de la suspensión de las medidas sancionadoras es acorde con el previsto por la normativa urbanística para la duración máxima de la suspensión del otorgamiento de licencias con ocasión de la incoación del expediente de aprobación del planeamiento.",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

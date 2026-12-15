@@ -106,5 +106,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por «Título de Competencia» se entenderá un documento válido, independientemente de su categoría, expedido por la Parte expedidora de títulos o bajo su autoridad, que otorga a su titular el derecho a desempeñar un puesto conforme al dicho título y la legislación nacional;",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las Partes han convenido en reconocer la educación y formación marítima, los títulos de aptitud, los refrendos, las pruebas documentales de la formación y los certificados de aptitud física para gente de mar (en lo sucesivo, los «títulos») expedidos por la otra Parte de conformidad con las disposiciones de la regla",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor en la fecha de su firma por ambas Partes.",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Parte expedidora de títulos responderá por correo electrónico oficial en un plazo de tres (3) días hábiles desde la recepción de la solicitud.",
+      "parrafo": 18,
+      "truncada": false
+    }
   }
 }

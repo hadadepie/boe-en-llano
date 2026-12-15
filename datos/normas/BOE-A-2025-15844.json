@@ -86,5 +86,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Quienes sean asociados se computarán para la determinación de los mínimos que se establecen en el artículo precedente, así como para fijar el número de miembros de cada Grupo en las distintas Comisiones».",
+      "parrafo": 98,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente modificación del Reglamento del Congreso de los Diputados entrará en vigor el día de su publicación en el «Boletín Oficial de las Cortes Generales».",
+      "parrafo": 462,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. Recibido un suplicatorio, en solicitud de la autorización del Congreso a que se refiere el artículo 11, el Presidente o la Presidenta, previo acuerdo adoptado por la Mesa, lo remitirá, en el plazo de cinco días, a la Comisión del Estatuto.",
+      "parrafo": 56,
+      "truncada": false
+    }
   }
 }

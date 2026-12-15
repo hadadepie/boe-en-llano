@@ -107,5 +107,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer el marco para el diseño, adquisición, implementación y uso de la inteligencia artificial en la Administración general de la Comunidad Autónoma de Galicia y su sector público de conformidad con la regulación de la Unión Europea y la normativa básica estatal en esta materia, de",
+      "parrafo": 76,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El sector público autonómico, integrado, de conformidad con el artículo 3 de la Ley 16/2010, de 17 de diciembre, de ordenación y funcionamiento de la Administración general y del sector público autonómico de Galicia, por la Administración general y las entidades instrumentales.",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días naturales de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 512,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En este caso, en el plazo máximo de dos meses, la persona comisionada comunicará a la persona afectada si va a procederse a la adopción de medidas al respecto.",
+      "parrafo": 327,
+      "truncada": false
+    }
   }
 }

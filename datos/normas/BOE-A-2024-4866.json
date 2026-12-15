@@ -155,5 +155,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es establecer y regular el régimen jurídico de la política pública vasca en materia de cooperación y solidaridad.",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 300,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El sector público vasco comparte con el resto de las instituciones del Estado el objetivo común de destinar el 0,7 % de la renta nacional bruta a la ayuda oficial al desarrollo.",
+      "parrafo": 206,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la entrada en vigor de la presente ley todas las referencias que realiza la normativa vigente al Consejo Vasco de Cooperación para el Desarrollo se entenderán realizadas al Consejo Vasco de Cooperación y Solidaridad.",
+      "parrafo": 248,
+      "truncada": false
+    }
   }
 }

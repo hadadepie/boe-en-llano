@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras de la concesión directa de préstamos a las entidades beneficiarias en relación con las actividades de desarrollo industrial de los programas que se indican en el artículo 3, con carácter excepcional y por razones de interés público, social y",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Indra Sistemas SA: Contrato Tecnológico Nacional NGWS (CTN NGWS) – 270.000.000 de euros.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los préstamos se otorgan a interés del cero por ciento, fijo y no revisable, y con carácter general, sin exigencia de garantías para cada uno de los libramientos que se efectúen a la entidad beneficiaria.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud no reúne los requisitos establecidos, el órgano competente requerirá a la entidad beneficiaria para que la subsane en el plazo máximo de diez días hábiles, de acuerdo con lo que dispone el artículo 23.5 de la Ley 38/2003, de 17 de noviembre, teniendo por desistida la solicitud en caso de no aportar la",
+      "parrafo": 56,
+      "truncada": true
+    }
   }
 }

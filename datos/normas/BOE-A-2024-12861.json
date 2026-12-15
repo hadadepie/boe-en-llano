@@ -164,5 +164,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene como objeto regular las prescripciones específicas de estabilidad aplicables a los buques de pasaje de transbordo rodado para establecer un nivel uniforme que incrementará la flotabilidad de este tipo de buques en caso de avería por colisión, con la finalidad de asegurar un elevado nivel de",
+      "parrafo": 31,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto se aplicará a todo buque de pasaje de transbordo rodado que realice servicios regulares con origen o destino en puertos españoles, con independencia del pabellón que enarbole, cuando realice viajes internacionales.",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día 5 de diciembre de 2024.",
+      "parrafo": 121,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Por fase de construcción equivalente se entiende aquella en la que ha comenzado la construcción identificable como propia de un buque concreto, así como una fase del montaje del buque que suponga la utilización de al menos 50 toneladas o 1 % del total estimado de material estructural, si este segundo valor es menor.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta notificación se practicará en un plazo de dos meses a partir de la fecha de expedición del certificado a que se refiere el artículo 6.",
+      "parrafo": 62,
+      "truncada": false
+    }
   }
 }

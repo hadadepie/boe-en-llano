@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Comunidad Foral de Navarra para colaborar en la financiación de las obras necesarias para que los túneles de Belate y Almandoz, pertenecientes a la red TEN-t y cuya titularidad corresponde a la Comunidad Foral de Navarra, cumplan con",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La subvención se concederá a la Comunidad Foral de Navarra para ejecutar las obras necesarias para que los túneles de su titularidad y que pertenecen a la red TEN-t, concretamente los túneles de Belate y Almandoz, cumplan con la Directiva 2004/54/CE del Parlamento Europeo y del Consejo de 29 de abril de 2004.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El primer pago, por importe de 5 millones de euros, se realizará en un plazo de un mes desde la notificación de la resolución de concesión.",
+      "parrafo": 71,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A tal efecto, la beneficiaria deberá aportar en un plazo máximo de un mes, contados a partir del día de la entrada en vigor del presente real decreto, una solicitud de otorgamiento de la subvención, acompañada de un proyecto detallado de las actividades a desarrollar que van a ser subvencionadas, junto con una",
+      "parrafo": 42,
+      "truncada": true
+    }
   }
 }

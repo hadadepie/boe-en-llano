@@ -783,5 +783,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto establecer medidas de carácter extraordinario y urgente para promover la simplificación y la racionalización administrativas de las administraciones públicas de las Illes Balears.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entra en vigor al día siguiente de su publicación en el “Butlletí Oficial de las Illes Balears”.»",
+      "parrafo": 197,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En todo caso, las subvenciones de capital superiores a 300.000 euros exigen, para pagarlas, que el órgano gestor competente compruebe el cumplimiento de la finalidad de la subvención mediante un acta o un informe de comprobación material.",
+      "parrafo": 126,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«4. Siempre que la normativa específica no establezca otro plazo, los informes se deben emitir en un plazo de diez días.»",
+      "parrafo": 168,
+      "truncada": false
+    }
   }
 }

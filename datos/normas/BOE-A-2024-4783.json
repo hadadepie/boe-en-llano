@@ -139,5 +139,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley, en el marco de lo establecido por la legislación europea y estatal, tiene por objeto establecer el marco jurídico estable para alcanzar la neutralidad climática en Euskadi a más tardar en el año 2050.",
+      "parrafo": 81,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 785,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En la misma línea, al objeto de converger con los compromisos adquiridos a nivel europeo, se establece, para el año 2030, un objetivo intermedio de reducción de gases de efecto invernadero del 45 % respecto al año de referencia de 2005, es decir, el equivalente a una reducción del 33 % respecto a las emisiones de 1990.",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dicho proceso se diseñará en el plazo de seis meses desde la entrada en vigor de la presente ley.",
+      "parrafo": 217,
+      "truncada": false
+    }
   }
 }

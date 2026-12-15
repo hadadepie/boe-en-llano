@@ -118,5 +118,32 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto aprobar el programa formativo de la especialidad de Medicina de Urgencias y Emergencias, los criterios de evaluación de sus especialistas en formación y los requisitos de acreditación de las respectivas unidades docentes de Medicina de Urgencias y Emergencias, cuyo contenido se",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El programa formativo, los criterios de evaluación de sus especialistas en formación y los requisitos de acreditación de las unidades docentes serán de aplicación a las personas especialistas en formación de la especialidad de Medicina de Urgencias y Emergencias que obtengan plaza en formación como residentes en",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Realizar y documentar en el portafolio la canalización ≥50 casos de accesos periféricos (el 50 % eco-guiados) y ≥15 accesos venosos centrales (el 75 % eco-guiados).",
+      "parrafo": 864,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de carecer de uno de estos procedimientos de actuación urgente, se condicionará la acreditación del SEM como dispositivo docente al compromiso de implantar el procedimiento restante en un plazo máximo de 2 años.",
+      "parrafo": 1932,
+      "truncada": false
+    }
   }
 }

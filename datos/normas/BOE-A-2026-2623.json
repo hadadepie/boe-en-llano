@@ -99,5 +99,22 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Creación de la Comisión Mixta para la reconstrucción y recuperación tras los daños provocados en la Comunitat Valenciana por la Depresión Aislada en Niveles Altos (DANA).",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión Mixta se constituirá en el plazo de un mes desde la entrada en vigor de este real decreto.",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

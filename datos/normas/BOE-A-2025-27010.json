@@ -172,5 +172,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 259/2002, de 8 de marzo, por el que se actualizan las medidas de seguridad en la utilización de las motos náuticas.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 289,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud de dispensa no reúne los requisitos exigidos, se requerirá al interesado para que, en un plazo de diez días, subsane la falta o acompañe los documentos e información preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, de conformidad con lo dispuesto en el",
+      "parrafo": 101,
+      "truncada": true
+    }
   }
 }

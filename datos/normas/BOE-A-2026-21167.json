@@ -164,5 +164,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto actualizar determinados estándares de competencias profesionales, en los términos que se establecen en los artículos del 3 al 13.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los estándares de competencias profesionales actualizados en esta orden tienen validez y se aplican en todo el territorio nacional.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La frescura de las flores, el mantenimiento y longevidad se garantizan bajo las condiciones de temperatura entre doce y catorce grados Celsius de noche, y entre veinte y veinticuatro de día con una humedad relativa no inferior al ochenta por ciento.",
+      "parrafo": 373,
+      "truncada": false
+    }
   }
 }

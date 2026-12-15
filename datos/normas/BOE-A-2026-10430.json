@@ -182,5 +182,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los valores del canon del agua para obtener la cuota tributaria que se establecen en los artículos 66 bis, 69.1 y 2, 71.1, 72.1 y 72 bis se incrementan anualmente, con efecto desde el 1 de enero del ejercicio correspondiente, un 4,2 % durante los años 2027, 2028, 2029 y 2030 respecto a los valores vigentes fecha 31 de",
+      "parrafo": 140,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este Decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 624,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los valores del canon del agua para obtener la cuota tributaria que se establecen en los artículos 66 bis, 69.1 y 2, 71.1, 72.1 y 72 bis se incrementan anualmente, con efecto desde el 1 de enero del ejercicio correspondiente, un 4,2 % durante los años 2027, 2028, 2029 y 2030 respecto a los valores vigentes fecha 31 de",
+      "parrafo": 140,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La transformación digital se debe hacer efectiva en un plazo máximo de dos años, a contar de la entrada en vigor de esta Ley.",
+      "parrafo": 437,
+      "truncada": false
+    }
   }
 }

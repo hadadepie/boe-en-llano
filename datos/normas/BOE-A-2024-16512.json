@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es la regulación de la prestación de los servicios de televisión, radiodifusión y servicios de comunicación digitales de titularidad de la Generalitat.",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 348,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Les Corts dotará al consejo y al director general de una carta de servicios y objetivos que presidirá la actuación de la empresa al fijar sus objetivos generales durante el plazo de nueve años, para intentar evitar situaciones financieramente insostenibles como la que está experimentando la corporación actual y sus",
+      "parrafo": 103,
+      "truncada": true
+    }
   }
 }

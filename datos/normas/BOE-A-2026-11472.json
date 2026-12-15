@@ -119,5 +119,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención al Ayuntamiento de Valdeavellano de Tera (Soria), por importe de 40.000 euros, para colaborar en el desarrollo conjunto de actividades de formación de empleados y empleadas públicos, así como en los gastos de funcionamiento generados por",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Mantener las instalaciones del «Espacio Valdeavellano» en condiciones óptimas para realizar las actividades formativas de interés mutuo.",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 100,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención al Ayuntamiento de Valdeavellano de Tera (Soria), por importe de 40.000 euros, para colaborar en el desarrollo conjunto de actividades de formación de empleados y empleadas públicos, así como en los gastos de funcionamiento generados por",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Tendrán la consideración de gastos subvencionables aquellos que respondan a la naturaleza de la actividad subvencionada y resulten estrictamente necesarios para el desarrollo de las actuaciones previstas en el apartado anterior, siempre que se realicen dentro del plazo de ejecución establecido.",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

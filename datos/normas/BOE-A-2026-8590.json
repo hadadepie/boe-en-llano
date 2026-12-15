@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Asimismo, en el apartado 2 del artículo 23 se concede una reducción en el Impuesto sobre Actividades Económicas correspondiente al ejercicio 2026 a las industrias de cualquier naturaleza, establecimientos mercantiles, marítimo-pesqueros, turísticos y profesionales cuyos locales de negocio o bienes afectos a esa",
+      "parrafo": 2,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente procedimiento regula la compensación por el Estado de la exención de las cuotas del Impuesto sobre Bienes Inmuebles (en adelante IBI) y la reducción en el Impuesto sobre Actividades Económicas (en adelante IAE), contempladas en los artículos 15 y 23 del Real Decreto-ley 5/2026, de 17 de febrero.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La presente resolución se publicará en el «Boletín Oficial del Estado» y producirá sus efectos a partir del día siguiente al de su publicación.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención al Ayuntamiento de Cardona con carácter excepcional y por razones de interés público, social y económico para la mejora de las infraestructuras y servicios del polígono industrial La Cort I y el desarrollo de un nuevo polígono industrial",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será el ayuntamiento de Cardona.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 123,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención es de quinientos mil euros.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria, en el plazo de siete días desde la publicación de este real decreto, presentará la solicitud y la documentación correspondiente en el registro electrónico, accesible a través de la sede electrónica asociada al Ministerio de Industria y Turismo, dirigida a la Dirección General de Industria y de",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

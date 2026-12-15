@@ -110,5 +110,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por otra parte, en materia de servicios sociales en este Decreto-ley tiene por objeto la modificación de algunos preceptos de la Ley 12/2007, de 11 de octubre, de servicios sociales y de la Ley 14/2010, de 27 de mayo, de los derechos y oportunidades en la infancia y la adolescencia, para introducir nuevos preceptos que",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este Decreto-ley entra en vigor el mismo día de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las modificaciones previstas en el artículo 4 de este Decreto-ley son de aplicación a las resoluciones de acreditación que se dicten a partir de la entrada en vigor de este Decreto-ley.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

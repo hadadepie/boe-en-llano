@@ -4599,5 +4599,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 269,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Sin perjuicio de lo dispuesto en el párrafo anterior, las empresas tendrán derecho a una reducción del 75 por ciento de las cuotas empresariales a la Seguridad Social por contingencias comunes durante la situación de incapacidad temporal de aquellos trabajadores que hubieran cumplido la edad de 62 años.",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud deberá presentarse en el plazo improrrogable de los doce meses siguientes a la entrada en vigor del Real Decreto-ley 31/2026, de 20 de octubre.",
+      "parrafo": 143,
+      "truncada": false
+    }
   }
 }

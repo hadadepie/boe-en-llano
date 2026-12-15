@@ -130,5 +130,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto, en el marco de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, la protección de los trabajadores contra los riesgos para su salud y su seguridad derivados o que puedan derivarse de la exposición a agentes cancerígenos, mutágenos o reprotóxicos durante el",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 502,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El valor límite se aplicará a partir del 21 de febrero de 2023. Para la minería subterránea y la construcción de túneles, el valor límite se aplicará a partir del 21 de febrero de 2026.",
+      "parrafo": 369,
+      "truncada": false
+    }
   }
 }

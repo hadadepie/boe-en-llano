@@ -155,5 +155,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular el régimen jurídico de la jubilación flexible para posibilitar que el disfrute de la pensión de jubilación sea compatible con el trabajo de la persona pensionista, de conformidad con lo previsto en el artículo 213.1 del texto refundido de la Ley General de la Seguridad Social,",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Lo dispuesto en este real decreto será de aplicación a todos los regímenes del sistema de la Seguridad Social.",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 124,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La jornada de trabajo realizada por la persona pensionista deberá estar comprendida entre un 33 y un 80 por ciento, en relación con la de una persona trabajadora a tiempo completo comparable, en los términos señalados en artículo 12.1 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real",
+      "parrafo": 50,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el plazo de un año desde la entrada en vigor de este real decreto, el Gobierno analizará el impacto de la regulación de la jubilación flexible contenida en esta norma, y será objeto de valoración con los interlocutores sociales a efectos de los cambios normativos que resulten necesarios.",
+      "parrafo": 96,
+      "truncada": false
+    }
   }
 }

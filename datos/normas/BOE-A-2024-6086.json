@@ -133,5 +133,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento General de Recaudación de la Seguridad Social, aprobado por el Real Decreto 1415/2004, de 11 de junio.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día primero del mes siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 74,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A tal efecto, los órganos de la Tesorería General de la Seguridad Social, conforme al reparto de competencias que lleve a cabo su Director General, establecerán dichos plazos de fraccionamiento, con un importe mínimo de 100 euros mensuales y hasta un máximo de cinco años.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin perjuicio de lo indicado anteriormente, el sujeto obligado podrá solicitar, dentro del plazo de ingreso al que se refiere el párrafo primero, el fraccionamiento del pago de la deuda en diversos plazos.",
+      "parrafo": 25,
+      "truncada": false
+    }
   }
 }

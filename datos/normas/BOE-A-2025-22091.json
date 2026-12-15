@@ -158,5 +158,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente orden es desarrollar la estructura y funcionamiento del Registro general de fabricantes y otros agentes económicos de productos fertilizantes, en lo sucesivo REGFER, creado por el Real Decreto 1051/2022, de 27 de diciembre, por el que se establecen normas para la nutrición sostenible en los",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el 1 de enero de 2026, salvo la disposición final segunda, que entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 159,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "6.º NPK <10%N.",
+      "parrafo": 134,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La autoridad competente que reciba la declaración responsable procederá de oficio a su inscripción en el REGFER en el plazo máximo de un mes desde que tuvo entrada en el registro electrónico de la administración competente para su tramitación.",
+      "parrafo": 47,
+      "truncada": false
+    }
   }
 }

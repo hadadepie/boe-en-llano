@@ -139,5 +139,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento Orgánico del Cuerpo de Secretarios Judiciales, aprobado por el Real Decreto 1608/2005, de 30 de diciembre.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», a excepción del apartado ocho del artículo primero, que entrará en vigor el día siguiente al de la publicación en el «Boletín Oficial del Estado» de la resolución del concurso de traslado extraordinario",
+      "parrafo": 320,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Multa de hasta 3.000 euros.",
+      "parrafo": 172,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En esta situación administrativa se podrá permanecer un plazo máximo de tres años».",
+      "parrafo": 45,
+      "truncada": false
+    }
   }
 }

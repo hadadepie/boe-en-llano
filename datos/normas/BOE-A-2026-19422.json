@@ -120,5 +120,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Comunidad Autónoma de Canarias (Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria), por razones de interés público, social y económico, para la gestión y concesión de ayudas para abaratar a las personas agricultoras",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será entidad beneficiaria de esta subvención la Comunidad Autónoma de Canarias (Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria), que deberá establecer un procedimiento de concesión de subvenciones en régimen de concurrencia competitiva que, rigiéndose por lo establecido en la Ley 38/2003, de 17 de",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En el caso de las personas físicas, deberán utilizar como mínimo un 75 % del agua que produzcan en su propia explotación agrícola.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A efectos de la tramitación del procedimiento, la entidad beneficiaria deberá aportar, en el plazo de dos (2) meses desde la entrada en vigor, la acreditación del cumplimiento de los requisitos necesarios mediante la presentación de la documentación y declaraciones responsables previstas en los artículos 13 y 14 de",
+      "parrafo": 38,
+      "truncada": true
+    }
   }
 }

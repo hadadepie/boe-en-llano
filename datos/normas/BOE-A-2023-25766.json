@@ -153,5 +153,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la composición y el funcionamiento de la Sección Segunda de Comisión de Propiedad Intelectual, órgano colegiado de ámbito nacional adscrito al Ministerio de Cultura, al que se refieren los artículos 193 y 195 del texto refundido de la Ley de Propiedad Intelectual,",
+      "parrafo": 31,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El procedimiento regulado en este capítulo tiene por objeto el restablecimiento de la legalidad en aquellos casos en los que se acredite una vulneración de los derechos de propiedad intelectual mediante la prestación de servicios de la sociedad de la información en las distintas formas que vayan posibilitando los",
+      "parrafo": 64,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 252,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El requerimiento se considerará infructuoso si el prestador requerido no contesta o, incluso contestando, no retira o inhabilita el acceso a los contenidos correspondientes en un plazo de tres días desde la remisión del requerimiento.",
+      "parrafo": 100,
+      "truncada": false
+    }
   }
 }

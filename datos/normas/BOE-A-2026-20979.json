@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a favor de la Comunidad Autónoma de La Rioja para gastos de inversión, principalmente equipamiento, del Centro Nacional de Tecnologías del Envase, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre,",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será entidad beneficiaria de esta subvención la Comunidad Autónoma de La Rioja, constituida como comunidad autónoma dentro del Estado Español, de acuerdo con la Constitución y su Estatuto, aprobado por la Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja, que es su norma institucional básica.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 149,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención directa, regulada en el presente real decreto, asciende a 500.000,00 euros, con cargo a la partida presupuestaria 28.08.467C.750 de la Secretaría General de Innovación en el presupuesto de gastos del Ministerio de Ciencia, Innovación y Universidades.",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La modificación del plazo de ejecución deberá solicitarse por la Comunidad Autónoma de La Rioja un mes antes de su finalización y su autorización se realizará por resolución motivada del órgano concedente, en el plazo máximo de dos meses.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

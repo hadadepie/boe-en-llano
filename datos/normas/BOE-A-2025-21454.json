@@ -123,5 +123,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto preservar, mantener y reforzar la Concordia, la reconciliación y la convivencia de todos los extremeños sobre la base de los principios democráticos recogidos en la Constitución española.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las disposiciones contenidas en esta ley serán de aplicación en Extremadura por las Administraciones públicas en el ejercicio de sus competencias.",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 178,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En los procedimientos iniciados a instancia de los interesados, la falta de resolución expresa en el plazo de seis meses desde la solicitud les habilitará a tener por desestimadas sus pretensiones por silencio administrativo.",
+      "parrafo": 110,
+      "truncada": false
+    }
   }
 }

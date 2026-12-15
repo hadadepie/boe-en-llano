@@ -116,5 +116,27 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y dado que concurren razones de interés público, social y económico, al amparo de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A la Asociación Nacional para la Defensa de la Marca: 150.000 euros, con cargo a la partida presupuestaria 20.102.421N.487 de la Oficina Española de Patentes y Marcas, O.A.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas deberán presentar la siguiente documentación, en el plazo de quince días hábiles, contados desde el día siguiente al de la publicación de este real decreto en el «Boletín Oficial del Estado»:",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

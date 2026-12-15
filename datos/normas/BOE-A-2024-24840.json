@@ -488,5 +488,32 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto-ley tiene por objeto la adopción de medidas urgentes complementarias en el marco del Plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre",
+      "parrafo": 174,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto-ley tiene por objeto la adopción de medidas urgentes complementarias en el marco del Plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre",
+      "parrafo": 174,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Lo dispuesto en la disposición adicional undécima del presente real decreto-ley producirá efectos desde la entrada en vigor del Real Decreto-ley 7/2024, de 11 de noviembre.",
+      "parrafo": 746,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En el caso de la sección ECO/C, las subvenciones concedidas podrán ser compatibles con otras ayudas sin que la suma total de las ayudas que reciba el beneficiario supere el 100 % del precio del vehículo subvencionado.",
+      "parrafo": 195,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Para ello, los interesados presentarán la solicitud en el plazo de 5 días hábiles a contar desde el primer día hábil siguiente al de la publicación de este real decreto-ley en el «Boletín Oficial del Estado», mediante un formulario disponible en la sede electrónica del Ministerio de Industria y Turismo.",
+      "parrafo": 238,
+      "truncada": false
+    }
   }
 }

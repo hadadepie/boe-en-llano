@@ -141,5 +141,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos.",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 193,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En ningún caso la obligación de pago podrá ser superior al 40 por ciento del importe neto a percibir por cada instalación resultante de las liquidaciones del mercado diario e intradiario.",
+      "parrafo": 105,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A estos efectos, el titular de la instalación deberá presentar una solicitud a la Dirección General de Política Energética y Minas en el plazo de tres meses desde la fecha siguiente al día en que termine el evento que dé lugar a la consideración de un caso de fuerza mayor.",
+      "parrafo": 94,
+      "truncada": false
+    }
   }
 }

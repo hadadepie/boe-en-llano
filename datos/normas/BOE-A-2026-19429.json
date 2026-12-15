@@ -173,5 +173,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es objeto de la presente ley establecer el marco normativo que permita coordinar la emisión de informes sectoriales en los procedimientos para la aprobación de los instrumentos de ordenación urbanística general y territorial, de sus modificaciones, y de las modificaciones de los proyectos de delimitación del suelo",
+      "parrafo": 461,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor al día siguiente de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 572,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para el cumplimiento de las anteriores obligaciones, los municipios exigirán la constitución de una garantía equivalente al diez por ciento del presupuesto de ejecución material del proyecto.",
+      "parrafo": 191,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el pliego que haya de regir el concurso se establecerán las limitaciones, obligaciones, plazo máximo de construcción y demás condiciones que fueren oportunas para asegurar la promoción de las viviendas.",
+      "parrafo": 135,
+      "truncada": false
+    }
   }
 }

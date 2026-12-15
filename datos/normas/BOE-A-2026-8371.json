@@ -86,5 +86,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se acuerda, para el año 2026, la emisión, acuñación y puesta en circulación de monedas de colección de «Academia General del Aire y del Espacio».",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La emisión se compone de una moneda de 60 euro de valor facial, con el siguiente detalle:",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Transcurridos tres meses a partir de la fecha de emisión de este documento sin que haya sido presentado en el Banco de España para la entrega de estas monedas, el mismo se considerará anulado y sin efecto; las piezas correspondientes, así como las que retornen al Banco de España procedentes del mercado, quedarán en",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

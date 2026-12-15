@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "– otras formas de mejorar la cooperación operativa entre autoridades públicas, organizaciones deportivas y operadores de apuestas deportivas, según se dispone en el presente Convenio;",
+      "parrafo": 234,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Convenio entrará en vigor el primer día del mes siguiente a la expiración de un plazo de tres meses a partir de la fecha en que cinco signatarios, entre ellos al menos tres Estados miembros del Consejo de Europa, hayan expresado su consentimiento a quedar obligados por el Convenio de conformidad con las",
+      "parrafo": 245,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Su primera reunión se celebrará tan pronto como resulte factible, y en todo caso en el plazo de un año a partir de la entrada en vigor del Convenio.",
+      "parrafo": 224,
+      "truncada": false
+    }
   }
 }

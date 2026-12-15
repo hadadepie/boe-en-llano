@@ -130,5 +130,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En caso de que en algún período de consumo el sujeto pasivo no declare, o declare fuera de plazo, las lecturas de los aparatos de medida, la base imponible se determina para aquel período de acuerdo con una lectura calculada a partir de la media de consumo de los últimos cuatro períodos con declaraciones de consumos",
+      "parrafo": 100,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el día siguiente a su publicación en el «Diari Oficial de la Generalitat de Catalunya», sin perjuicio de las fechas específicas de entrada en vigor que fijan determinados preceptos del articulado con relación a algunas modificaciones legislativas que contiene.",
+      "parrafo": 469,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que la contribución económica al proyecto no supere los 5.000 euros por hectárea dentro de su ámbito.",
+      "parrafo": 74,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El incumplimiento de los requisitos y condiciones del apartado 2 dentro del plazo de los cinco años comporta la pérdida del beneficio fiscal; en este caso, el contribuyente tendrá que incluir en la declaración del impuesto correspondiente al ejercicio en el que se haya producido el incumplimiento la parte del impuesto",
+      "parrafo": 280,
+      "truncada": true
+    }
   }
 }

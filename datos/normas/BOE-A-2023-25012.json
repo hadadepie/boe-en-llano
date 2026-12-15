@@ -119,5 +119,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer los principios y objetivos a los que debe responder el transporte de personas y mercancías para lograr el desarrollo integral de una movilidad sostenible, saludable y segura desde las perspectivas social, económica y ambiental.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley es de aplicación a la movilidad sostenible en el transporte, en cualquiera de sus modalidades, en el ámbito territorial de la Comunidad Autónoma del País Vasco.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 234,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El proyecto ha de someterse al trámite de información pública durante el plazo de dos meses, en el que las entidades públicas y privadas, además de la ciudadanía en general, podrán exponer cuantas observaciones y sugerencias estimen convenientes, quedando expuesta la documentación en sede electrónica.",
+      "parrafo": 124,
+      "truncada": false
+    }
   }
 }

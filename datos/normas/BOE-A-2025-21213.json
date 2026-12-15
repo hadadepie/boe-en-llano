@@ -124,5 +124,32 @@
       "duracion": "título: «incendio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las bases reguladoras, en régimen de concesión directa, de acuerdo con lo señalado por el artículo 22.2 c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, de dos ayudas de carácter excepcional cuyas finalidades, respectivamente, son compensar la pérdida de",
+      "parrafo": 38,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de las ayudas recogidas en este real decreto es el definido en el anexo, que incorpora la relación de los términos municipales afectados por grandes incendios forestales, según el Sistema Europeo de Información sobre Incendios Forestales (EFFIS), de extensión superior a las 500 hectáreas y que",
+      "parrafo": 40,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 120,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe concreto de la ayuda ascenderá a una cuantía equivalente al 20 % de los ingresos agrarios declarados en el último ejercicio fiscal con respecto de:",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Subsecretaría publicará en el tablón de anuncios de la sede electrónica asociada del Ministerio de Agricultura, Pesca y Alimentación, en el plazo máximo de quince días a contar desde el día de la entrada en vigor del presente real decreto, la propuesta de resolución con la relación de personas y entidades titulares",
+      "parrafo": 60,
+      "truncada": true
+    }
   }
 }

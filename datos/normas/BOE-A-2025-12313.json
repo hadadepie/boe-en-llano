@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de destinos del personal militar profesional, aprobado por Real Decreto 456/2011, de 1 de abril.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día 1 de julio de 2025.",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este derecho se hará efectivo mediante solicitud de la persona interesada al Mando o Jefatura de Personal correspondiente, o a la Dirección General de Personal en el caso de los cuerpos comunes, en el plazo de un mes contado desde el día siguiente a la fecha de publicación en el “Boletín Oficial del Ministerio de",
+      "parrafo": 48,
+      "truncada": true
+    }
   }
 }

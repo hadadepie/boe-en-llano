@@ -126,5 +126,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento del certificado profesional en Ilustración técnica y de los grados B y A vinculados a este, con carácter oficial y validez en todo el territorio nacional, así como de su currículo.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 143,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se han diseñado e implementado mecanismos de seguimiento garantizando que las ilustraciones se realicen según las especificaciones acordadas y dentro del plazo establecido.",
+      "parrafo": 303,
+      "truncada": false
+    }
   }
 }

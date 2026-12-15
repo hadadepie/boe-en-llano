@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto la regulación de la concesión directa de una subvención a la Fundación para Estudios Parlamentarios y del Estado Autonómico «Manuel Giménez Abad», que tendrá el carácter de base reguladora de la subvención a efectos de lo dispuesto en la Ley 38/2003, de 17 de noviembre, General de",
+      "parrafo": 39,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la Fundación para Estudios Parlamentarios y del Estado Autonómico «Manuel Giménez Abad».",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 127,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los gastos protocolarios y de representación están supeditados a su inexcusable relación con el funcionamiento y actividades objeto de subvención, y en ningún caso podrán superar el 5 por ciento del importe de la subvención concedida.",
+      "parrafo": 74,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No será necesario aportar nuevas certificaciones si las aportadas con carácter previo a la formalización del convenio, no han rebasado el plazo de seis meses de validez de acuerdo con lo previsto en el artículo 88 del Reglamento de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 96,
+      "truncada": false
+    }
   }
 }

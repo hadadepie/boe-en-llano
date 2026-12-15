@@ -123,5 +123,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Norma de calidad relativa a la miel, aprobada por el Real Decreto 1049/2003, de 1 de agosto.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día 14 de junio de 2026.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se permitirá una tolerancia del 5 % para cada parte de la mezcla, calculada a partir de la documentación de trazabilidad del operador.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

@@ -135,5 +135,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular el programa de ayudas «Bono Cultural Joven», previsto, con carácter indefinido, en la disposición adicional centésima cuarta de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023, destinado a facilitar el acceso y participación del",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Cumplir 18 años durante el año en el que se publique la correspondiente convocatoria de ayudas.",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 193,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las ayudas concedidas a través del Bono Cultural Joven tendrán un importe máximo de 400 euros por persona beneficiaria y se destinarán a la adquisición de los productos, servicios y actividades culturales recogidos en el artículo 8.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las actividades y gastos subvencionables deberán realizarse en el plazo máximo de un año desde la fecha de la resolución de concesión de la ayuda del Bono Cultural Joven a cada persona beneficiaria.",
+      "parrafo": 109,
+      "truncada": false
+    }
   }
 }

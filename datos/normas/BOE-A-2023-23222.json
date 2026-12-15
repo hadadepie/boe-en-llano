@@ -95,5 +95,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobación del texto refundido de la Ley de reconocimiento de la universidad «Mondragon Unibertsitatea».",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto legislativo y el texto refundido que aprueba entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta puesta en conocimiento se efectuará en el plazo de dos meses desde que las variaciones acaezcan.",
+      "parrafo": 65,
+      "truncada": false
+    }
   }
 }

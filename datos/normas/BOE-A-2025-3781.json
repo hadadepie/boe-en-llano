@@ -142,5 +142,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A los efectos de este real decreto, son aplicables las definiciones siguientes:",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene como objeto establecer el régimen aplicable a la aeronavegabilidad, tanto inicial como continuada, de las aeronaves ultraligeras motorizadas (en lo sucesivo, «aeronaves», o «aeronaves ULM»).",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 604,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de tres meses desde el día siguiente a aquél en el que le hayan sido notificadas las bases de certificación, la organización de diseño interesada presentará a la Agencia Estatal de Seguridad Aérea un programa de certificación en el que se especifiquen las verificaciones, pruebas técnicas, ensayos en",
+      "parrafo": 249,
+      "truncada": true
+    }
   }
 }

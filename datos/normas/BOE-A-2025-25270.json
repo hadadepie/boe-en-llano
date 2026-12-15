@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Estatuto de SEPES Entidad Pública Empresarial de Suelo (SEPES), aprobado por el Real Decreto 1525/1999, de 1 de octubre.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«3. Sin perjuicio de lo anterior, no podrán ser objeto de delegación las facultades que corresponden al Consejo Rector a tenor de los párrafos 3, 4, 5, 6, 7, 8, 11, 13, 16, 17, 18 y 19 del artículo 11.1, ni aquellos actos de disposición que supongan compromisos económicos por cuantía superior a 1.000.000 euros.",
+      "parrafo": 57,
+      "truncada": false
+    }
   }
 }

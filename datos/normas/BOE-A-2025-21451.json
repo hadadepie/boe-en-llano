@@ -95,5 +95,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto:",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta ley será de aplicación a las personas voluntarias, a las destinatarias de la actividad voluntaria y a las entidades de voluntariado que desarrollen su actividad en la Comunidad Autónoma de Cantabria, con independencia del lugar en donde la entidad tenga su domicilio social.",
+      "parrafo": 90,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 419,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades de voluntariado deberán ajustarse a lo establecido en esta ley en un plazo de seis meses desde la entrada en vigor de la norma reglamentaria que regule el Registro de Entidades de Voluntariado de Cantabria y la Acreditación Identificativa de la Condición de Persona Voluntaria.",
+      "parrafo": 411,
+      "truncada": false
+    }
   }
 }

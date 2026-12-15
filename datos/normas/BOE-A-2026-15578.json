@@ -96,5 +96,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se autoriza al Consejo de Gobierno para dictar cuantas disposiciones sean necesarias para el desarrollo y la aplicación de la presente ley.»",
+      "parrafo": 70,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 75,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Multa de 300 a 3000 euros.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Suspensión de las actividades de la empresa con clausura de la explotación por plazo de dos a seis meses.",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

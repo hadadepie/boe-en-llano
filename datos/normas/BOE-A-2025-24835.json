@@ -98,5 +98,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Anexo A – Documento de Proyecto y Presupuesto para el Proyecto de retorno voluntario y reintegración desde Marruecos para migrantes en situación de vulnerabilidad",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor una vez se firme por ambos Firmantes, tendrá una duración hasta 31 de diciembre de 2026 y, en cualquier caso, se mantendrá vigente hasta la finalización de todos los Proyectos y actividades, de conformidad con el Artículo 19.1. La duración de los Proyectos, incluyendo la fecha de",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Área temática de Retorno Voluntario - Marruecos: Proyecto de Retorno voluntario y reintegración desde Marruecos para migrantes en situación de vulnerabilidad, EUR 346.535,00 (trescientos cuarenta y seis mil quinientos treinta y cinco euros).",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las personas retornadas contactan a la OIM en el país de origen dentro del plazo requerido para solicitar apoyo de reintegración.",
+      "parrafo": 316,
+      "truncada": false
+    }
   }
 }

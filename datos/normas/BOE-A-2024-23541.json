@@ -241,5 +241,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto actualizar y modificar parcialmente determinadas cualificaciones profesionales, en los términos que establecen los artículos 2 a 28.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto actualizar y modificar parcialmente determinadas cualificaciones profesionales, en los términos que establecen los artículos 2 a 28.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 245,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución que pone fin al expediente dentro del plazo legal se traslada, a los órganos de la organización implicados, notificándolo al interesado.",
+      "parrafo": 505,
+      "truncada": false
+    }
   }
 }

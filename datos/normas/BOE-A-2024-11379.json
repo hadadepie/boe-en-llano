@@ -119,5 +119,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El plazo de ejecución de las actuaciones subvencionables objeto de este real decreto será hasta el 30 de junio de 2026.»",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 79,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En el caso de que se trate de subcontratación, las entidades beneficiarias podrán subcontratar, total o parcialmente, la actividad hasta el 100 por ciento del importe de la actividad subvencionada, ajustándose a lo dispuesto en el artículo 29 de la Ley 38/2003, de 17 de noviembre, y en el artículo 68 de su Reglamento,",
+      "parrafo": 20,
+      "truncada": true
+    }
   }
 }

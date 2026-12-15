@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones con carácter excepcional y por razones de interés público, social y económico, al amparo de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, para la rehabilitación y mejora de bienes de",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Comunidad de Madrid, para la financiación de actuaciones sobre el jardín de Arnedo y la Estufa Grande de los jardines de la Finca Vista Alegre.",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 154,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de las subvenciones otorgadas será de 17.547.214,85 euros, con el siguiente desglose:",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias, en el plazo de siete días hábiles desde la entrada en vigor de este real decreto, presentarán la solicitud y la documentación correspondiente a través de la sede electrónica asociada del Ministerio de Industria y Turismo, conforme a lo previsto en la Ley 39/2015, de 1 de octubre.",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

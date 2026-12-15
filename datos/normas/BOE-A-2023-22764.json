@@ -235,5 +235,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el desarrollo de la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión, en las siguientes materias:",
+      "parrafo": 268,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente título se aplica a los valores negociables representados mediante anotaciones en cuenta.",
+      "parrafo": 305,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 1375,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En el caso de valores distintos de las acciones o equivalentes a las acciones, 200.000 euros, calculado, cuando exista, como valor nominal de la emisión.",
+      "parrafo": 643,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el supuesto de que no se solicite dentro del plazo previsto en los documentos anteriormente descritos o no se obtenga la admisión a negociación en centros de negociación se procederá en la forma establecida en el artículo 40.",
+      "parrafo": 461,
+      "truncada": false
+    }
   }
 }

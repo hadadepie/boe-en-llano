@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, social y económico, conforme al artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, de una subvención a Telefónica de España, SAU, con CIF A-82018474, para el proyecto",
+      "parrafo": 48,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La beneficiaria de la subvención regulada por este real decreto es la entidad Telefónica de España, SAU con CIF A-82018474, por ser la entidad coordinadora del proyecto 23-ES-DIG-PENCAN-X de la convocatoria CEF-DIG-2023-GATEWAYS-WORKS según se detalla en el anexo de la Decisión de ejecución de la Comisión C(2024)7083",
+      "parrafo": 63,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Según la disposición final tercera, este real decreto entra en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 148,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La entidad beneficiaria garantizará el cumplimiento de las obligaciones de etiquetado digital, con un porcentaje del 100 por ciento, de acuerdo con lo previsto en el Plan de Recuperación, Transformación y Resiliencia y el Mecanismo de Recuperación y Resiliencia, establecido por el Reglamento del MRR, así como con lo",
+      "parrafo": 97,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Se consideran gastos subvencionables, a los efectos previstos en dicha ley, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen dentro del plazo establecido.",
+      "parrafo": 109,
+      "truncada": false
+    }
   }
 }

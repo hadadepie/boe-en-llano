@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa una subvención, con carácter excepcional y por razones de interés público y social, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con el artículo 28.2 y 3 de la misma Ley, y el",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención es el Ayuntamiento de Sant Feliu de Llobregat para actuaciones de reverdecimiento urbano, en marco del Plan de Recuperación, Transformación y Resiliencia.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 130,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "1.º Al menos el 70 % (en peso) de los residuos de construcción y demolición no peligrosos (excluido el material natural mencionado en la categoría 17 05 04 en la Lista europea de residuos generados, en las actuaciones previstas en esta inversión, será preparado para su reutilización, reciclaje y recuperación de otros",
+      "parrafo": 57,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "De acuerdo con lo anterior, el beneficiario deberá prever mecanismos específicos de acreditación del cumplimiento del principio DNSH que aborden los riesgos específicos de la inversión, así como la obligatoriedad de presentar esa acreditación o tenerla a disposición de la Administración durante un plazo de cinco años.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente ley es el establecimiento de la Red Autonómica de Escuelas Infantiles Públicas regulando su extensión, así como el procedimiento para la integración voluntaria de las escuelas infantiles de titularidad municipal ya existentes a su entrada en vigor.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de seis meses desde la entrada en vigor de la presente ley, la Administración del Principado de Asturias pondrá en marcha una mesa de diálogo de la que formarán parte las organizaciones sindicales más representativas a fin de abordar el proceso de integración del personal y sus condiciones laborales,",
+      "parrafo": 71,
+      "truncada": true
+    }
   }
 }

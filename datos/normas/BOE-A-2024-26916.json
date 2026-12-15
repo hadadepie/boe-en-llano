@@ -132,5 +132,27 @@
       "duracion": "«durante el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las personas o entidades que tengan la consideración de operador principal en los sectores energéticos de acuerdo con la Resolución de 15 de diciembre de 2023, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen y publican, a los efectos de lo dispuesto en el artículo 34 del Real",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que el importe neto de la cifra de negocios correspondiente al año 2019 sea inferior a 1.000 millones de euros.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de que en el plazo de liquidación e ingreso del pago anticipado no se conociera de forma definitiva el importe neto de la cifra de negocios correspondiente al año natural anterior, se estimará de forma provisional conforme a un método de cálculo fehaciente.",
+      "parrafo": 47,
+      "truncada": false
+    }
   }
 }

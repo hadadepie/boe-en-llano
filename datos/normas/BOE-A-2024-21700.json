@@ -137,5 +137,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto la regulación del reconocimiento del certificado de cualificación de la Unión Europea de las personas que intervengan en el funcionamiento de las embarcaciones que naveguen por vías navegables interiores no marítimas de la Unión, así como la regulación de las cualificaciones",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto será de aplicación a todo el territorio nacional.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 145,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud no va acompañada de toda la documentación se requerirá al interesado para que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, previa resolución que deberá ser dictada en los",
+      "parrafo": 81,
+      "truncada": true
+    }
   }
 }

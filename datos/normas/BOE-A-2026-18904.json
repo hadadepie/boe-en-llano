@@ -116,5 +116,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, que deben atenderse de manera urgente y sin posibilidad de convocatoria pública, que permitan la realización de las actividades previstas en las resoluciones",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Comunidad de Madrid: impulso de las medidas para llevar a cabo los realojos de familias en la Cañada Real.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 118,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención concedida a la Comunidad de Madrid será de 8.375.000,00 euros.",
+      "parrafo": 70,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud se deberá resolver y notificar en el plazo de tres meses desde que haya tenido entrada en el registro electrónico de la Administración competente para su tramitación.",
+      "parrafo": 56,
+      "truncada": false
+    }
   }
 }

@@ -122,5 +122,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este convenio entre el Ministerio de Educación, Formación Profesional y Deportes y la Fundación Centro Nacional del Vidrio de titularidad la Administración General del Estado adscrita al Ministerio de Cultura, tiene por objeto la creación del Centro de Referencia Nacional de Vidrio Industrial.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de tres meses, a partir de la entrada en vigor del real decreto que aprueba este convenio, la administración titular constituirá el Consejo Social del Centro, de acuerdo con lo establecido en el artículo 9.3 del Real Decreto 229/2008, de 15 de febrero.",
+      "parrafo": 87,
+      "truncada": false
+    }
   }
 }

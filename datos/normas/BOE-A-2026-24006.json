@@ -93,5 +93,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Si corresponden a subvenciones periódicas que tienen por finalidad prestaciones de carácter personal o social.",
+      "parrafo": 760,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presupuesto de la Administración de la Generalitat.",
+      "parrafo": 143,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 1710,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los beneficios fiscales que afectan a los tributos de la Generalitat y a los tributos estatales cuyo rendimiento se cede a la Generalitat se estiman en 14.329,4 millones de euros.",
+      "parrafo": 677,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este plan de estabilización presupuestaria debe ser aprobado por el Consejo Social y presentarse al departamento competente en materia de universidades en el plazo de dos meses a contar desde la aprobación de la liquidación del presupuesto en el que se haya producido el remanente genérico negativo.",
+      "parrafo": 875,
+      "truncada": false
+    }
   }
 }

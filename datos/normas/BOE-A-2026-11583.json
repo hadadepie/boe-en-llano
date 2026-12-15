@@ -108,5 +108,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Aprobación de los modelos de declaración del Impuesto sobre Sociedades y del Impuesto sobre la Renta de no Residentes (establecimientos permanentes y entidades en régimen de atribución de rentas constituidas en el extranjero con presencia en territorio español).",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 1 de julio de 2026, y será aplicable a los modelos de declaración del Impuesto sobre Sociedades y del Impuesto sobre la Renta de no Residentes correspondiente a establecimientos permanentes y a entidades en régimen de atribución de rentas constituidas en el extranjero con",
+      "parrafo": 131,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Cuando se haya consignado en la declaración una corrección al resultado de la cuenta de pérdidas y ganancias, como disminución, por importe igual o superior a 50.000 euros en el apartado correspondiente a «otras correcciones al resultado de la cuenta de pérdidas y ganancias» (casilla 00414 de la página 13 del modelo de",
+      "parrafo": 85,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "De acuerdo con lo dispuesto en el artículo 124.1 de la Ley 27/2014, de 27 de noviembre, el modelo 200 de declaración del Impuesto sobre Sociedades, aprobado en el artículo 1 de la presente orden, se presentará en el plazo de los 25 días naturales siguientes a los seis meses posteriores a la conclusión del período",
+      "parrafo": 120,
+      "truncada": true
+    }
   }
 }

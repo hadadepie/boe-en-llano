@@ -533,5 +533,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es el establecimiento de las medidas que, de acuerdo con lo dispuesto en los artículos 1, 2.1, letra c), 41 y 42, de la Ley 17/2011, de 5 de julio, de seguridad alimentaria y nutrición, deben adoptarse para garantizar una alimentación saludable y sostenible.",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las Administraciones públicas y los centros de titularidad pública dependientes de las mismas y el sector público institucional, cuando tengan la condición de poderes adjudicadores de acuerdo con el artículo 3, apartado 3 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al",
+      "parrafo": 56,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los doce meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 327,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Al menos el 90 % de las raciones de frutas y el 30 % de las raciones de hortalizas que se oferten serán frescas y de temporada.",
+      "parrafo": 89,
+      "truncada": false
+    }
   }
 }

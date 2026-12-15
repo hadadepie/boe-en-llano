@@ -144,5 +144,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente libro tiene por objeto regular la actividad cinegética en la Comunidad de Madrid como actividad esencial para el desarrollo de una gestión sostenible que proteja, conserve y fomente los recursos cinegéticos, garantizando la sostenibilidad de otros recursos y usos del territorio y fomentando el desarrollo",
+      "parrafo": 383,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente libro tiene por objeto regular la actividad cinegética en la Comunidad de Madrid como actividad esencial para el desarrollo de una gestión sostenible que proteja, conserve y fomente los recursos cinegéticos, garantizando la sostenibilidad de otros recursos y usos del territorio y fomentando el desarrollo",
+      "parrafo": 383,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los seis meses de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 2115,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En la Comunidad de Madrid las superficies dedicadas a la actividad cinegética son elevadas y se mantienen estables: alrededor del 70 % de la superficie de la Comunidad de Madrid es terreno cinegético.",
+      "parrafo": 306,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Una vez aprobada la constitución del coto se le asignará un número de matrícula y será requerido para que en el plazo de un mes:",
+      "parrafo": 531,
+      "truncada": false
+    }
   }
 }

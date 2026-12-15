@@ -272,5 +272,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer los requisitos para la realización de los controles y otras actividades oficiales, en particular los referidos al muestreo y análisis, ensayo y diagnóstico, así como las actuaciones derivadas, incluyendo las medidas a adoptar por las autoridades competentes, las autoridades",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto establecer los requisitos para la realización de los controles y otras actividades oficiales, en particular los referidos al muestreo y análisis, ensayo y diagnóstico, así como las actuaciones derivadas, incluyendo las medidas a adoptar por las autoridades competentes, las autoridades",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 571,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando se hayan realizado los controles a los que se refiere el apartado anterior y el operador no esté conforme con los resultados de los mismos, podrá solicitar por escrito, en un plazo máximo de cuarenta y ocho horas, la realización de un nuevo examen por un perito de parte, que se llevará a cabo en un plazo",
+      "parrafo": 125,
+      "truncada": true
+    }
   }
 }

@@ -101,5 +101,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente adenda tiene por objeto proceder a la revisión de la distribución anual de los importes que figuran en el Anexo 5 del Convenio, a fin de atender a las necesidades de financiación de la Sociedad a acorto plazo.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Adenda entró en vigor el 16 de octubre de 2023, fecha de la firma por todas las partes, según se establece en su apartado 3.",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Importe máximo durante la vigencia del Convenio (4 años a partir de la Fecha de Entrada en Vigor del Convenio) (el «Importe Máximo Acumulado»): 9.200.000 euros.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Importe máximo durante la vigencia del Convenio (4 años a partir de la Fecha de Entrada en Vigor del Convenio) (el «Importe Máximo Acumulado»): 9.200.000 euros.",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

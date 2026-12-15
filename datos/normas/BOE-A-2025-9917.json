@@ -93,5 +93,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Escuela Internacional de Doctorado de la Universidad de Sevilla es el centro interdisciplinar que tiene por objeto la organización y coordinación de las enseñanzas y las actividades propias de los estudios contemplados en los programas de doctorado implantados en la Universidad.",
+      "parrafo": 681,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto entrará en vigor el día de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Claustro Universitario podrá convocar elecciones extraordinarias a Rector o Rectora a iniciativa de un tercio de sus miembros que incluya, al menos, un treinta por ciento de los y las integrantes del sector de personal de los cuerpos docentes y profesores y profesoras permanentes laborales.",
+      "parrafo": 419,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si como consecuencia del control de legalidad se tuvieran que introducir modificaciones en el proyecto de reforma estatutaria, el Rector o Rectora solicitará un informe a la Comisión de Proyectos Normativos que deberá emitirse en el plazo máximo de siete días, y convocará en el plazo máximo de quince días una sesión",
+      "parrafo": 1516,
+      "truncada": true
+    }
   }
 }

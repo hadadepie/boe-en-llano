@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobación del Estatuto del Centro para el Desarrollo Tecnológico y la Innovación (CDTI), E.P.E.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En los términos que se establecen en la Ley 47/2003, de 26 de noviembre, las cuentas anuales del CDTI se formulan por la persona titular de la Dirección General, en el plazo de tres meses desde el cierre del ejercicio económico, poniéndolas a disposición de la Intervención General de la Administración General del",
+      "parrafo": 173,
+      "truncada": true
+    }
   }
 }

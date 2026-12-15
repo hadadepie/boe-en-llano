@@ -154,5 +154,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 874/2017, de 29 de septiembre, por el que se regula el apoyo oficial en forma de subvención al tipo de interés de los créditos para la construcción de buques.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 420,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe del crédito subvencionado será, como máximo, el 80 por ciento del valor del buque.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El órgano instructor formulará la propuesta de resolución, debidamente motivada, la notificará a los interesados y concederá un plazo de diez días para presentar alegaciones.",
+      "parrafo": 68,
+      "truncada": false
+    }
   }
 }

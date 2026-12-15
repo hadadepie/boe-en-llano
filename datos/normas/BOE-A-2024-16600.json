@@ -124,5 +124,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden ministerial tiene por objeto diseñar y regular la implementación, evaluación y seguimiento del Código de Conducta del personal de la Guardia Civil, aprobado por Real Decreto 176/2022, de 4 de marzo.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El personal de la Guardia Civil que se encuentre sujeto al régimen de derechos y deberes de los miembros del Cuerpo.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 538,
+      "truncada": false
+    }
   }
 }

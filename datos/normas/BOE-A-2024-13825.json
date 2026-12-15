@@ -144,5 +144,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la creación del Instituto de Salud de Andalucía, en adelante el Instituto, mediante la asunción de las funciones, personal y medios de la Fundación Pública Andaluza Progreso y Salud, de la Escuela Andaluza de Salud Pública, SA, y de una parte de la organización administrativa de la",
+      "parrafo": 81,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 203,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses desde la entrada en vigor de la presente ley, se aprobarán los estatutos del Instituto de Salud de Andalucía.",
+      "parrafo": 200,
+      "truncada": false
+    }
   }
 }

@@ -169,5 +169,32 @@
       "duracion": "título: «volcan»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer las condiciones para facilitar la recuperación de los espacios públicos y privados en el valle de Aridane en las mismas condiciones existentes antes de la erupción, siempre que sea viable técnica y materialmente, en concreto la recuperación de las parcelas que se destinaran a",
+      "parrafo": 94,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las personas propietarias, con anterioridad al 19 de septiembre de 2021, de terrenos destinados a los usos y actividades preexistentes del artículo 1.1 o con edificaciones destruidas o afectadas estructuralmente como consecuencia de la erupción volcánica de la isla de La Palma, destinadas a esos mismos usos",
+      "parrafo": 116,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el “Boletín Oficial de Canarias”.",
+      "parrafo": 350,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Con carácter general la compatibilidad será de hasta un 45 % de la edificabilidad, salvo que la edificación preexistente se destinara en un porcentaje superior a dicho uso compatible.",
+      "parrafo": 168,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de que la solicitud no reuniera los requisitos exigidos por la normativa aplicable, la alcaldía requerirá a la persona solicitante por una sola vez y por plazo de diez días, con advertencia de tenerla por desistida de su solicitud en caso de inactividad, para que subsane los defectos observados o acompañe los",
+      "parrafo": 180,
+      "truncada": true
+    }
   }
 }

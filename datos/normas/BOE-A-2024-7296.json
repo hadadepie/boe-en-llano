@@ -109,5 +109,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto determinar el currículo de los ciclos inicial y final de grado medio correspondientes al título de Técnico Deportivo en Atletismo establecido en el Real Decreto 427/2023, de 6 de junio, por el que se establece el título de Técnico Deportivo en Atletismo y se fija su currículo básico y los",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El currículo establecido en esta orden se aplicará en el ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 82,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "–\tEl desarrollo de la carrera: jueces, incidencias, control de vueltas, agua y esponjas (a partir de 5000 metros).",
+      "parrafo": 1684,
+      "truncada": false
+    }
   }
 }

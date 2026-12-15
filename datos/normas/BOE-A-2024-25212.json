@@ -111,5 +111,22 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 894/2024, de 10 de septiembre, por el que se regula la concesión directa de diversas subvenciones en materia de medicamentos y productos sanitarios durante el ejercicio 2024.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«3. Las entidades beneficiarias deberán presentar la solicitud de subvención en la sede electrónica del Ministerio de Sanidad asociada de la sede electrónica de la Administración General del Estado en el plazo de cinco días hábiles a partir de la entrada en vigor del Real Decreto 1226/2024, de 3 de diciembre, por el",
+      "parrafo": 27,
+      "truncada": true
+    }
   }
 }

@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "(a) «Certificado de Operador Aéreo» o «AOC»: certificado que autoriza a un operador a realizar operaciones específicas de transporte comercial aéreo.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente acuerdo se aplicará a las aeronaves que realicen servicios aéreos combinados, operados por una compañía aérea que hubiera recibido su AOC de una de las Partes y que operan entre los territorios de las mismas.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor treinta (30) días naturales después de la fecha de la última comunicación mediante un canje de notas diplomáticas entre las Partes en la que se indique que estas han completado sus respectivos procedimientos internos necesarios para su entrada en vigor.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

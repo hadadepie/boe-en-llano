@@ -97,5 +97,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Así, para el desarrollo de la política energética Extremadura, la presente Ley tiene por objeto la creación de la entidad pública empresarial Agencia Extremeña de la Energía, que formará parte del sector público empresarial autonómico, de acuerdo con lo prevenido en el artículo 3.2.a) de la Ley 5/2007, de 19 de abril,",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente Ley entrará en vigor el día siguiente al de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 172,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de las prestaciones parciales que AGENEX contrate con terceros no excederá del 50 por ciento de la cuantía del encargo.",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución de concesión de las ayudas que se adopte se notificará en el plazo de diez días hábiles a partir de la fecha en que haya sido dictada mediante su publicación en la siguiente dirección de internet: www.agenex.net/es/.",
+      "parrafo": 151,
+      "truncada": false
+    }
   }
 }

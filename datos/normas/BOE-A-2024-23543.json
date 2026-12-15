@@ -99,5 +99,22 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta Dirección General, en virtud de la competencia que le atribuye la disposición adicional undécima del Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo y las Disposiciones adicionales segunda y tercera de la Orden PRE/1744/2010, de 30 de junio orden,",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de que el subsidio por incapacidad temporal se genere a partir del día 29 de octubre de 2024, por alcanzar la situación el día 91.º, la persona mutualista no tendrá que solicitarlo a MUFACE, entendiéndose cumplido este trámite con el envío por el órgano de personal de la prórroga de la licencia de 4.º mes que",
+      "parrafo": 11,
+      "truncada": true
+    }
   }
 }

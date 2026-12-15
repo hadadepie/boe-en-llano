@@ -168,5 +168,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los gastos objeto de este artículo deberán tener la naturaleza de inversión, tanto en la clasificación económica del presupuesto de la entidad como en términos de contabilidad nacional.",
+      "parrafo": 192,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 257,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Asimismo, para financiar la actualización de las entregas a cuenta de la aportación del Estado al Fondo de Garantía, se concede un suplemento de crédito en el presupuesto vigente a 1 de enero de 2027 por importe de 4.623.570,00 miles de euros, en el concepto 453 «Aportación del Estado al Fondo de Garantía», del",
+      "parrafo": 156,
+      "truncada": true
+    }
   }
 }

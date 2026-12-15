@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras de la concesión directa de anticipos reembolsables en la forma de préstamos a la entidad Navantia, SA, S.M.E., en relación con las actividades de desarrollo industrial de los programas que se indican en el artículo 3, con carácter excepcional y por",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Para el programa de gestión delegada en OCCAR – European Patrol Corvette, el importe de 1.786.000.000 euros.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 137,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para el programa de gestión delegada en OCCAR – European Patrol Corvette, el importe de 1.786.000.000 euros.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria, en el plazo de quince días hábiles desde la entrada en vigor de este real decreto presentará la solicitud y la documentación correspondiente a través del registro electrónico, accesible a través de la sede electrónica asociada al Ministerio de Industria y Turismo.",
+      "parrafo": 62,
+      "truncada": false
+    }
   }
 }

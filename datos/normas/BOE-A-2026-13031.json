@@ -127,5 +127,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto regular la práctica del embargo del dinero en cuentas bancarias y no bancarias titularidad de deudores de la Agencia Estatal de Administración Tributaria (en adelante Agencia Tributaria), abiertas en proveedores de servicios de pago, por medios informáticos y telemáticos,",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Ámbito de aplicación objetivo.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Con independencia de la fecha efectiva de la baja de la adhesión, esta no surtirá efectos respecto de las diligencias de embargo que hasta ese momento hubieran sido puestas a disposición por los órganos de la Agencia Tributaria para ser tramitadas de acuerdo con el procedimiento previsto en la presente resolución.",
+      "parrafo": 78,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Diligencias de embargo por un importe inferior a tres euros.",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de que en el plazo de veinte días naturales a contar desde el siguiente al que se produjo la traba fuera necesario levantar total o parcialmente alguna diligencia de embargo, la Agencia Tributaria remitirá la correspondiente orden de levantamiento a la entidad, la cual procederá a liberar la traba de la",
+      "parrafo": 136,
+      "truncada": true
+    }
   }
 }

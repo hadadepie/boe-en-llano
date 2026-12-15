@@ -213,5 +213,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley orgánica tiene por objeto regular el derecho de defensa, reconocido en el artículo 24 de la Constitución Española como derecho fundamental indisponible.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El derecho de defensa comprende el conjunto de facultades y garantías, reconocidas en el ordenamiento jurídico, que permiten a todas las personas, físicas y jurídicas, proteger y hacer valer, con arreglo a un procedimiento previamente establecido, sus derechos, libertades e intereses legítimos en cualquier tipo de",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley orgánica entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 233,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La rehabilitación de las referidas sanciones de separación del servicio se realizará a instancia de los mencionados en el apartado 1 o sus causahabientes, en un plazo máximo de dos meses desde la entrada en vigor de la norma, con reconocimiento del empleo que les hubiera correspondido por antigüedad.",
+      "parrafo": 183,
+      "truncada": false
+    }
   }
 }

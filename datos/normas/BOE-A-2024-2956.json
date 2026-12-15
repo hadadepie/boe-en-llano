@@ -101,5 +101,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Resolución de 19 de febrero de 2004, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se desarrolla lo previsto en el apartado sexto de la Orden HAC/3578/2003, de 11 de diciembre, en relación a los procedimientos especiales de ingreso.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las transferencias que no hayan podido ser identificadas en el plazo de treinta días naturales, contados desde el siguiente a la fecha de su abono en la cuenta de transferencia de la delegación que corresponda, y aquellas que sean ajenas al ámbito de aplicación de la presente resolución, deberán ser retrocedidas a sus",
+      "parrafo": 49,
+      "truncada": true
+    }
   }
 }

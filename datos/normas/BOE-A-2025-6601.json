@@ -177,5 +177,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene como objeto la regulación del proceso de expedición, gestión y desarrollo del Documento Nacional de Identidad, en sus versiones física y digital.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 156,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades pertenecientes al sector público y privado deberán adoptar en el plazo de doce meses desde la entrada en vigor de este real decreto, las medidas necesarias para el buen funcionamiento de la versión digital del Documento Nacional de Identidad.",
+      "parrafo": 132,
+      "truncada": false
+    }
   }
 }

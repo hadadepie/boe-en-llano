@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de una subvención a la asociación Be Wild Be Proud para la realización de la «Ruta al Exilio» en el año 2024.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será la asociación Be Wild Be Proud.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de la subvención asciende a un total de sesenta mil euros, será financiado con cargo al presupuesto prorrogado para 2024 del Instituto de la Juventud y es compatible con otras subvenciones, ayudas, ingresos o recursos que pueda percibir la entidad beneficiaria con la misma finalidad, procedentes de",
+      "parrafo": 58,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La entidad interesada presentará, en el plazo de diez días desde la entrada en vigor de este Real Decreto, la documentación relacionada en este apartado a través del Registro Electrónico General, conforme a lo dispuesto en el artículo 16 de la Ley 39/2015, de 1 de octubre, dirigida al Organismo Autónomo Instituto de la",
+      "parrafo": 33,
+      "truncada": true
+    }
   }
 }

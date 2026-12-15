@@ -107,5 +107,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden ETD/389/2022, de 29 de abril, por la que se regulan los tipos de cuentas de la Administración General del Estado, de sus organismos autónomos y del resto de entidades del sector público administrativo cuyos recursos financieros integran el Tesoro Público, y se establece el régimen de",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se deberá solicitar autorización de apertura a la Dirección General del Tesoro y Política Financiera, en el plazo máximo de tres meses desde la entrada en vigor de esta orden, de las cuentas restringidas de ingresos tributarios existentes a la entrada en vigor de esta orden, y cuya autorización corresponda a la",
+      "parrafo": 33,
+      "truncada": true
+    }
   }
 }

@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 146/2019, de 15 de marzo, por el que se establecen las bases reguladoras de la concesión de subvenciones a entidades de mujeres rurales de ámbito nacional para la realización de actividades de especial interés para impulsar el papel de las mujeres en el desarrollo rural.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Estar legalmente constituidas como entidades asociativas de mujeres del medio rural.",
+      "parrafo": 73,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 357,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "No obstante, se podrán abordar temáticas diferentes a las establecidas en dicho punto 2 en hasta el 10 % del número total de actividades del proyecto, siempre que estas temáticas libres estén relacionadas con el impulso del papel de las mujeres en el desarrollo rural.",
+      "parrafo": 70,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin perjuicio de su publicación en la Base de Datos Nacional de Subvenciones (BDNS), la correspondiente resolución motivada se publicará en la página web del Ministerio de Agricultura, Pesca y Alimentación en el plazo de diez días, a partir de la fecha en que ésta haya sido dictada.",
+      "parrafo": 172,
+      "truncada": false
+    }
   }
 }

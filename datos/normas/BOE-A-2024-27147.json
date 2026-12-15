@@ -127,5 +127,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este anexo la regulación del control metrológico del Estado de los contadores de agua, entendiendo por tales aquellos instrumentos destinados a la medición de volúmenes de agua, en tuberías cerradas a sección llena, distinguiendo a los efectos de su aplicación, con independencia de su",
+      "parrafo": 44,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 2904,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El error máximo permitido, positivo o negativo, sobre los volúmenes suministrados bajo caudales (Q) comprendidos entre el caudal de transición (Q2) y el caudal de sobrecarga (Q4) es del 2 %, (Q2 ≤ Q ≤ Q4).",
+      "parrafo": 83,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«2. El organismo autorizado de verificación metrológica que haya llevado a cabo la verificación precintará el instrumento manteniendo los precintos colocados por el reparador como consecuencia de su actuación y emitirá el correspondiente certificado de verificación en un plazo máximo de 10 días.",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

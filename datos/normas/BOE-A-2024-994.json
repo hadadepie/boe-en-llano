@@ -153,5 +153,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto la regulación del régimen jurídico general de las subvenciones cuya gestión y otorgamiento corresponda a las entidades del sector público de la Comunidad Autónoma de Euskadi a que se refiere el artículo siguiente.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La Administración general de la Comunidad Autónoma de Euskadi.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 572,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Asimismo, se valorarán con al menos un 5 % del total del baremo de los criterios de valoración las acciones y políticas en materia de igualdad de mujeres y hombres y grupos minorizados de las personas físicas o jurídicas concurrentes y/u otros aspectos relacionados con la integración de la perspectiva de género e",
+      "parrafo": 111,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El órgano gestor, a la vista del expediente y del informe del órgano colegiado, formulará la propuesta de resolución provisional, debidamente motivada, que deberá notificarse a las personas interesadas en la forma que establezca la convocatoria, y se concederá un plazo de diez días para presentar alegaciones.",
+      "parrafo": 264,
+      "truncada": false
+    }
   }
 }

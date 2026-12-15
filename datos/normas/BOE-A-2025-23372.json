@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Estatuto de la Agencia Estatal Boletín Oficial del Estado, cuyo texto se inserta a continuación.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El contrato de gestión se aprobará en el plazo máximo de tres meses a contar desde su presentación.",
+      "parrafo": 282,
+      "truncada": false
+    }
   }
 }

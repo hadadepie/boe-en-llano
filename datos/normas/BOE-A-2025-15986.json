@@ -104,5 +104,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el currículo de la enseñanza de formación para el acceso a la escala de suboficiales correspondiente a las especialidades fundamentales del Cuerpo General del Ejército de Tierra, mediante las formas de ingreso sin exigencia de titulación previa, cuyo texto se inserta a continuación.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "(4) Conforme a lo previsto en el apartado 2.1.1 sobre Cursos Básicos de la IT02-08 de la DAA/SDGINREG/DGAM, el 30 % mínimo de las prácticas de estos módulos, se realizarán en entorno real de mantenimiento.",
+      "parrafo": 2196,
+      "truncada": false
+    }
   }
 }

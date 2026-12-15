@@ -108,5 +108,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Con fecha 15 de febrero de 2025 se publicó en el «Boletín Oficial del Estado» la Orden TDF/149/2025, de 12 de febrero, por la que se establecen medidas para combatir las estafas de suplantación de identidad a través de llamadas telefónicas y mensajes de texto fraudulentos y para garantizar la identificación de la",
+      "parrafo": 1,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta circular entró en vigor al día siguiente de su publicación en BOE (esto es, el 28 de marzo de 2026).",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«10. La Comisión Nacional de los Mercados y la Competencia llevará a cabo la revisión de las solicitudes de alias presentadas en el plazo máximo de un (1) mes para la carga individual y de tres (3) meses para la carga masiva.",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

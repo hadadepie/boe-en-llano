@@ -103,5 +103,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto regular la práctica del embargo de créditos derivados del cobro mediante terminales punto de venta físicos, virtuales o de cualquier otro tipo (en adelante TPV), por medios informáticos y telemáticos, respecto de las diligencias de embargo que la Agencia Estatal de Administración",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente resolución resulta de aplicación a las diligencias de embargo de créditos derivados del cobro mediante TPV, emitidas por medios informáticos y telemáticos por la Agencia Tributaria.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La Agencia Tributaria no pondrá a disposición de las entidades adheridas a este procedimiento diligencias de embargo por importe inferior a tres euros.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "– Cuando se indique el «código 0010: Embargo TPV con pignoración de los derechos de crédito», la diligencia de embargo se dará por contestada con traba, debiendo la entidad adherida realizar el ingreso de las cantidades embargadas en un plazo de quince días hábiles, salvo que interponga la correspondiente tercería, en",
+      "parrafo": 84,
+      "truncada": true
+    }
   }
 }

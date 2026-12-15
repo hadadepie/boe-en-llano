@@ -159,5 +159,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto actualizar, procediéndose a la sustitución de los anexos correspondientes, determinadas cualificaciones profesionales y sus módulos formativos asociados, en los términos que establecen los artículos 2 a 11.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto actualizar, procediéndose a la sustitución de los anexos correspondientes, determinadas cualificaciones profesionales y sus módulos formativos asociados, en los términos que establecen los artículos 2 a 11.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 100,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Seleccionar el método de desinfección o esterilización (solución de cloro al 0,5%, solución de cloro al 2%, entre otros) para cada tipo de material.",
+      "parrafo": 897,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Adaptar servicios hidrotermales (programas, tratamientos y técnicas hidrotermales) a diferentes tipos de clientela a partir de diagnósticos definidos.",
+      "parrafo": 853,
+      "truncada": false
+    }
   }
 }

@@ -229,5 +229,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto la regulación de los niveles mínimos de calidad y de la evaluación de los servicios de atención a la clientela de las empresas que presten determinados servicios de carácter básico de interés general y de las grandes empresas.",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Servicios de suministro y distribución de agua, gas y electricidad;",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 415,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La atención personalizada se prestará a la mayor brevedad posible desde su solicitud por parte de la clientela, garantizando que el 95 % de las solicitudes de atención personalizadas sean atendidas, de media, en un plazo inferior a tres minutos desde que la clientela efectúe la solicitud.",
+      "parrafo": 155,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las consultas, quejas, reclamaciones o incidencias, independientemente del medio a través del que se presenten, serán resueltas en el plazo más breve posible en función de la naturaleza del problema y, en todo caso, en el plazo máximo de quince días hábiles desde su presentación, salvo que la normativa sectorial",
+      "parrafo": 210,
+      "truncada": true
+    }
   }
 }

@@ -123,5 +123,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este convenio entre el Ministerio de Educación, Formación Profesional y Deportes y la Comunidad Autónoma de Castilla-La Mancha tiene por objeto la creación del CRN de Construcciones Aeronáuticas.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de tres meses, a partir de la entrada en vigor del real decreto que aprueba este convenio, la administración titular constituirá el Consejo Social del centro, de acuerdo con lo establecido en el artículo 9.3 del Real Decreto 229/2008, de 15 de febrero.",
+      "parrafo": 85,
+      "truncada": false
+    }
   }
 }

@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 962/2013, de 5 de diciembre, por el que se crea y regula el Consejo Estatal de la pequeña y la mediana empresa.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 189,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La propuesta de inclusión en el listado provisional será notificada a las empresas afectadas, las cuales dispondrán de un plazo de diez días para formular alegaciones y aportar documentos.",
+      "parrafo": 110,
+      "truncada": false
+    }
   }
 }

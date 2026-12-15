@@ -115,5 +115,32 @@
       "duracion": "«durante el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de una subvención de carácter singular a favor de la Generalitat de Cataluña en concepto de espacios ocupados por el personal de la Generalitat de Cataluña que gestiona las becas y ayudas",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención es la Generalitat de Cataluña.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total máximo de la subvención asciende a 981.475,36 euros, cuantía que se financiará con cargo a los créditos que se habiliten en el presupuesto del Ministerio de Educación, Formación Profesional y Deportes del ejercicio 2026.",
+      "parrafo": 66,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud y documentación correspondiente a la que se refiere el apartado 3 se presentarán, dirigidas al órgano instructor de la subvención, en el plazo máximo de diez días hábiles desde la entrada en vigor a través del registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de",
+      "parrafo": 34,
+      "truncada": true
+    }
   }
 }

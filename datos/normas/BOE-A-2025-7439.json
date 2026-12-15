@@ -147,5 +147,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto la creación del registro de huella de carbono, compensación y proyectos de absorción de dióxido de carbono (en adelante, registro).",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los dos meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 175,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Fuente de emisiones significativas de alcance 1 y 2, aquella que genera emisiones que suponen más del 5 % de las emisiones totales de alcance 1 y 2 de la organización.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud no reúne los requisitos exigidos, se requerirá al solicitante para que, en el plazo de diez días hábiles, subsane la falta o acompañe los documentos preceptivos, con advertencia de que si no lo hiciera se le tendrá por desistido de la solicitud, previa resolución dictada en los términos previstos en el",
+      "parrafo": 134,
+      "truncada": true
+    }
   }
 }

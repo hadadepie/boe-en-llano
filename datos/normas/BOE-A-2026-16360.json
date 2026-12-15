@@ -226,5 +226,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta circunstancia deberá hacerse constar en la licencia municipal e inscribirse las condiciones en las que se autoriza en el Registro de la Propiedad en los términos previstos en la legislación estatal.",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid», siendo de aplicación directamente y completando, por tanto, las previsiones que al respecto tenga el planeamiento urbanístico vigente en los términos establecidos en la misma.",
+      "parrafo": 111,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En sectores con uso global terciario, el uso residencial alternativo que se implante en los términos previstos en este artículo en ningún caso podrá superar el 30 % de la edificabilidad del uso terciario del ámbito o sector.",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes de licencia deberán presentarse en el plazo de dos años una vez transcurrido el plazo previsto en el apartado 6 de este artículo, y las obras deberán estar ejecutadas, debidamente terminadas y aptas para su destino específico en un plazo máximo de tres años desde su inicio.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

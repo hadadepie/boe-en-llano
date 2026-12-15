@@ -104,5 +104,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea una nueva disposición transitoria vigésima séptima, con el siguiente contenido:",
+      "parrafo": 69,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Cuando se trate de viviendas en régimen de arrendamiento, las personas destinatarias deberán tener unos ingresos familiares ponderados entre 5.000 euros y hasta 2,5 veces el Indicador de Suficiencia Adquisitiva por Renta Adecuada (SARA).",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Concederá un plazo de quince días a las personas físicas y jurídicas afectadas por la imposición del alquiler forzoso.",
+      "parrafo": 42,
+      "truncada": false
+    }
   }
 }

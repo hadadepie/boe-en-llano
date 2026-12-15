@@ -114,5 +114,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El espaldón tiene por objeto detener los proyectiles disparados en la cancha y deben cubrir todo su ancho.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Desde la entrada en vigor de esta orden, se dispondrá de un plazo máximo de dos años para adecuar las instalaciones a los requisitos establecidos en ella para la práctica de la modalidad de Recorridos de Tiro.",
+      "parrafo": 126,
+      "truncada": false
+    }
   }
 }

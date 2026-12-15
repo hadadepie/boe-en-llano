@@ -137,5 +137,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Registro tiene por objeto la inscripción de todas las presas y embalses a los que se refiere el artículo 4.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "En el Registro se inscribirán todas las presas y embalses y balsas de altura superior a cinco metros o de capacidad mayor de 100.000 metros cúbicos, sean de titularidad pública o privada, existentes, en construcción o que se vayan a construir, y sobre los que la Administración General del Estado ostente la competencia",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Los titulares de las presas y embalses a los que se refiere el artículo 4 de esta orden están obligados a solicitar su inscripción en el Registro en el plazo máximo de un año desde la entrada en vigor de la presente orden.",
+      "parrafo": 40,
+      "truncada": false
+    }
   }
 }

@@ -95,5 +95,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los Estatutos de la Universidad de Oviedo, cuyo texto se recoge como anexo del presente decreto.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Cuerpos docentes funcionarios universitarios y profesorado permanente laboral: cincuenta y uno por ciento.",
+      "parrafo": 658,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si no se presentase ningún candidato, el Rector o Rectora cesante continuará ejerciendo sus funciones y efectuará una nueva convocatoria electoral en el plazo máximo de seis meses.",
+      "parrafo": 740,
+      "truncada": false
+    }
   }
 }

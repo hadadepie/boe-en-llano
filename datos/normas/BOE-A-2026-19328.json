@@ -113,5 +113,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés general, con la finalidad de financiar inversiones destinadas a infraestructuras públicas asociadas al ciclo integral del agua, a la gestión de residuos urbanos, equipamientos municipales y",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de la subvención, en la cuantía y, con el desglose que se recoge en el artículo 6, será la Mancomunidad de Municipios del Campo de Gibraltar.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía de la subvención máxima que podrá ser concedida a la entidad beneficiaria será de 7.300.000 euros, que se financiará con cargo al crédito consignado en la aplicación presupuestaria 37.02.942N.765 «Para financiar inversiones en municipios del Campo de Gibraltar», previsto en el presupuesto prorrogado",
+      "parrafo": 40,
+      "truncada": true
+    }
   }
 }

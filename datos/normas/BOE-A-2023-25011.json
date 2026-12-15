@@ -115,5 +115,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En aplicación de dicho artículo, el Parlamento Vasco aprobó la Ley 4/1986, de 23 de abril, de Estadística de la Comunidad Autónoma de Euskadi, en la que se regula la actividad estadística de la Comunidad Autónoma de Euskadi, y se crea la organización dedicada a llevar a cabo dicha actividad.",
+      "parrafo": 4,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 138,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la entrada en vigor de la presente ley, todas las referencias efectuadas al Euskal Estatistika Erakundea/Instituto Vasco de Estadística en la Ley 4/1986, de 23 de abril, de Estadística de la Comunidad Autónoma de Euskadi, o en otras disposiciones, se entenderán realizadas a Eustat-Euskal Estatistika",
+      "parrafo": 127,
+      "truncada": true
+    }
   }
 }

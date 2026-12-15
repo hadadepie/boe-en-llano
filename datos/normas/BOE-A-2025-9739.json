@@ -88,5 +88,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden desarrolla las normas de organización y funcionamiento de la Comisión de Archivos de la Administración General del Estado (en adelante, la Comisión) creada por el Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistema de Archivos de la",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los miembros del Pleno que discrepen del texto de una decisión, en todo o en parte, podrán formular individual o colectivamente votos particulares que quedarán unidos al texto aprobado y serán presentados ante la Secretaría en un plazo máximo de dos días.",
+      "parrafo": 113,
+      "truncada": false
+    }
   }
 }

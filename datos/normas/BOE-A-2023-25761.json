@@ -148,5 +148,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es objeto de este real decreto la creación de la Casa de la Arquitectura, en virtud de lo dispuesto en el artículo 7 y la disposición final quinta de la Ley 9/2022, de 14 de junio, de Calidad de la Arquitectura, como museo de titularidad estatal de carácter nacional de los previstos en el artículo 61 de la Ley 16/1985,",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 148,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la entrada en vigor del presente real decreto, la Casa de la Arquitectura quedará subrogada, en su caso, en la totalidad de bienes, derechos y obligaciones del museo suprimido y le sucederá a éste en todas sus competencias y funciones.",
+      "parrafo": 128,
+      "truncada": false
+    }
   }
 }

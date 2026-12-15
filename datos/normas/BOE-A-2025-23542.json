@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, por la Agencia Española de Cooperación Internacional para el Desarrollo (AECID), con carácter excepcional y por razones de interés público, institucional, humanitario, social y cultural, de dieciocho subvenciones de carácter singular a las",
+      "parrafo": 72,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Confederación de Fondos de Cooperación y Solidaridad (CONFOCOS).",
+      "parrafo": 99,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 404,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Son igualmente subvencionables los gastos indirectos, por un porcentaje del 11 % del importe total de la subvención.",
+      "parrafo": 215,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud deberá presentarse en el plazo máximo de diez días hábiles, desde la entrada en vigor de este real decreto, por medios electrónicos en el registro electrónico accesible a través de la sede electrónica de la AECID (https://www.aecid.gob.es/inicio).",
+      "parrafo": 283,
+      "truncada": false
+    }
   }
 }

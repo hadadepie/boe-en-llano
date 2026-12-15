@@ -489,5 +489,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los ámbitos prioritarios de aplicación serán los definidos en el anexo I.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto establece el marco para la implantación y el uso de manera coordinada y coherente de los sistemas inteligentes de transporte (en adelante, SIT) en España, y fija las condiciones generales necesarias para alcanzar ese objetivo.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 171,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades, administraciones y demás proveedores que a la entrada en vigor de este real decreto hayan provisto datos o implantado aplicaciones y servicios de SIT, deberán remitir al organismo autónomo Jefatura Central de Tráfico en el plazo de dos meses desde la entrada en vigor de este real decreto, un informe",
+      "parrafo": 103,
+      "truncada": true
+    }
   }
 }

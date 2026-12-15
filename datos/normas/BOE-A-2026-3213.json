@@ -135,5 +135,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden TED/749/2020, de 16 de julio, por la que se establecen los requisitos técnicos para la conexión a la red necesarios para la implementación de los códigos de red de conexión.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor transcurridos tres meses a contar desde su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Durante el plazo de nueve meses a contar desde el momento en que sea de aplicación lo previsto en los apartados anteriores los módulos de generación de electricidad no estarán obligados a presentar las certificaciones de acreditación de la conformidad en relación con el cumplimento de lo dispuesto en dichos apartados a",
+      "parrafo": 55,
+      "truncada": true
+    }
   }
 }

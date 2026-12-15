@@ -148,5 +148,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es establecer las bases reguladoras para la concesión de subvenciones para el fomento de las razas autóctonas españolas, contenidas en el anexo I del Real Decreto 45/2019, de 8 de febrero, por el que se establecen las normas zootécnicas aplicables a los animales reproductores de raza",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las subvenciones previstas en el presente real decreto tendrán como beneficiarios a las asociaciones de criadores o entidades públicas sujetas a Derecho Administrativo oficialmente reconocidas para la gestión de programas de cría de razas autóctonas recogidas en el Catálogo Oficial de Razas de Ganado de España.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», si bien surtirá efectos a partir de la primera convocatoria que se publique para el ejercicio 2027.",
+      "parrafo": 269,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los beneficiarios, en los términos previstos en el artículo 29.2 de la Ley 38/2003, de 17 de noviembre, podrán subcontratar con personas físicas o jurídicas la realización de hasta el 100 % del importe de la actividad subvencionada, con sujeción a lo dispuesto en el artículo 29 de la citada ley y concordantes del",
+      "parrafo": 58,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Los gastos subvencionables deberán haberse realizado dentro del plazo indicado en la convocatoria, y siempre con posterioridad a la presentación de la solitud de la subvención.",
+      "parrafo": 95,
+      "truncada": false
+    }
   }
 }

@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Circular 6/2021, de 30 de junio, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen los incentivos del gestor técnico del sistema gasista y la afección a su retribución.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente circular entrará en vigor el 1 de octubre de 2025.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«3. Si la variación del cociente entre el gas de operación consumido por las estaciones de compresión de la red de transporte y la demanda total real transportada por gasoducto del año de gas n, es inferior o igual en un -5 % a la media del cociente en los años de gas n-1, n-2 y n-3, el desempeño del gestor técnico del",
+      "parrafo": 14,
+      "truncada": true
+    }
   }
 }

@@ -117,5 +117,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto:",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las personas titulares de áreas de compostaje doméstico o comunitario, tal y como se definen en el artículo siguiente, en las que se realice el tratamiento de los residuos biodegradables indicados en el anexo II, cuando el tratamiento de estos residuos cumpla con los requisitos del artículo 6 en el caso del compostaje",
+      "parrafo": 40,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 120,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El porcentaje de impropios en los residuos separados en origen no podrá superar el 0,5 % en peso.",
+      "parrafo": 87,
+      "truncada": false
+    }
   }
 }

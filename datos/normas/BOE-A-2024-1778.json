@@ -171,5 +171,22 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Conforme a lo previsto en la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias, la escala autonómica en el impuesto sobre la renta de las personas físicas será",
+      "parrafo": 40,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "«2. El tipo de gravamen aplicable a las transmisiones de viviendas de protección oficial, siempre que constituyan o vayan a constituir la primera vivienda habitual del adquirente, será del 5 %.",
+      "parrafo": 78,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«3. El proceso de estatutarización voluntaria deberá regularse mediante decreto en el plazo de nueve meses a partir de la entrada en vigor de esta ley, para el personal laboral fijo de la Fundación Hospital Calahorra cuya contratación se produzca con causa en procesos selectivos convocados con anterioridad al 31 de",
+      "parrafo": 434,
+      "truncada": true
+    }
   }
 }

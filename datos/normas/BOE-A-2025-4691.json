@@ -138,5 +138,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto desarrollar, regular y aprobar los procedimientos enumerados en el Real Decreto 264/2021, de 13 de abril, por el que se aprueban las normas técnicas de seguridad para las presas y sus embalses, y que se aplicarán a las relaciones entre la Administración y los titulares de las presas.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "En las cuencas hidrográficas intercomunitarias cuya gestión corresponde a la Administración General del Estado los procedimientos establecidos en los artículos siguientes se aplicarán a las relaciones entre dicha Administración pública y los titulares de presas vinculadas a una concesión administrativa otorgada por",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Si las solicitudes iniciales no reúnen los requisitos exigidos en el artículo 66.1 de la Ley 39/2015, de 1 de octubre, se requerirá a quien ostente la titularidad de la presa a que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si no lo hiciera, se tendrá por",
+      "parrafo": 47,
+      "truncada": true
+    }
   }
 }

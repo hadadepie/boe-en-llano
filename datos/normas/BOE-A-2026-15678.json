@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Instituto de la Filmoteca Nacional de Cataluña tiene por objeto gestionar la Filmoteca Nacional de Cataluña, con la finalidad de velar por la conservación-restauración, la preservación, la protección, la promoción y la difusión del patrimonio y la cultura cinematográficos.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 254,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El plan al que se refiere el apartado 1 debe establecer que las actuaciones que deriven de este sean efectivas en el plazo de tres años a partir de la fecha de la publicación de la presente ley.",
+      "parrafo": 208,
+      "truncada": false
+    }
   }
 }

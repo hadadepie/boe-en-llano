@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 040 de «Declaración censal de alta, modificación y baja en el Registro de operadores de plataforma extranjeros no cualificados y en el Registro de otros operadores de plataforma obligados a comunicar información», que figura como anexo I.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será de aplicación por primera vez al modelo 238, «Declaración informativa para la comunicación de información por parte de operadores de plataformas», correspondiente al ejercicio 2023, que se deberá presentar",
+      "parrafo": 70,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Esta declaración deberá presentase en el plazo de un mes desde que se hayan producido los hechos que determinan su presentación.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

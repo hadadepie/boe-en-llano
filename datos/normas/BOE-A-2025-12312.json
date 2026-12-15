@@ -133,5 +133,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto desarrollar lo dispuesto en la Ley 21/2022, de 19 de octubre, de creación de un fondo de compensación para las víctimas del amianto, y regular la determinación de las personas beneficiarias, los requisitos, el procedimiento para el reconocimiento del derecho a la compensación",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las personas que hayan obtenido el reconocimiento administrativo o judicial firme de una pensión de incapacidad permanente en cualquiera de sus grados derivada de una contingencia profesional causada por alguna de las patologías previstas en el anexo II ocasionada por la exposición al amianto.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 118,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "De acuerdo con el artículo 4.1.c) de la Ley 21/2022, de 19 de octubre, el 75 por ciento del importe de las sanciones impuestas por la autoridad laboral correspondiente, a propuesta del Organismo Autónomo Organismo Estatal Inspección de Trabajo y Seguridad Social, por incumplimiento de las obligaciones en materia de",
+      "parrafo": 102,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El derecho a solicitar la compensación económica prescribirá por el transcurso del plazo de cinco años.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

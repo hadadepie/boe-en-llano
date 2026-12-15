@@ -176,5 +176,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la Red Nacional de Vías Pecuarias, en adelante, Red Nacional, estableciendo las vías pecuarias y tramos que la forman y determinando las reglas para su gestión, planificación y difusión.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto será de aplicación a todas aquellas vías pecuarias integradas en la Red Nacional.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 159,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Estas resoluciones serán comunicadas a la Dirección General en el plazo de un mes, y darán lugar a la actualización de la información sobre la Red Nacional.",
+      "parrafo": 79,
+      "truncada": false
+    }
   }
 }

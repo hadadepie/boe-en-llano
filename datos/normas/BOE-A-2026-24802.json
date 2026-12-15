@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras de la concesión directa de un préstamo a la empresa Hisdesat en relación con el Programa SPAINSAT-NG III, incluyendo el desarrollo del satélite de comunicaciones gubernamental SPAINSAT-NG III, los servicios necesarios para su puesta en explotación",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La empresa Hisdesat será la entidad beneficiaria del préstamo, y habrá de reunir las condiciones previstas en el artículo 13 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 124,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El préstamo a Hisdesat se concede por un importe de 492.200.000,00 euros y tiene carácter plurianual y se imputará a la aplicación presupuestaria 20.09.467C.838 de los presupuestos de la Secretaría de Estado de Industria, de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023,",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Asimismo, el órgano instructor solicitará al Ministerio de Defensa que, en el plazo de diez días hábiles, informe de que la solicitud y memoria presentadas se corresponden, en su caso, con el negocio jurídico formalizado entre la entidad beneficiaria y dicho ministerio.",
+      "parrafo": 63,
+      "truncada": false
+    }
   }
 }

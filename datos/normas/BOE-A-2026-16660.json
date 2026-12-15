@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Comunidad Autónoma de Canarias, a través de su Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria, con carácter excepcional y por razones de interés público, social y económico, para la financiación de los costes del",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La beneficiaria de esta subvención es la Comunidad Autónoma de Canarias a través de su Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 116,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención prevista ascenderá a 23.100.000 euros y se abonará con cargo a la aplicación presupuestaria 21.01.411M.753 «A la Comunidad Autónoma de Canarias, para financiar el plan de impulso al sector primario canario» del presupuesto del Ministerio de Agricultura, Pesca y Alimentación.",
+      "parrafo": 75,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria de la Comunidad Autónoma de Canarias comunicará al Ministerio de Agricultura Pesca y Alimentación, en el plazo de un mes desde la fecha de firma de la correspondiente convocatoria, la transmisión a la Base de Datos Nacional de Subvenciones las",
+      "parrafo": 68,
+      "truncada": true
+    }
   }
 }

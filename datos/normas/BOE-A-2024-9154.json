@@ -116,5 +116,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones al Instituto de España y a las Reales Academias y Academias de ámbito nacional.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Instituto de España, para gastos de funcionamiento.",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 167,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Al Instituto de España: 635.080,00 euros.",
+      "parrafo": 100,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas deberán presentar la siguiente documentación, en el plazo de 15 días hábiles, contados desde el día siguiente al de la publicación de este real decreto en el «Boletín Oficial del Estado»:",
+      "parrafo": 32,
+      "truncada": false
+    }
   }
 }

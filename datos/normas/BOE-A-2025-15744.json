@@ -98,5 +98,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto desarrollar la disposición adicional novena del Real Decreto-ley 8/2024, de 28 de noviembre, por el que se adoptan medidas urgentes complementarias en el marco del Plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Podrán obtener los préstamos participativos las pequeñas y medianas empresas, así como entidades del sector público dedicadas a actividades similares tales como startups participadas por universidades o por centros de conocimiento públicos, que desarrollen su actividad principal y tengan el domicilio social en España.",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 184,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El FEPYME tendrá una dotación inicial de 303 millones de euros provenientes del Mecanismo de Recuperación y Resiliencia.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

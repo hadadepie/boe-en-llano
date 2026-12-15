@@ -130,5 +130,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto:",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley será de aplicación a la Administración del Principado de Asturias y al sector público autonómico.",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 638,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Administración del Principado de Asturias, en el plazo máximo de doce meses desde la entrada en vigor de esta ley, dictará las normas reglamentarias necesarias para su desarrollo.",
+      "parrafo": 609,
+      "truncada": false
+    }
   }
 }

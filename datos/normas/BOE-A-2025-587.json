@@ -134,5 +134,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto establece la Clasificación Nacional de Actividades Económicas 2025, denominada en lo sucesivo CNAE-2025, que figura en el anexo.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de los sujetos responsables que se incorporen a dichos registros a partir de la entrada en vigor de este real decreto, deberán comunicar en el momento de su incorporación la codificación de la variable actividad económica según la CNAE-2025.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

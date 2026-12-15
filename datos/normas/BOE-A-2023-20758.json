@@ -102,5 +102,27 @@
       "duracion": "«hasta el 31 de»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente ley es aprobar y regular el Plan Estadístico y Cartográfico de Andalucía 2023-2029.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El Plan Estadístico y Cartográfico de Andalucía 2023-2029 es el instrumento de ordenación y planificación de la actividad estadística y cartográfica de la Comunidad Autónoma para sus propios fines y constituye el marco de actuación y colaboración institucional del Sistema Estadístico y Cartográfico de Andalucía con las",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 253,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los requerimientos de información deberán ser atendidos, preferentemente por medios electrónicos, en el plazo de un mes, por las personas físicas y jurídicas, y en el plazo de veinte días por las Administraciones públicas y sus entes instrumentales.",
+      "parrafo": 103,
+      "truncada": false
+    }
   }
 }

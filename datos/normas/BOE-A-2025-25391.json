@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, por parte de la Administración General del Estado, a favor de los ayuntamientos de Ourense, Cáceres, Badajoz, La Línea de la Concepción y Gandía, con carácter excepcional y por razones de interés público, social y económico, en virtud de",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las subvenciones a la que se refiere este real decreto se otorgarán a favor de los ayuntamientos de Ourense, Cáceres, Badajoz, La Línea de la Concepción y Gandía.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 90,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Certificado firmado por el titular del Área de Gobierno de Seguridad Ciudadana y Movilidad, o del órgano municipal competente en materia de transportes acreditativo de la aplicación de un descuento de al menos un 50 por ciento sobre el precio habitual de los abonos y títulos multiviaje, excluido el billete de ida y",
+      "parrafo": 38,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El procedimiento de concesión comenzará de oficio con la entrada en vigor de este real decreto.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

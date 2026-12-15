@@ -196,5 +196,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La validación de la estación regeneradora de aguas (ERA) tiene por objeto evaluar la eficacia del tratamiento de la ERA.",
+      "parrafo": 900,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente reglamento se aplica a la producción y suministro, así como al uso de las aguas regeneradas antes de su devolución, en su caso, al DPH o al DPMT, conforme a los requisitos especificados en los anexos I y II de este reglamento.",
+      "parrafo": 279,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 232,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "(i) Al menos el 90 % de las muestras de validación deben alcanzar o superar los objetivos de rendimiento.",
+      "parrafo": 936,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La administración hidráulica deberá aprobar el proyecto de descontaminación en el plazo máximo de tres meses.»",
+      "parrafo": 81,
+      "truncada": false
+    }
   }
 }

@@ -123,5 +123,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto regular el control y supervisión de los tratamientos de datos de los que sean responsables los sujetos incluidos en su ámbito de aplicación.",
+      "parrafo": 73,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La Administración general de la Comunidad Autónoma del País Vasco, las administraciones forales de los territorios históricos y las administraciones locales del ámbito territorial de la Comunidad Autónoma del País Vasco, así como sus correspondientes administraciones institucionales y los entes integrantes de su",
+      "parrafo": 77,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 393,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A los efectos, se considera representación equilibrada cuando ambos sexos estén representados al menos al 40 %.",
+      "parrafo": 161,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las sanciones por importe igual o inferior a 40.000 euros prescriben en el plazo de un año.",
+      "parrafo": 281,
+      "truncada": false
+    }
   }
 }

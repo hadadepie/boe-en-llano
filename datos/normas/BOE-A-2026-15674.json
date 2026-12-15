@@ -105,5 +105,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta cuantía será entonces deducida del importe de las prestaciones debidas al interesado, con arreglo al procedimiento que se establece en el artículo 27 del presente Acuerdo Administrativo.",
+      "parrafo": 84,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo Administrativo entrará en vigor en la fecha en que lo firme el Participante que lo haga en último lugar y será aplicable desde la fecha de entrada en vigor del acuerdo.",
+      "parrafo": 246,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Participante deudor procederá al abono de anticipos correspondientes al 90 % del importe de los créditos presentados por el Participante acreedor.",
+      "parrafo": 179,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La persona asegurada enviará el certificado a la institución competente dentro del plazo fijado por la legislación de España o del Reino Unido, con respecto a Gibraltar, según cuál sea competente.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

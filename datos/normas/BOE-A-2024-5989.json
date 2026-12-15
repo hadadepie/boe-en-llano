@@ -116,5 +116,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los Presupuestos Generales de Navarra para el año 2024, integrados por:",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley foral entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Navarra.",
+      "parrafo": 772,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para la ejecución de los programas integrados en los estados de gastos de los Presupuestos mencionados en el artículo anterior, se aprueban créditos por un importe consolidado de 6.355.410.182 euros.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A los efectos de acreditar el cumplimiento de los requisitos exigidos para la práctica de estas deducciones serán válidos los certificados expedidos antes del inicio de las obras siempre que no hubiera transcurrido un plazo de dos años entre la fecha de su expedición y la del inicio de estas.",
+      "parrafo": 746,
+      "truncada": false
+    }
   }
 }

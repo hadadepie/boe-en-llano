@@ -128,5 +128,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular los fines, la gestión, la estructura, el contenido y la incorporación de información en el Registro de producción y gestión de residuos (en adelante, el Registro) de conformidad con lo dispuesto en la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 142,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las comunidades autónomas y las ciudades de Ceuta y Melilla darán traslado al Registro, dentro del plazo establecido y a través de medios electrónicos, de los datos básicos y complementarios previstos en el artículo 6 que contengan las autorizaciones y las comunicaciones previas derivadas de la Ley 7/2022, de 8 de",
+      "parrafo": 114,
+      "truncada": true
+    }
   }
 }

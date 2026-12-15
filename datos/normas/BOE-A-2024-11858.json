@@ -271,5 +271,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto establecer:",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 353,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Estas podrán requerir respuestas cerradas, semiconstruidas o abiertas, siempre que en cada uno de los ejercicios la puntuación asignada al total de preguntas o tareas de respuesta abierta y semiconstruida alcance como mínimo el 70 por ciento.",
+      "parrafo": 96,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este procedimiento deberá efectuarse en el plazo máximo de cinco días hábiles, contados a partir del día siguiente al de la finalización del plazo establecido para la presentación de la solicitud de revisión.",
+      "parrafo": 144,
+      "truncada": false
+    }
   }
 }

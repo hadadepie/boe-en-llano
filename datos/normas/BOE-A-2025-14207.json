@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Estatuto del Organismo autónomo Comisionado para el Mercado de Tabacos, aprobado por Real Decreto 2668/1998, de 11 de diciembre.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 163,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Comisionado para el Mercado de Tabacos formulará las cuentas anuales en un plazo de tres meses desde el cierre del ejercicio económico.",
+      "parrafo": 139,
+      "truncada": false
+    }
   }
 }

@@ -95,5 +95,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los Estatutos de la Fundación Ciudad de la Energía-CIUDEN, F.S.P., cuyo texto se incluye a continuación.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La actuación de la Fundación deberá beneficiar a las personas y entidades afectadas por el proceso de transición energética, cualquiera que sea su naturaleza con el objetivo de coadyuvar a la recuperación económica, la generación de actividad y empleo de manera coherente con los objetivos del Gobierno.",
+      "parrafo": 95,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Deberá ser destinado, al menos, a la realización de los fines fundacionales el 70 por ciento de los resultados de las explotaciones económicas que se desarrollen y de los ingresos que se obtengan por cualquier otro concepto, deducidos los gastos realizados para la obtención de tales resultados o ingresos, en los",
+      "parrafo": 99,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La Fundación comunicará al Protectorado en el plazo de treinta días la adquisición y tenencia de acciones o participaciones sociales que le confieran, directa o indirectamente, el control de sociedades que limiten la responsabilidad de los socios, acompañando a dicha comunicación copia del título que justifique la",
+      "parrafo": 107,
+      "truncada": true
+    }
   }
 }

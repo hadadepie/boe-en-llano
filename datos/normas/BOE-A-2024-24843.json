@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención al Ayuntamiento de Rivas-Vaciamadrid para la construcción de un nuevo acceso a la autovía de circunvalación M-50 en el citado término municipal.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La subvención se concederá al Ayuntamiento de Rivas-Vaciamadrid para ejecutar las obras necesarias de construcción de un nuevo acceso a la autovía de circunvalación M-50.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de 4.760.920,99 euros imputable a la aplicación presupuestaria 17.38.453B.768.11 de los presupuestos del Ministerio de Transportes y Movilidad Sostenible con cargo al ejercicio 2024.",
+      "parrafo": 65,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A tal efecto, la beneficiaria deberá aportar en un plazo máximo de un mes, contados a partir del día de la entrada en vigor del presente real decreto, una solicitud de otorgamiento de la subvención, acompañada de un proyecto detallado de las actividades a desarrollar que van a ser subvencionadas, junto con una",
+      "parrafo": 41,
+      "truncada": true
+    }
   }
 }

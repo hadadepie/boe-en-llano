@@ -95,5 +95,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Desde las cero horas del día 21 de noviembre de 2023, el precio máximo de venta, antes de impuestos, de aplicación a los suministros de gases licuados del petróleo incluidos en el ámbito de aplicación de esta resolución será de 98,6297 c€/kg.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente resolución será de aplicación en todo el territorio español, a los suministros de los gases licuados del petróleo pendientes de ejecución el día 21 de noviembre de 2023, sin perjuicio de que los pedidos correspondientes tengan fecha anterior.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta resolución surtirá efectos desde el día 21 de noviembre de 2023.",
+      "parrafo": 57,
+      "truncada": false
+    }
   }
 }

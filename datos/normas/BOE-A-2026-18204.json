@@ -125,5 +125,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 956/2017, de 3 de noviembre, por el que se establece el marco regulador de ayudas a las organizaciones profesionales del sector de la pesca y de la acuicultura, cofinanciadas por el Fondo Europeo Marítimo y de Pesca, y sus bases reguladoras de ámbito estatal, y por el que se modifican el",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 127,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«4. Del total de la intensidad de la ayuda pública concedida, el FEMPA cofinanciará hasta el 70 % del importe total de la ayuda concedida, correspondiendo la parte restante a la contribución nacional o autonómica según corresponda, porcentaje que se fijará en la correspondiente convocatoria.»",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

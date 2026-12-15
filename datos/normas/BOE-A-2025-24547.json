@@ -115,5 +115,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 53/2013, de 1 de febrero, por el que se establecen las normas básicas aplicables para la protección de los animales utilizados en experimentación y otros fines científicos, incluyendo la docencia.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», salvo los apartados uno, dos y cuatro del articulo único, que entrarán en vigor seis meses después de su publicación y los apartados tres, seis, siete, ocho y nueve de dicho artículo único, que lo harán",
+      "parrafo": 359,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Para los viveros que no sean cilíndricos, los valores mínimos han de aumentarse en un 5 %.",
+      "parrafo": 286,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las comunidades autónomas renovarán, a los órganos que así lo soliciten, la habilitación para evaluar proyectos, en el plazo máximo de seis meses desde la publicación de este real decreto, de acuerdo con lo previsto en el artículo 43 en la redacción dada por este real decreto.",
+      "parrafo": 351,
+      "truncada": false
+    }
   }
 }

@@ -110,5 +110,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1184/2020, de 29 de diciembre, por el que se establecen las metodologías de cálculo de los cargos del sistema gasista, de las retribuciones reguladas de los almacenamientos subterráneos básicos y de los cánones aplicados por su uso.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 130,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En este concepto se incluirá el 90 % de los costes del consumo de derechos de emisión de gases de efecto invernadero, netos de las subvenciones recibidas por asignaciones gratuitas así como de posibles ingresos por su venta, asociados a las instalaciones de los almacenamientos subterráneos incluidas en el Régimen de",
+      "parrafo": 80,
+      "truncada": true
+    }
   }
 }

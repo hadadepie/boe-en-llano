@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras de la concesión directa de un préstamo a la empresa Hisdesat en relación con el programa de los satélites de observación de la Tierra con tecnología radar PAZ 2, incluyendo el desarrollo de dos satélites, el segmento terreno y los servicios necesarios",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La empresa Hisdesat será el beneficiario del préstamo, y deberá cumplir los requisitos previstos en el artículo 13.2 de la Ley 38/2003, de 17 de noviembre, que se acreditarán de acuerdo con lo indicado en el artículo 6.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 113,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El préstamo a Hisdesat se concede por un importe máximo de mil once millones ochocientos cincuenta mil euros (1.011.850.000 €), tiene carácter plurianual y se imputará a la aplicación presupuestaria 20.09.467C.838 de los presupuestos del Ministerio de Industria y Turismo.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El órgano instructor, a la vista del expediente emitirá una propuesta provisional de orden de concesión que se notificará a la entidad beneficiaria, que dispondrá de un plazo de diez días hábiles para efectuar alegaciones.",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

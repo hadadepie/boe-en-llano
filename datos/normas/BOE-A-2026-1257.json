@@ -129,5 +129,22 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta tasa tiene por objeto:",
+      "parrafo": 479,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El estado de gastos del presupuesto de la Administración general de la Comunidad Autónoma de Euskadi asciende en cuanto a los créditos de pago a la cantidad total de 17.313.519.000 euros y en cuanto a los créditos de compromiso a la cantidad total de 2.595.731.824 euros, cuyo desglose en ejercicios presupuestarios",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Los procedimientos de resolución contractual que se tramiten por parte de los órganos de contratación de la Administración general de la Comunidad Autónoma de Euskadi y de las entidades que forman parte de su sector público deberán ser instruidos, resueltos y notificados en el plazo máximo de ocho meses.",
+      "parrafo": 311,
+      "truncada": false
+    }
   }
 }

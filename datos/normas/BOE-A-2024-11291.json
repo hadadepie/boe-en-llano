@@ -541,5 +541,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de esta orden el establecimiento de la metodología de actualización de la retribución a la operación para aquellas instalaciones tipo incluidas en el ámbito de aplicación de esta orden.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Instalaciones tipo del grupo a.1 definido en el artículo 2 del Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 422,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En el caso de que la estimación del precio del gas natural resultante de la aplicación de este artículo sea superior a un valor de 180 €/MWhPCS, se considerará este valor como precio del gas natural.",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Ministerio para la Transición Ecológica y el Reto Demográfico, en el plazo de dos años desde la entrada en vigor de esta orden, elaborará un informe analizando la evolución del sector de la cogeneración desde el punto de vista energético, de emisiones de CO2 y de descarbonización industrial, que podrá incluir",
+      "parrafo": 292,
+      "truncada": true
+    }
   }
 }

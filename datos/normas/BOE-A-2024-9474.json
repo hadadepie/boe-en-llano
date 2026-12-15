@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Respecto a lo dispuesto en el artículo 7 del presente convenio, se establecen las siguientes normas particulares y excepciones:",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "En el presente convenio se podrán introducir modificaciones mediante acuerdo reciproco de las Partes Contratantes, tramitados mediante Protocolo separado o Convenio de revisión, cuyo contenido será parte integrante del presente convenio, y entrará en vigor según lo establecido en el artículo 36 del presente convenio.",
+      "parrafo": 190,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La opción a la que se refieren los apartados 2 y 3 se ejercerá dentro de los tres primeros meses a partir de la entrada en vigor del presente convenio o, según el caso, dentro de los tres meses siguientes a la fecha de iniciación del trabajo en el territorio del Estado receptor.",
+      "parrafo": 72,
+      "truncada": false
+    }
   }
 }

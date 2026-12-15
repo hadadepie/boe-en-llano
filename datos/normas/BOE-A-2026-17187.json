@@ -95,5 +95,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Decreto 142/2010, de 4 de octubre, por el que se aprueba el Reglamento de la Actividad Turística de Alojamiento y se modifica el Decreto 10/2001, de 22 de enero, por el que se regulan los estándares turísticos.",
+      "parrafo": 160,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 167,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– 25 % antes del 31 de diciembre de 2027.",
+      "parrafo": 141,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de no remitirse por la consejería responsable de la concesión de dispensa a la persona física o jurídica solicitante, notificación de resolución en el plazo máximo de seis meses, a contar desde la fecha de registro de la solicitud, se considerará favorable y aceptada dicha solicitud.",
+      "parrafo": 134,
+      "truncada": false
+    }
   }
 }

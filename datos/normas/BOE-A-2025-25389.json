@@ -137,5 +137,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Declarante que tenga la condición de entidad domiciliada, residente o representante en España, que pague por cuenta ajena las rentas sujetas a retención objeto de este modelo o que sea depositaria o gestione el cobro de las rentas de los valores de los que deriven los rendimientos del capital mobiliario y rentas objeto",
+      "parrafo": 105,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será aplicable, por primera vez, a las declaraciones informativas correspondientes al ejercicio 2025 para los modelos 199, 182, 193, 184, 282, 289 y 345, y correspondientes al ejercicio 2026 para el modelo 195,",
+      "parrafo": 478,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "RENDIMIENTOS ÍNTEGROS DEL TRABAJO SUPERIORES A 60.000 EUROS.",
+      "parrafo": 474,
+      "truncada": false
+    }
   }
 }

@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular el Foro Nacional de Empresas Emergentes, desarrollando sus funciones, composición y régimen de funcionamiento en cumplimiento de lo previsto en el artículo 25.3 y en la disposición final undécima de la Ley 28/2022, de 21 de diciembre, de fomento del ecosistema de las empresas",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 124,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "3.º Una a Axis Participaciones Empresariales, S.G.E.I.C., SA S.M.E., gestora de capital riesgo participada al 100 % por el Instituto de Crédito Oficial (ICO).",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Foro Nacional de Empresas Emergentes deberá estar formalmente constituido en el plazo de dos meses desde la entrada en vigor del presente real decreto.",
+      "parrafo": 120,
+      "truncada": false
+    }
   }
 }

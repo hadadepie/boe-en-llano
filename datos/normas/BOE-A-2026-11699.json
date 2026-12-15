@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto regular el sistema de legalización electrónica de los siguientes libros, de conformidad con lo establecido en el artículo 60 de la Ley 27/1999, de 16 de julio, de Cooperativas y en el artículo 27 del Reglamento del Registro de Sociedades Cooperativas, aprobado por el Real Decreto 136/2002,",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 1 de julio de 2026.",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Transcurrido el plazo de diez días naturales desde la puesta a disposición de la notificación sin que se haya accedido a su contenido, se entenderá rechazada, de acuerdo con lo establecido en el artículo 43.2 de la Ley 39/2015, de 1 de octubre.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

@@ -96,5 +96,22 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 8/2024, de 20 de diciembre, por la que se aprueban los Presupuestos Generales de la Comunidad Autónoma de Euskadi para el ejercicio 2025.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Instituto Vasco de Finanzas dará cuenta a la Comisión de Hacienda y Presupuestos del Parlamento Vasco de las operaciones realizadas con cargo a las dotaciones del fondo Indartuz, en el plazo de tres meses desde que se produzcan, y publicará una memoria anual sobre la gestión del fondo.",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

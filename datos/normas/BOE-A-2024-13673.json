@@ -99,5 +99,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En las disposiciones adicionales de la ley se prevén las actuaciones que han de seguirse para el caso de que sea preciso ejecutar obras no previstas en el Plan, derivadas de situaciones imprevisibles, se declaran de utilidad pública y urgente ocupación las obras financiadas con cargo a los créditos de inversiones que",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de La Rioja».",
+      "parrafo": 72,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La presente ley contiene el Plan Regional de Carreteras de la Comunidad Autónoma de La Rioja 2024-2032, por un importe total de 265.706.643,41 euros, cuyos resúmenes económicos y programas de inversiones figuran como anexos a esta ley.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el programa de actuaciones para la construcción, acondicionamientos, y ensanches y mejoras de la red autonómica de La Rioja, que figura como anexo I de esta ley, se recoge el cuadro de financiación que, en virtud del tipo de actuación, será llevado a cabo dentro del plazo de vigencia del Plan.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

@@ -232,5 +232,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Mandatos a la Comisión Nacional de los Mercados y la Competencia en relación con la crisis de electricidad del 28 de abril de 2025.",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado», excepto el artículo 32 que entrará en vigor el 24 de junio de 2025.",
+      "parrafo": 530,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Con efectos desde el 23 de enero de 2025 y hasta el 31 de diciembre de 2025, se aplicará un mecanismo de apoyo a la industria electrointensiva consistente en una reducción en la factura eléctrica del 80 por ciento del coste correspondiente a los peajes de acceso a las redes de transporte y distribución de electricidad",
+      "parrafo": 316,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses tras la entrada en vigor de este real decreto-ley la Comisión Nacional de los Mercados y la Competencia elaborará un informe de seguimiento del cumplimiento de las obligaciones de control de tensión por parte de todos los sujetos del sector obligados a las mismas.",
+      "parrafo": 133,
+      "truncada": false
+    }
   }
 }

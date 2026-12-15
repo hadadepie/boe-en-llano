@@ -143,5 +143,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Reglamento de la Abogacía General del Estado, cuyo texto se inserta a continuación de este real decreto.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando en los procesos civiles se solicite la suspensión del curso de los autos para elevar consulta a la Dirección General de lo Contencioso, los Abogados del Estado la formularán en el plazo de cinco días desde la notificación de la resolución judicial en que aquélla se acuerde.",
+      "parrafo": 718,
+      "truncada": false
+    }
   }
 }

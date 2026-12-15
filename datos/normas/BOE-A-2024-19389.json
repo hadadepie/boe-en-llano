@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El currículo de formación objeto de esta orden ministerial será de aplicación al alumnado que ingrese a partir del inicio del curso académico 2024/2025.",
+      "parrafo": 835,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 841,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«2. En caso del alumnado que ingrese por acceso directo con titulación universitaria previa y por promoción profesional, deberá superar el proceso de formación en un plazo máximo de tres cursos académicos, excepto cuando no supere por segunda vez, la materia de instrucción y adiestramiento o de formación física",
+      "parrafo": 228,
+      "truncada": true
+    }
   }
 }

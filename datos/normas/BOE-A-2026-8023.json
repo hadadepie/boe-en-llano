@@ -174,5 +174,27 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A del presente anexo, así como el código de ensayo del ruido específico de la máquina establecido en la parte B. Los códigos de ensayo del ruido de la parte B tienen por objeto completar las especificaciones establecidas en la parte A teniendo en cuenta las características de las diferentes categorías de máquinas.",
+      "parrafo": 109,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 30 de mayo de 2026, salvo por lo indicado en el siguiente párrafo.",
+      "parrafo": 1111,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Un ventilador que pueda funcionar a velocidad continua variable se someterá a ensayo bien según el punto 1.1, letra b), o bien con la velocidad a un 70 % como mínimo de la velocidad máxima.",
+      "parrafo": 130,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de cinco días hábiles desde la remisión de la solicitud a los grupos de trabajo correspondientes de la Conferencia Sectorial de Industria y PYME, el Ministerio de Industria y Turismo informará a la Oficina de Enlace Única sobre el resultado de la solicitud, indicando, en su caso, las autoridades de",
+      "parrafo": 93,
+      "truncada": true
+    }
   }
 }

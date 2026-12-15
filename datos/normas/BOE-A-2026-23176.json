@@ -158,5 +158,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto desarrollar el régimen jurídico de la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave, de conformidad con lo previsto en los artículos 190 a 192 del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto se aplicará a todos los regímenes del sistema de la Seguridad Social, sin más particularidades que las que expresamente se indican.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los dos meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 238,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las personas trabajadoras contratadas a tiempo parcial tendrán derecho a esta prestación siempre que reduzcan su jornada en, al menos, un 50 por ciento, reconociéndose la prestación en proporción al porcentaje de reducción que experimente la jornada de trabajo que disfruten las personas trabajadoras.",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se tendrá derecho a la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave a partir del mismo día en el que dé comienzo la reducción de jornada correspondiente siempre que la solicitud se formule en el plazo de tres meses desde la fecha en que se produjo dicha reducción.",
+      "parrafo": 134,
+      "truncada": false
+    }
   }
 }

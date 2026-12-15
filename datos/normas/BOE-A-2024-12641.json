@@ -120,5 +120,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este Decreto-ley tiene por objeto establecer medidas extraordinarias y urgentes de apoyo al sector agrario afectado gravemente por la situación de sequía y se adoptan otras medidas urgentes de carácter económico y administrativo.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las personas beneficiarias deben cumplir los requisitos para obtener la condición de beneficiario establecidos en el artículo 13 de la Ley 38/2003, de 17 de noviembre, general de subvenciones, y los que se indican en los apartados siguientes.",
+      "parrafo": 100,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este Decreto-ley entra en vigor el mismo día de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 196,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– Explotaciones agrarias que hayan declarado daños por conejo en el marco de la emergencia cinegética declarada por Resolución ACC/1016/2023, de 23 de marzo, son consideradas áreas de afectación muy grave y el importe de la ayuda es del 80 % del importe total justificado, con un máximo de 960 euros/hectárea.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta ayuda se otorga en un pago único y el criterio de otorgamiento de las ayudas es la presentación dentro del plazo de la solicitud, siempre y cuando se cumplan los requisitos para ser persona beneficiaria.",
+      "parrafo": 118,
+      "truncada": false
+    }
   }
 }

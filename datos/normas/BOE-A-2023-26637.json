@@ -123,5 +123,32 @@
       "duracion": "título: «incendio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es objeto de la presente ley ordenar la actividad de prevención y extinción de incendios y salvamento en la Comunidad Autónoma de Euskadi, así como regular los servicios de tal naturaleza de las administraciones públicas vascas y las singularidades del régimen estatutario de su personal.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Es objeto de la presente ley ordenar la actividad de prevención y extinción de incendios y salvamento en la Comunidad Autónoma de Euskadi, así como regular los servicios de tal naturaleza de las administraciones públicas vascas y las singularidades del régimen estatutario de su personal.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 325,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En caso de realizar convocatorias de sargento que incluyan el turno libre, el 75 % de las plazas convocadas quedarán reservadas para promoción interna, garantizando al menos una plaza para turno libre.",
+      "parrafo": 219,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Impulsar el desarrollo de unos estándares mínimos de calidad y la utilización, en los servicios, de equipos y materiales que puedan ser intercambiables, así como establecer, en el plazo de dos años, tanto un modelo estadístico común sobre intervenciones como un parte unificado de actuación a través de la Comisión",
+      "parrafo": 115,
+      "truncada": true
+    }
   }
 }

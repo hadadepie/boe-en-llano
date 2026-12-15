@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se autoriza la firma por medios electrónicos.",
+      "parrafo": 236,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El capital de clase A de la Sociedad asciende a 2.600.000.000 francos suizos abonados hasta la cantidad de 520 millones de francos suizos (20%).",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La compra de acciones ofrecidas por los accionistas conforme a los principios expuestos deberá efectuarse en un plazo máximo de 270 días naturales desde la Junta General ordinaria en la que se aprueben las cuentas auditadas del año natural anterior, en el bien entendido de que la Sociedad podrá aplazar el pago del",
+      "parrafo": 125,
+      "truncada": true
+    }
   }
 }

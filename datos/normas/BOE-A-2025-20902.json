@@ -118,5 +118,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es transporte escolar o de menores el que, efectuado de forma habitual, tiene por objeto el traslado de alumnos en expediciones con origen y/o destino en centros de enseñanza o guarderías, siempre que la edad de al menos un tercio de los alumnos transportados sea inferior a dieciséis años al comienzo del curso escolar,",
+      "parrafo": 289,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 559,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se sancionarán con apercibimiento o multa de hasta 200 euros las infracciones previstas en los apartados 17, 18, 19, 20 bis, 21, 22 y 23 del artículo 106.",
+      "parrafo": 480,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Carecer de autorización preceptiva, siempre que la misma se hubiese solicitado y se acredite el cumplimiento de todos los requisitos para su otorgamiento en el plazo de 15 días desde la notificación de la incoación del expediente sancionador.",
+      "parrafo": 459,
+      "truncada": false
+    }
   }
 }

@@ -120,5 +120,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta norma tiene por objeto recoger las previsiones necesarias para completar la normativa europea en cuanto al régimen de constitución, devolución y ejecución de las garantías que deben depositarse al solicitar los certificados de importación y exportación de productos agroalimentarios.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que el importe garantizado sea inferior a 500 euros conforme con el artículo 19.2 el citado Reglamento Delegado.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dentro de los sesenta días naturales siguientes a partir de la fecha de expiración del periodo de validez del certificado, en relación con la obligación de despacho a libre práctica.",
+      "parrafo": 48,
+      "truncada": false
+    }
   }
 }

@@ -95,5 +95,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los perfiles de ingreso y egreso del alumnado del Curso de Altos Estudios de Inteligencia de la Defensa, cuyo texto se inserta a continuación.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Estos perfiles serán de aplicación tanto al personal del Ministerio de Defensa y Ministerio del Interior, como al personal de otros ámbitos de las Administraciones Públicas y de la sociedad que realicen el CAEID.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los perfiles aprobados en esta orden ministerial, serán de aplicación en los cursos de Altos Estudios de Inteligencia de la Defensa que se convoquen a partir del año académico 2024-2025, inclusive.",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

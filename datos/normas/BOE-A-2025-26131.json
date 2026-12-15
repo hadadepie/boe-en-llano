@@ -112,5 +112,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente acuerdo Internacional Administrativo tiene por objeto regular la financiación por parte del Ministerio de Ciencia, Innovación y Universidades de las ayudas otorgadas por el IUE a las personas seleccionadas que inicien sus estudios de doctorado en el IUE a partir del curso académico 2025-2026, conforme a lo",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor en el momento de la firma por ambas partes y tendrá una duración inicial de cinco años.",
+      "parrafo": 69,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Importe mensual de la ayuda: 1.620 euros al mes (para el año 2025).",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los candidatos deberán solicitar directamente su admisión en el Programa de Doctorado a través de la plataforma electrónica del IUE, dentro del plazo establecido cada año por el IUE.",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

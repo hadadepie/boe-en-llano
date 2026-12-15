@@ -139,5 +139,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "− El Programa de Fomento del Empleo Agrario, regulado mediante el Real Decreto 939/1997, de 20 de junio, que tiene por objeto subvencionar proyectos de interés general y social a ejecutar por las distintas Administraciones públicas, por sí mismas o en régimen de adjudicación, subvencionándose la contratación de",
+      "parrafo": 264,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En cuanto al grado de avance que se ha producido en el último año, del total de veintisiete medidas que estructuran la Estrategia Española de Apoyo Activo al Empleo 2021-2024, el 59 % se encuentra en una fase muy avanzada de ejecución, como cabría esperar en el último año de la estrategia (dieciséis de las veintisiete",
+      "parrafo": 153,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Estas prioridades se han identificado a partir del diagnóstico sobre el grado de integración de la perspectiva de género en los servicios y programas comunes de políticas activas de empleo y son las siguientes:",
+      "parrafo": 815,
+      "truncada": false
+    }
   }
 }

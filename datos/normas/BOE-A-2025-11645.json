@@ -93,5 +93,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea el colegio profesional denominado Euskadiko Ingurumen Zientzietako Tituludunen Elkargo Profesionala-Colegio Profesional de Personas Tituladas en Ciencias Ambientales de Euskadi como corporación de derecho público y con personalidad jurídica propia.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Podrán integrarse de forma voluntaria en el colegio profesional Euskadiko Ingurumen Zientzietako Tituludunen Elkargo Profesionala-Colegio Profesional de Personas Tituladas en Ciencias Ambientales de Euskadi las personas profesionales que lo soliciten y que se encuentren en posesión de alguno de los siguientes títulos",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión Gestora, en el plazo de tres meses a partir de la publicación de los estatutos colegiales, abrirá un período de colegiación, para posibilitar a todos y todas las profesionales que reúnan los requisitos establecidos en la presente ley la incorporación al colegio profesional Euskadiko Ingurumen Zientzietako",
+      "parrafo": 33,
+      "truncada": true
+    }
   }
 }

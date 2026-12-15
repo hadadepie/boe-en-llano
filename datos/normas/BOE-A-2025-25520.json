@@ -132,5 +132,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es regular, para su gestión a través de las comunidades autónomas y ciudades de Ceuta y Melilla, la línea de avales a que se refiere el artículo 76.1 del Real Decreto-ley 1/2025, de 28 de enero, por el que se aprueban medidas urgentes en materia económica, de transporte, de Seguridad",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las personas arrendadoras de las viviendas, respecto las rentas y los suministros impagados, los daños sufridos en ellas y el importe de las primas pagadas en los seguros concertados en su garantía.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Consejo de ministros, en el plazo máximo de un mes desde la publicación de este real decreto, adoptará un acuerdo por el que se determine el importe máximo para atender a esta cobertura en los años 2026, 2027 y 2028.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

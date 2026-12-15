@@ -112,5 +112,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Vistas las disposiciones del Convenio, en particular el artículo 19 por el que se crea el Tribunal Europeo de Derechos Humanos (en lo sucesivo «el Tribunal»);",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Protocolo entrará en vigor el primer día del mes siguiente al cumplimiento de un plazo de tres meses después de la fecha en que diez Altas Partes Contratantes del Convenio hayan expresado su consentimiento en quedar vinculadas por el Protocolo con arreglo a las disposiciones del artículo 7.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El presente Protocolo entrará en vigor el primer día del mes siguiente al cumplimiento de un plazo de tres meses después de la fecha en que diez Altas Partes Contratantes del Convenio hayan expresado su consentimiento en quedar vinculadas por el Protocolo con arreglo a las disposiciones del artículo 7.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

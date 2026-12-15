@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención, con carácter excepcional y por razones de interés público, de tipo social y económico, al Ayuntamiento de Pasaia (Guipúzcoa) para la realización de actuaciones en «Casa Ciriza» de mejora de accesibilidad y ahorro de consumo energético,",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El Ayuntamiento de Pasaia (Guipúzcoa) es la entidad beneficiaria de la subvención.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 90,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de trecientos mil euros (300.000 €), sin perjuicio de que la entidad beneficiaria pueda cofinanciar parte de la actividad subvencionada con sus propios recursos.",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria presentará una solicitud en el plazo de quince días hábiles desde la entrada en vigor de este real decreto, a través de la sede electrónica asociada del Ministerio de Transportes y Movilidad Sostenible.",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

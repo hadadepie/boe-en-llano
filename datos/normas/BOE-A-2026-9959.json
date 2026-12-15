@@ -155,5 +155,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la distribución del importe obtenido por la recaudación del Impuesto sobre actividades de juego correspondiente a las apuestas mutuas deportivas referidas en el artículo 48.11 y en la disposición adicional tercera de la Ley 13/2011, de 27 de mayo, de regulación del",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de julio de 2026.",
+      "parrafo": 91,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El 49,95 % para las diputaciones provinciales, a través de las respectivas comunidades autónomas.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias deberán presentar la solicitud de subvención en el plazo máximo de quince días hábiles para el ejercicio correspondiente desde la publicación de la citada resolución.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

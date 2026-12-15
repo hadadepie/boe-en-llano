@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Modificación del Decreto 1675/1972, de 26 de junio, por el que se aprueban las tarifas a aplicar por el uso de la red de ayudas a la navegación aérea (Eurocontrol).",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», si bien sus efectos se producirán desde el día 1 de enero de 2024, de conformidad con lo determinado en las Decisiones números 23/176 y 23/177 adoptadas por la Comisión Ampliada de Eurocontrol el día 28 de noviembre de",
+      "parrafo": 174,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "FIR/UIR Barcelona: 62,73 euros.",
+      "parrafo": 13,
+      "truncada": false
+    }
   }
 }

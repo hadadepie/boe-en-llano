@@ -139,5 +139,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden es:",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los espacios marinos protegidos Red Natura 2000 objeto de esta norma se encuentran localizados en aguas de soberanía o jurisdicción española y comprenden la totalidad del espacio marino, incluido el lecho, el subsuelo, la columna de agua y la columna de aire suprayacente, así como los recursos naturales existentes",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 171,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de su aprobación formal por la Comisión Europea como LIC mediante su inclusión en las correspondientes listas biogeográficas de Lugares de Importancia Comunitaria, los espacios LIC referidos en el artículo 3 serán declarados por la Administración General del Estado como Zona Especial de Conservación (ZEC)",
+      "parrafo": 102,
+      "truncada": true
+    }
   }
 }

@@ -104,5 +104,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El plazo de ejecución de las actuaciones subvencionables objeto de este real decreto será el comprendido entre el 1 de junio de 2023 y el 31 de diciembre de 2025.»",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«1. Este real decreto tiene por objeto regular la concesión directa a la Comunidad Autónoma de Canarias de una subvención por importe de 25.625.000 euros, con carácter excepcional y por razones de interés público, social y económico, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "«2. El período de justificación finalizará en el plazo de tres meses desde la finalización del plazo para la realización de las actividades contempladas en el artículo 4, salvo para las subvenciones contempladas en la letra b) del citado artículo, en las que el régimen de justificación finalizará el 30 de septiembre de",
+      "parrafo": 34,
+      "truncada": true
+    }
   }
 }

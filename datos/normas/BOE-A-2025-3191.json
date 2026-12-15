@@ -119,5 +119,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene como objeto crear la Orden del Mérito a la Seguridad del Ministerio del Interior como condecoración civil que podrá concederse a personas físicas o jurídicas y a entidades sin personalidad jurídica de nacionalidad española o extranjera.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 90,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Frente a este acuerdo, la persona interesada dispondrá de un plazo de diez días para formular las alegaciones o proponer las pruebas que estime oportunas.",
+      "parrafo": 70,
+      "truncada": false
+    }
   }
 }

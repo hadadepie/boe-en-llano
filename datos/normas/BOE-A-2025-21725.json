@@ -304,5 +304,27 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los préstamos participativos tienen por objeto financiar proyectos viables, con potencial de crecimiento y sostenibles.",
+      "parrafo": 340,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 376,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Este tramo supondrá un porcentaje no superior al 30% del nominal del préstamo, y operará como garantía de repago de la operación, de forma que solo se eximirá al receptor de su devolución una vez satisfechos todos los importes de principal e intereses del tramo reembolsable que estuvieren pendientes.",
+      "parrafo": 151,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los referidos plazos de ejecución podrán ampliarse hasta el 31 de mayo de 2026, quedando fijado, en todo caso, el plazo máximo de justificación en el 30 de junio de 2026, en ambos casos, con independencia de los plazos establecidos en la mencionada Orden ICT/1363/2022, de 22 de diciembre, y en la resolución de",
+      "parrafo": 190,
+      "truncada": true
+    }
   }
 }

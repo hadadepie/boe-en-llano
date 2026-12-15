@@ -203,5 +203,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la regulación del juego, en sus distintas modalidades y denominaciones, en el ámbito territorial de la Comunidad Autónoma de Galicia, con la finalidad de garantizar la protección del orden público, la lucha contra el fraude, la prevención de conductas adictivas, la protección de los",
+      "parrafo": 58,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La totalidad de los juegos incluidos en el Catálogo de juegos de la Comunidad Autónoma de Galicia.",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los tres meses de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 722,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "2.º Que las cantidades jugadas y los premios otorgados no sobrepasen los 300 euros por sesión.",
+      "parrafo": 72,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El órgano autonómico de dirección competente en materia de juego dictará resolución de inscripción en el Registro de personas excluidas de acceso al juego de Galicia en el plazo máximo de quince días desde el inicio del correspondiente procedimiento.",
+      "parrafo": 147,
+      "truncada": false
+    }
   }
 }

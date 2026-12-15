@@ -177,5 +177,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En relación con el párrafo tercero del artículo quinto de esta ley se declaran expresamente de aplicación a la navegación aérea militar los artículos once, diecisiete, treinta y cuatro a treinta y ocho, cuarenta y cinco, cuarenta y seis, cincuenta y dos a cincuenta y ocho, sesenta y uno, ciento treinta y cuatro y",
+      "parrafo": 202,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo dispuesto en la disposición adicional vigésima de la Ley 21/2003, de 7 de julio, en la redacción dada por esta ley, que será aplicable al establecimiento de las tarifas para ayudas a la",
+      "parrafo": 550,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "\"q\", es la cuantía unitaria de 0,50 € por franja horaria asignada y 0,25 € por horario facilitado.",
+      "parrafo": 429,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El informe deberá emitirse en el plazo máximo de cuatro meses prorrogable por el órgano informante por otros dos, transcurrido el cual sin haberse adoptado expresamente se entenderá que reviste carácter desfavorable.",
+      "parrafo": 90,
+      "truncada": false
+    }
   }
 }

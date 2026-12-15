@@ -216,5 +216,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular el Plan Estatal de Vivienda 2026-2030 (en adelante el Plan) en lo que se refiere a los instrumentos de financiación y ayudas a implementar por las administraciones autonómicas y las ciudades de Ceuta y Melilla para favorecer el acceso a la vivienda, promovido por el Estado,",
+      "parrafo": 164,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "En este Plan se determina para cada una de las ayudas de las líneas de financiación referidas en el artículo 3 las personas beneficiarias de las subvenciones.",
+      "parrafo": 227,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 1095,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Plan pone a disposición de las comunidades autónomas y las ciudades de Ceuta y Melilla el 40 % de su dotación económica total para incrementar la oferta de vivienda pública, protegida y asequible, destinadas mayoritariamente al alquiler.",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La formalización habrá de producirse en el plazo máximo de doce meses desde la recepción de la ayuda y la inscripción en el registro de la propiedad en el plazo máximo de nueve meses desde dicha formalización.",
+      "parrafo": 299,
+      "truncada": false
+    }
   }
 }

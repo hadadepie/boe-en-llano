@@ -122,5 +122,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El acogimiento familiar, cualquiera que sea su modalidad, podrá tener lugar en la propia familia extensa del menor o en familia ajena, pudiendo en este último caso ser especializado y, si así se determina, profesionalizado.",
+      "parrafo": 628,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 915,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El derecho a remuneración por el desempeño de una función tutelar o medida de apoyo, así como la cuantía y forma de percibirla, podrán ser establecidos, siempre que el patrimonio del menor o persona con discapacidad lo permita y sin exceder del veinte por ciento de su rendimiento líquido, en la delación voluntaria.",
+      "parrafo": 340,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad dará conocimiento de la situación al Ministerio Fiscal en el plazo de cuarenta y ocho horas.",
+      "parrafo": 213,
+      "truncada": false
+    }
   }
 }

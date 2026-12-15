@@ -110,5 +110,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto regular en la Comunidad Autónoma de Canarias la creación, desarrollo, seguimiento, evaluación y financiación de las universidades populares como proyectos formativos y culturales de carácter municipal de desarrollo específico de la normativa en materia de educación y formación",
+      "parrafo": 57,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley tiene por objeto regular en la Comunidad Autónoma de Canarias la creación, desarrollo, seguimiento, evaluación y financiación de las universidades populares como proyectos formativos y culturales de carácter municipal de desarrollo específico de la normativa en materia de educación y formación",
+      "parrafo": 57,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 145,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En la memoria anual se seguirán las pautas generales establecidas por el propio ayuntamiento, incorporando, en todo caso, datos de la oferta educativa y de los participantes, así como la acción desarrollada a partir del año siguiente a su constitución.",
+      "parrafo": 106,
+      "truncada": false
+    }
   }
 }

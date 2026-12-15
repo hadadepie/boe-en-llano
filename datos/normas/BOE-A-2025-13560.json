@@ -111,5 +111,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es objeto de esta ley garantizar el derecho de las personas a acceder a unos cuidados paliativos (básicos o avanzados) de calidad cuando sean necesarios, asegurando el respeto a su dignidad, autonomía e intimidad.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley es de aplicación a todas aquellas personas que presenten una enfermedad incurable avanzada y que deban tomar decisiones relacionadas con dicho proceso, bien sea en el domicilio o en un centro sanitario o social, público o privado, en el ámbito territorial de La Rioja.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de La Rioja».",
+      "parrafo": 165,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Infracciones leves, hasta 3.000 euros.",
+      "parrafo": 151,
+      "truncada": false
+    }
   }
 }

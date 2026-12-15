@@ -228,5 +228,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto-ley tiene por objeto la adopción de medidas urgentes de respuesta para la atención a las víctimas ante los daños sufridos por el accidente ferroviario de Adamuz (Córdoba), en la línea 14-010 Madrid-Puerta de Atocha Almudena Grandes-Sevilla-Santa Justa, de la Red Ferroviaria de Interés General,",
+      "parrafo": 60,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto-ley tiene por objeto la adopción de medidas urgentes de respuesta para la atención a las víctimas ante los daños sufridos por el accidente ferroviario de Adamuz (Córdoba), en la línea 14-010 Madrid-Puerta de Atocha Almudena Grandes-Sevilla-Santa Justa, de la Red Ferroviaria de Interés General,",
+      "parrafo": 60,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 153,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Por fallecimiento: la cantidad de 72.121,46 euros por persona fallecida.",
+      "parrafo": 75,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes de ayudas se presentarán en el plazo de tres meses, contados a partir de la publicación de la resolución del titular de la Secretaría de Estado de Transportes y Movilidad Sostenible.",
+      "parrafo": 107,
+      "truncada": false
+    }
   }
 }

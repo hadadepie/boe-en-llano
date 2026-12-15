@@ -134,5 +134,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta circular tiene por objeto regular el procedimiento y las condiciones de acceso y conexión de terceros a las instalaciones de transporte y distribución del sistema gasista, incluyendo el contenido de las solicitudes, contratos y permisos, los procedimientos de cálculo y asignación de capacidad, los criterios",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Quedan incluidas en el ámbito de aplicación de esta circular las instalaciones sujetas al acceso de terceros conforme con lo dispuesto en el artículo 60 de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La circular entrará en vigor el 1 de julio de 2025, excepto:",
+      "parrafo": 654,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La suspensión de los servicios de acceso afectará a todos los servicios de acceso contratados por el usuario (suspensión total) siempre que las cantidades adeudadas por el usuario superen los 500.000 euros, sumando las cantidades adeudadas y no cubiertas por las garantías para la contratación de capacidad de",
+      "parrafo": 534,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Si ante el requerimiento de nuevas garantías tras una ejecución de las mismas, el sujeto no regulariza su situación en un plazo máximo de diez días hábiles, tendrá lugar la suspensión total de los servicios de acceso contratados por el usuario, siendo de aplicación el apartado 7 del artículo anterior.",
+      "parrafo": 550,
+      "truncada": false
+    }
   }
 }

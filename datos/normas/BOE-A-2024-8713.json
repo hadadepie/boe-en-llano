@@ -161,5 +161,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto establecer las condiciones, el plazo y las normas de procedimiento para la suscripción del convenio especial previsto en el apartado 8 de la disposición adicional quincuagésima segunda del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de esta orden se extiende a las personas que, con anterioridad a las fechas indicadas en el apartado 2 de este artículo, hubieran realizado las prácticas formativas que se determinan en el apartado 1 de la disposición adicional quincuagésima segunda del texto refundido de la Ley General de la",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El convenio especial regulado en esta orden surtirá efectos a partir del mes siguiente al de su suscripción, en el que se abonará la totalidad de su importe o el primero de sus pagos, conforme a lo indicado en el artículo 6.3.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "2.º Solicitar la suscripción del convenio especial dentro del plazo de dos años, a contar desde la fecha de entrada en vigor de esta orden, a través del Registro electrónico de las entidades gestoras y servicios comunes de la Seguridad Social adscritos a la Secretaría de Estado de la Seguridad Social y Pensiones o, en",
+      "parrafo": 34,
+      "truncada": true
+    }
   }
 }

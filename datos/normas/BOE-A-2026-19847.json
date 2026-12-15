@@ -92,5 +92,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea el distintivo de participación en el Plan Especial de Seguridad de la visita de Su Santidad el Papa León XIV a España en 2026, sin que su otorgamiento pueda generar derecho económico alguno.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El distintivo de participación en el Plan Especial de Seguridad de la visita de Su Santidad el Papa León XIV a España en 2026 se concederá a los miembros de las Fuerzas y Cuerpos de Seguridad del Estado, de la Policía de la Generalitat de Catalunya-Mossos d'Esquadra- y del Cuerpo General de la Policía Canaria que hayan",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Estos listados deberán tener entrada en dicho organismo en el plazo de tres meses desde la publicación de esta orden.",
+      "parrafo": 18,
+      "truncada": false
+    }
   }
 }

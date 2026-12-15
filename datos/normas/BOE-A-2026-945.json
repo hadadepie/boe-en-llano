@@ -261,5 +261,27 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Decreto-ley 9/2023, de 21 de noviembre, por el que se modifica la Ley 13/2007, de 26 de noviembre, de medidas de prevención y protección integral contra la violencia de género y se regula la prestación económica a los hijos e hijas menores de edad de mujeres víctimas mortales como consecuencia de",
+      "parrafo": 97,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el 1 de enero de 2026, excepto lo siguiente:",
+      "parrafo": 1872,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En la Unión Europea se prevé que el PIB repunte un 1,1% en 2026, sostenido por el gasto en infraestructuras y defensa, mientras que la inflación convergería hacia tasas cercanas al 2%.",
+      "parrafo": 103,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El citado informe deberá emitirse en el plazo de cinco días, de conformidad con el procedimiento que se establezca por ambas Consejerías.",
+      "parrafo": 780,
+      "truncada": false
+    }
   }
 }

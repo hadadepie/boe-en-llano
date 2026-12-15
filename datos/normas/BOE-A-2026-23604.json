@@ -2128,5 +2128,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Protección a las situaciones familiares en que exista una sola persona progenitora",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Familia formada por una sola persona progenitora y uno o más descendientes menores de edad sobre los que tenga la guarda y custodia.",
+      "parrafo": 91,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Una vez obtenido el reconocimiento y expedido el correspondiente título, este surtirá efectos desde la fecha de presentación de la solicitud hasta la finalización de su vigencia.",
+      "parrafo": 139,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Ser personas en estado civil de soltería y menores de veintiún años o ser personas con un grado de discapacidad igual o superior al treinta y tres por ciento o estar incapacitadas para trabajar, cualquiera que fuera su edad.",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las personas que formen parte de unidades familiares a las que se haya reconocido la condición prevista en el presente artículo están obligadas a comunicar, en el plazo máximo de tres meses, cualquier variación que se produzca en la unidad familiar, siempre que deba ser tenida en cuenta a efectos de modificación o",
+      "parrafo": 141,
+      "truncada": true
+    }
   }
 }

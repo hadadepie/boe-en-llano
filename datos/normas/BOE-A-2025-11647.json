@@ -138,5 +138,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la protección, ordenación y gestión integrada del litoral de la Comunitat Valenciana, en el marco de las competencias asumidas por el Estatuto de Autonomía.",
+      "parrafo": 163,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de esta ley viene constituido por el litoral de la Comunitat Valenciana, entendido como la franja geográfica de anchura variable, en la que se produce la transición entre los sistemas terrestre y marino, con interacción de la naturaleza y las actividades humanas.",
+      "parrafo": 174,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor a los veinte días naturales de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 674,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que el suelo predominante de la franja de 100 m colindante con el dominio público en el tramo de playa en cuestión sea suelo clasificado como urbano y se encuentre urbanizado o bien consolidado por la edificación en un porcentaje superior al 50 % de los espacios aptos para ello.",
+      "parrafo": 321,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El transcurso del plazo máximo de seis meses para resolver y notificar las autorizaciones reguladas en el apartado primero, dará lugar al silencio negativo.",
+      "parrafo": 390,
+      "truncada": false
+    }
   }
 }

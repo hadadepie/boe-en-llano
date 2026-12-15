@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional, de una subvención al Obispado de Plasencia, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El Obispado de Plasencia, como entidad beneficiaria de esta subvención, destinará los fondos recibidos a atender los gastos derivados del mantenimiento de la comunidad religiosa de padres paulinos ubicada en el monasterio de San Jerónimo de Yuste.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 71,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de setenta mil euros (70.000 €).",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La presentación de la justificación de los gastos se realizará, como máximo, en el plazo de quince días desde la notificación de la resolución de concesión de la subvención.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

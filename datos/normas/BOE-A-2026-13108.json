@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Mediante la presente orden se crea el Comité de Integridad del Ministerio de Hacienda (en adelante, el Comité) y se determinan su composición y funciones, así como su régimen de funcionamiento, de acuerdo con lo dispuesto en la sección tercera del capítulo II del título preliminar de la Ley 40/2015, de 1 de octubre, de",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La actuación de los órganos regulados en la presente orden se entiende sin perjuicio de las competencias que corresponden a la Agencia Estatal de Administración Tributaria, con lo que la orden solo se aplicará a la Agencia Estatal de Administración Tributaria en cuanto sea compatible con su normativa específica.",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 95,
+      "truncada": false
+    }
   }
 }

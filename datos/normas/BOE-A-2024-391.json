@@ -129,5 +129,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto establece los términos y reglas para el cómputo de los periodos trabajados en organizaciones internacionales intergubernamentales a efectos de reconocer y calcular las pensiones contributivas del sistema español de la Seguridad Social derivadas de contingencias comunes.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto será de aplicación a las personas que coticen o hayan cotizado a cualquiera de los regímenes del sistema español de la Seguridad Social y trabajen o hayan trabajado en España o en el territorio de cualquier otro Estado miembro de la Unión Europea, al servicio de una o varias organizaciones",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 99,
+      "truncada": false
+    }
   }
 }

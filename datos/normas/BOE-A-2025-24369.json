@@ -144,5 +144,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto:",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Regular la utilización de medios electrónicos, informáticos y telemáticos para la interposición de reclamaciones económico-administrativas, reclamaciones sobre actuaciones u omisiones de los particulares en materia tributaria, recursos de alzada ordinarios, recursos de anulación, recursos extraordinarios de revisión,",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 15 de enero de 2026. La norma también será publicada en la sede electrónica asociada de los Tribunales Económico-Administrativos.",
+      "parrafo": 78,
+      "truncada": false
+    }
   }
 }

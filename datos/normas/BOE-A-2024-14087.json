@@ -128,5 +128,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 292/2018, de 18 de mayo, por el que se regula el procedimiento de acceso y el régimen de prestación de la formación profesional marítima y sanitaria del Instituto Social de la Marina.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 83,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A la entrada en vigor de este real decreto, las personas interesadas que hubieran presentado solicitudes de tipo genérico conforme a la normativa anterior, que se encuentren vigentes, dispondrán de un plazo de seis meses para reconvertir las mismas en solicitudes para cursos específicos ofertados en el plan de",
+      "parrafo": 81,
+      "truncada": true
+    }
   }
 }

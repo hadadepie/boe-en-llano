@@ -121,5 +121,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto regular la asignación de las materias optativas en Educación Secundaria Obligatoria y en Bachillerato a las especialidades de los cuerpos de catedráticos de enseñanza secundaria y de profesores de enseñanza secundaria.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Lo dispuesto en esta orden será de aplicación en los centros pertenecientes al ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

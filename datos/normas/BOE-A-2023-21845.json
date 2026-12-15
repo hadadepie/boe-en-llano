@@ -164,5 +164,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente reglamento tiene por objeto el desarrollo de las disposiciones contenidas en la Ley Orgánica 11/2021, de 28 de diciembre, de lucha contra el dopaje en el deporte, referentes a las autorizaciones de uso terapéutico, el control del dopaje, el Comité Sancionador Antidopaje, así como al procedimiento para la",
+      "parrafo": 59,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este reglamento será de aplicación a las personas deportistas, personas y entidades comprendidos en el artículo 3 de la Ley Orgánica 11/2021, de 28 de diciembre.",
+      "parrafo": 61,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La falta de resolución y notificación una vez transcurrido el plazo de treinta días desde la presentación de una solicitud de concesión o reconocimiento de una AUT en la forma y con los requisitos previstos en el anexo II de la Convención Internacional contra el Dopaje en el Deporte, se entenderá como una desestimación",
+      "parrafo": 112,
+      "truncada": true
+    }
   }
 }

@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las ayudas reguladas en el artículo 3 del Real Decreto-ley 9/2026, de 14 de abril, de medidas urgentes en materia de transporte, y en el artículo 28 del Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio, están",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden surtirá efectos el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La ayuda está sujeta al régimen previsto en el punto 66(d) del METSAF basado en los costes adicionales del combustible efectivamente soportados, con el límite del 70 por ciento de los costes adicionales soportados por un beneficiario como consecuencia de la subida de los precios del combustible.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

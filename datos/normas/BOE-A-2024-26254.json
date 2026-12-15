@@ -116,5 +116,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto la promoción de la sostenibilidad medioambiental y socioeconómica de la isla de Eivissa mediante la introducción de medidas que reduzcan la afluencia turística excesiva y los riesgos, los impactos y la saturación de los espacios públicos que esta comporta.",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entra en vigor al día siguiente de haberse publicado en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 232,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para las infracciones leves, una multa de 300 a 1.000 euros.",
+      "parrafo": 173,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La comisión en el plazo de un año de más de una infracción grave, cuando así haya sido declarado por resolución firme en vía administrativa.",
+      "parrafo": 164,
+      "truncada": false
+    }
   }
 }

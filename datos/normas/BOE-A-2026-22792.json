@@ -130,5 +130,27 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la orden es aprobar los cargos unitarios del sistema gasista destinados a financiar los costes regulados no asociados al uso de las instalaciones, así como la retribución y cánones de acceso de los almacenamientos subterráneos básicos.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "De acuerdo con lo dispuesto en el apartado I.4.1.e), segundo, del anexo de la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia (CNMC), la tasa de la CNMC será del 0,140 % de la facturación correspondiente a peajes, cánones y cargos.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En este caso, el Gestor Técnico del Sistema habrá de realizar, en un plazo de veinte días hábiles desde la presentación de este informe, un nuevo análisis de conformidad según el artículo 14 de la Circular CNMC 2/2025, de 9 de abril.",
+      "parrafo": 62,
+      "truncada": false
+    }
   }
 }

@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2 y 3 del artículo 28 de",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2 y 3 del artículo 28 de",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 193,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "11.º El gasto derivado del informe realizado por un auditor o empresa de auditoría inscrita en el Registro Oficial de Auditores de Cuentas hasta un máximo de 4000 euros.",
+      "parrafo": 79,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias deberán presentar una solicitud en el plazo máximo de diez días hábiles desde la entrada en vigor de este real decreto, de acuerdo con lo dispuesto en el artículo 14.2 de la Ley 39/2015, de 1 de octubre, a través de la sede electrónica asociada del Ministerio de Igualdad, y deberá",
+      "parrafo": 116,
+      "truncada": true
+    }
   }
 }

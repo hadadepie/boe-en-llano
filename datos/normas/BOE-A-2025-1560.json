@@ -492,5 +492,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Modificación del Real Decreto-ley 34/2020, de 17 de noviembre, de medidas urgentes de apoyo a la solvencia empresarial y al sector energético, y en materia tributaria.",
+      "parrafo": 178,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los beneficiarios del sistema de ayudas serán las comunidades autónomas y entidades locales, que presten servicios de transporte público colectivo urbano o interurbano, así como los entes locales supramunicipales que agrupen varios municipios, creados por normas de rango legal y que presten servicio de transporte",
+      "parrafo": 200,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 1251,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se entenderá que existe esa titularidad real cuando estos últimos posean o controlen en último término, directa o indirectamente, un porcentaje superior al 25 % del capital o de los derechos de voto del inversor, o cuando por otros medios ejerzan el control, directo o indirecto, del inversor.»",
+      "parrafo": 182,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En dicha declaración responsable también se hará constar que el beneficiario se compromete, desde la recepción de la cuantía total de la subvención o del anticipo, a compensar en un plazo máximo de dos meses a las entidades u operadores de transporte que realicen los descuentos efectivos por la merma de ingresos que ha",
+      "parrafo": 220,
+      "truncada": true
+    }
   }
 }

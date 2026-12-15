@@ -91,5 +91,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De conformidad con lo previsto en la normativa mencionada y en el artículo 2 de la Orden HAC/1062/2026, de 7 de octubre, por la que se fijan las cantidades de las subvenciones a los gastos originados por actividades electorales para las elecciones a Cortes Generales de 29 de noviembre de 2026, el límite de los gastos",
+      "parrafo": 110,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "– Se remitirá la justificación de las anotaciones contables superiores a 1.000 euros IVA incluido (copia de la factura o documento acreditativo similar y justificante del pago en formato «pdf»), salvo para los gastos de envíos electorales, según se detalla en el punto 3.4 de la presente Instrucción.",
+      "parrafo": 70,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Considerando lo dispuesto en el artículo 133.4 de la LOREG, este adelanto deberá ingresarse en el plazo de treinta días desde la presentación ante el Tribunal de Cuentas de la contabilidad electoral, lo que debería producirse en el transcurso de cinco meses tras la celebración de las elecciones.",
+      "parrafo": 77,
+      "truncada": false
+    }
   }
 }

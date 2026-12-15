@@ -84,5 +84,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se acuerda, para el año 2023, la emisión, acuñación y puesta en circulación de monedas de colección «Castillos del Mundo».",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Moneda de 1,5 € de valor facial (Cupro-níquel).",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

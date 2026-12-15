@@ -98,5 +98,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Compromiso tiene por objeto el reconocimiento de la educación y la formación marítimas y los títulos de competencia de la gente de mar entre España y Georgia a los efectos de la aplicación del Convenio STCW.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Ambas Partes acuerdan el reconocimiento de la educación y formación marítimas, los títulos de competencia, refrendos, pruebas documentales relativos a la formación y certificados de aptitud médica de la gente de mar (en lo sucesivo denominados los «certificados») expedidos por el Gobierno de la otra Parte de",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente compromiso entrará en vigor en la fecha de su firma y permanecerá vigente por un periodo inicial de 5 (cinco) años, prorrogándose por un nuevo periodo 5 (cinco) años, a menos que alguna de las Partes notifique por escrito a la otra su intención de darlo por terminado 6 (seis) meses antes de su expiración o",
+      "parrafo": 58,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La parte expedidora comunicará su respuesta por fax o correo electrónico en el plazo de tres (3) días laborables a partir de la fecha de recepción de la solicitud.",
+      "parrafo": 23,
+      "truncada": false
+    }
   }
 }

@@ -124,5 +124,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es preciso señalar que las circulaciones ferroviarias efectuadas con vehículos históricos que realicen los trenes históricos que son objeto de esta regulación, no tendrán en ningún caso la consideración de transporte ferroviario, aun pudiendo viajar en ellos pasajeros o simplemente estar tripulados por el personal",
+      "parrafo": 85,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 1 de julio de 2026.",
+      "parrafo": 674,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La carga lectiva mínima será de 80 horas con un programa formativo compuesto por un 50 % de formación teórica y un 50 % de formación práctica.",
+      "parrafo": 242,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Fundación de los Ferrocarriles Españoles resolverá de manera motivada sobre la solicitud de catalogación del vehículo ferroviario y notificará la resolución dictada dentro de un plazo de tres meses desde la fecha de recepción de la solicitud.",
+      "parrafo": 149,
+      "truncada": false
+    }
   }
 }

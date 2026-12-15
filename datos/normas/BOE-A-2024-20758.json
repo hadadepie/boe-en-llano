@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Sociedad se establece por una duración de cincuenta años.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La modificación de este artículo entró en vigor, con carácter general y para España, el 12 de marzo de 2024, fecha en la que fue adoptada, de conformidad con lo dispuesto en la letra d) del artículo 2 del Convenio relativo a la Constitución de «EUROFIMA», hecho en Berna el 20 de octubre de 1955.",
+      "parrafo": 2,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El capital de clase A de la Sociedad asciende a 2.600 millones de francos suizos abonados hasta la cantidad de 520 millones de francos suizos (20 %).",
+      "parrafo": 25,
+      "truncada": false
+    }
   }
 }

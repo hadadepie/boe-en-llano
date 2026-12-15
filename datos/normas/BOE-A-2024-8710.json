@@ -155,5 +155,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto desarrollar la Cartera Común de Servicios del Sistema Nacional de Empleo, en la que se recogen los servicios garantizados previstos en la Ley 3/2023, de 28 de febrero, de Empleo, y los demás que pudieran prestarse en todo el territorio del Estado y por todos los servicios públicos de",
+      "parrafo": 65,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Lo dispuesto en esta norma es de aplicación a todos los servicios prestados a las personas demandantes de servicios de empleo y a las personas, empresas y demás entidades empleadoras en el ámbito competencial del Sistema Nacional de Empleo, de acuerdo con la distribución competencial prevista en los artículos 22 y 23,",
+      "parrafo": 69,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 544,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las personas demandantes de los servicios de empleo dispondrán de su evaluación derivada de su perfil individualizado en el plazo de tres meses desde la solicitud del servicio de orientación.",
+      "parrafo": 186,
+      "truncada": false
+    }
   }
 }

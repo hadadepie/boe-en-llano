@@ -132,5 +132,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el desarrollo reglamentario de la obligación empresarial de contar con un conjunto planificado de medidas y recursos para alcanzar la igualdad real y efectiva de las personas LGTBI (en adelante, «medidas planificadas»), establecida en el artículo 15.1 de la Ley 4/2023, de 28 de",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "De conformidad con lo establecido en el artículo 15.1 de la Ley 4/2023, de 28 de febrero, este reglamento se aplicará a todas aquellas empresas comprendidas en el artículo 1.2 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, que cuenten",
+      "parrafo": 38,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 94,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin perjuicio de lo anterior, la parte social de esta comisión negociadora estará válidamente integrada por aquella organización u organizaciones sindicales que respondan a la convocatoria de la empresa en el plazo de diez días hábiles, ampliables en otros diez días hábiles si ninguna respondiera en el primer periodo.",
+      "parrafo": 67,
+      "truncada": false
+    }
   }
 }

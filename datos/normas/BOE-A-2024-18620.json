@@ -136,5 +136,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 183/2004, de 30 de enero, por el que se regula la tarjeta sanitaria individual.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 268,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "5.º Se recomienda una tasa de corrección de errores “Q” (alrededor del 25 %).",
+      "parrafo": 163,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El proceso de adaptación, en cuanto a obligaciones y requisitos regulados en el presente real decreto, deberá finalizarse antes de 18 meses, incluyendo la adaptación de las tarjetas sanitarias virtuales en el Sistema Nacional de Salud (SNS), contados a partir de la entrada en vigor del mismo.",
+      "parrafo": 266,
+      "truncada": false
+    }
   }
 }

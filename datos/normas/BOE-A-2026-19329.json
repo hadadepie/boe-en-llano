@@ -138,5 +138,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La orden tiene por objeto la creación de un mercado de capacidad en el sistema eléctrico peninsular español, estableciendo los requisitos para participar como proveedor del servicio de capacidad, las condiciones de prestación del servicio, la regulación de los procedimientos de subasta, así como su régimen retributivo",
+      "parrafo": 45,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta orden resultará de aplicación a todas las personas, físicas o jurídicas que, cumpliendo con todos los requisitos y obligaciones establecidas en la misma, participen en el procedimiento de concurrencia competitiva previsto, o en el mercado secundario asociado, y que se constituyan como proveedores del servicio de",
+      "parrafo": 47,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 430,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las horas de estrés del sistema serán fijadas por parte del operador del sistema, y no podrán suponer más de un 10 % de las horas de un año natural.",
+      "parrafo": 282,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las subastas de capacidad principal contarán con un periodo de prestación del servicio de capacidad que se iniciará en un plazo máximo de cinco años desde la asignación del servicio tras la celebración de la subasta.",
+      "parrafo": 108,
+      "truncada": false
+    }
   }
 }

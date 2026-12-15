@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención con carácter excepcional, y por razones de interés público, social y económico, a las personas afectadas por la suspensión de la actividad marisquera en la ría de O Burgo (A Coruña) durante la ejecución de las obras dragado ambiental de",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Cofradía de Pescadores de A Coruña, beneficiaria de la subvención, la destinará a compensar a las mariscadoras y los mariscadores socias y socios de esa Cofradía que a 11 de febrero de 2022 estuvieran en posesión de permiso de explotación de marisqueo en vigor y resulten afectados por lo previsto en la Disposición",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de esta subvención a otorgar será de 391.172,48 euros y se atenderá con cargo al crédito 23.06.456D.481 Ayudas a los mariscadores de la ría de O Burgo, de la Prórroga para 2024 de los Presupuestos Generales del Estado vigentes en el año 2023.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución deberá notificarse en el plazo de seis meses desde la fecha de presentación de la documentación indicada en el apartado 2 de este artículo, parte de la entidad beneficiaria.",
+      "parrafo": 43,
+      "truncada": false
+    }
   }
 }

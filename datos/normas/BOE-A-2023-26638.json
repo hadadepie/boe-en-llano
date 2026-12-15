@@ -120,5 +120,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto:",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el Boletín Oficial del País Vasco.",
+      "parrafo": 1100,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Del incumplimiento de las medidas especiales y cautelares a las que se refiere esta ley, o de los requerimientos que correspondan, podrán derivarse multas coercitivas de hasta 10.000 euros, mediante resolución del mismo órgano que dictó la medida cautelar o el requerimiento que se ha incumplido.",
+      "parrafo": 932,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las medidas especiales y cautelares que tomen directamente las agentes y los agentes de la autoridad sanitaria ante la gravedad e inmediatez de un riesgo para la salud serán objeto de ratificación o revisión por la autoridad sanitaria en el plazo máximo de cinco días hábiles.",
+      "parrafo": 930,
+      "truncada": false
+    }
   }
 }

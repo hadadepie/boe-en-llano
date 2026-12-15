@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, social y económico, conforme al artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2 y 3 del artículo 28 de dicha ley,",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la Fundación Círculo para la realización de actividades de difusión e intercambio de información en el ámbito de tecnologías de equipos y sistemas para la Defensa y la Seguridad, incluyendo la organización y celebración de jornadas tecnológicas.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención regulada en este real decreto será de treinta mil (30.000) euros y se financiará con cargo a la partida presupuestaria 33.03.491M.481 prevista en la prórroga para 2025 de los Presupuestos Generales del Estado para el año 2023, que fueron aprobados por la Ley 31/2022, de 23 de diciembre.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El beneficiario, en el plazo de cinco días hábiles a partir de la entrada en vigor de este real decreto, deberá solicitar y aceptar de forma expresa e inequívoca la subvención mediante escrito dirigido a la persona titular de la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, ajustada en su",
+      "parrafo": 48,
+      "truncada": true
+    }
   }
 }

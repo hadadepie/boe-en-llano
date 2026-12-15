@@ -215,5 +215,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto la regulación de las normas y procedimientos de diligencia debida que deben aplicar los «operadores de plataforma obligados a comunicar información», así como modificar el Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria y de",
+      "parrafo": 55,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Estarán obligados a aplicar las normas y procedimientos de diligencia debida regulados en este real decreto los «operadores de plataforma obligados a comunicar información» sobre determinadas informaciones relativas a los «vendedores».",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 480,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«c) Obligación de constituir un depósito del 5 o 10 por ciento del tipo de subasta del bien o lote por el que se desea pujar conforme a lo dispuesto en el artículo 103 bis de este reglamento.",
+      "parrafo": 311,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La declaración deberá presentase en el plazo de un mes desde que se hayan producido los hechos que determinan su presentación.»",
+      "parrafo": 139,
+      "truncada": false
+    }
   }
 }

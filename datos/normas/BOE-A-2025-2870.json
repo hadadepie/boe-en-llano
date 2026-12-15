@@ -220,5 +220,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto la adopción de medidas para evitar que progresen las comunicaciones con manipulación del identificador de línea llamante o CLI.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las obligaciones establecidas en los capítulos II y III de la presente orden se aplican a los operadores que presten servicios de comunicaciones interpersonales, los prestadores de almacenamiento y reenvío de mensajes y sus respectivos revendedores en la medida en que permitan establecer comunicaciones (llamadas y",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 99,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La obligación establecida en los artículos 5.1 y 7.1 de la presente orden deberá cumplirse en el plazo máximo de tres meses desde su entrada en vigor.",
+      "parrafo": 100,
+      "truncada": false
+    }
   }
 }

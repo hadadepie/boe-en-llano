@@ -204,5 +204,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los proyectos arquitectónicos y de ingeniería a que se refiere el apartado anterior son aquellos que tienen por objeto obras de primer establecimiento, reforma, restauración, rehabilitación o gran reparación, de acuerdo con la clasificación recogida en la legislación estatal básica.",
+      "parrafo": 350,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 356,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La renta máxima del alquiler será la que se establezca para las viviendas protegidas de promoción privada de superficie equivalente incrementada en un 20 % de ese importe.",
+      "parrafo": 245,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Tal petición, si fuere formulada dentro del plazo de prescripción de la acción por responsabilidad, tendrá efectos interruptivos y la respuesta que se emita por la Administración carecerá de efectos vinculantes para el solicitante.",
+      "parrafo": 148,
+      "truncada": false
+    }
   }
 }

@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobación del Reglamento del Fondo Español de Desarrollo Sostenible (FEDES, F.C.P.J.).",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "A través del FEDES se podrán financiar operaciones, tanto de carácter público como privado, que contribuyan al desarrollo sostenible de los países menos adelantados, conforme a la clasificación de las Naciones Unidas; los países de renta baja o de renta media-baja y media, conforme a la clasificación del Comité de",
+      "parrafo": 92,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto y el reglamento que por él se aprueba entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Vocalías, todas ellas con voz y voto, y en cuya designación se atenderá al principio de presencia equilibrada de mujeres y hombres, garantizando que los miembros de cada sexo ocupen como mínimo el cuarenta por ciento de los puestos:",
+      "parrafo": 196,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de dieciocho meses desde la entrada en vigor del presente real decreto, la AECID, a través de la Dirección de Cooperación Financiera y Gerencia General del FEDES (en lo sucesivo, Gerencia General del FEDES) informará al Comité Ejecutivo del FEDES (en adelante, CEF) sobre la modificación del Código de",
+      "parrafo": 41,
+      "truncada": true
+    }
   }
 }

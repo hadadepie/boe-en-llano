@@ -108,5 +108,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden ministerial tiene por objeto establecer las normas generales reguladoras del Registro de Personal del Ministerio de Defensa (REPEMI), así como de su funcionamiento.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta orden ministerial será de aplicación a todo el personal que preste o haya prestado servicio en el Ministerio de Defensa y al personal que haya causado baja en el Ministerio de Defensa.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Orden Ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

@@ -124,5 +124,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular con carácter de bases la concesión directa, con carácter excepcional y por razones de interés público conforme a lo dispuesto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en el artículo 28.2 y 3 de dicha",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Jefatura Central de Tráfico, la Entidad Estatal Trabajo Penitenciario y Formación para el Empleo, el Instituto Nacional de las Artes Escénicas y la Música, el Instituto de la Juventud, la Agencia Estatal Consejo Superior de Investigaciones Científicas y el Consejo de Administración del Patrimonio Nacional, para el",
+      "parrafo": 80,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 172,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Circunstancias sobrevenidas, difíciles de prever en el momento de la presentación de la solicitud, que determinen variaciones no superiores a un cincuenta por ciento en las características, duración o cualquier otra obligación cuyo cumplimiento se someta a plazo en la resolución de concesión de la subvención.",
+      "parrafo": 71,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de dos meses desde la fecha de entrada en vigor de este real decreto, el resto de las entidades beneficiarias referidas en el artículo 1, deberán presentar una solicitud en la que se concreten los programas o proyectos a financiar conforme a las actuaciones y cuantías subvencionables previstas en los",
+      "parrafo": 59,
+      "truncada": true
+    }
   }
 }

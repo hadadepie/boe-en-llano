@@ -144,5 +144,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De acuerdo con lo previsto en los artículos 44 y 48 de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, esta orden tiene por objeto establecer la cuantía de las tasas por tramitación de las autorizaciones administrativas y de los documentos a que",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Prórroga de estancia de corta duración sin visado (importe base que se incrementará en 1,09 € más por cada día que se prorrogue la estancia).",
+      "parrafo": 71,
+      "truncada": false
+    }
   }
 }

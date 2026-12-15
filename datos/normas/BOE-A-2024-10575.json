@@ -138,5 +138,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto aprobar la creación de las categorías de personal estatutario en el ámbito del Instituto Nacional de Gestión Sanitaria (en adelante, INGESA) recogidas en el anexo, así como regular sus requisitos generales de acceso, sus funciones, el régimen de jornada y retribuciones, así como su",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en «Boletín Oficial del Estado».",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A los efectos de este procedimiento excepcional de acceso, los servicios prestados a partir de la fecha de obtención del título correspondiente o del título de especialista necesario para el acceso, o el desarrollo de las actividades propias de la nueva categoría o especialidad, debidamente certificados, serán",
+      "parrafo": 35,
+      "truncada": true
+    }
   }
 }

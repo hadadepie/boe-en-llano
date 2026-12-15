@@ -119,5 +119,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa para el otorgamiento de ayudas a las entidades promotoras de los proyectos ubicados en España que sean seleccionados por la Agencia Ejecutiva Europea de Clima, Infraestructuras y Medio Ambiente (en adelante, CINEA), en el marco de las subastas del Banco",
+      "parrafo": 74,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias de las ayudas reguladas en el artículo 1.2 de este real decreto, serán las entidades promotoras de los proyectos ubicados en España seleccionados por CINEA por su participación en el esquema «Subastas como servicio» del Banco Europeo del Hidrógeno, que cumplan con lo recogido en este real",
+      "parrafo": 154,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Efectos.–La presente convocatoria surtirá efectos desde el día siguiente al de la publicación de su extracto en el «Boletín Oficial del Estado».",
+      "parrafo": 374,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Conforme al artículo 13.3 bis de la Ley 38/2003, de 17 de noviembre, para subvenciones de importe superior a 30.000 euros, las personas físicas y jurídicas, distintas de las entidades de derecho público, con ánimo de lucro sujetas a la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la",
+      "parrafo": 127,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En caso de no cumplimentarse debidamente el trámite de presentación del proyecto así como su documentación complementaria, o de no reunirse alguno de los requisitos exigidos, el órgano instructor requerirá al interesado para que en el plazo de diez días a contar desde el siguiente al de recepción del requerimiento, sin",
+      "parrafo": 138,
+      "truncada": true
+    }
   }
 }

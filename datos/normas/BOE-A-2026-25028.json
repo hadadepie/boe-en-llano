@@ -99,5 +99,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de subvenciones a las universidades españolas, públicas y privadas, que participan en alianzas seleccionadas por la Comisión Europea en el marco de la convocatoria de propuestas ERASMUS-EDU-2024-EUR-UNIV, correspondiente a la iniciativa",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Fundación Universidad Francisco de Vitoria.",
+      "parrafo": 87,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 198,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "1.º) A la Fundacio per a la Universitat Oberta de Catalunya: 162.628,77 euros.",
+      "parrafo": 116,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si el formulario de solicitud o la documentación aportada no reúne los requisitos establecidos, el órgano instructor requerirá a la entidad beneficiaria para que la subsane en el plazo máximo de diez días hábiles, de acuerdo con lo que dispone el artículo 68 de la Ley 39/2015, de 1 de octubre, teniendo por desistida la",
+      "parrafo": 74,
+      "truncada": true
+    }
   }
 }

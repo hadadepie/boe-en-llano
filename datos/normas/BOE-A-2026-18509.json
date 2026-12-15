@@ -556,5 +556,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este reglamento tiene por objeto desarrollar las condiciones básicas de accesibilidad cognitiva, su exigencia y aplicación, con el fin de contribuir al ejercicio de los derechos y deberes de la ciudadanía, así como garantizar la igualdad de oportunidades y no discriminación, de todas las personas y, en especial, de las",
+      "parrafo": 110,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este reglamento surtirá efectos en todo el territorio español en los ámbitos a los que se refiere el artículo 5 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por Real Decreto Legislativo 1/2013, de 29 de noviembre.",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 2 de enero de 2027.",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El reconocimiento del grado de discapacidad igual o superior al 33 por ciento al que se refiere el párrafo primero del artículo 4.2 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, se acreditará mediante resolución, certificado o tarjeta acreditativa expedidos",
+      "parrafo": 45,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El Real Patronato sobre Discapacidad, O.A., a través del Centro Español de Accesibilidad Cognitiva, creará un grupo de trabajo técnico y especializado con el objetivo de proponer, en el plazo de tres años desde la publicación del real decreto, un catálogo de referencia con los pictogramas para la señalización",
+      "parrafo": 41,
+      "truncada": true
+    }
   }
 }

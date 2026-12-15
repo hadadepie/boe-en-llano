@@ -95,5 +95,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Común de Investigación («JRC», por sus siglas en inglés) que se encargue de la ejecución de los programas de investigación y de las demás tareas que le confíe la Comisión, y por el que se establece que las actividades del Centro podrán ejercerse, por razones geográficas o funcionales, en distintos establecimientos,",
+      "parrafo": 4,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "2) El presente Acuerdo entrará en vigor en la fecha de la última notificación intercambiada entre las Partes tras la celebración de los respectivos procedimientos internos necesarios para su entrada en vigor.",
+      "parrafo": 117,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En un plazo de tres meses a partir de dicha notificación, el Gobierno de España efectuará a favor de la Comisión Europea la transferencia relativa a la correspondiente cuota parte de contribución anual prevista en el punto 1.",
+      "parrafo": 135,
+      "truncada": false
+    }
   }
 }

@@ -162,5 +162,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 4. Inicio de la realización de las pruebas y duración de las fases del proceso selectivo previas a la del curso.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta orden será de aplicación a los procesos selectivos y modalidades de formación a los que se refiere el artículo 2 del Reglamento de procesos selectivos y formación de la Policía Nacional.",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 508,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En estos casos, con carácter previo a su incorporación al curso, se dará vista a la persona interesada de las medidas propuestas, para que, en un plazo de cinco días hábiles a contar desde el día siguiente a su notificación, manifieste su voluntad de continuar con la tramitación de su solicitud de incorporación o bien",
+      "parrafo": 170,
+      "truncada": true
+    }
   }
 }

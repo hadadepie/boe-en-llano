@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El plazo de ejecución de las actuaciones subvencionables objeto de este real decreto será el comprendido entre el día de la publicación de la resolución de concesión en el «Boletín Oficial del Estado» y el 1 de junio de 2025.",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la entidad sin ánimo de lucro Confederación Empresarial Española de la Economía Social (CEPES).",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 256,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "No podrá superar el 15 % del total de los costes directos subvencionados.",
+      "parrafo": 117,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La concesión de la subvención se realizará por resolución de la Secretaria de Estado de Economía Social, en la que se recogerá, en todo caso, el objeto, las actuaciones concretas subvencionables y el plazo máximo de ejecución, el crédito presupuestario y la cuantía, el pago y el plazo y la forma de la justificación de",
+      "parrafo": 95,
+      "truncada": true
+    }
   }
 }

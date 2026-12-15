@@ -128,5 +128,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los procedimientos que se regulan en el artículo 3 de esta orden se deberán ajustar a los requisitos que, para la transmisión y recepción de comunicaciones a través de medios y aplicaciones informáticas, telemáticas y electrónicas, se establecen en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente orden será de aplicación a las entidades del sistema de la Seguridad Social (en adelante entidades), integradas por las entidades gestoras y servicios comunes de la Seguridad Social y las Mutuas colaboradoras con la Seguridad Social y sus centros mancomunados.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», y será aplicable a las cuentas anuales del ejercicio 2023 y siguientes.",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las cuentas anuales se formularán en el plazo de tres meses desde el cierre del ejercicio económico.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

@@ -119,5 +119,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a las comunidades autónomas, con carácter excepcional y por razones de interés público, social y económico, para las siguientes actuaciones en las zonas de mercado residencial tensionado:",
+      "parrafo": 78,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "A la Comunidad Autónoma de Cataluña para actuaciones en los 140 municipios declarados zona de mercado residencial tensionado en la Resolución de 14 de marzo de 2024 y en los 131 municipios en la Resolución de 8 de octubre de 2024.",
+      "parrafo": 105,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 166,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo a la Comunidad Autónoma de Cataluña para actuaciones en los 271 municipios declarados zona de mercado residencial tensionado es de 119.471.633,00 euros.",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las resoluciones contendrán la relación de actuaciones objeto de la subvención, el importe máximo de la subvención destinada a cada una de ellas y el plazo máximo de ejecución.",
+      "parrafo": 94,
+      "truncada": false
+    }
   }
 }

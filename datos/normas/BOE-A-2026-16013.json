@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a las Administraciones públicas y entidades culturales que se indican en el artículo 3, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en",
+      "parrafo": 52,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las subvenciones previstas en este real decreto, por una cuantía total de 9.062.790 euros, se financiarán con cargo a los créditos de las aplicaciones correspondientes del presupuesto de gastos del Ministerio de Cultura del ejercicio 2026. La concesión estará condicionada a la existencia de crédito adecuado y",
+      "parrafo": 60,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 218,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las subvenciones previstas en este real decreto, por una cuantía total de 9.062.790 euros, se financiarán con cargo a los créditos de las aplicaciones correspondientes del presupuesto de gastos del Ministerio de Cultura del ejercicio 2026. La concesión estará condicionada a la existencia de crédito adecuado y",
+      "parrafo": 60,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas presentarán su solicitud, en el plazo máximo de quince días a contar desde dicha fecha mediante los formularios habilitados a tal efecto.",
+      "parrafo": 116,
+      "truncada": false
+    }
   }
 }

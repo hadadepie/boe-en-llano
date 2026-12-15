@@ -117,5 +117,27 @@
       "duracion": "título: «volcan»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer las condiciones para la recuperación en las mismas condiciones preexistentes de las parcelas con destino principal agrario afectadas por la erupción volcánica de la isla de La Palma y, sin menoscabo de esa función primaria, también contribuir a la recuperación real y efectiva",
+      "parrafo": 83,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las personas físicas o jurídicas o entidades sin personalidad jurídica que sean propietarias o titulares de cualquier otro derecho subjetivo suficiente, hasta el 19 de septiembre de 2021, de terrenos que, comprendidos en el anexo 1, estuvieran destinados al uso agrario y hubieran resultado afectados como consecuencia",
+      "parrafo": 94,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 238,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de que la solicitud no reuniera los requisitos exigidos por la normativa aplicable, la alcaldía requerirá a la persona solicitante por una sola vez y por plazo de diez días, con advertencia de tenerla por desistida de su solicitud en caso de inactividad, para que subsane los defectos observados o acompañe los",
+      "parrafo": 158,
+      "truncada": true
+    }
   }
 }

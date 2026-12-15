@@ -128,5 +128,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden es, en desarrollo del artículo 9 del Real Decreto 929/2020, de 27 de octubre, sobre seguridad operacional e interoperabilidad ferroviarias, definir los requisitos para la elaboración de los planes anuales de seguridad operacional ferroviaria y el procedimiento para su tramitación, aprobación,",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El objeto de esta orden es, en desarrollo del artículo 9 del Real Decreto 929/2020, de 27 de octubre, sobre seguridad operacional e interoperabilidad ferroviarias, definir los requisitos para la elaboración de los planes anuales de seguridad operacional ferroviaria y el procedimiento para su tramitación, aprobación,",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La propuesta de actualización del Plan Anual se publicará en el portal de internet de la Agencia Estatal de Seguridad Ferroviaria durante un plazo de quince días hábiles, a fin de que, por parte de los administradores de infraestructuras, las empresas ferroviarias y el resto de agentes mencionados en el artículo 4.3",
+      "parrafo": 40,
+      "truncada": true
+    }
   }
 }

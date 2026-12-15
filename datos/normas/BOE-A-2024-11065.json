@@ -93,5 +93,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Mediante la presente orden se crea el Comité Antifraude del Ministerio para la Transformación Digital y de la Función Pública (en adelante, el Comité), y se determinan su composición y funciones, así como su régimen de funcionamiento, de acuerdo con lo dispuesto en el artículo 22.1 de la Ley 40/2015, de 1 de octubre,",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Comité deberá estar formalmente constituido en el plazo de dos meses desde la entrada en vigor de la presente orden.",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

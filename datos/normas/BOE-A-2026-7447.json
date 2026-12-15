@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, social y económico, conforme al artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y según lo establecido en los apartados 2 y 3 del artículo 28 de dicha ley,",
+      "parrafo": 35,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias deberán cumplir las obligaciones generales que establece el artículo 14 de la Ley 38/2003, de 17 de noviembre, las que sean de aplicación de su Reglamento de desarrollo, así como las contenidas en este real decreto, las que figuren en la resolución de concesión de las ayudas y en las",
+      "parrafo": 447,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 609,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Consejo, de 12 de febrero de 2021, la actuación regulada, englobada en la inversión I8 del componente C15, contribuye en un 100 por ciento a la consecución del objetivo global para la transición digital del Plan de Recuperación, Transformación y Resiliencia al estar enmarcado en el campo de intervención 021 quarter.",
+      "parrafo": 176,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Se consideran gastos subvencionables, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen dentro del plazo de ejecución que quedará establecido en la resolución de concesión.",
+      "parrafo": 345,
+      "truncada": false
+    }
   }
 }

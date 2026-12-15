@@ -115,5 +115,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, económico y social, de cuatro subvenciones de carácter singular a favor de las entidades beneficiarias y para las actuaciones que figuran en el artículo 4, destinadas al impulso de la",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "A la Federación Española de Baloncesto, para la preparación y celebración de la Liga U Sub-22 de baloncesto.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 200,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Conforme a lo establecido en el artículo 29.3 de la Ley 38/2003, de 17 de noviembre, cuando la subcontratación exceda del 20 % del importe de la ayuda, y dicho importe sea superior a 60.000 euros, deberá formalizarse por escrito un contrato entre la entidad beneficiaria y la subcontratista, que requerirá, a solicitud",
+      "parrafo": 121,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las solicitudes de las entidades interesadas, dirigidas a la presidencia del Consejo Superior de Deportes, O.A., y acompañadas de la documentación prevista en los apartados 4 y 5, deberán presentarse en el plazo máximo de quince días desde la entrada en vigor del presente real decreto en el registro electrónico",
+      "parrafo": 21,
+      "truncada": true
+    }
   }
 }

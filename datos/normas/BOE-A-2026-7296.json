@@ -128,5 +128,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Para determinar la base de cotización correspondiente a cada mes por las contingencias comunes en el Régimen General de la Seguridad Social, se aplicarán las siguientes normas:",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», con efectos desde el día 1 de enero de 2026.",
+      "parrafo": 805,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El tope máximo de la base de cotización al Régimen General de la Seguridad Social será, desde el 1 de enero de 2026, de 5.101,20 euros mensuales, de conformidad con lo dispuesto en el artículo 3 del Real Decreto-ley 3/2026, de 3 de febrero, para la revalorización de las pensiones públicas y otras medidas urgentes en",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En tales supuestos, la Tesorería General de la Seguridad Social procederá a abonar el reintegro que en cada caso corresponda, en un plazo máximo de cuatro meses desde la regularización prevista en el artículo 308.1.c) del texto refundido de la Ley General de la Seguridad Social, salvo cuando concurran especialidades en",
+      "parrafo": 487,
+      "truncada": true
+    }
   }
 }

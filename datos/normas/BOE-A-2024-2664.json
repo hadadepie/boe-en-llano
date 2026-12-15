@@ -123,5 +123,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la ordenación, la promoción, el fomento, la modernización y la profesionalización del sector artesanal en la Comunidad Autónoma de Galicia, con el fin de promover el desarrollo de la artesanía como actividad económica sostenible, garantizar la protección de sus diversas manifestaciones",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley será de aplicación a las actividades artesanales, a las personas artesanas, a los talleres artesanos y a las asociaciones y federaciones profesionales y empresariales artesanales definidos en el artículo 3 de esta ley que desarrollen su actividad en el ámbito de la Comunidad Autónoma de Galicia.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente entrará en vigor a los veinte días de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 193,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Xunta de Galicia, en el plazo de un año, dictará las disposiciones necesarias para el desarrollo y la ejecución de la presente ley.",
+      "parrafo": 191,
+      "truncada": false
+    }
   }
 }

@@ -126,5 +126,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El plazo de ejecución de las actuaciones subvencionables objeto de este real decreto termina el 31 de mayo de 2026.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. Las entidades beneficiarias deberán justificar la realización de las actuaciones objeto de la subvención ante la Secretaría de Estado de Turismo en el plazo máximo de tres meses a contar desde el día siguiente al de la conclusión de la ejecución de las actuaciones, y, en todo caso, no más tarde del 30 de junio",
+      "parrafo": 25,
+      "truncada": true
+    }
   }
 }

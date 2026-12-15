@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular las atribuciones, la composición y el funcionamiento de la Comisión Interministerial de Cooperación para el Desarrollo Sostenible y la Solidaridad Global (en adelante, la Comisión Interministerial), que se configura como el órgano colegiado de coordinación estratégica",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión Interministerial se constituirá en el plazo máximo de dos meses desde la entrada en vigor de este real decreto.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

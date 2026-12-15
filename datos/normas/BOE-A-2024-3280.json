@@ -111,5 +111,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente resolución es establecer las adaptaciones de la evaluación de Bachillerato para el acceso a la universidad a las necesidades y situación del alumnado de los centros situados en el exterior del territorio nacional, del procedente de programas educativos en el exterior, los programas",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando las pruebas deban tener lugar en países en los cuales estén en vigor medidas excepcionales dictadas por sus autoridades que impidan su realización material en las condiciones habituales de presencialidad dentro del plazo previsto, los órganos responsables podrán, en ejercicio de sus competencias, establecer para",
+      "parrafo": 51,
+      "truncada": true
+    }
   }
 }

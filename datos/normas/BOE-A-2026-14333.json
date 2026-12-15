@@ -177,5 +177,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de los reales decretos por los que se establecen los títulos de Técnico Deportivo Superior regulados por la Ley Orgánica 2/2006, de 3 de mayo, de Educación",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 268,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El 60 % de la media de las calificaciones obtenidas en las materias comunes del Bachillerato.",
+      "parrafo": 254,
+      "truncada": false
+    }
   }
 }

@@ -107,5 +107,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El primer párrafo del artículo 5 queda redactado de la siguiente manera:",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«1. Para la realización de los controles sobre el terreno indicados en el artículo 6, se seleccionará una muestra de control que abarcará al menos el 1 % de las personas beneficiarias de ayudas, y que estén sujetas a controles de acuerdo con el artículo 5.",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

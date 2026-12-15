@@ -117,5 +117,32 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de subvenciones para el desarrollo de las actuaciones de adaptación al riesgo de inundación en los municipios afectados por la DANA incluidos en el anexo del Real Decreto-ley 6/2024, de 5 de",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de subvenciones para el desarrollo de las actuaciones de adaptación al riesgo de inundación en los municipios afectados por la DANA incluidos en el anexo del Real Decreto-ley 6/2024, de 5 de",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 168,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Entre estos gastos subvencionables, los ayuntamientos podrán destinar hasta un máximo del 20 % del importe total de esta subvención en su término municipal para la contratación de personal técnico que permita el asesoramiento, preparación de documentación y capacitación en el diseño e implementación de las actuaciones",
+      "parrafo": 71,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La solicitud de autorización se acompañará de la minuta de escritura y deberá presentarse en el registro electrónico accesible a través de la sede electrónica asociada del Ministerio para la Transición Ecológica y el Reto Demográfico en el plazo máximo de treinta días hábiles.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

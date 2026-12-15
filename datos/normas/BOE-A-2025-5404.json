@@ -150,5 +150,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 137,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Un 50 por ciento de las niñas y niños en razón a la población de las comunidades o ciudades autónomas de acogida según los datos recogidos en la Estadística continua de población.",
+      "parrafo": 84,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La aprobación de dicha declaración se realizará en un plazo máximo de cinco días naturales desde la comunicación por parte de la comunidad o ciudad autónoma afectada, y será trasladada al conjunto de integrantes de la Conferencia Sectorial de Infancia y Adolescencia.",
+      "parrafo": 75,
+      "truncada": false
+    }
   }
 }

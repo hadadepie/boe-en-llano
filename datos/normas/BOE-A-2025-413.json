@@ -148,5 +148,27 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Autorización para la extinción de los contratos de arrendamiento celebrados con la Empresa Pública de Gestión de Activos, SA previstos en la disposición adicional segunda del Decreto Ley 5/2010, de 27 de julio, por el que se aprueban medidas urgentes en materia de reordenación del sector público, y en la disposición",
+      "parrafo": 72,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el 1 de enero de 2025, excepto el apartado cuatro de la disposición final quinta, relativo al impuesto sobre el patrimonio, que entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 1787,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El sistema de financiación de las comunidades autónomas permanece sin reformar, lo que genera una pérdida anual de 1.500 millones de euros para Andalucía.",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El citado informe deberá emitirse en el plazo de cinco días, de conformidad con el procedimiento que se establezca por ambas consejerías.",
+      "parrafo": 767,
+      "truncada": false
+    }
   }
 }

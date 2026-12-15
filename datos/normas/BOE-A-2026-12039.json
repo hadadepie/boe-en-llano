@@ -107,5 +107,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a favor de determinadas entidades locales y de la Federación Española de Municipios y Provincias (FEMP), para la realización de actuaciones de búsqueda, exhumación y en su caso identificación de restos de personas víctimas de la Guerra de",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias estarán sujetas a las obligaciones previstas en el artículo 14 de la Ley 38/2003, de 17 de noviembre, así como a las que resulten de lo establecido en este real decreto.",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 120,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Diputación provincial de A Coruña para actuaciones de exhumación de fosas comunes de la Guerra de España y la dictadura, por importe de 50.000 euros.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Todas las solicitudes deberán presentarse a través del registro electrónico accesible en la sede electrónica asociada del Ministerio de Política Territorial y Memoria Democrática en el plazo máximo de diez días desde la entrada en vigor de este real decreto.",
+      "parrafo": 67,
+      "truncada": false
+    }
   }
 }

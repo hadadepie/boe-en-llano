@@ -162,5 +162,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1955/2000, de 1 de diciembre, por el que se regulan las actividades de transporte, distribución, comercialización, suministro y procedimientos de autorización de instalaciones de energía eléctrica.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 159,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Que la potencia instalada de sus proyectos autorizados no se haya incrementado en más de un cien por ciento en un plazo no superior a un año.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este informe se deberá solicitar en el plazo máximo de un mes a contar desde la recepción de la solicitud de cierre.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

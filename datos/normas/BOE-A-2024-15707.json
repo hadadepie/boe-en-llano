@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de subvenciones de carácter singular a las Administraciones públicas, instituciones y entidades culturales que se indican en el artículo 3, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de",
+      "parrafo": 51,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "A Archiveros sin Fronteras para actividades de difusión de los archivos, 5.000 euros.",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 175,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A Archiveros sin Fronteras para actividades de difusión de los archivos, 5.000 euros.",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los interesados presentarán su solicitud en el plazo máximo de diez días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de Cultura, mediante los formularios habilitados a tal efecto, conforme a lo dispuesto en el",
+      "parrafo": 97,
+      "truncada": true
+    }
   }
 }

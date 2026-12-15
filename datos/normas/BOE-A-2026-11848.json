@@ -669,5 +669,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Durante el ejercicio 2026, el importe de las entregas a cuenta de los recursos sujetos a liquidación del sistema de financiación de las Comunidades Autónomas de régimen común regulado en la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 174,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Asimismo, para financiar la actualización de las entregas a cuenta de la aportación del Estado al Fondo de Garantía, se concede un suplemento de crédito por importe de 3.313.827,00 miles de euros, en el concepto 453 «Aportación del Estado al Fondo de Garantía», del Programa 941M «Transferencias a Comunidades Autónomas",
+      "parrafo": 111,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En todo caso, será necesario que el período medio de pago a los proveedores de la corporación local, de acuerdo con el último dato publicado, no supere el plazo máximo de pago previsto en la normativa sobre morosidad.",
+      "parrafo": 140,
+      "truncada": false
+    }
   }
 }

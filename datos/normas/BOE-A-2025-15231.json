@@ -104,5 +104,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento General de Vehículos, aprobado por el Real Decreto 2822/1998, de 23 de diciembre.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 314,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Suspensión neumática: una suspensión se considera neumática si al menos el 75 % del efecto elástico se debe a un dispositivo neumático.",
+      "parrafo": 59,
+      "truncada": false
+    }
   }
 }

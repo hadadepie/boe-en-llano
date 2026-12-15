@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 505/2013, de 28 de junio, por el que se regula el uso del logotipo «raza autóctona» en los productos de origen animal.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Anualmente se deberá cubrir como mínimo un 20 % de los operadores autorizados.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

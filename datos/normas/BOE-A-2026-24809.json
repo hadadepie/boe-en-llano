@@ -150,5 +150,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud (en adelante, Plan Estatal) tiene por objeto definir los elementos constitutivos de la preparación y respuesta frente a amenazas graves para la salud, mediante la organización de los mecanismos de gobernanza, que incluyen:",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las comunidades autónomas y las ciudades de Ceuta y Melilla con el Instituto Nacional de Gestión Sanitaria, en colaboración con los sectores responsables, elaborarán, en el plazo de un año tras la publicación de las guías y directrices elaboradas por la Agencia Estatal de Salud Pública en el marco de las Comisiones y",
+      "parrafo": 51,
+      "truncada": true
+    }
   }
 }

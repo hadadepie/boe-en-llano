@@ -96,5 +96,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El período en que se autorizan las interrupciones para la lactancia o la reducción diaria del tiempo de trabajo, el número y la duración de esas interrupciones y las modalidades relativas a la reducción diaria del tiempo de trabajo serán fijados por la legislación y la práctica nacionales.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Desde dicho momento, este Convenio entrará en vigor, para cada Miembro, doce meses después de la fecha en que haya sido registrada su ratificación.",
+      "parrafo": 83,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Todo Miembro que haya ratificado este Convenio y que, en el plazo de un año después de la expiración del período de diez años mencionado en el párrafo precedente, no haga uso del derecho de denuncia previsto en este artículo, quedará obligado durante un nuevo período de diez años, y en lo sucesivo podrá denunciar este",
+      "parrafo": 86,
+      "truncada": true
+    }
   }
 }

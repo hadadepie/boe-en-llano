@@ -458,5 +458,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la promoción y establecimiento de medidas generales y sectoriales de simplificación administrativa con el fin de mejorar la competitividad y contribuir a elevar progresiva y permanentemente la calidad de los servicios públicos que se prestan en Cantabria, tanto a las empresas como a los",
+      "parrafo": 311,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "A la Administración de la Comunidad Autónoma y a su sector público institucional;",
+      "parrafo": 315,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente a su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 1779,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las infracciones leves se sancionarán con multas de 600 euros hasta 3.000 euros.",
+      "parrafo": 743,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Capítulo I. Plazo máximo de los procedimientos y silencio administrativo.",
+      "parrafo": 23,
+      "truncada": false
+    }
   }
 }

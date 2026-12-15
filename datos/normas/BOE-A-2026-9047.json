@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente ley foral es:",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley foral es de aplicación a las y los agentes del voluntariado de Navarra.",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 416,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Consejo Navarro del Voluntariado, garantizando el principio de representación equilibrada de mujeres y hombres, y por ello las personas de cada sexo no podrán superar el sesenta por ciento ni ser menos del cuarenta por ciento, estará compuesto por:",
+      "parrafo": 388,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades de voluntariado deberán asumir los deberes contemplados en el artículo 14 de esta ley foral, así como contar con un plan de acción voluntaria regulado en el artículo 15, en el plazo de un año desde la entrada en vigor de la presente ley foral.",
+      "parrafo": 407,
+      "truncada": false
+    }
   }
 }

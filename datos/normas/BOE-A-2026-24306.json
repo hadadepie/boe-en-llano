@@ -115,5 +115,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a las entidades que se indican en el artículo 3, de carácter singular por la especificidad de las actuaciones y la vinculación de dichas entidades con su ejecución.",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Instituto para la Calidad Turística Española (ICTE).",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 415,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención será de 200.000,00 euros con cargo a la partida presupuestaria 20.04.432A.786.11 de la Secretaría de Estado de Turismo, de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023, prorrogados para 2026.",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias, en el plazo de cinco días desde la entrada en vigor de este real decreto, presentarán la solicitud y la documentación correspondiente a través del Registro Electrónico General accesible a través de la sede electrónica asociada del Ministerio de Industria y Turismo y del Punto de Acceso",
+      "parrafo": 97,
+      "truncada": true
+    }
   }
 }

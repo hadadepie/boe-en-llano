@@ -144,5 +144,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En cumplimiento de lo establecido en la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, se aprueba el Estatuto del Estudiantado Universitario, cuyo texto se inserta a continuación.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El objeto del presente Estatuto del Estudiantado Universitario es el desarrollo de los derechos y deberes del estudiantado universitario establecidos en el título VIII y en el artículo 17, así como en los artículos 31 a 34 y en el 36 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario.",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las universidades podrán reconocer desde 6 créditos ECTS hasta un máximo del diez por ciento de los créditos de los planes de estudios oficiales de Grado en las actividades de participación y colaboración social, de cooperación al desarrollo, de sostenibilidad, de difusión del conocimiento científico, y en actividades",
+      "parrafo": 558,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las universidades deberán tener aprobados y vigentes los protocolos a los que hacen referencia los apartados 6, 7 y 8 del artículo 10 del Estatuto que se aprueba mediante el presente real decreto, en un plazo máximo de seis meses desde la entrada en vigor de este, en caso de que no los tuvieran ya en funcionamiento.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

@@ -107,5 +107,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificar el artículo 2 del Decreto-ley 5/2023, de 14 de noviembre, de concesión de una ayuda directa a titulares de explotaciones bovinas de la Comunidad Autónoma de Extremadura que hayan notificado sospecha de enfermedad hemorrágica epizoótica en 2023.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "A efectos de la prevenido en el artículo 5.1.b) del Decreto-ley 5/2023, de 14 de noviembre, la Consejería de Agricultura, Ganadería y Desarrollo Sostenible publicará, en el plazo máximo de diez días desde la publicación de este decreto-ley, en el portal Web Juntaex,",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A efectos de la prevenido en el artículo 5.1.b) del Decreto-ley 5/2023, de 14 de noviembre, la Consejería de Agricultura, Ganadería y Desarrollo Sostenible publicará, en el plazo máximo de diez días desde la publicación de este decreto-ley, en el portal Web Juntaex,",
+      "parrafo": 28,
+      "truncada": true
+    }
   }
 }

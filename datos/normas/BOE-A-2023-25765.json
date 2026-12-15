@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención con carácter excepcional y por razones de interés social y económico para la dotación de equipos del laboratorio de investigación de tracción eléctrica e hidrógeno de la Fundación Mubil de la Diputación Foral de Guipúzcoa.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será la Fundación Mubil.",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 115,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención es de tres millones de euros (3.000.000 €).",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria, en el plazo de siete días desde la publicación de este real decreto, presentará la solicitud correspondiente en el registro electrónico, accesible a través de la sede electrónica asociada al Ministerio de Industria y Turismo, dirigida a la Dirección General de Industria y de la Pequeña y",
+      "parrafo": 37,
+      "truncada": true
+    }
   }
 }

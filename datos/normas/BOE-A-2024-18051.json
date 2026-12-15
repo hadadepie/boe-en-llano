@@ -110,5 +110,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Fundació Barcelona Mobile World Capital Foundation, para contribuir a la financiación del acuerdo regulado en el Real Decreto 612/2020, de 23 de junio, por el que se acuerda transigir con «Groupe Spécial Mobile Association», respecto",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la Fundació Barcelona Mobile World Capital Foundation.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución será notificada electrónicamente al interesado, mediante la puesta a disposición a través de la Dirección Electrónica Habilitada única y, de forma complementaria a lo anterior, mediante comparecencia en sede electrónica dentro del plazo de diez días hábiles a partir de la fecha en que se ha dictado la",
+      "parrafo": 31,
+      "truncada": true
+    }
   }
 }

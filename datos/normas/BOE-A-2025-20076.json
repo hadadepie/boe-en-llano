@@ -133,5 +133,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto establecer las normas reguladoras con carácter excepcional y por razones de interés público, social y económico, de acuerdo con lo establecido en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Tener cumplidos dieciséis años o menos en el momento de solicitar la ayuda.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las ayudas concedidas en el marco del presente real decreto tendrán un importe máximo de cien euros (100 €), IVA incluido, por persona beneficiaria y se destinarán a la adquisición de los productos recogidos en el artículo 10.1.",
+      "parrafo": 36,
+      "truncada": false
+    }
   }
 }

@@ -120,5 +120,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de una subvención para la financiación de la organización de la I Bienal Climática, que se celebrará en 2026 en Avilés (Asturias) entre el 12 de junio y el 22 de septiembre.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de la subvención la Fundación Innovación, Transformación y Desarrollo que tiene entre sus funciones promover alianzas multiactor en el ámbito de la transición justa de las ciudades y los territorios, aportando soluciones a los retos globales de la sociedad actual, como son los cambios demográficos,",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 170,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de las subvenciones contenidas en este real decreto asciende a cuatrocientos setenta y ocho mil euros (478.000,00 euros).",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La beneficiaria presentará su solicitud en el plazo máximo de quince días desde la entrada en vigor, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio para la Transición Ecológica y el Reto Demográfico, conforme a lo dispuesto en el artículo 14.2 de la Ley 39/2015, de 1",
+      "parrafo": 50,
+      "truncada": true
+    }
   }
 }

@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de una subvención al Ayuntamiento de Errenteria, por un importe máximo de 1.000.000,00 de euros, para sufragar la ejecución de un aparcamiento disuasorio en la estación de Lezo-Errenteria.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será el Ayuntamiento de Errenteria.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de un millón de euros (1.000.000,00 €), que se financiarán con cargo a la partida presupuestaria 17.40.453A.768 del Presupuesto de Gastos del Ministerio de Transportes y Movilidad Sostenible o aquella otra que la sustituya en los sucesivos ejercicios.",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Ayuntamiento de Errenteria presentará justificación de la efectiva realización de la actividad subvencionable en el plazo máximo de tres meses a contar desde la finalización de la vigencia del convenio suscrito, sin perjuicio de que este plazo pueda prorrogarse de acuerdo con lo estipulado en dicho convenio.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

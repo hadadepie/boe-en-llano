@@ -176,5 +176,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto la regulación del régimen jurídico de las subvenciones y ayudas para la realización de actividades en el ámbito de la cooperación para el desarrollo sostenible y la solidaridad global.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Estados extranjeros, departamentos ministeriales, órganos, organismos y entidades de su Administración territorial e institucional, así como otros sujetos de derecho público extranjero.",
+      "parrafo": 66,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 430,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En aplicación de los principios de economía y eficacia administrativa, podrá no iniciarse el procedimiento de reintegro cuando el importe previsible de la deuda sea inferior a 500 euros, de acuerdo con lo dispuesto en el artículo 16 de la Ley 47/2006, de 26 de noviembre, General Presupuestaria, por considerarse",
+      "parrafo": 232,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El órgano concedente dictará y notificará la resolución aprobando o denegando la modificación en el plazo máximo de cuarenta y cinco días hábiles desde la fecha de presentación de la solicitud.",
+      "parrafo": 116,
+      "truncada": false
+    }
   }
 }

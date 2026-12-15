@@ -112,5 +112,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De conformidad con los artículos 9.4 y 10 del Real Decreto-ley 36/2020, de 30 de diciembre, por el que se aprueban medidas urgentes para la modernización de la Administración Pública y para la ejecución del Plan de Recuperación, Transformación y Resiliencia, esta orden ministerial tiene por objeto regular dos secciones",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 79,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Asimismo, las entidades interesadas se comprometerán a comunicar en el plazo máximo de quince días hábiles cualquier alteración de las circunstancias declaradas con anterioridad.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

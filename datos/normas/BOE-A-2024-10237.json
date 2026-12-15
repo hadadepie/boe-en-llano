@@ -305,5 +305,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El diseño, impulso y evaluación de políticas que tienen por finalidad ayudar a la incorporación y la participación en la sociedad, en igualdad de oportunidades, de los colectivos más desfavorecidos.",
+      "parrafo": 170,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Real Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 345,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Legislativo 8/2015, de 30 de octubre, el Gobierno, a propuesta del Ministerio de Inclusión, Seguridad Social, y Migraciones, aprobará un real decreto de estructura y competencias de la Gerencia de Informática de la Seguridad Social en el plazo de seis meses desde la fecha de entrada en vigor de este real decreto.",
+      "parrafo": 341,
+      "truncada": true
+    }
   }
 }

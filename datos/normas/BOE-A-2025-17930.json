@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de la subvención a la Asociación Red Innpulso, Red de Ciudades de la Ciencia y la Innovación (ARINN).",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la Asociación Red Innpulso-Red de Ciudades de la Ciencia y la Innovación (ARINN).",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 98,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención directa ascenderá a 300.000 euros, con cargo a la aplicación presupuestaria 28.08.467C.48004 del Presupuesto de Gastos del Ministerio de Ciencia, Innovación y Universidades.",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La modificación de la resolución de concesión, que solamente podrá acordarse en el supuesto previsto en el apartado anterior, se dictará por la persona titular de la Secretaría de Estado de Ciencia, Innovación y Universidades en el plazo de un mes desde la fecha en que la solicitud de modificación haya tenido entrada",
+      "parrafo": 56,
+      "truncada": true
+    }
   }
 }

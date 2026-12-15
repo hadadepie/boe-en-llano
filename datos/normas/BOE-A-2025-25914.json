@@ -124,5 +124,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente circular tiene por objeto regular las especialidades del procedimiento de autorización, modificación o alteración de modelos de máquinas expendedoras de productos de tabaco, y el funcionamiento del Registro de Máquinas Expendedoras.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta circular se aplicará a todas las máquinas expendedoras de productos de tabaco, comprendiendo todo dispositivo que realiza las funciones de entrega al consumidor de las labores y productos del tabaco de forma automática.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente circular entrará en vigor el día 2 de enero de 2026.",
+      "parrafo": 66,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Una vez revisado el contenido de la solicitud, el Comisionado para el Mercado de Tabacos dictará resolución de concesión o denegación, que será notificada al interesado en el plazo máximo de tres meses a contar desde la fecha en que la solicitud tuvo entrada en la sede electrónica del Comisionado para el mercado de",
+      "parrafo": 39,
+      "truncada": true
+    }
   }
 }

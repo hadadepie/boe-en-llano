@@ -109,5 +109,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a las entidades beneficiarias que se indican en el artículo 3 en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2 y 3 de su",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "A la Conferencia de Rectores de las Universidades Españolas (CRUE) por un importe de 70.000,00 euros correspondiente a la subvención de 2026. Este importe se destina a sus gastos de funcionamiento.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 144,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A la Conferencia de Rectores de las Universidades Españolas (CRUE) por un importe de 70.000,00 euros correspondiente a la subvención de 2026. Este importe se destina a sus gastos de funcionamiento.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se consideran gastos subvencionables aquellos que, de manera indubitada, respondan a la naturaleza de las actividades subvencionadas, resulten estrictamente necesarios para su realización y se efectúen dentro del plazo establecido en la correspondiente resolución de concesión, de conformidad con lo dispuesto en el",
+      "parrafo": 53,
+      "truncada": true
+    }
   }
 }

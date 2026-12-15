@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es la creación de la Agencia de Prevención y Lucha contra el Fraude y la Corrupción en la Comunitat Valenciana, que queda adscrita a Les Corts.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si no se obtiene la mayoría requerida en ninguna de las dos votaciones, se harán nuevas propuestas por el mismo procedimiento en el plazo máximo de un mes.",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

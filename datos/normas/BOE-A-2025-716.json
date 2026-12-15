@@ -97,5 +97,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A los efectos de las precedencias protocolarias reguladas por el Decreto 235/1999, de 23 de diciembre, del gobierno valenciano, por el que se regula el régimen de precedencias en el ámbito de la Comunitat Valenciana, se considerará al presidente o la presidenta de cada Consejo Social de las universidades públicas",
+      "parrafo": 134,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente al de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 144,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de que la persona propuesta no obtuviera el respaldo parlamentario, la Presidencia de Les Corts requerirá al presidente o presidenta de la Generalitat una nueva propuesta que será remitida a Les Corts en el plazo de quince días hábiles, tras lo cual se procederá a una nueva votación.",
+      "parrafo": 72,
+      "truncada": false
+    }
   }
 }

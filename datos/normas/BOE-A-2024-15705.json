@@ -148,5 +148,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La entidad que preste el servicio de gestión del área española del Registro de la Unión procederá al cobro de las cuantías que resulten de la aplicación de las tarifas a que se refiere el artículo 1, en los plazos o períodos señalados en el anexo de esta orden.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Se autoriza el establecimiento de tarifas para la gestión del área española del Registro de la Unión que constan en el anexo de esta orden, de conformidad con lo previsto en el artículo 81 del Reglamento Delegado (UE) 2019/1122 de la Comisión, de 12 de marzo de 2019, que completa la Directiva 2003/87/CE del Parlamento",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 61,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En el caso de que la apertura se produzca en un año en el que no exista obligación de inscripción de emisiones verificadas correspondientes al año anterior, se aplicará la cuantía de 115 euros.",
+      "parrafo": 83,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Para las cuentas de haberes de operador marítimo que se abran en 2024, el pago se podrá realizar en el plazo máximo de 3 meses tras la apertura de la misma.",
+      "parrafo": 77,
+      "truncada": false
+    }
   }
 }

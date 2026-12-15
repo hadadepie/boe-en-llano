@@ -170,5 +170,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto garantizar el ejercicio efectivo de los derechos en condiciones de igualdad y no discriminación, en orden a conseguir la vida autónoma, participativa e independiente de todas las personas, de forma plenamente accesible, comprensible y segura, con independencia de su condición física,",
+      "parrafo": 219,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las condiciones básicas de accesibilidad reguladas por la normativa básica estatal y las disposiciones específicas y medidas para garantizar la igualdad de oportunidades, la no discriminación y la accesibilidad universal serán aplicadas por cualquier entidad, pública o privada, o persona física o jurídica, con arreglo",
+      "parrafo": 267,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 1077,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Con el objetivo de garantizar el acceso a la vivienda a las personas con discapacidad, se debe programar un mínimo de un siete por ciento de viviendas con las características constructivas y de diseño adecuadas que garanticen el acceso y las adaptaciones necesarias para el desarrollo cómodo y seguro en su espacio",
+      "parrafo": 487,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Así mismo, tiene la consideración de infracción leve el uso indebido de una tarjeta de estacionamiento para personas con movilidad reducida caducada o no renovada, si no ha transcurrido el plazo de seis meses.",
+      "parrafo": 869,
+      "truncada": false
+    }
   }
 }

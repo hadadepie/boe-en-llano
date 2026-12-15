@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Para el cumplimiento de las funciones que se le confieren, el Fondo gozará, en el territorio de cada uno de sus Miembros, de la situación jurídica, privilegios e inmunidades que en este capítulo se establecen.",
+      "parrafo": 274,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Las decisiones que tome el Consejo de Gobernadores en virtud de este artículo se adoptarán por mayoría muy calificada, pero no entrarán en vigor hasta que sean aceptadas por todos los Miembros.",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Pagará el 30 % del total de su suscripción de acciones de capital dentro de los 60 días siguientes a la entrada en vigor del presente convenio, o dentro de los 30 días siguientes a la fecha en que deposite su instrumento de ratificación, aceptación o aprobación, si esta fecha fuera posterior;",
+      "parrafo": 77,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En todos los casos en que la Junta Ejecutiva haya adoptado una decisión de conformidad con el párrafo 1 de este artículo, cualquier Miembro podrá pedir, en un plazo de tres meses a partir de la fecha de la notificación de la decisión, que ésta sea sometida al Consejo de Gobernadores, el cual adoptará una decisión en su",
+      "parrafo": 326,
+      "truncada": true
+    }
   }
 }

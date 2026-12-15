@@ -216,5 +216,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se introduce una disposición adicional vigésima en la Ley 20/2022, de 19 de octubre, de Memoria Democrática, con la siguiente redacción:",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 97,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En atención a las circunstancias excepcionales que concurrieron en su muerte, se reconoce el derecho a una indemnización, por una cuantía de 250.000 euros, a las personas beneficiarias de quienes fallecieron durante el período comprendido entre el 1 de enero de 1968 y el 29 de diciembre de 1978, en defensa y",
+      "parrafo": 53,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las personas beneficiarias de las indemnizaciones y compensaciones establecidas en esta disposición dispondrán del plazo de un año, a contar desde la entrada en vigor del Real Decreto-ley 6/2026, de 3 de marzo, por el que se modifica la Ley 20/2022, de 19 de octubre, de Memoria Democrática, sobre reconocimiento a favor",
+      "parrafo": 65,
+      "truncada": true
+    }
   }
 }

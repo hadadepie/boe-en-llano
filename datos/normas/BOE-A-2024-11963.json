@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Comunidad Autónoma del Principado de Asturias para la financiación, con cargo a los Presupuestos Generales del Estado para el año 2023, prorrogados para 2024, de los trabajos necesarios para proporcionar seguridad estructural y",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención es la Comunidad Autónoma del Principado de Asturias.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 65,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía de la subvención será de cinco millones ciento noventa y dos mil ciento cuarenta y ocho euros y setenta y cuatro céntimos de euro (5.192.148,74 €) del presupuesto de la actuación a financiar del artículo 5.1. La actuación se financiará con cargo a la aplicación presupuestaria 23.09.423N.754 «Rehabilitación",
+      "parrafo": 47,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La beneficiaria presentará dicha solicitud de subvención en el plazo máximo de quince días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociado del Ministerio para la Transición Ecológica y el Reto Demográfico, mediante los formularios",
+      "parrafo": 23,
+      "truncada": true
+    }
   }
 }

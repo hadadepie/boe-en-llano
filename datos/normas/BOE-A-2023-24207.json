@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras de la concesión directa de un préstamo al Consorcio Español para el Desarrollo Industrial del Programa Eurofighter (CEDIEF A.I.E.) en relación con el programa Halcón, de acuerdo con lo previsto en los artículos 22.2.c) y 28.2 y 3 de la Ley 38/2003, de",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El consorcio CEDIEF A.I.E. será el beneficiario del préstamo, y deberá cumplir los requisitos previstos en el artículo 13 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 135,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El préstamo a CEDIEF A.I.E. se concederá por un importe máximo de 1.397.664.000 euros y tiene carácter plurianual.",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud no reúne los requisitos establecidos en la convocatoria, el órgano competente requerirá a la entidad beneficiaria para que la subsane en el plazo máximo de diez días, de acuerdo con lo que dispone el artículo 68 de la Ley 39/2015, de 1 de octubre.",
+      "parrafo": 98,
+      "truncada": false
+    }
   }
 }

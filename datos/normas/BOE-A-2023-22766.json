@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de desarrollo de la Ley 35/2003, de 4 de noviembre, de Instituciones de Inversión Colectiva, aprobado por el Real Decreto 1082/2012, de 13 de julio.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 264,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Cuando la comisión se calcule únicamente en función del patrimonio del fondo, el 2,25 % de este.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La sociedad gestora podrá informar a sus clientes actuales de que se producirá un cambio automático a la comunicación en formato electrónico si no solicitan la continuación de la remisión de información en papel en el plazo de ocho semanas a contar desde el día en el que la sociedad gestora remitió la comunicación al",
+      "parrafo": 33,
+      "truncada": true
+    }
   }
 }

@@ -109,5 +109,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 100/2025, de 18 de febrero, por el que se desarrollan la regulación del Fondo de Reserva de la Seguridad Social y los informes de evaluación de la Autoridad Independiente de Responsabilidad Fiscal.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Si el impacto anual medio de las medidas de ingresos es igual al 1,7 por ciento del PIB, la AIReF comprobará que el gasto medio bruto público en pensiones en el periodo 2022-2050 del último Informe de Envejecimiento, actualizado con los últimos datos observados que se hayan publicado por el Instituto Nacional de",
+      "parrafo": 33,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La propuesta de medidas del Gobierno será negociada con los interlocutores sociales y deberá remitirse a la AIReF en el plazo de un mes desde la recepción del Informe de Evaluación, solicitando de dicha institución un Informe de impacto de las medidas.",
+      "parrafo": 43,
+      "truncada": false
+    }
   }
 }

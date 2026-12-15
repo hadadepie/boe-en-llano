@@ -123,5 +123,22 @@
       "duracion": "título: «incendio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobación de las directrices y criterios comunes de los planes anuales para la prevención, vigilancia y extinción de incendios forestales.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las presentes directrices y criterios comunes se aplican a las comunidades autónomas, así como a los órganos forales de los Territorios Históricos del País Vasco, en las materias que sean de su competencia, a las ciudades de Ceuta y Melilla, y a los Cabildos y Consejos Insulares y otras entidades locales con",
+      "parrafo": 44,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 36,
+      "truncada": false
+    }
   }
 }

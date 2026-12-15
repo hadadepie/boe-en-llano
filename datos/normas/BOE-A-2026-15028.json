@@ -114,5 +114,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones destinadas a sufragar, en los términos y condiciones establecidos en los artículos siguientes, los gastos de las organizaciones, federaciones, coaliciones o agrupaciones sindicales con representación en el Consejo de Policía, con el fin de",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Tendrán la consideración de entidades beneficiarias las organizaciones, federaciones, coaliciones o agrupaciones sindicales de la Policía Nacional que consigan representantes en el Consejo de Policía, conforme a la resolución de la Junta Electoral correspondiente a las últimas elecciones a representantes de dicho",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 114,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Por cada representante obtenido en las elecciones al Consejo de Policía: 3.600 euros por año con cargo a la aplicación presupuestaria 16.03.132A.483.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

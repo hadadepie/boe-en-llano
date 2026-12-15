@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención en materia comercial por razones de interés público, social y económico, de acuerdo con lo dispuesto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con el artículo 28.2 y 3 de dicha ley",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención es la Cámara Oficial de Comercio, Industria, Servicios y Navegación de España.",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 117,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A estos efectos, cuando se haya ejecutado al menos el 70 por ciento de la actividad subvencionada, el reintegro se limitará al importe correspondiente a la parte no ejecutada o incumplida.",
+      "parrafo": 106,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de un mes desde la entrada en vigor del mismo, la entidad beneficiaria deberá presentar una solicitud que acredite su voluntad de obtener la subvención.",
+      "parrafo": 32,
+      "truncada": false
+    }
   }
 }

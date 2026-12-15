@@ -132,5 +132,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto regular la equivalencia de calificaciones que se utilizará para el acceso a las enseñanzas universitarias oficiales de Grado del alumnado procedente de sistemas educativos extranjeros al que resulta de aplicación la exención de la prueba de acceso prevista en la disposición adicional",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "% a 100 % de la puntuación máxima del Gao Kao que se establece para cada año y para cada provincia",
+      "parrafo": 214,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Instruido el expediente, el vicerrectorado de la UNED que tenga atribuidas las competencias en materia de acceso a la universidad resolverá en el plazo máximo de seis meses desde la presentación de la solicitud por parte del interesado.",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

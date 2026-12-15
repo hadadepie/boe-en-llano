@@ -112,5 +112,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de planes y fondos de pensiones, aprobado por el Real Decreto 304/2004, de 20 de febrero.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 100,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de cinco días desde la celebración de las reuniones, la Comisión de Control Especial debe remitir a la Comisión Promotora y de Seguimiento las actas de sus reuniones.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

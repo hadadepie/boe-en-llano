@@ -111,5 +111,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional, de diversas subvenciones de carácter singular a favor de las entidades beneficiarias que figuran en el artículo 5.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La Fundación Casa del Corazón, a través de su Sociedad Española de Cardiología, para la gestión y el mantenimiento de los Registros Nacionales de Marcapasos y Desfibriladores Implantables.",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 139,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Gastos derivados de auditoría externa, necesarios para la elaboración del informe de revisión de la cuenta justificativa conforme al artículo 11, hasta un límite de mil quinientos euros (1.500 euros) por entidad beneficiaria.",
+      "parrafo": 72,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El importe de la subvención a cada una de las entidades beneficiarias se abonará de una sola vez, en el plazo de un mes a contar desde la aportación por la entidad beneficiaria de la subvención, a la Agencia Española de Medicamentos y Productos Sanitarios, de la siguiente documentación:",
+      "parrafo": 104,
+      "truncada": false
+    }
   }
 }

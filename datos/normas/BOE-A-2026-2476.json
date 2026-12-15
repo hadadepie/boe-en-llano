@@ -127,5 +127,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de esta orden:",
+      "parrafo": 75,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Orden IET/1045/2014, de 16 de junio, por la que se aprueban los parámetros retributivos de las instalaciones tipo aplicables a determinadas instalaciones de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos.",
+      "parrafo": 82,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 122,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "De conformidad con lo establecido en el artículo 22.1 del Real Decreto 413/2014, de 6 de junio, se aprueban los valores del precio del mercado estimado para los años 2026, 2027 y 2028, que son respectivamente 61,65 €/MWh, 59,11 €/MWh y 58,65 €/MWh.",
+      "parrafo": 97,
+      "truncada": false
+    }
   }
 }

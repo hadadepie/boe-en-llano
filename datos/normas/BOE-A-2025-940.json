@@ -97,5 +97,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los Presupuestos Generales de la Comunidad Autónoma de Euskadi para el ejercicio 2025 en los términos establecidos en la presente ley.",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día 1 de enero de 2025. No obstante, la modificación relativa a la tasa por inspección y control de animales y sus productos prevista en la disposición final primera surtirá efectos desde el 1 de enero de 2024, y la modificación prevista en la disposición final segunda surtirá",
+      "parrafo": 732,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "El estado de gastos del presupuesto de la Administración general de la Comunidad Autónoma de Euskadi asciende en cuanto a los créditos de pago a la cantidad total de 15.728.196.000 euros y en cuanto a los créditos de compromiso a la cantidad total de 2.279.654.237 euros, cuyo desglose en ejercicios presupuestarios",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Los procedimientos de resolución contractual que se tramiten por parte de los órganos de contratación de la Administración general de la Comunidad Autónoma de Euskadi y de las entidades que forman parte de su sector público deberán ser instruidos, resueltos y notificados en el plazo máximo de ocho meses.",
+      "parrafo": 308,
+      "truncada": false
+    }
   }
 }

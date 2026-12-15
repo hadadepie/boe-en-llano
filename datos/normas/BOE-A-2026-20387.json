@@ -107,5 +107,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de una subvención a la Fundación Princesa de Asturias para la celebración de la convocatoria 2026 de los Premios Princesa de Asturias, de acuerdo con lo previsto en el artículo 22.2.c) de",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Fundación Princesa de Asturias, como entidad beneficiaria de esta subvención, desarrollará las actuaciones vinculadas a la convocatoria 2026 de los Premios Princesa de Asturias que se enumeran en este artículo.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de 300.000,00 euros.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Fundación Princesa de Asturias deberá presentar, en el plazo máximo de diez días hábiles desde la entrada en vigor de este real decreto, la solicitud de concesión dirigida a la persona titular del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, a través de la sede electrónica asociada del",
+      "parrafo": 25,
+      "truncada": true
+    }
   }
 }

@@ -141,5 +141,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Conforme a lo dispuesto en el artículo 64 nonies apartado c) de la Ley 38/1992, de 28 de diciembre, quienes expidan desde el ámbito territorial interno los productos objeto de este impuesto con destino al territorio de otro Estado miembro, tendrá derecho a la devolución de las cuotas pagadas por el mismo.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 1 de abril de 2025.",
+      "parrafo": 117,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En ambos casos, el trámite deberá efectuarse en el plazo de los treinta días hábiles siguientes desde la entrada en vigor de la presente orden ministerial.",
+      "parrafo": 65,
+      "truncada": false
+    }
   }
 }

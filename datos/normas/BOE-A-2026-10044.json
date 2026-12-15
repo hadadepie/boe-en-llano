@@ -108,5 +108,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Resolución de 3 de julio de 2014, de la Intervención General de la Seguridad Social, por la que se aprueba la instrucción de gestión contable para las entidades que integran el sistema de la Seguridad Social.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 230,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A los efectos de la acreditación de las operaciones registradas en el SICOSS, los documentos contables electrónicos y los justificantes electrónicos de las operaciones deberán conservarse durante el plazo de seis años contados desde la fecha de remisión al Tribunal de Cuentas de las cuentas anuales donde se pongan de",
+      "parrafo": 200,
+      "truncada": true
+    }
   }
 }

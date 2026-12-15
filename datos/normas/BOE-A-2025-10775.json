@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto regular la composición, funcionamiento y funciones del Consejo Estatal de Protección Animal (en adelante, el Consejo) y del Comité Científico y Técnico para la Protección y Derechos de los Animales (en adelante, el Comité), creados por los artículos 5 y 6, respectivamente, de la",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 105,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las administraciones o entidades interesadas realizarán sus propuestas de representantes al Ministerio de Derechos Sociales, Consumo y Agenda 2030 en el plazo máximo de un mes a partir de la entrada en vigor de la presente orden ministerial.",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

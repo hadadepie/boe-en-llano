@@ -131,5 +131,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene como objeto desarrollar y regular la habilitación de instructor de tiro del personal de seguridad privada por ser el encargado de dirigir los ejercicios de tiro obligatorios que debe realizar el personal de seguridad privada.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las disposiciones de esta orden son de aplicación al profesorado de centros de formación, a los instructores de tiro y a los centros de formación para obtención de la habilitación de instructor de tiro para el personal de seguridad privada.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Verificado lo anterior, la persona titular de la Dirección General de la Guardia Civil deberá acordar, en el plazo de tres meses desde la fecha en que la solicitud de la tarjeta de habilitación ha tenido entrada en el registro electrónico de la Administración competente para su tramitación, la expedición de la tarjeta",
+      "parrafo": 122,
+      "truncada": true
+    }
   }
 }

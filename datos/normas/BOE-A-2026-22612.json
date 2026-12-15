@@ -108,5 +108,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional, por razones de interés público, económico y social, de tres subvenciones de carácter singular, a favor de los Ayuntamientos de Banyoles, Gandía y La Matanza de Acentejo, para la ejecución de las actuaciones de",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Al Ayuntamiento de Banyoles, para la construcción del centro de remo olímpico, destinado a la optimización del rendimiento de las selecciones nacionales y deportistas de alto nivel en el Estany de Banyoles.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 119,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de las subvenciones asciende a 625.000 euros, cuantía que se financiará con cargo a los créditos que al efecto se habiliten en el presupuesto del Consejo Superior de Deportes del ejercicio 2026. El desglose de este importe por subvención individual es el siguiente:",
+      "parrafo": 70,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "(en adelante, Consejo Superior de Deportes) y acompañadas de la documentación prevista en el apartado 4, deberán presentarse en el plazo máximo de quince días desde la entrada en vigor del presente real decreto en el registro electrónico accesible a través de la sede electrónica del Consejo Superior de Deportes.",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

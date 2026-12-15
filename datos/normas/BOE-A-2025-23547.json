@@ -134,5 +134,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento del Comité Español de Ética de la Investigación, aprobado por el Real Decreto 53/2023, de 31 de enero.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los documentos, informes, dictámenes o materiales que las personas deban remitir a requerimiento del Comité deberán ser enviados al mismo en el plazo de diez días hábiles a partir del siguiente al de la notificación de la correspondiente solicitud».",
+      "parrafo": 29,
+      "truncada": false
+    }
   }
 }

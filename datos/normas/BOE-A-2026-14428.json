@@ -96,5 +96,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Sin perjuicio de lo dispuesto en el artículo 4, el pasivo que quede tras la liquidación se repartirá entre los afiliados en proporción a su contribución anual acumulada al Eric Danubius, tal como se establece en el anexo 2, sin que pueda superar el importe de una contribución anual correspondiente a la media de los",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Sin perjuicio de lo dispuesto en el artículo 11, apartado 2, la segunda reunión se considerará válidamente constituida si al menos el 50 % de los afiliados están representados en ella.",
+      "parrafo": 150,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El informe deberá ser preparado por el director general y aprobado por la Asamblea General, y se transmitirá a la Comisión Europea y a las autoridades públicas pertinentes en un plazo de seis meses desde la finalización del ejercicio presupuestario correspondiente.",
+      "parrafo": 240,
+      "truncada": false
+    }
   }
 }

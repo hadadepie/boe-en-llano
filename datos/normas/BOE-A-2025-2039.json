@@ -160,5 +160,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es desarrollar la estructura, organización y contenido de los elementos integrantes y los instrumentos de gestión del Sistema Nacional de Formación Profesional, según lo establecido en el artículo 7 de la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Todos los elementos integrantes del Sistema Nacional de Formación Profesional y sus instrumentos de gestión tienen validez y son de aplicación en todo el territorio nacional.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 299,
+      "truncada": false
+    }
   }
 }

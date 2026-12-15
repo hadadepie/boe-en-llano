@@ -145,5 +145,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 532/2017, de 26 de mayo, por el que se regulan el reconocimiento y el funcionamiento de las organizaciones de productores del sector de frutas y hortalizas.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 613,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Anualmente, el volumen de cada producto retirado del mercado por la organización de productores con fines diferentes de la distribución gratuita no podrá superar el 10 % de la media del volumen anual de producción comercializada de dicho producto durante los tres años anteriores.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

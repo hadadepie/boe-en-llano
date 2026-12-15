@@ -106,5 +106,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, económico y social, de una subvención a la Real Federación Española de Automovilismo para financiar los gastos vinculados con la celebración del Rally Islas Canarias WRC 2026.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será entidad beneficiaria de la subvención la Real Federación Española de Automovilismo, federación deportiva española de la modalidad de automovilismo, con personalidad jurídica propia, plena capacidad de obrar y patrimonio propio.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 96,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de 1.200.000,00 euros, cuantía que se financiará con cargo a los créditos que al efecto se habiliten en el presupuesto del Consejo Superior de Deportes, O.A., del ejercicio 2026.",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud de la entidad interesada, dirigida a la persona titular de la presidencia del Consejo Superior de Deportes, O.A., y acompañada de la documentación prevista en el apartado 4, deberá presentarse en el plazo máximo de quince días desde la entrada en vigor del presente real decreto en el registro electrónico",
+      "parrafo": 23,
+      "truncada": true
+    }
   }
 }

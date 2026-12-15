@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión de una subvención directa, con carácter excepcional y por razones de interés público y social, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, a la Fundación Princesa de Asturias, para la",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención estará sujeta a las obligaciones previstas en el artículo 14 de la Ley 38/2003, de 17 de noviembre, así como a las que resulten de lo establecido en este real decreto.",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de trescientos mil euros (300.000,00 €).",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La presentación de la justificación de los gastos se realizará, como máximo, en el plazo de un mes desde la finalización de las actuaciones relacionadas con la convocatoria de los Premios Princesa de Asturias 2024, y en cualquier caso antes del 30 de noviembre de 2024.",
+      "parrafo": 63,
+      "truncada": false
+    }
   }
 }

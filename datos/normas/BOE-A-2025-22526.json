@@ -95,5 +95,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta resolución tiene por objeto la creación de la sede electrónica de la Autoridad Independiente de Protección del Informante, A.A.I. (en adelante, la Autoridad), como sede asociada al Punto de Acceso General electrónico (PAGe) de la Administración General del Estado, de conformidad con el artículo 38 de la",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La sede electrónica asociada de la Autoridad comprende los órganos y unidades pertenecientes a la misma de acuerdo con lo establecido en su Estatuto, aprobado por el Real Decreto 1101/2024, de 29 de octubre.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta resolución producirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La sede comenzará a operar en el momento que determine su titular, dentro del plazo máximo de seis meses a contar desde la fecha de producción de efectos.",
+      "parrafo": 45,
+      "truncada": false
+    }
   }
 }

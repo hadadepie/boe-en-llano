@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a las Administraciones públicas y entidades culturales que se indican en el artículo 3, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en",
+      "parrafo": 83,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las subvenciones previstas en este real decreto, por una cuantía total de 7.390.600 euros, se financiarán con cargo a los créditos de las aplicaciones correspondiente del presupuesto del Ministerio de Cultura, por importe de 4.995.600 euros, y del Instituto de la Cinematografía y de las Artes Audiovisuales, O.A. (en",
+      "parrafo": 95,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 292,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las subvenciones previstas en este real decreto, por una cuantía total de 7.390.600 euros, se financiarán con cargo a los créditos de las aplicaciones correspondiente del presupuesto del Ministerio de Cultura, por importe de 4.995.600 euros, y del Instituto de la Cinematografía y de las Artes Audiovisuales, O.A. (en",
+      "parrafo": 95,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas presentarán su solicitud en el plazo máximo de 15 días a contar desde dicha fecha mediante los formularios habilitados a tal efecto.",
+      "parrafo": 176,
+      "truncada": false
+    }
   }
 }

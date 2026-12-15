@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, social y económico, conforme al artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, de una subvención a Canarias Submarine Link, SLU, para el proyecto de expansión del",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La beneficiaria de la subvención regulada por este real decreto es la entidad Canarias Submarine Link, SLU, por ser la entidad promotora del proyecto 23-ES-DIG-CANALINK-BASE4-EXT de la convocatoria CEF-DIG-2023-GATEWAYS-WORKS según se detalla en la lista de reserva del anexo de la Decisión de ejecución de la Comisión",
+      "parrafo": 60,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Según la disposición final tercera, este real decreto entra en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 143,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La entidad beneficiaria garantizará el cumplimiento de las obligaciones de etiquetado digital, con un porcentaje del 100 por ciento, de acuerdo con lo previsto en el Plan de Recuperación, Transformación y Resiliencia y el Mecanismo de Recuperación y Resiliencia, establecido por el Reglamento del MRR, así como con lo",
+      "parrafo": 92,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Se consideran gastos subvencionables, a los efectos previstos en dicha ley, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen dentro del plazo establecido para su ejecución contemplado en el artículo 3.4 de este real decreto.",
+      "parrafo": 98,
+      "truncada": false
+    }
   }
 }

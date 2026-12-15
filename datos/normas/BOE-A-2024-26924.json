@@ -119,5 +119,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de desarrollo de la Ley Orgánica 11/2021, de 28 de diciembre, de lucha contra el dopaje en el Deporte, aprobado por el Real Decreto 792/2023, de 24 de octubre.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día 2 de enero de 2025.",
+      "parrafo": 300,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Podrá no aplicarse el criterio de representación paritaria y presencia equilibrada entre mujeres y hombres, en consonancia con el principio de acción positiva, cuando exista una representación de mujeres superior al sesenta por ciento que, en todo caso, deberá justificarse.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Tanto la persona deportista como la Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte podrán solicitar la revisión de dicha decisión ante la Agencia Mundial Antidopaje, en el plazo de quince días hábiles desde la recepción de dicha notificación, en los términos previstos por su propia normativa.",
+      "parrafo": 67,
+      "truncada": false
+    }
   }
 }

@@ -146,5 +146,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer y suprimir determinados estándares de competencias profesionales, en los términos recogidos en los artículos 3 y 4.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los estándares de competencias profesionales establecidos en este real decreto tienen validez y se aplican en todo el territorio nacional.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 114,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– Comparando la lectura del manómetro con el volumen de aire teórico, ajustando el manómetro si hay desviaciones mayores al 0,1 % y repitiendo la calibración hasta obtener una lectura precisa.",
+      "parrafo": 828,
+      "truncada": false
+    }
   }
 }

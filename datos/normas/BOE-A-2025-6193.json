@@ -121,5 +121,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto regular los servicios que prestan los medios públicos de comunicación audiovisual de titularidad de la Comunidad Autónoma de Galicia en el marco de la sociedad digital y que configuran el servicio público de comunicación audiovisual de la Comunidad Autónoma.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor a los veinte días naturales de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 403,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Un empeoramiento del resultado presupuestado con una desviación igual o superior al diez por ciento de la compensación por la prestación del servicio público de comunicación audiovisual.",
+      "parrafo": 233,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si no se consigue esta mayoría, en el plazo de un mes se repetirá la votación y bastará para la elección una mayoría de tres quintos.",
+      "parrafo": 149,
+      "truncada": false
+    }
   }
 }

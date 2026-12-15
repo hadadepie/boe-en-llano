@@ -311,5 +311,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el reconocimiento como cotizados al Régimen General de la Seguridad Social de los periodos de actividad en territorio español, como ministro de culto de las iglesias pertenecientes a la Federación de Entidades Religiosas Evangélicas de España (en adelante, FEREDE), desempeñados con",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto el reconocimiento como cotizados al Régimen General de la Seguridad Social de los periodos de actividad en territorio español, como ministro de culto de las iglesias pertenecientes a la Federación de Entidades Religiosas Evangélicas de España (en adelante, FEREDE), desempeñados con",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado», siendo de aplicación a los hechos causantes que se produzcan desde su entrada en vigor, sin perjuicio de lo previsto en la disposición transitoria única.",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En ningún caso, los periodos a reconocer sumados a los años de cotización efectiva a la Seguridad Social podrán dar lugar a la aplicación en el cálculo de la pensión de jubilación de un porcentaje superior al cien por ciento de la base reguladora.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La efectividad del reconocimiento de periodos como cotizados por parte del Instituto Nacional de la Seguridad Social estará condicionada al ingreso por las personas interesadas de la cantidad que en cada caso corresponda, dentro del plazo de un mes, a contar desde el día siguiente a la notificación de su importe a las",
+      "parrafo": 56,
+      "truncada": true
+    }
   }
 }

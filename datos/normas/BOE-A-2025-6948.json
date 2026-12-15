@@ -98,5 +98,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Acuerdo Internacional Administrativo se regirá e interpretará según la Resolución Res (2012)2 del Comité de Ministros, de 15 de febrero de 2012, por la que se establece la normativa para la adscripción en comisión de servicio al Consejo de Europa (Anexo A).",
+      "parrafo": 4,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor en la fecha de su aprobación y sustituye y reemplaza a la Resolución Res(2003)5, relativa al Reglamento para la adscripción al Consejo de Europa de funcionarios internacionales o nacionales, regionales o locales.",
+      "parrafo": 138,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La seguridad social reembolsará entre el 60 y el 90 % de los gastos con arreglo a las tarifas estándar.",
+      "parrafo": 469,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Deberán enviarse al fondo de seguro médico (CPAM) en el plazo de 48 horas desde la expedición del justificante.",
+      "parrafo": 495,
+      "truncada": false
+    }
   }
 }

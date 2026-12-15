@@ -111,5 +111,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El pasaporte provisional es una modalidad de pasaporte ordinario que se podrá expedir a las personas de nacionalidad española en las Oficinas Consulares de carrera españolas, cuando no sea posible expedir el modelo que incorpora el soporte de almacenamiento de los identificadores biométricos.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 9 de diciembre de 2025.",
+      "parrafo": 150,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Tras recibir la confirmación del Estado miembro de nacionalidad, el salvoconducto deberá ser emitido a la mayor brevedad y a más tardar en un plazo máximo de dos días hábiles a partir de la recepción de la confirmación.",
+      "parrafo": 85,
+      "truncada": false
+    }
   }
 }

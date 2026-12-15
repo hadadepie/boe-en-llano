@@ -122,5 +122,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer la ordenación, promoción y financiación del sistema de investigación científica y técnica, desarrollo tecnológico e innovación en el ámbito del Principado de Asturias sobre la base de criterios de excelencia, calidad y competitividad, en el marco de la normativa estatal y",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley tiene por objeto establecer la ordenación, promoción y financiación del sistema de investigación científica y técnica, desarrollo tecnológico e innovación en el ámbito del Principado de Asturias sobre la base de criterios de excelencia, calidad y competitividad, en el marco de la normativa estatal y",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Valor IO 2024: 2,4 %.",
+      "parrafo": 264,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El depósito de estos materiales deberá realizarse a continuación de la aceptación para publicación, y su puesta a disposición en acceso abierto debe realizarse en un plazo máximo de seis meses para el caso de las ciencias experimentales, médicas e ingenierías y de doce meses para el caso de las ciencias sociales y",
+      "parrafo": 456,
+      "truncada": true
+    }
   }
 }

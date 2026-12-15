@@ -141,5 +141,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto establecer la estructura y aspectos básicos de la ordenación de las enseñanzas artísticas superiores, en consonancia con los principios generales del Espacio Europeo de Educación Superior (en adelante, EEES).",
+      "parrafo": 146,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto se aplica a los estudios de grado en enseñanzas artísticas superiores, a los estudios de máster en enseñanzas artísticas, así como a las enseñanzas artísticas propias o de formación permanente.",
+      "parrafo": 150,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 717,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La mención de «Matrícula de Honor» podrá otorgarse a los estudiantes que hayan obtenido una calificación igual o superior a 9,0. Su número no podrá superar el cinco por ciento del estudiantado matriculado en una asignatura en el correspondiente curso académico, salvo que el número de estudiantes matriculados sea",
+      "parrafo": 229,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La administración educativa elaborará el informe teniendo en cuenta dicha información, de conformidad con el procedimiento que establezca al efecto y, en cualquier caso, en el plazo máximo de seis meses desde la presentación de la solicitud por el centro.",
+      "parrafo": 535,
+      "truncada": false
+    }
   }
 }

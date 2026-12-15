@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, de subvenciones de carácter singular a favor de las entidades beneficiarias que figuran en el artículo 3.1 y para el desarrollo de las acciones aprobadas en los Planes de Trabajo 2025 para estos",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias de estas subvenciones se relacionan en el anexo y se corresponden con las comunidades autónomas competentes en materia de Formación Profesional u organismos o entidades de la Administración General del Estado o del sector público institucional estatal que sean titulares de los Centros de",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 154,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En todo caso, no podrá dedicarse más del 15 % de la cuantía destinada a la beneficiaria a costes indirectos.",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Subdirección General de Centros y Emprendimiento examinará las solicitudes y, si advirtiese defectos formales u omisiones susceptibles de subsanación, lo comunicará a las entidades interesadas, concediéndoles un plazo máximo de diez días hábiles para formalizar dicha subsanación, indicándole que, si no subsana o",
+      "parrafo": 53,
+      "truncada": true
+    }
   }
 }

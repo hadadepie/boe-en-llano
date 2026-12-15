@@ -203,5 +203,27 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. No integración en la base imponible del Impuesto sobre la Renta de las Personas Físicas y del Impuesto sobre Sociedades de determinadas ayudas concedidas por la Comunitat Valenciana.",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 134,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Obligaciones de ejercicios anteriores» por importe de 11.332.539,42 euros a cuya financiación le resultará de aplicación el artículo 59 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, para financiar los importes correspondientes a las prestaciones necesarias para la atención a afectados, tramitación de",
+      "parrafo": 105,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "SA (IRYO), facilitarán al Instituto Nacional de la Seguridad Social, Instituto Social de la Marina y Dirección General de Ordenación de la Seguridad Social en el plazo de 15 días desde la entrada en vigor del presente real decreto-ley, el listado de pasajeros de los trenes, así como el listado de personas fallecidas.",
+      "parrafo": 92,
+      "truncada": true
+    }
   }
 }

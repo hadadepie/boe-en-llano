@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Para la celebración de los Foros Globales de la UNESCO se establecen claras normas de inclusión y accesibilidad para las personas con discapacidades de toda índole.",
+      "parrafo": 185,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo se aplicará de forma provisional desde la fecha en que las Partes firmen la presente carta, y entrará en vigor en la fecha de recepción por la UNESCO de la notificación del Gobierno del Reino de España, cursada por escrito y por conducto diplomático, en la que se confirme el cumplimiento de los",
+      "parrafo": 52,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "– papel para hacer fotocopias y material de oficina 100 % reciclado y de origen sostenible;",
+      "parrafo": 222,
+      "truncada": false
+    }
   }
 }

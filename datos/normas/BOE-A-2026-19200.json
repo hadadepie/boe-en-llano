@@ -212,5 +212,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto desarrollar el artículo 8.5 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, en particular, en materia de información sobre los elementos esenciales del contrato de trabajo y sobre las principales",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto será de aplicación a todas las empresas y personas trabajadoras incluidas en el artículo 1 del texto refundido de la Ley del Estatuto de los Trabajadores, sin perjuicio de lo establecido en los siguientes apartados.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente norma entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 214,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin perjuicio de la entrada en vigor de las obligaciones previstas en esta norma en los términos de la disposición final cuarta, el Ministerio de Trabajo y Economía Social, a través del Servicio Público de Empleo Estatal y en un plazo máximo de veinte días desde la publicación en el «Boletín Oficial del Estado» de este",
+      "parrafo": 191,
+      "truncada": true
+    }
   }
 }

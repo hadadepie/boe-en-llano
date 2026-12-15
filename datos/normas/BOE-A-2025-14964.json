@@ -117,5 +117,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente orden es establecer la composición y funcionamiento del Comité de Participación del Consejo Interministerial de Organismos Modificados Genéticamente, constituido por el artículo 6.5 del Reglamento general para el desarrollo y ejecución de la Ley 9/2003, de 25 de abril, por la que se establece",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los miembros que discrepen del acuerdo mayoritario podrán formular su voto particular por escrito dirigido al Secretario en el plazo de dos días.",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

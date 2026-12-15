@@ -123,5 +123,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se establece una cláusula de garantía para compensar la capitalidad de Palma mediante la siguiente financiación especial:",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este decreto ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de las Illes Balears».",
+      "parrafo": 107,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La Administración de la Comunidad Autónoma de las Illes Balears debe asumir el setenta por ciento de la cuantía total anual mencionada, con un mínimo de cuatro millones de euros anuales, mientras que el treinta por ciento restante debe asumirlo el Consejo Insular de Ibiza.»",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«2. En el supuesto de que estas personas, mediante la participación en estos procesos de estabilización, logren la condición de personal funcionario de carrera o personal laboral fijo, quedarán obligadas, en el plazo de cuatro años, a contar a partir de la fecha límite de finalización de los procesos selectivos",
+      "parrafo": 81,
+      "truncada": true
+    }
   }
 }

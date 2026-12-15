@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Fundació Barcelona Mobile World Capital Foundation destinada a financiar las actividades vinculadas a la organización del Mobile World Congress (MWC) en la ciudad de Barcelona durante el ejercicio 2025.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la Fundació Barcelona Mobile World Capital Foundation.",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 118,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A partir de 2025, conforme a dicha enmienda 3 del Host City Party Agreement (HCPA), se establece un incremento de la aportación anual del Ministerio de Transformación Digital y de la Función Pública de 5 a 8 millones de euros.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud de la subvención se presentará a través de la sede electrónica asociada del Ministerio para la Transformación Digital y de la Función Pública, en el plazo de diez días hábiles desde la entrada en vigor de este real decreto, dirigida a la Subdirección General de Ayudas, órgano instructor del procedimiento.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

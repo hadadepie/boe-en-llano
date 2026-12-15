@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Tener reconocida la condición de operador económico autorizado de acuerdo con lo establecido en el Reglamento (UE) n.º 952/2013, del Parlamento Europeo y del Consejo, de 9 de octubre de 2013, por el que se establece el código aduanero de la Unión.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto foral legislativo de armonización tributaria entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra», con efectos desde el 22 de diciembre de 2024.",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– El importe mínimo de la garantía será del 110 por ciento de la cuota del Impuesto sobre el Valor Añadido correspondiente a las operaciones asimiladas a la importación a que se refiere el tercer párrafo del artículo 19.5.º de la Ley 37/1992 realizadas en los dos meses inmediatamente anteriores.",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

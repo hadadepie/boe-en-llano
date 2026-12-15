@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto establecer el régimen aplicable a la concesión directa de una subvención destinada a financiar la organización y desarrollo del evento South Summit España 2025, así como de las actividades conexas inherentes a su realización, por parte de la entidad beneficiaria identificada en",
+      "parrafo": 54,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de la subvención regulada en este real decreto es la sociedad Spain Startup and Investors Services, SL, organizadora del evento South Summit España.",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 171,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía de la subvención será de ochocientos mil euros (800.000,00 euros) y se financiará con cargo al presupuesto de gastos del Ministerio para la Transformación Digital y de la Función Pública.",
+      "parrafo": 127,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud de la subvención se presentará por la entidad beneficiaria a través de la sede electrónica asociada del Ministerio para la Transformación Digital y de la Función Pública en el plazo de diez días hábiles desde la entrada en vigor de este real decreto, dirigida a la Subdirección General de Ayudas, órgano",
+      "parrafo": 120,
+      "truncada": true
+    }
   }
 }

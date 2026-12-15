@@ -112,5 +112,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1009/2022, de 5 de diciembre, por el que se establecen las normas reguladoras de la concesión directa de un préstamo a la empresa Airbus Helicopters España, S.A.U., para el programa de los helicópteros Tigre MKIII.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 87,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El préstamo a AHE se concede por un importe de setecientos siete millones quinientos treinta y tres mil quinientos noventa y dos euros (707.533.592 €) y tiene carácter plurianual.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

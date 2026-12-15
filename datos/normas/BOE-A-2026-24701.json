@@ -213,5 +213,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras",
+      "parrafo": 93,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto y el reglamento entrarán en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 346,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El 20 por ciento, cuando se trate de actividades que determinen el rendimiento neto por el método de estimación directa, en cualquiera de sus modalidades.",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los obligados tributarios del artículo 3.2, en relación con sus actividades de producción y comercialización de los sistemas informáticos, deberán ofrecer sus productos plenamente adaptados al reglamento en el plazo máximo de nueve meses desde la entrada en vigor de la orden ministerial a que se refiere la disposición",
+      "parrafo": 348,
+      "truncada": true
+    }
   }
 }

@@ -119,5 +119,32 @@
       "duracion": "título: «incendio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las bases reguladoras, en régimen de concesión directa, de acuerdo con lo señalado por el artículo 22.2 c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, de ayudas de carácter excepcional en favor de las explotaciones agrarias afectadas por incendios",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Para la obtención de las ayudas previstas en este real decreto, los beneficiarios deberán reunir los requisitos establecidos en el artículo 13 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 105,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 126,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de esta subvención suplementaria correspondiente a cada póliza de hasta el 70% de la prima del seguro, se calculará detrayendo la cuantía de la subvención que ya se hubiera otorgado por la Entidad Estatal de Seguros Agrarios, O.A., (ENESA) y, en su caso, por la comunidad autónoma correspondiente, de modo que",
+      "parrafo": 42,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El pago de esta ayuda se efectuará por la Agrupación Española de Entidades Aseguradoras de los Seguros Agrarios Combinados, SA, (AGROSEGURO) en el plazo máximo de dos meses a contar desde la fecha de entrada en vigor del presente real decreto, siempre y cuando estuvieran disponibles las correspondientes actas de",
+      "parrafo": 45,
+      "truncada": true
+    }
   }
 }

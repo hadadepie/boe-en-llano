@@ -256,5 +256,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los Estatutos del Instituto de las Mujeres, Organismo Autónomo (en adelante, el Instituto), cuyo texto se inserta a continuación.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A tal efecto, en el plazo de seis meses desde la entrada en vigor de este real decreto, ambos organismos suscribirán un convenio que contenga:",
+      "parrafo": 63,
+      "truncada": false
+    }
   }
 }

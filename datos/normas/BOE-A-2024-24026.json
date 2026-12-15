@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del texto refundido de la Ley Foral del Impuesto sobre la Renta de las Personas Físicas.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra», con los efectos en ella previstos.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Si no pudiera acreditarse la cuantía de las aportaciones que no hayan podido ser objeto de reducción o minoración en la base imponible, se integrará el 75 por ciento de las prestaciones por jubilación o invalidez percibidas.»",
+      "parrafo": 13,
+      "truncada": false
+    }
   }
 }

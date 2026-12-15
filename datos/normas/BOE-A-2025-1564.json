@@ -131,5 +131,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional, y por razones de interés público, social y económico, de subvenciones de carácter singular a favor de las entidades beneficiarias que se especifican en el apartado 1 del artículo 5, por su participación en la ejecución de los",
+      "parrafo": 90,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias de las subvenciones reguladas por este real decreto son las entidades promotoras de los siguientes proyectos o actuaciones subvencionadas, autorizadas y contempladas por la Comisión Europea en el marco de los Proyectos Importantes de Interés Común Europeo (PIICE) para fomentar la",
+      "parrafo": 165,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 431,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Conforme al artículo 13.3 bis de la Ley 38/2003, de 17 de noviembre, para subvenciones de importe superior a 30.000 euros, las personas físicas y jurídicas, distintas de las entidades de derecho público, con ánimo de lucro sujetas a la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la",
+      "parrafo": 132,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La propuesta de resolución definitiva se notificará a los interesados que hayan sido propuestos como beneficiarios, para que en el plazo de diez días hábiles comuniquen su aceptación expresa.",
+      "parrafo": 147,
+      "truncada": false
+    }
   }
 }

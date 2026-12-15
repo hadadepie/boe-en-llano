@@ -100,5 +100,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es objeto de este Decreto-ley la regulación de la concesión directa de ayudas, con carácter extraordinario, para el alumnado matriculado en centros docentes públicos no universitarios de la Comunidad Autónoma de Extremadura, que con derecho al servicio de transporte escolar durante el curso escolar 2025-2026 se vea",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán personas beneficiarias de esta ayuda individualizada aquel alumnado que se haya visto afectado por la falta de prestación del servicio educativo complementario de transporte escolar, que tenga derecho al servicio educativo complementario de transporte escolar, conforme al Decreto 203/2008, de 26 de septiembre,",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura» (https://doe.juntaex.es/).",
+      "parrafo": 71,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se abonará 0,26 euros/kilómetro teniendo en cuenta un recorrido de ida y vuelta por día lectivo, entre el domicilio familiar y el centro escolar en que esté matriculado el alumno.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Quienes no aparezcan en dicha relación y consideren que tienen derecho a percibir la ayuda podrán presentar solicitud según modelo normalizado que se acompaña como anexo I al presente Decreto-ley en el plazo improrrogable de los cinco días hábiles siguientes a la publicación de la relación provisional a la que se",
+      "parrafo": 34,
+      "truncada": true
+    }
   }
 }

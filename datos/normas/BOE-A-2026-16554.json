@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto, en virtud del artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, el establecimiento de las normas reguladoras para la concesión directa de ayudas, en forma de subvención, para impulsar un Plan de Choque para la renovación de equipamientos en el sector de",
+      "parrafo": 70,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Podrán ser beneficiarios de las subvenciones previstas en este real decreto tanto las personas físicas y jurídicas, como las comunidades de bienes y sociedades civiles sin personalidad jurídica que estén dadas de alta en el Censo de empresarios, profesionales y retenedores de la Agencia Estatal de Administración",
+      "parrafo": 87,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 225,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía total de este plan de choque será de 15 millones de euros.",
+      "parrafo": 118,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La persona titular de la Secretaría de Estado de Turismo dictará resolución de concesión dentro del plazo máximo de seis meses, según lo establecido en el apartado 4 del artículo 25 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.",
+      "parrafo": 169,
+      "truncada": false
+    }
   }
 }

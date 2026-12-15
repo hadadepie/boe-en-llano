@@ -250,5 +250,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto desarrollar lo dispuesto en el título V y en el título VIII de la Ley 6/2023, de 17 de marzo, respecto de las empresas de servicios de inversión.",
+      "parrafo": 250,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Artículo 4. Supuestos de no aplicación de los requisitos y obligaciones establecidos en la Ley 6/2023, de 17 de marzo, relativo a la prestación de servicios de inversión y otras excepciones relativas a la prestación de servicios y actividades de inversión.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 1806,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Con carácter general son las entidades cuyo valor total de sus activos consolidados o el grupo del que formen parte sea igual o superior a 30.000 millones de euros.",
+      "parrafo": 213,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No obstante lo anterior, las siguientes modificaciones estructurales estarán exentas del procedimiento de autorización y de los requisitos previstos en este capítulo, debiendo únicamente ser comunicadas a la CNMV en el plazo de 10 días desde su inscripción en el Registro Mercantil:",
+      "parrafo": 584,
+      "truncada": false
+    }
   }
 }

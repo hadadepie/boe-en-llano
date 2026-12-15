@@ -90,5 +90,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se autoriza a Sociedad de Desarrollo de Navarra, SL, para realizar un préstamo, en una o varias operaciones, con Sunsundegui, SA, hasta un máximo de 4 millones de euros.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se autoriza a Sociedad de Desarrollo de Navarra, SL, para realizar un préstamo, en una o varias operaciones, con Sunsundegui, SA, hasta un máximo de 4 millones de euros.",
+      "parrafo": 9,
+      "truncada": false
+    }
   }
 }

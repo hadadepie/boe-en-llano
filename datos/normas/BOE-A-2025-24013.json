@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a favor de la Comunidad Autónoma del País Vasco para la conversión de la Iglesia de San Francisco de Asís de Vitoria-Gasteiz en el Memorial de las Víctimas del 3 de marzo de 1976.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria estará sujeta a las obligaciones previstas en el artículo 14 de la Ley 38/2003, de 17 de noviembre, así como a las que resulten de lo establecido en este real decreto.",
+      "parrafo": 73,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 103,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de la subvención asciende a 600.000 euros, que se financiarán con cargo a la aplicación presupuestaria 22.03.925M.752 en el capítulo VII correspondientes al presupuesto de gastos del Ministerio de Política Territorial y Memoria Democrática para 2025, tras la tramitación de la correspondiente",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El procedimiento se iniciará de oficio con la entrada en vigor de este real decreto, tras la cual la entidad beneficiaria presentará una solicitud en el plazo máximo de diez días hábiles a través del registro electrónico accesible en la sede electrónica asociada del Ministerio de Política Territorial y Memoria",
+      "parrafo": 49,
+      "truncada": true
+    }
   }
 }

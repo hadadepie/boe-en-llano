@@ -89,5 +89,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Asimismo, se establece que también será preceptivo el informe del Consejo Universitario de Canarias.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 130,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Por orden de su titular, podrá denegarse la conformidad en un plazo de tres meses, en los términos previstos en el artículo 96 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, o normativa que la sustituya.",
+      "parrafo": 119,
+      "truncada": false
+    }
   }
 }

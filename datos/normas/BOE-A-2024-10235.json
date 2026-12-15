@@ -336,5 +336,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre.",
+      "parrafo": 105,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente norma entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 710,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía del subsidio será igual a los siguientes porcentajes del indicador público de rentas de efectos múltiples mensual vigente en cada momento: el 95 por ciento durante los ciento ochenta primeros días, el 90 por ciento desde el día ciento ochenta y uno al día trescientos sesenta, y el 80 por ciento a partir del",
+      "parrafo": 235,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El derecho a la reanudación nacerá a partir del término de la causa de suspensión siempre que se solicite en el plazo de los quince días siguientes, y el reconocimiento de la reanudación requerirá la inscripción como demandante de empleo y la reactivación del acuerdo de actividad a que se refiere el artículo 3 de la",
+      "parrafo": 145,
+      "truncada": true
+    }
   }
 }

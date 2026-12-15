@@ -172,5 +172,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Medidas en materia de transporte ferroviario y por carretera",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Renfe Viajeros S.M.E., SA, aplicará a las personas que cumplan los requisitos establecidos en el artículo 1, durante el periodo y con las condiciones establecidas en dicho artículo, un descuento del 90 % sobre el precio del billete sencillo y el billete de ida y vuelta en los servicios de transporte ferroviario de",
+      "parrafo": 60,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las empresas ferroviarias que decidan aplicar este descuento en los servicios comerciales deberán comunicarlo mediante escrito remitido en el plazo máximo de diez días desde la entrada en vigor de este real decreto-ley, a la Dirección General de Transporte por Carretera y Ferrocarril del Ministerio de Transportes y",
+      "parrafo": 72,
+      "truncada": true
+    }
   }
 }

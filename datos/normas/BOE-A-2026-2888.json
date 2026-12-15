@@ -114,5 +114,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Coste máximo del alquiler de la vivienda objeto de este complemento: 500,00 euros/mes.",
+      "parrafo": 389,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día 1 de enero de 2026, salvo los apartados uno a diecisiete del artículo 39, que entrarán en vigor el mismo día de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 1095,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En los estados de gastos de los presupuestos integrados por los entes a los que se refiere el artículo 1.a), b) y c), se aprueban créditos para la ejecución de los distintos programas por importe de 6.872.657.299 euros, cuya financiación figura en el estado de ingresos con el siguiente detalle:",
+      "parrafo": 90,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En estos supuestos, la autorización del gasto corresponderá a la persona titular de la consejería competente por razón de la materia, dando cuenta al Consejo de Gobierno en el plazo de un mes desde su autorización.",
+      "parrafo": 338,
+      "truncada": false
+    }
   }
 }

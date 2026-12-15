@@ -112,5 +112,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1528/2012, de 8 de noviembre, por el que se establecen las normas aplicables a los subproductos animales y los productos derivados no destinados al consumo humano.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 234,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Comunicarán cualquier variación en los datos consignados en el registro a las autoridades competentes en el plazo máximo de un mes, mediante escrito dirigido a las autoridades competentes.»",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

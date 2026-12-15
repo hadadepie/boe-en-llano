@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones de carácter singular a las administraciones públicas, instituciones y entidades culturales que se indican en el artículo 3, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones,",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Al Ayuntamiento de Brañosera para la celebración del 1.200 aniversario de la Carta Puebla de Brañosera, por importe de 69.000 euros.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 139,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Al Ayuntamiento de Brañosera para la celebración del 1.200 aniversario de la Carta Puebla de Brañosera, por importe de 69.000 euros.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas presentarán su solicitud en el plazo máximo de diez días desde su entrada en vigor en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de Cultura, mediante los formularios habilitados a tal efecto, conforme a lo dispuesto en el artículo 14.2 de la",
+      "parrafo": 60,
+      "truncada": true
+    }
   }
 }

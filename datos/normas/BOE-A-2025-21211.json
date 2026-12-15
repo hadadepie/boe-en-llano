@@ -108,5 +108,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1051/2022, de 27 de diciembre, por el que se establecen normas para la nutrición sostenible en los suelos agrarios.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de enero de 2023, si bien surtirá efectos a partir de 1 de enero de 2024, salvo el apartado 1 del artículo 4, el artículo 5 y el artículo 18, que surtirán efectos el 1 de enero de 2026.»",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«a) En los recintos con pendientes medias superiores al 10 % o de superficie inferior a una hectárea cuando no sean colindantes con otros recintos de la misma explotación.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. El cuaderno de explotación se pondrá a disposición de la autoridad competente en el plazo máximo de un mes cuando ésta así lo solicite e incluirá bajo la responsabilidad del titular de la explotación, lo indicado en el artículo 4.1, además de la información y la documentación que se especifica en los párrafos",
+      "parrafo": 33,
+      "truncada": true
+    }
   }
 }

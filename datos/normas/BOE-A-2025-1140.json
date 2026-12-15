@@ -113,5 +113,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden DEF/810/2015, de 4 de mayo, por la que se aprueban las directrices generales para la elaboración de los currículos de la enseñanza de formación para el acceso a las diferentes escalas de oficiales de los cuerpos de las Fuerzas Armadas.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«5. El periodo de orientación y adaptación a la vida militar, es obligatorio y se podrá, en su caso, incluir en el plazo de tiempo en el que se imparta el complemento formativo adicional, siendo su duración de tres semanas sucesivas.»",
+      "parrafo": 63,
+      "truncada": false
+    }
   }
 }

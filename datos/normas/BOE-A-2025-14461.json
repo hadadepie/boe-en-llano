@@ -116,5 +116,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto aprobar una serie de medidas urgentes para la protección de las personas y el medio natural en el ámbito de la comunidad autónoma de las Illes Balears en lo que se refiere a determinadas explotaciones ganaderas intensivas de aves de corral, según el censo ganadero y la proximidad a los núcleos",
+      "parrafo": 44,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entra en vigor el mismo día de su publicación en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 106,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. Las cooperativas de las Illes Balears que se hayan constituido antes de la entrada en vigor de esta ley presentarán, en el Registro de Cooperativas, sus estatutos adaptados a la misma en el plazo de tres años y seis meses desde la entrada en vigor de la misma ley.»",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

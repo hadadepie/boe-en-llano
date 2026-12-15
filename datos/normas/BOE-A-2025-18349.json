@@ -117,5 +117,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, económico y social, la concesión directa de subvenciones para la financiación de iniciativas locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, económico y social, la concesión directa de subvenciones para la financiación de iniciativas locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 210,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los gastos de esta partida no podrán superar, en su conjunto, el 5 % del importe total subvencionado del proyecto, a no ser que, en atención a la naturaleza del mismo, se autorice otro porcentaje por la persona titular del Ministerio de Inclusión, Seguridad Social y Migraciones, sin perjuicio de las delegaciones de",
+      "parrafo": 85,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La solicitud, de acuerdo con el formulario del anexo II, por parte de las entidades beneficiarias deberá presentarse en el plazo de 10 días hábiles desde el día de la entrada en vigor del presente real decreto con la identificación de la entidad, la descripción del proyecto objeto de la subvención según el modelo del",
+      "parrafo": 58,
+      "truncada": true
+    }
   }
 }

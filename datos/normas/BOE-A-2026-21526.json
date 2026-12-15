@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la entidad Fundación Minería y Vida para la financiación de los trabajos necesarios para contribuir a la ejecución de las actividades correspondientes a la actuación A16.M23 del I Plan de Acción para la Gestión Sostenible de las",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la entidad Fundación Minería y Vida para la financiación de los trabajos necesarios para contribuir a la ejecución de las actividades correspondientes a la actuación A16.M23 del I Plan de Acción para la Gestión Sostenible de las",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los gastos indirectos subvencionables no podrán superar, en su conjunto, el límite máximo del 15 % de los gastos directos justificados para cada uno de los proyectos.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Con carácter previo a la resolución, la beneficiaria presentará la solicitud de esta subvención en el plazo máximo de quince días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio para la Transición Ecológica y el Reto",
+      "parrafo": 30,
+      "truncada": true
+    }
   }
 }

@@ -119,5 +119,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto regular las bases para la transformación gradual del sistema educativo de la Comunidad Autónoma del País Vasco, con la finalidad de adaptarlo a las exigencias derivadas de la sociedad vasca.",
+      "parrafo": 84,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Llevar a cabo acciones de cobertura de las necesidades de los centros, y de asistencia, orientación y asesoramiento en la ejecución de sus proyectos y programas didácticos, y en la implantación, en su caso, de las reformas y los programas educativos propios o de los propuestos por la Administración.",
+      "parrafo": 771,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al mes de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 923,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin perjuicio de lo establecido en el título VI, en el plazo máximo de dos años desde la entrada en vigor de esta ley, el departamento competente en materia de educación presentará ante el Parlamento Vasco el marco regulador de la autonomía de los centros públicos.",
+      "parrafo": 906,
+      "truncada": false
+    }
   }
 }

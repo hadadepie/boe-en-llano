@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1007/2023, de 5 de diciembre, por el que se aprueba el reglamento que establece los requisitos que deben adoptar los sistemas y programas informáticos o electrónicos que soporten los procesos de facturación de empresarios y profesionales, y la estandarización de formatos de los registros",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto y el reglamento entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de nueve meses desde la entrada en vigor de la orden ministerial a que se refiere la disposición final tercera de este real decreto estará disponible en la sede de la Agencia Estatal de Administración Tributaria el servicio para la recepción de los registros de facturación remitidos por los Sistemas",
+      "parrafo": 34,
+      "truncada": true
+    }
   }
 }

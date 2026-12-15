@@ -109,5 +109,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La distribución de la jornada y la fijación de los horarios del Cuerpo Superior Jurídico de Letrados de la Administración de Justicia se determinará a través del calendario laboral que, con carácter anual, se aprobará por el órgano competente del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes previo",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente resolución será de aplicación al Cuerpo Superior Jurídico de Letrados de la Administración de Justicia, personal directivo de la Administración de Justicia, quien ejerce, junto a la fe pública judicial, las funciones de organización, gestión y dirección técnico-procesal que le atribuye la Ley Orgánica del",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 45,
+      "truncada": false
+    }
   }
 }

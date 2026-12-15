@@ -88,5 +88,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El número máximo de miembros del Claustro Universitario, excluidos los citados en los apartados a), b) y c) siguientes, se fija en doscientos.",
+      "parrafo": 492,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Este tercio debe incluir, como mínimo, un 30 % del personal de los cuerpos docentes universitarios y del profesorado permanente laboral.",
+      "parrafo": 525,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión Electoral proclamará a las candidatas y candidatos en el plazo de cuatro días naturales después del período de presentación de candidaturas.",
+      "parrafo": 638,
+      "truncada": false
+    }
   }
 }

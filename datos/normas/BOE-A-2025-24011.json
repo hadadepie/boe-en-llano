@@ -157,5 +157,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es el desarrollo del régimen del contrato formativo previsto en el artículo 11 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, en sus dos modalidades:",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Contrato de formación en alternancia.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 266,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Centros de trabajo de más de cincuenta personas trabajadoras: veinte por ciento del total de la plantilla.",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad responsable de impartir la formación deberá poner a disposición el diploma o, en su caso, el certificado de asistencia, a las personas participantes en el plazo máximo de dos meses a partir de la fecha de finalización de la actividad formativa.",
+      "parrafo": 158,
+      "truncada": false
+    }
   }
 }

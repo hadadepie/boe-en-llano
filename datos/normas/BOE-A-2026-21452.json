@@ -115,5 +115,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de subvenciones de carácter singular a favor de las entidades beneficiarias que figuran en el artículo 3 y para las actuaciones que se mencionan en los distintos capítulos del título II",
+      "parrafo": 68,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Fundación Yehudi Menuhin España (FYME), para el desarrollo del programa MUS-E en los centros educativos ubicados en las ciudades de Ceuta y Melilla, para favorecer la inclusión social, cultural y educativa de niños, niñas y jóvenes desfavorecidos, a través de actividades artísticas.",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 346,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total de las subvenciones asciende a 4.877.976,00 euros, cuantía que se financiará con cargo a los créditos habilitados en el presupuesto del Ministerio de Educación, Formación Profesional y Deportes del ejercicio 2026.",
+      "parrafo": 124,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando las subvenciones estén cofinanciadas con fondos europeos, las entidades beneficiarias deberán presentar, en los términos y dentro del plazo que se establezcan en la resolución de concesión, una declaración responsable en la que se relacionen de forma detallada las subvenciones, ayudas, ingresos o recursos",
+      "parrafo": 90,
+      "truncada": true
+    }
   }
 }

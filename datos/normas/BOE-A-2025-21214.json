@@ -119,5 +119,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, para la financiación de actividades locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, para la financiación de actividades locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 170,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "(5.000.000 de euros), que se reparten entre los ayuntamientos beneficiarios de forma equitativa, asignándose a cada uno de ellos la cantidad de un millón seiscientos sesenta y seis mil seiscientos sesenta y seis euros con sesenta y seis céntimos (1.666.666,66 de euros), de acuerdo con los datos recogidos en el anexo.",
+      "parrafo": 98,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La solicitud deberá presentarse antes de que concluya el plazo para la realización de la actividad subvencionable, entendiéndose desestimada de no concederse mediante resolución expresa en el plazo de quince días.",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

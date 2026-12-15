@@ -109,5 +109,32 @@
       "duracion": "«vigente hasta»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Modificación del Texto Refundido de las disposiciones legales de la Comunidad Autónoma de Extremadura en materia de tributos cedidos por el Estado, aprobado por Decreto Legislativo 1/2018, de 10 de abril.",
+      "parrafo": 98,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Que sean titulares de explotaciones agrícolas que figuren en el Registro General de la Producción Agraria (REGEPA) a 30 de junio de 2023 y que cuenten en su explotación con superficie de cultivo de cereza en las comarcas de Extremadura indicadas en el anexo IV.",
+      "parrafo": 198,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura», si bien los apartados 1, 2 y 3 del artículo 1, relativos al Impuesto sobre la Renta de las Personas Físicas y al Impuesto sobre el Patrimonio, surtirán efectos desde el 1 de enero de 2023.",
+      "parrafo": 306,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El contribuyente podrá aplicar sobre la cuota íntegra autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción del 30 % de las cantidades satisfechas en el período impositivo en concepto de alquiler de su vivienda habitual, con el límite de 1.000 euros anuales, siempre y cuando se cumplan los",
+      "parrafo": 152,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La Consejería de Agricultura, Ganadería y Desarrollo Sostenible publicará, en el plazo máximo de diez días desde la publicación de este Decreto-ley, en el portal Web Juntaex, https://www.juntaex.es/temas/agricultura-ganaderia/gestion-agricola, la relación provisional de personas titulares de explotaciones con",
+      "parrafo": 258,
+      "truncada": true
+    }
   }
 }

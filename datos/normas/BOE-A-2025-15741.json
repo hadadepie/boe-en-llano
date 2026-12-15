@@ -182,5 +182,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta norma entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 164,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía de la prestación será igual al 100 por ciento del indicador público de renta de efectos múltiples (IPREM) vigente en cada momento, salvo que la base reguladora calculada conforme al artículo 179 o al artículo 248 fuese de cuantía inferior, en cuyo caso se estará a esta.",
+      "parrafo": 148,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En los casos de parto prematuro y en aquellos en que, por cualquier otra causa, el neonato deba permanecer hospitalizado a continuación del parto, el periodo de suspensión podrá computarse, a instancia de la madre biológica o del otro progenitor, a partir de la fecha del alta hospitalaria.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

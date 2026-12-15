@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer la concesión directa de una subvención para la organización del evento y las actividades relacionadas con él que desarrolla la entidad beneficiaria indicada en el artículo 3, por la concurrencia de razones de interés público, social, económico y científico para la",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de la subvención regulada en este real decreto es Spain Startup and Investors Services, SL, organizadora del evento South Summit España.",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 149,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía de la subvención será de ochocientos mil euros (800.000,00 euros) y se financiará con cargo al presupuesto de gastos del Ministerio para la Transformación Digital y de la Función Pública.",
+      "parrafo": 118,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución será notificada electrónicamente al interesado mediante la puesta a disposición a través de la Dirección Electrónica Habilitada única y, de forma complementaria a lo anterior, mediante comparecencia en sede electrónica dentro del plazo de diez días hábiles a partir de la fecha en que se ha dictado la",
+      "parrafo": 114,
+      "truncada": true
+    }
   }
 }

@@ -144,5 +144,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene como objeto la aprobación del arancel de derechos de los profesionales de la Procura cuyo texto se incluye a continuación.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El arancel de derechos de los profesionales de la Procura regula los derechos devengados por dichos profesionales en las actuaciones profesionales seguidas en toda clase de asuntos judiciales, así como ante las administraciones públicas.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía global por derechos devengados por un profesional de la Procura no podrá exceder de 75.000 euros por el conjunto de actuaciones vinculadas entre sí que pertenezcan a un mismo asunto, en sus diferentes instancias.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las disposiciones previstas en este real decreto se aplicarán a todos los procedimientos que se inicien a partir de su entrada en vigor.",
+      "parrafo": 28,
+      "truncada": false
+    }
   }
 }

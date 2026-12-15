@@ -113,5 +113,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Resolución de 27 de marzo de 2018, de la Presidencia del Consorcio de Compensación de Seguros, por la que se aprueban los modelos de declaración e ingreso por vía electrónica de los recargos recaudados por las entidades aseguradoras.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos en las declaraciones presentadas en el Sistema de Información de Recargos a partir del día 1 del mes siguiente a la entrada en vigor de la obligatoriedad de contratar el seguro de responsabilidad civil de vehículos personales ligeros, excepto en lo relativo a la ampliación del",
+      "parrafo": 63,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La devolución se realizará en el plazo máximo de 15 días desde la recepción de la información solicitada.»",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

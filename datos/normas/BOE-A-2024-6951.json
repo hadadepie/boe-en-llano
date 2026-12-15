@@ -396,5 +396,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el libro sexto del Código tributario de Catalunya, que se publica a continuación.",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las reducciones establecidas en las subsecciones de tercera a décima se aplican tanto en caso de adquisición de la plena propiedad o de la nuda propiedad como en caso de adquisición de cualquier otro derecho sobre los bienes afectados.",
+      "parrafo": 425,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este Decreto legislativo entrará en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 83,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe del mínimo personal del contribuyente es, con carácter general, de 5.550 euros anuales.",
+      "parrafo": 139,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La subrogación debe producirse, en ambos casos, en el plazo de seis meses desde la fecha de transmisión de la vivienda habitual del causante.",
+      "parrafo": 381,
+      "truncada": false
+    }
   }
 }

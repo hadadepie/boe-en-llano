@@ -127,5 +127,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Mediante este real decreto se crea el Museo Cajal, como Museo Nacional de titularidad estatal, dependiente del Ministerio de Ciencia, Innovación y Universidades a través de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 161,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de un año a partir de la entrada en vigor de este real decreto, por orden de la persona titular del Ministerio de Ciencia, e Innovación y Universidades, se aprobará el Reglamento de régimen interno del Museo Cajal en el que se regularán, entre otros aspectos, las funciones complementarias que se le",
+      "parrafo": 147,
+      "truncada": true
+    }
   }
 }

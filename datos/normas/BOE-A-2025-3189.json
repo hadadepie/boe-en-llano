@@ -151,5 +151,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento del título de especialista en Laboratorio Clínico y, en consecuencia, la supresión del título de especialista en Análisis Clínicos y del título de especialista en Bioquímica Clínica.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de tres meses desde la entrada en vigor de este real decreto se constituirá la Comisión Nacional de la Especialidad de Laboratorio Clínico.",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

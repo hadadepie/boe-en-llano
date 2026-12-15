@@ -259,5 +259,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto:",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los UAS civiles y a las aeronaves no tripuladas civiles y, en todo caso, a su personal y a las organizaciones que participen en sus actividades;",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Las demás disposiciones de este real decreto entrarán en vigor y aplicación a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 1062,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En ningún caso el alumno podrá ser evaluado por personas que le hayan proporcionado más del 25 % de la formación en aptitudes prácticas.",
+      "parrafo": 259,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los gestores de aeródromos, helipuertos y los proveedores ATS afectados tienen la obligación de coordinarse con el operador de UAS en el plazo máximo de un mes desde que:",
+      "parrafo": 425,
+      "truncada": false
+    }
   }
 }

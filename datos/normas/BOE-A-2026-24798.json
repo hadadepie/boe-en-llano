@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, institucional y social, de una subvención al Consejo Federal Español del Movimiento Europeo (en adelante, CFEME) y a la Liga Europea de Cooperación Económica (en adelante, LECE) para el",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades que serán beneficiarias de esta subvención son el Consejo Federal Español del Movimiento Europeo y la Liga Europea de Cooperación Económica.",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 143,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención al CFEME asciende a setenta y tres mil quinientos sesenta euros (73.560,00 €) y el importe de la subvención a la LECE asciende a once mil euros (11.000,00 €), que se financiarán con cargo a las aplicaciones presupuestarias 12.02.02.142B.481.00 (CFEME) y 12.02.02.142B.481.04 (LECE) del",
+      "parrafo": 58,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias presentarán una solicitud, dirigida a la persona titular de la Secretaría de Estado para la Unión Europea, en el plazo de diez días hábiles desde la entrada en vigor de este real decreto, a través de la sede electrónica asociada del Ministerio de Asuntos Exteriores, Unión Europea y",
+      "parrafo": 62,
+      "truncada": true
+    }
   }
 }

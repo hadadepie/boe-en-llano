@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Fundación César Carlos –por la singularidad de su actividad– en aplicación de lo previsto en el artículo 22.2.c) de Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en su artículo 28.2 y 3, por",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será entidad beneficiaria de la subvención la Fundación César Carlos por un importe de 482.500 euros.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 103,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Será entidad beneficiaria de la subvención la Fundación César Carlos por un importe de 482.500 euros.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad presentará su solicitud en el plazo máximo de diez días, desde esa entrada en vigor, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de Ciencia, Innovación y Universidades mediante los formularios habilitados a tal efecto, conforme a lo dispuesto en el",
+      "parrafo": 40,
+      "truncada": true
+    }
   }
 }

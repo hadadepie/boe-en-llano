@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En el año 2027, las retribuciones del personal al servicio del sector público podrán experimentar un incremento global máximo del 4,5 por ciento, respecto de las vigentes a 31 de diciembre de 2026, incluidos en estas últimas los incrementos que puedan resultar de lo previsto en el artículo 2.2 del Real",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En el año 2027, las retribuciones del personal al servicio del sector público podrán experimentar un incremento global máximo del 4,5 por ciento, respecto de las vigentes a 31 de diciembre de 2026, incluidos en estas últimas los incrementos que puedan resultar de lo previsto en el artículo 2.2 del Real",
+      "parrafo": 25,
+      "truncada": true
+    }
   }
 }

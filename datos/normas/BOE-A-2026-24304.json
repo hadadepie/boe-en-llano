@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras de la concesión directa de anticipos reembolsables en la forma de préstamos varias entidades, en relación con las actividades de desarrollo industrial de los programas que se indican en el artículo 3, con carácter excepcional y por razones de interés",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Indra Espacio, SLU, GMV Aerospace and Defence, SAU, Cipherbit, SLU, para el programa de gestión directa: Obtención capacidad PNT Robusta, Unión Temporal de Empresas.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 145,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Ley 18/1982. Abreviadamente «UTE PNT-R» para el programa de gestión directa: «Obtención capacidad PNT robusta», la cantidad de 1.082.000.000 euros.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias, en el plazo de quince días hábiles desde la entrada en vigor de este real decreto, presentarán la solicitud y la documentación correspondiente a través del registro electrónico, accesible a través de la sede electrónica asociada al Ministerio de Industria y Turismo.",
+      "parrafo": 70,
+      "truncada": false
+    }
   }
 }

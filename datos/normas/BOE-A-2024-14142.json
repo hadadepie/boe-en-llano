@@ -121,5 +121,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las credenciales de homologación al título de Graduado en Educación Secundaria Obligatoria se expedirán sin calificación.",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta resolución entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "60-100 %",
+      "parrafo": 408,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Aplicable a los estudios cursados a partir del año académico 1992.",
+      "parrafo": 141,
+      "truncada": false
+    }
   }
 }

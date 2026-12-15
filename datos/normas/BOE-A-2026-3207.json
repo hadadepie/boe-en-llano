@@ -101,5 +101,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "– Certificado justificativo final del gasto total ejecutado por parte de ONU-Hábitat, a través de su División de Programa Regional, en el marco del Proyecto objeto de este acuerdo (informe financiero).",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor en la fecha de la última firma y finalizará transcurridos cuatro años des de la misma.",
+      "parrafo": 139,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Program Support Cost (costes indirectos 13 %)*.",
+      "parrafo": 349,
+      "truncada": false
+    }
   }
 }

@@ -131,5 +131,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto-ley se dicta al amparo de lo dispuesto en el artículo 149.1.13.ª que atribuye al Estado la competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica, en cuanto la norma tiene por objeto garantizar la ejecución de inversiones estratégicas de",
+      "parrafo": 61,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A la Entidad Pública Empresarial RENFE-Operadora a una o varias operaciones extraordinarias de créditos, independiente del límite de endeudamiento establecido en la Ley de Presupuestos Generales del Estado vigente, de 671.061,00 miles de euros en el ejercicio 2026. Este límite se entenderá como un incremento neto",
+      "parrafo": 55,
+      "truncada": true
+    }
   }
 }

@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa de una subvención a Audiovisual Fianzas SGR (en adelante, CREA SGR), en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiario de esta subvención la sociedad de garantía recíproca CREA SGR.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 97,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención regulada en este real decreto asciende a un total de quinientos mil euros (500.000,00 €) para la dotación del fondo de provisiones técnicas de CREA SGR.",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud de subvención se dirigirá al titular del órgano concedente y se debe presentar en el plazo de siete días hábiles a partir de la entrada en vigor de este real decreto.",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

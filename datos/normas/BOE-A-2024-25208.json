@@ -116,5 +116,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a favor de entidades cuyo objeto social y actividades están relacionadas con la divulgación y promoción de la memoria democrática, desde diversos campos, como el de la transferencia del conocimiento, la divulgación de la historia desde la",
+      "parrafo": 38,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias estarán sujeta a las obligaciones previstas en el artículo 14 de la Ley 38/2003, de 17 de noviembre, así como a las que resulten de lo establecido en este real decreto.",
+      "parrafo": 99,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 136,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Diputación provincial de Cuenca, para desarrollar un centro de interpretación de la Guerrilla Antifranquista, por importe de 100.000 euros.",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El procedimiento se iniciará con la entrada en vigor del real decreto y las entidades beneficiarias presentarán una solicitud en el plazo máximo de diez días a través del registro electrónico accesible en la sede electrónica asociada del Ministerio de Política Territorial y Memoria Democrática.",
+      "parrafo": 75,
+      "truncada": false
+    }
   }
 }

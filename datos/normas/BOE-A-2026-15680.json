@@ -114,5 +114,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto:",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Tener personalidad jurídica propia.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 241,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades y las redes de colaboración del tercer sector social deben adaptarse a lo establecido por la presente ley en el plazo de dieciocho meses a contar de su entrada en vigor.",
+      "parrafo": 212,
+      "truncada": false
+    }
   }
 }

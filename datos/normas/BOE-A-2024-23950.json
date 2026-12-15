@@ -95,5 +95,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Desde las cero horas del día 19 de noviembre de 2024, el precio máximo de venta, antes de impuestos, de aplicación a los suministros de gases licuados del petróleo incluidos en el ámbito de aplicación de esta resolución será de 108,3428 c€/kg.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente resolución será de aplicación en todo el territorio español a los suministros de los gases licuados del petróleo pendientes de ejecución el día 19 de noviembre de 2024, sin perjuicio de que los pedidos correspondientes tengan fecha anterior.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta resolución surtirá efectos desde el día 19 de noviembre de 2024.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

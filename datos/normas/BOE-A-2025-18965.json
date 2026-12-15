@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Comunidad Autónoma de la Región de Murcia para la financiación, con cargo a los Presupuestos Generales del Estado para el año 2024, prorrogados para 2025, de los trabajos necesarios para proporcionar seguridad estructural y proceder",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención es la Comunidad Autónoma de la Región de Murcia.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 87,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía de la subvención será de dos millones ochenta y un mil doscientos cinco euros con diez céntimos de euros (2.081.205,10 €) del presupuesto de la actuación a financiar del artículo 6.1. La actuación se financiará con cargo a la aplicación presupuestaria 23.09.423N.754 «Rehabilitación de emplazamientos mineros",
+      "parrafo": 61,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La beneficiaria presentará dicha solicitud de subvención dirigida a la Secretaría de Estado de Energía en el plazo máximo de quince días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociado del Ministerio para la Transición Ecológica y el Reto",
+      "parrafo": 27,
+      "truncada": true
+    }
   }
 }

@@ -128,5 +128,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer los apoyos profesionales que deben ser prestados a las personas con discapacidad, para que de forma subsidiaria a los prestados por el entorno natural y los del ámbito comunitario resulten necesarios para que puedan desarrollar su proyecto de vida, respetando su voluntad y",
+      "parrafo": 47,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Que tengan la consideración de ciudadanas de Castilla y León.",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Castilla y León».",
+      "parrafo": 239,
+      "truncada": false
+    }
   }
 }

@@ -104,5 +104,22 @@
       "duracion": "título: «incendio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En virtud de lo expuesto, en ejercicio de la autorización contenida en el artículo 33 del Estatuto de Autonomía de Extremadura, a iniciativa de la Presidenta, a propuesta de la Consejería de Cultura, Turismo, Jóvenes y Deportes, previa deliberación del Consejo de Gobierno en su sesión de fecha 18 de noviembre de 2025,",
+      "parrafo": 133,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura» (http://doe.juntaex.es).",
+      "parrafo": 263,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«1. Las ayudas de este capítulo se financiarán por importe de 666.000,00 euros con cargo a la aplicación presupuestaria 150060000/G/342A/47000, Fondo CAG0000001, proyecto de gasto 20250508 «AYUDAS AL SECTOR TURÍSTICO UBICADO EN ZONAS AFECTADAS POR LOS INCENDIOS.»",
+      "parrafo": 258,
+      "truncada": false
+    }
   }
 }

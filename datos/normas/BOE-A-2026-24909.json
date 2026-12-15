@@ -151,5 +151,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto desarrollar parcialmente la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo, en lo relativo a la información vinculada a la interrupción voluntaria del embarazo regulada en su artículo 17, y al funcionamiento del comité",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto será de aplicación, en el ámbito de sus respectivas competencias, a las administraciones sanitarias, a los centros públicos y privados acreditados y al personal sanitario que intervenga en la información previa al consentimiento en la interrupción voluntaria del embarazo, de acuerdo con la Ley",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 124,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La comunidad autónoma asignará el caso, en un plazo máximo de 24 horas desde la recepción de la petición, al comité clínico que proceda, a fin de que se emita el correspondiente dictamen.",
+      "parrafo": 100,
+      "truncada": false
+    }
   }
 }

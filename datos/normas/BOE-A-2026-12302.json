@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente capítulo tiene por objeto aprobar las ayudas extraordinarias destinadas a apoyar al sector primario de Canarias que se identifican a continuación, no incluidas en el Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio, con la finalidad de",
+      "parrafo": 103,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Ser personas físicas o jurídicas, comunidades de bienes o entidades que carezcan de personalidad jurídica.",
+      "parrafo": 123,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el día siguiente a su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 206,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Si en el mes de abril la variación en Canarias del IPC de las gasolinas y gasóleos no supera en más de un 15 por ciento el IPC del mismo mes del año anterior, de acuerdo con la información que publique en mayo el Instituto Nacional de Estadística, la reducción del tipo regulada en este apartado dejará de aplicarse en",
+      "parrafo": 80,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Del ejercicio de esta atribución se dará cuenta al Gobierno de Canarias en el plazo de quince (15) días.",
+      "parrafo": 135,
+      "truncada": false
+    }
   }
 }

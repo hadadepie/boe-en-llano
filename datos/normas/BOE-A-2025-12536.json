@@ -94,5 +94,27 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Medidas relacionadas con prestaciones económicas de carácter social",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín oficial de Aragón».",
+      "parrafo": 44,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Durante el año 2025, la cuantía garantizada, en cómputo mensual, de la Prestación Aragonesa Complementaria del Ingreso Mínimo Vital queda fijada, en el supuesto de una persona beneficiaria individual, en 700 euros con efectos desde el 1 de enero del año 2025.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "2.º Los actos de concesión de las subvenciones contenidas en el anexo que incorpora este decreto-ley se dictarán a partir de su entrada en vigor y se notificarán con el plazo suficiente para que los documentos de reconocimiento de la obligación se contabilicen en el presupuesto del ejercicio 2025.",
+      "parrafo": 42,
+      "truncada": false
+    }
   }
 }

@@ -170,5 +170,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer los requisitos técnicos y de información del sistema español de factura electrónica obligatoria entre empresarios y profesionales; los requisitos exigibles a las plataformas de intercambio de facturas electrónicas, entre ellos, los de interoperabilidad e interconexión",
+      "parrafo": 67,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Los empresarios y profesionales que, de conformidad con el Reglamento por el que se regulan las obligaciones de facturación, aprobado por el Real Decreto 1619/2012, de 30 de noviembre, estén obligados a expedir y entregar factura por las operaciones que realicen en el desarrollo de su actividad empresarial o",
+      "parrafo": 79,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 234,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Doce meses después, para los empresarios y profesionales cuyo volumen de operaciones, calculado conforme al artículo 121 de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, haya excedido de 8 millones de euros durante el año natural inmediato anterior.",
+      "parrafo": 236,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Una vez recibida una solicitud de interconexión por parte de un operador de plataforma privada de intercambio de facturas electrónicas, es su responsabilidad que dicha interconexión esté operativa en un plazo máximo de un mes desde la fecha de recepción de la solicitud.",
+      "parrafo": 113,
+      "truncada": false
+    }
   }
 }

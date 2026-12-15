@@ -116,5 +116,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto aprobar el programa formativo de la especialidad de Medicina Intensiva, los criterios de evaluación de sus especialistas en formación y los requisitos de acreditación de las unidades docentes de Medicina Intensiva, cuyo contenido se publica como anexos I y II.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El programa formativo, los criterios de evaluación de sus especialistas en formación, así como los requisitos de acreditación de las unidades docentes serán de aplicación a las personas especialistas en formación de la especialidad de Medicina Intensiva que se incorporen a su plaza en formación en unidades docentes de",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La relación entre el número de personas especialistas en formación y especialistas en Medicina Intensiva adscritos a la UD no debería superar el 65 %.",
+      "parrafo": 1065,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el supuesto de que se produzca el acuerdo previsto en el párrafo anterior, la comisión de docencia notificará en el plazo de quince días al Registro Nacional de Especialistas en Formación, mediante registro electrónico oficial y, en su caso y de manera complementaria, por otros medios electrónicos, la aplicación del",
+      "parrafo": 22,
+      "truncada": true
+    }
   }
 }

@@ -187,5 +187,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto la creación de la Ventanilla Única Digital de Arrendamientos y el desarrollo del procedimiento de registro único de arrendamientos, en aplicación del Reglamento (UE) 2024/1028 del Parlamento Europeo y del Consejo, de 11 de abril de 2024, sobre la recogida y el intercambio de",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "De acuerdo con el Reglamento (UE) 2024/1028 del Parlamento Europeo y del Consejo, de 11 de abril de 2024, el ámbito objetivo de este real decreto comprende tanto los servicios prestados por las plataformas en línea a anfitriones que prestan servicios de alquiler de alojamientos de corta duración en España,",
+      "parrafo": 39,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día 2 de enero de 2025, desplegando efectos sus disposiciones el 1 de julio de 2025, para otorgar un plazo suficiente para realizar las adaptaciones de carácter tecnológico y funcional necesarias por parte de todos los actores implicados en el cumplimiento de la norma.",
+      "parrafo": 141,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dar cumplimiento en un plazo de cuarenta y ocho horas desde la notificación a las resoluciones administrativas por las que se ordene la eliminación o inhabilitación del acceso a anuncios vinculados a un número de registro suspendido o retirado.",
+      "parrafo": 63,
+      "truncada": false
+    }
   }
 }

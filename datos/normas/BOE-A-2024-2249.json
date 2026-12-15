@@ -114,5 +114,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento del Impuesto sobre la Renta de las Personas Físicas, aprobado por el Real Decreto 439/2007, de 30 de marzo.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "2.ª Contribuyente cuyo cónyuge no obtenga rentas superiores a 1.500 euros anuales, excluidas las exentas.",
+      "parrafo": 38,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la entrada en vigor del Real Decreto 142/2024, de 6 de febrero, por el que se modifica el Reglamento del Impuesto sobre la Renta de las Personas Físicas, aprobado por el Real Decreto 439/2007, de 30 de marzo, en materia de retenciones e ingresos a cuenta, para calcular el tipo de retención o ingreso a",
+      "parrafo": 63,
+      "truncada": true
+    }
   }
 }

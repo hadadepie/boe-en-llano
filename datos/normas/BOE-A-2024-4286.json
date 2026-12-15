@@ -112,5 +112,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Estas normas tienen por objeto desarrollar el marco general para la calidad de la enseñanza militar y de su evaluación.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de dos meses desde la ejecución de la evaluación externa de los centros, deberán ser elevados los informes de la misma.",
+      "parrafo": 112,
+      "truncada": false
+    }
   }
 }

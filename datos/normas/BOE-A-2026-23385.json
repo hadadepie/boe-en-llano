@@ -100,5 +100,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las nóminas ordinarias para el percibo de los haberes activos del mes de diciembre deberán tener su entrada en las oficinas de contabilidad con fecha límite del día 9 del citado mes.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta orden ministerial regula las operaciones de cierre del ejercicio 2026 relativas a la contabilidad del presupuesto de gastos y operaciones no presupuestarias de la Administración General del Estado, organismos autónomos del Estado y del resto de entidades con presupuesto limitativo a las que se refiere el",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los haberes activos y pasivos correspondientes al mes de diciembre serán satisfechos conjuntamente a partir del día 18 del mismo mes.",
+      "parrafo": 10,
+      "truncada": false
+    }
   }
 }

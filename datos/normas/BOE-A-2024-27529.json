@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden HAC/998/2019, de 23 de septiembre, por la que se regula el cumplimiento de la obligación de llevanza de la contabilidad de los productos objeto de los Impuestos Especiales de Fabricación.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Cuando se trate de productos objeto del Impuesto sobre las Labores del Tabaco, se deberá indicar el peso neto en kilogramos con dos decimales basados en un contenido de humedad del 14 % en peso.",
+      "parrafo": 396,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de que el asiento contable no se hubiera registrado dentro del plazo establecido en el artículo 5 de esta orden, el plazo de suministro se computará desde la finalización del citado plazo.",
+      "parrafo": 68,
+      "truncada": false
+    }
   }
 }

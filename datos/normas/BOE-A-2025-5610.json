@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Estadística de Convenios Colectivos de Trabajo tiene por objeto proporcionar información estadística sobre los aspectos más relevantes de los convenios colectivos de trabajo así como del resultado de los procesos de negociación colectiva realizada en el año en curso y anteriores.",
+      "parrafo": 1268,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 147,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "%",
+      "parrafo": 202,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Gobierno de Navarra aprobará el Programa Anual de Estadística de 2025 en el plazo máximo de tres meses a partir de la entrada en vigor de la presente ley foral.",
+      "parrafo": 86,
+      "truncada": false
+    }
   }
 }

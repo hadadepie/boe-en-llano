@@ -110,5 +110,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento del Impuesto sobre la Renta de las Personas Físicas, aprobado por el Real Decreto 439/2007, de 30 de marzo.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 103,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Declaración de los saldos por importe superior a 6.000 euros, existentes a 31 de diciembre, de los créditos y préstamos por ellas concedidos en la que se incluirá el nombre y apellidos o razón social o denominación completa y el número de identificación fiscal del acreditado o prestatario.",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

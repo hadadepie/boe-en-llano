@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto crea la Comisión Interministerial para la incorporación de criterios de innovación en la contratación pública, como órgano colegiado de los previstos en el artículo 22.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y regula el Plan para la Innovación en la Contratación",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 82,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión Interministerial para la incorporación de criterios de innovación en la contratación pública se constituirá en el plazo de un mes desde la entrada en vigor del presente real decreto.",
+      "parrafo": 78,
+      "truncada": false
+    }
   }
 }

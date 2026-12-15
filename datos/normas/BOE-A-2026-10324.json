@@ -190,5 +190,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del artículo 102 del texto refundido de la Ley de garantías y uso racional de los medicamentos y productos sanitarios, aprobado por el Real Decreto Legislativo 1/2015, de 24 de julio.",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Un 60 % del PVP para las personas que ostenten la condición de asegurado activo y sus beneficiarios o pensionistas de la Seguridad Social y sus beneficiarios cuya renta sea igual o superior a 100.000 euros consignada en la casilla de base liquidable general y del ahorro de la declaración del Impuesto sobre la Renta de",
+      "parrafo": 68,
+      "truncada": true
+    }
   }
 }

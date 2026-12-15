@@ -91,5 +91,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Procedimiento para el desarrollo del Catálogo de Recursos de la Seguridad Nacional, nivel Comunidades y Ciudades Autónomas.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo se publicará en el «Boletín Oficial del Estado» y producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de dos años a contar desde la publicación del presente Acuerdo, el Consejo de Seguridad Nacional elevará la propuesta de Catálogo de recursos de la Seguridad Nacional, nivel Comunidades y Ciudades Autónomas, para su consideración por el Consejo de Ministros.",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

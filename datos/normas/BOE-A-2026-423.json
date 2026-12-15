@@ -200,5 +200,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer la regulación en materia de vivienda en la Comunidad Autónoma de Andalucía, para favorecer el ejercicio del derecho a una vivienda digna y adecuada a la situación personal, familiar, económica, social y de capacidad funcional de las personas físicas con vecindad",
+      "parrafo": 276,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley se aplica a toda edificación situada en la Comunidad Autónoma de Andalucía, cuyo destino, total o parcial, sea de uso residencial, con independencia de su régimen jurídico.",
+      "parrafo": 289,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al mes de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 1460,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Esta situación ha desvelado la debilidad de la oferta de la vivienda en alquiler, que proviene de personas propietarias privadas en un 95%, en muchos casos no profesionalizadas y totalmente autónomas en sus decisiones, por lo que, ante situaciones de inseguridad o incertidumbre en la aplicación de las normas de",
+      "parrafo": 199,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "A estos efectos, la declaración establecerá un plazo máximo de solicitud de las licencias para los proyectos de obras que se acojan a esta previsión.",
+      "parrafo": 577,
+      "truncada": false
+    }
   }
 }

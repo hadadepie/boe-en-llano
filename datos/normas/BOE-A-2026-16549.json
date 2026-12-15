@@ -97,5 +97,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1463/2018 de 21 de diciembre, por el que se desarrollan las obligaciones del servicio público de noticias de titularidad estatal encomendado a la Agencia EFE, S.M.E., S.A.U., y su compensación económica.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», si bien será aplicable al ejercicio presupuestario de 2026 computado desde el 1 de enero de 2026.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«a) Ventas de servicios en el mercado de América latina incluido Estados Unidos: En la hipótesis de contraste se mantiene un nivel de 47 % de ventas en dichos mercados, dada la importancia otorgada por los mismos a la información sobre España y a la información internacional suministrada por la Agencia EFE.",
+      "parrafo": 23,
+      "truncada": false
+    }
   }
 }

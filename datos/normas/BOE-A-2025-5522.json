@@ -253,5 +253,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los Planes de Ordenación del Medio Natural y Rural tienen por objeto la protección, conservación y mejora de ámbitos territoriales supramunicipales de manifiesto interés por su valor y características geográficas, morfológicas, agrícolas, ganaderas, forestales, paisajísticas o ecológicas, en desarrollo de las",
+      "parrafo": 65,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 1121,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cesión de la participación de la comunidad en las plusvalías del planeamiento se determinará atendiendo únicamente al incremento de edificabilidad media ponderada del ámbito de suelo urbanizado definido en el instrumento de planeamiento y se concretará en un 5 por ciento del referido incremento.",
+      "parrafo": 154,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Su equivalente económico, con destino a la mejora de las redes públicas locales del área homogénea que deberá materializarse en un plazo máximo de cinco años desde su entrega.",
+      "parrafo": 153,
+      "truncada": false
+    }
   }
 }

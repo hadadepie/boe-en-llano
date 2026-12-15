@@ -104,5 +104,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la composición y el funcionamiento de la Comisión Interministerial de Voluntariado, tal y como establece la disposición adicional segunda de la Ley 45/2015, de 14 de octubre, de Voluntariado.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El pleno de la Comisión Interministerial de Voluntariado se constituirá en el plazo máximo de seis meses desde la entrada en vigor de este real decreto.",
+      "parrafo": 78,
+      "truncada": false
+    }
   }
 }

@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta circular tiene por objeto:",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente circular entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "RFP: 6,95 %.",
+      "parrafo": 29,
+      "truncada": false
+    }
   }
 }

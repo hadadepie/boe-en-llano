@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "Lo dispuesto en esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid» y, en el ámbito del Impuesto sobre la Renta de las Personas Físicas, será de aplicación a todos los períodos impositivos que se inicien a partir del 1 de enero de 2024.",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los contribuyentes menores de cuarenta años podrán deducir el 30 por ciento, con un máximo de deducción de 1.237,20 euros, de las cantidades que hayan satisfecho en el período impositivo por el arrendamiento de su vivienda habitual.",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de que la vivienda adquirida no llegue a habitarse efectivamente en el plazo de doce meses desde su adquisición o construcción o no se habite efectivamente durante un plazo mínimo continuado de tres años, salvo que concurran las circunstancias indicadas en la disposición adicional vigésimo tercera de la",
+      "parrafo": 114,
+      "truncada": true
+    }
   }
 }

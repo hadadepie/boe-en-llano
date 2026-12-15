@@ -129,5 +129,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El apoyo para el ejercicio de la capacidad jurídica tiene por objeto la toma de decisiones con efectos jurídicos, tanto del ámbito personal como patrimonial.",
+      "parrafo": 318,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Pueden ser beneficiarias de patrimonios protegidos constituidos de acuerdo con el presente capítulo las personas con un grado de discapacidad intelectual igual o superior al 33 % o con un grado discapacidad física o sensorial igual o superior al 65%.",
+      "parrafo": 638,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor a los seis meses de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 1183,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Si el volumen de ingresos brutos de la persona menor de edad supera los 100.000 euros anuales, o si percibe rentas de pensiones u otros rendimientos periódicos superiores, en conjunto, a los 7.500 euros mensuales, la autoridad judicial puede pedir a las personas que ejercen la tutela o la administración patrimonial que",
+      "parrafo": 170,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las personas jurídicas deben notificar a la entidad pública competente el nombramiento y el cese como tutoras en el plazo de quince días desde que han tenido lugar.",
+      "parrafo": 124,
+      "truncada": false
+    }
   }
 }

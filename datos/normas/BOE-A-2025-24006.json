@@ -105,5 +105,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Acuerdo es aplicable a las aguas y márgenes delimitadas conforme a lo dispuesto en los artículos 2 y 4 del Tratado entre el Reino de España y la República Portuguesa por el que se establece la línea de cierre de las desembocaduras de los ríos Miño y Guadiana y se delimitan los tramos internacionales de",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente Acuerdo es aplicable a las aguas y márgenes delimitadas conforme a lo dispuesto en los artículos 2 y 4 del Tratado entre el Reino de España y la República Portuguesa por el que se establece la línea de cierre de las desembocaduras de los ríos Miño y Guadiana y se delimitan los tramos internacionales de",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor treinta (30) días después de recibirse la última notificación, por escrito y vía diplomática, confirmando que se han cumplido los requisitos de derecho interno de las Partes necesarios a tal efecto.",
+      "parrafo": 251,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las infracciones tipificadas por el presente Acuerdo son sancionadas con multas de 80 a 10.000 euros, de acuerdo con la siguiente escala:",
+      "parrafo": 203,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de no poder presentar en el momento la documentación referida en los puntos 1 y 2 del presente artículo, deberán hacerlo en un plazo de cuarenta y ocho (48) horas.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

@@ -84,5 +84,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se acuerda, para el año 2023, la emisión, acuñación y puesta en circulación de monedas de colección «250 Aniversario de Jorge Juan».",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La emisión se compone de una pieza de 8 reales, de valor facial 10 euro, con el siguiente detalle:",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

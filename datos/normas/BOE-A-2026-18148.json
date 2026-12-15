@@ -560,5 +560,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto-ley tiene por objeto regular, en el ámbito de la Administración General del Estado y de su sector público institucional, la relación entre los grupos de interés y las personas titulares de puestos públicos susceptibles de recibir influencia, en los términos previstos en el artículo 4, en aras",
+      "parrafo": 65,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto-ley tiene por objeto regular, en el ámbito de la Administración General del Estado y de su sector público institucional, la relación entre los grupos de interés y las personas titulares de puestos públicos susceptibles de recibir influencia, en los términos previstos en el artículo 4, en aras",
+      "parrafo": 65,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el “Boletín Oficial del Estado”.",
+      "parrafo": 301,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Registro de grupos de interés o la cancelación de la inscripción en el registro, así como con la prohibición de volver a solicitar la inscripción durante un periodo de entre un mínimo de dos años y un máximo de cinco años, y multa de 5.000 a 40.000 euros, en función de la gravedad de la infracción y de la reincidencia.",
+      "parrafo": 223,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Se entenderá caducada la inscripción, transcurrido el plazo de tres años desde la última actualización o modificación, sin perjuicio de que toda la información incorporada al Registro se mantendrá publicada durante el plazo necesario para facilitar la trazabilidad en el tiempo de las actuaciones desarrolladas por el",
+      "parrafo": 137,
+      "truncada": true
+    }
   }
 }

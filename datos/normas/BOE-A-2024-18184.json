@@ -107,5 +107,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Asociación Red Innpulso-Red de Ciudades de la Ciencia y la Innovación (en adelante, ARINN), para gastos de funcionamiento, principalmente, en bienes y servicios.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la ARINN.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 69,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La entidad beneficiaria podrá subcontratar el 85 % de las actividades necesarias para el mejor cumplimiento de los objetivos que motivan el otorgamiento directo de esta subvención, dentro de los límites fijados en el artículo 29 de la Ley 38/2003, de 17 de noviembre, y en su Reglamento.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La justificación se realizará en el plazo de un mes desde la finalización del plazo de ejecución, sin perjuicio del sometimiento a la comprobación y el control que fueran pertinentes.",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

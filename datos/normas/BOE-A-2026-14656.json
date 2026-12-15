@@ -138,5 +138,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden TMS/368/2019, de 28 de marzo, por la que se desarrolla el Real Decreto 694/2017, de 3 de julio, por el que se desarrolla la Ley 30/2015, de 9 de septiembre, por la que se regula el Sistema de Formación Profesional para el Empleo en el ámbito laboral, en relación con la oferta formativa de las",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Finalmente, al menos el 20 por ciento restante del importe concedido se hará efectivo una vez finalizada y justificada la subvención concedida, mediante la presentación de la documentación prevista en el artículo 14.2 o, en su caso, 14.3. A estos efectos, en los supuestos en los que el pago de la subvención se realice",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El pago restante que deba realizar la Administración, según lo previsto en el párrafo anterior, se hará efectivo en el plazo máximo de doce meses desde la presentación de la justificación final de la actividad objeto de subvención, salvo cuando se aplique el régimen de concesión y justificación a través de módulos",
+      "parrafo": 24,
+      "truncada": true
+    }
   }
 }

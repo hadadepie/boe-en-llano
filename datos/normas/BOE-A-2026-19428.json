@@ -107,5 +107,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Medidas en materia de Cámaras Oficiales de Comercio, Industria y Servicios en el ámbito de la comunidad autónoma de Extremadura",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor a partir el día siguiente al de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades locales deberán proceder a la adaptación de sus ordenanzas en el plazo máximo de un año desde la entrada en vigor de esta norma.",
+      "parrafo": 99,
+      "truncada": false
+    }
   }
 }

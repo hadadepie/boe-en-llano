@@ -120,5 +120,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto determinar y actualizar las sedes electrónicas correspondientes a los órganos del Ministerio de Hacienda con la condición de sedes electrónicas asociadas a la Sede Electrónica del Punto de Acceso General electrónico (PAGe) de la Administración General del Estado, con el fin de dar",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente orden tiene por objeto determinar y actualizar las sedes electrónicas correspondientes a los órganos del Ministerio de Hacienda con la condición de sedes electrónicas asociadas a la Sede Electrónica del Punto de Acceso General electrónico (PAGe) de la Administración General del Estado, con el fin de dar",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden producirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 103,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses desde la eficacia de esta orden deberán acordarse instrumentos de adhesión por parte de los organismos públicos y entidades de derecho público ya alojados en la Sede Electrónica Central en dicha fecha.",
+      "parrafo": 101,
+      "truncada": false
+    }
   }
 }

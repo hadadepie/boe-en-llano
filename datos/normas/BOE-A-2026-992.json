@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto reconocer y garantizar, en el ámbito de la Comunitat Valenciana, el derecho de acceso al entorno a las personas con discapacidad que, para su auxilio y apoyo, precisen de la utilización de un perro de asistencia.",
+      "parrafo": 99,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta ley es de aplicación a las personas usuarias de los perros de asistencia definidos en el artículo 3, en cualquiera de las modalidades previstas en el artículo 4, que se encuentren en el ámbito territorial de la Comunitat Valenciana.",
+      "parrafo": 103,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 439,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Mantener suscrita una póliza de seguro de responsabilidad civil para indemnizar eventuales daños a terceros causados por el perro de asistencia, con una cobertura mínima de 300.000 euros.",
+      "parrafo": 227,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El órgano competente acordará dejar sin efecto la resolución de suspensión de la condición de perro de asistencia si, dentro del plazo de seis meses desde la notificación de la misma, la persona usuaria o propietaria aporta:",
+      "parrafo": 293,
+      "truncada": false
+    }
   }
 }

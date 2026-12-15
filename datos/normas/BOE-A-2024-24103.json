@@ -119,5 +119,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Conforme al artículo 3 del Reglamento de Ejecución (UE) 2024/2146, de la Comisión, de 2 de agosto de 2024:",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las disposiciones contenidas en el artículo 2 de este real decreto serán de aplicación en las regiones que se hayan visto afectadas durante el invierno y la primavera de 2024 por sequías graves o precipitaciones excesivas hasta el punto de impedir a las personas viticultoras realizar las operaciones necesarias",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

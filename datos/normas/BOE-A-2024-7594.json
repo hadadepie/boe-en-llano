@@ -128,5 +128,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobación de los Estatutos Generales de los Colegios de Protésicos Dentales de España y de su Consejo General.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Falta de asistencia injustificada al cuarenta por ciento de las reuniones convocadas en un año.",
+      "parrafo": 339,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Presentada la petición, la Presidencia deberá convocar Asamblea General con carácter extraordinario, en el plazo máximo de un mes.",
+      "parrafo": 355,
+      "truncada": false
+    }
   }
 }

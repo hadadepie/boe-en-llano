@@ -439,5 +439,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto-ley tiene por objeto la adopción de medidas urgentes de respuesta y adaptación ante los daños causados por las inundaciones y otros sucesos acaecidos en diferentes municipios de las comunidades autónomas de Andalucía y Extremadura.",
+      "parrafo": 162,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente real decreto-ley tiene por objeto la adopción de medidas urgentes de respuesta y adaptación ante los daños causados por las inundaciones y otros sucesos acaecidos en diferentes municipios de las comunidades autónomas de Andalucía y Extremadura.",
+      "parrafo": 162,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La resolución surtirá efectos desde la fecha del hecho causante de la fuerza mayor, y hasta la fecha determinada en la misma resolución.",
+      "parrafo": 532,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía de la ayuda prevista en el artículo 18 del Real Decreto 307/2005, de 18 de marzo, pasa a ser de 72.000 euros.",
+      "parrafo": 185,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes para la concesión de las ayudas se presentarán en el plazo de tres meses contados a partir de la publicación de este real decreto-ley en el «Boletín Oficial del Estado».",
+      "parrafo": 166,
+      "truncada": false
+    }
   }
 }

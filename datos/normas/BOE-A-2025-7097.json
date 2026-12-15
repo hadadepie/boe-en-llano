@@ -125,5 +125,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es regular la composición y el régimen de funcionamiento del Consejo de la Memoria Democrática, en adelante el Consejo, así como determinar la organización, el funcionamiento y el procedimiento de inscripción del Registro Estatal de Entidades de Memoria Democrática, de conformidad con lo",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 246,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud de inscripción o documentación que la acompañe no reúne los requisitos, se requerirá a la persona interesada para que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, previa",
+      "parrafo": 190,
+      "truncada": true
+    }
   }
 }

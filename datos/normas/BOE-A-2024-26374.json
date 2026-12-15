@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones a los municipios de Barcelona y Madrid, cuya finalidad es la transformación digital y modernización de las administraciones de dichas entidades locales.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias son los municipios de Barcelona y Madrid.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 349,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total máximo de las subvenciones a que se refiere este real decreto es de 5.740.384,19 euros, consignados en la aplicación presupuestaria 22.50.94KC.761 de los Presupuestos Generales del Estado de 2023, prorrogados para el año 2024.",
+      "parrafo": 172,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Ejecutarán el proyecto en los términos aprobados, con pleno respeto a las condiciones establecidas en este real decreto y en las resoluciones de concesión y dentro del plazo establecido, y articularán procedimientos de gestión y control que garanticen el buen uso y aplicación de las ayudas a la ejecución del proyecto",
+      "parrafo": 66,
+      "truncada": true
+    }
   }
 }

@@ -108,5 +108,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público y social, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con el artículo 28.2 y 3 de la misma ley, y",
+      "parrafo": 60,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Amigos de la Tierra España, para fomentar su participación en el desarrollo del Plan Nacional de Adaptación al Cambio Climático 2021-2030.",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 233,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La cuenta justificativa deberá presentarse como máximo en el plazo de tres meses desde la finalización del plazo para la realización de la actividad y, en defecto de éste, el plazo de justificación de la aplicación de fondos finalizará el 31 de marzo de 2025.",
+      "parrafo": 215,
+      "truncada": false
+    }
   }
 }

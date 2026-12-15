@@ -123,5 +123,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden ministerial es establecer el procedimiento de gestión de solicitudes de exención por razones de defensa respecto a la normativa indicada en el artículo 1 del Real Decreto 312/2023, de 25 de abril, por el que se regulan las exenciones al cumplimiento de determinada normativa para sustancias,",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Se regirán por la presente norma las solicitudes de exención por razones de defensa realizadas por los fabricantes, importadores o usuarios intermedios de sustancias, mezclas o artículos que las contengan, justificadas en el cumplimiento de alguno de los supuestos relacionados en el artículo 3 del Real",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor a los ciento ochenta días naturales de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 74,
+      "truncada": false
+    }
   }
 }

@@ -260,5 +260,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este real decreto la determinación de las especialidades de conocimiento a efectos del establecimiento de los perfiles de los concursos de las plazas de profesorado universitario de las universidades públicas, así como de los ámbitos de conocimiento a efectos de la adscripción de los puestos de",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Consejo de Universidades, establecerá para todas las universidades públicas unos criterios básicos comunes del procedimiento de adscripción de los puestos de trabajo en los ámbitos de conocimiento, en el plazo máximo de dos meses desde la entrada en vigor del presente real decreto.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

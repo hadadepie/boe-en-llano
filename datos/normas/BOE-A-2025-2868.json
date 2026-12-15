@@ -104,5 +104,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden EHA/2043/2010, de 22 de julio, por la que se regula el procedimiento de remisión de las cuentas anuales y demás información que las entidades del Sector Público empresarial y fundacional del Estado han de rendir al Tribunal de Cuentas, y de la información de carácter anual y trimestral a",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», siendo aplicable a las cuentas anuales del ejercicio 2024 y siguientes.",
+      "parrafo": 255,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En cumplimiento de su obligación de rendir cuentas, y dentro del plazo establecido en el artículo 139.1 de la Ley General Presupuestaria, el cuentadante acreditará la remisión de la información indicada en los puntos 5.1 y 5.2 anteriores a la IGAE, mediante la asociación a dicha información de:",
+      "parrafo": 132,
+      "truncada": false
+    }
   }
 }

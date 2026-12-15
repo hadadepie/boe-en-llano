@@ -143,5 +143,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta Orden es regular el procedimiento de reintegro en relación con los fondos recibidos con cargo al Mecanismo de Recuperación y Resiliencia, en cumplimiento de lo establecido en el artículo 37 del Real Decreto-ley 36/2020, de 30 de diciembre, por el que se aprueban medidas urgentes para la modernización",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta orden se aplicará a las entidades y organismos previstos en los apartados 3, 4 y 5 del artículo 37 del Real Decreto-ley 36/2020, de 30 de diciembre.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor a los veinte días naturales de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 69,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este plazo será prorrogable por un plazo máximo de diez hábiles cuando la obtención de la documentación dependa de terceros o cuando la falta de emisión, firma o aportación sea imputable a otra entidad.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

@@ -245,5 +245,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La concentración parcelaria tiene por objeto la ordenación de las fincas rústicas, con la finalidad de constituir y mantener explotaciones agrarias de estructura y dimensiones adecuadas que permitan su mejor aprovechamiento, incrementando la rentabilidad de la actividad.",
+      "parrafo": 564,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente al de su publicación en el Boletín Oficial de Castilla y León, sin perjuicio de que los apartados 1, 2 y 4 del artículo 1 de la ley tendrán efectos desde el 1 de enero de 2024.",
+      "parrafo": 681,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "– 1.420 euros si se trata del primer hijo.",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando el nombramiento de personal interino se produzca por la ejecución de programas de carácter temporal, conforme determina el artículo 10.1.c) del texto refundido de la Ley del Estatuto Básico del Empleado Público, el plazo máximo de tres años de duración previsto en este artículo podrá ampliarse hasta doce meses",
+      "parrafo": 287,
+      "truncada": true
+    }
   }
 }

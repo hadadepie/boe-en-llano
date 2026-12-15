@@ -139,5 +139,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Atendiendo a la posibilidad de excepción que ofrece el apartado 7.4.3.2. de la especificación técnica de interoperabilidad relativa a los subsistemas de control-mando y señalización del sistema ferroviario de la Unión Europea, aprobada mediante el Reglamento de Ejecución (UE) 2023/1695 de la Comisión, de 10 de agosto",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Lo estipulado en esta orden se aplica al material rodante auxiliar que circule por la Red Ferroviaria de Interés General.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 36,
+      "truncada": false
+    }
   }
 }

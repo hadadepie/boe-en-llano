@@ -112,5 +112,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional, de subvenciones destinadas a entidades de diversa naturaleza, en determinados ámbitos de actuación del Ministerio del Interior.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Cruz Roja Española, en su condición de entidad colaboradora de la Administración tanto en la prestación de servicios de asistencia social a los internos en los CIE, encaminados a atender las necesidades de esa naturaleza de los internos en dichos centros, de acuerdo con las previsiones del Reglamento de funcionamiento",
+      "parrafo": 75,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 175,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A Cruz Roja Española 1.125 miles de euros, con cargo a la aplicación presupuestaria 16.02.132A.482.",
+      "parrafo": 89,
+      "truncada": false
+    }
   }
 }

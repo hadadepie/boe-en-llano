@@ -193,5 +193,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Aprobación de una línea de avales para la cobertura por cuenta del Estado de la financiación otorgada por entidades financieras para atender necesidades de liquidez o de inversión derivadas de la imposición por Estados Unidos de aranceles a la importación.",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Ministerio de Economía, Comercio y Empresa podrá conceder avales por un importe máximo de 5.000 millones de euros, hasta el 30 de junio de 2026. Este plazo podrá ser extendido por Acuerdo de Consejo de Ministros.",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

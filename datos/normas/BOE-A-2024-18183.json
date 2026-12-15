@@ -114,5 +114,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional, de diversas subvenciones de carácter singular a favor de las entidades beneficiarias que figuran en el artículo 5.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La Fundación Casa del Corazón, a través de su Sociedad Española de Cardiología, para la gestión y el mantenimiento de los Registros Nacionales de Marcapasos y Desfibriladores Implantables.",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 120,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total máximo al que ascienden estas subvenciones directas será de seiscientos treinta mil euros (630.000 euros), que se financiarán con cargo al presupuesto de la Agencia Española de Medicamentos y Productos Sanitarios para el ejercicio 2024. El importe desglosado de los importes máximos a los que puede",
+      "parrafo": 71,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias deberán presentar la solicitud de subvención en la sede electrónica del Ministerio de Sanidad en el plazo de un mes a partir de la entrada en vigor de este real decreto.",
+      "parrafo": 39,
+      "truncada": false
+    }
   }
 }

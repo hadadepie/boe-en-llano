@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Coordinarse para la ejecución de las contribuciones nacionales de la AEI, de conformidad con los términos y condiciones que se establecen a continuación:",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo internacional administrativo entró en vigor el 17 de enero de 2024, fecha de la última de sus firmas.",
+      "parrafo": 65,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las Partes estarán vinculadas por la obligación mencionada en el apartado anterior durante la aplicación del Acuerdo Administrativo y por un período de cinco años a partir de la fecha de su terminación, a menos que:",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

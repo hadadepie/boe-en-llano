@@ -130,5 +130,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden SCB/45/2019, de 22 de enero, por la que se modifica el anexo VI del Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización, se regula el procedimiento de inclusión, alteración y",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 146,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«4. Las empresas disponen de un plazo máximo de dos meses desde que reciban la notificación de aceptación de inclusión de un producto en la oferta para comercializarlo con identificación mediante el UDI-DI o la REF o, cuando proceda conforme al apartado 3 y a la disposición transitoria cuarta, dotado del",
+      "parrafo": 46,
+      "truncada": true
+    }
   }
 }

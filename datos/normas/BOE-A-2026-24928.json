@@ -199,5 +199,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En relación con los gases fluorados de efecto invernadero, este real decreto tiene por objeto:",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta norma será de aplicación a los distribuidores de gases fluorados de efecto invernadero o sus alternativas, y de equipos y productos basados en ellos, al personal que realice alguna de las actividades previstas en el artículo 5 y a los titulares de los distintos tipos de instalaciones, comercializadores y empresas",
+      "parrafo": 92,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 2 de enero de 2027. No obstante, la obligación de que el personal que realice el control de fugas en unidades de refrigeración de los vehículos ligeros frigoríficos y los recipientes intermodales, incluidos los buques frigoríficos y los vagones de tren, así como en aparatos",
+      "parrafo": 414,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "De manera general, los equipos eléctricos cerrados que contengan hexafluoruro de azufre tendrán unas tasas de fugas anuales inferiores al 0,5%, mientras que los equipos eléctricos sellados que contengan hexafluoruro de azufre tendrán unas tasas de fugas anuales inferiores al 0,1%.",
+      "parrafo": 204,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses desde la entrada en vigor de este real decreto las comunidades autónomas comunicarán al Ministerio para la Transición Ecológica y el Reto Demográfico los órganos competentes designados según lo establecido en los artículos 6.3, 8.1,9.1,10.3,11.1,13.4 y 16.9.",
+      "parrafo": 286,
+      "truncada": false
+    }
   }
 }

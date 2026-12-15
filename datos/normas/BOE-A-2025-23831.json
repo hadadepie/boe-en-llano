@@ -145,5 +145,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta norma es adaptar ciertos aspectos de las enseñanzas de formación profesional para su impartición en el entorno del Ministerio de Defensa, debido a las especificidades del contexto educativo y profesional de las Fuerzas Armadas, y más concretamente de los Centros Docentes Militares y de los currículos",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Lo determinado en la presente orden se aplica exclusivamente a las enseñanzas de formación profesional que se imparten en el ámbito del Ministerio de Defensa y al procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales a desarrollar en el mismo,",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días de su completa publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 216,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La notificación de la resolución expresa deberá ser efectuada en el plazo máximo de seis meses.",
+      "parrafo": 164,
+      "truncada": false
+    }
   }
 }

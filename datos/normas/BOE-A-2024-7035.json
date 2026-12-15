@@ -167,5 +167,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto es de aplicación en todo el territorio nacional y tiene por objeto establecer las bases reguladoras para la concesión de las subvenciones contempladas en el Plan Estratégico Nacional de la Política Agrícola Común (PAC) del Reino de España 2023-2027 (PEPAC), conforme al Reglamento (UE) 2021/2115 del",
+      "parrafo": 83,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto es de aplicación en todo el territorio nacional y tiene por objeto establecer las bases reguladoras para la concesión de las subvenciones contempladas en el Plan Estratégico Nacional de la Política Agrícola Común (PAC) del Reino de España 2023-2027 (PEPAC), conforme al Reglamento (UE) 2021/2115 del",
+      "parrafo": 83,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»",
+      "parrafo": 672,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La convocatoria establecerá un límite máximo del informe de auditoría que no podrá exceder del 1 % de la subvención total concedida.",
+      "parrafo": 295,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No serán admisibles las solicitudes a las que no se acompañe, dentro del plazo de presentación de la solicitud establecido en cada convocatoria, de toda la documentación técnica exigida en la convocatoria y el documento vinculante preceptivo, en el caso de solicitudes cursadas por una agrupación de solicitantes.",
+      "parrafo": 429,
+      "truncada": false
+    }
   }
 }

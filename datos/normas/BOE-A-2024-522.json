@@ -113,5 +113,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 989/2021, de 16 de noviembre, por el que se aprueba la concesión directa a las comunidades autónomas y a las ciudades de Ceuta y Melilla de ayudas para la ejecución del programa de emisión de bonos digitales para colectivos vulnerables, en el marco del Plan de Recuperación, Transformación",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«3. Toda la documentación necesaria para la justificación del programa de bonos digitales objeto de este real decreto será presentada por las beneficiarias en el plazo máximo de tres meses contados a partir de la fecha de concesión de bonos digitales en las sucesivas convocatorias del programa, teniendo en cuenta la",
+      "parrafo": 27,
+      "truncada": true
+    }
   }
 }

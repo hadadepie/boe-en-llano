@@ -95,5 +95,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Desde las cero horas del día 21 de julio de 2026, el precio máximo de venta, antes de impuestos, de aplicación a los suministros de butano comercial envasado incluidos en el ámbito de aplicación de esta resolución será de 117,5664 cts.€/kg.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta resolución se aplicará al butano comercial en envases de carga igual o superior a 8 kg e inferior a 20 kg de contenido, a excepción de los envases de mezcla para usos como carburante.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta resolución surtirá efectos desde el día 21 de julio de 2026.",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Desde las cero horas del día 21 de julio de 2026, el precio máximo de venta, antes de impuestos, de aplicación a los suministros de butano comercial envasado incluidos en el ámbito de aplicación de esta resolución será de 117,5664 cts.€/kg.",
+      "parrafo": 12,
+      "truncada": false
+    }
   }
 }

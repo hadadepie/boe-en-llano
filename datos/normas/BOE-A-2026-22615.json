@@ -2442,5 +2442,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este real decreto la regulación del principio de uso en cascada, así como la introducción de determinadas restricciones en los sistemas de apoyo a la producción de energía mediante el uso de biomasa forestal.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Estará incluida en el ámbito de aplicación de este real decreto la biomasa forestal utilizada para la producción de electricidad, calefacción y refrigeración o combustible en instalaciones ubicadas en el territorio nacional, independientemente del origen geográfico de dicha biomasa.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 201,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Energía procedente del combustible principal: se corresponde con el 90 por ciento de la energía primaria procedente de biomasa forestal utilizada, medida por el poder calorífico inferior.",
+      "parrafo": 86,
+      "truncada": false
+    }
   }
 }

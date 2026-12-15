@@ -116,5 +116,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente ley es establecer el régimen de infracciones y sanciones administrativas en materia de agresiones en el ámbito sanitario por parte de las personas usuarias del sistema sanitario público de la Región de Murcia, pacientes, familiares y sus acompañantes contra los profesionales sanitarios y demás",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley se aplicará a la Red sanitaria de utilización pública en la que se integran los centros y establecimientos sanitarios de titularidad pública y aquellos de titularidad privada que, mediante los instrumentos jurídicos establecidos legalmente, establezcan vinculación con el Servicio Murciano de Salud para",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Región de Murcia».",
+      "parrafo": 80,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "1.º En grado mínimo: desde 300 hasta 1000 euros.",
+      "parrafo": 43,
+      "truncada": false
+    }
   }
 }

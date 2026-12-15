@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras de la concesión directa de préstamos a las entidades beneficiarias en relación con las actividades de desarrollo industrial de los subprogramas que se indican en el artículo 3, con carácter excepcional y por razones de interés público, social y",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Unión Temporal de Empresas, Ley 18/1982 de 26 de mayo, Airbus Defence And Space, SAU-Indra Sistemas, SA, para el estudio del sistema de inteligencia de señales sobre plataforma aérea dentro del P.E.M. Resiliencia en el Espectro Electromagnético (SCAPA) –Estudio conceptual y de definición de Plataforma aérea tripulada",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Indra Sistemas, SA, –Modernización de los Sistemas de Guerra Electrónica desplegables del ET y de la Armada (REE-EW)– 182.000.000 euros.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud no reúne los requisitos establecidos, el órgano competente requerirá a la entidad beneficiaria para que la subsane en el plazo máximo de diez días hábiles, de acuerdo con lo que dispone el artículo 23.5 de la Ley 38/2003, de 17 de noviembre, teniendo por desistida la solicitud en caso de no aportar la",
+      "parrafo": 56,
+      "truncada": true
+    }
   }
 }

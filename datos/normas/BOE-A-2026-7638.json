@@ -90,5 +90,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea, como corporación de derecho público, con personalidad jurídica propia y plena capacidad de obrar para el cumplimiento de sus fines, el Ilustre Colegio de Economistas de Valencia, por fusión del Colegio de Economistas de Valencia con el Colegio Oficial de Titulares Mercantiles y Empresariales de Valencia.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Formarán parte del colegio creado todas aquellas personas que pertenecieran a los respectivos colegios fusionados en el momento de la entrada en vigor de la presente ley.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 75,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de un mes desde la entrada en vigor de la presente ley, se constituirá una comisión gestora en el colegio creado.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

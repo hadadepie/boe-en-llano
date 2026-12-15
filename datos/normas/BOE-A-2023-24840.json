@@ -394,5 +394,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Reglamento tiene por objeto la regulación de los requisitos y especificaciones técnicas que debe cumplir cualquier sistema y programa informático o electrónico, en adelante denominado genéricamente sistema informático, utilizado por quienes desarrollen actividades económicas, de acuerdo con la definición",
+      "parrafo": 98,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Los contribuyentes del Impuesto sobre Sociedades.",
+      "parrafo": 111,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto y el reglamento entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dentro del plazo señalado en el segundo párrafo de la disposición final cuarta de este real decreto, se desarrollará la posibilidad de integrar los registros de facturación generados y remitidos a la Agencia Estatal de Administración Tributaria por medio de los «Sistemas de emisión de facturas verificables» en el",
+      "parrafo": 56,
+      "truncada": true
+    }
   }
 }

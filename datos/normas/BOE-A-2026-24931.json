@@ -223,5 +223,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la composición, funcionamiento y competencias de la Comisión Liquidadora de Fundaciones de competencia estatal (en adelante, la Comisión Liquidadora), así como el procedimiento de liquidación a instancias del Protectorado de Fundaciones de competencia estatal, en",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "De acuerdo con el artículo 33, apartados 2 y 3, de la Ley 50/2002, de 26 de diciembre, podrán ser entidades beneficiarias de los bienes y derechos resultantes de la liquidación las fundaciones o las entidades no lucrativas privadas que persigan fines de interés general y que tengan afectados sus bienes, incluso para el",
+      "parrafo": 86,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud no reuniera los requisitos exigidos o no se acompañara de la documentación preceptiva, se requerirá a la entidad interesada para que, en el plazo de diez días, subsane la falta o aporte los documentos necesarios, de conformidad con lo dispuesto en el artículo 68 de la Ley 39/2015, de 1 de octubre, del",
+      "parrafo": 107,
+      "truncada": true
+    }
   }
 }

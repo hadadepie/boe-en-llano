@@ -1221,5 +1221,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Comisión de Coordinación tiene por objeto servir de cauce de coordinación entre el Ministerio de Sanidad y el Ministerio de Ciencia, Innovación y Universidades, y entre los organismos y órganos directivos afectados, durante el periodo necesario para la transición de las funciones de vigilancia en salud pública del",
+      "parrafo": 61,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 173,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La constitución efectiva de la AESAP se producirá con la celebración de la sesión constitutiva de su Consejo Rector, que tendrá lugar en el plazo máximo de tres meses desde la entrada en vigor de este real decreto.",
+      "parrafo": 43,
+      "truncada": false
+    }
   }
 }

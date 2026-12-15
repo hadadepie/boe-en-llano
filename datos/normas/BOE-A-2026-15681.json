@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«1. Las infracciones leves que tipifica la presente ley se sancionan con una advertencia o una multa de hasta 18.000 euros, o con ambas cosas.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los preceptos de la presente ley que conlleven gastos con cargo a los presupuestos de la Generalitat surten efectos a partir de la entrada en vigor de la ley de presupuestos correspondiente al ejercicio presupuestario inmediatamente posterior a la entrada en vigor de la presente ley.",
+      "parrafo": 46,
+      "truncada": false
+    }
   }
 }

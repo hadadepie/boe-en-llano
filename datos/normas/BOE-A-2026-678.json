@@ -109,5 +109,27 @@
       "duracion": "«durante el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Secretaría General del Tesoro y Financiación Internacional emitirá durante el año 2026, en nombre del Estado y por delegación, Deuda del Estado con arreglo a lo que se dispone en esta orden, por el importe nominal que resulte aconsejable en función de la situación de financiación del Estado, de las peticiones de",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 183,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Pública Empresarial Sociedad Española para la Transformación Tecnológica, E.P.E. (SETT). o cualquier otra entidad pública o sociedad de titularidad pública que determine la Dirección General del Tesoro y Política Financiera, presenten peticiones no competitivas por un valor nominal máximo de 500 millones de euros.",
+      "parrafo": 102,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "A efectos de lo dispuesto en el artículo 98.3 de la Ley 47/2003, de 26 de noviembre, el conjunto de nuevas referencias de valores de Deuda del Estado con vencimiento original declarado superior a un año, que se emitan, por primera vez, a partir del primer día del segundo mes siguiente a la entrada en vigor del Acuerdo",
+      "parrafo": 28,
+      "truncada": true
+    }
   }
 }

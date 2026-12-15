@@ -154,5 +154,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden de 18 de noviembre de 1999, por la que se aprueban los modelos 123, en pesetas y en euros, de declaración-documento de ingreso y los modelos 193, en pesetas y en euros, del resumen anual de retenciones e ingresos a cuenta sobre determinados rendimientos del capital mobiliario del Impuesto sobre",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», y será aplicable, por primera vez, a las declaraciones informativas correspondientes al ejercicio 2024, que se presentarán en el ejercicio 2025.",
+      "parrafo": 582,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se consignará el porcentaje de retención o de ingreso a cuenta aplicado que será, con carácter general, el 19 %.",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

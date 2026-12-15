@@ -119,5 +119,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión por el Servicio Público de Empleo Estatal, O.A., de subvenciones directas a las corporaciones locales de los municipios relacionados en el anexo I, destinadas a financiar las contrataciones laborales que, de acuerdo con lo dispuesto en el artículo 35 del Real",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de este real decreto se extiende a los municipios de las comunidades autónomas de Andalucía y Extremadura que figuran en el anexo I, conforme a la determinación realizada por la Comisión de Evaluación prevista en el artículo 7.2 del Real Decreto-ley 5/2026, de 17 de febrero, en función de la",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 126,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía máxima de subvención garantizada resulta de sumar, por un lado, una financiación mínima de 11.124 euros que se garantiza a cada corporación local y, por otro, la cantidad resultante de distribuir el resto del presupuesto disponible de 50 millones de euros, indicado en el artículo 5, en proporción a la",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las solicitudes de subvención se dirigirán a la Dirección General del Servicio Público de Empleo Estatal, O.A., en el plazo de un mes a contar desde el día siguiente al de publicación de este real decreto en el «Boletín Oficial del Estado», de acuerdo con las normas de cómputo que establece el artículo 30 de la",
+      "parrafo": 70,
+      "truncada": true
+    }
   }
 }

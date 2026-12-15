@@ -105,5 +105,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 948/2001, de 3 de agosto, sobre sistemas de indemnización de los inversores.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 237,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Gestión de carteras: 2.700 euros.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Transcurrido el plazo de un mes a partir de la fecha de su publicación sin que se hubieran formulado reclamaciones, se procederá al reparto del patrimonio entre los partícipes.",
+      "parrafo": 130,
+      "truncada": false
+    }
   }
 }

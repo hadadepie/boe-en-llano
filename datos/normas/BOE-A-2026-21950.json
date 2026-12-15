@@ -127,5 +127,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, destinadas a distintas universidades o administraciones públicas para el incremento de la oferta de viviendas o alojamientos universitarios asequibles, los",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Con carácter general, la entidad beneficiaria deberá cumplir las obligaciones que se recogen en el artículo 14 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 152,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención concedida a la Universidad de Burgos será de 5.940.000 euros.",
+      "parrafo": 90,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud se deberá resolver y notificar en el plazo de tres meses desde que haya tenido entrada en el registro electrónico de la Administración competente para su tramitación.",
+      "parrafo": 70,
+      "truncada": false
+    }
   }
 }

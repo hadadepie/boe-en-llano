@@ -125,5 +125,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el desarrollo parcial del Reglamento de Ejecución (UE) n° 2017/373 de la Comisión, de 1 de marzo de 2017, por el que se establecen requisitos comunes para los proveedores de servicios de gestión del tránsito aéreo/ navegación aérea y otras funciones de la red de gestión del tránsito",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Los procedimientos para la obtención, modificación, suspensión, limitación o revocación de certificados de proveedor civil de servicios meteorológicos de apoyo a la navegación aérea regulados en el artículo 1.2 serán de aplicación a los proveedores civiles de servicios meteorológicos de apoyo a la navegación aérea que",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 170,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si la solicitud de iniciación no reúne los requisitos mencionados en este real decreto u otros exigidos por la legislación específica aplicable, se requerirá al interesado para que, en un plazo de diez días hábiles, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se",
+      "parrafo": 66,
+      "truncada": true
+    }
   }
 }

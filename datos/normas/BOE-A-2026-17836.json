@@ -186,5 +186,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer el marco jurídico necesario para garantizar una actuación común de las administraciones públicas de Cataluña, con la colaboración de las empresas, las personas profesionales y la ciudadanía en la gestión y retirada del amianto.",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La Administración de la Generalitat, la Administración propia de Arán y los entes que integran la Administración local, así como a sus sectores públicos respectivos.",
+      "parrafo": 66,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor a los tres meses de su publicación en el «Diari Oficial de la Generalitat de Catalunya», excepto el capítulo II del título IV, que entra en vigor en el momento de la aprobación del decreto que desarrolle el régimen sancionador.",
+      "parrafo": 518,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Infracciones leves, entre 100 y 3.000 euros.",
+      "parrafo": 383,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las medidas provisionales adoptadas antes del inicio de un procedimiento sancionador se deben confirmar, modificar o levantar en el acuerdo de incoación del procedimiento, que debe dictarse en el plazo de quince días a contar desde la fecha de la adopción de las medidas.",
+      "parrafo": 398,
+      "truncada": false
+    }
   }
 }

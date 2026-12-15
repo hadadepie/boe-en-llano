@@ -104,5 +104,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las partes se obligan a no difundir la información confidencial sin el consentimiento de la otra parte, así como a garantizar el cumplimiento de esta obligación por parte de todas las personas a su cargo que participan en los trabajos objeto de este acuerdo.",
+      "parrafo": 165,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entre el Donante y ONU-Habitat entrará en vigor a partir de la fecha de su última firma (la «Fecha de Entrada en Vigor»), y seguirá siendo válido a partir de la Fecha de Entrada en Vigor por un período de 12 (doce) meses, a menos que se rescinda antes de conformidad con el artículo XIV («Rescisión»)",
+      "parrafo": 159,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "(b) «Costos indirectos» significa los costos incurridos por ONU-Habitat en función y en apoyo del (de los) Proyecto(s), que no pueden ser atribuidos inequívocamente al Proyecto(s), como programme support costs (costos de apoyo al programa) a la tasa del 13 %.",
+      "parrafo": 84,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si las Partes acuerdan mutuamente que el Proyecto no puede completarse dentro del plazo del presente acuerdo, las Partes prorrogarán el plazo del acuerdo por el período que consideren apropiado después de examinar el progreso del Proyecto.",
+      "parrafo": 160,
+      "truncada": false
+    }
   }
 }

@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "Esta ley foral entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 157,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Consejo de Transparencia de Navarra procurará garantizar la presencia equilibrada entre mujeres y hombres de tal manera que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento de acuerdo con lo dispuesto en la letra f) del artículo 4.1 de la Ley Foral 17/2019, de 4 de",
+      "parrafo": 131,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el plazo de un año, el Consejo de Transparencia de Navarra se constituirá conforme a la composición establecida en el artículo 65, permaneciendo el actual presidente hasta la toma de posesión de la persona que como tal sea nombrada conforme a lo establecido en el artículo 65.2 de la Ley Foral 5/2018, de 17 de mayo,",
+      "parrafo": 151,
+      "truncada": true
+    }
   }
 }

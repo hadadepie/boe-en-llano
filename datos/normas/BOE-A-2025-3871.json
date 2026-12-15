@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La República de Croacia se convierte en Parte Contratante en el Acuerdo EEE y se denominará en lo sucesivo la «nueva Parte Contratante».",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor el día siguiente al día en que se haya depositado el último instrumento de ratificación o de aprobación de una de las actuales Partes Contratantes o de la nueva Parte Contratante, siempre que los siguientes Protocolos relacionados entren en vigor el mismo día:",
+      "parrafo": 117,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Estarán disponibles para su asignación en un único tramo a partir de la fecha de entrada en vigor del Acuerdo sobre la Participación de la República de Croacia en el Espacio Económico Europeo o de un Acuerdo de aplicación provisional del Acuerdo.»",
+      "parrafo": 94,
+      "truncada": false
+    }
   }
 }

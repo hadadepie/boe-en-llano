@@ -216,5 +216,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Desde el 1 de enero de 2026 y hasta la aprobación de la correspondiente Ley de Presupuestos Generales del Estado, el límite máximo para la percepción de las pensiones públicas del sistema de la Seguridad Social y de Clases Pasivas del Estado causadas en 2026 será de 3.359,60 euros mensuales o 47.034,40 euros anuales.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado», con efectos desde el día 1 de enero de 2026, excepto:",
+      "parrafo": 1094,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Desde el 1 de enero de 2026 y hasta la aprobación de la correspondiente Ley de Presupuestos Generales del Estado, el límite máximo para la percepción de las pensiones públicas del sistema de la Seguridad Social y de Clases Pasivas del Estado causadas en 2026 será de 3.359,60 euros mensuales o 47.034,40 euros anuales.",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se concede un nuevo plazo de diez años, a partir de 2026, para la cancelación del préstamo otorgado a la Seguridad Social por el Estado en virtud del Real Decreto-ley 6/1992, de 13 de noviembre, sobre concesión de un crédito extraordinario por importe de 280.558.000.000 de pesetas, para cancelar obligaciones derivadas",
+      "parrafo": 152,
+      "truncada": true
+    }
   }
 }

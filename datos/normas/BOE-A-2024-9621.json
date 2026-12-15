@@ -128,5 +128,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En este marco, se aprueba el Pacto nacional para la industria 2022-2025. Este Pacto es el marco en el que se desarrollan las actuaciones concretas de apoyo a la industria y la empresa catalanas y ACCIÓ es su principal ente ejecutor.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 95,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2024, por un importe máximo de 1.058.278.000 euros al servicio presupuestario DD09 «Gastos varios departamentos.",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

@@ -85,5 +85,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Designación de los laboratorios nacionales de referencia en materia agroalimentaria y de sanidad de la producción primaria.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Los laboratorios, o las actividades integrantes de los mismos, marcados con un asterisco (*) implican que el laboratorio de que se trate desarrolla sus actividades –o tales actividades concretas– en otros ámbitos de aplicación distintos a los del Reglamento (UE) 2017/625 del Parlamento Europeo y del Consejo, de 15 de",
+      "parrafo": 247,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden surtirá efectos a partir del 1 de octubre de 2026.",
+      "parrafo": 249,
+      "truncada": false
+    }
   }
 }

@@ -125,5 +125,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este real decreto el establecimiento de las bases reguladoras para la concesión, en régimen de concurrencia competitiva, conforme al artículo 22.1 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y al capítulo II del título I de su Reglamento, aprobado por Real Decreto 887/2006,",
+      "parrafo": 39,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Constituye el objeto de este real decreto el establecimiento de las bases reguladoras para la concesión, en régimen de concurrencia competitiva, conforme al artículo 22.1 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y al capítulo II del título I de su Reglamento, aprobado por Real Decreto 887/2006,",
+      "parrafo": 39,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 341,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "1.º La consultoría asociada a la gestión, tramitación y justificación de la financiación solicitada en la cuantía que no supere el 0,5 % de la subvención concedida,",
+      "parrafo": 130,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta información deberá aportarse al órgano competente para la concesión de la subvención en el plazo de cinco días hábiles desde que se formule la solicitud de información.",
+      "parrafo": 79,
+      "truncada": false
+    }
   }
 }

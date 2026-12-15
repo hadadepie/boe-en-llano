@@ -121,5 +121,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Dada su dilatada experiencia en este tipo de situaciones y la consolidada colaboración con las administraciones públicas en la atención y acompañamiento de personas migrantes en situación de protección internacional, esta entidad aporta un valor añadido para reforzar las actuaciones objeto de este real decreto.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias llevarán a cabo las actividades previstas en el artículo 3, con el alcance y obligaciones que determinen las correspondientes resoluciones de concesión, conforme al artículo 28.1 de la Ley 38/2003, de 17 de noviembre, y deberán cumplir las obligaciones que establece el artículo 14 de la",
+      "parrafo": 157,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 215,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En cuarto lugar, Médicos del Mundo ha desplegado operativos de emergencia y atención sanitaria, psicosocial y psicológica especializada a más de 1.500 personas, de las cuales un 40 % son mujeres y mujeres menores, prestando una especial atención al seguimiento psicosocial de las víctimas de violencia y a la detección",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias deberán presentar, en el plazo máximo de diez días hábiles desde dicha entrada en vigor, la correspondiente solicitud de subvención, de acuerdo con lo dispuesto en el artículo 14.2 de la Ley 39/2015, de 1 de octubre, a través de la sede electrónica asociada del Ministerio de Igualdad,",
+      "parrafo": 103,
+      "truncada": true
+    }
   }
 }

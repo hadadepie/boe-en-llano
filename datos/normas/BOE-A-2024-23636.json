@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se añade un artículo 79 sexies donde se fijan criterios objetivos relativos a la calidad del aire, la reducción de emisiones de gases de efecto invernadero y la congestión viaria.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 176,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Queda suspendido el otorgamiento de nuevas autorizaciones de taxi y autorizaciones de arrendamiento de vehículos con conductor hasta que los cabildos insulares aprueben los criterios adicionales y, en todo caso, durante el plazo máximo de un año contado a partir de la entrada en vigor de este Decreto ley.",
+      "parrafo": 168,
+      "truncada": false
+    }
   }
 }

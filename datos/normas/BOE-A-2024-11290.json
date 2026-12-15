@@ -93,5 +93,22 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Actualización del anexo V de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 96,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía del componente del módulo “Otros gastos” para las unidades concertadas en las enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Formación Profesional Básica será incrementada en 1.376,86 euros en los centros ubicados en Ceuta y Melilla, en razón del mayor coste",
+      "parrafo": 94,
+      "truncada": true
+    }
   }
 }

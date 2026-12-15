@@ -143,5 +143,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los estatutos de la Real Academia Nacional de Medicina de España, cuyo texto se inserta a continuación.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El cuerpo académico de la Real Academia Nacional de Medicina de España se compone de personas Académicas de Número, Supernumerarias, de Honor y Correspondientes.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si transcurrido el plazo de un año, la persona Académica Electa no presentara el discurso de toma de posesión, se entenderá que renuncia a integrarse en la Academia, quedando desposeída del título de persona Académica Electa, lo que será comunicado por escrito por la persona Académica Secretaria.",
+      "parrafo": 108,
+      "truncada": false
+    }
   }
 }

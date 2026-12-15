@@ -107,5 +107,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Acuerdo tiene por objeto establecer el mecanismo de financiación y el proceso de implantación de la enseñanza de la lengua catalana como ONL en el sistema de las Escuelas Europeas, así como los términos de colaboración necesarios para dicha implantación.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor en la fecha de su firma por ambas Partes.",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "De no alcanzarse una solución en el plazo de tres meses desde la primera consulta, la cuestión se elevará al Consejo Superior de las Escuelas Europeas.",
+      "parrafo": 65,
+      "truncada": false
+    }
   }
 }

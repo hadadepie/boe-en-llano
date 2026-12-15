@@ -131,5 +131,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden es regular el procedimiento de inclusión de nuevas patologías generadoras de discapacidad previsto en la disposición final cuarta del Real Decreto 1851/2009, de 4 de diciembre, por el que se desarrolla el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día primero del mes siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 75,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de cumplirse dichos requisitos, admitirá la solicitud para su consideración por la Comisión Técnica constituida de acuerdo con lo previsto en el artículo 4, de no ser así, se requerirá al interesado para que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos, con indicación de",
+      "parrafo": 36,
+      "truncada": true
+    }
   }
 }

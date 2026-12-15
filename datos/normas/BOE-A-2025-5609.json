@@ -138,5 +138,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto la aprobación, de acuerdo con lo dispuesto en el artículo 159.3 del Real Decreto 1060/2015, de 20 de noviembre, de ordenación, supervisión y solvencia de entidades aseguradoras y reaseguradoras, de los modelos de información cuantitativa a efectos de supervisión, estadísticos y contables a",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades aseguradoras y reaseguradoras con domicilio social en España, así como a las sucursales establecidas en España de entidades aseguradoras y reaseguradoras domiciliadas en terceros países.",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La remisión de los modelos incluidos en los anexos I y II deberá efectuarse en el plazo máximo de cinco semanas a contar desde la finalización del trimestre al que correspondan.",
+      "parrafo": 45,
+      "truncada": false
+    }
   }
 }

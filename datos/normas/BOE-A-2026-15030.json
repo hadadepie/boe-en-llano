@@ -124,5 +124,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los Estatutos del Instituto de Censores Jurados de Cuentas de España que figuran a continuación de este real decreto.",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor en el plazo de los veinte días siguientes al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las propuestas suscritas por un número de miembros personas físicas del Instituto que suponga un mínimo del 5% de los votos expresables en la Asamblea General serán incluidas en el Orden del Día de la primera Asamblea que se convoque con posterioridad a su presentación.",
+      "parrafo": 164,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este real decreto entrará en vigor en el plazo de los veinte días siguientes al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

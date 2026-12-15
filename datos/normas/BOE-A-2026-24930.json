@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de la presente resolución la publicación de la trayectoria de llenado de los almacenamientos subterráneos, conforme a lo dispuesto en el artículo 6.2 de la Orden TED/72/2023, de 26 de enero, por la que se desarrollan los procedimientos necesarios para el cumplimiento de la obligación de",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», excepto el resuelvo segundo que entrará en vigor el día 16 de diciembre de 2026.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Objetivo obligatorio de 1 de febrero de 2027: 61 %.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A efectos del cumplimiento de la obligación de mantenimiento de existencias mínimas de seguridad dispuesta en el artículo 6.7 de la Orden TED/72/2023, de 26 de enero, el hito para febrero de 2027, establecido en el resuelvo segundo, se aplicará a partir del día de gas 16 de diciembre de 2026 (éste incluido).",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

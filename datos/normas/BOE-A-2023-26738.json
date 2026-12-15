@@ -104,5 +104,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban las normas sobre los gastos subvencionables por el Fondo Europeo de Desarrollo Regional y por el Fondo de Transición Justa, y que sean financiados conforme a lo establecido en el Reglamento (UE) 2021/1060 del Parlamento Europeo y del Consejo, de 24 de junio de 2021, por el que se establecen las",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Solo será subvencionable la adquisición de terrenos por un importe que no exceda del 10 % del gasto total subvencionable de la operación de que se trate.",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No obstante, lo anterior, el gasto que pase a ser subvencionable como consecuencia de la modificación de un programa por la que se añada al mismo un nuevo tipo de intervención, lo será a partir de la fecha que se recoge en el artículo 63, apartados 7 y 8, del Reglamento UE número 2021/1060. Estas disposiciones se",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

@@ -144,5 +144,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta Ley tiene por objeto la regulación del régimen de comercio de derechos de emisión de gases de efecto invernadero, para intensificar las reducciones de las emisiones de estos gases de una forma eficaz en relación con los costes y de manera económicamente eficiente.",
+      "parrafo": 156,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este capítulo será de aplicación a las emisiones, las autorizaciones de emisión de gases de efecto invernadero, la expedición y entrega de derechos de emisión, el seguimiento, la notificación y la verificación en relación con las actividades a que se refiere el anexo II bis.",
+      "parrafo": 487,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 1054,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "No se asignarán derechos de emisión gratuitos más allá del 80 % si no se presenta el plan en el plazo indicado en la normativa de desarrollo de esta Ley o si no se ha verificado la consecución de las metas y los hitos intermedios con respecto a cada período.",
+      "parrafo": 252,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "No obstante, al menos dieciocho meses antes del inicio del periodo de asignación deberá haber obtenido la citada autorización y, en un plazo de un mes desde la obtención de la misma, haberla presentado ante la Oficina Española de Cambio Climático.",
+      "parrafo": 261,
+      "truncada": false
+    }
   }
 }

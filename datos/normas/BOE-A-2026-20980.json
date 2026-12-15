@@ -117,5 +117,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Fundación ONCE para la Cooperación e Inclusión Social de Personas con Discapacidad (Fundación ONCE) para la colaboración en actividades de divulgación y protección ocular durante el Trío de Eclipses 2026-2027-2028.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La Fundación ONCE para la Cooperación e Inclusión Social de Personas con Discapacidad será beneficiaria de una subvención para la colaboración en actividades de divulgación y protección ocular durante el Trío de Eclipses 2026-2027-2028.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 104,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la subvención ascenderá a 100.000 euros, que se financiará con cargo a los créditos que a tal efecto se habiliten en el presupuesto del Ministerio de Ciencia, Innovación y Universidades.",
+      "parrafo": 61,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria deberán presentar la siguiente documentación por medios electrónicos, dirigida al Gabinete de la Secretaría de Estado de Ciencia, Innovación y Universidades, que actúa como órgano instructor del procedimiento, en el plazo de quince días hábiles, contados desde el día siguiente al de la entrada",
+      "parrafo": 25,
+      "truncada": true
+    }
   }
 }

@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente decreto tiene por objeto la determinación de la estructura y organización de la Oficina Judicial que asiste a los Tribunales de Instancia de la Comunidad Autónoma de Aragón que han de constituirse con fecha 1 de julio de 2025, conforme a las previsiones de la Ley Orgánica 1/2025, de 2 de enero, de medidas",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de este decreto se extiende a todas las Oficinas Judiciales que sirven de soporte y apoyo a los Tribunales de Instancia del territorio de la Comunidad Autónoma de Aragón, que han de constituirse con fecha 1 de julio de 2025, conforme a las previsiones de la Ley Orgánica 1/2025: Barbastro,",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 126,
+      "truncada": false
+    }
   }
 }

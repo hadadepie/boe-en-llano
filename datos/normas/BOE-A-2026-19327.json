@@ -108,5 +108,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es regular la estructura, organización y funciones del Comité de Inversiones Estratégicas, los criterios y el procedimiento para la declaración previa y definitiva de un proyecto como Proyecto Estratégico de Inversión, los efectos asociados a dicha declaración y las consecuencias del",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 253,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A tal efecto, la Secretaría Técnica del Comité remitirá la documentación presentada por el promotor a la comunidad autónoma, interesando la emisión de informe en el plazo máximo de quince días hábiles.",
+      "parrafo": 76,
+      "truncada": false
+    }
   }
 }

@@ -182,5 +182,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 215,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Un porcentaje adicional de un 4 por ciento por cada año completo cotizado entre la fecha en que cumplió dicha edad y la del hecho causante de la pensión, siempre que acredite el resto de los requisitos legales exigidos.",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de 3 meses, se creará una comisión estatal para la vigilancia y el control de la ejecución de los convenios de los servicios públicos de salud con las mutuas, así como para evaluar el funcionamiento operativo de los mismos, estudiar y proponer la adopción de medidas necesarias para mejorar su efectividad e",
+      "parrafo": 142,
+      "truncada": true
+    }
   }
 }

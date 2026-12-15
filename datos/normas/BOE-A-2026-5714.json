@@ -166,5 +166,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene como objeto regular el procedimiento de reconocimiento del derecho a la protección de la salud y a la atención sanitaria con cargo a fondos públicos de las personas extranjeras que encontrándose en España no tengan su residencia legal en el territorio español, así como la forma de acreditación",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los descendientes de las personas españolas de origen o los de su cónyuge o los de su pareja de hecho, que estén a cargo de aquellas y sean menores de 26 años o mayores de dicha edad con una discapacidad reconocida en un grado igual o superior al 65 por ciento.",
+      "parrafo": 94,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución del expediente deberá dictarse y notificarse a las personas interesadas en el plazo máximo de tres meses.",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

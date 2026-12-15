@@ -126,5 +126,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto:",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 644,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las entidades privadas que, desarrollando su actividad en el ámbito de la Comunidad Autónoma del País Vasco, perciban durante el ejercicio presupuestario ayudas o subvenciones con cargo a fondos públicos en una cuantía superior a 100.000 euros o cuando al menos el 40 % de sus ingresos anuales tenga carácter de tales",
+      "parrafo": 94,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Cuando la solicitud no identifique de forma suficiente la información, la entidad receptora, en el plazo de diez días tras su recepción, requerirá a la persona solicitante que la concrete en el plazo improrrogable de diez días, con indicación de que en caso de no hacerlo se le tendrá por desistida, así como de la",
+      "parrafo": 267,
+      "truncada": true
+    }
   }
 }

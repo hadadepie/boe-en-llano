@@ -101,5 +101,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente decreto-ley tiene por objeto:",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente decreto-ley se aplicará en todo el territorio de la Comunidad Autónoma de Aragón y afectará a los titulares de cotos de caza, cuadrillas y sociedades de cazadores, centros de recogida de carne de caza, empresas de recogida autorizadas para subproductos categoría 1 y 2, Agentes de Protección de la",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 115,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La Administración de la Comunidad Autónoma de Aragón acordará una subvención de 30 euros por jabalí abatido destinada al titular del coto en el que se haya efectuado la caza.",
+      "parrafo": 95,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Con excepción de las zonas vedadas por nidificación de especies catalogadas o por constituir áreas críticas por presencia de osas con cría u oseras, el director del servicio provincial competente en materia de caza autorizará, en un plazo máximo de siete días naturales, las batidas de jabalí solicitadas por las",
+      "parrafo": 83,
+      "truncada": true
+    }
   }
 }

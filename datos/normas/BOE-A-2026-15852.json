@@ -121,5 +121,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento del curso de especialización de Formación Profesional de grado medio en Montaje integral y mantenimiento de bicicletas y vehículos de movilidad personal, así como de los aspectos básicos de su currículo.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 135,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se han reparado o sustituido las piezas deterioradas por piezas originales en los procedimientos de mantenimiento y reparación o sustitución, restaurando el funcionamiento del sistema dentro del plazo de garantía.",
+      "parrafo": 421,
+      "truncada": false
+    }
   }
 }

@@ -116,5 +116,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a favor de la Universidad Politécnica de Madrid, para las actividades que desarrolla el Laboratorio Oficial José María de Madariaga, con el fin de contribuir al desarrollo de actividades en materia de seguridad minera y explosivos, para",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Universidad Politécnica de Madrid, para las actividades que desarrolla el Laboratorio Oficial José María de Madariaga.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 82,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La subvención a la Universidad Politécnica de Madrid, para las actividades que desarrolla el Laboratorio Oficial José María de Madariaga, ascenderá a la cuantía de 1.001.510,00 euros, que se financiará con cargo a la partida presupuestaria 23.09.423N.751 del Ministerio para la Transición Ecológica y el Reto",
+      "parrafo": 59,
+      "truncada": true
+    }
   }
 }

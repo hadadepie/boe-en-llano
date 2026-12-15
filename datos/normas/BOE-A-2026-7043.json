@@ -151,5 +151,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente circular tiene por objeto establecer las instrucciones sobre los sujetos obligados, el procedimiento, los requisitos y los plazos de inscripción del Registro de Alias previsto en el artículo 8 de la Orden TDF/149/2025, de 12 de febrero, por la que se establecen medidas para combatir las estafas de",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente circular tiene por objeto establecer las instrucciones sobre los sujetos obligados, el procedimiento, los requisitos y los plazos de inscripción del Registro de Alias previsto en el artículo 8 de la Orden TDF/149/2025, de 12 de febrero, por la que se establecen medidas para combatir las estafas de",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta circular entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 199,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A tal efecto, el titular dispondrá de un plazo de diez (10) días hábiles desde la notificación para aprobar o rechazar la inscripción; en caso de no pronunciarse dentro de dicho plazo, se entenderá que el acto no ha sido efectuado.",
+      "parrafo": 86,
+      "truncada": false
+    }
   }
 }

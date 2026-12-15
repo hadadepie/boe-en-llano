@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 987/2021, de 16 de noviembre, por el que se aprueba la concesión directa a las comunidades autónomas y a las ciudades de Ceuta y Melilla de ayudas para la ejecución de diversas acciones de refuerzo de conectividad en centros públicos de referencia, en el marco del Plan de Recuperación,",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«4. Toda la documentación necesaria para la justificación de las acciones de refuerzo de la conectividad objeto de este real decreto será presentada por las beneficiarias en el plazo máximo de tres meses contados desde la finalización de la actuación, teniendo en cuenta la fecha límite de 31 de diciembre de 2024 a que",
+      "parrafo": 26,
+      "truncada": true
+    }
   }
 }

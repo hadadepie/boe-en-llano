@@ -141,5 +141,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Asimismo, tiene por objeto garantizar que el importe total acumulado de las ayudas de minimis concedidas en España durante cualquier período de tres ejercicios fiscales no exceda los topes nacional y sectorial recogidos, respectivamente, en el anexo II y en el artículo 2.4 del Reglamento (UE) n.º 1408/2013 de la",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto es de aplicación a todas la administraciones, organismos y entidades que concedan ayudas públicas de minimis al amparo del Reglamento (UE) n.º 1408/2013 de la Comisión, de 18 de diciembre de 2013, y del Reglamento (UE) n.º 717/2014 de la Comisión, de 27 de junio de 2014 o del correspondiente",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

@@ -91,5 +91,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En este sentido, la presente ley tiene por objeto garantizar un seguimiento de carácter público que pueda responder a los impactos negativos sobre los derechos humanos y el medio ambiente producidos por la acción empresarial, con capacidad para incorporar elementos de propuesta normativa y el reconocimiento de buenas",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 164,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Centro Catalán de Empresa y Derechos Humanos debe adoptar un plan de igualdad en el plazo de un año a contar desde la constitución del Centro.",
+      "parrafo": 154,
+      "truncada": false
+    }
   }
 }

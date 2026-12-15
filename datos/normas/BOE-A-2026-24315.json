@@ -292,5 +292,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular el procedimiento para la obtención de la acreditación a Profesorado Permanente Laboral por el Organismo Autónomo Agencia Nacional de Evaluación de la Calidad y Acreditación (en adelante, ANECA), a los efectos de poder ser contratado como personal docente e investigador por",
+      "parrafo": 45,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular el procedimiento para la obtención de la acreditación a Profesorado Permanente Laboral por el Organismo Autónomo Agencia Nacional de Evaluación de la Calidad y Acreditación (en adelante, ANECA), a los efectos de poder ser contratado como personal docente e investigador por",
+      "parrafo": 45,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor al mes de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 82,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Contra las resoluciones de las comisiones de acreditación, las personas solicitantes podrán presentar, en el plazo de un mes a partir del día siguiente al de su notificación y a través de la sede electrónica asociada del Ministerio con competencia en materia de Universidades, una reclamación ante el Consejo de",
+      "parrafo": 60,
+      "truncada": true
+    }
   }
 }

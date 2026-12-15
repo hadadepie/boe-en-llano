@@ -93,5 +93,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En el ejercicio de esa competencia se promulgó la Ley de Cantabria 1/2001, de 16 de marzo, de Colegios Profesionales de Cantabria, en cuyo artículo 6 se establece que la creación de un colegio profesional con ámbito de actuación en el territorio de la Comunidad Autónoma de Cantabria, requerirá que sea propuesto por la",
+      "parrafo": 5,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses desde la entrada en vigor de la presente ley, la comisión gestora deberá aprobar unos estatutos provisionales del Colegio Profesional de Terapeutas Ocupacionales de Cantabria, en los que se regulará la forma de convocatoria y el funcionamiento de la asamblea constituyente del Colegio.",
+      "parrafo": 33,
+      "truncada": false
+    }
   }
 }

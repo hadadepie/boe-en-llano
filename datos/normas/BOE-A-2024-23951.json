@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer, con carácter de bases reguladoras, la concesión directa de una subvención, por importe de doscientos mil euros (200.000,00 €) con cargo a la aplicación 33.04.467I.486 de los presupuestos de gastos del ejercicio corriente, a la Federación Española de Municipios y Provincias",
+      "parrafo": 74,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de la correspondiente subvención la Federación Española de Municipios y Provincias (FEMP), asociación con personalidad jurídica propia carente de ánimo de lucro y reconocida legalmente de utilidad pública, por acuerdo del Consejo de Ministros de 26 de junio de 1985, que tendrá que destinar el importe",
+      "parrafo": 83,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 181,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Este real decreto tiene por objeto establecer, con carácter de bases reguladoras, la concesión directa de una subvención, por importe de doscientos mil euros (200.000,00 €) con cargo a la aplicación 33.04.467I.486 de los presupuestos de gastos del ejercicio corriente, a la Federación Española de Municipios y Provincias",
+      "parrafo": 74,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El presupuesto de gasto se presentará junto con la presentación de solicitud por parte de la FEMP, siendo de aplicación el mismo plazo de siete días recogido en el artículo 10.1 del presente real decreto.",
+      "parrafo": 94,
+      "truncada": false
+    }
   }
 }

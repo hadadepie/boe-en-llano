@@ -132,5 +132,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la regulación de la atención farmacéutica a la ciudadanía y la ordenación de los establecimientos, servicios y depósitos farmacéuticos en el ámbito de la Comunidad Autónoma de La Rioja.",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley tiene por objeto la regulación de la atención farmacéutica a la ciudadanía y la ordenación de los establecimientos, servicios y depósitos farmacéuticos en el ámbito de la Comunidad Autónoma de La Rioja.",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Farmacéutico cotitular: farmacéutico copropietario de una oficina de farmacia en un porcentaje no inferior al 25 %, autorizado para su apertura y funcionamiento junto con el resto de los farmacéuticos cotitulares del establecimiento farmacéutico, bajo cuya responsabilidad directa se desarrollan las funciones",
+      "parrafo": 111,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El adjudicatario designará los locales en el plazo máximo de seis meses desde la adjudicación firme en vía administrativa de la oficina de farmacia.",
+      "parrafo": 343,
+      "truncada": false
+    }
   }
 }

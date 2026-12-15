@@ -137,5 +137,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A dichas plazas podrá concurrir el personal funcionario de Cuerpos inmediatamente inferiores al de las plazas cuya oposición se convoca, siempre que reúna al menos dos años de servicio activo en dicho Cuerpo y la titulación correspondiente.",
+      "parrafo": 91,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Estatuto del Personal de las Cortes Generales entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de las Cortes Generales», excepto las disposiciones relativas al régimen de retribuciones, que producirán efectos a partir del 1 de enero de 2026.",
+      "parrafo": 768,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En cada convocatoria se reservará un 25 % de las plazas convocadas para su provisión en turno restringido por personal de otros Cuerpos de las Cortes Generales con la titulación requerida.",
+      "parrafo": 87,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Toma de posesión dentro del plazo de un mes a contar desde la notificación del nombramiento.",
+      "parrafo": 105,
+      "truncada": false
+    }
   }
 }

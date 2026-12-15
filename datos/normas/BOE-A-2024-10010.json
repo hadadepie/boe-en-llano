@@ -145,5 +145,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente reglamento tiene por objeto el desarrollo de la Ley 43/2010, de 30 de diciembre, en el ámbito de prestación de los servicios postales, asegurando los derechos que la ley atribuye a los usuarios de dichos servicios y garantizando la inviolabilidad y el secreto de las comunicaciones postales.",
+      "parrafo": 71,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este reglamento será de aplicación a todos los servicios postales, de conformidad con lo establecido en el artículo anterior y de acuerdo con lo establecido en el artículo 3 de la Ley 43/2010, de 30 de diciembre.",
+      "parrafo": 108,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La falta de acreditación del pago de la tasa citada anteriormente en el plazo de quince días contados desde la presentación de la declaración responsable o la constatación del incumplimiento de los requisitos exigidos, privarán de validez y eficacia, previa audiencia al interesado y mediante resolución motivada, a la",
+      "parrafo": 126,
+      "truncada": true
+    }
   }
 }

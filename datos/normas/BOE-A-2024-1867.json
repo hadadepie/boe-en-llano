@@ -108,5 +108,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta circular es establecer requerimientos de información sobre las adquisiciones, los incrementos y las reducciones de participaciones en las entidades y su estructura de capital.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta circular entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 97,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las adquisiciones de participaciones en la entidad que, sin ser significativas, ocasionen que el porcentaje de derechos de voto o de capital poseído resulte igual o superior al 5 %.",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades señaladas en la norma segunda, apartado 1, comunicarán al Banco de España, tan pronto como sean conocedoras, y como máximo en el plazo de diez días hábiles desde la anotación de la participación directa en el libro registro de acciones nominativas o en el libro registro de aportaciones al capital social o",
+      "parrafo": 60,
+      "truncada": true
+    }
   }
 }

@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter de bases reguladoras, la concesión directa de una subvención, con carácter excepcional, a la Federación Española de Municipios y Provincias (FEMP), para financiar, desarrollar y gestionar el Proyecto Espacios de Datos para las Infraestructuras Urbanas",
+      "parrafo": 83,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de la correspondiente subvención la Federación Española de Municipios y Provincias, asociación con personalidad jurídica propia carente de ánimo de lucro y reconocida legalmente como de utilidad pública, por acuerdo del Consejo de Ministros de 26 de junio de 1985.",
+      "parrafo": 106,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 307,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El ámbito de actuación de la FEMP alcanza a más del 95 % de la población española en los más de 7.239 Municipios, 39 Diputaciones y 10 Consejos y Cabildos Insulares que agrupa, por lo que resulta un instrumento de utilidad pública indubitada para desarrollar, operar y explotar el EDINT.",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A los efectos de la Ley 38/2003, de 17 de noviembre, se considerarán gastos subvencionables, según su artículo 31, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen dentro del plazo de ejecución.",
+      "parrafo": 110,
+      "truncada": false
+    }
   }
 }

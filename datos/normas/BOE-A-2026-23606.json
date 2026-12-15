@@ -162,5 +162,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es regular la estructura y funcionamiento del Centro para la Innovación y el Desarrollo de la Educación a Distancia (en adelante, CIDEAD), unidad administrativa adscrita al Ministerio de Educación, Formación Profesional y Deportes a través de la Dirección General de Planificación,",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Corresponde al CIDEAD la atención educativa a distancia en todo el territorio nacional, la atención educativa a distancia a la ciudadanía de nacionalidad española que reside en el exterior y a la ciudadanía de nacionalidad no española residente en el exterior que haya cursado previamente estudios reglados del sistema",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 138,
+      "truncada": false
+    }
   }
 }

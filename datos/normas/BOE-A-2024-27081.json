@@ -131,5 +131,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 237/2000, de 18 de febrero, por el que se establecen las especificaciones técnicas que deben de cumplir los vehículos especiales para el transporte terrestre de productos alimentarios a temperatura regulada y los procedimientos para el control de conformidad con las especificaciones.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«d) Para aquellos vehículos que efectúen únicamente transporte de mercancías perecederas por territorio de la Comunidad Autónoma de Canarias, lo establecido en las anteriores letras a), b) y c) será de aplicación a partir del día 1 de julio de 2026».",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

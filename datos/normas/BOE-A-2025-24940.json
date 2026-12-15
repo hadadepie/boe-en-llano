@@ -93,5 +93,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Estas incorporaciones tienen por finalidad avanzar hacia una administración más accesible, comprensible, eficiente y orientada a las necesidades de las personas.",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El derecho a obtener una resolución expresa clara y comprensible y que se les notifique dentro del plazo legalmente establecido.",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

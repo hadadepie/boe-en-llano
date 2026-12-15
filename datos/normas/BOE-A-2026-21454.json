@@ -116,5 +116,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de una subvención al Comité Olímpico Español para contribuir a la ejecución de actuaciones encaminadas a fomentar la inclusión social y la lucha contra el racismo y la",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público y social, de una subvención al Comité Olímpico Español para contribuir a la ejecución de actuaciones encaminadas a fomentar la inclusión social y la lucha contra el racismo y la",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 140,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los costes indirectos no podrán superar el 5 por ciento del total de costes directos imputables a la actividad subvencionada, sin que sea preciso su justificación documental.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Otros costes no contemplados en los anteriores apartados que de forma indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen en el plazo de ejecución de la actividad.",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

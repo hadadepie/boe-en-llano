@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, económico y social, de una subvención a la Fundación IMEC Spain, para la ejecución del proyecto de investigación y desarrollo «Materiales disruptivos y tecnologías de óptica plana y de integración",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta ayuda es la Fundación IMEC Spain, con NIF G24810889.",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 326,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Consejo, de 12 de febrero de 2021, la actuación regulada, englobada en la inversión I8 del componente C15, contribuye en un 100 por ciento a la consecución del objetivo global para la transición digital del Plan de Recuperación, Transformación y Resiliencia al estar enmarcado en el campo de intervención 021 quarter.",
+      "parrafo": 55,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Se consideran gastos subvencionables, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen dentro del plazo de ejecución que quedará establecido en la resolución de concesión.",
+      "parrafo": 71,
+      "truncada": false
+    }
   }
 }

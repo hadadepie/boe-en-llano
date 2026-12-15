@@ -143,5 +143,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la ordenación y coordinación del sistema universitario andaluz, así como la regulación de las actividades de enseñanza universitaria realizadas en Andalucía, con respeto al principio de la autonomía universitaria y en el marco de la normativa estatal y del Espacio Europeo de Educación",
+      "parrafo": 308,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 1506,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "También se regulan las becas y ayudas al estudio por parte de las Administraciones públicas, como también de las universidades privadas y centros adscritos privados, fijándose para estas últimas una cuantía mínima del tres por ciento de su presupuesto y la necesaria publicidad, de acuerdo con el principio de",
+      "parrafo": 252,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Respecto de las disposiciones transitorias, destaca la adaptación de los estatutos y normas de organización y funcionamiento por las universidades en el plazo de entre uno y tres años desde la entrada en vigor de la presente ley, y la adaptación de las universidades y centros universitarios a los requisitos previstos",
+      "parrafo": 293,
+      "truncada": true
+    }
   }
 }

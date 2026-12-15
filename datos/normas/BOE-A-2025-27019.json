@@ -110,5 +110,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta circular tiene por objeto:",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente circular entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 149,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "RFP: 7,00 %.",
+      "parrafo": 136,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "TIR de las emisiones de deuda del comparador i en el año k a un plazo de 8 a 12 años, en porcentaje (%).",
+      "parrafo": 77,
+      "truncada": false
+    }
   }
 }

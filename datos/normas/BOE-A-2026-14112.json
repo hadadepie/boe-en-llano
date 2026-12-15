@@ -1275,5 +1275,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Modificación de la Ley 17/2013, de 29 de octubre, para la garantía del suministro e incremento de la competencia en los sistemas eléctricos insulares y extrapeninsulares.",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El régimen de funcionamiento previsto en esta disposición surtirá efectos el día 1 del mes siguiente a aquel en que se cumplan cuatro meses desde la entrada en vigor de este real decreto-ley.",
+      "parrafo": 619,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El reconocimiento de las repercusiones económicas se limitará a un máximo del 25 por ciento del coste total previsto de las inversiones, debiendo la comunidad o ciudad autónoma afectada garantizar la suficiencia de ingresos por el 75 por ciento restante con recursos propios o provenientes de ayudas públicas de ámbito",
+      "parrafo": 149,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En ambos casos, la infraestructura de recarga eléctrica deberá prestar servicio en el plazo de veintiún meses desde la publicación de las resoluciones a las que hace referencia el apartado 7 de este artículo.»",
+      "parrafo": 153,
+      "truncada": false
+    }
   }
 }

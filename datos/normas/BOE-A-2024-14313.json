@@ -164,5 +164,32 @@
       "duracion": "título: «volcan»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Decreto-ley tiene por objeto adoptar las medidas precisas para promover la construcción de viviendas protegidas en La Palma y, en particular, en los municipios de El Paso, Los Llanos de Aridane y Tazacorte, que den respuesta a la imperiosa necesidad de vivienda de las personas afectadas por la erupción",
+      "parrafo": 53,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las viviendas protegidas que se construyan en el ámbito del Valle de Aridane, en los municipios de El Paso, Los Llanos de Aridane y Tazacorte, se destinarán a las personas propietarias, con anterioridad al 19 de septiembre de 2021, de terrenos en los que se hubiera ejecutado una edificación con uso residencial de",
+      "parrafo": 75,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 136,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Si la duración es a 10 años: 3 %.",
+      "parrafo": 127,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La transmisión deberá producirse en el plazo de 30 días a partir de la notificación de la adjudicación de la vivienda.",
+      "parrafo": 81,
+      "truncada": false
+    }
   }
 }

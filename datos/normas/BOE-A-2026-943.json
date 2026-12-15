@@ -101,5 +101,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es regular las entidades del Tercer Sector de Acción Social de Andalucía, reforzar su capacidad como interlocutoras ante la Administración autonómica respecto de las políticas públicas sociales, definir las medidas de fomento que los poderes públicos podrán adoptar en su beneficio, fortalecer su",
+      "parrafo": 35,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta ley es de aplicación a todas las entidades del Tercer Sector de Acción Social con implantación y actividad estable en Andalucía.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 128,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Consejería de la Junta de Andalucía competente en materia de servicios sociales procederá, en el plazo de un año, contado desde la fecha de entrada en vigor de la presente ley, a la elaboración y aprobación de la Estrategia de Promoción del Tercer Sector de Acción Social de Andalucía prevista en su artículo 8.",
+      "parrafo": 118,
+      "truncada": false
+    }
   }
 }

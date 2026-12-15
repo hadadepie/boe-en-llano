@@ -175,5 +175,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este real decreto la regulación de la producción de energía eléctrica a partir de fuentes renovables en instalaciones ubicadas en el mar, en lo relativo al procedimiento de concurrencia competitiva necesario para su autorización y a determinadas previsiones en relación con las instalaciones",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Estarán incluidas en el ámbito de aplicación de este real decreto las instalaciones renovables marinas que se encuentren ubicadas en todas las aguas marinas, incluidos el lecho, el subsuelo y los recursos naturales, sometidas a soberanía o jurisdicción española, así como las que estén ubicadas en las zonas I y II de",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 297,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Dicho procedimiento podrá incluir criterios no económicos hasta un máximo del 30 por ciento de la ponderación, siempre que se garantice su adecuación a los objetivos perseguidos.",
+      "parrafo": 136,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se concederá un plazo de diez días a contar desde la fecha de publicación del listado para que los interesados subsanen las faltas o acompañen los documentos preceptivos en relación con las solicitudes inadmitidas, con indicación de que, si así no lo hicieran, se les tendrá por desistidos de su petición, de acuerdo con",
+      "parrafo": 155,
+      "truncada": true
+    }
   }
 }

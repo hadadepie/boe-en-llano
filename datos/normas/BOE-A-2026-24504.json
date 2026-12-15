@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto:",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley será de aplicación en los centros educativos no universitarios sostenidos por fondos públicos de la Comunidad Autónoma de Cantabria, que impartan alguna de las enseñanzas contempladas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 267,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La sustracción de recursos materiales del centro o pertenencias de los demás miembros de la comunidad educativa, de valor económico inferior a trescientos euros.",
+      "parrafo": 165,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las conductas perjudiciales para la convivencia prescribirán en el plazo de veinte días lectivos y las gravemente perjudiciales para la convivencia prescribirán a los ochenta días lectivos.",
+      "parrafo": 235,
+      "truncada": false
+    }
   }
 }

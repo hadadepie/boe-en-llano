@@ -129,5 +129,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto el establecimiento del marco regulador del procedimiento y el establecimiento de los requisitos que han de regir para la concesión de la capacidad de acceso para evacuar energía eléctrica que se indica a continuación para módulos de generación de electricidad síncronos de procedencia",
+      "parrafo": 70,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 184,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se admite, no obstante, que hasta un 20 % de la superficie ocupada, delimitada por la línea poligonal que circunscribe al proyecto de generación o almacenamiento, pueda situarse en municipios limítrofes con éstos.",
+      "parrafo": 119,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El plazo máximo de veinte días que establece el artículo 10.2 del Real Decreto 1183/2020, de 29 de diciembre, para que el gestor de la red requiera la subsanación de la solicitud o notifique la inadmisión de la misma, se contará desde la fecha de recepción del último de los informes que se mencionan en el apartado 4",
+      "parrafo": 137,
+      "truncada": true
+    }
   }
 }

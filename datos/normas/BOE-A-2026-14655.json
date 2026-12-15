@@ -107,5 +107,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 309/2022, de 3 de mayo, por el que se establece el mecanismo de compensación de costes indirectos para los sectores y subsectores industriales a los que se considera expuestos a un riesgo significativo de fuga de carbono durante el periodo 2021-2030.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 561,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los sectores y subsectores establecidos en el cuadro 1 del anexo I del presente real decreto fijarán una intensidad máxima de la ayuda limitada al 80 % de los costes de las emisiones indirectas en que haya incurrido el beneficiario.",
+      "parrafo": 174,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este valor de referencia se reducirá, a partir del año 2022, de acuerdo con la fórmula establecida en el anexo II de la Comunicación 2021/C 528/01 y recogido en la tabla 1 del anexo II del presente real decreto.",
+      "parrafo": 558,
+      "truncada": false
+    }
   }
 }

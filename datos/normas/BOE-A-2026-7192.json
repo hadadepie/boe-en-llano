@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Agencia tiene personalidad jurídica.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor el trigésimo (30) día después del depósito del primer instrumento de ratificación, aceptación, aprobación o adhesión.",
+      "parrafo": 142,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de que éstos no lleguen a un acuerdo sobre el tercer árbitro en el plazo de treinta (30) días a partir de la designación del segundo árbitro, el Presidente de la Corte Internacional de Justicia nombrará al tercer árbitro.",
+      "parrafo": 129,
+      "truncada": false
+    }
   }
 }

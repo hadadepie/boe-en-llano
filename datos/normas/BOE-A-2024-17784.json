@@ -108,5 +108,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público y social, la concesión directa de subvenciones a universidades públicas para la financiación del incremento y del mantenimiento de plazas de Grado en Medicina en el curso académico 2024-2025, en aplicación de lo",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán entidades beneficiarias de estas subvenciones las universidades públicas españolas que imparten estudios de Grado en Medicina y se encuentren relacionadas en el anexo I.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 113,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El número de plazas de primer curso ofertadas constituirá el máximo número de plazas de primer curso a financiar mediante el primer pago de la presente subvención, respetando en todo caso el límite de financiación máxima del 80 % de las plazas.",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando la documentación aportada no reuniera los requisitos exigidos, se requerirá a la universidad solicitante para que, en el plazo de diez días hábiles a contar desde el siguiente al de recepción del requerimiento, subsane la falta o acompañe los documentos preceptivos.",
+      "parrafo": 45,
+      "truncada": false
+    }
   }
 }

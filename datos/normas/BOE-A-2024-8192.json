@@ -121,5 +121,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1055/2021, de 30 de noviembre, por el que se establecen las bases reguladoras para la concesión directa de las subvenciones estatales para la renovación del parque nacional de maquinaria agraria.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el “Boletín Oficial del Estado”, y será de aplicación hasta el 31 de diciembre de 2026.»",
+      "parrafo": 68,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«e) La cuantía de la subvención se incrementará en 3.000 euros, atendiendo a las deficiencias de seguridad de los tractores retirados y entregados en un centro autorizado de descontaminación de vehículos (CADV), establecidos mediante el Real Decreto 265/2021, de 13 de abril, cuando sean tractores inscritos en el ROMA",
+      "parrafo": 50,
+      "truncada": true
+    }
   }
 }

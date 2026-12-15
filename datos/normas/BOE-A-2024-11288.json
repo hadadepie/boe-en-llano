@@ -110,5 +110,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente convenio tiene por finalidad regular la entrada y permanencia del Personal Cooperante y sus familias.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente convenio tiene por finalidad regular la entrada y permanencia del Personal Cooperante y sus familias.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El Acuerdo entrará en vigor a los treinta días, contados a partir del día siguiente al de la fecha de recepción por la otra Parte Contratante de la última Nota Verbal por la cual una de las Partes Contratantes informe a la otra sobre el cumplimiento de los procedimientos nacionales exigidos para la entrada en vigor del",
+      "parrafo": 50,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El Instituto Nacional de Migración resolverá los expedientes de Permiso Especial de Permanencia o Residencia Temporal en un plazo máximo de treinta días desde su solicitud.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

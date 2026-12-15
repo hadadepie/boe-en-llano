@@ -101,5 +101,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Resolución de 28 de diciembre de 2009, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se crea la Sede electrónica y se regulan los registros electrónicos de la Agencia Estatal de Administración Tributaria.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución producirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 34,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Sede electrónica asociada OVP estará operativa en el plazo máximo de seis meses desde la fecha de la publicación de la presente resolución en el «Boletín Oficial del Estado», dándose publicidad entre el personal al servicio de la Agencia Tributaria, a través de la intranet y los avisos al correo electrónico",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

@@ -162,5 +162,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es el establecimiento de un completo sistema de control ambiental para la prevención de daños, protección, gestión, conservación y restauración del medio ambiente en relación con los planes, programas, proyectos, instalaciones y actividades que vayan a realizarse en la Comunidad Autónoma de",
+      "parrafo": 166,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta ley será de aplicación a los planes, programas, proyectos, instalaciones y actividades, de titularidad pública o privada, realizados por personas físicas o jurídicas, uniones y entidades sin personalidad jurídica y los patrimonios independientes o autónomos, desarrollados en el ámbito territorial de la Comunidad",
+      "parrafo": 199,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor en el plazo de un mes desde su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 822,
+      "truncada": false
+    }
   }
 }

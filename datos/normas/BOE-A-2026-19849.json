@@ -138,5 +138,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer el régimen jurídico para el cómputo como cotizados al Régimen General de la Seguridad Social de los periodos de actividad desarrollados como deportista profesional desde el 15 de marzo de 1980 hasta la fecha de inclusión del colectivo de deportistas al que pertenece la",
+      "parrafo": 35,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "A los efectos de este real decreto, se consideran deportistas profesionales a aquellas personas que residían en España y que ejercían su actividad deportiva de forma habitual en territorio nacional, siempre y cuando hubieran suscrito un contrato profesional correspondiente a una relación laboral de carácter especial,",
+      "parrafo": 39,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 76,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En ningún caso, los periodos a reconocer sumados a los años de cotización efectiva a la Seguridad Social podrán dar lugar a la aplicación en el cálculo de la pensión de jubilación de un porcentaje superior al cien por ciento de la base reguladora.",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La modificación de la cuantía de la pensión de jubilación surtirá efectos económicos a partir del día primero del mes siguiente al de la solicitud de revisión de la pensión para el reconocimiento como computables como cotizados al Régimen General de la Seguridad Social de los periodos de inclusión como deportista",
+      "parrafo": 58,
+      "truncada": true
+    }
   }
 }

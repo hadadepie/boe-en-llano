@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones de carácter singular a las entidades que se indican en el artículo 3, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en el artículo 28,",
+      "parrafo": 45,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias, para obtener dicha condición, deberán cumplir necesariamente con los requisitos previstos en el artículo 13 de la Ley 38/2003, de 17 de noviembre.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 179,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los derivados de la gestión y coordinación de la presente subvención que vayan a ser asumidos por la entidad beneficiaria directa con relación a sus entidades asociadas, por un importe máximo del cuatro por ciento de la subvención establecida para cada una de ellas, en su caso.",
+      "parrafo": 78,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La propuesta de resolución será notificada a las entidades interesadas, que dispondrán de un plazo de diez días para aceptar la propuesta de resolución o formular alegaciones, en su caso.",
+      "parrafo": 125,
+      "truncada": false
+    }
   }
 }

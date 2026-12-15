@@ -138,5 +138,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente circular tiene por objeto establecer:",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta circular será de aplicación a los gasoductos y resto de instalaciones de transporte primario de gas natural a alta presión y a las plantas de regasificación y de licuefacción de gas natural definidas en el artículo 59.2.a) y b) de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente circular entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado», siendo de aplicación la metodología recogida en esta Circular desde el 1 de octubre de 2026.",
+      "parrafo": 929,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe a retener por la empresa transportista de las subvenciones de la Unión Europea, SuBUE, para el conjunto de instalaciones de un proyecto subvencionado, en ningún caso podrá superar los 10 millones de euros.",
+      "parrafo": 245,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dicha notificación se realizará en el plazo de diez días desde que se haga efectiva la transmisión y se acompañará de la siguiente documentación:",
+      "parrafo": 834,
+      "truncada": false
+    }
   }
 }

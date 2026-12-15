@@ -99,5 +99,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las medidas excepcionales que se regulan en este decreto-ley se fundamentan en el déficit histórico y crónico de recursos humanos, técnicos y materiales destinados a la gestión de las prestaciones; en la concurrencia de situaciones sobrevenidas (como la pandemia de la COVID-19) que, en un momento determinado, impactan",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 174,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Grado I: 100 euros.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las prestaciones reguladas en el artículo 4, la disposición transitoria segunda y el apartado tercero de la disposición transitoria tercera del presente decreto-ley empezarán a abonarse en un plazo máximo de seis meses a contar desde la fecha de su entrada en vigor, con efectos retroactivos desde el primer día del mes",
+      "parrafo": 175,
+      "truncada": true
+    }
   }
 }

@@ -95,5 +95,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea el Comité Organizador de la IX Cumbre Global de la Alianza para el Gobierno Abierto (en adelante el Comité Organizador) como órgano colegiado interministerial adscrito al Ministerio para la Transformación Digital y de la Función Pública.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 107,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La certificación, o la resolución que la deniegue, será emitida por el órgano colegiado, pondrá fin a la vía administrativa y podrá ser recurrida potestativamente en reposición, en el plazo de un mes y ante el mismo órgano que la ha dictado, de acuerdo con las previsiones de los artículos 123 y 124 de la Ley 39/2015,",
+      "parrafo": 95,
+      "truncada": true
+    }
   }
 }

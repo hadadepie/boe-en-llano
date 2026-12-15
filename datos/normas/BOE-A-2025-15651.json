@@ -107,5 +107,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "– A la promoción de viviendas protegidas, cuando proceda esta calificación de acuerdo con lo previsto en el Decreto 27/2006, de 7 de marzo, por el que se regulan las actuaciones del Plan de Vivienda de Canarias, y sean destinadas al arrendamiento aun cuando un ente, entidad u organismo público intervenga en la",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "La creación de puestos de trabajo efectuada en el período impositivo que no pueda ser considerada como inversión inicial por no reunir alguno de los requisitos establecidos en la letra B anterior, con el límite del 50 por ciento de las dotaciones a la Reserva efectuadas por el contribuyente en el periodo impositivo.",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«4. Las cantidades destinadas a la reserva para inversiones en Canarias deberán materializarse en el plazo máximo de tres años, contados desde la fecha del devengo del impuesto correspondiente al ejercicio en que se ha dotado la misma, en la realización de alguna de las siguientes inversiones:",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

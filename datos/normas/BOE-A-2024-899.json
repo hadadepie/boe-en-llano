@@ -150,5 +150,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la definición de los derechos y obligaciones de las personas para la mejora de su empleabilidad, de los principios de actuación de los poderes públicos en materia de políticas de empleo, la creación de la Red Vasca de Empleo, la ordenación y gestión de su cartera de servicios y de los",
+      "parrafo": 173,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los seis meses de su publicación en el «Boletín Oficial del País Vasco», salvo los capítulos I y II del título IV, que entrarán en vigor al día siguiente de su publicación.",
+      "parrafo": 1073,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Si de la aplicación de lo dispuesto en este ordinal resulta una financiación de la entidad local en cuantía inferior al 20 % de la que correspondería de haberse aplicado las reglas previstas en los ordinales 1.º a 4.º a cada uno de los municipios, se incrementará un 20 % la cuantía final que resulte para la entidad",
+      "parrafo": 962,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Lanbide-Servicio Público Vasco de Empleo realizará el diagnóstico personal sobre la empleabilidad en el plazo de dos meses desde la petición del profesional o de la profesional de referencia o desde la solicitud de la persona cuando esta sea demandante de servicios de empleo ocupada, salvo que la normativa que",
+      "parrafo": 264,
+      "truncada": true
+    }
   }
 }

@@ -185,5 +185,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es regular el régimen jurídico específico de las entidades del Tercer Sector de Acción Social colaboradoras con la Administración General del Estado y con los organismos públicos y entidades de derecho público vinculados o dependientes de ella, estableciendo el procedimiento para el",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente norma es de aplicación a todas las entidades del Tercer Sector de Acción Social, tal y como las define el artículo 2 de la Ley 43/2015, de 9 de octubre, del Tercer Sector de Acción Social, que sean de ámbito estatal.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 28 de agosto de 2026.»",
+      "parrafo": 225,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Recibida la solicitud, si esta no reúne los requisitos exigidos, el órgano instructor del procedimiento requerirá a la entidad solicitante para que subsane la falta o acompañe los documentos preceptivos y le otorgará al efecto un plazo de diez días, con indicación de que, si así no lo hiciera, se le tendrá por",
+      "parrafo": 114,
+      "truncada": true
+    }
   }
 }

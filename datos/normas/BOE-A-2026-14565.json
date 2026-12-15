@@ -106,5 +106,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente decreto-ley tiene por objeto la adopción de medidas de carácter urgente dirigidas a garantizar en el ámbito de la Comunidad Autónoma de Extremadura la aplicación efectiva del régimen específico previsto en la normativa estatal básica para las personas cuya situación haya sido reconocida como Grado III+ de",
+      "parrafo": 64,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente decreto-ley será de aplicación a las personas que tengan fijada su residencia administrativa en el ámbito territorial de la Comunidad Autónoma de Extremadura y que, conforme a la normativa vigente, tengan reconocida la situación de dependencia en Grado III (Gran Dependencia).",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura», salvo el capítulo IV, que entrará en vigor el 1 de enero de 2027.",
+      "parrafo": 280,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«2. La cuantía de la prestación económica reconocida será del 100 % de la cantidad máxima establecida en el real decreto que fije las cuantías anuales, cuando la capacidad económica de la persona beneficiaria sea igual o inferior al IPREM mensual.",
+      "parrafo": 215,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«Artículo 15 bis.",
+      "parrafo": 102,
+      "truncada": false
+    }
   }
 }

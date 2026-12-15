@@ -141,5 +141,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden es regular el régimen jurídico de las entidades colaboradoras de la administración hidráulica (en adelante ECAH) en materia de aprovechamientos y protección de las aguas del dominio público hidráulico, conforme al artículo 255 del Reglamento de Dominio Público Hidráulico aprobado por el Real",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El objeto de esta orden es regular el régimen jurídico de las entidades colaboradoras de la administración hidráulica (en adelante ECAH) en materia de aprovechamientos y protección de las aguas del dominio público hidráulico, conforme al artículo 255 del Reglamento de Dominio Público Hidráulico aprobado por el Real",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 187,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En caso de no recibirlo en el plazo de un mes, la actividad será excluida.",
+      "parrafo": 97,
+      "truncada": false
+    }
   }
 }

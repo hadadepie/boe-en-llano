@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Acuerdo tiene por objeto regular la construcción de un Puente Internacional sobre el río Guadiana, entre las localidades de Sanlúcar de Guadiana (España) y Alcoutim (Portugal).",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor diez (10) días después de la recepción de la última notificación, por escrito y por vía diplomática, del cumplimiento de los requisitos necesarios para tal efecto previstos en el Derecho Interno de las Partes.",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Comisión Técnica se reunirá por primera vez en el plazo de quince (15) días a contar desde la fecha de entrada en vigor del presente Acuerdo.",
+      "parrafo": 25,
+      "truncada": false
+    }
   }
 }

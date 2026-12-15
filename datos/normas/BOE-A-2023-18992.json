@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, por parte de la Administración General del Estado, a favor de los Ayuntamientos de Bilbao, San Fernando y Miranda de Ebro, con el fin contribuir a la sostenibilidad del transporte",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Los Ayuntamientos de Bilbao, San Fernando y Miranda de Ebro como beneficiarios de las subvenciones, quedarán sujetos a las obligaciones que se establezcan en las resoluciones de concesión a las que se refiere el artículo 2.2.",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 72,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Ayuntamiento de Bilbao, 1.440.000 euros, con cargo a la aplicación presupuestaria 17.39.441M.465.01 «Al Ayuntamiento de Bilbao (Vizcaya) por la reducción del precio de abonos y títulos multiviaje en el transporte público colectivo urbano».",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Terrestre, a través del registro electrónico del Ministerio de Transportes, Movilidad y Agenda Urbana, en el plazo de un mes desde la entrada en vigor del real decreto, un certificado del órgano competente en materia de transportes acreditativo de la aplicación de un descuento de al menos un 50% sobre el precio",
+      "parrafo": 22,
+      "truncada": true
+    }
   }
 }

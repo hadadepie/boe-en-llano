@@ -92,5 +92,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A todos los que la presente vieren, sabed que el Parlamento de Andalucía ha aprobado y yo, en nombre del Rey y por la autoridad que me confieren la Constitución y el Estatuto de Autonomía, promulgo y ordeno la publicación de la siguiente Ley por la que se crea el Colegio Oficial de Criminología de Andalucía.",
+      "parrafo": 2,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Podrán integrarse en el Colegio Oficial de Criminología de Andalucía las personas que lo soliciten y ostenten el título oficial universitario de Licenciatura en Criminología, Grado en Criminología o título extranjero equivalente debidamente homologado por la autoridad competente.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de dos meses desde la entrada en vigor de esta ley, mediante orden de la Consejería competente en materia de régimen jurídico de los colegios profesionales, se nombrará una comisión gestora integrada por cinco miembros, representantes de la Asociación Andaluza de Criminólogos, a propuesta de la misma.",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

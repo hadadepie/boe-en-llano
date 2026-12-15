@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional, por razones de interés público y social, a la Fundación Ibercivis, la Fundación Centro de Ciencias de Benasque Pedro Pascual (CCBPP), la Confederación de Sociedades Científicas de España (COSCE), la Fundación",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Fundación Ibercivis, para gastos de funcionamiento necesarios para el cumplimiento de su Plan de Actuación para 2024, en particular para sueldos y seguros sociales, así como trabajos de mantenimiento de su equipamiento informático.",
+      "parrafo": 48,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se considerarán adicionalmente como gastos subvencionables los gastos indirectos y generales que por su naturaleza no puedan imputarse de forma directa a la actividad subvencionada, que no podrán superar el 15 por ciento de los gastos directos de la actividad.",
+      "parrafo": 60,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La justificación se presentará, sin perjuicio del sometimiento a la comprobación y el control que fueran pertinentes, por cada una de las entidades beneficiarias, en el plazo de seis meses tras la finalización del plazo de ejecución.",
+      "parrafo": 98,
+      "truncada": false
+    }
   }
 }

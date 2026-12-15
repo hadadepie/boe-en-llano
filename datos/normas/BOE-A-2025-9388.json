@@ -134,5 +134,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A los efectos previstos en el artículo anterior, será obligatorio implantar en todas las unidades asistenciales de radioterapia, desde su puesta en funcionamiento, un programa de garantía de calidad y seguridad del paciente o de la paciente.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El objeto del presente real decreto es establecer los criterios de calidad de las unidades asistenciales de radioterapia para asegurar la justificación y optimización del tratamiento de radioterapia y la protección y la seguridad radiológica del paciente o de la paciente.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 223,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La composición de esta comisión deberá respetar, en la medida de lo posible, el principio de presencia equilibrada de mujeres y hombres, de forma que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento, salvo por razones fundadas y objetivas, debidamente motivadas.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta comunicación se realizará tan pronto se tenga constancia de alguna de estas situaciones y se notificarán los resultados del análisis de dichos sucesos y las medidas correctoras adoptadas para evitarlos, dentro del plazo indicado en el sistema de notificaciones y declaraciones establecido al efecto.",
+      "parrafo": 67,
+      "truncada": false
+    }
   }
 }

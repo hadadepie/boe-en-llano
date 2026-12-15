@@ -565,5 +565,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer las medidas fiscales, financieras, administrativas y del sector público necesarias para completar el régimen jurídico de los presupuestos de la Generalitat de Catalunya para el ejercicio 2026.",
+      "parrafo": 249,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El artículo 612-15 del Código tributario de Cataluña, añadido por el artículo 37.3 de la presente ley, entra en vigor solo en el supuesto de que el Gobierno no haya aprobado el 31 de diciembre de 2026 el sistema específico de ayudas destinado a compensar el sobrecoste alimentario que comporta la enfermedad celiaca, de",
+      "parrafo": 3261,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Por informes y certificados relacionados con los análisis de los productos: 133,76 euros.",
+      "parrafo": 338,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "2.º En el plazo de un mes a contar desde la transmisión de la última vivienda, el contribuyente debe regularizar la situación presentando una autoliquidación complementaria por cada autoliquidación provisional presentada, con aplicación del tipo del 20%.",
+      "parrafo": 1184,
+      "truncada": false
+    }
   }
 }

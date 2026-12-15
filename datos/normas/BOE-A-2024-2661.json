@@ -98,5 +98,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "«Costes directos»: aquellos costes que sean inequívocamente identificables con una actividad subvencionada y cuyo nexo directo con tal actividad pueda demostrarse de manera indubitada.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente orden será de aplicación a los gastos incurridos en la ejecución de las operaciones, entendidas como un proyecto, contrato, acción o grupo de proyectos seleccionados en el marco de los programas cofinanciados por el FSE+ en el Reino de España, durante el período de programación 2021-2027.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 109,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Impuesto sobre el Valor Añadido (IVA), el Impuesto General Indirecto Canario (IGCI) y el Impuesto sobre la Producción, los Servicios y la Importación de Ceuta y Melilla (IPSI) para las operaciones cuyo coste total sea de al menos 5 millones de euros (IVA, IGCI o IPSI incluido), cuando estos sean recuperables con",
+      "parrafo": 35,
+      "truncada": true
+    }
   }
 }

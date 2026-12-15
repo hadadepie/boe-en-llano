@@ -153,5 +153,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El primero tiene por objeto financiar las competencias transferidas y aquellas de ejercicio compartido que se acuerden entre el Gobierno de Canarias y los cabildos insulares, con especial atención a la doble insularidad.",
+      "parrafo": 264,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Una vez publicado el decreto de delegación, esta surtirá efectos para cada cabildo insular desde que se suscriba el acta de entrega y recepción de los medios y expedientes relacionados con la competencia delegada entre la Administración pública de la comunidad autónoma y el correspondiente cabildo insular.",
+      "parrafo": 528,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La aprobación de operaciones financieras o de crédito y conceder quitas o esperas si el importe excede del diez por ciento de los recursos ordinarios del presupuesto, así como autorizar las operaciones de crédito previstas excepcionalmente para financiar operaciones corrientes, a excepción de las operaciones de",
+      "parrafo": 638,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Cuando un anteproyecto de ley o proyecto de decreto afecte a las materias reguladas en esta ley, se dará por el Gobierno audiencia a los cabildos insulares por un plazo de quince días, previamente a su aprobación.",
+      "parrafo": 288,
+      "truncada": false
+    }
   }
 }

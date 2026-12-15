@@ -108,5 +108,32 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, social y económico, de las subvenciones destinadas a las federaciones deportivas españolas para la financiación de las actividades necesarias para el cumplimiento de las funciones públicas",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las federaciones deportivas españolas reconocidas por el Consejo Superior de Deportes, O.A., conforme a lo previsto en la Ley 39/2022, de 30 de diciembre, y relacionadas en el artículo 8, siempre que, tras el análisis de necesidades efectuado por el Consejo Superior de Deportes, O.A., se determine la concurrencia de",
+      "parrafo": 50,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 237,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe acumulado de las transferencias no podrá superar el 20 por ciento de la cuantía asignada al concepto desde el que se detraen los fondos, salvo que de forma excepcional se autorice un porcentaje superior.",
+      "parrafo": 102,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades interesadas deberán presentar la solicitud de subvención, dirigida a persona titular de la Presidencia del Consejo Superior de Deportes, O.A., dentro del plazo máximo de quince días hábiles desde la entrada en vigor de este real decreto, mediante el registro electrónico accesible a través de la sede",
+      "parrafo": 35,
+      "truncada": true
+    }
   }
 }

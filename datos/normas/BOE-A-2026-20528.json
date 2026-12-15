@@ -6578,5 +6578,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los servicios de empleo con apoyo son el conjunto de acciones de orientación y acompañamiento individualizado en el puesto de trabajo, que tienen por objeto facilitar la adaptación social y laboral de personas trabajadoras con discapacidad con especiales dificultades de inclusión laboral en empresas del mercado",
+      "parrafo": 240,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 908,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«2. Además de lo establecido en el apartado anterior, a los efectos de esta ley, tendrán la consideración de personas con discapacidad aquellas a quienes se les haya reconocido un grado de discapacidad igual o superior al 33 por ciento.",
+      "parrafo": 110,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La resolución del procedimiento sancionador y su notificación deberán realizarse en el plazo máximo de un año desde la fecha en que se dicte el acuerdo de iniciación.»",
+      "parrafo": 297,
+      "truncada": false
+    }
   }
 }

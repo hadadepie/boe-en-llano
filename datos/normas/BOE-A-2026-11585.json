@@ -99,5 +99,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Según el artículo 107.1 del Tratado de Funcionamiento de la Unión Europea, «salvo que los Tratados dispongan otra cosa, serán incompatibles con el mercado interior, en la medida en que afecten a los intercambios comerciales entre Estados miembros, las ayudas otorgadas por los Estados o mediante fondos estatales, bajo",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden surtirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe de la ayuda asciende a una cuantía equivalente al 30 por ciento de los ingresos agrarios declarados, en los términos previstos en el artículo 9.4.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Por último, se significa expresamente que el esquema de ayudas se aprueba en el plazo de tres años a partir del acontecimiento y que se pagarán dentro de los cuatro años siguientes a la fecha de entrada en vigor del citado real decreto-ley.",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

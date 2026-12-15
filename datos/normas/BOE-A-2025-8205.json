@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto crear la sede electrónica asociada del Ministerio de Derechos Sociales, Consumo y Agenda 2030, modificar la adscripción de la sede electrónica asociada de la Dirección General de Ordenación del Juego y suprimir las sedes electrónicas asociadas de los extintos Ministerios de Derechos Sociales",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden producirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La sede electrónica asociada del Ministerio de Derechos Sociales, Consumo y Agenda 2030, regulada en esta orden, estará operativa en el plazo máximo de seis meses desde la fecha de producción de efectos de la presente orden.",
+      "parrafo": 54,
+      "truncada": false
+    }
   }
 }

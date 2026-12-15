@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer las normas reguladoras para la concesión directa de subvención, por razones de interés público, económico y social, al Observatorio de Derecho Público, IDP Barcelona (el Observatorio) para realizar actuaciones destinadas a la celebración de seminarios, congresos, jornadas,",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención el Observatorio de Derecho Público, IDP Barcelona.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 147,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los gastos protocolarios y de representación están supeditados a su inexcusable relación con el funcionamiento y actividades objeto de subvención, y en ningún caso podrán superar el 5 % del importe de la subvención concedida.",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria deberá presentar la solicitud en el plazo máximo de diez días hábiles desde su entrada en vigor.",
+      "parrafo": 76,
+      "truncada": false
+    }
   }
 }

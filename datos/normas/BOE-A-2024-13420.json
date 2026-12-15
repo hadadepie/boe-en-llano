@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 159, «Declaración informativa anual de consumo de energía eléctrica», cuyos diseños de registro figuran en el anexo de la presente orden.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será aplicable, por primera vez, al modelo 159 «Declaración anual de consumo de energía eléctrica» correspondiente al ejercicio 2024, que se presentará en el mes de febrero de 2025.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la entrada en vigor de esta orden, y con efectos para las declaraciones correspondientes al ejercicio 2024 y siguientes, queda derogada la Orden EHA/2041/2009, de 16 de julio, por la que se aprueba el modelo 159 de declaración anual de consumo de energía eléctrica, así como los diseños físicos y lógicos",
+      "parrafo": 37,
+      "truncada": true
+    }
   }
 }

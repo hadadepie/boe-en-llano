@@ -113,5 +113,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los Presupuestos Generales de Navarra para el año 2025, integrados por:",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 726,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para la ejecución de los programas integrados en los estados de gastos de los Presupuestos mencionados en el artículo anterior, se aprueban créditos por un importe consolidado de 6.431.264.947 euros.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El pago de las indemnizaciones económicas deberá realizarse en un plazo máximo de cuatro años a contar desde la fecha de la resolución estimatoria de la solicitud, no siendo de aplicación a las obligaciones reconocidas y liquidadas por dicho concepto el plazo general de prescripción del derecho a exigir su pago",
+      "parrafo": 678,
+      "truncada": true
+    }
   }
 }

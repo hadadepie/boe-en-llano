@@ -129,5 +129,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de la Junta Arbitral prevista en el Convenio Económico entre el Estado y la Comunidad Foral Navarra, aprobado por el Real Decreto 353/2006, de 24 de marzo.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 109,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se entiende que una Administración tributaria se ratifica tácitamente en su competencia cuando no atienda el requerimiento de inhibición en el plazo de un mes desde su recepción.",
+      "parrafo": 69,
+      "truncada": false
+    }
   }
 }

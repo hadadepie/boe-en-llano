@@ -117,5 +117,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto definir y establecer el marco de tramitación preferente, de acompañamiento y asesoramiento a los Proyectos de Interés Estratégico (PIER) para favorecer la consolidación, el crecimiento y la transformación del tejido industrial y económico autonómico, y orientarlo hacia una actividad",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley tiene por objeto definir y establecer el marco de tramitación preferente, de acompañamiento y asesoramiento a los Proyectos de Interés Estratégico (PIER) para favorecer la consolidación, el crecimiento y la transformación del tejido industrial y económico autonómico, y orientarlo hacia una actividad",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 145,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Ejecución de inversiones directas: Treinta millones de euros (30.000.000 €) de inversión en un plazo inferior a dos años desde la obtención de las autorizaciones para la puesta en marcha de la actividad.",
+      "parrafo": 51,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Creación de puestos de trabajo: 100 empleos directos de carácter indefinido a jornada completa, de acuerdo con la legislación laboral vigente, en el plazo máximo de tres años desde la obtención de las autorizaciones para la puesta en marcha de la actividad.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

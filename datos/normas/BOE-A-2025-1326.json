@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta visita es evaluar la aptitud de los bancos de pruebas para realizar las pruebas previstas en el párrafo 2 del artículo I del convenio.",
+      "parrafo": 982,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "● H = 60 +/-5 %.",
+      "parrafo": 1099,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Al expirar el plazo de un año a partir de la notificación por parte del Gobierno de Bélgica a las Partes contratantes de que ha recibido la petición, la ausencia de respuesta de un Gobierno contratante se considerará equivalente a la aceptación.",
+      "parrafo": 965,
+      "truncada": false
+    }
   }
 }

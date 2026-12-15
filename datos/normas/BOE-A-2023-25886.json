@@ -142,5 +142,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular:",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Prestadores del servicio de comunicación audiovisual televisivo de ámbito estatal.",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 293,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Estatal estuviera incompleta, presentara deficiencias o no se aportara la documentación requerida, el órgano responsable de la gestión del Registro Estatal requerirá al prestador del servicio de comunicación audiovisual para que, en un plazo de diez días, subsane las deficiencias o acompañe los documentos preceptivos.",
+      "parrafo": 211,
+      "truncada": true
+    }
   }
 }

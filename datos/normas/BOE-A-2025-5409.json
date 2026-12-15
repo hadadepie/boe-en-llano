@@ -152,5 +152,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto establecer los criterios y la metodología de cálculo que han de utilizarse para la determinación de peajes que se apliquen a los vehículos en los recorridos que realicen por las autopistas en régimen de concesión de la Red de Carreteras del Estado, y por las autopistas de peaje",
+      "parrafo": 40,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto se refiere a los peajes a aplicar a los vehículos definidos en el artículo 2, letra p), en sus recorridos por las autopistas en régimen de concesión de la Red de Carreteras del Estado, y por las autopistas a las que se refiere la disposición adicional séptima de la Ley 37/2015, de 29 de",
+      "parrafo": 96,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 262,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«Régimen de peaje sustancialmente modificado»: un régimen de peaje en el que se espera que la modificación de las tarifas aumente los ingresos en más del 10 % con respecto al ejercicio anterior, excluyendo el efecto del aumento del tráfico y previo ajuste por la inflación medida sobre la base de los cambios en el",
+      "parrafo": 64,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La Administración velará por que la clasificación de un vehículo en la clase 2 o 3 por emisiones de CO2 se reevalúe cada seis años a partir de la fecha de su primera matriculación y, cuando proceda, velará por que el vehículo se reclasifique en la clase por emisiones pertinente en función de los umbrales aplicables en",
+      "parrafo": 143,
+      "truncada": true
+    }
   }
 }

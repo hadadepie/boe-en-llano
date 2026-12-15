@@ -135,5 +135,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto determinar el contenido, la duración y los requisitos de los cursos de sensibilización y reeducación vial que han de realizar los titulares de un permiso o licencia de conducción para la recuperación parcial de puntos, o como requisito previo para poder obtener de nuevo la",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 4 de noviembre de 2024.",
+      "parrafo": 81,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La documentación acreditativa de asistencia, además de la del resto de documentación del curso, deberá conservarse durante un plazo de cinco años desde la realización del mismo.",
+      "parrafo": 63,
+      "truncada": false
+    }
   }
 }

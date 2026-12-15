@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular las concesiones directas, con carácter excepcional y por razones de interés público, social y económico, conforme al artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, de una subvención a un participante indirecto en el Proyecto Importante de",
+      "parrafo": 56,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Mondragón Corporación Cooperativa S.COOP.",
+      "parrafo": 72,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 454,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La entidad beneficiaria garantizará el cumplimiento de las obligaciones de etiquetado digital, con un porcentaje del 100 por ciento, de acuerdo con lo previsto en el Plan de Recuperación, Transformación y Resiliencia y el Mecanismo de Recuperación y Resiliencia, establecido por el Reglamento (UE) 2021/241 del",
+      "parrafo": 114,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Se consideran gastos subvencionables, a los efectos previstos en dicha ley, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen dentro del plazo establecido.",
+      "parrafo": 128,
+      "truncada": false
+    }
   }
 }

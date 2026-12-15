@@ -143,5 +143,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto incorporar a la ordenación general de las Enseñanzas Profesionales de Artes Plásticas y Diseño lo dispuesto en la Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas",
+      "parrafo": 35,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 407,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Sin perjuicio de lo anterior, las administraciones educativas podrán ampliar la duración establecida con carácter básico hasta un máximo del 10% en sus respectivos desarrollos curriculares.",
+      "parrafo": 69,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la entrada en vigor de los reales decretos que establezcan los currículos básicos de los distintos títulos de Enseñanzas Artísticas Profesionales ordenados conforme a lo dispuesto en este real decreto, las administraciones educativas competentes podrán iniciar la implantación progresiva de los currículos",
+      "parrafo": 399,
+      "truncada": true
+    }
   }
 }

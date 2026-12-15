@@ -117,5 +117,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto la regulación del uso de la firma para la certificación de los Traductores-Intérpretes Jurados, Traductores Jurados e Intérpretes Jurados.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El ámbito de la presente orden se extiende a los Traductores-Intérpretes Jurados, Traductores Jurados e Intérpretes Jurados que cuenten con el título profesional correspondiente otorgado por el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

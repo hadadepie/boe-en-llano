@@ -97,5 +97,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Anexo A. Documento de Proyecto y Presupuesto para el Proyecto de retorno voluntario y reintegración desde Marruecos para migrantes en situación de vulnerabilidad.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente adenda entrará en vigor en la fecha de la última firma de los Firmantes.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Área temática de Retorno Voluntario-Marruecos: Proyecto de Retorno voluntario y reintegración desde Marruecos para migrantes en situación de vulnerabilidad, EUR 346,535.00 (trescientos cuarenta y seis mil quinientos treinta y cinco euros).",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Documento de Proyecto y Presupuesto para el Proyecto en el área temática de gestión fronteriza integrada; denominado GEFMES V. Apoyo a las autoridades españolas en la gestión de los flujos migratorios a España», efectivo a partir de la fecha de la presente Enmienda, la cual forma parte del Acuerdo.",
+      "parrafo": 29,
+      "truncada": false
+    }
   }
 }

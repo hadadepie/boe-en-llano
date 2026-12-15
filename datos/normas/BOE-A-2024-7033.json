@@ -102,5 +102,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Reglamento (CE) n.º 881/2004 del Parlamento Europeo y del Consejo, de 29 de abril de 2004, por el que se crea una Agencia Ferroviaria Europea (Reglamento de la Agencia) (DO L 164 de 30.4.2004, p. 1).",
+      "parrafo": 349,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Protocolo entrará en vigor entre los Estados que han depositado los instrumentos mencionados en el apartado a) el último día de los siguientes:",
+      "parrafo": 211,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "A petición de por lo menos el veinticinco por ciento de los Estados partes, el Depositario convocará periódicamente, en consulta con la Autoridad supervisora, Conferencias de revisión de los Estados partes con el fin de examinar:",
+      "parrafo": 265,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando se produzca una situación de insolvencia, el administrador de la insolvencia o el deudor, según corresponda, a petición del acreedor avisará a este dentro del plazo previsto en una declaración de un Estado contratante con arreglo al artículo XXVII si:",
+      "parrafo": 106,
+      "truncada": false
+    }
   }
 }

@@ -159,5 +159,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La disposición transitoria séptima tiene por finalidad establecer unas mínimas normas técnicas aplicables hasta tanto no entre en vigor la normativa de carácter reglamentario que habrá de dictarse en desarrollo de la presente ley, y que podrá referirse específicamente a las viviendas de uso turístico o podrá enmarcarse",
+      "parrafo": 224,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley tiene por objeto regular el régimen jurídico general del uso turístico de viviendas en el ámbito territorial de la Comunidad Autónoma de Canarias.",
+      "parrafo": 250,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 561,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Con carácter general, la habilitación del uso turístico de viviendas deberá reservar, como mínimo, el 90 % de la edificabilidad residencial, prevista por la ordenación urbanística y/o del número de viviendas existentes o previstas, con destino exclusivo para uso residencial y excluyente del uso turístico de hospedaje",
+      "parrafo": 287,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La declaración responsable habilita para el ejercicio de la actividad por el plazo de cinco años desde la presentación de la declaración responsable ante la administración turística y de diez años si la actividad se ejerce en las islas de El Hierro, La Gomera y La Palma, y en los municipios de reto demográfico, y así",
+      "parrafo": 373,
+      "truncada": true
+    }
   }
 }

@@ -140,5 +140,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El real decreto regula el sistema de identificación de los animales de compañía en el territorio español.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Perros, gatos, hurones y aves de compañía conforme a la Ley 7/2023, de 28 de marzo, de protección de los derechos y el bienestar de los animales.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 2 de enero de 2027.",
+      "parrafo": 105,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de animales de compañía procedentes de otras comunidades autónomas que cambien de residencia habitual sin transmisión de titularidad, será obligatoria su inscripción en el registro de animales de compañía de la comunidad o ciudad autónoma de destino, en el plazo máximo de un mes desde su llegada.",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, social y económico, conforme al artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2 y 3 del artículo 28 de",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La beneficiaria de la ayuda es la Fundación IMDEA Networks, con NIF G84912708, para realizar el proyecto de combinación de las características del material fotónico y la radiofrecuencia en el diseño del paquete integrado final.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 319,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Consejo, de 12 de febrero de 2021, la actuación regulada, englobada en la inversión I8 del componente C15, contribuye en un 100 por ciento a la consecución del objetivo global para la transición digital del Plan de Recuperación, Transformación y Resiliencia al estar enmarcado en el campo de intervención 021 quarter.",
+      "parrafo": 56,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Se consideran gastos subvencionables, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen dentro del plazo de ejecución que quedará establecido en la resolución de concesión.",
+      "parrafo": 72,
+      "truncada": false
+    }
   }
 }

@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto, en virtud del artículo 34 del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio, el establecimiento de las normas reguladoras para la concesión directa de ayudas, en forma de subvención, correspondientes al",
+      "parrafo": 63,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "En la Línea 1, las personas físicas mayores de edad que no realicen una actividad económica, con residencia legal en España.",
+      "parrafo": 84,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 224,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las subvenciones reguladas en este real decreto serán compatibles con otras subvenciones, ayudas, ingresos o recursos vigentes para los mismos costes subvencionables, siempre y cuando no tengan la consideración de instrumentos de la Unión Europea, hasta un límite del 80 por ciento del coste subvencionable.",
+      "parrafo": 79,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el caso de que la solicitud o documentación cargada en el STG no reuniera los requisitos exigidos, se requerirá al solicitante para que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, previa",
+      "parrafo": 150,
+      "truncada": true
+    }
   }
 }

@@ -126,5 +126,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto garantizar la conservación de las praderas de fanerógamas marinas de Posidonia oceanica y Cymodocea nodosa y las comunidades biológicas asociadas, mediante la regulación de aquellos usos y actividades con impacto potencial sobre estas especies y su hábitat; con el fin de promover",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto garantizar la conservación de las praderas de fanerógamas marinas de Posidonia oceanica y Cymodocea nodosa y las comunidades biológicas asociadas, mediante la regulación de aquellos usos y actividades con impacto potencial sobre estas especies y su hábitat; con el fin de promover",
+      "parrafo": 30,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 145,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Preferentemente, debe estar provista de pinzas; en caso de que se utilicen palas o cucharas, estas deben disponer de una base perforada, con más del 50 % de permeabilidad, que permita la evacuación de arena y agua.",
+      "parrafo": 154,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En un plazo máximo de cinco años desde la entrada en vigor del presente real decreto, el Ministerio para la Transición Ecológica y el Reto Demográfico, en colaboración con las comunidades autónomas, llevará a cabo una revisión y actualización global de la cartografía existente.",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

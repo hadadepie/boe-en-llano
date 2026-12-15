@@ -1164,5 +1164,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto establecer medidas de carácter urgente para transformar el modelo económico de las Illes Balears a través de un marco único para los proyectos de promotores privados que sean declarados de especial interés estratégico para la comunidad autónoma de las Illes Balears que implique una tramitación",
+      "parrafo": 69,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta ley tiene por objeto establecer medidas de carácter urgente para transformar el modelo económico de las Illes Balears a través de un marco único para los proyectos de promotores privados que sean declarados de especial interés estratégico para la comunidad autónoma de las Illes Balears que implique una tramitación",
+      "parrafo": 69,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entra en vigor al día siguiente de haberse publicado en el «Butlletí Oficial de les Illes Balears», sin perjuicio de que el despliegue de efectos de determinadas disposiciones específicas se produzca en la fecha que establezcan expresamente estas disposiciones.",
+      "parrafo": 2656,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La indemnización se establecerá en un porcentaje del coste de la formación, en función del tiempo de permanencia en el puesto de trabajo, mediante la reducción de un 25 % del coste de la formación por cada año.",
+      "parrafo": 173,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El plazo de dos meses previsto en el artículo 18.9 de esta ley empieza a contar desde el momento en que el proyecto tenga carácter concreto y maduro, de lo cual debe dejar constancia el responsable de la UAPE.",
+      "parrafo": 154,
+      "truncada": false
+    }
   }
 }

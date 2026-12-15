@@ -116,5 +116,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión de una subvención directa, con carácter excepcional y por razones de interés público, para la financiación de actividades desarrolladas por el Centro de Estudios de Transportes del Mediterráneo Occidental (en adelante, CETMO), para apoyar en el ejercicio",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El Centro de Estudios de Transportes del Mediterráneo Occidental (CETMO) será la entidad beneficiaria de la subvención.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 96,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención será de cincuenta mil euros (50.000 €), sin perjuicio de que la entidad beneficiaria pueda cofinanciar parte de la actividad subvencionada con sus propios recursos.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria dispondrá de un plazo de diez días hábiles, para que presente una solicitud de otorgamiento de la subvención, acompañada de un proyecto detallado de las actividades a desarrollar bajo la subvención, con una previsión de resultados esperados, junto con un presupuesto estimativo de las mismas, que",
+      "parrafo": 31,
+      "truncada": true
+    }
   }
 }

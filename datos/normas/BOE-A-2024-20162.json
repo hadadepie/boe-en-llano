@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se excluye la publicación de las agendas de los actos que carecen de interés público por suponer actos de mera actividad interna de la función habitual del trabajo de los departamentos y se determina un régimen de aprobación más ágil para la planificación en materia de transparencia.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor a los veinte días hábiles siguientes al de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El contenido del extracto se determinará reglamentariamente, tendrá en cuenta la política de datos abiertos y deberá aprobarse en el plazo de un año a contar desde la entrada en vigor de esta ley.»",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

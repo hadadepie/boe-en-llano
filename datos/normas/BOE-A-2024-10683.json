@@ -134,5 +134,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto la modificación de determinados reales decretos por los que se establecen títulos de Formación Profesional Básica y se fijan sus enseñanzas mínimas para su adaptación a lo establecido en el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El presente real decreto tiene por objeto la modificación de determinados reales decretos por los que se establecen títulos de Formación Profesional Básica y se fijan sus enseñanzas mínimas para su adaptación a lo establecido en el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 1689,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "(currículo básico: 55 %)",
+      "parrafo": 1740,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la entrada en vigor de este real decreto, la superación de cualquiera de las ofertas formativas a la que se refiere este real decreto dará lugar a la obtención del título de Técnico Básico en la especialidad correspondiente, con independencia del currículo que haya cursado.",
+      "parrafo": 1673,
+      "truncada": false
+    }
   }
 }

@@ -95,5 +95,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene por objeto establecer el marco normativo para el desarrollo de las políticas de juventud en la Comunidad Autónoma de Cantabria, respondiendo de manera integral a las necesidades de la juventud.",
+      "parrafo": 122,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta ley se aplicará a todas aquellas personas cuya edad esté comprendida entre los catorce y los treinta años, ambos inclusive, que residan o se encuentren en la Comunidad Autónoma de Cantabria, con independencia de su procedencia.",
+      "parrafo": 125,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el uno de enero del año siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 477,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Gobierno de Cantabria aprobará una norma reglamentaria que desarrolle las prescripciones recogidas respecto del Consejo de Políticas de Juventud de Cantabria en el plazo máximo de tres meses desde la entrada en vigor de la ley.",
+      "parrafo": 471,
+      "truncada": false
+    }
   }
 }

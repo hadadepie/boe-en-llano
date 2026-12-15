@@ -130,5 +130,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal.",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 129,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La propuesta resultante se someterá al pronunciamiento del Pleno Senado, que podrá aprobarla, vetarla o enmendarla por mayoría absoluta, en el plazo de 20 días.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

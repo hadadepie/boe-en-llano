@@ -113,5 +113,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Artículo 1. Aprobación del modelo 151 de «Declaración del Impuesto sobre la Renta de las Personas Físicas.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 90,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La oficina gestora competente, a la vista de la comunicación de la opción presentada y de la documentación adjunta, expedirá al contribuyente, si procede, en el plazo máximo de los diez días hábiles siguientes al de presentación de la comunicación, un documento acreditativo de haber ejercitado la opción por este",
+      "parrafo": 56,
+      "truncada": true
+    }
   }
 }

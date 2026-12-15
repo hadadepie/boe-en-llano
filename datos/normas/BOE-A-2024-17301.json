@@ -94,5 +94,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La sede electrónica asociada del Ministerio de Juventud e Infancia se crea con las siguientes características:",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Se crea la Sede del Ministerio de Juventud e Infancia como sede asociada al Punto de Acceso General electrónico (PAGe) de la Administración General del Estado, con el fin de dar cumplimiento a lo establecido en el artículo 38 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y en los artículos",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden producirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de doce meses desde la publicación de la presente orden, se creará la sede electrónica del Instituto de la Juventud, mediante resolución de la persona titular de la Dirección del citado organismo autónomo.",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

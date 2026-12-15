@@ -145,5 +145,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este título la regulación del mecanismo de compensación a los consumidores electrointensivos y el establecimiento de las bases reguladoras por la financiación de apoyo para la electricidad procedente de fuentes renovables, cogeneración de alta eficiencia o compensación del extracoste en los",
+      "parrafo": 155,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo dispuesto en los dos apartados siguientes.",
+      "parrafo": 394,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Invertir, al menos, el 50 por ciento de la ayuda recibida en proyectos que den lugar a reducciones sustanciales de las emisiones de gases de efecto invernadero de la instalación.",
+      "parrafo": 142,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si a la solicitud no se acompaña la documentación establecida en el artículo 5, se requerirá al interesado para que, en el plazo de diez días hábiles, acompañe los documentos preceptivos, con indicación de que, si así no lo hiciere, se le tendrá por desistido de su petición.",
+      "parrafo": 93,
+      "truncada": false
+    }
   }
 }

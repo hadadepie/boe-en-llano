@@ -262,5 +262,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Bajo la dependencia directa de la persona titular del Ministerio de Transportes y Movilidad Sostenible, se crea el órgano administrativo denominado Defensor/a de Víctimas de Accidentes de Transporte Colectivo, cuyo titular tendrá rango de Subsecretario, con el objeto de prestar atención integral a las víctimas,",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 84,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de 3 meses desde su nombramiento, el Defensor/a de Víctimas de Accidentes de Transporte Colectivo analizará el marco normativo relativo a la atención de las víctimas de accidentes colectivos, con la participación activa de las asociaciones de víctimas y, en su caso, propondrá una mejora del mismo.",
+      "parrafo": 82,
+      "truncada": false
+    }
   }
 }

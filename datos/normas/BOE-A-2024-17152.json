@@ -116,5 +116,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 2829/1977, de 6 de octubre, por el que se regulan las sustancias y preparados medicinales psicotrópicos, así como la fiscalización e inspección de su fabricación, distribución, prescripción y dispensación.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la entrada en vigor de esta orden, las entidades fabricantes, importadoras, exportadoras, distribuidoras o dispensadoras de las referidas sustancias, adecuarán su actuación a las exigencias que se imponen en el Real Decreto 2829/1977, de 6 de octubre, para los productos psicotrópicos incluidos en las listas",
+      "parrafo": 23,
+      "truncada": true
+    }
   }
 }

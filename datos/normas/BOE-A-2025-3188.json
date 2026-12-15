@@ -148,5 +148,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto desarrollar la regulación del Fondo de Reserva de la Seguridad Social contenida en el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 153,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Si el impacto anual medio de las medidas de ingresos es igual al 1,7 por ciento del PIB, la AIReF comprobará que el gasto medio bruto público en pensiones en el periodo 2022-2050 del último Informe de Envejecimiento, actualizado con los últimos datos observados que se hayan publicado por el Instituto Nacional de",
+      "parrafo": 126,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La propuesta de medidas del Gobierno será negociada con los interlocutores sociales y deberá remitirse a la AIReF en el plazo de un mes desde la recepción del Informe de Evaluación, solicitando de dicha institución un Informe de impacto de las medidas.",
+      "parrafo": 135,
+      "truncada": false
+    }
   }
 }

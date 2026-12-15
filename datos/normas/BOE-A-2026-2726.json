@@ -135,5 +135,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la gestión de los procesos de baja para el servicio por incapacidad temporal, así como su control y seguimiento, incluida la inspección sanitaria.",
+      "parrafo": 69,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Este real decreto será aplicable al personal de la Guardia Civil que ocupe puestos de trabajo de su catálogo, ya sea por asignación o en cualquiera de las modalidades de ocupación temporal que recoge la normativa sobre provisión de destinos.",
+      "parrafo": 71,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Si en la fecha de inicio de la baja médica se hubiera iniciado el servicio nombrado, esta surtirá efectos a partir del día natural siguiente y la actividad realizada computará con arreglo a lo que prevé la regulación sobre jornada y horario.",
+      "parrafo": 175,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando los órganos de la Sanidad de la Guardia Civil emitan el alta médica, será necesaria su previa confirmación para la efectividad de una nueva baja por la misma o similar patología que se produzca en el plazo de los seis meses siguientes.",
+      "parrafo": 114,
+      "truncada": false
+    }
   }
 }

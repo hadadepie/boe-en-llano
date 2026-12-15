@@ -130,5 +130,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley foral tiene por objeto proteger, conservar, fomentar y ordenar el aprovechamiento de los recursos piscícolas, así como la conservación y recuperación de los ecosistemas asociados a dichos recursos de la Comunidad Foral de Navarra, de acuerdo con criterios de sostenibilidad.",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley foral tiene por objeto proteger, conservar, fomentar y ordenar el aprovechamiento de los recursos piscícolas, así como la conservación y recuperación de los ecosistemas asociados a dichos recursos de la Comunidad Foral de Navarra, de acuerdo con criterios de sostenibilidad.",
+      "parrafo": 52,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 636,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Con la finalidad de la promoción del turismo en municipios de reto demográfico, se podrá reservar un porcentaje de los permisos disponibles en la Comunidad Foral de Navarra, nunca superior al 15 % de los permisos disponibles.",
+      "parrafo": 127,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud de creación de un coto privado se resolverá en el plazo máximo de seis meses por Resolución de la persona responsable de la Dirección General competente en materia de gestión piscícola.",
+      "parrafo": 416,
+      "truncada": false
+    }
   }
 }

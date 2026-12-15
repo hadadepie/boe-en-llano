@@ -164,5 +164,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer el régimen jurídico de los bienes y derechos que integran el patrimonio de la Comunidad Autónoma de Galicia.",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "La presente ley tiene por objeto establecer el régimen jurídico de los bienes y derechos que integran el patrimonio de la Comunidad Autónoma de Galicia.",
+      "parrafo": 88,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 1870,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las cesiones gratuitas de bienes inmuebles o derechos sobre estos, cuando la cesionaria sea otra administración pública, entidad vinculada o dependiente, así como las ventas de inmuebles rústicos cuyo precio sea inferior a mil euros, se formalizarán en documento administrativo, que será título suficiente para su",
+      "parrafo": 503,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Si los bienes o derechos adscritos no fueran destinados al fin previsto dentro del plazo que, en su caso, se hubiese fijado, dejasen de serlo posteriormente o se incumpliese cualquier otra condición establecida para su utilización, la persona titular de la consejería competente en materia de patrimonio procederá a la",
+      "parrafo": 232,
+      "truncada": true
+    }
   }
 }

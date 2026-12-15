@@ -453,5 +453,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El libro primero de este real decreto-ley tiene por objeto establecer el régimen jurídico aplicable a los contratos de crédito al consumo, incluyendo la regulación de determinadas normas de protección al consumidor que aseguren la información y transparencia durante todo el proceso de contratación.",
+      "parrafo": 202,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El libro primero se aplicará a los contratos de crédito al consumo.",
+      "parrafo": 265,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor a los dos meses de su publicación en el «Boletín Oficial del Estado», salvo lo establecido en el apartado siguiente.",
+      "parrafo": 2348,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«Participaciones significativas»: una participación directa en una empresa que represente el 10 % o más del capital o de los derechos de voto o que permita ejercer una influencia notable en la gestión de dicha empresa, de conformidad con lo establecido en el Reglamento (UE) n.º 575/2013, del Parlamento Europeo y del",
+      "parrafo": 243,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "A los contratos de crédito en virtud de los cuales el crédito deba ser reembolsado en el plazo máximo de tres meses y por los que solo se deban pagar unos gastos mínimos.",
+      "parrafo": 292,
+      "truncada": false
+    }
   }
 }

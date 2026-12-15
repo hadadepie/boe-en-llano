@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1124/2024, de 5 de noviembre, por el que se regula la concesión directa de una subvención a Telefónica de España para el proyecto de despliegue de un cable submarino entre la Península y la isla de Gran Canaria, del Mecanismo Conectar Europa-Digital, destinado a reforzar las",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«7. El órgano encargado del seguimiento de la ayuda podrá requerir, para que en el plazo de diez días hábiles se presente la subsanación de la documentación aportada cuando los datos proporcionados no se consideren suficientes o adecuados.»",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

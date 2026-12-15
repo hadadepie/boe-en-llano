@@ -113,5 +113,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención de carácter singular a FIRA CCIB, SL para la coordinación y organización de Foro Global contra el Racismo y las Discriminaciones 2024, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Será beneficiaria de esta subvención la entidad pública FIRA CCIB, SL, para la coordinación y organización del Foro Global contra el Racismo y las Discriminaciones 2024. A este fin, la entidad pública FIRA CCIB, SL llevará a cabo la organización y coordinación del evento, que podrá incluir, entre otras, actividades",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 122,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe total máximo de la subvención regulada en el presente real decreto ascenderá a 250.000 euros, con el régimen de pago que se recoge en el artículo 9.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad interesada presentará su solicitud, en el plazo máximo de diez días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de Igualdad conforme a lo dispuesto en el artículo 14.2 de la Ley 39/2015, de 1 de octubre, del",
+      "parrafo": 51,
+      "truncada": true
+    }
   }
 }

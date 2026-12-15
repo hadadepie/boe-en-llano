@@ -95,5 +95,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Cualquier otra acción relacionada con el objeto de este Acuerdo podrá ser propuesta durante la producción de efectos del mismo.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo internacional administrativo entró en vigor el 15 de marzo de 2023, fecha de su firma, según se establece en su cláusula undécima.",
+      "parrafo": 106,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Proyecto: 121.600,00 euros.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El presente Acuerdo surtirá efecto a partir de la fecha de su firma.",
+      "parrafo": 94,
+      "truncada": false
+    }
   }
 }

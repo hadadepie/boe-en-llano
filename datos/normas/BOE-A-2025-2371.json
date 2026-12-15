@@ -126,5 +126,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Corresponde a las Consejerías de Educación en el exterior del Ministerio de Educación, Formación Profesional y Deportes, por delegación de la Subsecretaría de este Departamento, en coherencia con el artículo 13.4.b).2.º de la Orden EFP/43/2021, de 21 de enero, sobre fijación de límites para la Administración de",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente orden será de aplicación para la composición, ordenación y, en su caso, prórroga de las listas de aspirantes a desempeñar plazas docentes en régimen de interinidad en los centros y programas de la acción educativa española en el exterior, correspondientes a cuerpos contemplados en la disposición adicional",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 125,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Aquellas personas aspirantes que tengan reconocido por los órganos competentes del Ministerio de Sanidad o, en su caso, de la Comunidad Autónoma correspondiente, un grado de discapacidad igual o superior al 33 por ciento y cumplan los requisitos exigidos en el artículo 4, podrán hacer constar esta condición en las",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Copia de los documentos justificativos de los nombramientos en los que conste la fecha de toma de posesión y cese y la especialidad, o bien, hoja de servicios, cerrada dentro del plazo de presentación de solicitudes, expedida por los órganos de la Administración educativa correspondiente.",
+      "parrafo": 145,
+      "truncada": false
+    }
   }
 }

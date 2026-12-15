@@ -111,5 +111,32 @@
       "duracion": "«durante el ejercicio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión de subvenciones directas, con carácter excepcional y por razones de interés público y social, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con el artículo 28.2 y 28.3 de la",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La Real Sociedad Geográfica.",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 114,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El importe máximo de la subvención destinada a la Real Sociedad Geográfica será de 20.000 euros.",
+      "parrafo": 67,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El procedimiento de concesión se iniciará mediante la entrada en vigor del presente real decreto, estableciéndose un plazo máximo de diez días hábiles desde su entrada en vigor para que las entidades beneficiarias presenten la solicitud de otorgamiento de la subvención.",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

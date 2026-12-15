@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de subvenciones para la financiación de iniciativas locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible del área de",
+      "parrafo": 33,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Este real decreto tiene por objeto regular, con carácter excepcional y por razones de interés público, la concesión directa de subvenciones para la financiación de iniciativas locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible del área de",
+      "parrafo": 33,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 191,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Los Ayuntamientos beneficiarios podrán subcontratar con terceros hasta el 100 % del importe de la actividad subvencionada.",
+      "parrafo": 102,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud deberá presentarse antes de que concluya el plazo para la realización de la actividad subvencionable ante la persona titular del Comisionado del Ciclo del Agua y Restauración de Ecosistemas, entendiéndose desestimada de no concederse mediante resolución expresa en el plazo de quince días.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

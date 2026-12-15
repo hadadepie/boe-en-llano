@@ -172,5 +172,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es por ello que el objeto de esta ley es ordenar un marco de las condiciones de los bomberos forestales, teniendo en consideración que en numerosas ocasiones trabajan en muchos incendios fuera de su comunidad autónoma de adscripción.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta norma será de aplicación a los bomberos forestales, así como a todas las administraciones, organismos públicos y entidades de derecho público o privado vinculadas o dependientes de las administraciones públicas.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 120,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de un año desde la entrada en vigor de esta ley se adoptarán las medidas necesarias para el reconocimiento de todo el tiempo trabajado en la actividad de vigilancia y extinción de incendios forestales para la concesión de los coeficientes reductores.",
+      "parrafo": 93,
+      "truncada": false
+    }
   }
 }

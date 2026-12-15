@@ -150,5 +150,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto, en el marco de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, establecer las disposiciones mínimas de seguridad y salud para la protección de las personas trabajadoras contra los riesgos derivados o que puedan derivarse de la exposición al amianto durante el",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Trabajos de demolición de construcciones donde exista amianto o materiales que lo contengan.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo establecido en el apartado siguiente.",
+      "parrafo": 405,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "3.º Para que un laboratorio sea calificado como satisfactorio se requiere que haya analizado 32 muestras (cuatro series) y obtenido al menos el 75 % de los resultados (≥ 24 resultados) dentro de los límites de control establecidos en el programa.",
+      "parrafo": 302,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Esta autoridad, en el plazo máximo de siete días hábiles desde la fecha de entrada en el registro de la acreditación de la aprobación del plan de trabajo, procederá a inscribir a la empresa en el Registro de empresas con riesgo por amianto.",
+      "parrafo": 213,
+      "truncada": false
+    }
   }
 }

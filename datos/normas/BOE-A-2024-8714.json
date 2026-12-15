@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento por el que se establecen los requisitos para la comercialización, puesta en servicio y uso de equipos radioeléctricos, y se regula el procedimiento para la evaluación de la conformidad, la vigilancia del mercado y el régimen sancionador de los equipos de telecomunicación, aprobado por Real",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 114,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Este real decreto será de aplicación a partir del día 28 de diciembre de 2024 para las categorías o clases de equipos radioeléctricos a que se refiere el anexo I bis, parte I, apartado 1, puntos 1.1 a 1.12, y a partir del día 28 de abril de 2026 para las categorías o clases de equipos radioeléctricos a que se refiere",
+      "parrafo": 115,
+      "truncada": true
+    }
   }
 }

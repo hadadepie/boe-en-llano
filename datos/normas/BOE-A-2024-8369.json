@@ -165,5 +165,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta ley es regular la declaración de patrimonio y de actividades de los cargos públicos de las Illes Balears y crear el Registro de Transparencia y Control del Patrimonio y de las Actividades de los Cargos Públicos de las Illes Balears como órgano adscrito al Parlamento de las Illes Balears.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El Gobierno de las Illes Balears, la Administración de la comunidad autónoma de las Illes Balears y los entes del sector público instrumental, integrado por los organismos autónomos, las entidades públicas empresariales, las sociedades mercantiles públicas, las fundaciones del sector público y los consorcios que estén",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 162,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin perjuicio de su inclusión en las declaraciones iniciales después de la toma de posesión, la declaración a la que se refiere el párrafo anterior se presentará en el plazo improrrogable de un mes siguiente a la fecha de inicio de la actividad compatible.",
+      "parrafo": 48,
+      "truncada": false
+    }
   }
 }

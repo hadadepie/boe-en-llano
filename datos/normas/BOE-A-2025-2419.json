@@ -106,5 +106,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden ECC/566/2015, de 20 de marzo, por la que se establecen los requisitos de capacitación que debe cumplir el personal que maneje animales utilizados, criados o suministrados con fines de experimentación y otros fines científicos, incluyendo la docencia.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 55,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dicha comunicación se realizará en el plazo de tres meses desde su reconocimiento.»",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

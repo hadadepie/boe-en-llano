@@ -162,5 +162,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer los mecanismos de gobernanza que permitan dar cumplimiento a las obligaciones de información adquiridas por el Reino de España en virtud de los acuerdos y compromisos nacionales e internacionales relativos a la lucha contra el cambio climático y a las emisiones de los",
+      "parrafo": 49,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de esta norma incluye los procedimientos de colaboración en materia de información aplicables a la Administración General del Estado, con arreglo a la estructura institucional establecida en los anexos I, II y III, y a otros organismos o administraciones públicas indicados en los anexos.",
+      "parrafo": 63,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 139,
+      "truncada": false
+    }
   }
 }

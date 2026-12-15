@@ -105,5 +105,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto del presente real decreto es la transformación de la sociedad mercantil estatal SEPI Desarrollo Empresarial, SA, S.M.E. (en adelante, SEPIDES, SA, S.M.E.) en la entidad pública empresarial Sociedad Estatal de Promoción Industrial y Desarrollo Empresarial Entidad Pública Empresarial (en adelante, SEPIDES",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 73,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El Consejo Rector podrá delegar esta facultad en el Presidente o Comité de dirección siempre que la variación no sea superior al 10 % y, en ningún caso, se sitúe por debajo del valor de mercado.",
+      "parrafo": 193,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "SEPIDES E.P.E. desarrollará su actividad de acuerdo con el Plan de Actuación que se aprobará en el plazo de seis meses desde el día siguiente a la entrada en vigor del presente real decreto.",
+      "parrafo": 29,
+      "truncada": false
+    }
   }
 }

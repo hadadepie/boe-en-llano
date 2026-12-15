@@ -91,5 +91,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las exenciones fiscales del IVA y los impuestos especiales basadas en la Directiva 2006/112/CE del Consejo(2) y de conformidad con el Reglamento de Ejecución (UE) n.º 282/2011 del Consejo(3) por el que se establecen disposiciones de aplicación de la Directiva 2006/112/CE, y en la Directiva 2008/118/CE del Consejo(4)",
+      "parrafo": 265,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Si al menos el 50 % de los miembros solicitan una reunión de la Asamblea General, esta deberá celebrarse lo antes posible, convocándose con al menos dos semanas de antelación.",
+      "parrafo": 158,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El informe deberá ser aprobado por la Asamblea General y transmitido a la Comisión y a las autoridades públicas pertinentes en un plazo de seis meses tras finalizar el ejercicio financiero correspondiente.",
+      "parrafo": 231,
+      "truncada": false
+    }
   }
 }

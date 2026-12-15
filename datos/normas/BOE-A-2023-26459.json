@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1112/2021, de 17 de diciembre, por el que se aprueba la concesión directa a la Comunidad Autónoma de Canarias de una subvención para la financiación de actuaciones en materia de promoción del turismo y de apoyo a las pequeñas y medianas empresas en la isla de La Palma (Santa Cruz de",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 66,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "«1. Este real decreto tiene por objeto regular la concesión directa a la Comunidad Autónoma de Canarias de una subvención por importe de 22.625.000 euros, con carácter excepcional y por razones de interés público, social y económico, de acuerdo con lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de",
+      "parrafo": 25,
+      "truncada": true
+    }
   }
 }

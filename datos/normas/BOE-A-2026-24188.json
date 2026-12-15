@@ -110,5 +110,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, por la Agencia Española de Cooperación Internacional para el Desarrollo (en adelante, AECID), con carácter excepcional y por razones de razones de interés público, social y humanitario, de seis subvenciones de carácter singular a las entidades",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Federación Española de Municipios y Provincias (FEMP).",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 184,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Federación Española de Municipios y Provincias (FEMP) 400.000 euros con cargo a la aplicación presupuestaria 12.302.143A. 489.01.",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias deberán presentar una solicitud de subvención dirigida al órgano instructor del procedimiento, a través de la sede electrónica de la AECID (https://www.aecid.gob.es/inicio) en el plazo de diez días hábiles, contados desde el día siguiente al de la entrada en vigor de este real decreto.",
+      "parrafo": 66,
+      "truncada": false
+    }
   }
 }

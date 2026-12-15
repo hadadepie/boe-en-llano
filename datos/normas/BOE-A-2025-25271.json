@@ -183,5 +183,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto el establecimiento de las condiciones para la expedición y homologación de los certificados de formación sanitaria, así como los contenidos a que han de ajustarse los cursos de formación sanitaria para las personas trabajadoras del mar, en los niveles que se determinen, y de las condiciones",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las medidas que se dictan en esta orden se aplican a todos los tripulantes enrolados que requieran para el ejercicio de su profesión una formación profesional marítima y que no estén en posesión del Grado en Medicina o Enfermería o equivalentes, en cualquier buque debidamente registrado o abanderado en España, de",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 115,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Cuatro envases de 125 cc de povidona yodada 10% solución dérmica.",
+      "parrafo": 783,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Finalizado cada curso, los centros deberán remitir por medios electrónicos al Instituto Social de la Marina, dentro del plazo de las setenta y dos horas posteriores a la finalización del curso, los datos de los alumnos y las alumnas que lo hayan superado, y, en un plazo no superior a siete días, el acta correspondiente",
+      "parrafo": 57,
+      "truncada": true
+    }
   }
 }

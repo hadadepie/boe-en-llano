@@ -119,5 +119,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los Programas de Colaboración Económica Municipal recogidos en la presente ley tienen por objeto financiar mediante los correspondientes créditos presupuestarios competencias municipales en las que convergen intereses conjuntos con las competencias propias de la Junta de Extremadura, tomando como hilo conductor de su",
+      "parrafo": 839,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente Ley entrará en vigor el día siguiente al de su publicación en el Diario Oficial de Extremadura salvo la disposición adicional primera, los apartados ocho y diez de la disposición final primera y los apartados de la disposición final segunda relativos al Impuesto sobre la Renta de las Personas Físicas",
+      "parrafo": 1334,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "En el estado de gastos del presupuesto de la Asamblea de Extremadura se aprueban créditos por un importe sin consolidar de 17.047.921 euros, financiándose con unos recursos totales del mismo importe que las dotaciones de gastos consignados.",
+      "parrafo": 205,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La duración del nombramiento no podrá exceder la de la ejecución de los programas a los que se adscriba ni el plazo máximo de tres años, ampliables en hasta doce meses más en caso de necesidad debidamente justificada.",
+      "parrafo": 661,
+      "truncada": false
+    }
   }
 }

@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, de subvenciones de carácter singular a favor de las entidades beneficiarias que figuran en el artículo 3.1 y para el desarrollo de las acciones aprobadas en los Planes de Trabajo 2026 para estos",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias de estas subvenciones se relacionan en el anexo y se corresponden con las comunidades autónomas competentes en materia de Formación Profesional, organismos o entidades de la Administración General del Estado, organismos o entidades del sector público institucional estatal u organismos o",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 156,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "En todo caso, no podrá dedicarse más del 15% de la cuantía destinada a la beneficiaria a costes indirectos.",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La persona titular del Ministerio de Educación, Formación Profesional y Deportes resolverá el procedimiento, notificándose la resolución por medios electrónicos, en el plazo máximo de seis meses.",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

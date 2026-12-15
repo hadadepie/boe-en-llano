@@ -109,5 +109,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta tasa tiene por objeto gravar las actuaciones por los controles oficiales en mataderos, salas de despiece, salas de procesamiento de caza, introducción en el mercado de productos de la pesca y acuicultura, emisión de certificaciones oficiales y comunicación de puesta en mercado de complementos alimenticios",
+      "parrafo": 431,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día 1 de enero de 2024. No obstante, la modificación prevista en la disposición final segunda surtirá efectos desde el 1 de enero de 2022.",
+      "parrafo": 692,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "El estado de gastos del presupuesto de la Administración general de la Comunidad Autónoma de Euskadi asciende en cuanto a los créditos de pago a la cantidad total de 15.025.441.000 euros, y en cuanto a los créditos de compromiso, a la cantidad total de 2.755.020.560 euros, cuyo desglose en ejercicios presupuestarios",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "– A partir del día 16 en adelante: 0,3408 euros/m2/día.",
+      "parrafo": 629,
+      "truncada": false
+    }
   }
 }

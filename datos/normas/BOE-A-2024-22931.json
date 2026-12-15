@@ -111,5 +111,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, por parte de la Administración General del Estado (AGE), con el fin de financiar las necesidades del sistema del transporte terrestre público regular de",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán beneficiarios de las subvenciones, en las cuantías que para cada caso se recogen en el artículo 6 de este real decreto, el Consorcio Regional de Transportes de Madrid, la Autoridad del Transporte Metropolitano de Barcelona (Autoritat del Transport Metropolità), la Autoridad del Transporte Metropolitano de",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 85,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Madrid: 17.39.441M.454 «Al Consorcio Regional de Transportes de Madrid, para la financiación del transporte regular de viajeros» por importe de 126.894,00 miles de euros.",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias presentarán su solicitud a través del Registro Electrónico General de la Administración General del Estado (REG-AGE) en el plazo máximo de diez días desde la entrada en vigor de este real decreto.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

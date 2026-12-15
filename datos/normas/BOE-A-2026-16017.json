@@ -114,5 +114,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Federación Española de Municipios y Provincias (en adelante, FEMP) por el importe equivalente al 4 % de los fondos destinados a la formación del personal empleado público de la Administración local, de acuerdo con lo dispuesto en el",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención será la Federación Española de Municipios y Provincias (FEMP).",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 112,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Federación Española de Municipios y Provincias (en adelante, FEMP) por el importe equivalente al 4 % de los fondos destinados a la formación del personal empleado público de la Administración local, de acuerdo con lo dispuesto en el",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En el caso de que la solicitud o documentos presentados no reúnan los requisitos exigidos, se le requerirá a la FEMP para que, en un plazo de diez días hábiles contados a partir del día siguiente a aquel en que tenga lugar la notificación, subsane la falta o acompañe los documentos preceptivos, con indicación de que,",
+      "parrafo": 63,
+      "truncada": true
+    }
   }
 }

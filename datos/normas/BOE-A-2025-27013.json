@@ -84,5 +84,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se acuerda, para el año 2026, la emisión, acuñación y puesta en circulación de monedas de colección «Centenario Gaudí 2026».",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La emisión se compone de siete piezas: una moneda de 8 escudos, de valor facial 400 euro, tres monedas de 2 escudos, de valor facial 100 euro, y tres monedas de 8 reales, de valor facial 10 euro, con el siguiente detalle:",
+      "parrafo": 13,
+      "truncada": false
+    }
   }
 }

@@ -130,5 +130,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene como objeto definir los criterios a los que se refiere el artículo 2 de la Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 59,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El reconocimiento del cumplimiento de los criterios operativos regulados en el artículo 2 se efectuará mediante resolución en el plazo máximo de tres meses dictada por la administración autonómica correspondiente a la residencia del solicitante y tendrá validez en todo el territorio del Estado.",
+      "parrafo": 48,
+      "truncada": false
+    }
   }
 }

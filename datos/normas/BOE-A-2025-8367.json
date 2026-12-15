@@ -93,5 +93,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El apartado 2.1 del epígrafe III.",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Mallorca-Ibiza: 113 euros",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A partir de la fecha de aplicación de esta orden, se sustituye el apartado 2.2 del epígrafe III.",
+      "parrafo": 12,
+      "truncada": false
+    }
   }
 }

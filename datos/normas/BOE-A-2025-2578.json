@@ -104,5 +104,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta estadística es obtener información sobre las compañías aéreas.",
+      "parrafo": 4554,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Créditos presupuestarios necesarios para su financiación en el año 2025: 2.330,27 miles de euros previstos en el Presupuesto del INE.",
+      "parrafo": 3486,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Incorporación de los resultados detallados, la documentación técnica y los ficheros de microdatos en el Banco de Datos del Centro de Investigaciones Sociológicas para su difusión en un plazo máximo de tres meses después de finalizada la grabación de la información en soporte electrónico.",
+      "parrafo": 7663,
+      "truncada": false
+    }
   }
 }

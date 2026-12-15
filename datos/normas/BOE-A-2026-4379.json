@@ -118,5 +118,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa para el otorgamiento de ayudas a las entidades promotoras de los proyectos ubicados en España que sean seleccionados por la Agencia Ejecutiva Europea de Clima, Infraestructuras y Medio Ambiente (en adelante, «CINEA»), en el marco de las subastas del futuro",
+      "parrafo": 57,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Las entidades beneficiarias de las ayudas reguladas en el artículo 1.2 de este real decreto, serán las entidades promotoras de los proyectos ubicados en España seleccionados por CINEA por su participación en el esquema «Subastas como servicio», que cumplan con lo recogido en este real decreto y en las convocatorias",
+      "parrafo": 139,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 326,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Conforme al artículo 13.3 bis de la Ley 38/2003, de 17 de noviembre, para subvenciones de importe superior a 30.000 euros, las personas físicas y jurídicas, distintas de las entidades de derecho público, con ánimo de lucro sujetas a la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la",
+      "parrafo": 111,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "AEAT no disponga de la información de titularidades reales de la empresa objeto de consulta, se solicitará a los participantes la información de su titularidad real de acuerdo con la declaración que se contiene como anexo para aportarse en el plazo de cinco días hábiles desde que se formule la solicitud de información.",
+      "parrafo": 105,
+      "truncada": true
+    }
   }
 }

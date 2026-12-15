@@ -136,5 +136,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 485/2025, de 17 de junio, por el que se modifican el Real Decreto 874/2017, de 29 de septiembre, por el que se regula el apoyo oficial en forma de subvención al tipo de interés de los créditos para la construcción de buques; y el Real Decreto 1071/2021, de 7 de diciembre, por el que se",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las modificaciones introducidas por el presente real decreto resultarán de aplicación a la tramitación de las ayudas cuyas solicitudes se presenten a partir de la entrada en vigor del mismo.",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

@@ -109,5 +109,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a la Asociación Española para el Registro y Estudio de Malformaciones Congénitas para el desarrollo de sus funciones y la elaboración del «Estudio colaborativo Español de Malformaciones Congénitas».",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Las actuaciones que se lleven a cabo con cargo a la subvención otorgada se destinarán a sufragar el adecuado funcionamiento de la entidad beneficiaria, entendiéndose incluidas las necesarias para reforzar su organización técnica y de gestión, de modo que permita, entre otras tareas, alcanzar el cumplimiento de los",
+      "parrafo": 44,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 101,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La subvención ascenderá a trescientos cincuenta mil doscientos noventa (350.290,00) euros y se financiará con cargo a la aplicación presupuestaria 28.107.465A.487 del presupuesto de gastos del Instituto de Salud Carlos III, O.A., M.P.",
+      "parrafo": 58,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La concesión de la subvención se realizará mediante resolución de la persona titular de la Dirección del organismo autónomo Instituto de Salud Carlos III, O.A., M.P., en el plazo de treinta (30) días tras la entrada en vigor del presente real decreto.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

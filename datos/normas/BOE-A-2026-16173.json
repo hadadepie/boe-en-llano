@@ -145,5 +145,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto regula la relación laboral de carácter especial de las personas artistas que desarrollan su actividad en las artes escénicas, audiovisuales y musicales, así como de las personas que realizan actividades técnicas o auxiliares necesarias para el desarrollo de dicha actividad, a la que se refiere",
+      "parrafo": 54,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Entre otras, las personas que desarrollan actividades artísticas, sean dramáticas, de doblaje, coreográfica, de variedades, musicales, canto, baile, de figuración, de especialistas; de dirección artística, de cine, de orquesta, de adaptación musical, de escena, de realización, de coreografía, de obra audiovisual;",
+      "parrafo": 61,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los diez meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 186,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Tanto en las prórrogas como en las ampliaciones previstas en esta letra la autoridad laboral dispondrá de un plazo máximo de quince días hábiles para resolver, desde la fecha en que la comunicación hubiera tenido entrada en su registro.",
+      "parrafo": 134,
+      "truncada": false
+    }
   }
 }

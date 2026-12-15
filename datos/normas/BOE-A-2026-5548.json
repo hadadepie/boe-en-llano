@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por otra parte, la falta de aprobación de los presupuestos también hace necesario regular la efectividad del incremento retributivo establecido en el Real Decreto-ley 14/2025, de 2 de diciembre, por el que se aprueban medidas urgentes en materia de retribuciones en el ámbito del sector público, en tanto que se le",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya», excepto el artículo 1 que entra en vigor el 1 de enero de 2026.",
+      "parrafo": 50,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Renovables Públicas de Cataluña, SAU (L’Energètica), a formalizar, durante el 2026, endeudamiento con plazo de reembolso superior a un año, para financiar sus operaciones de capital para la aceleración de la transición energética y la consecución de los objetivos societarios, hasta un máximo de 20.000.000,00 euros.",
+      "parrafo": 18,
+      "truncada": true
+    }
   }
 }

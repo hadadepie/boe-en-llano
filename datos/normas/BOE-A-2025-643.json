@@ -158,5 +158,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Serán sujetos pasivos las personas físicas o jurídicas y las entidades del artículo 35.4 de la Ley General Tributaria a las que se presten los servicios objeto de esta tasa.",
+      "parrafo": 181,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Ley entrará en vigor el día 1 de enero 2025, salvo lo dispuesto en el artículo 2 que producirá efectos a partir del 10 de abril de 2025, y lo dispuesto en el artículo 3.Ocho que producirá efectos el 30 de diciembre de 2024.",
+      "parrafo": 538,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Tarifa 1: 85,28 euros por tonelada métrica para el almacenamiento y gestión de biorresiduos.",
+      "parrafo": 115,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El contribuyente deberá mantener la inversión adquirida durante un plazo de seis años, siendo válidas las transmisiones onerosas de los elementos patrimoniales adquiridos con reinversión total del importe obtenido con la trasmisión, en el plazo de un mes desde las mismas.",
+      "parrafo": 245,
+      "truncada": false
+    }
   }
 }

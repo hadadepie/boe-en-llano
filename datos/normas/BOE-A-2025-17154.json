@@ -135,5 +135,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden, de acuerdo con lo dispuesto en el artículo 8 del Real Decreto 264/2021, de 13 de abril, por el que se aprueban las normas técnicas de seguridad para las presas y sus embalses, tiene por objeto establecer las condiciones y el procedimiento para la obtención y renovación del título de entidad colaboradora de",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta orden, de acuerdo con lo dispuesto en el artículo 8 del Real Decreto 264/2021, de 13 de abril, por el que se aprueban las normas técnicas de seguridad para las presas y sus embalses, tiene por objeto establecer las condiciones y el procedimiento para la obtención y renovación del título de entidad colaboradora de",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 109,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Dicha póliza deberá asegurar los daños que la entidad colaboradora pueda producir a terceros como consecuencia de su actividad por un importe no inferior a 600.000 euros.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El título de entidad colaboradora será inscrito en el Registro de Entidades Colaboradoras en materia de control de la seguridad de presas y embalses en el plazo de treinta días desde que fue notificada la resolución otorgando dicho título.",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

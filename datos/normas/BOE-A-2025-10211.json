@@ -195,5 +195,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este Decreto-ley tiene por objeto regular la figura de los proyectos residenciales estratégicos, como medida extraordinaria y urgente para aumentar la oferta de suelo con destino a vivienda en el municipio de Palma, a fin de facilitar el derecho de todos los ciudadanos a tener una vivienda digna, adecuada, accesible y",
+      "parrafo": 67,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este Decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de las Illes Balears».",
+      "parrafo": 278,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Reservar, como mínimo, el suelo correspondiente al 50 % de la edificabilidad residencial prevista a viviendas sometidas a algún régimen de protección pública, incluidas las viviendas de precio limitado.",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Ayuntamiento de Palma, una vez comprobada la suficiencia de la documentación presentada, emitirá un informe sobre el cumplimiento de lo dispuesto en los artículos 4 y 5, en el plazo de cuatro meses desde la recepción de la documentación completa.",
+      "parrafo": 145,
+      "truncada": false
+    }
   }
 }

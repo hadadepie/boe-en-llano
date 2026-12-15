@@ -112,5 +112,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de una subvención a favor de la Fundación para la Transformación de La Rioja, NIF G26466748, para contribuir al proyecto de creación del Centro Nacional de Tecnologías del Envase (en adelante, CENTIDE), de acuerdo con lo previsto en el artículo 22.2.c) de",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La entidad beneficiaria de esta subvención es la Fundación para la Transformación de La Rioja, que podrá concertar con terceros las contrataciones que requiera la ejecución de la actividad subvencionada.",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 89,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se trata de un equipo de secado térmico con aire que permite reducir la humedad del material lavado por debajo del 1%.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La entidad beneficiaria deberá aportar, en el plazo de quince días hábiles desde la publicación de este real decreto, declaración responsable en la que manifieste no estar incursa en ninguna de las causas de prohibición para la obtención de la subvención mencionadas en el artículo 13.2, excepto el párrafo e), de la Ley",
+      "parrafo": 25,
+      "truncada": true
+    }
   }
 }

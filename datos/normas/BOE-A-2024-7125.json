@@ -105,5 +105,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto la creación y regulación del Comité Antifraude del Ministerio de Ciencia, Innovación y Universidades, estableciendo sus funciones y composición, de acuerdo con lo dispuesto en el artículo 22.1 de la Ley 40/2015, de 1 de octubre.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 61,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Emisión de informe en el plazo de dos días hábiles conforme al artículo 6.3 de la Orden HFP/55/23, de 24 de enero.",
+      "parrafo": 46,
+      "truncada": false
+    }
   }
 }

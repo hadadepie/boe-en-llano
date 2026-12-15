@@ -155,5 +155,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Para la ejecución de los estados de gastos de los presupuestos de los entes mencionados en los apartados del 1 a 6, ambos inclusive, del artículo anterior se aprueban créditos por importe de 18.163.903.172 euros, de los cuales 5.008.114.019 euros corresponden a transferencias internas entre los citados entes, según la",
+      "parrafo": 218,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El régimen presupuestario regulado en este título será de aplicación a los entes del sector público autonómico con presupuesto limitativo.",
+      "parrafo": 799,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para la ejecución de los estados de gastos de los presupuestos de los entes mencionados en los apartados del 1 a 6, ambos inclusive, del artículo anterior se aprueban créditos por importe de 18.163.903.172 euros, de los cuales 5.008.114.019 euros corresponden a transferencias internas entre los citados entes, según la",
+      "parrafo": 218,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las autorizaciones de las variaciones de los presupuestos de explotación y capital se deberán comunicar en el plazo de los quince días siguientes a su aprobación a la Dirección General de Planificación y Presupuesto.",
+      "parrafo": 1115,
+      "truncada": false
+    }
   }
 }

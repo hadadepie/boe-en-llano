@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "cuando": {
+      "cita": "La presente Ley Foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 62,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La infracción se sancionará con una multa pecuniaria fija de 600 euros.",
+      "parrafo": 32,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La baja se efectuará en un plazo máximo de 90 días naturales desde el segundo requerimiento, pero nunca antes de que transcurran treinta días naturales desde el mismo.",
+      "parrafo": 54,
+      "truncada": false
+    }
   }
 }

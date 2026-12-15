@@ -332,5 +332,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la prevención y reducción de las pérdidas y el desperdicio de alimentos por parte de todos los agentes de la cadena alimentaria, estableciendo una jerarquía de prioridades de solución y dando respuesta al objetivo sobre el sistema alimentario de producción y consumo responsables de la",
+      "parrafo": 102,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta ley es de aplicación a las actividades que realizan en territorio español los agentes de la cadena alimentaria ya sean de la producción, transformación, distribución de alimentos, así como hostelería, restauración, otras entidades y asociaciones de distribución de alimentos donados y de la Administración pública,",
+      "parrafo": 122,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Las infracciones leves serán sancionadas con apercibimiento o multa de hasta 2.000 euros.",
+      "parrafo": 299,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "3.º La segunda o ulterior infracción leve que suponga reiteración con cualquier otra infracción leve cometida en el plazo de dos años, contados desde la sanción por resolución firme en vía administrativa de la primera de ellas.",
+      "parrafo": 295,
+      "truncada": false
+    }
   }
 }

@@ -135,5 +135,32 @@
       "duracion": "título: «incendio»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente decreto-ley tiene por objeto establecer un régimen extraordinario de ayudas directas y de financiación en condiciones preferentes así como la adopción de otras medidas destinadas a paliar los daños ocasionados por los incendios forestales del verano de 2025 en Extremadura, así como medidas preventivas en",
+      "parrafo": 118,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán beneficiarias de estas ayudas las personas y entidades que figuren en el Registro de Explotaciones Agrarias (REXA) cuya solicitud de inscripción sea anterior a la fecha de aprobación del presente decreto-ley y cuente en su explotación con superficie productiva de cultivos permanentes (cerezo, olivo, castaño",
+      "parrafo": 144,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura» (http://doe.juntaex.es).",
+      "parrafo": 904,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La cuantía será de 3.000 euros por hectárea afectada.",
+      "parrafo": 148,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las beneficiarias se comprometerán a la reposición de los elementos inutilizados del vallado dentro del plazo de dos años siguientes a la fecha de resolución de concesión de las subvenciones, sin perjuicio de la obligación de reparación anterior cuando así lo exigiere la normativa vigente en materia de sanidad o",
+      "parrafo": 171,
+      "truncada": true
+    }
   }
 }

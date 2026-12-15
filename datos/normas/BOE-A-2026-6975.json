@@ -124,5 +124,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 1277/2003, de 10 de octubre, por el que se establecen las bases generales sobre autorización de centros, servicios y establecimientos sanitarios.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de julio de 2026.",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de seis meses desde la entrada en vigor de este real decreto, los centros, servicios y establecimientos sanitarios deberán disponer de la información actualizada de todo su personal sanitario, de acuerdo con lo establecido en el apartado dos del artículo único.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

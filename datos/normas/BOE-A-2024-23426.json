@@ -120,5 +120,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto regular la concesión de subvenciones directas de carácter singular a favor de los destinatarios que figuran en el artículo 4, en tanto concurren en dichos destinatarios acreditadas razones en el expediente que dificultan su convocatoria pública, tales como la inexistencia de otras",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Federación Nacional de Comunidad de Regantes de España (FENACORE), para gastos de formación, asesoramiento y apoyo a las Comunidades de Regantes de España.",
+      "parrafo": 64,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 134,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "La subvención a la Federación Nacional de Comunidad de Regantes de España (FENACORE) ascenderá a la cuantía de 80.000 euros, que se financiará con cargo a la partida presupuestaria 21.08.414A.484 del Ministerio de Agricultura, Pesca y Alimentación.",
+      "parrafo": 92,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Sin perjuicio de las facultades de comprobación de la Administración, las entidades beneficiarias deberán presentar en el plazo de quince días desde la publicación de este real decreto ante el Ministerio de Agricultura, Pesca y Alimentación una declaración responsable de no hallarse incurso en ninguno de los supuestos",
+      "parrafo": 88,
+      "truncada": true
+    }
   }
 }

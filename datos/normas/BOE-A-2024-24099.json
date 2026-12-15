@@ -180,5 +180,32 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En todos los casos, si los menores van a permanecer con familias o personas individuales, éstas deberán expresar por escrito su conocimiento de que el desplazamiento del menor no tiene por objeto la adopción y su compromiso de favorecer el regreso a su país de origen o procedencia.",
+      "parrafo": 2167,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Solicitudes presentadas con anterioridad a la entrada en vigor del reglamento.",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Real Decreto y el Reglamento que por él se aprueba entrarán en vigor a los 6 meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 472,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Teniendo en cuenta el importante número de visados que se expiden en las oficinas consulares (más de 1.300.000 en 2023, según datos del Observatorio Permanente de Inmigración (OPI), de los cuales el 84 % corresponde a visados de corta duración y el 16 % a visados de larga duración), resultaba necesario contar con un",
+      "parrafo": 395,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Se ha previsto también, que el trabajo por seis meses en situación irregular en el plazo de los dos años anteriores a la denuncia da derecho a una autorización, si se prueba adecuadamente ante la autoridad laboral competente o judicial.",
+      "parrafo": 417,
+      "truncada": false
+    }
   }
 }

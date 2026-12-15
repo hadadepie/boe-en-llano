@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este Programa de Inversiones es disponer de un resumen homogeneizado con la estimación de los créditos presupuestarios necesarios para financiar las operaciones estadísticas, cuya realización esté prevista durante el cuatrienio.",
+      "parrafo": 170,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Cantabria.",
+      "parrafo": 216,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Gobierno de Cantabria aprobará el Programa Anual de Estadística de 2025 en el plazo máximo de tres meses a partir de la entrada en vigor de la presente ley.",
+      "parrafo": 210,
+      "truncada": false
+    }
   }
 }

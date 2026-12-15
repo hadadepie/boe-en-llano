@@ -129,5 +129,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente ley es garantizar el derecho de las personas trans e intersexuales a recibir de las administraciones públicas vascas una atención integral y adecuada a sus necesidades educativas, sanitarias, jurídicas y de otra índole, en igualdad de condiciones con el resto de la ciudadanía, así como",
+      "parrafo": 25,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Esta ley será de aplicación a todas las personas con residencia efectiva en cualquiera de los municipios de la Comunidad Autónoma de Euskadi que tengan la condición de transexuales, transgénero o intersexuales de conformidad con lo dispuesto en el artículo siguiente.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 279,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de seis meses se pondrá en funcionamiento una Comisión de personas expertas que, en colaboración con las asociaciones de personas trans y de familias de menores transexuales, configurarán la guía sanitaria para la atención de las personas trans, tal y como dispone el artículo 12 de esta ley.",
+      "parrafo": 269,
+      "truncada": false
+    }
   }
 }

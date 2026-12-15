@@ -187,5 +187,27 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este órgano tiene por finalidad apoyar a los órganos de gobierno y directivos de la Agencia Tributaria de las Illes Balears y de la consejería competente en materia de hacienda, facilitar la colaboración entre la Agencia Tributaria y la mencionada consejería y las instituciones, las entidades y las organizaciones",
+      "parrafo": 566,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor, una vez publicada en el «Boletín Oficial de las Illes Balears», el 1 de enero de 2024.",
+      "parrafo": 3435,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para la ejecución de los presupuestos de la comunidad autónoma de las Illes Balears y de sus organismos autónomos para el ejercicio de 2024, se aprueban créditos para gastos de los capítulos económicos 1 a 7 por un importe de 6.333.495.731 euros, y del capítulo económico 8 por un importe de 32.089.876 euros, de acuerdo",
+      "parrafo": 41,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El centro debe introducir en el GestIB las altas de nuevos docentes, así como las modificaciones con incidencia en la nómina en los horarios de los profesores o en las áreas, las materias, los módulos, los cursos y los niveles, en el plazo de cinco días hábiles desde que se hagan efectivas.",
+      "parrafo": 461,
+      "truncada": false
+    }
   }
 }

@@ -172,5 +172,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto regular los sistemas de aplicación para el control de los volúmenes de agua captados por los aprovechamientos de agua del dominio público hidráulico, cualquiera que sea su título habilitante, de los retornos al citado dominio público hidráulico y de los vertidos al mismo, incluyendo, en su",
+      "parrafo": 32,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El ámbito de aplicación de la orden corresponde a las cuencas hidrográficas cuya gestión compete a la Administración General del Estado, a todas las captaciones de aprovechamientos, retornos y vertidos, cualquiera que sea su título jurídico habilitante, sus características técnicas, su tamaño y la finalidad.",
+      "parrafo": 36,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 209,
+      "truncada": false
+    }
   }
 }
