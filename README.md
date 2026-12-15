@@ -1,7 +1,8 @@
 # El BOE en llano
 
 Una web que cada semana descarga lo publicado en el **Boletín Oficial del Estado**,
-lo clasifica y lo explica en lenguaje sencillo para personas sin formación jurídica.
+lo clasifica por materia y pone a cada norma un titular en lenguaje sencillo, para personas sin formación jurídica.
+Los resúmenes con IA son experimentales y, por ahora, ninguna ficha tiene uno.
 
 - Cuántas publicaciones hay cada día y en qué sección.
 - Qué normas generales (sección I) se han aprobado, de qué tratan y a quién afectan.
