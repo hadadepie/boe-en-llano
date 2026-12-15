@@ -188,6 +188,11 @@ def test_cuando_solo_si_el_sujeto_es_la_propia_norma():
         ("La presente acta ", "entrará en vigor"), ("Este decreto-ley ", "entra en vigor"),
         ("La presente orden ", "producirá efectos"), ("Esta resolución ", "surtirá efectos"),
         ("El acuerdo ", "entrará en vigor"), ("Lo dispuesto en esta ley ", "entrará en vigor"),
+        ("El presente Real Decreto 123/2024 ", "entrará en vigor"), ("El presente Acuerdo Marco ", "entrará en vigor"),
+        ("El presente anexo ", "entró en vigor"), ("Este real decreto, así como el anexo, ", "entrarán en vigor"),
+        ("7.\u2003El presente Acuerdo y cualquiera de sus modificaciones ", "entrarán en vigor"),
+        ("El presente acuerdo se celebra por una duración indefinida y ", "entrará en vigor"),
+        ("El presente Acuerdo se aplicará de forma provisional desde la fecha en que las Partes firmen la presente carta, y ", "entrará en vigor"),
     ]
     ajenas = [
         ("La resolución ", "surtirá efectos"),  # la de un caso concreto, no la propia norma
@@ -196,6 +201,11 @@ def test_cuando_solo_si_el_sujeto_es_la_propia_norma():
         ("El encuadramiento inicial previsto en esta disposición transitoria ", "surtirá efectos"),
         ("La modificación de este artículo ", "entró en vigor"),
         ("Las demás disposiciones de este real decreto ", "entrarán en vigor"),
+        ("De acuerdo con lo previsto en el artículo 2, este real decreto ", "entrará en vigor"),
+        ("Lo previsto en esta disposición adicional ", "surtirá efectos"),
+        ("Las modificaciones del presente acuerdo, que ", "entrarán en vigor"),
+        ("Los Reglamentos, así como sus modificaciones, ", "entrarán en vigor"),
+        ("Este real decreto, así como lo dispuesto en el anexo de la orden, ", "entrará en vigor"),
     ]
     assert all(capa1.sujeto_propio(p, v) for p, v in propias)
     assert not any(capa1.sujeto_propio(p, v) for p, v in ajenas)

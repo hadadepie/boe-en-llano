@@ -220,16 +220,20 @@ _VERBAL_VIGOR = re.compile(r"\b(?:entra(?:r[aá])?n?\s+en\s+vigor|entr[oó]\s+en
 # El sujeto de la frase tiene que ser la propia norma, y nada más: «esta/este/el presente/la presente + tipo de
 # norma» (con sus adjetivos: «ley foral», «real decreto-ley»), o «la ley / el real decreto / la orden…» sin
 # complemento (solo con «entrará en vigor»: «la resolución surtirá efectos desde…» suele ser la de un caso concreto).
-# Se descartan los efectos parciales («lo dispuesto en el artículo 5», «el encuadramiento previsto en esta disposición
+# Admite número tras el tipo («Real Decreto 123/2024»), «así como el anexo», «y cualquiera de sus modificaciones» y los
+# incisos de tratados «se celebra por una duración…» / «se aplicará de forma provisional…». Se descartan los efectos parciales («lo dispuesto en el artículo 5», «el encuadramiento previsto en esta disposición
 # transitoria», «los efectos de la resolución…»).
 _TIPO = (r"(?:ley|orden|resoluci[oó]n|circular|instrucci[oó]n|disposici[oó]n|real decreto(?:[- ]ley| legislativo)?|"
          r"decreto(?:[- ]ley| legislativo| foral legislativo)?|reglamento|acuerdo|convenio|tratado|protocolo|norma|adenda|"
          r"acta|convocatoria|estatuto|texto refundido|decisi[oó]n|declaraci[oó]n|convenci[oó]n|reforma|modificaci[oó]n|"
-         r"enmienda|pr[oó]rroga|carta|compromiso|decreto-ley)")
-_ADJ = r"(?:\s+(?:foral|legislativo|org[aá]nica|ministerial|internacional|administrativo|de armonizaci[oó]n tributaria))*"
+         r"enmienda|pr[oó]rroga|carta|compromiso|decreto-ley|anexo)")
+_ADJ = r"(?:\s+(?:foral|legislativo|org[aá]nica|ministerial|internacional|administrativo|marco|complementario|de armonizaci[oó]n tributaria))*"
 _CONECTOR = r"(?:(?:no obstante|asimismo|igualmente|por lo dem[aá]s|en todo caso|adem[aá]s|por tanto|as[ií] mismo),?\s+)?"
 _PROPIA = re.compile(
-    rf"^\W*{_CONECTOR}(?:(?:lo\s+(?:dispuesto|establecido|previsto)\s+en\s+)?(?:esta|este|(?:el|la)\s+presente)\s+(?:(?:reforma|modificaci[oó]n|estatuto)\s+del?\s+(?:la\s+)?[\wáéíóúñ ]{{1,60}}|{_TIPO}{_ADJ})"
+    rf"^\W*{_CONECTOR}(?:(?:lo\s+(?:dispuesto|establecido|previsto)\s+en\s+)?(?:esta|este|(?:el|la)\s+presente)\s+(?:(?:reforma|modificaci[oó]n|estatuto)\s+del?\s+(?:la\s+)?[\wáéíóúñ ]{{1,60}}|{_TIPO}{_ADJ}(?:\s+\d+/\d{{4}})?)"
+    rf"(?:\s*,?\s+as[ií]\s+como\s+(?:el|la|los|las)\s+(?:(?!(?:de|del|en|con|que)\b)[\wáéíóúñ]+\s*){{1,3}})?"
+    rf"(?:\s+y\s+cualquiera\s+de\s+sus\s+modificaciones)?"
+    rf"(?:\s+se\s+(?:celebra\s+por\s+una\s+duraci[oó]n\s+[\wáéíóúñ ]{{1,40}}?|aplicar[aá]\s+de\s+forma\s+provisional\s+[^.;]{{1,100}}?)\s*,?\s+y)?"
     rf"(?:\s+se\s+publicar[aá]\s+en\s+el\s+[«\"“]?bolet[ií]n oficial del estado[»\"”]?\s+y)?"
     rf"(?:\s*,?\s+y\s+(?:el|la|los|las)\s+[\wáéíóúñ ]{{1,60}}?(?:que\s+(?:por\s+(?:él|ella)\s+)?(?:se\s+)?aprueba(?:n)?)?)?"
     rf"|(?:el|la)\s+presente|este\s+texto\s+refundido)[\s,;]*(?:que\s*)?$", re.I)
