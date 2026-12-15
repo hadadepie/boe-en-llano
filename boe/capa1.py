@@ -217,13 +217,35 @@ def fila_a_quien(lista, inicio, norma=None):
 # ---------- Cuándo ----------
 
 _VERBAL_VIGOR = re.compile(r"\b(?:entra(?:r[aá])?n?\s+en\s+vigor|entr[oó]\s+en\s+vigor|surtir[aá]n?\s+efectos|producir[aá]n?\s+efectos)\b", re.I)
-# El sujeto es la propia norma: «esta/este/presente …» a menos de 60 caracteres del verbo, o «la ley / el real
-# decreto…» justo antes del verbo (así «La Orden IET/389/2015 … producirá efectos» no cuenta).
-_SE_REFIERE_A_SI = re.compile(
-    r"(?:\b(?:esta|este|presente)\b.{0,60}|"
-    r"\b(?:la (?:ley|orden|resoluci[oó]n|circular|instrucci[oó]n|disposici[oó]n)|"
-    r"el (?:real decreto(?:-ley)?|decreto(?:-ley)?|reglamento|acuerdo|convenio|tratado|protocolo))"
-    r"(?: foral| legislativo| org[aá]nica)*\s*)$", re.I)
+# El sujeto de la frase tiene que ser la propia norma, y nada más: «esta/este/el presente/la presente + tipo de
+# norma» (con sus adjetivos: «ley foral», «real decreto-ley»), o «la ley / el real decreto / la orden…» sin
+# complemento (solo con «entrará en vigor»: «la resolución surtirá efectos desde…» suele ser la de un caso concreto).
+# Se descartan los efectos parciales («lo dispuesto en el artículo 5», «el encuadramiento previsto en esta disposición
+# transitoria», «los efectos de la resolución…»).
+_TIPO = (r"(?:ley|orden|resoluci[oó]n|circular|instrucci[oó]n|disposici[oó]n|real decreto(?:[- ]ley| legislativo)?|"
+         r"decreto(?:[- ]ley| legislativo| foral legislativo)?|reglamento|acuerdo|convenio|tratado|protocolo|norma|adenda|"
+         r"acta|convocatoria|estatuto|texto refundido|decisi[oó]n|declaraci[oó]n|convenci[oó]n|reforma|modificaci[oó]n|"
+         r"enmienda|pr[oó]rroga|carta|compromiso|decreto-ley)")
+_ADJ = r"(?:\s+(?:foral|legislativo|org[aá]nica|ministerial|internacional|administrativo|de armonizaci[oó]n tributaria))*"
+_CONECTOR = r"(?:(?:no obstante|asimismo|igualmente|por lo dem[aá]s|en todo caso|adem[aá]s|por tanto|as[ií] mismo),?\s+)?"
+_PROPIA = re.compile(
+    rf"^\W*{_CONECTOR}(?:(?:lo\s+(?:dispuesto|establecido|previsto)\s+en\s+)?(?:esta|este|(?:el|la)\s+presente)\s+(?:(?:reforma|modificaci[oó]n|estatuto)\s+del?\s+(?:la\s+)?[\wáéíóúñ ]{{1,60}}|{_TIPO}{_ADJ})"
+    rf"(?:\s+se\s+publicar[aá]\s+en\s+el\s+[«\"“]?bolet[ií]n oficial del estado[»\"”]?\s+y)?"
+    rf"(?:\s*,?\s+y\s+(?:el|la|los|las)\s+[\wáéíóúñ ]{{1,60}}?(?:que\s+(?:por\s+(?:él|ella)\s+)?(?:se\s+)?aprueba(?:n)?)?)?"
+    rf"|(?:el|la)\s+presente|este\s+texto\s+refundido)[\s,;]*(?:que\s*)?$", re.I)
+_PROPIA_DESNUDA = re.compile(
+    rf"^\W*{_CONECTOR}(?:el|la)\s+(?:ley|orden|resoluci[oó]n|circular|instrucci[oó]n|real decreto|decreto|reglamento|acuerdo|"
+    rf"convenio|tratado|protocolo){_ADJ}\s*$", re.I)
+_SOLO_VIGOR = re.compile(r"^entr", re.I)
+
+
+def sujeto_propio(prefijo, verbo):
+    """¿El sujeto de «entra en vigor / surte efectos» es la propia norma?"""
+    prefijo = _ENUMERADOR.sub("", normalizar_espacios(prefijo).lstrip())
+    prefijo = re.sub(r"^\(?(?:\d+|[a-z])\)\s*", "", prefijo)
+    if _PROPIA.search(prefijo):
+        return True
+    return bool(_SOLO_VIGOR.match(verbo) and _PROPIA_DESNUDA.search(prefijo))
 
 
 def fila_cuando(lista, inicio):
@@ -236,7 +258,7 @@ def fila_cuando(lista, inicio):
             continue
         for a, b in frases(p):
             m = _VERBAL_VIGOR.search(p, a, b)
-            if m and _SE_REFIERE_A_SI.search(p[a:m.start()]):
+            if m and sujeto_propio(p[a:m.start()], m.group(0)):
                 r = fila(lista, i, m.start())
                 if r:
                     return r
@@ -364,8 +386,12 @@ def extraer(norma, texto):
     excluir = {a_quien["parrafo"]} if a_quien and "parrafo" in a_quien else set()
     cuando = fila_cuando(lista, inicio)
     ini_cp, modelo = inicio_cuanto_plazo(lista, inicio), parrafos_modelo(lista)
+    que = fila_que(lista, inicio, formula, excluir)
+    if a_quien and que and a_quien.get("parrafo") and a_quien["parrafo"] == que.get("parrafo"):
+        # «A quién» repetía el párrafo de «Qué»: no dice nada nuevo (queda, si acaso, la clasificación ya hecha)
+        a_quien = {"clasificado": a_quien["clasificado"]} if a_quien.get("clasificado") else None
     return {
-        "que": fila_que(lista, inicio, formula, excluir),
+        "que": que,
         "a_quien": a_quien,
         "cuando": cuando,
         "cuanto": fila_cuanto(lista, ini_cp, modelo),

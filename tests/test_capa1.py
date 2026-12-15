@@ -154,3 +154,56 @@ def test_una_celda_de_tabla_con_un_porcentaje_no_es_una_cita():
                             "80\u202f%")
     assert capa1.extraer(None, texto)["cuanto"]["importe"] == "80\u202f%"
     assert "cuanto" not in capa1.capa1({}, texto)  # cita de 4 caracteres: la fila no se publica
+
+
+def test_a_quien_que_repite_el_parrafo_de_que_se_descarta():
+    # Mismo párrafo en «Qué» y en «A quién» (artículo «Objeto y ámbito de aplicación»): A quién no aporta nada.
+    texto = "\n".join([
+        RELLENO,
+        "Artículo 1. Objeto y ámbito de aplicación.",
+        "Este real decreto tiene por objeto regular la concesión directa de una subvención a una fundación.",
+        "Artículo 2. Cuantía.",
+        "El importe máximo asciende a cincuenta y nueve mil trescientos diez euros (59.310,00 €), con cargo al presupuesto.",
+        "Artículo 3. Solicitud.",
+        "En el plazo máximo de diez días hábiles desde la fecha de entrada en vigor, deberá presentarse la solicitud.",
+        "Disposición final única. Entrada en vigor.",
+        "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+    ])
+    sin_arreglo = capa1.fila_a_quien(*(lambda l: (l, capa1.inicio_dispositivo(l)[0]))(capa1.resumir.parrafos(texto)))
+    assert sin_arreglo and capa1.extraer(None, texto)["que"]["parrafo"] == sin_arreglo["parrafo"]
+    filas = capa1.extraer(None, texto)
+    assert not filas["a_quien"]
+    c = capa1.capa1({}, texto)
+    assert "a_quien" not in c and "que" in c
+
+
+def test_a_quien_que_no_repite_a_que_se_conserva():
+    assert "a_quien" in capa1.capa1({}, DECRETO)
+
+
+def test_cuando_solo_si_el_sujeto_es_la_propia_norma():
+    propias = [
+        ("El presente real decreto ", "entrará en vigor"), ("Este real decreto y el esquema que aprueba ", "entrarán en vigor"),
+        ("El real decreto ", "entrará en vigor"), ("2) El presente Acuerdo ", "entrará en vigor"),
+        ("La presente acta ", "entrará en vigor"), ("Este decreto-ley ", "entra en vigor"),
+        ("La presente orden ", "producirá efectos"), ("Esta resolución ", "surtirá efectos"),
+        ("El acuerdo ", "entrará en vigor"), ("Lo dispuesto en esta ley ", "entrará en vigor"),
+    ]
+    ajenas = [
+        ("La resolución ", "surtirá efectos"),  # la de un caso concreto, no la propia norma
+        ("En estos casos, los efectos de la resolución por la que se declare el desamparo y la resolución ", "surtirá efectos"),
+        ("Lo dispuesto en el artículo 5 de la presente ley ", "producirá efectos"),
+        ("El encuadramiento inicial previsto en esta disposición transitoria ", "surtirá efectos"),
+        ("La modificación de este artículo ", "entró en vigor"),
+        ("Las demás disposiciones de este real decreto ", "entrarán en vigor"),
+    ]
+    assert all(capa1.sujeto_propio(p, v) for p, v in propias)
+    assert not any(capa1.sujeto_propio(p, v) for p, v in ajenas)
+
+
+def test_cuando_descarta_los_efectos_de_una_resolucion_y_sigue_buscando():
+    base = [RELLENO, "Artículo único. Objeto.", "Se aprueba el programa de ayudas para la mejora de la accesibilidad."]
+    ajena = "La resolución surtirá efectos desde la fecha del hecho causante de la fuerza mayor, y hasta la fecha fijada."
+    assert capa1.extraer(None, "\n".join(base + [ajena]))["cuando"] is None
+    propia = "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    assert capa1.extraer(None, "\n".join(base + [ajena, propia]))["cuando"]["cita"].startswith("Este real decreto entrará")
