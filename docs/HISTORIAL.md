@@ -3,6 +3,13 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 15/12/2026 (lectura por capas): estrategias para resumir, experimento A/B y prototipo
+
+- Estrategias para que un modelo pequeño resuma mejor: el proyecto ya tenía esquema JSON, citas copiadas por el programa y verificador de cifras. Con gemma3, 0/5 por «desde_cuando» (3) y números ausentes (2).
+- Experimento A/B (`herramientas/experimento_resumen.py`, commits `5041b244`, `6636c87c`, `18de145a`, `3c845ac8`): con 3 normas, A (texto) 0/3 y B (ficha + párrafos clave) 2/3. B da más información, pero se coló una frase sin respaldo («calendario establecido», Comisión FP) que un verificador de cifras no detecta, y la regla de reserva de «desde cuándo» eligió un párrafo equivocado. Resultados en `exploracion_resumen/` (ignorada por git).
+- La autora identifica el problema real: el ruido de formalismos al leer una norma. Decisión: lectura por capas, sin IA. Capa 1 «Lo esencial»: Qué, Cuándo, A quién, y Cuánto/Plazo solo si existen; todo con cita literal y nº de párrafo. Capa 2: párrafos dispositivos. Capa 3: texto completo con lo formal plegado. Sentencias y correcciones de errores quedan fuera de la capa 1 por ahora. Maqueta `Maqueta lectura por capas.html` (raíz, sin versionar).
+- Prototipo por reglas `herramientas/prototipo_capa1.py` (commits `cc8187c0`, `e1bb699c`): 3.403 de 3.892 normas analizadas, 489 sin texto suficiente. Cobertura: Qué 90 %, Cuándo 82 %, A quién 53 % (100 % con competencias), Cuánto 47 %, Plazo 48 %, las 5 filas 27 %, ninguna 2,4 %. 0 citas no literales. Informe en `exploracion_resumen/capa1_cobertura_2026-12-15.md`.
+
 ## Hecho el 15/12/2026 (distancia): informe de alcance, cabos sueltos y neutralidad
 
 - Revisión pedida por la autora para tomar distancia: alcance frente al origen, cabos sueltos, neutralidad y web. Informe en `Informe distancia y diagnostico 15-12-2026.md` (raíz, sin versionar), con lectura de código y la portada comprobada en el navegador.

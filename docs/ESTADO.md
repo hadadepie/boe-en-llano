@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 15/12/2026 (informe de distancia hecho y lo suelto apartado en `old/`; glosario con 6 instituciones y enlaces oficiales, subido; 2.8 reorientada; grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 15/12/2026 (lectura por capas decidida, prototipo y experimento A/B en HISTORIAL; informe de distancia hecho y lo suelto apartado en `old/`; glosario con 6 instituciones y enlaces oficiales, subido; 2.8 reorientada; grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -103,6 +103,12 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 - (4) Antes de construir un esquema nuevo, enseñarlo a 2-3 personas (no hay evidencia de que estos diagramas ayuden). Pautas: mismo formato para toda norma, hechos sin intención, mostrar también lo completado.
 - Faltan abrir Bocal, El Congreso en tu mano y NosDéputés (403 en senado.es, iberley, parliament.uk, govtrack). Faltan Congreso, Senado, Gobierno y Corona en el glosario (sesión aparte).
 - T2 (claridad y gráficos, backlog 1d) despriorizado el 14/12/2026: al retomarlo, revisar si sus propuestas aún aplican tras la renovación de la web.
+
+### 2b · Lectura por capas (decidida el 15/12/2026, sin IA)
+- (a) Corregir la numeración de párrafos de la maqueta: en butano, Cuándo es el párrafo 53, no el 27, porque las celdas de tabla cuentan como párrafos.
+- (b) Enseñar la maqueta a 2-3 personas (enlaza con el «después» del ticket 0).
+- (c) Si gusta, proponer en BACKLOG su integración en la ficha de `web/app.js` (diseño y textos con visto bueno de la autora; antes, ejecutar `herramientas/versionar.py` al tocar .js/.css).
+- (d) IA: experimento A/B en pausa (20 normas sin lanzar; arreglar antes la regla de reserva de `desde_cuando`).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)
 - Etiquetas (13/12, revisión de la autora): idea de etiqueta/colectivo «Juego» (tragaperras y similares; hoy no la cubre
