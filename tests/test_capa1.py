@@ -256,3 +256,14 @@ def test_cuanto_descarta_valor_facial_lejos_de_la_moneda_y_aleaciones():
               "Encima figura el valor facial de la pieza, 60 EURO; debajo, la marca.",
               "Aleación: 25 % ± 1 % de Níquel siendo el resto de Cobre."):
         assert capa1.importes(p) == [], p
+
+
+def test_cuanto_descarta_la_tolerancia_de_cotizacion_de_las_monedas():
+    p = ("Si las cotizaciones oficiales de los metales preciosos experimentaran fluctuaciones superiores al cuatro por ciento "
+         "de la media aritmética de las cotizaciones diarias del mes anterior, se revisará el precio.")
+    assert capa1.importes(p) == []
+    assert capa1.importes("Si las cotizaciones oficiales de los metales preciosos fluctúan más del 4 % de la media, se revisa.") == []
+    q = "El gasto asciende a 1.440.000 euros y se reduce un 4 %."
+    assert [q[a:b] for a, b in capa1.importes(q)] == ["1.440.000 euros", "4 %"]
+    r = "Los años de cotización efectiva darán lugar a un porcentaje del 50 por ciento de la base reguladora."
+    assert [r[a:b] for a, b in capa1.importes(r)] == ["50 por ciento"]  # cotización de la Seguridad Social: sí cuenta

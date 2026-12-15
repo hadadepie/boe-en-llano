@@ -305,20 +305,24 @@ def _importe_en_letra(p):
 _VALOR_FACIAL = re.compile(r"\b(?:monedas?|billetes?|piezas?|valor\s+facial)\b[^.;:]{0,60}$", re.I)
 _FACIAL_DESPUES = re.compile(r"\s*(?:de\s+|con\s+)?valor\s+facial", re.I)
 _ALEACION = re.compile(r"\W*aleaci[oó]n\b", re.I)
+# Tolerancia de cotización de los metales («fluctuaciones superiores al cuatro por ciento de la media…»): cláusula estándar de las órdenes de monedas.
+_COTIZACION = re.compile(r"\b(?:cotizaciones\s+oficiales|metales\s+preciosos)\b[^.;:]{0,200}$", re.I)
+_UNIDAD_PORCENTAJE = re.compile(r"%$|por\s+ciento$", re.I)
 
 
 def importes(p):
     """Posiciones (ini, fin) de los importes del párrafo: cifra + unidad, o cifras en letra + euros.
 
     Se descartan los de valor facial (tras «moneda(s)», «billete(s)», «pieza(s)» o «valor facial», o seguidos de «valor facial»)
-    y los porcentajes de aleación de una moneda."""
+    los porcentajes de aleación de una moneda y los de tolerancia de cotización de los metales."""
     res = [(m.start(), m.end()) for m in _IMPORTE_CIFRAS.finditer(p)]
     ini = _importe_en_letra(p)
     if ini is not None:
         fin = _EUROS.search(p, ini).end()
         res.append((ini, fin))
     return sorted(r for r in res if not (_VALOR_FACIAL.search(p[:r[0]]) or _FACIAL_DESPUES.match(p, r[1])
-                                         or (p[r[1] - 1] == "%" and _ALEACION.match(p))))
+                                         or (p[r[1] - 1] == "%" and _ALEACION.match(p))
+                                         or (_UNIDAD_PORCENTAJE.search(p[r[0]:r[1]]) and _COTIZACION.search(p[:r[0]]))))
 
 
 def fila_cuanto(lista, inicio, excluir=()):
