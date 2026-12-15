@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from pathlib import Path
 
-from boe import competencias, consolidada, descargar, extractos, presupuestos, tribunales
+from boe import capa1, competencias, consolidada, descargar, extractos, presupuestos, tribunales
 from boe.descargar import como_lista
 
 CARPETA_DATOS = Path("datos")
@@ -254,7 +254,8 @@ def derivados_de_texto(norma, texto):
     - "textos_oficiales": objeto, entrada en vigor y competencia (`boe.extractos`);
     - "tribunal": si es una decisión de un tribunal sobre normas (`boe.tribunales`);
     - "creditos": si concede créditos extraordinarios o suplementos de crédito (`boe.presupuestos`);
-    - "competencias": ¿a quién obliga? y ¿quién la aplica? (`boe.competencias`).
+    - "competencias": ¿a quién obliga? y ¿quién la aplica? (`boe.competencias`);
+    - "capa1": lectura por capas, «Lo esencial» con citas literales; solo si hay al menos 3 filas (`boe.capa1`).
     """
     derivados = {"textos_oficiales": extractos.extractos_de_texto(texto)}
     tribunal = tribunales.clasificar(norma, texto)
@@ -268,6 +269,9 @@ def derivados_de_texto(norma, texto):
     # ¿A quién obliga? y ¿Quién la aplica? usan lo anterior (tribunal, créditos, título competencial).
     sin_previos = {k: v for k, v in norma.items() if k not in ("tribunal", "creditos")}
     derivados["competencias"] = competencias.competencias({**sin_previos, **derivados}, texto)
+    lectura = capa1.capa1({**norma, **derivados}, texto)
+    if lectura:
+        derivados["capa1"] = lectura
     return derivados
 
 
@@ -381,11 +385,33 @@ def completar_textos_oficiales(carpeta_datos=CARPETA_DATOS, rehacer=False):
         xml = descargar.descargar_norma_xml(norma["id"], carpeta=carpeta_datos / "crudo" / "normas")
         nuevos = derivados_de_texto(norma, texto_de_xml(xml))
         # Se conserva el orden de las claves (diffs pequeños); «tribunal» y «creditos» se quitan si ya no salen.
-        actualizada = {k: v for k, v in norma.items() if k not in ("tribunal", "creditos") or k in nuevos}
+        actualizada = {k: v for k, v in norma.items() if k not in ("tribunal", "creditos", "capa1") or k in nuevos}
         actualizada.update(nuevos)
         if actualizada != norma:
             escribir_json(archivo, actualizada)
             cambiadas += 1
+    return cambiadas
+
+
+def completar_capa1(carpeta_datos=CARPETA_DATOS):
+    """Calcula (o recalcula) «capa1», la lectura por capas, de todas las normas guardadas. Solo lee el XML que ya está
+    en datos/crudo/normas (no descarga nada: sin XML, la norma se deja como está) y solo toca ese campo; si una norma
+    ya no cumple las reglas, se le quita. Devuelve cuántas cambia."""
+    carpeta_datos = Path(carpeta_datos)
+    cambiadas = 0
+    for archivo in sorted((carpeta_datos / "normas").glob("*.json")):
+        norma = json.loads(archivo.read_text(encoding="utf-8"))
+        xml = carpeta_datos / "crudo" / "normas" / f"{norma['id']}.xml"
+        if not xml.exists():
+            continue
+        lectura = capa1.capa1(norma, texto_de_xml(xml.read_text(encoding="utf-8")))
+        if lectura == norma.get("capa1"):
+            continue
+        actualizada = {k: v for k, v in norma.items() if k != "capa1"}
+        if lectura:
+            actualizada["capa1"] = lectura
+        escribir_json(archivo, actualizada)
+        cambiadas += 1
     return cambiadas
 
 
@@ -449,6 +475,8 @@ def main():
                         help="añadir a los acuerdos internacionales guardados si los autorizaron las Cortes y qué instrumento expidió España (desde datos/crudo/)")
     parser.add_argument("--corrige", action="store_true",
                         help="añadir qué norma corrige cada corrección de errores o erratas guardada sin ese campo (desde datos/crudo/)")
+    parser.add_argument("--capa1", action="store_true",
+                        help="calcular la lectura por capas («Lo esencial») de todas las normas guardadas (solo desde datos/crudo/, sin descargar)")
     parser.add_argument("--cambia", action="store_true",
                         help="añadir qué normas cambia cada una a las guardadas sin ese campo (desde datos/crudo/)")
     args = parser.parse_args()
@@ -460,6 +488,9 @@ def main():
         return
     if args.cambia:
         print(f"Normas completadas: {completar_cambia()}")
+        return
+    if args.capa1:
+        print(f"Normas con lectura por capas cambiada: {completar_capa1()}")
         return
     if args.textos:
         print(f"Normas actualizadas: {completar_textos_oficiales(rehacer=True)}")

@@ -1,0 +1,110 @@
+"""Pruebas de la lectura por capas, capa 1 «Lo esencial» (boe/capa1.py): la regla de las 3 filas con cita, qué normas
+se quedan sin bloque y que la cadena de datos la guarda y la exporta sin descargar nada."""
+
+import json
+
+from boe import capa1, descargar, exportar, guardar
+
+RELLENO = "La política de ayudas se ha ido construyendo con los años y conviene recordar su sentido general. " * 16
+
+DECRETO = "\n".join([
+    RELLENO,
+    "Artículo 1. Objeto.",
+    "1. Este real decreto tiene por objeto regular la concesión directa de una subvención a una fundación.",
+    "Artículo 2. Beneficiarios.",
+    "La entidad beneficiaria de la subvención será la Fundación Ejemplo.",
+    "Artículo 3. Cuantía.",
+    "El importe máximo asciende a cincuenta y nueve mil trescientos diez euros (59.310,00 €), con cargo al presupuesto.",
+    "Artículo 4. Solicitud.",
+    "En el plazo máximo de diez días hábiles desde la fecha de entrada en vigor, deberá presentarse la solicitud.",
+    "Disposición final única. Entrada en vigor.",
+    "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+])
+
+# Sin encabezado de ámbito ni importes ni plazos: solo Qué y Cuándo (2 filas).
+DOS_FILAS = "\n".join([
+    RELLENO,
+    "Artículo único. Objeto.",
+    "Se aprueba el programa de ayudas para la mejora de la accesibilidad de los edificios públicos del Estado.",
+    "Disposición final única. Entrada en vigor.",
+    "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+])
+
+
+def test_con_tres_filas_o_mas_se_guarda_solo_lo_citado():
+    c = capa1.capa1({"rango": "Real Decreto"}, DECRETO)
+    assert set(c) == {"que", "a_quien", "cuando", "cuanto", "plazo"}
+    assert all(set(f) == {"cita", "parrafo", "truncada"} for f in c.values())  # nada de «importe», «tipo» ni «clasificado»
+    assert c["que"]["cita"].startswith("Este real decreto tiene por objeto regular")
+    assert c["a_quien"]["cita"] == "La entidad beneficiaria de la subvención será la Fundación Ejemplo."
+
+
+def test_cada_cita_es_un_trozo_literal_del_parrafo_que_dice():
+    lista = DECRETO.splitlines()
+    for f in capa1.capa1({}, DECRETO).values():
+        assert f["cita"] in lista[f["parrafo"] - 1]
+
+
+def test_con_menos_de_tres_filas_no_hay_bloque():
+    filas = capa1.extraer(None, DOS_FILAS)
+    assert sum(1 for f in filas.values() if f and f.get("cita")) == 2
+    assert capa1.capa1({}, DOS_FILAS) is None
+
+
+def test_a_quien_sin_encabezado_de_ambito_no_cuenta():
+    # «será de aplicación» suelto no es A quién: con solo Qué, Cuándo y Cuánto sigue habiendo 3, pero sin A quién.
+    sin_beneficiarios = DECRETO.replace("Artículo 2. Beneficiarios.", "Artículo 2. Otras cosas.")
+    c = capa1.capa1({}, sin_beneficiarios)
+    assert "a_quien" not in c and len(c) == 4
+
+
+def test_texto_corto_sentencias_y_correcciones_se_quedan_sin_bloque():
+    assert capa1.capa1({}, DECRETO[len(RELLENO):]) is None  # menos de MIN_TEXTO
+    assert capa1.capa1({"tribunal": {"promotor": {}}}, DECRETO) is None
+    assert capa1.capa1({"rango": "Corrección de errores"}, DECRETO) is None
+    assert capa1.capa1({"rango": "Corrección de errores del Real Decreto 1/2026"}, DECRETO) is None
+    assert capa1.capa1({"rango": "Real Decreto"}, DECRETO) is not None
+
+
+def test_derivados_de_texto_incluye_capa1_solo_si_se_publica():
+    assert guardar.derivados_de_texto({"id": "X", "rango": "Real Decreto"}, DECRETO)["capa1"]["cuanto"]["parrafo"] == 7
+    assert "capa1" not in guardar.derivados_de_texto({"id": "X", "rango": "Real Decreto"}, DOS_FILAS)
+
+
+def _xml(texto):
+    parrafos = "".join(f"<p>{p}</p>" for p in texto.splitlines())
+    return f"<documento><metadatos><titulo>Real Decreto 1/2026.</titulo></metadatos><texto>{parrafos}</texto></documento>"
+
+
+def test_completar_capa1_solo_lee_el_crudo_solo_toca_su_campo_y_no_descarga(tmp_path, monkeypatch):
+    monkeypatch.setattr(descargar, "descargar_norma_xml", lambda *a, **k: (_ for _ in ()).throw(AssertionError("descarga")))
+    for i, texto in (("A", DECRETO), ("B", DOS_FILAS)):
+        guardar.escribir_json(tmp_path / "normas" / f"BOE-A-2026-0000{i}.json",
+                              {"id": f"BOE-A-2026-0000{i}", "rango": "Real Decreto", "tema": "Dinero"})
+        (tmp_path / "crudo" / "normas").mkdir(parents=True, exist_ok=True)
+        (tmp_path / "crudo" / "normas" / f"BOE-A-2026-0000{i}.xml").write_text(_xml(texto), encoding="utf-8")
+    guardar.escribir_json(tmp_path / "normas" / "BOE-A-2026-0000C.json", {"id": "BOE-A-2026-0000C"})  # sin XML en caché
+
+    assert guardar.completar_capa1(tmp_path) == 1
+    a = json.loads((tmp_path / "normas" / "BOE-A-2026-0000A.json").read_text(encoding="utf-8"))
+    assert a["tema"] == "Dinero" and len(a["capa1"]) == 5
+    assert "capa1" not in json.loads((tmp_path / "normas" / "BOE-A-2026-0000B.json").read_text(encoding="utf-8"))
+    assert "capa1" not in json.loads((tmp_path / "normas" / "BOE-A-2026-0000C.json").read_text(encoding="utf-8"))
+    assert guardar.completar_capa1(tmp_path) == 0  # nada cambia
+
+    a["capa1"] = {"que": {"cita": "obsoleta", "parrafo": 1, "truncada": False}}
+    guardar.escribir_json(tmp_path / "normas" / "BOE-A-2026-0000A.json", a)
+    (tmp_path / "crudo" / "normas" / "BOE-A-2026-0000A.xml").write_text(_xml(DOS_FILAS), encoding="utf-8")
+    assert guardar.completar_capa1(tmp_path) == 1  # ya no cumple las reglas: se quita
+    assert "capa1" not in json.loads((tmp_path / "normas" / "BOE-A-2026-0000A.json").read_text(encoding="utf-8"))
+
+
+def test_exportar_lleva_capa1_al_detalle_y_no_a_la_semana():
+    lectura = {"que": {"cita": "Se aprueba X.", "parrafo": 3, "truncada": False}}
+    n = {"id": "BOE-A-2026-1", "fecha_publicacion": "2026-12-01", "titulo": "Real Decreto 1/2026, de 1 de diciembre.",
+         "capa1": lectura}
+    web = exportar.norma_para_web(n)
+    assert "capa1" not in exportar.norma_ligera(web)
+    assert exportar.norma_detalle(web)["capa1"] == lectura
+    sin = exportar.norma_para_web({k: v for k, v in n.items() if k != "capa1"})
+    assert "capa1" not in exportar.norma_detalle(sin)  # sin bloque: el campo no existe (no una lista vacía)

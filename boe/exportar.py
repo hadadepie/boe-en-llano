@@ -15,7 +15,7 @@ Para que la portada cargue poco, el resultado se parte en tres niveles:
   datos», votaciones y seguimiento («edicion»), sus recuentos por día («dias») y
   sus normas, sin el antes y el después y solo con el primer párrafo del preámbulo.
 - web/datos/normas/<id>.json: lo que se lee al abrir la ficha (preámbulo
-  completo, «cambios» y «cambios_recibidos»). Las leyes con encargos aceptados (boe.encargos) llevan además
+  completo, «cambios» y «cambios_recibidos»; «capa1», la lectura por capas con citas literales, solo en las normas que la tienen). Las leyes con encargos aceptados (boe.encargos) llevan además
   «encargos», «desarrollos» (normas posteriores cuyo título dice desarrollarlas), «citas_preambulo» y
   «encargos_corte» (fecha de la norma más reciente de los datos). indice.json lleva en «encargos» su recuento.
 - web/datos/buscar.json: una línea por norma (id, fecha, titular, tema, impacto)
@@ -817,6 +817,8 @@ def norma_para_web(n):
         # ¿A quién obliga? y ¿Quién la aplica? (boe.competencias, calculado en boe.guardar).
         "competencias": n.get("competencias") or None,
         "creditos": n.get("creditos") or [],
+        # Lectura por capas, «Lo esencial» (boe.capa1): solo en el detalle, y solo si la norma cumple las reglas.
+        "capa1": n.get("capa1") or None,
         "vida": n.get("vida"),
         "corrige": n.get("corrige") or None,
         # Acuerdos internacionales: lo que dice su texto sobre las Cortes y el instrumento (guardar.acuerdo_de_texto).
@@ -1053,7 +1055,7 @@ def construir(carpeta_datos=CARPETA_DATOS):
 # ---------- Partir en archivos pequeños ----------
 # Lo que solo hace falta al abrir la ficha: se quita del archivo de la semana.
 CAMPOS_ENCARGOS = ("encargos", "encargos_corte", "desarrollos", "citas_preambulo")  # solo en las leyes con encargos
-CAMPOS_DETALLE = ("cambios", "cambios_recibidos", "textos_oficiales", "creditos", "competencias", "etiquetas_motivos", *CAMPOS_ENCARGOS)
+CAMPOS_DETALLE = ("cambios", "cambios_recibidos", "textos_oficiales", "creditos", "competencias", "etiquetas_motivos", "capa1", *CAMPOS_ENCARGOS)
 
 
 def resumen_cambios(n):
@@ -1091,10 +1093,11 @@ def norma_ligera(n):
 
 def norma_detalle(n):
     listas = {k: n.get(k) or [] for k in CAMPOS_DETALLE
-              if k not in ("textos_oficiales", "competencias", "etiquetas_motivos", *CAMPOS_ENCARGOS)}
+              if k not in ("textos_oficiales", "competencias", "etiquetas_motivos", "capa1", *CAMPOS_ENCARGOS)}
     return {"id": n["id"], "preambulo": n.get("preambulo"), **listas, "textos_oficiales": n.get("textos_oficiales") or {},
             "competencias": n.get("competencias"), **{k: n[k] for k in CAMPOS_ENCARGOS if k in n},
-            **({"etiquetas_motivos": n["etiquetas_motivos"]} if n.get("etiquetas_motivos") else {})}
+            **({"etiquetas_motivos": n["etiquetas_motivos"]} if n.get("etiquetas_motivos") else {}),
+            **({"capa1": n["capa1"]} if n.get("capa1") else {})}
 
 
 def indice_busqueda(datos):

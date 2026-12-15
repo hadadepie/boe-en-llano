@@ -1094,3 +1094,11 @@ def test_las_entradas_del_glosario_con_enlace_usan_https_y_dominios_permitidos()
         assert m, clave
         assert m.group(1).startswith("https://"), clave
         assert m.group(1).split("/")[2] in glosario, clave
+
+
+def test_la_ficha_pinta_la_lectura_por_capas_solo_con_tres_filas_y_marcada_como_reglas():
+    js = (WEB / "app.js").read_text(encoding="utf-8")
+    assert "const MIN_FILAS_CAPA1 = 3;" in js  # la misma regla que boe.capa1.MIN_FILAS
+    assert "Extraído del texto por reglas, no por IA" in js
+    assert re.search(r'recorrido\(n, \{ destacado: true \}\) \|\| "",[^\n]*\n\s*bloqueLecturaPorCapas\(n\) \|\| ""', js)  # tras la tira de pasos
+    assert not re.search(r"innerHTML[^\n]*capa1|capa1[^\n]*innerHTML", js)

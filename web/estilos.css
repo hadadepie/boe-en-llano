@@ -1326,3 +1326,13 @@ html { scroll-padding-top: 64px; }
 .esq-leyenda .lt-b { position: static; display: inline-block; width: 26px; height: 12px; flex: none; }
 @container (max-width: 620px) { .lt-eje .impar { display: none; } }
 #linea-renovaciones-inst { container-type: inline-size; }
+
+/* Lectura por capas, capa 1 «Lo esencial» (ficha de norma, 15/12/2026): citas literales del BOE en filas etiqueta/cita. */
+.capa1 { margin: 14px 0 8px; padding-top: 6px; border-top: 1px solid var(--linea); }
+.capa1 h3 { margin-bottom: 2px; }
+.capa1-filas { margin: 6px 0 4px; }
+.capa1-fila { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 2px 14px; padding: 8px 0; border-bottom: 1px solid var(--linea); }
+.capa1-fila dt { font-weight: 700; }
+.capa1-fila dd { margin: 0; max-width: 75ch; overflow-wrap: anywhere; }
+.capa1-parrafo { font-size: .8rem; color: var(--tinta-2); white-space: nowrap; }
+@media (max-width: 420px) { .capa1-fila { grid-template-columns: 1fr; } }

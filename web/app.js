@@ -1897,6 +1897,29 @@ function recorrido(n, { compacto = false, destacado = false } = {}) {
   return el("div", { clase: `tira-caja${destacado ? " tira-destacada" : ""}` }, el("p", { clase: "tira-rango", texto: rotulo }), lista);
 }
 
+// ---------- Lectura por capas: «Lo esencial» (capa 1) ----------
+// Citas literales del texto oficial sacadas por reglas (boe.capa1; datos/normas/<id>.json → «capa1»), nunca texto
+// generado. El bloque solo existe si la norma trae al menos tres filas con cita; el resto de normas no lo lleva.
+const FILAS_CAPA1 = [["que", "Qué"], ["a_quien", "A quién"], ["cuando", "Cuándo"], ["cuanto", "Cuánto"], ["plazo", "Plazo"]];
+const MIN_FILAS_CAPA1 = 3;
+
+function bloqueLecturaPorCapas(n) {
+  const c = n.capa1;
+  if (!c) return null;
+  const filas = FILAS_CAPA1.filter(([clave]) => c[clave] && c[clave].cita);
+  if (filas.length < MIN_FILAS_CAPA1) return null;
+  return el("section", { clase: "capa1", "aria-labelledby": "capa1-titulo" },
+    el("h3", { id: "capa1-titulo", texto: "Lo esencial del texto oficial" }),
+    el("p", { clase: "nota", texto: "Extraído del texto por reglas, no por IA: son citas literales del BOE." }),
+    el("dl", { clase: "capa1-filas" }, ...filas.map(([clave, etiqueta]) => {
+      const f = c[clave];
+      return el("div", { clase: "capa1-fila" },
+        el("dt", { texto: etiqueta }),
+        el("dd", {}, `«${f.cita}${f.truncada && !/[.;:]$/.test(f.cita) ? " […]" : ""}»`, " ", el("span", { clase: "capa1-parrafo", texto: `párrafo ${f.parrafo}` })));
+    })),
+    el("p", { clase: "aviso", texto: (n.ficha || {}).aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }));
+}
+
 function pintarFicha(n) {
   const ficha = n.ficha || {};
   $("ficha").replaceChildren(
@@ -1904,6 +1927,7 @@ function pintarFicha(n) {
     el("h2", { id: "ficha-titulo", clase: "articulo-titular", texto: titularLargo(n) }),
     bloqueUnVistazo(n) || "",
     recorrido(n, { destacado: true }) || "", // replaceChildren escribiría «null» si no hay recorrido
+    bloqueLecturaPorCapas(n) || "",
     botonCompartir(n),
     listaPreguntas(preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n), preguntaEncargos(n)),
     el("a", { clase: "enlace", href: ficha.enlace || n.url_html, target: "_blank", rel: "noopener", texto: "Leer el texto oficial en boe.es →" }),
