@@ -3,6 +3,14 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 15/12/2026 (capa 1 integrada en la ficha: «Lo esencial del texto oficial»)
+
+- Arreglo de la capa 1 (`b9e8a506` y `f355ffc3`): «A quién» solo sale con encabezado de ámbito o beneficiarios; cobertura literal 52,2 → 25,2 %. Siglas («S.M.E., SA») sin cortes falsos, citas que empiezan en minúscula descartadas, anexos modelo fuera de Cuánto y Plazo.
+- Medida en 3.404 normas: con 3 filas o más con cita, 1.853 (54,4 %). Por rango: RDL 92 %, Ley 78 %, RD 76 %, Orden 52 %, Resolución 18,5 %, sentencias y correcciones 0 %.
+- Integración: `boe/capa1.py` (`b2c7d956`), campo `capa1` en `datos/normas/<id>.json` (`ecac30bc`). Exige cita de al menos 15 caracteres (`27fdeca6`, `07d90ee7`): 1.839 normas con bloque. Cuánto solo enseña el importe si cabe en la cita; 2 normas lo pierden (`07d90ee7`). Citas recortadas con «[…]» y aviso de las omitidas (`5853b0f7`).
+- Coste: +2,2 MB en Git y ~1 KB por ficha. 48 normas sin XML en crudo conservan la capa antigua. `python -m boe.guardar --capa1` la recalcula en ~70 s sin descargar nada.
+- Párrafo nuevo en «Cómo se ha hecho» («Cómo se lee una ficha»), aprobado por la autora.
+
 ## Hecho el 15/12/2026 (capa 1, segunda parte): revisión de «A quién», cadenas de normas e identificador en la ficha
 
 - Revisados a mano los 25 ejemplos de `exploracion_resumen/capa1_cobertura_2026-12-15.md`: «A quién» literal traía cita en 10 y solo 3 valían (7 engañosas: exclusiones, otras materias). Qué y Cuándo casi siempre bien; Cuánto/Plazo fallan al coger preámbulos, convenios modelo y cortes en «S.M.E., SA».
