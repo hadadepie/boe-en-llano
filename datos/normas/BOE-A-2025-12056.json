@@ -159,7 +159,8 @@
     "cuanto": {
       "cita": "Prórroga de estancia de corta duración sin visado (importe base que se incrementará en 1,09 € más por cada día que se prorrogue la estancia).",
       "parrafo": 71,
-      "truncada": false
+      "truncada": false,
+      "importe": "1,09 €"
     }
   }
 }

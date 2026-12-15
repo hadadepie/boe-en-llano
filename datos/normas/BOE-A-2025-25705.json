@@ -147,7 +147,8 @@
     "cuanto": {
       "cita": "Calcula la clase del 95 % para dicho sistema y mediante los baremos establecidos se le otorga una calificación u otra (excelente, muy buena o buena).",
       "parrafo": 34,
-      "truncada": false
+      "truncada": false,
+      "importe": "95 %"
     }
   }
 }

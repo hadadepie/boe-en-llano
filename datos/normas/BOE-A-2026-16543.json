@@ -209,7 +209,8 @@
     "cuanto": {
       "cita": "La cuantía de la prestación se determinará aplicando a la base reguladora el porcentaje del 70 por ciento.",
       "parrafo": 91,
-      "truncada": false
+      "truncada": false,
+      "importe": "70 por ciento"
     },
     "plazo": {
       "cita": "La prestación nacerá a partir del día de la fecha efectiva de la suspensión del contrato.",

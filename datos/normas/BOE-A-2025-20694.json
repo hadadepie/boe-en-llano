@@ -156,7 +156,8 @@
     "cuanto": {
       "cita": "En ningún caso la obligación de pago podrá ser superior al 40 por ciento del importe neto a percibir por cada instalación resultante de las liquidaciones del mercado diario e intradiario.",
       "parrafo": 105,
-      "truncada": false
+      "truncada": false,
+      "importe": "40 por ciento"
     },
     "plazo": {
       "cita": "A estos efectos, el titular de la instalación deberá presentar una solicitud a la Dirección General de Política Energética y Minas en el plazo de tres meses desde la fecha siguiente al día en que termine el evento que dé lugar a la consideración de un caso de fuerza mayor.",

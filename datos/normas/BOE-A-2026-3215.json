@@ -175,7 +175,8 @@
     "cuanto": {
       "cita": "Igual o inferior a 59 euros.",
       "parrafo": 335,
-      "truncada": false
+      "truncada": false,
+      "importe": "59 euros"
     },
     "plazo": {
       "cita": "Si la solicitud no reúne los requisitos necesarios para su validez o no acompaña la información y documentos previstos en el artículo siguiente, se requerirá a la persona interesada para que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos.",

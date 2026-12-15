@@ -723,7 +723,8 @@
     "cuanto": {
       "cita": "Los empresarios o profesionales personas físicas percibirán un importe único de 5.000 euros.",
       "parrafo": 131,
-      "truncada": false
+      "truncada": false,
+      "importe": "5.000 euros"
     },
     "plazo": {
       "cita": "El acuerdo de inicio del procedimiento de reintegro incorporará una propuesta de resolución, concediendo al interesado un plazo de diez días para alegar y presentar los documentos y justificantes que considere pertinentes.",

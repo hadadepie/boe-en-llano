@@ -130,7 +130,8 @@
     "cuanto": {
       "cita": "No podrá superar el 15 % del total de los costes directos subvencionados.",
       "parrafo": 117,
-      "truncada": false
+      "truncada": false,
+      "importe": "15 %"
     },
     "plazo": {
       "cita": "La concesión de la subvención se realizará por resolución de la Secretaria de Estado de Economía Social, en la que se recogerá, en todo caso, el objeto, las actuaciones concretas subvencionables y el plazo máximo de ejecución, el crédito presupuestario y la cuantía, el pago y el plazo y la forma de la justificación de",

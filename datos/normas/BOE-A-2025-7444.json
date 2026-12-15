@@ -138,7 +138,8 @@
     "cuanto": {
       "cita": "Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 % de las cantidades que durante el periodo impositivo hayan sido invertidas en actuaciones de rehabilitación de viviendas para ser destinadas a su alquiler, siempre y cuando se cumplan los siguientes requisitos:",
       "parrafo": 81,
-      "truncada": false
+      "truncada": false,
+      "importe": "15 %"
     },
     "plazo": {
       "cita": "No se aplicará la reducción si no consta dicha declaración en el documento, ni tampoco cuando se presenten escrituras de rectificación que subsanen su omisión una vez vencido el plazo de un mes desde el otorgamiento de la escritura inicial.",

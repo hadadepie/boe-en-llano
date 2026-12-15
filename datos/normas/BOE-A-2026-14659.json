@@ -169,7 +169,8 @@
     "cuanto": {
       "cita": "La compensación será igual al 50% del coste del billete por un retraso superior a media hora e inferior a dos horas a la hora de llegada y del 200% del importe del billete cuando sea superior a dos horas respecto de la hora de llegada prevista, con independencia del resto de derechos que le asistan a la persona usuaria",
       "parrafo": 111,
-      "truncada": true
+      "truncada": true,
+      "importe": "50%"
     },
     "plazo": {
       "cita": "Las empresas registradas tendrán que comunicar en el plazo máximo de veinticuatro horas, a través del registro electrónico común de Cantabria, los cambios en las personas responsables a las que se refiere el artículo 7.3 y, con carácter previo a su aplicación, las variaciones que se realicen sobre los servicios que",

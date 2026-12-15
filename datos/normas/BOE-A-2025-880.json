@@ -137,7 +137,8 @@
     "cuanto": {
       "cita": "En ningún caso el importe imputado por las comisiones de gestión directa e indirectas podrá ser superior a: X % de la cuenta de posición del plan de pensiones más el 0,55 % de la inversión en instituciones de inversión colectiva cerradas y capital riesgo no pertenecientes al grupo de la gestora.",
       "parrafo": 90,
-      "truncada": false
+      "truncada": false,
+      "importe": "0,55 %"
     }
   }
 }

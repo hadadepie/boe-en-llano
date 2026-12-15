@@ -117,7 +117,8 @@
     "cuanto": {
       "cita": "Hasta millones euros",
       "parrafo": 59,
-      "truncada": false
+      "truncada": false,
+      "importe": "millones euros"
     },
     "plazo": {
       "cita": "En caso de que en el plazo de autoliquidación e ingreso del pago fraccionado no se conociera de forma definitiva la cuota líquida del periodo impositivo, su importe se estimará de forma provisional conforme a un método de cálculo fehaciente.",

@@ -125,7 +125,8 @@
     "cuanto": {
       "cita": "– Para los servicios de viajeros, por cada tren-kilómetro de diferencia, en valor absoluto, entre la capacidad adjudicada y la utilizada en un mes por tipo de línea y tipo de servicio, cuando dicha diferencia, sea superior al 2 por ciento de la capacidad adjudicada y en cuanto exceda a dicho porcentaje.",
       "parrafo": 90,
-      "truncada": false
+      "truncada": false,
+      "importe": "2 por ciento"
     }
   }
 }

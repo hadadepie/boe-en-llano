@@ -118,7 +118,8 @@
     "cuanto": {
       "cita": "El Impuesto sobre el Valor Añadido (IVA), el Impuesto General Indirecto Canario (IGCI) y el Impuesto sobre la Producción, los Servicios y la Importación de Ceuta y Melilla (IPSI) para las operaciones cuyo coste total sea de al menos 5 millones de euros (IVA, IGCI o IPSI incluido), cuando estos sean recuperables con",
       "parrafo": 35,
-      "truncada": true
+      "truncada": true,
+      "importe": "5 millones de euros"
     }
   }
 }

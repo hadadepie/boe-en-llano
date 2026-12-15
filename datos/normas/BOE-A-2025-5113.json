@@ -125,7 +125,8 @@
     "cuanto": {
       "cita": "Los propietarios o usufructuarios que arrienden viviendas que hayan estado en desuso, podrán aplicar una deducción en la cuota íntegra autonómica del 100 % del rendimiento neto reducido obtenido por dichos arrendamientos, con un máximo de 1.200 euros por contribuyente, siempre que concurran los siguientes requisitos:",
       "parrafo": 83,
-      "truncada": false
+      "truncada": false,
+      "importe": "100 %"
     },
     "plazo": {
       "cita": "No se aplicará la reducción si no consta dicha declaración en el documento, ni tampoco cuando se presenten escrituras de rectificación que subsanen su omisión una vez vencido el plazo de un mes desde el otorgamiento de la escritura inicial.",

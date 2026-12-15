@@ -169,7 +169,8 @@
     "cuanto": {
       "cita": "El importe del crédito subvencionado será, como máximo, el 80 por ciento del valor del buque.",
       "parrafo": 46,
-      "truncada": false
+      "truncada": false,
+      "importe": "80 por ciento"
     },
     "plazo": {
       "cita": "El órgano instructor formulará la propuesta de resolución, debidamente motivada, la notificará a los interesados y concederá un plazo de diez días para presentar alegaciones.",

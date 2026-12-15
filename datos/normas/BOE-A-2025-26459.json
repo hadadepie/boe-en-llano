@@ -183,7 +183,8 @@
     "cuanto": {
       "cita": "2.º Un abono de 10 viajes con un 40 % de descuento sobre el precio del billete calculado sobre la tarifa máxima admisible para el origen-destino que se haya adquirido.",
       "parrafo": 78,
-      "truncada": false
+      "truncada": false,
+      "importe": "40 %"
     },
     "plazo": {
       "cita": "En dicha declaración responsable también se hará constar que el beneficiario se compromete, desde la recepción de la cuantía total de la subvención o del anticipo, a compensar en un plazo máximo de dos meses a las entidades u operadores de transporte que realicen los descuentos efectivos por la merma de ingresos y por",

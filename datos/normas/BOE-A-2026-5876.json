@@ -148,7 +148,8 @@
     "cuanto": {
       "cita": "Si aplicada esta reducción hubiese solicitudes seleccionadas que no puedan ser beneficiarias de la ayuda por falta de crédito, pero quedase disponible un remanente de crédito no inferior a un 10 por ciento de los gastos subvencionables, podrá proponerse la concesión de la ayuda por este importe al siguiente",
       "parrafo": 18,
-      "truncada": true
+      "truncada": true,
+      "importe": "10 por ciento"
     }
   }
 }

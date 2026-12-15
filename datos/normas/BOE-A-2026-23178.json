@@ -101,7 +101,8 @@
     "cuanto": {
       "cita": "– Se remitirá la justificación de las anotaciones contables superiores a 1.000 euros IVA incluido (copia de la factura o documento acreditativo similar y justificante del pago en formato «pdf»), salvo para los gastos de envíos electorales, según se detalla en el punto 3.4 de la presente Instrucción.",
       "parrafo": 70,
-      "truncada": false
+      "truncada": false,
+      "importe": "1.000 euros"
     },
     "plazo": {
       "cita": "Considerando lo dispuesto en el artículo 133.4 de la LOREG, este adelanto deberá ingresarse en el plazo de treinta días desde la presentación ante el Tribunal de Cuentas de la contabilidad electoral, lo que debería producirse en el transcurso de cinco meses tras la celebración de las elecciones.",

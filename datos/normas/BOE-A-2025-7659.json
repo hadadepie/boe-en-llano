@@ -532,7 +532,8 @@
     "cuanto": {
       "cita": "Al menos el 45 % de las raciones de frutas y hortalizas que se oferten serán de temporada.",
       "parrafo": 60,
-      "truncada": false
+      "truncada": false,
+      "importe": "45 %"
     }
   }
 }

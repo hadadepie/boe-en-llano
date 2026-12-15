@@ -155,7 +155,8 @@
     "cuanto": {
       "cita": "– Máximo del 10% de la exposición total en riesgo divisa.",
       "parrafo": 55,
-      "truncada": false
+      "truncada": false,
+      "importe": "10%"
     }
   }
 }

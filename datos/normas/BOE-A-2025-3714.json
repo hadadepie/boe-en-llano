@@ -135,7 +135,8 @@
     "cuanto": {
       "cita": "El importe de los gastos (fijos + variables) realizados para la recuperación de la planta se considera el 45 % del precio de aseguramiento, luego el valor de la pérdida será:",
       "parrafo": 76,
-      "truncada": false
+      "truncada": false,
+      "importe": "45 %"
     }
   }
 }

@@ -147,7 +147,8 @@
     "cuanto": {
       "cita": "El importe máximo de la subvención concedida a la Universidad de Burgos será de 5.940.000 euros.",
       "parrafo": 90,
-      "truncada": false
+      "truncada": false,
+      "importe": "5.940.000 euros"
     },
     "plazo": {
       "cita": "La solicitud se deberá resolver y notificar en el plazo de tres meses desde que haya tenido entrada en el registro electrónico de la Administración competente para su tramitación.",

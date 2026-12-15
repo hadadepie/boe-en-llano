@@ -197,7 +197,8 @@
     "cuanto": {
       "cita": "La cuantía de la prestación será igual al 100 por ciento del indicador público de renta de efectos múltiples (IPREM) vigente en cada momento, salvo que la base reguladora calculada conforme al artículo 179 o al artículo 248 fuese de cuantía inferior, en cuyo caso se estará a esta.",
       "parrafo": 148,
-      "truncada": false
+      "truncada": false,
+      "importe": "100 por ciento"
     },
     "plazo": {
       "cita": "En los casos de parto prematuro y en aquellos en que, por cualquier otra causa, el neonato deba permanecer hospitalizado a continuación del parto, el periodo de suspensión podrá computarse, a instancia de la madre biológica o del otro progenitor, a partir de la fecha del alta hospitalaria.",

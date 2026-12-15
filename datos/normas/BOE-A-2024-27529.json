@@ -115,7 +115,8 @@
     "cuanto": {
       "cita": "Cuando se trate de productos objeto del Impuesto sobre las Labores del Tabaco, se deberá indicar el peso neto en kilogramos con dos decimales basados en un contenido de humedad del 14 % en peso.",
       "parrafo": 396,
-      "truncada": false
+      "truncada": false,
+      "importe": "14 %"
     },
     "plazo": {
       "cita": "En caso de que el asiento contable no se hubiera registrado dentro del plazo establecido en el artículo 5 de esta orden, el plazo de suministro se computará desde la finalización del citado plazo.",

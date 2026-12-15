@@ -158,7 +158,8 @@
     "cuanto": {
       "cita": "1.º Si la modificación implica un incremento de potencia superior al 20 % de la capacidad máxima del módulo de generación de electricidad.",
       "parrafo": 82,
-      "truncada": false
+      "truncada": false,
+      "importe": "20 %"
     },
     "plazo": {
       "cita": "El gestor de la red pertinente, en coordinación con el operador del sistema, deberá pronunciarse en el plazo de tres meses desde la recepción de la solicitud.",

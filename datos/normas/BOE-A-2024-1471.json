@@ -147,7 +147,8 @@
     "cuanto": {
       "cita": "Además de estos tipos de preguntas, se podrán utilizar también preguntas de opción múltiple, siempre que en cada una de las pruebas la puntuación asignada al total de preguntas abiertas y semiabiertas alcance como mínimo el 50 por ciento.",
       "parrafo": 45,
-      "truncada": false
+      "truncada": false,
+      "importe": "50 por ciento"
     }
   }
 }

@@ -299,7 +299,8 @@
     "cuanto": {
       "cita": "El contribuyente que, en la fecha de devengo del impuesto, tenga dos descendientes que generen a su favor el derecho a la aplicación del correspondiente mínimo por descendientes establecido por la normativa reguladora del impuesto, podrá deducir de la cuota íntegra autonómica la cantidad de 250 euros.",
       "parrafo": 101,
-      "truncada": false
+      "truncada": false,
+      "importe": "250 euros"
     },
     "plazo": {
       "cita": "A estos efectos, en el plazo de los treinta días posteriores a la finalización de los treinta y seis meses, el sujeto pasivo tendrá que presentar ante la Administración tributaria la licencia de obras y las facturas derivadas de la rehabilitación con desglose por partidas, así como la documentación justificativa del",

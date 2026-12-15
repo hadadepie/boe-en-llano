@@ -160,7 +160,8 @@
     "cuanto": {
       "cita": "Anualmente, el volumen de cada producto retirado del mercado por la organización de productores con fines diferentes de la distribución gratuita no podrá superar el 10 % de la media del volumen anual de producción comercializada de dicho producto durante los tres años anteriores.",
       "parrafo": 41,
-      "truncada": false
+      "truncada": false,
+      "importe": "10 %"
     }
   }
 }

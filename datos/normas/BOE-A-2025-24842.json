@@ -151,7 +151,8 @@
     "cuanto": {
       "cita": "En la selección de dichos parámetros habrá también que tener en cuenta que no podrán incluirse entre éstos, ni en piezómetros de referencia ni en piezómetros de control, aquellos que presenten valores por debajo del límite de cuantificación o detección con frecuencias superiores al 50 %.",
       "parrafo": 106,
-      "truncada": false
+      "truncada": false,
+      "importe": "50 %"
     }
   }
 }

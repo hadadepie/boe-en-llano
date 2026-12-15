@@ -286,7 +286,8 @@
     "cuanto": {
       "cita": "Estas podrán requerir respuestas cerradas, semiconstruidas o abiertas, siempre que en cada uno de los ejercicios la puntuación asignada al total de preguntas o tareas de respuesta abierta y semiconstruida alcance como mínimo el 70 por ciento.",
       "parrafo": 96,
-      "truncada": false
+      "truncada": false,
+      "importe": "70 por ciento"
     },
     "plazo": {
       "cita": "Este procedimiento deberá efectuarse en el plazo máximo de cinco días hábiles, contados a partir del día siguiente al de la finalización del plazo establecido para la presentación de la solicitud de revisión.",

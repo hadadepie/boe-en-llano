@@ -130,7 +130,8 @@
     "cuanto": {
       "cita": "No superarán en ningún caso el 5% del importe de la subvención.",
       "parrafo": 62,
-      "truncada": false
+      "truncada": false,
+      "importe": "5%"
     },
     "plazo": {
       "cita": "La entidad beneficiaria, tras la finalización de la ejecución, justificará en el plazo de quince días desde la finalización de las actuaciones subvencionadas, ante el órgano gestor, la aplicación de la subvención concedida, presentando la memoria de actuación justificativa del cumplimiento de las condiciones impuestas",

@@ -118,7 +118,8 @@
     "cuanto": {
       "cita": "La Agencia Tributaria no pondrá a disposición de las entidades adheridas a este procedimiento diligencias de embargo por importe inferior a tres euros.",
       "parrafo": 32,
-      "truncada": false
+      "truncada": false,
+      "importe": "tres euros"
     },
     "plazo": {
       "cita": "– Cuando se indique el «código 0010: Embargo TPV con pignoración de los derechos de crédito», la diligencia de embargo se dará por contestada con traba, debiendo la entidad adherida realizar el ingreso de las cantidades embargadas en un plazo de quince días hábiles, salvo que interponga la correspondiente tercería, en",

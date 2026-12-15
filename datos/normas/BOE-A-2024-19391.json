@@ -154,7 +154,8 @@
     "cuanto": {
       "cita": "Se considerará admisible un margen de error de hasta un 10 % del dato del peso.",
       "parrafo": 81,
-      "truncada": false
+      "truncada": false,
+      "importe": "10 %"
     }
   }
 }

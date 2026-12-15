@@ -127,7 +127,8 @@
     "cuanto": {
       "cita": "La cantidad correspondiente a cada modalidad será la resultante de aplicar un porcentaje predeterminado para cada una, que no podrá superar el 100 %, sobre la CVE.",
       "parrafo": 107,
-      "truncada": false
+      "truncada": false,
+      "importe": "100 %"
     },
     "plazo": {
       "cita": "Los efectos retributivos que se deriven de la aplicación de esta orden no tendrán carácter retroactivo, de forma que se aplicarán sobre los periodos de devengo previstos a partir de su entrada en vigor.",

@@ -99,7 +99,8 @@
     "cuanto": {
       "cita": "La emisión se compone de diez piezas: una moneda de cuatro escudos de valor facial 200 euro, un cincuentín de valor facial 50 euro, y ocho monedas de ocho reales de valor facial 10 euro, con el siguiente detalle:",
       "parrafo": 13,
-      "truncada": false
+      "truncada": false,
+      "importe": "200 euro"
     }
   }
 }

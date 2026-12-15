@@ -136,7 +136,8 @@
     "cuanto": {
       "cita": "El importe máximo de la subvención concedida a la Comunidad de Madrid será de 8.375.000,00 euros.",
       "parrafo": 70,
-      "truncada": false
+      "truncada": false,
+      "importe": "8.375.000,00 euros"
     },
     "plazo": {
       "cita": "La solicitud se deberá resolver y notificar en el plazo de tres meses desde que haya tenido entrada en el registro electrónico de la Administración competente para su tramitación.",

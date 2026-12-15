@@ -141,7 +141,8 @@
     "cuanto": {
       "cita": "Cuando la operación estuviera denominada en moneda distinta del euro, a efectos de determinar si su cuantía excede o no de 3.000 euros, el contravalor en euros deberá determinarse:",
       "parrafo": 1892,
-      "truncada": false
+      "truncada": false,
+      "importe": "3.000 euros"
     },
     "plazo": {
       "cita": "La declaración a que se refiere el párrafo anterior se ajustará al modelo de declaración que figura en el anexo VI y habrá de presentarse ante la entidad correspondiente en el plazo de un mes desde la apertura de la cuenta.",

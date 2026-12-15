@@ -158,7 +158,8 @@
     "cuanto": {
       "cita": "Las horas de estrés del sistema serán fijadas por parte del operador del sistema, y no podrán suponer más de un 10 % de las horas de un año natural.",
       "parrafo": 282,
-      "truncada": false
+      "truncada": false,
+      "importe": "10 %"
     },
     "plazo": {
       "cita": "Las subastas de capacidad principal contarán con un periodo de prestación del servicio de capacidad que se iniciará en un plazo máximo de cinco años desde la asignación del servicio tras la celebración de la subasta.",

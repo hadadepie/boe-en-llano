@@ -135,7 +135,8 @@
     "cuanto": {
       "cita": "Que el importe garantizado sea inferior a 500 euros conforme con el artículo 19.2 el citado Reglamento Delegado.",
       "parrafo": 25,
-      "truncada": false
+      "truncada": false,
+      "importe": "500 euros"
     },
     "plazo": {
       "cita": "Dentro de los sesenta días naturales siguientes a partir de la fecha de expiración del periodo de validez del certificado, en relación con la obligación de despacho a libre práctica.",

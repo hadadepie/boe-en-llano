@@ -109,7 +109,8 @@
     "cuanto": {
       "cita": "Aprobar el componente variable de la facturación mensual de los peajes aplicados en el punto de salida, Clog, del combustible gas natural a emplear a efectos de despacho en el territorio no peninsular de Baleares, con un valor de 2,27 euros/MWh.",
       "parrafo": 193,
-      "truncada": false
+      "truncada": false,
+      "importe": "2,27 euros/MWh"
     }
   }
 }

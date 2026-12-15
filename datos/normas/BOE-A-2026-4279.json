@@ -110,7 +110,8 @@
     "cuanto": {
       "cita": "Fundaciones cuyo patrimonio neto sea inferior a 120.000 euros.",
       "parrafo": 72,
-      "truncada": false
+      "truncada": false,
+      "importe": "120.000 euros"
     }
   }
 }

@@ -219,7 +219,8 @@
     "cuanto": {
       "cita": "La renta máxima del alquiler será la que se establezca para las viviendas protegidas de promoción privada de superficie equivalente incrementada en un 20 % de ese importe.",
       "parrafo": 245,
-      "truncada": false
+      "truncada": false,
+      "importe": "20 %"
     },
     "plazo": {
       "cita": "Tal petición, si fuere formulada dentro del plazo de prescripción de la acción por responsabilidad, tendrá efectos interruptivos y la respuesta que se emita por la Administración carecerá de efectos vinculantes para el solicitante.",

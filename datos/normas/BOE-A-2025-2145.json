@@ -642,7 +642,8 @@
     "cuanto": {
       "cita": "Los contribuyentes de edad igual o superior a sesenta y cinco años afectados por un grado de discapacidad igual o superior al 65 % y que precisen ayuda de terceras personas podrán deducir de la cuota íntegra autonómica el 10 % de las cantidades satisfechas a los terceros, con un límite máximo de 600 euros, siempre que:",
       "parrafo": 131,
-      "truncada": false
+      "truncada": false,
+      "importe": "65 %"
     },
     "plazo": {
       "cita": "El bien inmueble deberá estar arrendado en un plazo máximo de seis meses desde la fecha de finalización de las obras.",

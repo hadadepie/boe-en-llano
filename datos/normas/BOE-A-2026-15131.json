@@ -112,7 +112,8 @@
     "cuanto": {
       "cita": "El importe de las prestaciones parciales que AGENEX contrate con terceros no excederá del 50 por ciento de la cuantía del encargo.",
       "parrafo": 80,
-      "truncada": false
+      "truncada": false,
+      "importe": "50 por ciento"
     },
     "plazo": {
       "cita": "La resolución de concesión de las ayudas que se adopte se notificará en el plazo de diez días hábiles a partir de la fecha en que haya sido dictada mediante su publicación en la siguiente dirección de internet: www.agenex.net/es/.",

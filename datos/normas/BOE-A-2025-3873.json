@@ -506,7 +506,8 @@
     "cuanto": {
       "cita": "El diseño de las estaciones de medida contemplará que los contadores estén dimensionados para trabajar en márgenes de caudal situados entre el 60 % y el 85 % del caudal máximo del contador.",
       "parrafo": 454,
-      "truncada": false
+      "truncada": false,
+      "importe": "60 %"
     },
     "plazo": {
       "cita": "Los titulares de equipos de medida ya instalados que no cumplan las características indicadas en este apartado deberán presentar a la Secretaría de Estado de Energía, en un plazo de 6 meses desde la entrega vigor de esta orden, un plan para sustituir o adaptar sus equipos, incluyendo plazos justificados de",

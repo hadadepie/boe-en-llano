@@ -205,7 +205,8 @@
     "cuanto": {
       "cita": "Cuando el centro de datos cuente con generación renovable adicional inferior al 20 por ciento del consumo anual, la compensación será el resultado de multiplicar el valor de 25 €/MWh por la energía consumida por el centro de datos.",
       "parrafo": 173,
-      "truncada": false
+      "truncada": false,
+      "importe": "20 por ciento"
     },
     "plazo": {
       "cita": "En tales casos, el sujeto obligado lo comunicará al Ministerio para la Transformación Digital y de la Función Pública en el plazo de diez días desde que tenga conocimiento del incumplimiento y adoptará las medidas previstas en la letra c) para hacerlo cesar.",

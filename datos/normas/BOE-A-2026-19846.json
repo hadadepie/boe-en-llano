@@ -331,7 +331,8 @@
     "cuanto": {
       "cita": "En ningún caso, los periodos a reconocer sumados a los años de cotización efectiva a la Seguridad Social podrán dar lugar a la aplicación en el cálculo de la pensión de jubilación de un porcentaje superior al cien por ciento de la base reguladora.",
       "parrafo": 34,
-      "truncada": false
+      "truncada": false,
+      "importe": "cien por ciento"
     },
     "plazo": {
       "cita": "La efectividad del reconocimiento de periodos como cotizados por parte del Instituto Nacional de la Seguridad Social estará condicionada al ingreso por las personas interesadas de la cantidad que en cada caso corresponda, dentro del plazo de un mes, a contar desde el día siguiente a la notificación de su importe a las",

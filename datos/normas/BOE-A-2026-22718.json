@@ -135,7 +135,8 @@
     "cuanto": {
       "cita": "No podrá superar el 15 % del total de los costes directos subvencionados.",
       "parrafo": 108,
-      "truncada": false
+      "truncada": false,
+      "importe": "15 %"
     },
     "plazo": {
       "cita": "La entidad beneficiaria presentará su solicitud en el plazo máximo de diez días desde la entrada en vigor del presente real decreto, en el registro electrónico accesible en la sede electrónica asociada del Ministerio de Sanidad, utilizando el modelo establecido a tal fin en el anexo I. La solicitud deberá dirigirse a",

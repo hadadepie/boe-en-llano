@@ -156,7 +156,8 @@
     "cuanto": {
       "cita": "La cuantía de la prestación informada se redondeará al múltiplo de 10 euros más cercano, y se entenderá que es una cuantía en términos nominales de carácter bruto, sin considerar los efectos del régimen tributario que le resulte aplicable.",
       "parrafo": 58,
-      "truncada": false
+      "truncada": false,
+      "importe": "10 euros"
     }
   }
 }

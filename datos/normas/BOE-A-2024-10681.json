@@ -121,7 +121,8 @@
     "cuanto": {
       "cita": "Cuando la base imponible que figure en cada una de las facturas o documentos de importación a que se refiere la solicitud supere el importe de 1.000 euros con carácter general, o 250 euros cuando se trate de carburante, dicha solicitud deberá acompañarse de copia electrónica de dichas facturas o documentos de",
       "parrafo": 29,
-      "truncada": true
+      "truncada": true,
+      "importe": "1.000 euros"
     }
   }
 }

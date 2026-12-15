@@ -113,7 +113,8 @@
     "cuanto": {
       "cita": "El volumen de facturación realizada a que se refiere la infracción sea superior a 600.000 euros.",
       "parrafo": 95,
-      "truncada": false
+      "truncada": false,
+      "importe": "600.000 euros"
     },
     "plazo": {
       "cita": "Las empresas que sean sancionadas por infracciones muy graves no podrán recibir ayudas de la Administración autonómica durante el plazo de cuatro años desde que la sanción sea firme en vía administrativa o, en su caso, judicial.",

@@ -156,7 +156,8 @@
     "cuanto": {
       "cita": "La estimación del precio del gas natural en el Punto Virtual de Balance para el segundo semestre del año 2023, que es de 48,95 €/MWhPCS.",
       "parrafo": 48,
-      "truncada": false
+      "truncada": false,
+      "importe": "48,95 €/MWhPCS"
     }
   }
 }

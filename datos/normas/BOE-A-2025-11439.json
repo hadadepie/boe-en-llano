@@ -113,7 +113,8 @@
     "cuanto": {
       "cita": "La seguridad social reembolsará entre el 60 y el 90 % de los gastos con arreglo a los honorarios estándar.",
       "parrafo": 444,
-      "truncada": false
+      "truncada": false,
+      "importe": "90 %"
     },
     "plazo": {
       "cita": "Deberán enviarse al fondo de seguro médico (CPAM) en el plazo de 48 horas desde la expedición del justificante.",

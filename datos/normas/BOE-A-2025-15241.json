@@ -136,7 +136,8 @@
     "cuanto": {
       "cita": "El importe total por este concepto no deberá superar el 20 % del importe total de la subvención.",
       "parrafo": 46,
-      "truncada": false
+      "truncada": false,
+      "importe": "20 %"
     },
     "plazo": {
       "cita": "La entidad beneficiaria deberá presentar una solicitud en el plazo máximo de diez días hábiles desde dicha entrada en vigor.",

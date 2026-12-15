@@ -147,7 +147,8 @@
     "cuanto": {
       "cita": "Diligencias de embargo por un importe inferior a tres euros.",
       "parrafo": 89,
-      "truncada": false
+      "truncada": false,
+      "importe": "tres euros"
     },
     "plazo": {
       "cita": "En el caso de que en el plazo de veinte días naturales a contar desde el siguiente al que se produjo la traba fuera necesario levantar total o parcialmente alguna diligencia de embargo, la Agencia Tributaria remitirá la correspondiente orden de levantamiento a la entidad, la cual procederá a liberar la traba de la",

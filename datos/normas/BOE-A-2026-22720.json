@@ -140,7 +140,8 @@
     "cuanto": {
       "cita": "No obstante lo indicado en el párrafo anterior, no se declararán las operaciones cuando se trate de préstamos a plazo (siempre que su finalidad sea el consumo, su importe al inicio de la operación sea inferior a 1.000 euros y su plazo original sea igual o inferior a veinticuatro meses), factoring sin recurso, tarjetas",
       "parrafo": 87,
-      "truncada": true
+      "truncada": true,
+      "importe": "1.000 euros"
     },
     "plazo": {
       "cita": "Plazo máximo de presentación",

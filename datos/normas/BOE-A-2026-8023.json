@@ -189,7 +189,8 @@
     "cuanto": {
       "cita": "Un ventilador que pueda funcionar a velocidad continua variable se someterá a ensayo bien según el punto 1.1, letra b), o bien con la velocidad a un 70 % como mínimo de la velocidad máxima.",
       "parrafo": 130,
-      "truncada": false
+      "truncada": false,
+      "importe": "70 %"
     },
     "plazo": {
       "cita": "En el plazo máximo de cinco días hábiles desde la remisión de la solicitud a los grupos de trabajo correspondientes de la Conferencia Sectorial de Industria y PYME, el Ministerio de Industria y Turismo informará a la Oficina de Enlace Única sobre el resultado de la solicitud, indicando, en su caso, las autoridades de",
