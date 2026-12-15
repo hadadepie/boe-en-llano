@@ -145,6 +145,18 @@ def test_a_quien_ignora_de_aplicacion_supletoria_de_otra_norma():
     assert p1.fila_a_quien(lista, 0, {}) is None
 
 
+def test_a_quien_descarta_disposicion_que_modifica_otra_norma():
+    modifica = ("Disposición final duodécima. Modificación del Real Decreto 9/2015, de 16 de enero. "
+                "Se modifican las condiciones de aplicación de la normativa comunitaria a las explotaciones.")
+    assert p1.fila_a_quien([modifica], 0, {}) is None
+    # «condiciones de aplicación» contenía «es de aplicación» (sin límite de palabra)
+    cuerpo = "El Real Decreto 9/2015, por el que se regulan las condiciones de aplicación de la normativa, queda modificado como sigue:"
+    assert p1.fila_a_quien([cuerpo], 0, {}) is None
+    legitima = "Será de aplicación a las personas que residan en el territorio nacional."
+    a = p1.fila_a_quien([modifica, legitima], 0, {})
+    assert a["parrafo"] == 2 and a["cita"].startswith("Será de aplicación a las personas")
+
+
 def test_que_resolucion_no_repite_el_ambito():
     lista = BUTANO.splitlines()
     ini, formula = p1.inicio_dispositivo(lista)

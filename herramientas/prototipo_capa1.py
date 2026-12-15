@@ -201,7 +201,7 @@ def fila_que(lista, inicio, formula, excluir=()):
 
 # ---------- A quién ----------
 
-_DE_APLICACION = (r"(?:ser[aá]n?|resultar[aá]n?|es|son) de aplicaci[oó]n"
+_DE_APLICACION = (r"\b(?:ser[aá]n?|resultar[aá]n?|es|son) de aplicaci[oó]n"
                   r"(?!\s+(?:supletori|con car[aá]cter supletorio)"
                   r"|\s+(?:tambi[eé]n\s+)?(?:la|el|lo|los|las)\s+(?:ley|real|orden|reglamento|normativa|legislaci|texto|dispuesto|previsto))")
 _AMBITO = re.compile(
@@ -209,6 +209,11 @@ _AMBITO = re.compile(
     r"\bbeneficiari[oa]s?\s+(?:de|ser[aá]n?)\b|\bser[aá]n?\s+(?:personas\s+|entidades\s+)?beneficiari[oa]s?\b|"
     r"\bpodr[aá]n\s+(?:solicitar|ser beneficiari)|\bdestinatari[oa]s?\b", re.I)
 _TITULO_AMBITO = re.compile(r"\b(?:[aá]mbito (?:de aplicaci[oó]n|subjetivo|personal)|destinatari|beneficiari)", re.I)
+
+
+# Título de una disposición que modifica otra norma: su «condiciones de aplicación…» no es el ámbito de esta norma.
+_DISPOSICION_MODIFICA = re.compile(
+    r"^\s*Disposici[oó]n\s+(?:adicional|transitoria|derogatoria|final)\s+\S+(?:\s+\S+)?\s*\.\s*Modifica", re.I)
 
 
 def fila_a_quien(lista, inicio, norma=None):
@@ -227,7 +232,7 @@ def fila_a_quien(lista, inicio, norma=None):
     if res is None:
         for i in range(inicio, fin):
             m = _AMBITO.search(lista[i])
-            if m and not es_encabezado(lista[i]):
+            if m and not es_encabezado(lista[i]) and not _DISPOSICION_MODIFICA.match(lista[i]):
                 res = fila(lista, i, m.start())
                 break
     comp = ((norma or {}).get("competencias") or {}).get("a_quien")
@@ -514,7 +519,9 @@ def informe_md(datos):
          "- Acuerdo de la numeración con la ficha: " + (", ".join(
              f"{k}: {v['iguales']}/{v['comparadas']}" for k, v in cob["acuerdo_con_ficha"].items()) or "sin datos"), "",
          "## Cobertura (% de normas con la fila no vacía)", "",
-         "| Grupo | Normas | Qué | A quién (literal) | A quién (+ competencias) | Cuándo | Cuánto | Plazo | Las 5 | Ninguna |",
+         "Nota: «A quién (etiqueta genérica, no es cita)» sale casi siempre al 100 % porque es la clasificación ya "
+         "hecha, no una cita del texto; no es mérito de la capa 1. La medida que cuenta es «A quién (literal)».", "",
+         "| Grupo | Normas | Qué | A quién (literal) | A quién (etiqueta genérica, no es cita) | Cuándo | Cuánto | Plazo | Las 5 | Ninguna |",
          "|---|---|---|---|---|---|---|---|---|---|"]
     for nombre, c in [("**Global**", cob["global"]), *cob["por_rango"].items()]:
         L.append(f"| {nombre} | {c['normas']} | " + " | ".join(
