@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por «UNICEF» se entenderá el Fondo de las Naciones Unidas para la Infancia establecido por la Asamblea General de las Naciones Unidas mediante su resolución 57(I) de 11 de diciembre de 1946;",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo y cualquiera de sus modificaciones entrarán en vigor el día siguiente a la fecha en que se reciba la última de las notificaciones por las que las Partes se informen mutuamente del cumplimiento de sus respectivas obligaciones formales, de conformidad con sus disposiciones jurídicas internas.",
+      "parrafo": 158,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si una de las Partes no hubiera designado una persona árbitra en el plazo de treinta (30) días contados a partir del momento en que se solicitó el arbitraje, o si las dos primeras personas árbitras no convinieran en la elección de una tercera en los quince (15) días siguientes a ser nombradas, cualquiera de las Partes",
+      "parrafo": 150,
+      "truncada": true
+    }
   }
 }

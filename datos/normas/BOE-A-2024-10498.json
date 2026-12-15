@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Cuando se someta una solicitud de revisión al CAUT de la AMA, este podrá solicitar a la organización antidopaje y/o al deportista datos complementarios, incluidos estudios adicionales, tal y como se establece en el artículo 6.7, y/o podrá recabar la asistencia de otros expertos médicos o científicos si lo considera",
+      "parrafo": 156,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente anexo entró en vigor, de forma general y para España, el 1 de enero de 2023, de conformidad con lo establecido en el párrafo 3 del artículo 34 de la Convención Internacional contra el dopaje en el deporte.",
+      "parrafo": 197,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El CAUT decidirá en el menor plazo posible si acepta o deniega la solicitud, normalmente (esto es, salvo circunstancias excepcionales) en el plazo máximo de veintiún días desde la fecha en la que haya recibido una solicitud completa.",
+      "parrafo": 131,
+      "truncada": false
+    }
   }
 }
