@@ -105,7 +105,7 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 - T2 (claridad y gráficos, backlog 1d) despriorizado el 14/12/2026: al retomarlo, revisar si sus propuestas aún aplican tras la renovación de la web.
 
 ### 2b · Lectura por capas (decidida el 15/12/2026, sin IA)
-- (a) Corregir la numeración de párrafos de la maqueta: en butano, Cuándo es el párrafo 53, no el 27, porque las celdas de tabla cuentan como párrafos.
+- Hecho: maqueta (`Maqueta lectura por capas.html`, raíz, sin versionar; se ve con la config «maqueta», puerto 8011) con numeración corregida (butano, Cuándo = párrafo 53). La autora la ha visto y le gusta (15/12). Decididas las filas: Qué, Cuándo y A quién siempre; Cuánto y Plazo solo si existen; sentencias y correcciones de errores fuera por ahora. **Es lo siguiente que se retoma.** Cubierto por el prototipo: `herramientas/prototipo_capa1.py` (cobertura en `exploracion_resumen/`).
 - (b) Enseñar la maqueta a 2-3 personas (enlaza con el «después» del ticket 0).
 - (c) Si gusta, proponer en BACKLOG su integración en la ficha de `web/app.js` (diseño y textos con visto bueno de la autora; antes, ejecutar `herramientas/versionar.py` al tocar .js/.css).
 - (d) IA: experimento A/B en pausa (20 normas sin lanzar; arreglar antes la regla de reserva de `desde_cuando`).
