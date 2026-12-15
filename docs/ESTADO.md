@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 15/12/2026 (capa 1 integrada en la ficha, sin subir; capa 1 revisada, identificador BOE en la ficha subido, falta lanzar la Action; lectura por capas decidida, prototipo y experimento A/B en HISTORIAL; informe de distancia hecho y lo suelto apartado en `old/`; glosario con 6 instituciones y enlaces oficiales, subido; 2.8 reorientada; grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 15/12/2026 (tarde: capa 1 arreglada con reglas de «A quién» y «Cuándo» y medición de fallos, 22 commits sin subir; capa 1 integrada en la ficha, sin subir; capa 1 revisada, identificador BOE en la ficha subido, falta lanzar la Action; lectura por capas decidida, prototipo y experimento A/B en HISTORIAL; informe de distancia hecho y lo suelto apartado en `old/`; glosario con 6 instituciones y enlaces oficiales, subido; 2.8 reorientada; grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -109,7 +109,10 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 - (b) Enseñar la capa 1 y la maqueta a 2-3 personas (enlaza con el «después» del ticket 0). Sin verificar: móvil real, modo oscuro, lector de pantalla.
 - (c0) y (c) hechos: capa 1 integrada en la ficha (`boe/capa1.py`, campo `capa1`, bloque «Lo esencial del texto oficial»). Integrado, sin subir: 9 commits locales de esta línea.
 - Decisiones abiertas: «párrafo N» usa numeración interna que no se localiza en boe.es (propuesta: quitarlo o enlazar); el aviso sale dos veces en la ficha; 29 bloques sin fila Qué; ~40 citas cortadas por el principio sin marca; 107 citas que empiezan con marcas de lista.
-- Pendiente: lanzar la Action y subir (con visto bueno de la autora).
+- Pendiente: lanzar la Action y subir (con visto bueno de la autora). Commits locales sin subir: 22.
+- `revisor` sobre `f036a7c9` (hecho, sin fallos graves). Arreglos menores pendientes en `boe/capa1.py`: (1) `_PROPIA` ~l.236 demasiado laxa en «se aplicará de forma provisional…» y «se celebra por una duración…» (exigir «desde»/«a partir de» y «indefinida»/«de N años/meses»; añadir casos a `ajenas`); (2) «así como» deja pasar otra norma como co-sujeto (limitar a anexo/apéndice/protocolo); (3) `web/como.html:117` se queda corto: mejor «los efectos de una parte de la norma o de otra norma» (texto publicado: visto bueno de la autora).
+- Pendiente: medir si mostrar el bloque con 2 filas cuando «A quién» repite «Qué» (BOE-A-2024-20999, 2026-23668 y 2025-24722 lo pierden por eso).
+- Pendiente: enseñar la ficha real (no la maqueta) a 2-3 personas, con una selección por rango (ids de ejemplo: BOE-A-2025-26698, 2026-23666, 2026-19329, 2026-13031, 2026-3810).
 - (d) IA: experimento A/B en pausa (20 normas sin lanzar; arreglar antes la regla de reserva de `desde_cuando`).
 
 ### Hallazgos del análisis del 09/12/2026 (sin ticket)

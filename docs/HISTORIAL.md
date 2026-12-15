@@ -11,6 +11,16 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 - Coste: +2,2 MB en Git y ~1 KB por ficha. 48 normas sin XML en crudo conservan la capa antigua. `python -m boe.guardar --capa1` la recalcula en ~70 s sin descargar nada.
 - Párrafo nuevo en «Cómo se ha hecho» («Cómo se lee una ficha»), aprobado por la autora.
 
+## Hecho el 15/12/2026 (capa 1, arreglos posteriores: medición de fallos, reglas de «A quién» y «Cuándo», citas)
+
+- Medición de fallos: «Qué» repite el mismo párrafo que «A quién» en el párrafo 104 (5,7 %); «Cuándo» ajeno a la norma estimado en 1-4 %.
+- `b30f90ba` / `41c2781a`: «A quién» se descarta si repite el párrafo de «Qué»; «Cuándo» exige que el sujeto sea la propia norma. Cambian 151 normas; 28 pierden el bloque; quedan ~1.811.
+- `f036a7c9` / `b9a5536c`: regla de «Cuándo» ampliada (número tras el tipo, anexo, Acuerdo marco, «así como el anexo», «y cualquiera de sus modificaciones», incisos de tratados). 4 normas recuperan el bloque. BOE-A-2025-3416 no se acepta.
+- `5853b0f7`: toda cita recortada lleva «[…]»; el importe de «Cuánto» solo sale si cabe en la cita (2 normas).
+- Comprobación en móvil emulado (375 px), modo claro y oscuro: contraste ≥6,9, sin desbordes, ficha sin bloque bien.
+- Párrafo de «Cómo se ha hecho» ampliado con las dos reglas nuevas (aprobado por la autora).
+- La maqueta («Maqueta lectura por capas.html») ya no es fiel a la ficha real: para enseñar, usar la ficha real.
+
 ## Hecho el 15/12/2026 (capa 1, segunda parte): revisión de «A quién», cadenas de normas e identificador en la ficha
 
 - Revisados a mano los 25 ejemplos de `exploracion_resumen/capa1_cobertura_2026-12-15.md`: «A quién» literal traía cita en 10 y solo 3 valían (7 engañosas: exclusiones, otras materias). Qué y Cuándo casi siempre bien; Cuánto/Plazo fallan al coger preámbulos, convenios modelo y cortes en «S.M.E., SA».
