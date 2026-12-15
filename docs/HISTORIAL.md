@@ -3,6 +3,14 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 15/12/2026 (capa 1, segunda parte): revisión de «A quién», cadenas de normas e identificador en la ficha
+
+- Revisados a mano los 25 ejemplos de `exploracion_resumen/capa1_cobertura_2026-12-15.md`: «A quién» literal traía cita en 10 y solo 3 valían (7 engañosas: exclusiones, otras materias). Qué y Cuándo casi siempre bien; Cuánto/Plazo fallan al coger preámbulos, convenios modelo y cortes en «S.M.E., SA».
+- Causa de «A quién»: pocas normas dicen el destinatario en una frase; solo el camino del encabezado («Ámbito de aplicación», «Entidad beneficiaria») es fiable (~31 % de normas lo tienen). Arreglado (`b9e8a506`): se descartan «Disposición … Modificación del…» y `_DE_APLICACION` lleva `\b` (cobertura literal 52,7 → 52,2 %); la columna del 100 % se rotula «etiqueta genérica, no es cita».
+- Cadenas con `cambia`: 1.664 normas, 5.224 relaciones, solo 507 internas; 353 normas con cadena de 1+ eslabones (248/60/45 con 1/2/3+). Faltan 2.940 títulos (≈49 min de descarga); la caché consolidada solo da etiqueta corta a ~450. En 663 normas el titular ya nombra lo que cambia. Decidido dejarlo (script de prueba `herramientas/prueba_etiquetas_cambia.py`, sin versionar).
+- Ficha: identificador BOE enlazado con botón «Copiar» junto al enlace al texto oficial (`2433cfbc`, `5a74c5a0`; subidos a GitHub como `85f13e20`, `5f32a7c5`). Probado con clic real; el respaldo de copia ya no usa estilo en línea (CSP `style-src 'self'`).
+- Subido solo lo de la ficha; prototipo, experimento, tests y docs siguen solo en local (9 commits).
+
 ## Hecho el 15/12/2026 (lectura por capas): estrategias para resumir, experimento A/B y prototipo
 
 - Estrategias para que un modelo pequeño resuma mejor: el proyecto ya tenía esquema JSON, citas copiadas por el programa y verificador de cifras. Con gemma3, 0/5 por «desde_cuando» (3) y números ausentes (2).
