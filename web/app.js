@@ -1524,7 +1524,9 @@ async function copiarTexto(texto) {
   try {
     if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(texto); return true; }
   } catch (e) { /* se prueba el respaldo */ }
-  const t = el("textarea", { readonly: "", "aria-hidden": "true", style: "position:fixed;opacity:0" });
+  const t = el("textarea", { readonly: "", "aria-hidden": "true" });
+  t.style.position = "fixed"; // por CSSOM: el atributo style en línea lo bloquea la política de seguridad (style-src 'self')
+  t.style.opacity = "0";
   t.value = texto;
   document.body.appendChild(t);
   t.select();
