@@ -153,8 +153,38 @@ def test_a_quien_descarta_disposicion_que_modifica_otra_norma():
     cuerpo = "El Real Decreto 9/2015, por el que se regulan las condiciones de aplicación de la normativa, queda modificado como sigue:"
     assert p1.fila_a_quien([cuerpo], 0, {}) is None
     legitima = "Será de aplicación a las personas que residan en el territorio nacional."
-    a = p1.fila_a_quien([modifica, legitima], 0, {})
+    assert p1.fila_a_quien([modifica, legitima], 0, {}) is None  # sin encabezado de ámbito, no hay «A quién»
+    a = p1.fila_a_quien(["Artículo 2. Ámbito de aplicación.", legitima], 0, {})
     assert a["parrafo"] == 2 and a["cita"].startswith("Será de aplicación a las personas")
+
+
+def test_a_quien_descarta_otro_encabezado_y_citas_que_acaban_en_dos_puntos():
+    enc = "Artículo 2. Ámbito de aplicación."
+    assert p1.fila_a_quien([enc, "Artículo 3. Requisitos de las personas solicitantes y su forma de acreditarlos"], 0, {}) is None
+    assert p1.fila_a_quien([enc, "Podrán solicitar la ayuda las personas que cumplan los siguientes requisitos:"], 0, {}) is None
+
+
+def test_citas_que_empiezan_en_minuscula_se_descartan():
+    assert p1.fila(["que contengan mezclas con un 0,1 % de cadmio en peso total."], 0, 0) is None
+    assert p1.fila(["Se destinan 3 millones de euros a esta línea de ayudas."], 0, 0)["parrafo"] == 1
+
+
+def test_frases_no_corta_en_siglas_con_puntos():
+    p = "Renfe Viajeros S.M.E. SA aplicará un descuento. Otra frase. La empresa S.A. Gamma firma."
+    assert [p[a:b].strip() for a, b in p1.frases(p)] == [
+        "Renfe Viajeros S.M.E. SA aplicará un descuento.", "Otra frase.", "La empresa S.A. Gamma firma."]
+
+
+def test_cuanto_y_plazo_ignoran_preambulo_y_anexo_modelo():
+    lista = ["PREÁMBULO", "Según datos de la empresa, la limpieza costó 11,6 millones de euros en 2023 y requiere plazo de diez días.",
+             "Artículo 1. Objeto.", "Esta ley regula las sanciones aplicables a la conducta descrita en la norma.",
+             "ANEXO I", "Modelo de convenio",
+             "La aportación será de 5.000 euros y se abonará en el plazo de diez días desde la firma."]
+    ini, _ = p1.inicio_dispositivo(lista)
+    assert p1.inicio_cuanto_plazo(lista, ini) == 2
+    modelo = p1.parrafos_modelo(lista)
+    assert modelo == {4, 5, 6}
+    assert p1.fila_cuanto(lista, 2, modelo) is None and p1.fila_plazo(lista, 2, None, modelo) is None
 
 
 def test_que_resolucion_no_repite_el_ambito():

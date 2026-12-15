@@ -104,7 +104,9 @@ def inicio_dispositivo(lista):
 # ---------- Citas: siempre un trozo literal de un párrafo ----------
 
 _ABREV = {"art", "arts", "núm", "núms", "apdo", "apdos", "ap", "sr", "sra", "srs", "excmo", "excma",
-          "ilmo", "ilma", "dña", "cts", "aprox", "pág", "págs", "ej", "etc", "vid", "cfr", "dª"}
+          "ilmo", "ilma", "dña", "cts", "aprox", "pág", "págs", "ej", "etc", "vid", "cfr", "dª",
+          "sa", "sl", "slu", "sau", "sme", "sres", "excmos", "avda", "pza", "admón", "cía", "tel", "dr", "dra"}
+_SIGLAS = re.compile(r"(?:[a-zñ]\.)+[a-zñ]?")  # «s.a», «s.m.e», «u.t.e»: siglas con puntos
 _CORTE_FRASE = re.compile(r"\.\s+(?=[A-ZÁÉÍÓÚÑ«\"(¿])")
 _ENUMERADOR = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[a-z]\))\s+")
 
@@ -115,7 +117,7 @@ def frases(p):
     for m in _CORTE_FRASE.finditer(p):
         previo = re.search(r"[\wáéíóúñº.ª]+$", p[:m.start()])
         tok = previo.group(0).lower() if previo else ""
-        if re.fullmatch(r"[\d.]+|[a-z]", tok) or tok in _ABREV:
+        if re.fullmatch(r"[\d.]+|[a-z]", tok) or tok in _ABREV or _SIGLAS.fullmatch(tok):
             continue
         cortes.append(m.end())
     cortes.append(len(p) + 1)
@@ -146,6 +148,10 @@ def cita_en(p, pos, cap=CAP_CITA):
         if b < fin and not p[b].isspace():
             ant = p.rfind(" ", a, b)
             b = ant if ant > pos else b
+        if a > ini:  # corte a mitad de frase: no empezar por el resto de unas siglas («SA, a través del…»)
+            resto = re.match(r"[A-ZÁÉÍÓÚÑ.]{1,6},\s+", p[a:b])
+            if resto and a + resto.end() <= pos:
+                a += resto.end()
         ini, fin = a, b
     return p[ini:fin].strip(), truncada
 
@@ -153,6 +159,8 @@ def cita_en(p, pos, cap=CAP_CITA):
 def fila(lista, indice, pos, **extra):
     """Fila con cita literal del párrafo `indice` (0-based) en la posición `pos`; parrafo es 1-based."""
     cita, truncada = cita_en(lista[indice], pos)
+    if not cita or cita[0].islower():
+        return None  # una cita que empieza en minúscula es un trozo de frase: no se enseña
     return {"cita": cita, "parrafo": indice + 1, "truncada": truncada, **extra}
 
 
@@ -174,12 +182,16 @@ def fila_que(lista, inicio, formula, excluir=()):
         if _TITULO_OBJETO.match(lista[i]) and len(lista[i]) <= 120:
             for j in range(i + 1, min(i + 3, fin)):
                 if len(lista[j]) >= 30 and not es_encabezado(lista[j]):
-                    return fila(lista, j, 0)
+                    r = fila(lista, j, 0)
+                    if r:
+                        return r
     # 2. «tiene por objeto…», «objeto de esta ley»
     for i in range(inicio, fin):
         m = _OBJETO_FUERTE.search(lista[i])
         if m:
-            return fila(lista, i, m.start())
+            r = fila(lista, i, m.start())
+            if r:
+                return r
     # 3. Resoluciones y órdenes: primer párrafo con contenido tras «resuelve:» / «dispongo:»
     if formula:
         en_ambito = False
@@ -189,13 +201,17 @@ def fila_que(lista, inicio, formula, excluir=()):
             # Se salta lo que ya es «A quién» (ámbito de aplicación): no repetir la misma idea en dos filas.
             elif (not en_ambito and i + 1 not in excluir and es_sustancial(lista[i])
                   and not _AMBITO.search(lista[i]) and not _VERBAL_VIGOR.search(lista[i])):
-                return fila(lista, i, 0)
+                r = fila(lista, i, 0)
+                if r:
+                    return r
         return None
     # 4. Verbo dispositivo en la parte que manda
     for i in range(inicio, fin):
         m = _OBJETO_DEBIL.search(lista[i])
         if m and len(lista[i]) >= 40:
-            return fila(lista, i, m.start())
+            r = fila(lista, i, m.start())
+            if r:
+                return r
     return None
 
 
@@ -217,23 +233,22 @@ _DISPOSICION_MODIFICA = re.compile(
 
 
 def fila_a_quien(lista, inicio, norma=None):
+    """Solo con encabezado de ámbito/beneficiarios («Ámbito de aplicación», «Entidad beneficiaria»): el párrafo
+    que sigue, si es una frase completa. Las frases sueltas tipo «será de aplicación» sacaban exclusiones y
+    otras materias, y los títulos o citas que acaban en «:» no dicen a quién."""
     fin = len(lista)
     res = None
-    # 1. Párrafo que sigue a un encabezado «Ámbito de aplicación» / «Beneficiarios»
     for i in range(inicio, fin - 1):
         if es_encabezado(lista[i]) and _TITULO_AMBITO.search(lista[i]):
             for j in range(i + 1, min(i + 3, fin)):
-                if len(lista[j]) >= 30 and not es_encabezado(lista[j]):
-                    res = fila(lista, j, 0)
+                p = lista[j]
+                if len(p) < 30 or es_encabezado(p) or _ENCABEZADO.match(p) and len(p) <= 100:
+                    continue  # otro encabezado, no el contenido
+                r = fila(lista, j, 0)
+                if r and not r["cita"].rstrip().endswith(":"):
+                    res = r
                     break
             if res:
-                break
-    # 2. Frase con «será de aplicación», «se aplicará a», «beneficiaria…»
-    if res is None:
-        for i in range(inicio, fin):
-            m = _AMBITO.search(lista[i])
-            if m and not es_encabezado(lista[i]) and not _DISPOSICION_MODIFICA.match(lista[i]):
-                res = fila(lista, i, m.start())
                 break
     comp = ((norma or {}).get("competencias") or {}).get("a_quien")
     if comp and comp.get("texto"):
@@ -266,7 +281,9 @@ def fila_cuando(lista, inicio):
         for a, b in frases(p):
             m = _VERBAL_VIGOR.search(p, a, b)
             if m and _SE_REFIERE_A_SI.search(p[a:m.start()]):
-                return fila(lista, i, m.start())
+                r = fila(lista, i, m.start())
+                if r:
+                    return r
     return None
 
 
@@ -311,13 +328,17 @@ def importes(p):
     return sorted(res)
 
 
-def fila_cuanto(lista, inicio):
-    """Primer importe literal de la parte que manda (el preámbulo cuenta cifras de contexto, no de la norma)."""
+def fila_cuanto(lista, inicio, excluir=()):
+    """Primer importe literal de la parte que manda (el preámbulo cuenta cifras de contexto, no de la norma).
+
+    `excluir`: índices (0-based) de párrafos que no cuentan (convenios modelo)."""
     for i in range(inicio, len(lista)):
-        imp = importes(lista[i])
+        imp = importes(lista[i]) if i not in excluir else None
         if imp:
             ini, fin = imp[0]
-            return fila(lista, i, ini, importe=lista[i][ini:fin])
+            r = fila(lista, i, ini, importe=lista[i][ini:fin])
+            if r:
+                return r
     return None
 
 
@@ -334,15 +355,45 @@ _PLAZO_DEBIL = re.compile(
 _RECURSO = re.compile(r"\brecurso\s+(?:de alzada|contencioso|potestativo|de reposici|de revisi)|\binterponer", re.I)
 
 
-def fila_plazo(lista, inicio, cuando=None):
+def fila_plazo(lista, inicio, cuando=None, excluir=()):
     for regex, tipo in ((_PLAZO_FUERTE, "plazo"), (_PLAZO_DEBIL, "a_partir_de")):
         for i in range(inicio, len(lista)):  # solo la parte que manda
             if tipo == "a_partir_de" and cuando and cuando["parrafo"] == i + 1:
                 continue  # ya es la fila Cuándo
-            m = None if _RECURSO.search(lista[i]) else regex.search(lista[i])
+            m = None if i in excluir or _RECURSO.search(lista[i]) else regex.search(lista[i])
             if m:
-                return fila(lista, i, m.start(), tipo=tipo)
+                r = fila(lista, i, m.start(), tipo=tipo)
+                if r:
+                    return r
     return None
+
+
+# ---------- Preámbulo y convenios modelo (no cuentan en Cuánto y Plazo) ----------
+
+_ARRANQUE_ARTICULADO = re.compile(r"^(Art[ií]culo|Disposici[oó]n|T[IÍ]TULO|CAP[IÍ]TULO|Primero|Art\.)\b", re.I)
+_ANEXO = re.compile(r"^ANEXO\b", re.I)
+_MODELO = re.compile(r"\bmodelo\b|\bconvenio (?:tipo|marco|modelo)\b|\bconvenio\b.{0,40}\btipo\b", re.I)
+
+
+def inicio_cuanto_plazo(lista, inicio):
+    """Dónde empieza lo que cuenta para Cuánto y Plazo: sin fórmula «resuelve:»/«dispongo» que marque el fin
+    del preámbulo (inicio 0), se empieza en el primer artículo/disposición/título, no en la exposición de motivos."""
+    if inicio == 0:
+        for i, p in enumerate(lista):
+            if len(p) <= 140 and _ARRANQUE_ARTICULADO.match(p):
+                return i
+    return inicio
+
+
+def parrafos_modelo(lista):
+    """Índices (0-based) de los párrafos de un anexo que es un modelo (de convenio, solicitud...): texto tipo, no la norma."""
+    excl, dentro = set(), False
+    for i, p in enumerate(lista):
+        if _ANEXO.match(p) and len(p) <= 160:
+            dentro = any(_MODELO.search(q) and len(q) <= 200 for q in lista[i:i + 3])
+        if dentro:
+            excl.add(i)
+    return excl
 
 
 # ---------- Norma entera ----------
@@ -354,12 +405,13 @@ def extraer(norma, texto):
     a_quien = fila_a_quien(lista, inicio, norma)
     excluir = {a_quien["parrafo"]} if a_quien and "parrafo" in a_quien else set()
     cuando = fila_cuando(lista, inicio)
+    ini_cp, modelo = inicio_cuanto_plazo(lista, inicio), parrafos_modelo(lista)
     return {
         "que": fila_que(lista, inicio, formula, excluir),
         "a_quien": a_quien,
         "cuando": cuando,
-        "cuanto": fila_cuanto(lista, inicio),
-        "plazo": fila_plazo(lista, inicio, cuando),
+        "cuanto": fila_cuanto(lista, ini_cp, modelo),
+        "plazo": fila_plazo(lista, ini_cp, cuando, modelo),
     }
 
 
