@@ -85,9 +85,8 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AAAA-MM-DD`; 13/12 frente a 08/12: -16 % de caché leída y -40 % de salida con los mismos mensajes; el 05/12, con Opus de principal, triplicaba el coste por mensaje; carga fija ~76K); 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
-### 0 · Decidir la promesa del proyecto (de `Informe distancia y diagnostico 15-12-2026.md`) — antes que la 2.8
-- Las 3.892 fichas están «pendientes» (0 resúmenes); 3.307 tienen titular en llano por reglas. README y portada prometen «explicar en lenguaje sencillo»; solo `como.html:211` lo reconoce.
-- Decide la autora: (a) ajustar README y portada a «clasificación y titular en llano», o (b) invertir en resúmenes con IA experimental (caro: avisar antes de lanzar Ollama).
+### 0 · Promesa del proyecto: decidida el 15/12/2026 (opción a)
+- Decidido: README y portada prometen «clasificación y titular en llano» (commit `3fed7425`: `README:4`, `web/index.html:10`, `:19` y `:118`). Los resúmenes con IA quedan como experimentales; hoy no hay ninguno (las 3.892 fichas siguen «pendientes»).
 - Después: congelar alcance unas semanas, tabla mantener/pausar/recortar por área, enseñar la web a 2-3 personas y cerrar 4 puntos de neutralidad (`dinero.js:18` sin cita en la frase; cifras sin enlace en `como.html:130`, `guia.html:225` y `:419`; enfoque de las alertas T10).
 
 ### 1 · Correcciones de datos y textos — sin dependencias

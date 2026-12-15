@@ -8,6 +8,7 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 - Revisión pedida por la autora para tomar distancia: alcance frente al origen, cabos sueltos, neutralidad y web. Informe en `Informe distancia y diagnostico 15-12-2026.md` (raíz, sin versionar), con lectura de código y la portada comprobada en el navegador.
 - Resultado: el proyecto creció de 8 a 39 módulos en 3 semanas; sin pérdida de neutralidad (4 puntos a revisar); las 3.892 fichas no tienen resumen (3.307 con titular en llano por reglas): la promesa original está a medias. Ticket 0 en ESTADO.
 - Lo sin versionar suelto se movió a `old/`; la suite de `test_etiquetas.py` sigue pasando. Sin cambios en código ni en la web.
+- Decisión de la autora (15/12/2026): la promesa del proyecto pasa a la opción (a), «clasificación y titular en llano» (commit `3fed7425`: README y portada). Los resúmenes con IA, si llegan, serán experimentales; hoy no hay ninguno. Ticket 0 cerrado en `docs/ESTADO.md`.
 
 ## Hecho el 14-15/12/2026 (cierre): T2 despriorizado, 2.8 confirmada y reorientada, glosario de actores y estado del arte
 
