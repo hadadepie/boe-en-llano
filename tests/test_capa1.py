@@ -177,6 +177,18 @@ def test_a_quien_que_repite_el_parrafo_de_que_se_descarta():
     assert "a_quien" not in c and "que" in c
 
 
+def test_a_quien_repetido_sin_clasificacion_queda_vacio():
+    # Rama de extraer(): «A quién» repite «Qué» y no hay clasificación que conservar -> None (no una fila con cita).
+    texto = "\n".join([
+        RELLENO,
+        "Artículo 1. Objeto y ámbito de aplicación.",
+        "Este real decreto tiene por objeto regular la concesión directa de una subvención a una fundación.",
+        "Disposición final única. Entrada en vigor.",
+        "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+    ])
+    assert capa1.extraer(None, texto)["a_quien"] is None
+
+
 def test_a_quien_que_no_repite_a_que_se_conserva():
     assert "a_quien" in capa1.capa1({}, DECRETO)
 
@@ -193,6 +205,9 @@ def test_cuando_solo_si_el_sujeto_es_la_propia_norma():
         ("7.\u2003El presente Acuerdo y cualquiera de sus modificaciones ", "entrarán en vigor"),
         ("El presente acuerdo se celebra por una duración indefinida y ", "entrará en vigor"),
         ("El presente Acuerdo se aplicará de forma provisional desde la fecha en que las Partes firmen la presente carta, y ", "entrará en vigor"),
+        ("La presente reforma del Reglamento del Senado ", "entrará en vigor"), ("La presente modificación de Estatutos ", "entrará en vigor"),
+        ("El presente Estatuto del Personal de las Cortes Generales ", "entrará en vigor"),
+        ("La presente Acta ", "entró en vigor"), ("El presente compromiso ", "entrará en vigor"),
     ]
     ajenas = [
         ("La resolución ", "surtirá efectos"),  # la de un caso concreto, no la propia norma
@@ -206,6 +221,10 @@ def test_cuando_solo_si_el_sujeto_es_la_propia_norma():
         ("Las modificaciones del presente acuerdo, que ", "entrarán en vigor"),
         ("Los Reglamentos, así como sus modificaciones, ", "entrarán en vigor"),
         ("Este real decreto, así como lo dispuesto en el anexo de la orden, ", "entrará en vigor"),
+        ("Lo dispuesto en el artículo 5 ", "entrará en vigor"),
+        ("Esta modificación de la ley 5/2020 ", "entrará en vigor"),
+        ("Esta reforma del Estatuto de Autonomía de Aragón ", "entrará en vigor"),
+        ("Esta modificación del real decreto 12/2021 ", "entrará en vigor"),
     ]
     assert all(capa1.sujeto_propio(p, v) for p, v in propias)
     assert not any(capa1.sujeto_propio(p, v) for p, v in ajenas)
