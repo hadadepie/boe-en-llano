@@ -20,6 +20,10 @@ empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFER
 - Comprobación en móvil emulado (375 px), modo claro y oscuro: contraste ≥6,9, sin desbordes, ficha sin bloque bien.
 - Párrafo de «Cómo se ha hecho» ampliado con las dos reglas nuevas (aprobado por la autora).
 - La maqueta («Maqueta lectura por capas.html») ya no es fiel a la ficha real: para enseñar, usar la ficha real.
+- `ce4ec3b1` / `0c884e43`: «Cuánto» descarta el valor facial de monedas, billetes y piezas y los porcentajes de aleación (BOE-A-2023-18840 ya no muestra «2 euros»). Cambian 45 normas (13 pierden la fila, 32 cambian de importe). Efecto lateral: 24 órdenes de monedas pasan a «cuatro por ciento»; «60 y 90 %» sanitario pasa a «76 225 euros» en 3 normas.
+- `fa6d2a18`: «esta reforma/modificación» solo es sujeto propio si es del reglamento o de estatutos; se probó quitar anexo/carta/acta/compromiso de `_TIPO` y 4 normas legítimas perdían el bloque, así que se dejaron. Datos sin cambios.
+- `501916de` y `fac2fb64`: `como.html` dice «entrada en vigor o de los efectos de la propia norma»; línea nueva en «Correcciones» (15/12). Decidido: el bloque se deja con 3 filas.
+- Subida el 15/12: 24 commits a `main` (`273c0395`). Los 4 del experimento de resumen se reordenaron al final, no se subieron y quedaron en la rama local `experimento-resumen`; la sección del experimento A/B cita hashes antiguos y un fichero que no está en GitHub: pendiente de su visto bueno.
 
 ## Hecho el 15/12/2026 (capa 1, segunda parte): revisión de «A quién», cadenas de normas e identificador en la ficha
 
