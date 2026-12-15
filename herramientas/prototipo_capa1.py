@@ -128,8 +128,9 @@ def cita_en(p, pos, cap=CAP_CITA):
     Si pasa de `cap` caracteres se toma un tramo, cortado en espacios, que contiene `pos`."""
     tramos = frases(p)
     k = next((k for k, (a, b) in enumerate(tramos) if a <= pos < b or pos == b), 0)
-    if k + 1 < len(tramos) and es_encabezado(p[tramos[k][0]:tramos[k][1]].strip()):
-        k += 1  # «Artículo único.» no dice nada: la frase siguiente del mismo párrafo
+    while k + 1 < len(tramos) and (es_encabezado(p[tramos[k][0]:tramos[k][1]].strip())
+                                   or len(p[tramos[k][0]:tramos[k][1]].strip()) < 15):
+        k += 1  # «Artículo único.», «Uno.» no dicen nada: la frase siguiente del mismo párrafo
     ini, fin = tramos[k] if tramos else (0, len(p))
     m = _ENUMERADOR.match(p[ini:fin])
     if m:
@@ -165,7 +166,8 @@ _TITULO_OBJETO = re.compile(r"^Art[ií]culo (?:1|[uú]nico|primero)\b.*\b(?:obje
 
 
 def fila_que(lista, inicio, formula, excluir=()):
-    lista = [("" if p.startswith("«") else p) for p in lista]  # lo entrecomillado es texto de otra norma
+    # Lo entrecomillado es texto de otra norma; y «entrará/entró en vigor» es la fila Cuándo, no el objeto.
+    lista = [("" if p.startswith("«") or _VERBAL_VIGOR.search(p) else p) for p in lista]
     fin = len(lista)
     # 1. Párrafo que sigue a «Artículo 1. Objeto.» / «Artículo único. Objeto.»
     for i in range(inicio, fin - 1):
@@ -238,7 +240,7 @@ def fila_a_quien(lista, inicio, norma=None):
 
 # ---------- Cuándo ----------
 
-_VERBAL_VIGOR = re.compile(r"\b(?:entra(?:r[aá])?n?\s+en\s+vigor|surtir[aá]n?\s+efectos|producir[aá]n?\s+efectos)\b", re.I)
+_VERBAL_VIGOR = re.compile(r"\b(?:entra(?:r[aá])?n?\s+en\s+vigor|entr[oó]\s+en\s+vigor|surtir[aá]n?\s+efectos|producir[aá]n?\s+efectos)\b", re.I)
 # El sujeto es la propia norma: «esta/este/presente …» a menos de 60 caracteres del verbo, o «la ley / el real
 # decreto…» justo antes del verbo (así «La Orden IET/389/2015 … producirá efectos» no cuenta).
 _SE_REFIERE_A_SI = re.compile(
@@ -305,13 +307,12 @@ def importes(p):
 
 
 def fila_cuanto(lista, inicio):
-    """Primer importe literal de la parte que manda (si no hay ninguno, el del preámbulo, marcado)."""
-    for zona, rango in (("dispositivo", range(inicio, len(lista))), ("preambulo", range(0, inicio))):
-        for i in rango:
-            imp = importes(lista[i])
-            if imp:
-                ini, fin = imp[0]
-                return fila(lista, i, ini, importe=lista[i][ini:fin], zona=zona)
+    """Primer importe literal de la parte que manda (el preámbulo cuenta cifras de contexto, no de la norma)."""
+    for i in range(inicio, len(lista)):
+        imp = importes(lista[i])
+        if imp:
+            ini, fin = imp[0]
+            return fila(lista, i, ini, importe=lista[i][ini:fin])
     return None
 
 
@@ -330,13 +331,12 @@ _RECURSO = re.compile(r"\brecurso\s+(?:de alzada|contencioso|potestativo|de repo
 
 def fila_plazo(lista, inicio, cuando=None):
     for regex, tipo in ((_PLAZO_FUERTE, "plazo"), (_PLAZO_DEBIL, "a_partir_de")):
-        for zona, rango in (("dispositivo", range(inicio, len(lista))), ("preambulo", range(0, inicio))):
-            for i in rango:
-                if tipo == "a_partir_de" and cuando and cuando["parrafo"] == i + 1:
-                    continue  # ya es la fila Cuándo
-                m = None if _RECURSO.search(lista[i]) else regex.search(lista[i])
-                if m:
-                    return fila(lista, i, m.start(), tipo=tipo, zona=zona)
+        for i in range(inicio, len(lista)):  # solo la parte que manda
+            if tipo == "a_partir_de" and cuando and cuando["parrafo"] == i + 1:
+                continue  # ya es la fila Cuándo
+            m = None if _RECURSO.search(lista[i]) else regex.search(lista[i])
+            if m:
+                return fila(lista, i, m.start(), tipo=tipo)
     return None
 
 
@@ -445,11 +445,14 @@ def _acuerdo(norma, filas):
 def _cuenta(items):
     """% de normas con cada fila (y combinaciones) sobre las que tienen texto suficiente."""
     n = len(items)
-    cont = {c: sum(1 for r in items if r["filas"].get(c)) for c in FILAS}
-    cont["a_quien_literal"] = sum(1 for r in items if (r["filas"].get("a_quien") or {}).get("cita"))
-    cont["a_quien_o_competencias"] = cont["a_quien"]
-    cont["las_cinco"] = sum(1 for r in items if all(r["filas"].get(c) for c in FILAS))
-    cont["ninguna"] = sum(1 for r in items if not any(r["filas"].get(c) for c in FILAS))
+    # Una fila cuenta solo si lleva cita literal: lo «clasificado» de A quién (competencias) va aparte.
+    def con_cita(r, c):
+        return bool((r["filas"].get(c) or {}).get("cita"))
+    cont = {c: sum(1 for r in items if con_cita(r, c)) for c in FILAS}
+    cont["a_quien_literal"] = cont["a_quien"]
+    cont["a_quien_o_competencias"] = sum(1 for r in items if r["filas"].get("a_quien"))
+    cont["las_cinco"] = sum(1 for r in items if all(con_cita(r, c) for c in FILAS))
+    cont["ninguna"] = sum(1 for r in items if not any(con_cita(r, c) for c in FILAS))
     return {"normas": n, **{k: {"n": v, "pct": round(100 * v / n, 1) if n else 0.0} for k, v in cont.items()}}
 
 

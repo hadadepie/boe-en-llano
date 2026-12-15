@@ -45,8 +45,28 @@ def test_cuanto_cts_euro_kg_con_kg_en_mayusculas():
     lista = BUTANO.splitlines()
     ini, _ = p1.inicio_dispositivo(lista)
     f = p1.fila_cuanto(lista, ini)
-    assert f["importe"] == "127,7838 cts.€/kg" and f["parrafo"] == 7 and f["zona"] == "dispositivo"
+    assert f["importe"] == "127,7838 cts.€/kg" and f["parrafo"] == 7
     assert [lista[7][a:b] for a, b in p1.importes(lista[7])] == ["60,8099 cts.€/Kg"]
+
+
+def test_cuanto_y_plazo_solo_en_la_parte_que_manda():
+    lista = ["Según datos, la limpieza costó 11,6 millones de euros en 2023, en el plazo de un año.",
+             "En su virtud, dispongo:", "Artículo único. Se aprueba el programa sin más cifras que explicar aquí."]
+    ini, _ = p1.inicio_dispositivo(lista)
+    assert ini == 1 and p1.fila_cuanto(lista, ini) is None and p1.fila_plazo(lista, ini) is None
+
+
+def test_entro_en_vigor_es_cuando_y_no_que():
+    lista = ["El presente Acuerdo entró en vigor el 24 de enero de 2024, fecha de la última de sus firmas.",
+             "Ha resuelto lo siguiente:"]
+    assert p1.fila_cuando(lista, 0)["parrafo"] == 1
+    assert p1.fila_que(["Ha resuelto lo siguiente:", lista[0]], 0, True) is None
+
+
+def test_ninguna_y_las_cinco_solo_cuentan_citas_literales():
+    solo_clasificado = {"filas": {"a_quien": {"clasificado": {"texto": "x"}}}}
+    c = p1._cuenta([solo_clasificado])
+    assert c["ninguna"]["n"] == 1 and c["a_quien_literal"]["n"] == 0 and c["a_quien_o_competencias"]["n"] == 1
 
 
 def test_cuanto_descarta_anios_normas_y_articulos():
@@ -136,6 +156,11 @@ def test_frases_no_corta_en_enumeradores_ni_abreviaturas():
     p = "1. Esta resolución se aplicará según el art. 4 y el núm. 5 del anexo. Otra frase distinta."
     assert [p[a:b].strip() for a, b in p1.frases(p)] == [
         "1. Esta resolución se aplicará según el art. 4 y el núm. 5 del anexo.", "Otra frase distinta."]
+
+
+def test_cita_salta_encabezados_y_numerales_sueltos():
+    assert p1.cita_en("Uno. Se modifica el artículo 5 de la ley en los términos siguientes.", 0)[0].startswith("Se modifica el artículo 5")
+    assert p1.cita_en("Artículo único. Se aprueba el reglamento adjunto a esta orden ministerial.", 0)[0].startswith("Se aprueba")
 
 
 def test_cita_recortada_sigue_siendo_literal():
