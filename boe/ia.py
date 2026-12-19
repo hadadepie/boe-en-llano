@@ -125,7 +125,7 @@ def clasificar_con_ia(cliente, norma, texto, temas, impactos):
         f"tema debe ser exactamente uno de: {json.dumps(temas, ensure_ascii=False)}. "
         f"impacto debe ser exactamente uno de: {json.dumps(impactos, ensure_ascii=False)}. "
         "Directo = cambia algo para mucha gente; Colectivos = afecta a grupos concretos; "
-        "Técnico = organización interna, subvenciones a entidades o trámites."
+        "Técnico = organización interna o trámites; Subvención = concesión directa de dinero público a una entidad concreta."
     )
     usuario = (
         f"Tipo: {norma.get('rango')}\nÓrgano: {norma.get('departamento')}\n"

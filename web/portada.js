@@ -9,7 +9,7 @@ const NUM_DESTACADAS = 3;
 // Hasta tres que afectan a mucha gente; si no llegan, se completa con las siguientes por relevancia
 // (nunca las de gestión interna ni las autonómicas, que solo valen en su comunidad) y el título lo dice.
 function elegirDestacadas(normas) {
-  const candidatas = normas.filter((n) => !esAutonomica(n) && n.impacto !== "Técnico").sort(porRelevancia);
+  const candidatas = normas.filter((n) => !esAutonomica(n) && n.impacto !== "Técnico" && n.impacto !== "Subvención").sort(porRelevancia);
   const directas = candidatas.filter((n) => n.impacto === "Directo").slice(0, NUM_DESTACADAS);
   const resto = candidatas.filter((n) => !directas.includes(n)).slice(0, NUM_DESTACADAS - directas.length);
   return {
@@ -60,7 +60,7 @@ function pintarDestacadas() {
   $("t-destacadas").textContent = titulo;
   $("t-destacadas").hidden = !destacadas.length;
   $("destacadas").replaceChildren(...(destacadas.length ? destacadas.map((n) => tarjetaNorma(n, { largo: true }))
-    : [el("p", { clase: "ayuda", texto: `${mayusculaInicial(cuandoEdicion())} no hay normas que afecten a la ciudadanía o a grupos concretos: todo es gestión interna.` })]));
+    : [el("p", { clase: "ayuda", texto: `${mayusculaInicial(cuandoEdicion())} no hay normas que afecten a la ciudadanía o a grupos concretos: todo es gestión interna o reparto de dinero a entidades concretas.` })]));
   $("destacadas-enlaces").replaceChildren(...[
     directas > NUM_DESTACADAS ? el("a", { href: urlExplorar("impacto", "Directo"), texto: `Ver las ${miles(directas)} que afectan a mucha gente →` }) : null,
     normas.length ? el("a", { href: urlExplorar(), texto: normas.length === 1 ? "Ver la norma con filtros →" : `Ver las ${miles(normas.length)} con filtros →` }) : null,

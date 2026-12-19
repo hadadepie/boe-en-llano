@@ -133,7 +133,7 @@ def frase_resumen(dias, normas):
 # Reglas sencillas y explicables. Pesa sobre todo a quién afecta; después, que
 # sea estatal (llega a más gente que una autonómica), el rango de la norma y que
 # el titular se entienda (corto y sin referencias tipo "Ley 1/2005").
-PESO_IMPACTO = {"Directo": 100, "Colectivos": 50, "Técnico": 0}
+PESO_IMPACTO = {"Directo": 100, "Colectivos": 50, "Técnico": 0, "Subvención": 0}
 PESO_RANGO = {"Ley Orgánica": 12, "Ley": 10, "Real Decreto-ley": 9, "Decreto-ley": 8,
               "Real Decreto Legislativo": 7, "Real Decreto": 6, "Orden": 4, "Resolución": 2}
 PESO_ESTATAL = 10

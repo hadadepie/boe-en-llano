@@ -21,11 +21,12 @@ const estado = {
 const cache = { semanas: {}, detalles: {}, dias: {}, busqueda: null, leyendaDV: null };
 const $ = (id) => document.getElementById(id);
 
-// Nombres que se muestran para el impacto (en los datos: Directo / Colectivos / Técnico).
+// Nombres que se muestran para el impacto (en los datos: Directo / Colectivos / Técnico / Subvención).
 const IMPACTO = {
   Directo: { nombre: "Afecta a mucha gente", explicacion: "Cambia algo para mucha gente", ejemplo: "p. ej., salario mínimo, impuestos, precios regulados" },
   Colectivos: { nombre: "Afecta a ciertos grupos", explicacion: "Un sector, una profesión o un colectivo", ejemplo: "p. ej., pesca, profesorado, funcionarios" },
-  Técnico: { nombre: "Gestión interna", explicacion: "Trámites y organización de la Administración", ejemplo: "p. ej., subvenciones a una entidad, correcciones" },
+  Técnico: { nombre: "Gestión interna", explicacion: "Trámites y organización de la Administración", ejemplo: "p. ej., correcciones" },
+  Subvención: { nombre: "Reparte dinero a una entidad", explicacion: "Concesión directa de dinero público a una entidad concreta", ejemplo: "p. ej., subvenciones por real decreto" },
 };
 const nombreImpacto = (i) => (IMPACTO[i] ? IMPACTO[i].nombre : i);
 
@@ -380,7 +381,7 @@ function etiquetas(n) {
 const EXPLICA_IMPACTO = "Estimación automática con reglas sobre el tipo de norma y su asunto, no una valoración. Cómo se calcula.";
 function enlaceImpacto(impacto) {
   // El cuadradito repite el color del mosaico para ese nivel; es adorno (el texto ya lo dice), así que no se lee.
-  const cuadrito = ["Directo", "Colectivos", "Técnico"].includes(impacto)
+  const cuadrito = ["Directo", "Colectivos", "Técnico", "Subvención"].includes(impacto)
     ? el("span", { clase: `cuadrito cuadrito-${impacto}`, "aria-hidden": "true" }) : null;
   return el("a", { clase: `antetitulo-impacto impacto-${impacto}`, href: "como.html#clasificacion", title: EXPLICA_IMPACTO },
     cuadrito, nombreImpacto(impacto), el("span", { clase: "estimacion", texto: " (estimación)" }));
@@ -541,7 +542,7 @@ function cumpleUnVistazo(e, f) {
 
 // ---------- Mosaico: un cuadrado por norma, agrupadas por tema (portada y «Explorar») ----------
 
-const ORDEN_IMPACTO = { Directo: 0, Colectivos: 1, Técnico: 2 };
+const ORDEN_IMPACTO = { Directo: 0, Colectivos: 1, Técnico: 2, Subvención: 3 };
 
 // El cuadrado de una norma: color por impacto, enlace a la ficha y descripción accesible (con el ámbito si no es estatal).
 function teselaNorma(n, pista) {

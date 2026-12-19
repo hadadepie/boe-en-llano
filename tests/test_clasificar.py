@@ -22,11 +22,18 @@ def test_salario_minimo_es_trabajo_y_directo():
     assert (c["tema"], c["impacto"]) == ("Trabajo y empleo", "Directo")
 
 
-def test_subvencion_directa_a_entidad_es_tecnica():
+def test_subvencion_directa_a_entidad_es_subvencion():
     n = norma(titulo="Real Decreto por el que se regula la concesión directa de una subvención a una fundación.",
               epigrafe="Subvenciones", materias=["Subvenciones", "Fundaciones"])
     c = clasificar.clasificar(n)
-    assert (c["tema"], c["impacto"]) == ("Instituciones, ayudas e internacional", "Técnico")
+    assert (c["tema"], c["impacto"]) == ("Instituciones, ayudas e internacional", "Subvención")
+    assert "Subvención" in clasificar.IMPACTOS
+
+
+def test_correccion_o_sentencia_sobre_concesion_directa_siguen_tecnicas():
+    titulo = "por el que se regula la concesión directa de una subvención a una fundación."
+    assert clasificar.clasificar_impacto(norma(rango="Corrección (errores o erratas)", titulo=titulo))[0] == "Técnico"
+    assert clasificar.clasificar_impacto(norma(rango="Sentencia", titulo="Sentencia contra el Real Decreto " + titulo))[0] == "Técnico"
 
 
 def test_convalidacion_de_real_decreto_ley_es_tecnica():

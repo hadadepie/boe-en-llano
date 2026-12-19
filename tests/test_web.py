@@ -880,11 +880,12 @@ def test_pastilla_de_ambito_solo_en_no_estatales_y_destacadas_solo_estatales():
       const e = { id: "e", rango: "Ley", ambito: "Estatal", impacto: "Directo", fecha: "2026-12-01" };
       const a = { id: "a", rango: "Ley", ambito: "Illes Balears", impacto: "Directo", fecha: "2026-12-02" };
       const t = { id: "t", rango: "Ley", ambito: "Estatal", impacto: "Técnico", fecha: "2026-12-02" };
+      const s = { id: "s", rango: "Real Decreto", ambito: "Estatal", impacto: "Subvención", fecha: "2026-12-02" };
       JSON.stringify({
         estatal: texto(tarjetaNorma(e)), autonomica: texto(tarjetaNorma(a)),
         pastillaEstatal: clases(tarjetaNorma(e)).includes("pastilla-ambito"),
         pastillaAutonomica: clases(tarjetaNorma(a)).includes("pastilla-ambito"),
-        destacadas: elegirDestacadas([a, e, t]).destacadas.map((n) => n.id),
+        destacadas: elegirDestacadas([a, e, t, s]).destacadas.map((n) => n.id),
         soloAutonomicas: elegirDestacadas([a]).destacadas.length,
       });
     """
@@ -894,7 +895,14 @@ def test_pastilla_de_ambito_solo_en_no_estatales_y_destacadas_solo_estatales():
     d = json.loads(r.stdout)
     assert d["pastillaAutonomica"] and not d["pastillaEstatal"]
     assert d["autonomica"].startswith("Solo Illes Balears") and "Solo" not in d["estatal"]
-    assert d["destacadas"] == ["e"] and d["soloAutonomicas"] == 0
+    assert d["destacadas"] == ["e"] and d["soloAutonomicas"] == 0  # Subvención (como Técnico) no se destaca
+
+
+def test_el_cuarto_nivel_subvencion_tiene_nombre_y_color():
+    app = (WEB / "app.js").read_text(encoding="utf-8")
+    css = (WEB / "estilos.css").read_text(encoding="utf-8")
+    assert 'Subvención: { nombre: "Reparte dinero a una entidad"' in app
+    assert ".tesela-Subvención" in css and ".cuadrito-Subvención" in css and "--imp-subvencion" in css
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")

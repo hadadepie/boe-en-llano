@@ -24,7 +24,7 @@
   /* Series del gráfico (orden fijo) */
   --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300; --s7: #7d55c7;
   /* A quién afecta (embudo y mosaico): más intenso cuanto más directo. */
-  --imp-directo: #256abf; --imp-colectivos: #6da7ec; --imp-tecnico: #cde2fb;
+  --imp-directo: #256abf; --imp-colectivos: #6da7ec; --imp-tecnico: #cde2fb; --imp-subvencion: #c77d00;
 
   --radio: 10px;
   --fuente: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -50,7 +50,7 @@
     --ok: #5fd35f;
     --ok-fondo: #13301a;
     --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #0ca30c; --s7: #9b7ae0;
-    --imp-directo: #6da7ec; --imp-colectivos: #256abf; --imp-tecnico: #1f2f45;
+    --imp-directo: #6da7ec; --imp-colectivos: #256abf; --imp-tecnico: #1f2f45; --imp-subvencion: #e0a526;
   }
 }
 :root[data-theme="dark"] {
@@ -72,7 +72,7 @@
   --ok: #5fd35f;
   --ok-fondo: #13301a;
   --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #0ca30c; --s7: #9b7ae0;
-  --imp-directo: #6da7ec; --imp-colectivos: #256abf; --imp-tecnico: #1f2f45;
+  --imp-directo: #6da7ec; --imp-colectivos: #256abf; --imp-tecnico: #1f2f45; --imp-subvencion: #e0a526;
 }
 
 * { box-sizing: border-box; }
@@ -374,6 +374,7 @@ a.antetitulo-impacto:hover, a.antetitulo-impacto:focus-visible { text-decoration
 .cuadrito-Directo { background: var(--imp-directo); }
 .cuadrito-Colectivos { background: var(--imp-colectivos); }
 .cuadrito-Técnico { background: var(--imp-tecnico); }
+.cuadrito-Subvención { background: var(--imp-subvencion); }
 .antetitulo-impacto .estimacion { font-weight: 400; color: var(--tinta-tenue); }
 .pieza { border: 0; background: transparent; padding: 4px 0; }
 .pieza:hover .pieza-texto { text-decoration: underline; }
@@ -484,6 +485,7 @@ a.antetitulo-impacto:hover, a.antetitulo-impacto:focus-visible { text-decoration
 .tesela-Directo { background: var(--imp-directo); }
 .tesela-Colectivos { background: var(--imp-colectivos); }
 .tesela-Técnico { background: var(--imp-tecnico); }
+.tesela-Subvención { background: var(--imp-subvencion); }
 .mosaico-pista { min-height: 2.6em; margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid var(--filete); background: var(--superficie-2); font-size: .92rem; }
 @media (prefers-reduced-motion: reduce) { .tesela:hover { transform: none; } }
 

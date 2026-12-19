@@ -57,9 +57,11 @@ function pintarEmbudo() {
     el("ul", { clase: "embudo-leyenda" },
       fila("Directo", afectan, afectan === 1 ? "afecta a mucha gente" : "afectan a mucha gente"),
       fila("Colectivos", cuenta("Colectivos"), "afectan a ciertos grupos"),
-      fila("Técnico", cuenta("Técnico"), "son de gestión interna")),
-    el("p", { clase: "nota", texto: "Gestión interna: trámites, organización de la Administración y subvenciones a entidades " +
-      "concretas; no suelen afectar directamente a la ciudadanía. Pulsa una fila para ver esas normas en la lista." }));
+      fila("Técnico", cuenta("Técnico"), "son de gestión interna"),
+      fila("Subvención", cuenta("Subvención"), cuenta("Subvención") === 1 ? "reparte dinero a una entidad" : "reparten dinero a una entidad")),
+    el("p", { clase: "nota", texto: "Gestión interna: trámites y organización de la Administración. Reparte dinero a una entidad: " +
+      "concesión directa de dinero público a una entidad concreta. Ninguna de las dos suele afectar directamente a la ciudadanía. " +
+      "Pulsa una fila para ver esas normas en la lista." }));
 }
 
 // ---------- Mosaico: todas las normas de la semana por tema ----------

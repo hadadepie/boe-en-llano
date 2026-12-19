@@ -34,7 +34,7 @@ TEMAS = [
 ]
 TEMA_POR_DEFECTO = "Instituciones, ayudas e internacional"
 MAX_PUNTOS_MATERIAS = 3
-IMPACTOS = ["Directo", "Colectivos", "Técnico"]
+IMPACTOS = ["Directo", "Colectivos", "Técnico", "Subvención"]
 
 # Palabras clave sin tildes y en minúsculas (el texto se normaliza igual).
 # Se buscan como inicio de palabra: "tribut" encuentra "tributos", "tributación".
@@ -93,9 +93,12 @@ PALABRAS_TEMA = {
 }
 
 # --- Impacto ---------------------------------------------------------------
-# 1) Técnico: trámites, organización interna, subvenciones a entidades concretas.
+# 1) Subvención: reparte dinero público a una entidad concreta (concesión directa; se ve aparte de la gestión interna).
+#    Las resoluciones judiciales sobre ellas (RANGOS_JUDICIALES) no reparten nada: siguen siendo Técnico.
+PATRON_SUBVENCION = ("concesion directa", "concesión directa de subvención o préstamo a una entidad")
+RANGOS_JUDICIALES = ("Sentencia", "Providencia", "Auto")
+# 2) Técnico: trámites y organización interna.
 PATRONES_TECNICO = [
-    ("concesion directa", "subvención o préstamo a entidades concretas"),
     ("convalidacion del real decreto-ley", "trámite parlamentario de una norma ya en vigor"),
     ("se aprueba el estatuto de", "estatuto de un organismo público"),
     ("reglamento de funcionamiento", "funcionamiento interno de un órgano"),
@@ -106,7 +109,7 @@ PATRONES_TECNICO = [
 ]
 RANGOS_TECNICOS = {"Corrección (errores o erratas)": "corrección de errores"}
 
-# 2) Directo: cambios que llegan a mucha gente.
+# 3) Directo: cambios que llegan a mucha gente.
 PATRONES_DIRECTO = [
     "salario minimo", "pension", "impuesto sobre la renta", "irpf", "iva",
     "estatuto de los trabajadores", "jornada", "alquiler", "arrendamientos urbanos",
@@ -114,7 +117,7 @@ PATRONES_DIRECTO = [
     "gases licuados", "tarifa", "permiso", "prestacion",
 ]
 
-# 3) Colectivos: normas para un sector o grupo concreto.
+# 4) Colectivos: normas para un sector o grupo concreto.
 PATRONES_COLECTIVOS = [
     "personal al servicio", "empleados publicos", "profesorado", "pesca", "pesquer",
     "productores", "empresas", "buques", "explotaciones", "centros de datos",
@@ -189,6 +192,11 @@ def clasificar_impacto(norma):
 
     if rango in RANGOS_TECNICOS:
         return "Técnico", [RANGOS_TECNICOS[rango]]
+    patron_sub, motivo_sub = PATRON_SUBVENCION
+    if patron_sub in titulo:
+        if rango in RANGOS_JUDICIALES:
+            return "Técnico", ["resolución judicial sobre una concesión directa: no reparte dinero"]
+        return "Subvención", [motivo_sub]
     for patron, motivo in PATRONES_TECNICO:
         if patron in titulo:
             return "Técnico", [motivo]

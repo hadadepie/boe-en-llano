@@ -205,7 +205,7 @@ ordenador y súbelas.
   animales · Movilidad, energía y medio ambiente · Derechos e igualdad · Educación, cultura y
   ciencia · Instituciones, ayudas e internacional.
 - **Impacto**: *Directo* (cambia algo para mucha gente), *Colectivos* (grupos concretos) o
-  *Técnico* (organización interna, subvenciones a entidades, trámites).
+  *Técnico* (organización interna, trámites) y *Subvención* (dinero concedido directamente a una entidad).
 - **Ámbito**: estatal o la comunidad autónoma correspondiente.
 
 Las reglas están en `boe/clasificar.py` y cada norma guarda los motivos de su clasificación.
