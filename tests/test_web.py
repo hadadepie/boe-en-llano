@@ -1127,6 +1127,45 @@ def test_la_ficha_pinta_la_lectura_por_capas_solo_con_tres_filas_y_marcada_como_
     js = (WEB / "app.js").read_text(encoding="utf-8")
     assert "const MIN_FILAS_CAPA1 = 3;" in js  # la misma regla que boe.capa1.MIN_FILAS
     assert "Extraído del texto por reglas, no por IA" in js
-    assert re.search(r'recorrido\(n, \{ destacado: true \}\) \|\| "",[^\n]*\n\s*bloqueLecturaPorCapas\(n\) \|\| ""', js)  # tras la tira de pasos
     assert 'const ETIQUETA_IMPORTE = { maximo: "Máximo:", total: "Total:" };' in js  # tipo_importe de Cuánto
     assert not re.search(r"innerHTML[^\n]*capa1|capa1[^\n]*innerHTML", js)
+
+
+def test_la_ficha_pone_lo_esencial_bajo_el_titular_y_un_solo_aviso():
+    js = (WEB / "app.js").read_text(encoding="utf-8")
+    ficha = js[js.index("function pintarFicha(n)"):js.index("const TITULO_BASE")]
+    orden = [ficha.index(x) for x in ('id: "ficha-titulo"', "bloqueLecturaPorCapas(n)", "bloqueUnVistazo(n)", "recorrido(n,")]
+    assert orden == sorted(orden)
+    assert ficha.count("Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.") == 1
+    capas = js[js.index("function bloqueLecturaPorCapas(n)"):js.index("function pintarFicha(n)")]
+    assert 'clase: "aviso"' not in capas and "asesoramiento" not in capas
+
+
+# Pinta la ficha entera con el resto de bloques sustituidos por marcas; queda el orden real y el aviso.
+GUION_FICHA = r"""
+const fs = require("fs"), vm = require("vm");
+const nodo = () => ({ hijos: [], className: "", textContent: "", append(...h) { this.hijos.push(...h); }, setAttribute() {}, addEventListener() {} });
+const caja = { hijos: [], replaceChildren(...h) { this.hijos = h; } };
+const contexto = { console, window: {}, caja, document: { title: "", createElement: nodo, getElementById: () => caja, addEventListener() {} } };
+vm.createContext(contexto);
+vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), contexto);
+console.log(vm.runInContext(`
+  for (const f of ["etiquetas", "bloqueUnVistazo", "recorrido", "botonCompartir", "listaPreguntas", "identificadorBoe"]) globalThis[f] = () => f;
+  for (const f of ["preguntaQueEs", "preguntaPorQue", "preguntaCompetencia", "preguntaQuienAplica", "preguntaQuienApoyo", "preguntaDespues", "preguntaEncargos"]) globalThis[f] = () => null;
+  titularLargo = () => "titular";
+  const texto = (x) => typeof x === "string" ? x : (x.textContent || "") + x.hijos.map(texto).join(" ");
+  const fila = { cita: "una cita", parrafo: 1 };
+  pintarFicha({ capa1: { que: fila, cuando: fila, plazo: fila } });
+  JSON.stringify(caja.hijos.map(texto));
+`, contexto));
+"""
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_la_ficha_pintada_lleva_el_aviso_una_vez_aunque_falte_en_los_datos():
+    r = subprocess.run(["node", "-e", GUION_FICHA, str(WEB / "app.js")], capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    d = json.loads(r.stdout)
+    assert d[1] == "titular" and d[2].startswith("Lo esencial del texto oficial") and d[3:5] == ["bloqueUnVistazo", "recorrido"]
+    assert sum(x.count("no es asesoramiento jurídico") for x in d) == 1
+    assert d[-1] == "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial."

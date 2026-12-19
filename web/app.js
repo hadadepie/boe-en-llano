@@ -1928,8 +1928,7 @@ function bloqueLecturaPorCapas(n) {
       return el("div", { clase: "capa1-fila" },
         el("dt", { texto: etiqueta }),
         el("dd", {}, tipo ? el("strong", { clase: "capa1-tipo", texto: tipo }) : "", tipo ? " " : "", `«${literal}»`, " ", el("span", { clase: "capa1-parrafo", texto: `párrafo ${f.parrafo}` })));
-    })),
-    el("p", { clase: "aviso", texto: (n.ficha || {}).aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }));
+    })));
 }
 
 function pintarFicha(n) {
@@ -1937,9 +1936,9 @@ function pintarFicha(n) {
   $("ficha").replaceChildren(
     etiquetas(n),
     el("h2", { id: "ficha-titulo", clase: "articulo-titular", texto: titularLargo(n) }),
+    bloqueLecturaPorCapas(n) || "",
     bloqueUnVistazo(n) || "",
     recorrido(n, { destacado: true }) || "", // replaceChildren escribiría «null» si no hay recorrido
-    bloqueLecturaPorCapas(n) || "",
     botonCompartir(n),
     listaPreguntas(preguntaQueEs(n), preguntaPorQue(n), preguntaCompetencia(n), preguntaQuienAplica(n), preguntaQuienApoyo(n), preguntaDespues(n), preguntaEncargos(n)),
     el("a", { clase: "enlace", href: ficha.enlace || n.url_html, target: "_blank", rel: "noopener", texto: "Leer el texto oficial en boe.es →" }),
