@@ -1511,7 +1511,7 @@ async function compartirNorma(n, aviso) {
   try {
     if (navigator.share) { await navigator.share(datos); return; }
     await navigator.clipboard.writeText(`${texto}\n${url}`);
-    aviso.textContent = "Enlace copiado";
+    aviso.textContent = "Texto y enlace copiados";
   } catch (error) {
     if (error && error.name === "AbortError") return; // la persona cerró el menú de compartir
     // Sin portapapeles (p. ej. página sin HTTPS): se enseña el enlace para copiarlo a mano.
