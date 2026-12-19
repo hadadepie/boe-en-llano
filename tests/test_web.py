@@ -1131,10 +1131,10 @@ def test_la_ficha_pinta_la_lectura_por_capas_solo_con_tres_filas_y_marcada_como_
     assert not re.search(r"innerHTML[^\n]*capa1|capa1[^\n]*innerHTML", js)
 
 
-def test_la_ficha_pone_lo_esencial_bajo_el_titular_y_un_solo_aviso():
+def test_la_ficha_pone_lo_esencial_tras_el_recorrido_y_un_solo_aviso():
     js = (WEB / "app.js").read_text(encoding="utf-8")
     ficha = js[js.index("function pintarFicha(n)"):js.index("const TITULO_BASE")]
-    orden = [ficha.index(x) for x in ('id: "ficha-titulo"', "bloqueLecturaPorCapas(n)", "bloqueUnVistazo(n)", "recorrido(n,")]
+    orden = [ficha.index(x) for x in ('id: "ficha-titulo"', "bloqueUnVistazo(n)", "recorrido(n,", "bloqueLecturaPorCapas(n)")]
     assert orden == sorted(orden)
     assert ficha.count("Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.") == 1
     capas = js[js.index("function bloqueLecturaPorCapas(n)"):js.index("function pintarFicha(n)")]
@@ -1166,6 +1166,6 @@ def test_la_ficha_pintada_lleva_el_aviso_una_vez_aunque_falte_en_los_datos():
     r = subprocess.run(["node", "-e", GUION_FICHA, str(WEB / "app.js")], capture_output=True, text=True, encoding="utf-8")
     assert r.returncode == 0, r.stderr
     d = json.loads(r.stdout)
-    assert d[1] == "titular" and d[2].startswith("Lo esencial del texto oficial") and d[3:5] == ["bloqueUnVistazo", "recorrido"]
+    assert d[1] == "titular" and d[2:4] == ["bloqueUnVistazo", "recorrido"] and d[4].startswith("Lo esencial del texto oficial")
     assert sum(x.count("no es asesoramiento jurídico") for x in d) == 1
     assert d[-1] == "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial."
