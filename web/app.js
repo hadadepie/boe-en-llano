@@ -1500,7 +1500,7 @@ function enlaceFicha(id) {
 
 function contextoCompartir(n) {
   // «Real Decreto · publicado el 28 nov 2026 · BOE-A-2026-25029»; se omite lo que falte.
-  const fecha = n.fecha ? aFecha(n.fecha).toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" }) : "";
+  const fecha = n.fecha ? aFecha(n.fecha).toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" }).replace(".", "") : "";
   return [n.rango, fecha && `publicado el ${fecha}`, n.id].filter(Boolean).join(" · ");
 }
 
