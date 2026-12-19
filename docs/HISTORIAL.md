@@ -3,6 +3,11 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 19/12/2026 (propuestas de desinformación: Máximo/Total explicado, tabaco fuera de destacadas y aviso único)
+- «Máximo:» y «Total:» explicados en `web/como.html` y pregunta en `web/guia.html` (`70d2a80c`; textos aprobados por la autora). Subido.
+- Portada (propuesta 1.3, `974316d4`): las resoluciones de precios del tabaco no se destacan; 62 de las 172 semanas abrían con una. Subido. Pendiente aparte: línea que diga por qué se destaca cada norma (texto nuevo, con visto bueno). La prueba de comportamiento necesita Node (solo corre en la Action).
+- Ficha (propuesta 3, parcial): la ficha muestra un solo aviso legal (`ff2bf108`). Se probó «Lo esencial» bajo el titular y se revirtió (`59afc92b`): en normas largas (BOE-A-2026-6544) las citas de Qué, A quién y Cuánto no explican la norma. No se pliegan etiquetas (propuesta sin decisión de la autora). Pendiente de 3: medir cuántas fichas repiten el texto entre «Qué» y «¿Qué es?»; mejorar la extracción de la capa 1 en normas largas antes de subirla. Subido.
+
 ## Hecho el 19/12/2026 («Cuánto» indica Máximo o Total)
 - «Cuánto» pone «Máximo:» o «Total:» delante de la cifra cuando la frase del BOE dice «importe máximo/total» o «máximo/total (de)» pegado al importe (`0d7f44f1`, código; `d6c7443a`, datos de la capa 1 regenerados). Regla fija en `boe/capa1.py` (`tipo_importe`), sin IA. El revisor encontró falsos positivos en la primera versión («plazo máximo de tres meses», «total de beneficiarios», «subtotal») y se endureció. Resultado: 91 normas con etiqueta (49 Máximo, 42 Total); `web/app.js` la pinta en `<strong class="capa1-tipo">`. Suite: 668 pasan y 28 se saltan. Comprobado en vista previa de escritorio (BOE-A-2023-24207). Sin comprobar: «Total:», móvil y modo oscuro. Sin decidir: porcentajes («Máximo: «50 %»» puede salir); «Importe máximo durante la vigencia del Convenio…» (BOE-A-2023-22220) queda sin etiqueta; `.capa1-tipo` no tiene regla en `web/estilos.css`.
 
