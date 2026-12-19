@@ -1498,12 +1498,19 @@ function enlaceFicha(id) {
   return url.href;
 }
 
+function contextoCompartir(n) {
+  // «Real Decreto · publicado el 28 nov 2026 · BOE-A-2026-25029»; se omite lo que falte.
+  const fecha = n.fecha ? aFecha(n.fecha).toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" }) : "";
+  return [n.rango, fecha && `publicado el ${fecha}`, n.id].filter(Boolean).join(" · ");
+}
+
 async function compartirNorma(n, aviso) {
   const url = enlaceFicha(n.id);
-  const datos = { title: `${titular(n)} · El BOE en llano`, text: titular(n), url };
+  const texto = [titular(n), contextoCompartir(n)].filter(Boolean).join("\n");
+  const datos = { title: `${titular(n)} · El BOE en llano`, text: texto, url };
   try {
     if (navigator.share) { await navigator.share(datos); return; }
-    await navigator.clipboard.writeText(url);
+    await navigator.clipboard.writeText(`${texto}\n${url}`);
     aviso.textContent = "Enlace copiado";
   } catch (error) {
     if (error && error.name === "AbortError") return; // la persona cerró el menú de compartir
