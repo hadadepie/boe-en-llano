@@ -131,7 +131,8 @@
       "cita": "El importe máximo de la subvención es de 100.236.573,50 euros, de los que 95.463.403,33 euros deberán destinarse a satisfacer los gastos en alimentos y resto de productos incluidos en la «asistencia material básica».",
       "parrafo": 70,
       "truncada": false,
-      "importe": "100.236.573,50 euros"
+      "importe": "100.236.573,50 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La solicitud y documentación correspondientes deberán presentarse en el plazo máximo de diez días hábiles a partir de la entrada en vigor de este real decreto.",

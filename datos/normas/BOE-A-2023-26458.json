@@ -129,7 +129,8 @@
       "cita": "El importe máximo de la subvención es de cien mil euros.",
       "parrafo": 56,
       "truncada": false,
-      "importe": "cien mil euros"
+      "importe": "cien mil euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La entidad beneficiaria, en el plazo de siete días desde la publicación de este real decreto presentará la solicitud y la documentación correspondiente en el registro electrónico, accesible a través de la sede electrónica asociada al Ministerio de Industria y Turismo, dirigida a la Dirección General de Industria y de",

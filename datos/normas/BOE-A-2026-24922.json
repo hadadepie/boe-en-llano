@@ -127,7 +127,8 @@
       "cita": "El importe máximo de la subvención será de 1.200.000,00 euros, cuantía que se financiará con cargo a los créditos que al efecto se habiliten en el presupuesto del Consejo Superior de Deportes, O.A., del ejercicio 2026.",
       "parrafo": 55,
       "truncada": false,
-      "importe": "1.200.000,00 euros"
+      "importe": "1.200.000,00 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La solicitud de la entidad interesada, dirigida a la persona titular de la presidencia del Consejo Superior de Deportes, O.A., y acompañada de la documentación prevista en el apartado 4, deberá presentarse en el plazo máximo de quince días desde la entrada en vigor del presente real decreto en el registro electrónico",

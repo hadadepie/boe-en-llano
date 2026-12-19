@@ -130,7 +130,8 @@
       "cita": "El importe máximo de la subvención será de setenta mil euros (70.000 €).",
       "parrafo": 36,
       "truncada": false,
-      "importe": "setenta mil euros"
+      "importe": "setenta mil euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La presentación de la justificación de los gastos se realizará, como máximo, en el plazo de quince días desde la notificación de la resolución de concesión de la subvención.",

@@ -128,7 +128,8 @@
       "cita": "El importe máximo de la subvención será de 1.600.000 euros, entendiendo como tal el importe fijo de la aportación pública, siendo por cuenta del beneficiario la diferencia de financiación necesaria para la total ejecución de la actividad subvencionada, debiendo ser reintegrada en tal caso la financiación pública",
       "parrafo": 80,
       "truncada": true,
-      "importe": "1.600.000 euros"
+      "importe": "1.600.000 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La solicitud y documentación correspondientes deberán presentarse en el plazo máximo de diez días desde la publicación del presente Real Decreto.",

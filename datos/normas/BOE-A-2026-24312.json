@@ -133,7 +133,8 @@
       "cita": "Costes de personal, hasta un importe máximo de 60 euro/hora, no pudiendo superar el valor de mercado ni el salario establecido en convenio colectivo.",
       "parrafo": 48,
       "truncada": false,
-      "importe": "60 euro/hora"
+      "importe": "60 euro/hora",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La entidad interesada deberá presentar, a través del registro electrónico accesible en la sede electrónica del Ministerio de Ciencia, Innovación y Universidades, en el plazo de quince días hábiles contados desde la entrada en vigor del presente Real Decreto en el «Boletín Oficial del Estado», una solicitud de concesión",

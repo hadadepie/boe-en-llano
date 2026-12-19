@@ -154,7 +154,8 @@
       "cita": "Las ayudas concedidas en el marco del presente real decreto tendrán un importe máximo de cien euros (100 €), IVA incluido, por persona beneficiaria y se destinarán a la adquisición de los productos recogidos en el artículo 10.1.",
       "parrafo": 36,
       "truncada": false,
-      "importe": "cien euros"
+      "importe": "cien euros",
+      "tipo_importe": "maximo"
     }
   }
 }

@@ -121,7 +121,8 @@
       "cita": "Máximo 15 % del total de la ayuda comunitaria asignada a la Comunidad Autónoma.",
       "parrafo": 224,
       "truncada": false,
-      "importe": "15 %"
+      "importe": "15 %",
+      "tipo_importe": "maximo"
     }
   }
 }

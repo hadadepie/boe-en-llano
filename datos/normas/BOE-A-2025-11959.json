@@ -333,7 +333,8 @@
       "cita": "Otras (con un máximo de 44,02 euros).",
       "parrafo": 276,
       "truncada": false,
-      "importe": "44,02 euros"
+      "importe": "44,02 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "Para la aplicación de la reducción a la que se refiere el presente apartado, se exigirá, además, que la adquisición se efectúe en documento público, o que se formalice de este modo dentro del plazo de declaración del impuesto.",

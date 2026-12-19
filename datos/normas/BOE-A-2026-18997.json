@@ -137,7 +137,8 @@
       "cita": "El importe máximo de la subvención será de cincuenta mil euros (50.000 €), sin perjuicio de que la entidad beneficiaria pueda cofinanciar parte de la actividad subvencionada con sus propios recursos.",
       "parrafo": 50,
       "truncada": false,
-      "importe": "cincuenta mil euros"
+      "importe": "cincuenta mil euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La entidad beneficiaria dispondrá de un plazo de diez días hábiles, para que presente una solicitud de otorgamiento de la subvención, acompañada de un proyecto detallado de las actividades a desarrollar bajo la subvención, con una previsión de resultados esperados, junto con un presupuesto estimativo de las mismas, que",

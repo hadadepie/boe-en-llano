@@ -130,7 +130,8 @@
       "cita": "El importe máximo de la subvención será de quinientos mil euros (500.000 €), sin perjuicio de que la entidad beneficiaria pueda cofinanciar parte de la actividad subvencionada con sus propios recursos.",
       "parrafo": 63,
       "truncada": false,
-      "importe": "quinientos mil euros"
+      "importe": "quinientos mil euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La entidad beneficiaria presentará una solicitud en el plazo de quince días desde dicha entrada en vigor, a través de la sede electrónica asociada del Ministerio de Transportes y Movilidad Sostenible.",

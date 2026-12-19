@@ -137,7 +137,8 @@
       "cita": "El importe máximo de la subvención será de cien mil euros (100.000 €), asignando un máximo de 50.000 euros a cada uno de los ejercicios 2024 y 2025, sin perjuicio de que la entidad beneficiaria pueda cofinanciar parte de la actividad subvencionada con sus propios recursos.",
       "parrafo": 51,
       "truncada": false,
-      "importe": "cien mil euros"
+      "importe": "cien mil euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La entidad beneficiaria dispondrá de un plazo de diez días hábiles, para que presente una solicitud de otorgamiento de la subvención, acompañada de un proyecto detallado de las actividades a desarrollar bajo la subvención, con una previsión de resultados esperados, junto con un presupuesto estimativo de las mismas, que",
