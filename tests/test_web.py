@@ -898,6 +898,25 @@ def test_pastilla_de_ambito_solo_en_no_estatales_y_destacadas_solo_estatales():
     assert d["destacadas"] == ["e"] and d["soloAutonomicas"] == 0  # Subvención (como Técnico) no se destaca
 
 
+def test_destacadas_excluyen_tabaco_en_el_codigo():
+    js = (WEB / "portada.js").read_text(encoding="utf-8")
+    assert "Comisionado para el Mercado de Tabacos" in js and "!esRutinaTabaco(n)" in js
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_destacadas_no_incluyen_precios_del_tabaco():
+    expresion = """
+      const t = { id: "t", titulo: "Resolución del Comisionado para el Mercado de Tabacos, por la que se publican los precios",
+                  rango: "Resolución", ambito: "Estatal", impacto: "Directo", fecha: "2026-12-01" };
+      const o = { id: "o", titulo: "Ley de otra cosa", rango: "Ley", ambito: "Estatal", impacto: "Directo", fecha: "2026-12-02" };
+      JSON.stringify(elegirDestacadas([t, o]).destacadas.map((n) => n.id));
+    """
+    r = subprocess.run(["node", "-e", GUION_PORTADA, str(WEB / "app.js"), str(WEB / "portada.js"), expresion],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    assert json.loads(r.stdout) == ["o"]
+
+
 def test_el_cuarto_nivel_subvencion_tiene_nombre_y_color():
     app = (WEB / "app.js").read_text(encoding="utf-8")
     css = (WEB / "estilos.css").read_text(encoding="utf-8")

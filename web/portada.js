@@ -8,8 +8,13 @@ const NUM_DESTACADAS = 3;
 
 // Hasta tres que afectan a mucha gente; si no llegan, se completa con las siguientes por relevancia
 // (nunca las de gestión interna ni las autonómicas, que solo valen en su comunidad) y el título lo dice.
+// Precios del tabaco: publicación semanal rutinaria que abría el 36 % de las semanas; no se destaca (sigue en listas y buscador).
+function esRutinaTabaco(n) {
+  return /Comisionado para el Mercado de Tabacos/i.test(n.titulo || "");
+}
+
 function elegirDestacadas(normas) {
-  const candidatas = normas.filter((n) => !esAutonomica(n) && n.impacto !== "Técnico" && n.impacto !== "Subvención").sort(porRelevancia);
+  const candidatas = normas.filter((n) => !esAutonomica(n) && !esRutinaTabaco(n) && n.impacto !== "Técnico" && n.impacto !== "Subvención").sort(porRelevancia);
   const directas = candidatas.filter((n) => n.impacto === "Directo").slice(0, NUM_DESTACADAS);
   const resto = candidatas.filter((n) => !directas.includes(n)).slice(0, NUM_DESTACADAS - directas.length);
   return {
