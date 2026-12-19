@@ -3,6 +3,10 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 19/12/2026 (propuestas de desinformación: buscador y subvenciones)
+- Buscador (`0b423b5f`): `buscar.json` lleva el número oficial como 6.º campo (+37 KB, 776 KB); `buscarNormas` coincide con titular, id y número. El texto de cero resultados avisa del alcance (sección I desde el 17/08/2023) y enlaza a boe.es. Comprobado en el navegador.
+- Subvenciones (`1bfdcf42`): 4.º impacto `Subvención` («Reparte dinero a una entidad», ocre) para la regla de «concesión directa»: 400 normas pasan de Técnico (1.070 → 670). Las 4 sentencias y las 9 correcciones que citan concesiones siguen Técnico; la orden y el decreto-ley autonómico (Stellantis) pasan. No se destaca. Textos de `como.html`, `guia.html`, `explorar.js`, `portada.js:63`, README y línea en «Correcciones» (19/12). Hecho con `implementer-pro` y `revisor`; suite 663 pasan; los JS no se ejecutan en pruebas (sin `node`).
+
 ## Hecho el 15/12/2026 (capa 1 integrada en la ficha: «Lo esencial del texto oficial»)
 
 - Arreglo de la capa 1 (`b9e8a506` y `f355ffc3`): «A quién» solo sale con encabezado de ámbito o beneficiarios; cobertura literal 52,2 → 25,2 %. Siglas («S.M.E., SA») sin cortes falsos, citas que empiezan en minúscula descartadas, anexos modelo fuera de Cuánto y Plazo.
