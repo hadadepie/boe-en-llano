@@ -9,6 +9,7 @@ nada ni ejecuta ningún modelo. El prototipo de cobertura está en herramientas/
 """
 
 import re
+import unicodedata
 
 from boe import resumir
 
@@ -325,6 +326,24 @@ def importes(p):
                                          or (_UNIDAD_PORCENTAJE.search(p[r[0]:r[1]]) and _COTIZACION.search(p[:r[0]]))))
 
 
+_FIN_FRASE = re.compile(r"\.\s")
+# La expresión tiene que ir pegada al importe: «[importe] máximo|total [de|es de|será de|asciende a|:]» justo antes, o
+# «importe máximo|total» seguido de hasta 4 palabras (sin cifras) y «de|es de|será de|asciende a». «\b» deja fuera «subtotal».
+_TIPO_PEGADO = re.compile(r"\b(maximo|total)\b(?:\s+(?:de|es de|sera de|asciende a))?\s*:?\s*$")
+_TIPO_CERCA = re.compile(r"\bimporte\s+(maximo|total)\b(?:\s+[a-z]+){0,4}?\s+(?:de|es de|sera de|asciende a)\s*$")
+
+
+def tipo_importe(p, ini):
+    """«maximo» o «total» si, en la frase del importe (desde el punto anterior hasta su inicio), «máximo»/«total» va
+    pegado a él (ver `_TIPO_PEGADO`/`_TIPO_CERCA`); None si no (mejor sin etiqueta que mal etiquetada).
+    Si aparecen las dos, la más cercana al importe. Sin tildes ni mayúsculas."""
+    previos = list(_FIN_FRASE.finditer(p, 0, ini))
+    previo = p[previos[-1].end() if previos else 0:ini]
+    previo = "".join(c for c in unicodedata.normalize("NFD", previo.lower()) if not unicodedata.combining(c))
+    cand = [(m.start(1), m.group(1)) for rx in (_TIPO_PEGADO, _TIPO_CERCA) if (m := rx.search(previo))]
+    return max(cand)[1] if cand else None
+
+
 def fila_cuanto(lista, inicio, excluir=()):
     """Primer importe literal de la parte que manda (el preámbulo cuenta cifras de contexto, no de la norma).
 
@@ -335,6 +354,8 @@ def fila_cuanto(lista, inicio, excluir=()):
             ini, fin = imp[0]
             r = fila(lista, i, ini, importe=lista[i][ini:fin])
             if r:
+                if t := tipo_importe(lista[i], ini):
+                    r["tipo_importe"] = t
                 return r
     return None
 
@@ -439,6 +460,7 @@ def capa1(norma, texto):
         return None
     filas = extraer(None, texto)  # sin norma: nada de «clasificado» (no es cita)
     res = {k: {"cita": f["cita"], "parrafo": f["parrafo"], "truncada": f["truncada"],
-               **({"importe": f["importe"]} if k == "cuanto" and f.get("importe") and f["importe"] in f["cita"] else {})}  # trozo literal de la cita (si la cita recortada lo deja fuera, no se guarda)
+               **({"importe": f["importe"], **({"tipo_importe": f["tipo_importe"]} if f.get("tipo_importe") else {})}
+                  if k == "cuanto" and f.get("importe") and f["importe"] in f["cita"] else {})}  # trozo literal de la cita (si la cita recortada lo deja fuera, no se guarda)
            for k in FILAS if (f := filas.get(k)) and len(f.get("cita") or "") >= MIN_CITA}
     return res if len(res) >= MIN_FILAS else None

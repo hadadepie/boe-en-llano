@@ -1109,4 +1109,5 @@ def test_la_ficha_pinta_la_lectura_por_capas_solo_con_tres_filas_y_marcada_como_
     assert "const MIN_FILAS_CAPA1 = 3;" in js  # la misma regla que boe.capa1.MIN_FILAS
     assert "Extraído del texto por reglas, no por IA" in js
     assert re.search(r'recorrido\(n, \{ destacado: true \}\) \|\| "",[^\n]*\n\s*bloqueLecturaPorCapas\(n\) \|\| ""', js)  # tras la tira de pasos
+    assert 'const ETIQUETA_IMPORTE = { maximo: "Máximo:", total: "Total:" };' in js  # tipo_importe de Cuánto
     assert not re.search(r"innerHTML[^\n]*capa1|capa1[^\n]*innerHTML", js)

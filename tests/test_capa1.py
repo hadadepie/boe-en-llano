@@ -35,8 +35,9 @@ def test_con_tres_filas_o_mas_se_guarda_solo_lo_citado():
     c = capa1.capa1({"rango": "Real Decreto"}, DECRETO)
     assert set(c) == {"que", "a_quien", "cuando", "cuanto", "plazo"}
     # Nada de «tipo» ni «clasificado»; solo Cuánto lleva además el «importe».
-    assert all(set(f) == {"cita", "parrafo", "truncada"} | ({"importe"} if k == "cuanto" else set()) for k, f in c.items())
+    assert all(set(f) == {"cita", "parrafo", "truncada"} | ({"importe", "tipo_importe"} if k == "cuanto" else set()) for k, f in c.items())
     assert c["cuanto"]["importe"] == "cincuenta y nueve mil trescientos diez euros"
+    assert c["cuanto"]["tipo_importe"] == "maximo"  # «El importe máximo asciende a…»
     assert c["que"]["cita"].startswith("Este real decreto tiene por objeto regular")
     assert c["a_quien"]["cita"] == "La entidad beneficiaria de la subvención será la Fundación Ejemplo."
 
@@ -267,3 +268,44 @@ def test_cuanto_descarta_la_tolerancia_de_cotizacion_de_las_monedas():
     assert [q[a:b] for a, b in capa1.importes(q)] == ["1.440.000 euros", "4 %"]
     r = "Los años de cotización efectiva darán lugar a un porcentaje del 50 por ciento de la base reguladora."
     assert [r[a:b] for a, b in capa1.importes(r)] == ["50 por ciento"]  # cotización de la Seguridad Social: sí cuenta
+
+
+def _tipo(frase):
+    return capa1.tipo_importe(frase, capa1.importes(frase)[0][0])
+
+
+def test_tipo_importe_maximo_total_ambas_o_ninguna():
+    assert _tipo("El importe máximo de la subvención será de 1.600.000 euros.") == "maximo"
+    assert _tipo("Se concede un préstamo por un importe máximo de 1.000 euros.") == "maximo"
+    assert _tipo("Se concede un crédito por IMPORTE TOTAL de 1.000 euros.") == "total"
+    assert _tipo("Con un importe máximo y un total de 1.000 euros.") == "total"  # gana el más cercano  # ambas: máximo
+    assert _tipo("Se concede una ayuda de 1.000 euros.") is None
+    assert _tipo("Al MAXIMO de 1.000 euros por persona.") == "maximo"  # sin tilde
+    assert _tipo("Con un máximo de 1.000 euros por persona.") == "maximo"
+    assert _tipo("Tendrá un MÁXIMO DE 1.000 euros.") == "maximo"
+
+
+def test_tipo_importe_solo_mira_la_frase_del_importe():
+    # «importe máximo» en la frase anterior no cuenta; en la del importe, sí.
+    assert _tipo("El importe máximo se fija luego. La ayuda será de 1.000 euros.") is None
+    assert _tipo("La ayuda será de 1.000 euros. El importe total se fija luego.") is None
+
+
+def test_tipo_importe_ejemplos_del_boe():
+    # BOE-A-2023-24207 (párrafo 48) y BOE-A-2023-25075 (párrafo 10), tal como están en los datos.
+    maximo = "El préstamo a CEDIEF A.I.E. se concederá por un importe máximo de\xa01.397.664.000 euros y tiene carácter plurianual."
+    total = "Se concede un crédito extraordinario, por importe total de\xa01.000 euros en el presupuesto para\xa02023, para la financiación de las necesidades del Departamento."
+    assert _tipo(maximo) == "maximo"
+    assert _tipo(total) == "total"
+
+
+def test_sin_tipo_no_se_guarda_el_campo():
+    texto = DECRETO.replace("El importe máximo asciende a", "La cuantía asciende a")
+    assert "tipo_importe" not in capa1.capa1({}, texto)["cuanto"]
+
+
+def test_tipo_importe_sin_falsos_positivos():
+    assert _tipo("El plazo máximo de tres meses se cuenta desde la solicitud y la ayuda será de 1.000 euros.") is None
+    assert _tipo("El total de beneficiarios es 50 y la ayuda de 1.000 euros.") is None
+    assert _tipo("Se admite un máximo de 3 plazas con una ayuda de 1.000 euros.") is None
+    assert _tipo("Subtotal de gastos: 1.000 euros.") is None

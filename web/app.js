@@ -1910,6 +1910,7 @@ function recorrido(n, { compacto = false, destacado = false } = {}) {
 // generado. El bloque solo existe si la norma trae al menos tres filas con cita; el resto de normas no lo lleva.
 const FILAS_CAPA1 = [["que", "Qué"], ["a_quien", "A quién"], ["cuando", "Cuándo"], ["cuanto", "Cuánto"], ["plazo", "Plazo"]];
 const MIN_FILAS_CAPA1 = 3;
+const ETIQUETA_IMPORTE = { maximo: "Máximo:", total: "Total:" }; // «tipo_importe» de Cuánto (boe.capa1.tipo_importe)
 
 function bloqueLecturaPorCapas(n) {
   const c = n.capa1;
@@ -1923,9 +1924,10 @@ function bloqueLecturaPorCapas(n) {
       const f = c[clave];
       // Cuánto enseña solo el importe (trozo literal de la cita), como en la maqueta; las demás filas, la frase.
       const literal = clave === "cuanto" && f.importe ? f.importe : `${f.cita}${f.truncada ? " […]" : ""}`;
+      const tipo = clave === "cuanto" && f.importe ? ETIQUETA_IMPORTE[f.tipo_importe] : null;
       return el("div", { clase: "capa1-fila" },
         el("dt", { texto: etiqueta }),
-        el("dd", {}, `«${literal}»`, " ", el("span", { clase: "capa1-parrafo", texto: `párrafo ${f.parrafo}` })));
+        el("dd", {}, tipo ? el("strong", { clase: "capa1-tipo", texto: tipo }) : "", tipo ? " " : "", `«${literal}»`, " ", el("span", { clase: "capa1-parrafo", texto: `párrafo ${f.parrafo}` })));
     })),
     el("p", { clase: "aviso", texto: (n.ficha || {}).aviso || "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial." }));
 }
