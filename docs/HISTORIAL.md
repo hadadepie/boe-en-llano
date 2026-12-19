@@ -3,6 +3,10 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 19/12/2026 (propuestas de desinformación, bloque 2: frase de «¿Quién decidió?» y compartir)
+- Frase de «¿Quién decidió?» (`DECISION.gobierno.corto`, `web/app.js:40`): «…sin votación, como permite la ley» (`dba565d3`, `078b9a9f`). Un revisor objetó que la clave `gobierno` incluye resoluciones, circulares e instrucciones de órganos distintos del Gobierno, y que «la ley no exige» no tenía fuente; decisión de la autora. Pendiente aparte: la nota de la ficha (`app.js:1816`, «la ley no exige votarla») tiene el mismo reparo.
+- Compartir con contexto (`6b2222b1`, `93610f9b`, `f1701ff6`): `compartirNorma` añade «tipo · publicado el fecha · id BOE» (p. ej. «Real Decreto · publicado el 28 nov 2026 · BOE-A-2026-25029»); en escritorio se copian titular, línea de contexto y enlace, y el aviso dice «Texto y enlace copiados»; la fecha va sin punto en el mes. Sin comprobar: el botón en un móvil real; la prueba JS no se ha ejecutado (sin `node`).
+
 ## Hecho el 19/12/2026 (propuestas de desinformación: buscador y subvenciones)
 - Buscador (`0b423b5f`): `buscar.json` lleva el número oficial como 6.º campo (+37 KB, 776 KB); `buscarNormas` coincide con titular, id y número. El texto de cero resultados avisa del alcance (sección I desde el 17/08/2023) y enlaza a boe.es. Comprobado en el navegador.
 - Subvenciones (`1bfdcf42`): 4.º impacto `Subvención` («Reparte dinero a una entidad», ocre) para la regla de «concesión directa»: 400 normas pasan de Técnico (1.070 → 670). Las 4 sentencias y las 9 correcciones que citan concesiones siguen Técnico; la orden y el decreto-ley autonómico (Stellantis) pasan. No se destaca. Textos de `como.html`, `guia.html`, `explorar.js`, `portada.js:63`, README y línea en «Correcciones» (19/12). Hecho con `implementer-pro` y `revisor`; suite 663 pasan; los JS no se ejecutan en pruebas (sin `node`).
