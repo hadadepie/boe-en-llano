@@ -157,7 +157,7 @@ function pintarDecisionesEsencial(normas, filas) {
 }
 
 // ---------- Buscador ----------
-// Busca palabras del titular en todas las normas de todas las semanas (datos/buscar.json,
+// Busca palabras del titular, el identificador BOE y el número oficial (33/2020) en todas las normas de todas las semanas (datos/buscar.json,
 // que solo se descarga al empezar a escribir). Sin tildes ni mayúsculas; todas las palabras
 // deben aparecer. Los resultados salen de la más reciente a la más antigua.
 
@@ -169,7 +169,7 @@ const sinTildes = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(
 function cargarBusqueda() {
   if (!busquedaDatos) {
     busquedaDatos = cargarIndiceBusqueda()
-      .then((filas) => filas.map((fila) => ({ fila, texto: sinTildes(fila[2]) })))
+      .then((filas) => filas.map((fila) => ({ fila, texto: sinTildes(`${fila[2]} ${fila[0]} ${fila[5] || ""}`) })))
       .catch((error) => { busquedaDatos = null; throw error; });
   }
   return busquedaDatos;
@@ -208,9 +208,13 @@ function prepararBuscador() {
     const encontradas = buscarNormas(lista, consulta);
     if (encontradas === null) { panel.hidden = true; return; }
     panel.hidden = false;
-    $("resultados-cuenta").textContent = !encontradas.length
-      ? "Ninguna norma coincide. Prueba con otra palabra (solo se busca en los titulares)."
-      : encontradas.length > MAX_RESULTADOS
+    if (!encontradas.length) {
+      $("resultados-cuenta").replaceChildren(
+        "No hay ninguna norma con eso entre las publicadas aquí. Ojo: la web solo recoge las normas generales " +
+        "(sección I del BOE) desde el 17/08/2023, así que no encontrarla no significa que no exista ni que sea falsa. " +
+        "Puedes comprobarla en el buscador oficial: ",
+        el("a", { href: "https://www.boe.es/buscar/", target: "_blank", rel: "noopener" }, "boe.es"), ".");
+    } else $("resultados-cuenta").textContent = encontradas.length > MAX_RESULTADOS
         ? `${miles(encontradas.length)} normas coinciden; se muestran las ${MAX_RESULTADOS} más recientes. Añade otra palabra para afinar.`
         : `${plural(encontradas.length, "norma coincide", "normas coinciden")}.`;
     $("resultados-lista").replaceChildren(...encontradas.slice(0, MAX_RESULTADOS).map(filaResultado));

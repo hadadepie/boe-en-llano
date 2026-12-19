@@ -1103,11 +1103,12 @@ def norma_detalle(n):
 def indice_busqueda(datos):
     """Lo mínimo para buscar por palabras del titular en todas las semanas.
 
-    Cada norma es [id, fecha, titular, posición del tema en `temas` (-1 si no tiene), impacto],
-    de la más reciente a la más antigua. Crece unos 16 KB por cada 100 normas (unos 4 KB al servirse comprimido)."""
+    Cada norma es [id, fecha, titular, posición del tema en `temas` (-1 si no tiene), impacto, número oficial
+    (p. ej. «33/2020»; None si no tiene)], de la más reciente a la más antigua. Se busca también por id y número. Crece unos 16 KB por cada 100 normas (unos 4 KB al servirse comprimido)."""
     temas = datos.get("temas") or []
     filas = [[n["id"], n.get("fecha"), n.get("titular") or n.get("titulo") or "",
-              temas.index(n["tema"]) if n.get("tema") in temas else -1, n.get("impacto")]
+              temas.index(n["tema"]) if n.get("tema") in temas else -1, n.get("impacto"),
+              n.get("numero_oficial")]
              for n in datos["normas"]]
     filas.sort(key=lambda f: (f[1] or "", f[0]), reverse=True)
     return {"generado": datos.get("generado"), "normas": filas}

@@ -289,7 +289,7 @@ function cargarSemana(id) {
   return cache.semanas[id];
 }
 
-// Filas de buscar.json: [id, fecha, titular, tema, impacto]. Se descarga una sola vez y solo
+// Filas de buscar.json: [id, fecha, titular, tema, impacto, número oficial]. Se descarga una sola vez y solo
 // cuando hace falta (buscador, o abrir una ficha de otra semana).
 function cargarIndiceBusqueda() {
   if (!cache.busqueda) {

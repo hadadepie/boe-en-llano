@@ -383,12 +383,12 @@ def test_seguimiento_decide_por_el_codigo_del_boe_y_recoge_las_nulidades():
 
 def test_indice_de_busqueda_es_ligero_y_va_de_reciente_a_antiguo():
     datos = {"generado": "g", "temas": ["Vivienda", "Salud"], "normas": [
-        {"id": "A", "fecha": "2026-11-17", "titular": "Alquiler de vivienda", "titulo": "largo", "tema": "Salud", "impacto": "Directo"},
+        {"id": "A", "fecha": "2026-11-17", "titular": "Alquiler de vivienda", "titulo": "largo", "tema": "Salud", "impacto": "Directo", "numero_oficial": "33/2020"},
         {"id": "B", "fecha": "2026-11-20", "titular": None, "titulo": "Solo título", "tema": "Otro", "impacto": "Técnico"},
     ]}
     b = exportar.indice_busqueda(datos)
-    assert b["normas"] == [["B", "2026-11-20", "Solo título", -1, "Técnico"],
-                           ["A", "2026-11-17", "Alquiler de vivienda", 1, "Directo"]]
+    assert b["normas"] == [["B", "2026-11-20", "Solo título", -1, "Técnico", None],
+                           ["A", "2026-11-17", "Alquiler de vivienda", 1, "Directo", "33/2020"]]
 
 
 def test_decision_separa_lo_que_se_vota_de_lo_que_decide_el_gobierno():
