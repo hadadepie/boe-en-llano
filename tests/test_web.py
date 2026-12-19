@@ -1169,3 +1169,44 @@ def test_la_ficha_pintada_lleva_el_aviso_una_vez_aunque_falte_en_los_datos():
     assert d[1] == "titular" and d[2:4] == ["bloqueUnVistazo", "recorrido"] and d[4].startswith("Lo esencial del texto oficial")
     assert sum(x.count("no es asesoramiento jurídico") for x in d) == 1
     assert d[-1] == "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial."
+
+
+# «¿Qué es?» con distintas filas «Qué» en «Lo esencial»: devuelve el texto de la respuesta y el del detalle.
+GUION_QUE_ES = r"""
+const fs = require("fs"), vm = require("vm");
+const nodo = () => ({ hijos: [], className: "", textContent: "", append(...h) { this.hijos.push(...h); }, setAttribute() {}, addEventListener() {} });
+const contexto = { console, window: {}, document: { title: "", createElement: nodo, getElementById: nodo, addEventListener() {} } };
+vm.createContext(contexto);
+vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), contexto);
+console.log(vm.runInContext(`
+  for (const f of ["lineaTipo", "termino", "seccionCambios"]) globalThis[f] = () => f;
+  bloqueCreditos = () => [];
+  const texto = (x) => typeof x === "string" ? x : Array.isArray(x) ? x.map(texto).join(" ") : (x.textContent || "") + x.hijos.map(texto).join(" ");
+  pregunta = (q, respuesta, detalle) => ({ respuesta: texto(respuesta), detalle: texto(detalle) });
+  const fila = { cita: "una cita", parrafo: 1 };
+  const objeto = "1. Esta orden tiene por objeto regular las ayudas al alquiler.";
+  const caso = (capa1) => preguntaQueEs({ id: "x", fecha: "2026-12-01", titulo: "Orden", rango: "Orden", organo: "Ministerio",
+    resumen_cambios: { articulos: 2, normas: 1 }, textos_oficiales: { objeto: { texto: objeto } }, capa1 });
+  const bloque = (cita) => ({ que: { cita, parrafo: 1 }, cuando: fila, plazo: fila });
+  JSON.stringify({
+    contenida: caso(bloque("ESTA orden tiene por objeto regular  las ayudas al alquiler y fijar sus bases:")),
+    corta: caso(bloque("Esta orden tiene por objeto regular las ayudas")),
+    distinta: caso(bloque("Se convocan las becas del curso.")),
+    sin_bloque: caso({ que: { cita: objeto, parrafo: 1 }, cuando: fila }),
+  });
+`, contexto));
+"""
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+def test_que_es_no_repite_la_frase_que_ya_ensena_lo_esencial():
+    r = subprocess.run(["node", "-e", GUION_QUE_ES, str(WEB / "app.js")], capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    d = json.loads(r.stdout)
+    cambia = "Cambia 2 artículos de 1 norma."
+    assert d["contenida"]["respuesta"].strip() == f"Orden (Ministerio). {cambia}"
+    assert cambia not in d["contenida"]["detalle"]
+    for caso in ("corta", "distinta", "sin_bloque"):
+        assert "Según la propia norma:" in d[caso]["respuesta"], caso
+        assert "regular las ayudas al alquiler" in d[caso]["respuesta"], caso
+        assert d[caso]["detalle"].count(cambia) == 1, caso

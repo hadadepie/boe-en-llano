@@ -989,14 +989,18 @@ function preguntaQueEs(n) {
   const cambia = rc.articulos ? ` Cambia ${plural(rc.articulos, "artículo", "artículos")} de ${plural(rc.normas, "norma", "normas")}.`
     : ((n.vida || {}).modifica || []).length ? ` Modifica ${plural(n.vida.modifica.length, "norma", "normas")}.` : "";
   const oficial = textosOficiales(n);
+  // Si la fila «Qué» de «Lo esencial» ya contiene entera la frase que iría aquí, no se repite.
+  const citaObjeto = !ok && oficial.objeto ? normalizarCita(primeraFrase(sinNumeracion(oficial.objeto.texto), 230)) : "";
+  const queCita = (filasCapa1(n) || []).some(([clave]) => clave === "que") ? normalizarCita(n.capa1.que.cita) : "";
+  const repetida = citaObjeto !== "" && queCita.includes(citaObjeto);
   const respuesta = ok
     ? [el("span", { clase: "etiqueta experimental", texto: "IA experimental" }), " ", ficha.que_cambia]
-    : oficial.objeto
+    : oficial.objeto && !repetida
       ? [el("span", { clase: "fuente-respuesta", texto: "Según la propia norma: " }), `«${primeraFrase(sinNumeracion(oficial.objeto.texto), 230)}»`]
       : `${n.rango || "Norma"}${n.organo ? ` (${n.organo})` : ""}.${cambia}`;
 
   const detalle = [lineaTipo(n)];
-  if (!ok && oficial.objeto && cambia) detalle.push(el("p", { texto: cambia.trim() }));
+  if (!ok && oficial.objeto && !repetida && cambia) detalle.push(el("p", { texto: cambia.trim() }));
   const aprobada = fechaDeLaNorma(n.titulo, n.rango);
   detalle.push(el("p", { clase: "dato-clave" }, el("strong", { texto: "Fechas: " }),
     aprobada ? `es del ${aprobada} (la fecha de su título: cuando se aprobó, firmó o dictó) y se publicó en el BOE el ${fechaMedia(n.fecha)}. ` : `se publicó en el BOE el ${fechaMedia(n.fecha)}. `,
@@ -1912,11 +1916,21 @@ const FILAS_CAPA1 = [["que", "Qué"], ["a_quien", "A quién"], ["cuando", "Cuán
 const MIN_FILAS_CAPA1 = 3;
 const ETIQUETA_IMPORTE = { maximo: "Máximo:", total: "Total:" }; // «tipo_importe» de Cuánto (boe.capa1.tipo_importe)
 
-function bloqueLecturaPorCapas(n) {
+// Filas con cita que enseña el bloque, o null si la norma no lo lleva.
+function filasCapa1(n) {
   const c = n.capa1;
   if (!c) return null;
   const filas = FILAS_CAPA1.filter(([clave]) => c[clave] && c[clave].cita);
-  if (filas.length < MIN_FILAS_CAPA1) return null;
+  return filas.length < MIN_FILAS_CAPA1 ? null : filas;
+}
+
+// Para comparar dos citas: sin numeración inicial, sin «…», punto o dos puntos finales y sin distinguir mayúsculas.
+const normalizarCita = (t) => sinNumeracion((t || "").replace(/\s+/g, " ").trim()).replace(/[\s….:]+$/, "").toLowerCase();
+
+function bloqueLecturaPorCapas(n) {
+  const c = n.capa1;
+  const filas = filasCapa1(n);
+  if (!filas) return null;
   return el("section", { clase: "capa1", "aria-labelledby": "capa1-titulo" },
     el("h3", { id: "capa1-titulo", texto: "Lo esencial del texto oficial" }),
     el("p", { clase: "nota", texto: "Extraído del texto por reglas, no por IA: son citas literales del BOE." }),
