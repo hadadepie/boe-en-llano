@@ -4,8 +4,8 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 20/12/2026 (Action arreglada y guía: cómo comprobar un mensaje que cita el BOE)
-- Action semanal del 20/12 fallida en «Pruebas»: una prueba de `tests/test_web.py` reasignaba la const `titularLargo`. Arreglada en `35b1c10b` (subida). Node LTS instalado en este ordenador (`C:\Program Files\nodejs`): 701 pruebas pasan, ninguna saltada. La autora confirma que la Action ya funciona.
-- Propuesta 2 de desinformación: pregunta «¿cómo lo compruebo?» en `web/guia.html` y línea en «Correcciones» (`6b2e0ee4`, en local, sin subir; textos aprobados por la autora). El buscador de boe.es no encuentra por identificador (BOE-A-…), sí por número; con identificador se abre `boe.es/buscar/doc.php?id=…`.
+- Action semanal del 20/12 fallida en «Pruebas»: una prueba de `tests/test_web.py` reasignaba la const `titularLargo`. Arreglada en `35b1c10b` (subida). Node LTS instalado en este ordenador (`C:\Program Files\nodejs`): 701 pruebas pasan, ninguna saltada. La ejecución en «solo publicar» salió en verde; la completa falló después al descargar: `www.boe.es` no respondió desde el servidor de GitHub (4 intentos de 30 s, sumario del 14/12). En local, `boe.principal --dias 7` termina bien, también en un clon limpio; los datos de esa prueba se descartaron.
+- Propuesta 2 de desinformación: pregunta «¿cómo lo compruebo?» en `web/guia.html` y línea en «Correcciones» (`6b2e0ee4`, subida; textos aprobados por la autora). El buscador de boe.es no encuentra por identificador (BOE-A-…), sí por número; con identificador se abre `boe.es/buscar/doc.php?id=…`.
 
 ## Hecho el 20/12/2026 (la ficha no repite la frase de «Qué»)
 - «¿Qué es?» ya no cita el objeto de la norma cuando la fila «Qué» lo contiene entero (`4edc2b8f`, decisión de la autora): unas 645 fichas, según `herramientas/medir_repeticiones_ficha.py`. Comprobado en vista previa de escritorio. Sin comprobar: la prueba con Node (solo corre en la Action).
