@@ -1152,10 +1152,9 @@ vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), contexto);
 console.log(vm.runInContext(`
   for (const f of ["etiquetas", "bloqueUnVistazo", "recorrido", "botonCompartir", "listaPreguntas", "identificadorBoe"]) globalThis[f] = () => f;
   for (const f of ["preguntaQueEs", "preguntaPorQue", "preguntaCompetencia", "preguntaQuienAplica", "preguntaQuienApoyo", "preguntaDespues", "preguntaEncargos"]) globalThis[f] = () => null;
-  titularLargo = () => "titular";
   const texto = (x) => typeof x === "string" ? x : (x.textContent || "") + x.hijos.map(texto).join(" ");
   const fila = { cita: "una cita", parrafo: 1 };
-  pintarFicha({ capa1: { que: fila, cuando: fila, plazo: fila } });
+  pintarFicha({ titulo: "titular", capa1: { que: fila, cuando: fila, plazo: fila } });
   JSON.stringify(caja.hijos.map(texto));
 `, contexto));
 """
