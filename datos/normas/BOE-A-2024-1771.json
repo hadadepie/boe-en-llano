@@ -89,7 +89,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-1771",
     "entrada_en_vigor": "Entrada en vigor: 1 de febrero de 2024, en la forma y aplicabilidad indicadas en la disposición final 11.",
     "notas": [
@@ -132,7 +132,12 @@
         "id": "BOE-A-1992-28925"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

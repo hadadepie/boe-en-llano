@@ -70,7 +70,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-24412",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final única, el 1 de diciembre de 2023.",
     "notas": [
@@ -148,9 +148,15 @@
         "relacion": "Corrección de errores",
         "texto": "del art. 9, en BOE núm. 309 de 27 de diciembre de 2023",
         "id": "BOE-A-2023-26332",
-        "fecha": "2023-12-27"
+        "fecha": "2023-12-27",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

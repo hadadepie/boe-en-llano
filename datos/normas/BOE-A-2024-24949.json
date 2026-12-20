@@ -63,7 +63,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24949",
     "entrada_en_vigor": "Efectos en la forma indicada en la disposición final única.",
     "notas": [
@@ -81,9 +81,15 @@
         "relacion": "Se actualiza",
         "texto": "para el período impositivo 2025, los índices indicados, por Orden HAC/484/2026, de 14 de mayo",
         "id": "BOE-A-2026-10667",
-        "fecha": null
+        "fecha": null,
+        "codigo": "404"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

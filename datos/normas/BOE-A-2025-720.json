@@ -99,7 +99,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-720",
     "entrada_en_vigor": null,
     "notas": [
@@ -453,57 +453,71 @@
         "relacion": "Recurso",
         "texto": "7410/2025 promovido contra la disposición adicional 7, en la redacción dada por la disposición final 14 de la Ley 4/2025, de 18 de julio",
         "id": "BOE-A-2025-23827",
-        "fecha": null
+        "fecha": null,
+        "codigo": "552"
       },
       {
         "relacion": "Recurso",
         "texto": "1840/2025, promovido contra los arts. 37.5 y 6, 39.9 y 54.19, disposición adicional 7, disposición transitoria 4 y disposición derogatoria única.m) y n)",
         "id": "BOE-A-2025-12196",
-        "fecha": null
+        "fecha": null,
+        "codigo": "552"
       },
       {
         "relacion": "Se declara",
         "texto": "en el Recurso 1843/2025, la inconstitucionalidad y nulidad de la disposición derogatoria única.m), en la redacción dada por la disposición derogatoria única.d) del Decreto-ley 5/2024, de 13 de diciembre, por Sentencia 28/2026, de 25 de marzo",
         "id": "BOE-A-2026-9593",
-        "fecha": null
+        "fecha": null,
+        "codigo": "470"
       },
       {
         "relacion": "Se deroga",
         "texto": "con efectos desde el 1 de enero de 2026, la disposición adicional 1, por Decreto-ley 7/2025, de 24 de octubre",
         "id": "BOE-A-2025-24161",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se deroga",
         "texto": "las disposiciones transitoria 11 y derogatoria m) y SE MODIFICA el art. 19.3 y 4 , por Decreto-ley 5/2024, de 13 de diciembre",
         "id": "BOE-A-2025-721",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se modifica",
         "texto": "la exposición de motivos, el art. 16.1, la disposición adicional 7 y SE AÑADE los títulos IV, V y las disposiciones adicionales 12 y 13, por Ley 4/2026, de 11 de junio",
         "id": "BOE-A-2026-15579",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición adicional 7, por Ley 4/2025, de 18 de julio",
         "id": "BOE-A-2025-22026",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición adicional 4.4, por Decreto-ley 5/2025, de 16 de mayo",
         "id": "BOE-A-2025-14463",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición adicional 7, por Decreto-ley 6/2024, de 13 de diciembre",
         "id": "BOE-A-2025-722",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

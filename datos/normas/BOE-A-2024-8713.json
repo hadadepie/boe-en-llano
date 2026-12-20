@@ -76,7 +76,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-8713",
     "entrada_en_vigor": null,
     "notas": [],
@@ -92,15 +92,22 @@
         "relacion": "Se corrigen errores",
         "texto": "en la Orden ISM/812/2024, de 26 de julio, en BOE núm. 225 de 17 de septiembre de 2024",
         "id": "BOE-A-2024-18531",
-        "fecha": "2024-09-17"
+        "fecha": "2024-09-17",
+        "codigo": "203"
       },
       {
         "relacion": "Se modifica",
         "texto": "la parte expositiva, los arts. 2.3, 3, 5.2, 6, la disposición adicional 2 y SE AÑADE la 3, por Orden ISM/812/2024, de 26 de julio",
         "id": "BOE-A-2024-15859",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

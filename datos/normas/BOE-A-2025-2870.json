@@ -79,7 +79,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-2870",
     "entrada_en_vigor": "Efectos de los arts. 7.2 y 8 desde el 15 de septiembre de 2026 y del art. 9 desde el 7 de junio de 2025.",
     "notas": [
@@ -97,9 +97,15 @@
         "relacion": "Se modifica",
         "texto": "la disposición final 3.3, con cambio de efectos, por Orden TDF/558/2026, de 4 de junio",
         "id": "BOE-A-2026-12045",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

@@ -63,7 +63,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25882",
     "entrada_en_vigor": null,
     "notas": [],
@@ -73,15 +73,22 @@
         "relacion": "Se actualiza",
         "texto": "para el período impositivo 2024, los índices indicados, por Orden HAC/408/2025, de 28 de abril",
         "id": "BOE-A-2025-8570",
-        "fecha": null
+        "fecha": null,
+        "codigo": "404"
       },
       {
         "relacion": "Se modifica",
         "texto": "con los efectos señalados, el anexo I, por Orden HAC/1347/2024, de 28 de noviembre",
         "id": "BOE-A-2024-24949",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

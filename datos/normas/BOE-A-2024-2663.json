@@ -61,7 +61,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-2663",
     "entrada_en_vigor": null,
     "notas": [
@@ -94,9 +94,15 @@
         "relacion": "Se modifica",
         "texto": "los arts. 175, 179 y 180, por Ley 5/2024, de 27 de diciembre",
         "id": "BOE-A-2025-2145",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

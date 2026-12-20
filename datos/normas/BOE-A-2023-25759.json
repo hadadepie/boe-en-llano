@@ -85,7 +85,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25759",
     "entrada_en_vigor": "Entrada en vigor: 21 de diciembre de 2023, en la forma indicada en la disposición final 9.",
     "notas": [
@@ -148,15 +148,22 @@
         "relacion": "Corrección de errores",
         "texto": "con variación de preceptos modificadores, en BOE núm. 3, de 3 de enero de 2024",
         "id": "BOE-A-2024-135",
-        "fecha": "2024-01-03"
+        "fecha": "2024-01-03",
+        "codigo": "201"
       },
       {
         "relacion": "Se deroga",
         "texto": "por Resolución de 10 de enero de 2024",
         "id": "BOE-A-2024-664",
-        "fecha": "2024-01-10"
+        "fecha": "2024-01-10",
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [
     {

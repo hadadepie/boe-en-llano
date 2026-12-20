@@ -61,7 +61,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-23733",
     "entrada_en_vigor": null,
     "notas": [],
@@ -77,9 +77,15 @@
         "relacion": "Se deroga",
         "texto": "por Orden HAC/641/2024, de 25 de junio",
         "id": "BOE-A-2024-12946",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [
     {

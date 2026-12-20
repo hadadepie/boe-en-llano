@@ -1,0 +1,123 @@
+{
+  "id": "BOE-A-2026-26580",
+  "fecha_publicacion": "2026-12-19",
+  "departamento_sumario": "COMUNIDAD DE MADRID",
+  "epigrafe": "Arrendamientos urbanos. Fianzas",
+  "titulo": "Ley 6/2026, de 7 de octubre, por la que se modifica la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26580",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26580.pdf",
+  "rango": "Ley",
+  "departamento": "Comunidad de Madrid",
+  "origen_legislativo": "Autonómico",
+  "numero_oficial": "6/2026",
+  "fecha_disposicion": "2026-10-07",
+  "fecha_vigencia": null,
+  "url_eli": null,
+  "materias": [
+    "Arrendamientos urbanos",
+    "Fianza",
+    "Infracciones",
+    "Madrid",
+    "Organización de las Comunidades Autónomas",
+    "Procedimiento sancionador",
+    "Sanciones"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-1998-7942",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "El artículo 36 de la Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos, regula el régimen de la fianza de arrendamientos urbanos, estableciendo que a la celebración del contrato será obligatoria su exigencia y prestación. La disposición adicional tercera de la citada ley permite a las Comunidades Autónomas establecer la obligación de que los arrendadores de finca urbana depositen su importe a disposición de la administración autonómica o del ente público que se designe, hasta la extinción del correspondiente contrato.",
+      "En el ámbito de la Comunidad de Madrid, la gestión de la titularidad, administración y concierto de las fianzas correspondientes a los inmuebles sitos en su territorio y a los suministros prestados a los mismos está encomendada a la Agencia de Vivienda Social, de conformidad con lo previsto en el artículo 4 del Decreto 181/1996, de 5 de diciembre, por el que se regula el régimen de depósito de fianzas de arrendamientos en la Comunidad de Madrid, así como en los artículos 1.1.f) del Decreto 244/2015, de 29 de diciembre, del Consejo de Gobierno, por el que se establece la organización, estructura y régimen de funcionamiento de la Agencia de Vivienda Social de la Comunidad de Madrid.",
+      "La Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid, establece y regula la potestad sancionadora y de vigilancia e inspección de la Comunidad de Madrid respecto del cumplimiento de la obligación de depósito de las fianzas.",
+      "La modificación que se pretende acometer, en primer lugar y por razones de seguridad jurídica, viene a actualizar el régimen de recursos administrativos contra las resoluciones sancionadoras del Director Gerente de la Agencia de Vivienda Social de la Comunidad de Madrid en materia de fianzas de arrendamiento establecido en el artículo 10 de la citada ley, que preveía la interposición de «recurso ordinario ante el Consejero de Obras Públicas, Urbanismo y Transporte», para adecuarlo a lo previsto en el artículo 53.2 de la Ley 1/1983, de 13 de diciembre, del Gobierno y Administración de la Comunidad de Madrid, cuya modificación, operada por la Ley 8/1999, de 9 de abril, de Adecuación de la Normativa de la Comunidad de Madrid a la Ley Estatal 4/1999, de 13 de enero, dispuso que «Los actos dictados por los órganos de gobierno de los organismos autónomos agotan la vía administrativa, salvo que su ley de creación establezca otra».",
+      "Ni el Decreto 244/2015, de 29 de diciembre, por el que se establece la organización, estructura y régimen de funcionamiento de la Agencia de Vivienda Social de la Comunidad de Madrid, ni la derogada Ley 1/1993, de 14 de enero, de Reordenación de Funciones y Organización del Organismo Autónomo Instituto de la Vivienda de Madrid, establecieron excepción alguna a lo previsto en el artículo 53.2 de la Ley 1/1983, de 13 de diciembre."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 46,
+      "texto": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid»."
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "comunidad",
+      "motivo": "norma de la propia comunidad (Comunidad de Madrid)",
+      "texto": "La comunidad autónoma"
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "Asimismo, se establece el deber de atender los requerimientos de comparecencia ante los inspectores de la Agencia de Vivienda Social de la Comunidad de Madrid cuando al efecto fueren debidamente requeridos.»",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Respecto de las restantes obligaciones, la multa a imponer será entre 30,05 y 300,50 euros, en la cuantía que se determine reglamentariamente para cada tipo de infracción.",
+      "parrafo": 26,
+      "truncada": false,
+      "importe": "300,50 euros"
+    }
+  },
+  "tema": "Vivienda y urbanismo",
+  "impacto": "Directo",
+  "ambito": "Comunidad de Madrid",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "4 puntos",
+      "epígrafe: arrendamientos urbanos",
+      "materia: arrendamientos urbanos"
+    ],
+    "motivos_impacto": [
+      "afecta a mucha gente: arrendamientos urbanos"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifica la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26580",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-20"
+  }
+}

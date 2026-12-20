@@ -59,7 +59,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-1773",
     "entrada_en_vigor": "Esta norma se entiende implícitamente derogada por la Resolución de 20 de enero de 2025, con efectos desde el 5 de febrero de 2025 BOE-A-2025-1329.",
     "notas": [
@@ -67,7 +67,12 @@
       "Esta norma se entiende implícitamente derogada por la Resolución de 20 de enero de 2025, con efectos desde el 5 de febrero de 2025 BOE-A-2025-1329."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [],
   "competencias": {

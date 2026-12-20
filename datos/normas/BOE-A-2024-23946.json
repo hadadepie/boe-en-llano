@@ -60,7 +60,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-23946",
     "entrada_en_vigor": null,
     "notas": [],
@@ -70,9 +70,15 @@
         "relacion": "Se corrigen errores",
         "texto": "por Orden PJC/519/2025, de 23 de mayo",
         "id": "BOE-A-2025-10312",
-        "fecha": null
+        "fecha": null,
+        "codigo": "203"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

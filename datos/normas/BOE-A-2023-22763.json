@@ -72,7 +72,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22763",
     "entrada_en_vigor": null,
     "notas": [],
@@ -93,9 +93,15 @@
         "relacion": "Se modifica",
         "texto": "el art. 42 y la disposición final 3, por Real Decreto 813/2026, de 7 de octubre",
         "id": "BOE-A-2026-20915",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios_recibidos": [
     {

@@ -96,7 +96,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-1",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 6, el 10 de diciembre de 2024.",
     "notas": [
@@ -526,39 +526,50 @@
         "relacion": "Corrección de errores",
         "texto": "en DOGV núm. 10009, de 19 de diciembre de 2024",
         "id": "DOGV-r-2024-90237",
-        "fecha": "2024-12-19"
+        "fecha": "2024-12-19",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en BOE num. 6 de 7 de enero de 2025",
         "id": "BOE-A-2025-302",
-        "fecha": "2025-01-07"
+        "fecha": "2025-01-07",
+        "codigo": "201"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 46 y la disposición adicional 5, por Ley 5/2026, de 31 de julio",
         "id": "BOE-A-2026-19331",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "determinados preceptos y SE AÑADE la disposición transitoria 5, por Ley 3/2026, de 29 de junio",
         "id": "BOE-A-2026-15683",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "determinados preceptos y SE AÑADE la disposición transitoria 5, por Decreto-ley 14/2025, de 26 de diciembre",
         "id": "DOGV-r-2025-90320",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición transitoria 3.3, por Ley 2/2025, de 15 de abril",
         "id": "BOE-A-2025-9743",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

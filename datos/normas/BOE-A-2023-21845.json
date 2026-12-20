@@ -73,7 +73,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-21845",
     "entrada_en_vigor": null,
     "notas": [],
@@ -99,9 +99,15 @@
         "relacion": "Se modifica",
         "texto": "con efectos desde el 2 de enero de 2025, determinados preceptos, SE SUPRIME el art. 23 y SE AÑADE el art. 11 bis, por Real Decreto 1303/2024, de 23 de diciembre",
         "id": "BOE-A-2024-26924",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

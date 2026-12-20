@@ -74,7 +74,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3215",
     "entrada_en_vigor": "Entrada en vigor: con la salvedad indicada en la disposición final 6.2, el 1 de julio de 2026.",
     "notas": [
@@ -92,7 +92,12 @@
         "id": "BOE-A-1996-2545"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

@@ -64,7 +64,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-16511",
     "entrada_en_vigor": null,
     "notas": [
@@ -92,9 +92,15 @@
         "relacion": "Recurso",
         "texto": "7174/2024, promovido contra determinados preceptos",
         "id": "BOE-A-2024-24668",
-        "fecha": null
+        "fecha": null,
+        "codigo": "552"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

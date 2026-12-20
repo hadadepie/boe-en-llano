@@ -55,7 +55,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-23220",
     "entrada_en_vigor": null,
     "notas": [
@@ -73,9 +73,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOPV núm. 207 de 30 de octubre de 2023",
         "id": "BOPV-p-2023-90288",
-        "fecha": "2023-10-30"
+        "fecha": "2023-10-30",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

@@ -57,7 +57,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-7482",
     "entrada_en_vigor": null,
     "notas": [],
@@ -67,9 +67,15 @@
         "relacion": "Se dicta en relación",
         "texto": "y publica el Acuerdo para la elaboración de una nueva Estrategia Nacional: Orden PJC/846/2025, de 29 de julio",
         "id": "BOE-A-2025-16215",
-        "fecha": null
+        "fecha": null,
+        "codigo": "331"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

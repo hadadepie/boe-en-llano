@@ -59,7 +59,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-20695",
     "entrada_en_vigor": null,
     "notas": [],
@@ -75,9 +75,15 @@
         "relacion": "Se modifica",
         "texto": "los arts. 5.5 y 10.4, por Real Decreto 538/2026, de 30 de junio",
         "id": "BOE-A-2026-14502",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

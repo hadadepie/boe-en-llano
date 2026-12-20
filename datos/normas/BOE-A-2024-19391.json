@@ -84,14 +84,19 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-19391",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 2, el 2 de enero de 2025.",
     "notas": [
       "Entrada en vigor, con la salvedad indicada en la disposición final 2, el 2 de enero de 2025."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

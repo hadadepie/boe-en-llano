@@ -57,7 +57,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-11647",
     "entrada_en_vigor": null,
     "notas": [
@@ -81,21 +81,29 @@
         "relacion": "Recurso",
         "texto": "1550/2026 planteado en relación con la disposición adicional 4, y lo indicado del art. 17 y la disposición final 1, con suspensión, desde el 3 de abril de 2026, de vigencia y aplicación de los preceptos impugnados y, desde el 26 de febrero de 2026, para las partes legitimadas",
         "id": "BOE-A-2026-7556",
-        "fecha": null
+        "fecha": null,
+        "codigo": "694"
       },
       {
         "relacion": "Se declara",
         "texto": "en el Recurso 1550/2026, la inconstitucionalidad de lo indicado de la disposición final 1 y del art. 17 y la inconstitucionalidad y nulidad de la disposición adicional 4, por Sentencia 71/2026, de 20 de octubre",
         "id": "BOE-A-2026-24794",
-        "fecha": null
+        "fecha": null,
+        "codigo": "470"
       },
       {
         "relacion": "Se declara",
         "texto": "el mantenimiento de la suspensión de vigencia y aplicación en relación con lo indicado del art. 17 y la disposición final 1 y el levantamiento de la suspensión en relación con el resto de preceptos impugnados, por Auto 49/2026, de 21 de julio",
         "id": "BOE-A-2026-17884",
-        "fecha": null
+        "fecha": null,
+        "codigo": "470"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

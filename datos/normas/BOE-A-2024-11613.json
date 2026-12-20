@@ -77,7 +77,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11613",
     "entrada_en_vigor": null,
     "notas": [],
@@ -108,27 +108,36 @@
         "relacion": "Se dicta de conformidad",
         "texto": "y se establece la ordenación de las enseñanzas profesionales de artes plásticas y diseño: Real Decreto 452/2026, de 3 de junio",
         "id": "BOE-A-2026-12038",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "y se establece el procedimiento para obtener la declaración de equivalencia: Real Decreto 865/2025, de 30 de septiembre",
         "id": "BOE-A-2025-19415",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "la disposición adicional 1 y regula la composición y funciones del Consejo Superior de Enseñanzas Artísticas: Real Decreto 715/2025, de 26 de agosto",
         "id": "BOE-A-2025-17189",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "con la disposición final 9 y establece el calendario de implantación de las enseñanzas artísticas superiores y profesionales: Real Decreto 611/2025, de 8 de julio",
         "id": "BOE-A-2025-14087",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

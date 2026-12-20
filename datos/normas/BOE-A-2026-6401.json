@@ -73,7 +73,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-6401",
     "entrada_en_vigor": "Efectos desde el 1 de septiembre de 2026 para los arts. 1.1.a) y 2.",
     "notas": [
@@ -91,9 +91,15 @@
         "relacion": "Se dicta de conformidad",
         "texto": "con la disposición adicional 2 y se dictan instrucciones para la utilización de medios electrónicos en reservas marinas de interés pesquero y para la pesca de recreo: Resolución de 29 de octubre de 2026",
         "id": "BOE-A-2026-23488",
-        "fecha": "2026-10-29"
+        "fecha": "2026-10-29",
+        "codigo": "440"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

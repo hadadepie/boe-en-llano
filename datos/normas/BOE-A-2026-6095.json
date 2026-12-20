@@ -54,7 +54,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-6095",
     "entrada_en_vigor": "Efectos desde el 19 de febrero de 2026.",
     "notas": [
@@ -84,9 +84,15 @@
         "relacion": "Se modifica",
         "texto": "con efectos desde el 26 de junio de 2026, los anexos A y D, por Resolución ISP/1933/2026, de 15 de junio de 2026",
         "id": "BOE-A-2026-16758",
-        "fecha": "2026-06-15"
+        "fecha": "2026-06-15",
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

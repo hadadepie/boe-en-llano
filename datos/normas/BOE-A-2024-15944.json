@@ -58,7 +58,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15944",
     "entrada_en_vigor": null,
     "notas": [],
@@ -74,15 +74,22 @@
         "relacion": "Se deja sin efecto",
         "texto": "la modificación de los arts. 11, 13 y la adición del art. 24 bis del Estatuto, en la redacción dada por el Real Decreto-ley 21/2026, de 25 de agosto, por Resolución de 16 de septiembre de 2026",
         "id": "BOE-A-2026-19419",
-        "fecha": "2026-09-16"
+        "fecha": "2026-09-16",
+        "codigo": "230"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 11, 13 y SE AÑADE el art. 24 bis, por Real Decreto-ley 21/2026, de 25 de agosto",
         "id": "BOE-A-2026-18148",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios_recibidos": [
     {

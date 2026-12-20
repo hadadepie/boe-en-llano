@@ -252,7 +252,7 @@
   ],
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-6544",
     "entrada_en_vigor": null,
     "notas": [
@@ -400,87 +400,106 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 74 de 25 de marzo de 2026",
         "id": "BOE-A-2026-6868",
-        "fecha": "2026-03-25"
+        "fecha": "2026-03-25",
+        "codigo": "201"
       },
       {
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 26 de marzo de 2026",
         "id": "BOE-A-2026-7125",
-        "fecha": "2026-03-26"
+        "fecha": "2026-03-26",
+        "codigo": "301"
       },
       {
         "relacion": "Se amplía",
         "texto": "hasta el 31 de diciembre de 2026, el plazo indicado en el art. 28.2, por Resolución de 17 de junio de 2026",
         "id": "BOE-A-2026-13357",
-        "fecha": "2026-06-17"
+        "fecha": "2026-06-17",
+        "codigo": "406"
       },
       {
         "relacion": "Recurso",
         "texto": "4714/2026 promovido contra los arts. 15.1. f), 16.1, 16.2, 16.5, 16.9, 16.10, 16.11, 17, 18.1, 18.2, 21, 29 y lo indicado del 16.8",
         "id": "BOE-A-2026-16544",
-        "fecha": null
+        "fecha": null,
+        "codigo": "552"
       },
       {
         "relacion": "Se añade",
         "texto": "los arts. 28 quarter, 28 quinquies y SE AMPLÍA, hasta el 31 de diciembre de 2026, lo indicado de los los arts. 46 y 51, por Real Decreto-ley 25/2026, de 29 de septiembre",
         "id": "BOE-A-2026-20265",
-        "fecha": null
+        "fecha": null,
+        "codigo": "407"
       },
       {
         "relacion": "Se deroga",
         "texto": "el art.13.6, SE MODIFICA los arts. 11.7, 22.2 y 3, 28, 50, 51, la disposición transitoria 4, SE AÑADE los arts. 28 bis, 28 ter, la disposición adicional 15 y SE AMPLIA, hasta el 30 de septiembre de 2026, los arts. 46 y 51, por Real Decreto-ley 18/2026, de 29 de junio",
         "id": "BOE-A-2026-14112",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "con la disposición adicional 1, sobre requisitos aplicables a los centros de datos: Real Decreto 1032/2026, de 20 de noviembre",
         "id": "BOE-A-2026-24439",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "con el art. 29 y se regula el Comité de Inversiones Estratégicas: Real Decreto 731/2026, de 16 de septiembre",
         "id": "BOE-A-2026-19327",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "con los arts. 55 y 58, y se establecen adaptaciones y concreciones relativas a las ayudas a los sectores del transporte terrestre por carretera: Orden HAC/674/2026, de 2 de julio",
         "id": "BOE-A-2026-14541",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "con los arts. 46, 50 y 51 y establecen adaptaciones y concreciones relativas a las ayudas al sector agrario y pesquero: Orden APA/568/2026, de 5 de junio",
         "id": "BOE-A-2026-12279",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición adicional 1 y SE AÑADE la disposición adicional 1 bis, por Real Decreto-ley 41/2026, de 20 de noviembre",
         "id": "BOE-A-2026-24438",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición transitoria 1.3, por Real Decreto-ley 14/2026, de 9 de junio",
         "id": "BOE-A-2026-12516",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 39 y 42, por Real Decreto-ley 10/2026, de 28 de abril",
         "id": "BOE-A-2026-9286",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 58 y 61, por Real Decreto-ley 9/2026, de 14 de abril",
         "id": "BOE-A-2026-8283",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

@@ -1,0 +1,136 @@
+{
+  "id": "BOE-A-2026-26478",
+  "fecha_publicacion": "2026-12-18",
+  "departamento_sumario": "MINISTERIO DEL INTERIOR",
+  "epigrafe": "Armas. Reglamento",
+  "titulo": "Real Decreto 1099/2026, de 16 de diciembre, por el que se modifica el Reglamento de Armas, aprobado por el Real Decreto 137/1993, de 29 de enero.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26478",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26478.pdf",
+  "rango": "Real Decreto",
+  "departamento": "Ministerio del Interior",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "1099/2026",
+  "fecha_disposicion": "2026-12-16",
+  "fecha_vigencia": "2026-12-19",
+  "url_eli": "https://www.boe.es/eli/es/rd/2026/12/16/1099",
+  "materias": [
+    "Armas",
+    "Certificaciones",
+    "Comercialización",
+    "Infracciones",
+    "Licencias de armas",
+    "Señalización"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-1993-6202",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "Al amparo del artículo 149.1.26.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de régimen de producción, comercio, tenencia y uso de armas y explosivos, el artículo 28 de la Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana, otorga al Gobierno la regulación de los requisitos y condiciones de fabricación, reparación, circulación, almacenamiento, comercio, adquisición, enajenación, tenencia y utilización de armas, sus imitaciones, réplicas, piezas fundamentales y cartuchería, así como la adopción de las medidas de control necesarias para el cumplimiento de tales requisitos y condiciones. Asimismo, su artículo 29 establece que el Gobierno regulará las medidas de control necesarias sobre las aludidas materias.",
+      "En relación con aquella habilitación legal, en virtud de la que en su día contenía la Ley Orgánica 1/1992, de 21 de febrero, sobre Protección de la Seguridad Ciudadana, derogada por la Ley Orgánica 4/2015, de 30 de marzo, se aprobó el vigente Reglamento de Armas mediante el Real Decreto 137/1993, de 29 de enero, con el objeto de regular los aspectos mencionados anteriormente en lo relativo a las armas, y entre otros extremos, transponer al Derecho interno la Directiva 91/477/CEE, del Consejo, de 18 de junio de 1991, sobre el control de la adquisición y tenencia de armas.",
+      "De conformidad con la normativa europea, el Reglamento de Armas exige que todas las armas de fuego, sus componentes esenciales, así como los que se comercialicen por separado, sean registrados de conformidad con el mismo y señalados con un marcado claro, permanente y único, sin demora tras su fabricación y a más tardar antes de su comercialización, o sin demora tras su importación en la Unión Europea. No obstante, la Directiva (UE) 2017/853 del Parlamento Europeo y del Consejo, de 17 de mayo de 2017, por la que se modifica la Directiva 91/477/CEE del Consejo sobre el control de la adquisición y tenencia de armas, estableció que los requisitos de marcado de las armas de fuego o de los componentes esenciales que tengan una particular importancia histórica se determinarán con arreglo al Derecho interno.",
+      "Mediante el Real Decreto 726/2020, de 4 de agosto, por el que se modifica el Reglamento de Armas, se traspuso la Directiva (UE) 2017/853 del Parlamento Europeo y del Consejo, de 17 de mayo de 2017. Entre otros extremos se exceptuó de la obligación del citado marcado a las armas objeto de coleccionismo y las de sistema «Flobert», que no sean susceptibles de hacer fuego y se posean bajo ciertas condiciones, así como a las armas antiguas, históricas y artísticas susceptibles de hacer fuego, siempre que se disponga del correspondiente certificado de un banco oficial de pruebas.",
+      "El 21 de noviembre de 2025 la Comisión Europea dirigió al Gobierno de España una carta de emplazamiento por la incorrecta transposición de la Directiva (UE) 2021/555 del Parlamento Europeo y del Consejo, de 24 de marzo de 2021, sobre el control de la adquisición y tenencia de armas (versión codificada), por la que se derogó la Directiva 91/477/CEE del Consejo, de 18 de junio de 1991, al considerar que el aludido régimen de marcado da lugar a un ámbito de exención más amplio que el previsto en el artículo 4.2 de aquella, que se limita a las armas de fuego y los componentes esenciales que tengan una particular importancia histórica, es decir, las armas de fuego antiguas y las armas de fuego históricas."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 46,
+      "texto": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    "competencia": {
+      "parrafo": 42,
+      "texto": "Este real decreto se dicta al amparo de la competencia exclusiva del Estado en materia de régimen de producción, comercio, tenencia y uso de armas prevista en el artículo 149.1.26.ª de la Constitución.",
+      "articulos": [
+        "149.1.26.ª"
+      ]
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "estado",
+      "motivo": "según su título competencial: 149.1.26.ª (armas y explosivos): del Estado",
+      "reglas": [
+        "149.1.26.ª"
+      ],
+      "texto": "El Estado",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.26.ª",
+          "materia": "armas y explosivos",
+          "reparto": "estado"
+        }
+      ]
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de Armas y del Real Decreto 137/1993, de 29 de enero, por el que se aprueba.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las armas de las categorías 6.ª y 7.ª4 del artículo 3 del Reglamento de Armas que a la entrada en vigor de este real decreto se posean legalmente, dispondrán de un plazo de un año desde dicha entrada en vigor para marcarse y punzonarse conforme a lo previsto en aquel reglamento.",
+      "parrafo": 40,
+      "truncada": false
+    }
+  },
+  "tema": "Instituciones, ayudas e internacional",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "sin coincidencias: tema por defecto"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por el que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifica el Reglamento de Armas, aprobado por el Real Decreto 137/1993, de 29 de enero.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26478",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-20"
+  }
+}

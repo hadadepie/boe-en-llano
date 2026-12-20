@@ -78,7 +78,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-7035",
     "entrada_en_vigor": null,
     "notas": [],
@@ -94,21 +94,29 @@
         "relacion": "Se deroga",
         "texto": "con los efectos indicados, el art. 10.4, por Real Decreto 393/2026, de 13 de mayo",
         "id": "BOE-A-2026-10742",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 2 a 4, 8 y 10.6, por Real Decreto 1039/2025, de 19 de noviembre",
         "id": "BOE-A-2025-23421",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 3, por Real Decreto 408/2024, de 23 de abril",
         "id": "BOE-A-2024-8192",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

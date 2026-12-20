@@ -60,7 +60,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-717",
     "entrada_en_vigor": null,
     "notas": [
@@ -93,33 +93,43 @@
         "relacion": "Corrección de errores",
         "texto": "en DOGV núm. 10033, de 27 de enero de 2025",
         "id": "DOGV-r-2025-90012",
-        "fecha": "2025-01-27"
+        "fecha": "2025-01-27",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 58 de 8 de marzo de 2025",
         "id": "BOE-A-2025-4618",
-        "fecha": "2025-03-08"
+        "fecha": "2025-03-08",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en DOGV núm. 10142 de 2 de julio de 2025",
         "id": "DOGV-r-2025-90164",
-        "fecha": "2025-07-02"
+        "fecha": "2025-07-02",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 168 de 14 de julio de 2025",
         "id": "BOE-A-2025-14458",
-        "fecha": "2025-07-14"
+        "fecha": "2025-07-14",
+        "codigo": "201"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 7, por Decreto-ley 12/2025, de 22 de julio",
         "id": "DOGV-r-2025-90191",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

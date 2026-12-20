@@ -79,7 +79,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22499",
     "entrada_en_vigor": null,
     "notas": [],
@@ -155,21 +155,29 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 269 de 10 de noviembre de 2023",
         "id": "BOE-A-2023-22806",
-        "fecha": "2023-11-10"
+        "fecha": "2023-11-10",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 14 de 16 de enero de 2024",
         "id": "BOE-A-2024-774",
-        "fecha": "2024-01-16"
+        "fecha": "2024-01-16",
+        "codigo": "201"
       },
       {
         "relacion": "Se modifica",
         "texto": "con efectos desde el 29 de junio de 2024, la disposición transitoria 4 y el anexo II y, con efectos desde el 2 de enero de 2025, determinados preceptos, por Real Decreto 1307/2024, de 23 de diciembre",
         "id": "BOE-A-2024-26927",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

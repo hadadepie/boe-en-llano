@@ -1,13 +1,13 @@
 {
  "version": "0.2",
- "calculado": "2026-12-13",
+ "calculado": "2026-12-20",
  "estado": "alerta",
  "indicadores": [
   {
    "id": "decretos",
    "nombre": "Gobernar por decreto",
    "estado": "rojo",
-   "valor": "45 decretos-ley en 2026 (hasta el 13/12); 17 en 2025",
+   "valor": "46 decretos-ley en 2026 (hasta el 20/12); 17 en 2025",
    "umbral": "más de 21,6 al año (percentil 90 de 1983-2015)",
    "no_dice": "El número no dice si cada decreto-ley era urgente ni si el Congreso lo convalidó.",
    "serie": [
@@ -1222,8 +1222,8 @@
     },
     {
      "anio": 2026,
-     "n": 45,
-     "maximo": 45,
+     "n": 46,
+     "maximo": 46,
      "faltan": [],
      "ids": [
       "BOE-A-2026-2023",
@@ -1270,7 +1270,8 @@
       "BOE-A-2026-24700",
       "BOE-A-2026-24701",
       "BOE-A-2026-24702",
-      "BOE-A-2026-24703"
+      "BOE-A-2026-24703",
+      "BOE-A-2026-26373"
      ]
     }
    ],
@@ -1279,8 +1280,8 @@
   {
    "id": "organos",
    "nombre": "Órganos de control: renovación a tiempo",
-   "estado": "sin alerta",
-   "valor": "Tribunal Constitucional (tercio del Senado): mandato vencido el 16/12/2025, 362 días sin renovar",
+   "estado": "rojo",
+   "valor": "Tribunal Constitucional (tercio del Senado): mandato vencido el 16/12/2025, 369 días sin renovar",
    "umbral": "un mandato vencido hace más de 365 días sin renovar",
    "no_dice": "El retraso no dice por qué ocurre ni a quién corresponde: el acuerdo lo necesitan varias fuerzas.",
    "filas": [
@@ -1436,7 +1437,7 @@
      "fin_mandato": "2025-12-16",
      "renovado": null,
      "pendiente": true,
-     "dias_retraso": 362,
+     "dias_retraso": 369,
      "organo": "Tribunal Constitucional"
     }
    ]
@@ -1799,5 +1800,6 @@
     }
    ]
   }
- ]
+ ],
+ "posibles_renovaciones": []
 }

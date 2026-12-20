@@ -1,0 +1,182 @@
+{
+  "id": "BOE-A-2026-26256",
+  "fecha_publicacion": "2026-12-15",
+  "departamento_sumario": "BANCO DE ESPAÑA",
+  "epigrafe": "Entidades de crédito y financieras",
+  "titulo": "Circular 2/2026, de 3 de diciembre, del Banco de España, por la que se modifican diversas circulares en materia de remisión de información financiera y prudencial al Banco de España.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26256",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26256.pdf",
+  "rango": "Circular",
+  "departamento": "Banco de España",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "2/2026",
+  "fecha_disposicion": "2026-12-03",
+  "fecha_vigencia": "2027-01-04",
+  "url_eli": "https://www.boe.es/eli/es/cir/2026/12/03/2",
+  "materias": [
+    "Administración electrónica",
+    "Banco de España",
+    "Contabilidad",
+    "Control financiero",
+    "Entidades de crédito",
+    "Entidades financieras",
+    "Establecimientos de cambio de moneda",
+    "Estados financieros",
+    "Fondo de Garantía de Depósitos",
+    "Hipoteca",
+    "Información",
+    "Intereses",
+    "Pagos",
+    "Sociedades de Garantía Recíproca",
+    "Tasación",
+    "Transacciones económicas con el exterior"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2024-1867",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2023-5481",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2022-1718",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2019-17286",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2017-14334",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2016-11483",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2016-1238",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2015-14084",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2013-8510",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2012-3168",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2010-1824",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2008-18824",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2001-21296",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-1998-3311",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "La presente circular tiene como objetivo introducir ajustes en varias circulares que regulan la información que, con carácter periódico, las entidades obligadas deben remitir al Banco de España. En concreto, se modifican los requerimientos de información y las circulares en las que se regulan, que se detallan a continuación.",
+      "En primer lugar, se modifica la Circular 1/2012, de 29 de febrero, del Banco de España, a los proveedores de servicios de pago, sobre normas para la comunicación de las transacciones económicas con el exterior, para abordar la comunicación por las sucursales en España de proveedores de servicios de pago no residentes de determinadas operaciones transfronterizas relacionadas con el uso de los denominados códigos IBAN virtuales locales.",
+      "El código IBAN de las cuentas de pago es clave para que las entidades identifiquen automáticamente si una transferencia o un adeudo son transfronterizos, ya que las dos primeras letras del código IBAN indican el país en el que está establecido el proveedor de servicios de pago que presta el servicio de cuentas de pago. Se ha observado la proliferación de una práctica de mercado por la que se están utilizando códigos IBAN virtuales locales, identificados con el código de país correspondiente a España (ES) y el código de la sucursal en España de un proveedor de servicios de pago no residente, para cuentas abiertas en su matriz. Esta práctica permite a los usuarios realizar operaciones que, si bien presentan una apariencia doméstica, corresponden en realidad a operaciones de naturaleza transfronteriza. Esta operativa plantea diversos retos en materia de identificación, supervisión y declaración de las operaciones transfronterizas, ya que el uso del código IBAN virtual con las dos primeras posiciones «ES» puede inducir al error de clasificar los cobros, pagos y transferencias como domésticos, cuando en realidad implican movimientos de fondos entre cuentas abiertas en proveedores de servicios de pago residentes y proveedores de servicios de pago no residentes."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 312,
+      "texto": "La presente circular entrará en vigor a los 20 días de su publicación en el «Boletín Oficial del Estado», excepto lo dispuesto en la norma 1, la norma 4 y la norma 7, que entrará en vigor el 1 de enero de 2027."
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta modificación también tiene por objeto garantizar la trazabilidad y transparencia de las operaciones, asegurando la correcta identificación del titular real y la naturaleza transfronteriza de los flujos financieros.",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente circular entrará en vigor a los 20 días de su publicación en el «Boletín Oficial del Estado», excepto lo dispuesto en la norma 1, la norma 4 y la norma 7, que entrará en vigor el 1 de enero de 2027.",
+      "parrafo": 312,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Activos de Administraciones regionales/autoridades locales o entes del sector público (Estados miembros, ponderación de riesgo 20 %).",
+      "parrafo": 470,
+      "truncada": false,
+      "importe": "20 %"
+    }
+  },
+  "tema": "Impuestos y dinero",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "2 puntos",
+      "materia: establecimientos de cambio de moneda",
+      "materia: intereses"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sector",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "circular de un supervisor: obliga a las entidades que supervisa",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Banco de España, por la que se modifican diversas circulares en materia de remisión de información financiera y prudencial al Banco de España.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26256",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-20"
+  }
+}

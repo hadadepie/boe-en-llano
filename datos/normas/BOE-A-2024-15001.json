@@ -65,7 +65,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15001",
     "entrada_en_vigor": null,
     "notas": [
@@ -83,15 +83,22 @@
         "relacion": "Se corrigen errores",
         "texto": "de la Ley 2/2026, de 11 de junio, en BOCM núm. 148, de 24 de junio de 2026",
         "id": "BOCM-m-2026-90159",
-        "fecha": "2026-06-24"
+        "fecha": "2026-06-24",
+        "codigo": "203"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 2 y SE AÑADE los arts. 3 y 4, todo ellos con los efectos indicados, por Ley 2/2026, de 11 de junio",
         "id": "BOE-A-2026-16360",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios_recibidos": [
     {

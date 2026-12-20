@@ -134,7 +134,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-1560",
     "entrada_en_vigor": "Efectos económicos, para los arts. 64, 65 y 66, desde el 1 de enero de 2025.",
     "notas": [
@@ -247,51 +247,64 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 12 de febrero de 2025",
         "id": "BOE-A-2025-2867",
-        "fecha": "2025-02-12"
+        "fecha": "2025-02-12",
+        "codigo": "301"
       },
       {
         "relacion": "Se deja sin efecto",
         "texto": "la modificación del art. 83, en la redacción dada por el Real Decreto-ley 16/2025, de 23 de diciembre, por Resolución de 27 de enero de 2026",
         "id": "BOE-A-2026-2024",
-        "fecha": "2026-01-27"
+        "fecha": "2026-01-27",
+        "codigo": "230"
       },
       {
         "relacion": "Se deja sin efecto",
         "texto": "la modificación del art. 83, en la redacción dada por el Real Decreto-ley 2/2026, de 3 de febrero, por Resolución de 26 de febrero de 2026",
         "id": "BOE-A-2026-4667",
-        "fecha": "2026-02-26"
+        "fecha": "2026-02-26",
+        "codigo": "230"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "con el art. 76 y se determinan las condiciones de la línea de ayudas para la cobertura en caso de impagos del alquiler de viviendas para jóvenes y colectivos vulnerables: Real Decreto 1135/2025, de 10 de diciembre",
         "id": "BOE-A-2025-25520",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 83, por Real Decreto-ley 7/2026, de 20 de marzo",
         "id": "BOE-A-2026-6544",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 83, por Real Decreto-ley 2/2026, de 3 de febrero",
         "id": "BOE-A-2026-2547",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 83, por Real Decreto-ley 16/2025, de 23 de diciembre",
         "id": "BOE-A-2025-26458",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 59, por Ley 9/2025, de 3 de diciembre",
         "id": "BOE-A-2025-24545",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

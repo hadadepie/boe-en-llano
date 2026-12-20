@@ -111,7 +111,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548",
     "entrada_en_vigor": "Efectos, con la salvedad indicada en la disposición final 4, el 1 de enero de 2026.",
     "notas": [
@@ -139,9 +139,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 26 de febrero de 2026",
         "id": "BOE-A-2026-4668",
-        "fecha": "2026-02-26"
+        "fecha": "2026-02-26",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

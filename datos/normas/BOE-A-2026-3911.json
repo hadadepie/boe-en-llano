@@ -72,7 +72,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3911",
     "entrada_en_vigor": "Efectos en la forma indicada en la disposición final 5.",
     "notas": [
@@ -91,7 +91,12 @@
         "id": "BOE-A-2001-3494"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

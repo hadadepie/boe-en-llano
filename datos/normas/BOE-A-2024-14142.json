@@ -60,7 +60,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-14142",
     "entrada_en_vigor": null,
     "notas": [],
@@ -76,9 +76,15 @@
         "relacion": "Se corrigen errores",
         "texto": "por Resolución de 6 de agosto de 2024",
         "id": "BOE-A-2024-16687",
-        "fecha": "2024-08-06"
+        "fecha": "2024-08-06",
+        "codigo": "203"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

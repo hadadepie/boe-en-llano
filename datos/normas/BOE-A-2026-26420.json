@@ -1,0 +1,478 @@
+{
+  "id": "BOE-A-2026-26420",
+  "fecha_publicacion": "2026-12-17",
+  "departamento_sumario": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+  "epigrafe": "Planificación hidrológica",
+  "titulo": "Orden TED/1364/2026, de 27 de noviembre, por la que se desarrolla el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas en el marco de la planificación hidrológica.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26420",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26420.pdf",
+  "rango": "Orden",
+  "departamento": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "TED/1364/2026",
+  "fecha_disposicion": "2026-11-27",
+  "fecha_vigencia": "2026-12-18",
+  "url_eli": "https://www.boe.es/eli/es/o/2026/11/27/ted1364",
+  "materias": [
+    "Abastecimiento de aguas",
+    "Acceso a la información",
+    "Aguas",
+    "Demarcación hidrográfica",
+    "Dirección General del Agua",
+    "Espacios naturales protegidos",
+    "Especies protegidas",
+    "Información",
+    "Planificación hidrológica",
+    "Procedimiento administrativo",
+    "Redes de telecomunicación",
+    "Registros telemáticos"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2008-15340",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "La Directiva 2000/60/CE del Parlamento Europeo y del Consejo, de 23 de octubre de 2000, por la que se establece un marco comunitario de actuación en el ámbito de la política de aguas (en adelante, Directiva Marco del Agua), establece en su artículo 6 la obligación de que los Estados miembros creen y mantengan actualizado un registro de zonas protegidas en cada demarcación hidrográfica, en el que deben incluirse las zonas que hayan sido declaradas objeto de una protección especial en virtud de normas comunitarias específicas, relativas a la protección de las aguas superficiales o subterráneas, o a la conservación de los hábitats y las especies que dependen directamente del agua. El contenido mínimo de dicho registro se determina en el anexo IV de la misma directiva.",
+      "Esta obligación fue transpuesta mediante la Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social, que modificó el texto refundido de la Ley de Aguas, aprobado por el Real Decreto Legislativo 1/2001, de 20 de julio (en adelante, texto refundido de la Ley de Aguas), que, en su artículo 99 bis, amplía este listado de zonas incorporando también los perímetros de protección de aguas minerales y termales.",
+      "De conformidad con lo dispuesto en el Reglamento de la Planificación Hidrológica, aprobado por el Real Decreto 907/2007, de 6 de julio (en adelante, Reglamento de la Planificación Hidrológica), el Registro de Zonas Protegidas se amplía para incluir, además de las zonas contempladas en la Directiva Marco del Agua, aquellas declaradas objeto de protección especial por normativa nacional.",
+      "Asimismo, se atribuye a la Dirección General del Agua la competencia para el mantenimiento y actualización del sistema de información que conecta los registros de zonas protegidas de todas las demarcaciones hidrográficas, garantizando la coherencia técnica de los datos y su adecuada coordinación con los organismos de cuenca y las administraciones hidráulicas autonómicas competentes, indicando que el sistema de información funcionará como nodo común de acceso a la información de los distintos registros, con el objetivo de facilitar el acceso a los ciudadanos y de garantizar la adecuada transmisión de información a la Comisión Europea, en cumplimiento de las obligaciones derivadas de la normativa comunitaria.",
+      "Por su parte, la Directiva 2007/2/CE del Parlamento Europeo y del Consejo, de 14 de marzo de 2007, por la que se establece una infraestructura de información espacial en la Comunidad Europea (en adelante, Directiva INSPIRE) exige que los conjuntos de datos espaciales en poder de una autoridad pública dispongan de metadatos y sean ofrecidos a través de servicios interoperables, para lo que deben seguir modelos de datos comunes. Entre los conjuntos de datos recogidos se incluyen los relativos a «lugares protegidos» (anexo I, tema 9) y a «zonas sujetas a ordenación, a restricciones o reglamentaciones y unidades de notificación» (anexo III, tema 11), dentro de los cuales se encuentran las zonas protegidas definidas conforme a la Directiva Marco del Agua. El desglose técnico de los tipos de zonas protegidas, así como los requisitos de interoperabilidad aplicables a estos conjuntos de datos, se especifican en el Reglamento (UE) n.º 1089/2010 de la Comisión, de 23 de noviembre de 2010, por el que se desarrollan las disposiciones técnicas de la Directiva INSPIRE."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "objeto": {
+      "parrafo": 28,
+      "texto": "El objeto de la presente orden es desarrollar el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas españolas (en adelante, el sistema de información) previsto en el artículo 25 bis del Reglamento de la Planificación Hidrológica, aprobado por el Real Decreto 907/2007, de 6 de julio (en adelante, Reglamento de la Planificación Hidrológica) y, como consecuencia, desarrollar en detalle los contenidos mínimos de los registros de zonas protegidas de las demarcaciones hidrográficas y establecer las especificaciones técnicas a las que deben adaptarse las estructuras informáticas de dichos registros para facilitar la interoperabilidad con el sistema de información."
+    },
+    "entrada_en_vigor": {
+      "parrafo": 245,
+      "texto": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    "competencia": {
+      "parrafo": 242,
+      "texto": "Esta orden se dicta al amparo de lo dispuesto en el artículo 149.1. 13.ª de la Constitución Española que reserva al Estado la competencia en materia de bases y coordinación de la planificación general de la actividad económica y el artículo 149.1. 23.ª que reserva al Estado la competencia en materia de protección del medio ambiente, sin perjuicio de las facultades de las comunidades autónomas de establecer normas adicionales de protección.",
+      "articulos": [
+        "149.1.13.ª",
+        "149.1.23.ª"
+      ]
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "depende",
+      "motivo": "su título competencial cita reglas con reparto distinto: 149.1.13.ª (bases y coordinación de la planificación general de la economía): depende, porque son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo; 149.1.23.ª (legislación básica de medio ambiente, montes y vías pecuarias): compartida. Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional.",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.23.ª"
+      ],
+      "texto": "Depende de la parte de la norma o de la comunidad",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.23.ª",
+          "materia": "legislación básica de medio ambiente, montes y vías pecuarias",
+          "reparto": "compartida"
+        }
+      ],
+      "aviso": "Es nuestra lectura del artículo 149 de la Constitución: el reparto real puede tener matices que solo resuelve el Tribunal Constitucional."
+    },
+    "ambito_aplicacion": {
+      "parrafo": 36,
+      "texto": "La presente orden será de aplicación en todas las demarcaciones hidrográficas del territorio nacional, conforme a lo dispuesto en el artículo 6 de la Directiva 2000/60/CE del Parlamento Europeo y del Consejo, de 23 de octubre de 2000, por la que se establece un marco comunitario de actuación en el ámbito de la política de aguas (en adelante, Directiva Marco del Agua); en el artículo 99 bis del texto refundido de la Ley de Aguas, aprobado por el Real Decreto Legislativo 1/2001, de 20 de julio (en adelante, texto refundido de la Ley de Aguas) y en los artículos 24 y 25 bis del Reglamento de la Planificación Hidrológica."
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente orden es desarrollar el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas españolas (en adelante, el sistema de información) previsto en el artículo 25 bis del Reglamento de la Planificación Hidrológica, aprobado por el Real Decreto 907/2007, de 6 de",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente orden será de aplicación en todas las demarcaciones hidrográficas del territorio nacional, conforme a lo dispuesto en el artículo 6 de la Directiva 2000/60/CE del Parlamento Europeo y del Consejo, de 23 de octubre de 2000, por la que se establece un marco comunitario de actuación en el ámbito de la política",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 245,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dentro del plazo de 20 días hábiles desde la publicación de la declaración o modificación de la zona protegida, la administración competente deberá comunicar dicha situación al registro o registros de zonas protegidas correspondientes.",
+      "parrafo": 220,
+      "truncada": false
+    }
+  },
+  "tema": "Movilidad, energía y medio ambiente",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "3 puntos",
+      "materia: abastecimiento de aguas",
+      "materia: aguas",
+      "materia: redes de telecomunicacion"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se desarrolla el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas en el marco de la planificación hidrológica.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26420",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": true,
+    "consultado": "2026-12-20",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26420",
+    "entrada_en_vigor": null,
+    "notas": [],
+    "modifica": [
+      {
+        "relacion": "Modifica",
+        "texto": "el apartado 4 de la Orden ARM/2656/2008, de 10 de septiembre",
+        "id": "BOE-A-2008-15340"
+      }
+    ],
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
+  },
+  "cambios": [
+    {
+      "norma": "BOE-A-2008-15340",
+      "relacion": "Modifica",
+      "referencia": "el apartado 4 de la Orden ARM/2656/2008, de 10 de septiembre",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "A4",
+          "titulo": "4. Zonas protegidas",
+          "nuevo": false,
+          "en_vigor_desde": "2026-12-18",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "4."
+                ],
+                [
+                  "+",
+                  "RESUMEN DEL REGISTRO DE"
+                ],
+                [
+                  "=",
+                  "ZONAS"
+                ],
+                [
+                  "-",
+                  "PROTEGIDAS"
+                ],
+                [
+                  "+",
+                  "PROTEGIDAS."
+                ]
+              ]
+            },
+            {
+              "cambiado": [
+                [
+                  "=",
+                  "El plan hidrológico comprenderá un resumen del registro de zonas protegidas que incluirá"
+                ],
+                [
+                  "+",
+                  "su identificación,"
+                ],
+                [
+                  "=",
+                  "mapas indicativos de la ubicación de cada"
+                ],
+                [
+                  "-",
+                  "zona,"
+                ],
+                [
+                  "+",
+                  "zona protegida, la identificación de las estaciones de control asociadas, sus objetivos medioambientales (artículo 42.1 del texto refundido de la Ley de Aguas) y la"
+                ],
+                [
+                  "=",
+                  "información ambiental y"
+                ],
+                [
+                  "+",
+                  "sobre su"
+                ],
+                [
+                  "=",
+                  "estado de"
+                ],
+                [
+                  "-",
+                  "conservación, en su caso,"
+                ],
+                [
+                  "+",
+                  "conservación"
+                ],
+                [
+                  "=",
+                  "y una descripción de la legislación comunitaria, nacional o local con arreglo a la cual haya sido"
+                ],
+                [
+                  "-",
+                  "designada."
+                ],
+                [
+                  "+",
+                  "designada (artículo 24.4 del Reglamento de la Planificación Hidrológica)."
+                ]
+              ]
+            },
+            {
+              "eliminado": "4.1. ZONAS DE CAPTACIÓN DE AGUA PARA ABASTECIMIENTO"
+            },
+            {
+              "eliminado": "Serán zonas protegidas aquellas zonas en las que se realiza una captación de agua destinada a consumo humano, siempre que proporcione un volumen medio de al menos 10 metros cúbicos diarios o abastezca a más de cincuenta personas, así como, en su caso, los perímetros de protección delimitados."
+            },
+            {
+              "cambiado": [
+                [
+                  "-",
+                  "En la delimitación"
+                ],
+                [
+                  "+",
+                  "El resumen del registro incluirá una descripción general"
+                ],
+                [
+                  "=",
+                  "de"
+                ],
+                [
+                  "-",
+                  "estas"
+                ],
+                [
+                  "+",
+                  "las"
+                ],
+                [
+                  "=",
+                  "zonas protegidas"
+                ],
+                [
+                  "-",
+                  "se tendrán en cuenta"
+                ],
+                [
+                  "+",
+                  "de la demarcación, que tendrá, al menos,"
+                ],
+                [
+                  "=",
+                  "los siguientes"
+                ],
+                [
+                  "-",
+                  "criterios:"
+                ],
+                [
+                  "+",
+                  "contenidos:"
+                ]
+              ]
+            },
+            {
+              "añadido": "a) Breve descripción de cada tipo de zona protegida de las citadas en el artículo 4 de la Orden por la que se desarrolla el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas en el marco de la planificación hidrológica, en los términos recogidos en el artículo 5.1 de la citada orden. Esta descripción podrá presentarse en formato ficha para facilitar su sistematización."
+            },
+            {
+              "añadido": "b) Fecha en la que se ha realizado la extracción de los datos o la consulta del sistema de información del registro de zonas protegidas que figura en el plan."
+            },
+            {
+              "añadido": "c) Vínculo al sistema de información del registro de zonas protegidas donde puede encontrarse información más detallada y actualizada sobre el mismo y a la infraestructura de datos geográficos donde puede accederse a los servicios de visualización y descarga correspondientes y en su caso vinculo al Geoportal del organismo."
+            },
+            {
+              "añadido": "d) Un mapa de la demarcación hidrográfica para cada tipo de zona protegida en el que se representen las zonas existentes para ese tipo."
+            },
+            {
+              "añadido": "e) Una tabla que, para cada uno de los tipos de zonas protegidas, incluya un listado de todas las zonas protegidas de la demarcación recogidas en el sistema de información del registro de zonas protegidas a la fecha indicada en el apartado b. Como mínimo esa tabla incluirá para cada zona: código, nombre, masas de agua asociadas, indicación de si se han establecido objetivos adicionales y de si los mismos se cumplen."
+            },
+            {
+              "añadido": "f) Para cada zona protegida se mostrará un resumen de la información sobre la misma en los términos recogidos en el artículo 4.2 de la Orden por la que se desarrolla el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas en el marco de la planificación hidrológica. Esta descripción podrá presentarse en formato ficha para facilitar su sistematización."
+            },
+            {
+              "eliminado": "a) En el caso de captaciones en ríos la zona protegida estará constituida por la captación o agrupación de captaciones y por la masa de agua situada inmediatamente aguas arriba, pudiendo extenderse a otras masas de agua en caso de que se considere necesario para una adecuada protección."
+            },
+            {
+              "eliminado": "b) En el caso de captaciones en lagos o embalses la zona protegida estará constituida por el propio lago o embalse."
+            },
+            {
+              "eliminado": "c) En el caso de captación directa de aguas costeras la zona protegida estará constituida por la captación y su entorno próximo, teniendo en cuenta las corrientes litorales de la zona costera en que se encuentre. En el caso de captación mediante pozo la zona protegida estará constituida por la captación y una zona de salvaguarda hasta la línea de costa."
+            },
+            {
+              "eliminado": "d) En el caso de captaciones de aguas subterráneas la zona protegida estará constituida por el perímetro de protección, cuando haya sido definido, o por la captación y su zona de salvaguarda. Si existen varias captaciones próximas se podrán agrupar en una misma zona protegida, que puede abarcar la totalidad de la masa de agua subterránea."
+            },
+            {
+              "eliminado": "Para cada zona protegida se indicarán las masas de agua que forman parte de ella, total o parcialmente, y las captaciones incluidas."
+            },
+            {
+              "eliminado": "Para cada captación se especificará su vinculación con el inventario de presiones indicando la extracción de agua a que corresponde. Asimismo, se especificará su vinculación con el Sistema de Información Nacional de Aguas de Consumo (SINAC) del Ministerio de Sanidad y Consumo."
+            },
+            {
+              "eliminado": "4.2. ZONAS DE FUTURA CAPTACIÓN DE AGUA PARA ABASTECIMIENTO"
+            },
+            {
+              "eliminado": "Serán zonas protegidas aquellas zonas que se vayan a destinar en un futuro a la captación de aguas para consumo humano y que hayan sido identificadas como tales en el plan hidrológico."
+            },
+            {
+              "eliminado": "En su delimitación se aplicarán los mismos criterios que para las zonas de captación actuales."
+            },
+            {
+              "eliminado": "4.3. ZONAS DE PROTECCIÓN DE ESPECIES ACUÁTICAS ECONÓMICAMENTE SIGNIFICATIVAS"
+            },
+            {
+              "eliminado": "Serán zonas protegidas aquellas zonas que hayan sido declaradas de protección de especies acuáticas significativas desde el punto de vista económico."
+            },
+            {
+              "eliminado": "Se incluirán en este grupo las zonas definidas en la Orden APA/3328/2005, de 22 de septiembre, del Ministerio de Agricultura, Pesca y Alimentación, por la que se hacen públicas las nuevas relaciones de zonas de producción de moluscos y otros invertebrados marinos en el litoral español."
+            },
+            {
+              "eliminado": "Asimismo, se incluirán las zonas declaradas para dar cumplimiento a la Directiva 78/659/CEE del Consejo, relativa a la calidad de las aguas continentales que requieren protección o mejora para ser aptas para la vida de los peces."
+            },
+            {
+              "eliminado": "4.4. MASAS DE AGUA DE USO RECREATIVO"
+            },
+            {
+              "eliminado": "Serán zonas protegidas las masas de agua declaradas de uso recreativo, incluidas las zonas declaradas aguas de baño."
+            },
+            {
+              "eliminado": "En el caso de las aguas de baño se considerarán las zonas incluidas en el censo de zonas de aguas de baño según lo dispuesto en el artículo 4 del Real Decreto 1341/2007, de 11 de octubre, sobre la gestión de la calidad de las aguas de baño."
+            },
+            {
+              "eliminado": "a) En los ríos se delimitará para cada zona de baño el tramo de río correspondiente donde se realiza el baño."
+            },
+            {
+              "eliminado": "b) En lagos y embalses la zona de baño se delimitará como una franja de agua contigua a la ribera, con una anchura de 50 metros."
+            },
+            {
+              "eliminado": "c) En zonas de baño costeras se considerarán las zonas balizadas, y en los tramos de costa que no estén balizados se delimitará una franja de mar contigua a la costa de 200 metros anchura en las playas y de 50 metros en el resto de la costa, de acuerdo con artículo 69 del Real Decreto 1471/1989, de 1 de diciembre, por el que se aprueba el Reglamento General para desarrollo y ejecución de la Ley 22/1988, de 28 de julio, de Costas."
+            },
+            {
+              "eliminado": "Para cada zona de aguas de baño se especificará su vinculación con el Sistema de Información Nacional de Aguas de Baño (NAYADE) del Ministerio de Sanidad y Consumo."
+            },
+            {
+              "eliminado": "4.5. ZONAS VULNERABLES"
+            },
+            {
+              "eliminado": "Serán zonas protegidas aquellas zonas que hayan sido declaradas vulnerables en aplicación de las normas sobre protección de las aguas contra la contaminación producida por nitratos procedentes de fuentes agrarias."
+            },
+            {
+              "eliminado": "Estas zonas son designadas por las comunidades autónomas en sus respectivos ámbitos, de acuerdo con el Real Decreto 261/1996, de 16 de febrero, sobre protección de las aguas contra la contaminación producida por los nitratos procedentes de fuentes agrarias."
+            },
+            {
+              "eliminado": "Para cada zona protegida se indicarán las masas de agua afectadas y las unidades de demanda agraria implicadas."
+            },
+            {
+              "eliminado": "4.6. ZONAS SENSIBLES"
+            },
+            {
+              "eliminado": "Serán zonas protegidas aquellas zonas que hayan sido declaradas sensibles en aplicación de las normas sobre tratamiento de las aguas residuales urbanas."
+            },
+            {
+              "eliminado": "En el ámbito de aplicación de esta instrucción, en las cuencas hidrográficas intercomunitarias, estas zonas son las declaradas por el Ministerio de Medio Ambiente, y Medio Rural y Marino mediante Resolución de 10 de julio de 2006, de la Secretaría General para el Territorio y la Biodiversidad. En aguas de transición y costeras son las declaradas de forma oficial por las diferentes comunidades."
+            },
+            {
+              "eliminado": "Para cada zona protegida se indicará la masa de agua que constituye la zona sensible, el criterio aplicado para su determinación, las aglomeraciones urbanas afectadas por la declaración de zona sensible y el nutriente que debe ser reducido con un tratamiento adicional. Asimismo, se delimitará la subcuenca vertiente a la zona sensible en la que se encuentran las aglomeraciones urbanas afectadas."
+            },
+            {
+              "eliminado": "4.7. ZONAS DE PROTECCIÓN DE HÁBITAT O ESPECIES"
+            },
+            {
+              "eliminado": "Serán zonas protegidas aquellas zonas declaradas de protección de hábitat o especies en las que el mantenimiento o mejora del estado del agua constituya un factor importante de su protección, incluidos los Lugares de Importancia Comunitaria, Zonas de Especial Protección para las Aves y Zonas Especiales de Conservación integrados en la red Natura 2000 designados en el marco de la Directiva 92/43/CEE, de 21 de mayo de 1992, y la Directiva 79/409/CEE, de 2 de abril de 1979."
+            },
+            {
+              "eliminado": "Se delimitará el área de la zona protegida en la que se localiza el hábitat o las especies relacionadas con el medio acuático."
+            },
+            {
+              "eliminado": "Se indicarán las masas de agua, tanto superficial como subterránea, vinculadas con la zona protegida. Asimismo se recogerán los hábitats y especies a partir de las cuales se ha realizado la norma de protección, así como los requerimientos hídricos estimados de acuerdo con el apartado 3.4."
+            },
+            {
+              "eliminado": "4.8. PERÍMETROS DE PROTECCIÓN DE AGUAS MINERALES Y TERMALES"
+            },
+            {
+              "eliminado": "Serán zonas protegidas aquellas comprendidas en los perímetros de protección de aguas minerales y termales aprobados de acuerdo con su legislación específica."
+            },
+            {
+              "eliminado": "En particular, se incluirán los perímetros de protección determinados con arreglo a la Ley 22/1973, de 21 de julio, de Minas."
+            },
+            {
+              "eliminado": "4.9. RESERVAS NATURALES FLUVIALES"
+            },
+            {
+              "eliminado": "Serán zonas protegidas aquellas masas de agua superficial identificadas como reservas naturales fluviales de acuerdo con el plan hidrológico."
+            },
+            {
+              "eliminado": "4.10. PROTECCIÓN ESPECIAL"
+            },
+            {
+              "eliminado": "Serán zonas protegidas las zonas, cuencas o tramos de cuencas, acuíferos o masas de agua declarados de protección especial y recogidos en el plan hidrológico."
+            },
+            {
+              "eliminado": "4.11. ZONAS HÚMEDAS"
+            },
+            {
+              "eliminado": "Serán zonas protegidas los humedales de importancia internacional incluidos en la Lista del Convenio de Ramsar, de 2 de febrero de 1971, así como las zonas húmedas incluidas en el Inventario Nacional de Zonas Húmedas de acuerdo con el Real Decreto 435/2004, de 12 de marzo, por el que se regula el Inventario nacional de zonas húmedas."
+            },
+            {
+              "eliminado": "Se indicarán las masas de agua, tanto superficial como subterránea, vinculadas con la zona protegida. Asimismo se recogerán los motivos de la inclusión de la zona húmeda en el Inventario nacional, así como los planes y medidas de conservación y los requerimientos hídricos estimados de acuerdo con el apartado 3.4."
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
+  ]
+}

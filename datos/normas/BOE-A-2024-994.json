@@ -69,7 +69,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-994",
     "entrada_en_vigor": null,
     "notas": [
@@ -92,21 +92,29 @@
         "relacion": "Se corrigen errores",
         "texto": "con variación de preceptos modificadores, de la Ley 8/2024, de 20 de diciembre, en BOPV núm. 22, de 3 de febrero de 2025",
         "id": "BOPV-p-2025-90028",
-        "fecha": "2025-02-03"
+        "fecha": "2025-02-03",
+        "codigo": "203"
       },
       {
         "relacion": "Se corrigen errores",
         "texto": "con variación de preceptos modificadores, de la Ley 8/2024, de 20 de diciembre, en BOE núm. 34, de 8 de febrero de 2025",
         "id": "BOE-A-2025-2373",
-        "fecha": "2025-02-08"
+        "fecha": "2025-02-08",
+        "codigo": "203"
       },
       {
         "relacion": "Se modifica",
         "texto": "con efectos desde el 30 de diciembre de 2023, la disposición final 1, por Ley 8/2024, de 20 de diciembre",
         "id": "BOE-A-2025-940",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

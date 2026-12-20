@@ -57,7 +57,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-1518",
     "entrada_en_vigor": null,
     "notas": [],
@@ -73,9 +73,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 29, de 2 de febrero de 2024",
         "id": "BOE-A-2024-1992",
-        "fecha": "2024-02-02"
+        "fecha": "2024-02-02",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

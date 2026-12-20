@@ -76,7 +76,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5875",
     "entrada_en_vigor": null,
     "notas": [],
@@ -142,9 +142,15 @@
         "relacion": "Se modifica",
         "texto": "el art. 58.2.b), por Real Decreto 1019/2026, de 18 de noviembre",
         "id": "BOE-A-2026-24309",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

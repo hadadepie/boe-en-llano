@@ -76,7 +76,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-20",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-22091",
     "entrada_en_vigor": "Entrada en vigor: el 1 de enero de 2026, salvo la disposición final 2, que entra en vigor el 4 de noviembre de 2025.",
     "notas": [
@@ -94,7 +94,12 @@
         "id": "BOE-A-2022-23052"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {
