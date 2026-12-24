@@ -125,23 +125,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Este real decreto tiene por objeto determinar los siguientes parámetros cuantitativos por los que se regirán las convocatorias de becas y ayudas al estudio correspondientes al curso académico 2024-2025, financiadas con cargo al presupuesto del Ministerio de Educación, Formación Profesional y Deportes:",
-      "parrafo": 29,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 335,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Cuantía fija ligada a la renta de la persona solicitante: 1.700 euros.",
-      "parrafo": 52,
-      "truncada": false,
-      "importe": "1.700 euros"
-    }
   }
 }

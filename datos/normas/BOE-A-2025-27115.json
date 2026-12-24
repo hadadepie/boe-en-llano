@@ -147,23 +147,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 357/2006, de 24 de marzo, por el que se regula la concesión directa de determinadas subvenciones en los ámbitos del empleo y de la formación profesional ocupacional.",
-      "parrafo": 18,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día 1 del mes siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 53,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Las actuaciones de seguimiento y control que se realicen mediante visitas en tiempo real y ex post deberán representar al menos el diez por ciento de los recursos públicos destinados a las acciones formativas de las empresas, sin perjuicio de las actuaciones que puedan realizar los órganos de fiscalización y control.",
-      "parrafo": 32,
-      "truncada": false,
-      "importe": "diez por ciento"
-    }
   }
 }

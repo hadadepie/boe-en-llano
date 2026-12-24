@@ -99,8 +99,8 @@
   },
   "capa1": {
     "que": {
-      "cita": "En este acuerdo se establece el incremento adicional del 0,5 % de las retribuciones respecto de las vigentes el 31 de diciembre de 2023, en términos de homogeneidad para los dos periodos de comparación, tanto en cuanto a efectivos de personal como su antigüedad, si la variación del IPCA de los años 2022, 2023 y 2024",
-      "parrafo": 12,
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2025, por un importe máximo de 912.971.998,67 euros al servicio presupuestario DD09 «Gastos varios departamentos. Otros gastos de personal», aplicación presupuestaria D/120000900/1210/0032",
+      "parrafo": 25,
       "truncada": true
     },
     "cuando": {
@@ -109,9 +109,9 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2025, por un importe máximo de 912.971.998,67 euros al servicio presupuestario DD09 «Gastos varios departamentos.",
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2025, por un importe máximo de 912.971.998,67 euros al servicio presupuestario DD09 «Gastos varios departamentos. Otros gastos de personal», aplicación presupuestaria D/120000900/1210/0032",
       "parrafo": 25,
-      "truncada": false,
+      "truncada": true,
       "importe": "912.971.998,67 euros",
       "tipo_importe": "maximo"
     }

@@ -132,9 +132,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Medidas aplicables a las regiones afectadas por los fenómenos meteorológicos adversos de la primavera de 2023 que determinen las comunidades autónomas en su ámbito territorial",
-      "parrafo": 33,
-      "truncada": false
+      "cita": "En virtud de lo establecido en la regulación de la Unión Europea que fundamenta las disposiciones de este real decreto, se distinguen dos ámbitos de aplicación para las disposiciones de este real decreto",
+      "parrafo": 29,
+      "truncada": true
     },
     "a_quien": {
       "cita": "Las disposiciones contenidas en capítulo II serán de aplicación a las regiones afectadas por fenómenos meteorológicos adversos en la primavera de 2023 que determinen las comunidades autónomas en su ámbito territorial.",
@@ -145,12 +145,6 @@
       "cita": "El presente real decreto entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 100,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "La solicitud de ayuda correspondiente al fondo operativo anual 2023 recogida en el artículo 24, se limitará al 60 % de los gastos reales efectuados, aunque no podrá superar la ayuda aprobada para el fondo operativo de 2023 de cada programa operativo.",
-      "parrafo": 54,
-      "truncada": false,
-      "importe": "60 %"
     },
     "plazo": {
       "cita": "Dicha comunidad resolverá la solicitud en el plazo de dos meses desde la presentación de la solicitud de ampliación del plazo de arranque, debiendo informar al solicitante de los motivos en caso de que se deniegue la solicitud.",

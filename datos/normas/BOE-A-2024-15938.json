@@ -108,10 +108,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Proyecto: 121.600,00 euros.",
-      "parrafo": 30,
+      "cita": "La financiación que aportará el Firmante español ascenderá a un máximo de 378.609,37 euros.",
+      "parrafo": 60,
       "truncada": false,
-      "importe": "121.600,00 euros"
+      "importe": "378.609,37 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "El presente Acuerdo surtirá efecto a partir de la fecha de su firma.",

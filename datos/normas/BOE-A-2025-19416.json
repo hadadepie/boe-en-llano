@@ -128,10 +128,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Diputación Provincial de Cáceres, para la exhumación de diversas fosas, por importe de 100.000 euros.",
-      "parrafo": 34,
+      "cita": "El importe total de las subvenciones asciende a 2.400.000 euros, que se imputarán a diversas partidas del capítulo IV y VII del presupuesto del Ministerio de Política Territorial y Memoria Democrática, dividida en:",
+      "parrafo": 66,
       "truncada": false,
-      "importe": "100.000 euros"
+      "importe": "2.400.000 euros",
+      "tipo_importe": "total"
     },
     "plazo": {
       "cita": "Las solicitudes deberán presentarse a través del registro electrónico accesible en la sede electrónica asociada del Ministerio de Política Territorial y Memoria Democrática en el plazo máximo de 10 días desde la entrada en vigor de este real decreto.",

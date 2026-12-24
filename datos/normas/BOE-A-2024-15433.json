@@ -96,5 +96,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley Foral 18/2019, de 4 de abril, sobre acceso y ejercicio de las profesiones del deporte.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«2. No obstante lo anterior, las cualificaciones profesionales que habilitan para el ejercicio de las profesiones reguladas en la presente ley foral serán exigibles a partir del día 1 de septiembre de 2025.»",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

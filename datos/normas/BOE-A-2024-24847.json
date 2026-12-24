@@ -126,10 +126,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Diputación provincial de Valencia, para la exhumación de diversas fosas, por importe de 50.000 euros.",
-      "parrafo": 34,
+      "cita": "El importe total de las subvenciones asciende a 2.225.000 euros, que se imputarán a una nueva partida a crear en el capítulo IV, dividida en:",
+      "parrafo": 65,
       "truncada": false,
-      "importe": "50.000 euros"
+      "importe": "2.225.000 euros",
+      "tipo_importe": "total"
     },
     "plazo": {
       "cita": "Con carácter previo a las resoluciones de concesión, y a requerimiento del órgano instructor del procedimiento, en el plazo máximo de diez días desde la entrada en vigor del real decreto, las entidades beneficiarias deberán aportar la siguiente documentación:",

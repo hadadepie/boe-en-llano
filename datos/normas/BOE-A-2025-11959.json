@@ -317,29 +317,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Depuración de aguas residuales: Procedimiento que, realizado en las instalaciones de depuración, tiene por finalidad la eliminación de los contaminantes de las aguas residuales.",
-      "parrafo": 2334,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Esta ley entra en vigor el día siguiente de la publicación en el “Diari Oficial de la Generalitat Valenciana”.",
-      "parrafo": 5058,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Otras (con un máximo de 44,02 euros).",
-      "parrafo": 276,
-      "truncada": false,
-      "importe": "44,02 euros",
-      "tipo_importe": "maximo"
-    },
-    "plazo": {
-      "cita": "Para la aplicación de la reducción a la que se refiere el presente apartado, se exigirá, además, que la adquisición se efectúe en documento público, o que se formalice de este modo dentro del plazo de declaración del impuesto.",
-      "parrafo": 2301,
-      "truncada": false
-    }
   }
 }

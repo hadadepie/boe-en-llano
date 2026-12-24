@@ -121,16 +121,15 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "La consulta al Consejo Consultivo será preceptiva cuando así se establezca en esta ley o en otra disposición de igual rango y facultativa en los demás casos.",
+      "parrafo": 27,
+      "truncada": false
+    },
     "cuando": {
       "cita": "La presente ley entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de la Junta de Andalucía».",
       "parrafo": 189,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "A tal efecto, ambos sexos deberán estar representados en, al menos, un cuarenta por ciento de los miembros en cada caso designados.",
-      "parrafo": 34,
-      "truncada": false,
-      "importe": "un cuarenta por ciento"
     },
     "plazo": {
       "cita": "Quienes discrepen del acuerdo adoptado podrán formular, dentro del plazo que reglamentariamente se determine, voto particular por escrito, que se incorporará al dictamen.",

@@ -93,23 +93,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Aprobar las líneas generales de la política de recursos humanos, en el marco que se dispone en el apartado 5 del artículo 213-1 de este Código.",
-      "parrafo": 51,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este Decreto-ley entra en vigor al día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
-      "parrafo": 171,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Las convocatorias de acceso al cuerpo de agentes tributarios de la Generalitat de Catalunya tienen que garantizar la reserva de como mínimo el 50% de las plazas convocadas para el turno de promoción interna, en el cual tienen derecho a participar los funcionarios de la Generalitat que pertenezcan al cuerpo",
-      "parrafo": 131,
-      "truncada": true,
-      "importe": "50%"
-    }
   }
 }

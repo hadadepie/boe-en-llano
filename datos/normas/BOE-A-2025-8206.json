@@ -129,23 +129,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Definir el contenido del informe tiene por objeto permitir a las entidades estar preparadas para atender las órdenes imperativas que en su caso reciban de la CNMV.",
-      "parrafo": 96,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente Circular entrará en vigor a los 20 días de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 700,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "1,6 % del importe total de garantías concedidas a clientes.",
-      "parrafo": 3462,
-      "truncada": false,
-      "importe": "1,6 %"
-    }
   }
 }

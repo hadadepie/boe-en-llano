@@ -128,9 +128,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Las empresas distribuidoras deberán remitir a la Comisión Nacional de los Mercados y la Competencia la información necesaria para el cálculo de la retribución asociada a todas las instalaciones objeto de esta circular, incluyendo aquellas que sean objeto de transmisión de titularidad, causen baja, dejen de estar",
-      "parrafo": 181,
-      "truncada": true
+      "cita": "La presente circular establece la metodología para determinar la retribución anual de los sujetos que realizan la actividad de distribución de gas natural por los costes incurridos financiados con cargo a los ingresos por los peajes y cánones establecidos por el uso de las mismas.",
+      "parrafo": 24,
+      "truncada": false
     },
     "a_quien": {
       "cita": "Esta circular será de aplicación a las instalaciones definidas en el artículo 59.4 de la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos.",
@@ -143,10 +143,10 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "La retribución por desarrollo de mercado devengada para el año de gas «a» de una empresa «e» () solo podrá variar entre un +10% y un -5,6% de la retribución base por el mercado existente a 31 de diciembre de 2020 ().",
-      "parrafo": 70,
-      "truncada": false,
-      "importe": "10%"
+      "cita": "Para aquellos municipios que, a efectos de la Circular 4/2020, tuvieran la consideración de municipios de gasificación reciente más allá del 1 de octubre de 2026, se les aplicará la retribución unitaria de 77,522 € por punto de suministro hasta el cumplimiento de los cinco años desde el año de su primera puesta en",
+      "parrafo": 220,
+      "truncada": true,
+      "importe": "77,522 €"
     },
     "plazo": {
       "cita": "Dicha notificación se realizará en el plazo de diez días desde que se haga efectiva la transmisión y se acompañará de la siguiente documentación:",

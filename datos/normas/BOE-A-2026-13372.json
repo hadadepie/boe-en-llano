@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley de Cantabria 9/2022, de 27 de diciembre, de Coordinación de Policías Locales de Cantabria.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 41,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El curso básico de formación teórico-práctica, con la duración que se establezca reglamentariamente se iniciará, como máximo, en el plazo de seis meses después de haber superado la fase de oposición.",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

@@ -105,23 +105,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Los precios aplicables a los distintos segmentos tarifarios de los cargos del sistema eléctrico a partir del 1 de enero de 2025 son:",
-      "parrafo": 50,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "La compensación del extracoste de la actividad de producción en los sistemas eléctricos en los territorios no peninsulares con cargo al sistema eléctrico prevista para el año 2025 será de 836.187 miles de euros.",
-      "parrafo": 268,
-      "truncada": false,
-      "importe": "836.187 miles de euros"
-    },
-    "plazo": {
-      "cita": "A partir de la entrada en vigor de esta orden, los productores de energía eléctrica que actúen en el ámbito del Mercado Ibérico de la Electricidad pagarán al Operador del Mercado, por cada una de las instalaciones de potencia neta o instalada por CIL, en el caso de instalaciones de tecnologías renovables, cogeneración",
-      "parrafo": 287,
-      "truncada": true
-    }
   }
 }

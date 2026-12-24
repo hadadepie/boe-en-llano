@@ -105,23 +105,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 1047/2022, de 27 de diciembre, por el que se regula el sistema de gestión y control de las intervenciones del Plan Estratégico y otras ayudas de la Política Agrícola Común.",
-      "parrafo": 12,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el 1 de enero de 2027.",
-      "parrafo": 63,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Las comunidades autónomas cofinanciarán los costes de ejecución de los trabajos de desarrollo, mantenimiento y actualización de SICOP, abonando al FEGA, O.A. en cada anualidad un coste fijo de 15.000 euros por comunidad autónoma más el cincuenta por ciento del resto de los costes de dicha aplicación con cargo a sus",
-      "parrafo": 34,
-      "truncada": true,
-      "importe": "15.000 euros"
-    }
   }
 }

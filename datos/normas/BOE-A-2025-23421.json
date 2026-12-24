@@ -169,10 +169,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Se consideran asimismo organizaciones vinculadas, las empresas asociadas o vinculadas a la organización solicitante, siempre que ésta participe en un 51 % del capital social, así como a los socios de las entidades miembro vinculadas o empresas asociadas a las que se consideran organizaciones vinculadas, siempre que",
-      "parrafo": 36,
-      "truncada": true,
-      "importe": "51 %"
+      "cita": "En el caso del personal docente externo el importe máximo de financiación será de 90 euros la hora, IVA excluido.»",
+      "parrafo": 52,
+      "truncada": false,
+      "importe": "90 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "En los casos recogidos en el artículo 29.3 y 7.d) de la Ley 38/2003, de 17 de noviembre, la subcontratación requerirá la autorización previa del órgano concedente, que deberá resolver y notificar en el plazo de 20 días hábiles desde que la solicitud haya tenido entrada en el Registro electrónico del órgano competente.",

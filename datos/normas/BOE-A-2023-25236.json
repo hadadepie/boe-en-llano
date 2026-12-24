@@ -108,23 +108,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "El Consejo de Ministros, en su reunión del día 5 de diciembre de 2023, ha adoptado un Acuerdo por el que se establecen los términos y condiciones del tercer tramo de la línea de avales a financiación concedida a empresas y autónomos establecida por el Real Decreto-ley 6/2022, de 29 de marzo, por el que se adoptan",
-      "parrafo": 1,
-      "truncada": true
-    },
-    "cuanto": {
-      "cita": "«El importe nominal avalado no podrá superar los 2.250.000 euros por beneficiario, con carácter general, o los 335.000 euros si se trata de empresas activas en el sector de acuicultura o pesca, o los 280.000 euros si se trata de empresas activas en el sector agrario, en una o varias operaciones de préstamo.",
-      "parrafo": 51,
-      "truncada": false,
-      "importe": "2.250.000 euros"
-    },
-    "plazo": {
-      "cita": "«En el plazo de un mes desde la formalización de la operación, la entidad financiera deberá comunicar al ICO la operación formalizada y solicitar el aval.",
-      "parrafo": 54,
-      "truncada": false
-    }
   }
 }

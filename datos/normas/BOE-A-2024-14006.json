@@ -228,29 +228,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "El presente capítulo tiene por objeto el desarrollo legislativo de la normativa básica estatal por la que se reconoce la autoridad del profesorado, con el fin de mejorar la calidad del sistema educativo y garantizar el derecho a la educación, a través del establecimiento de un marco regulador de la convivencia en los",
-      "parrafo": 92,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "La presente ley entrará en vigor el día de su publicación en el «Boletín Oficial de La Rioja», excepto la medida prevista en el artículo 5, que entrará en vigor para el curso académico 2024/2025.",
-      "parrafo": 353,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "«e) El Gobierno de La Rioja podrá conceder avales por un importe global máximo de 2 millones de euros a entidades locales de la Comunidad Autónoma de La Rioja para las operaciones de préstamo que realicen para la liquidación de deudas por obligaciones producidas antes del 1 de enero de 2024. Reglamentariamente se",
-      "parrafo": 306,
-      "truncada": true,
-      "importe": "2 millones de euros",
-      "tipo_importe": "maximo"
-    },
-    "plazo": {
-      "cita": "Se faculta al Gobierno de La Rioja para la regulación reglamentaria del Consejo de la Economía Social y Solidaria de La Rioja en el plazo de seis meses.»",
-      "parrafo": 50,
-      "truncada": false
-    }
   }
 }

@@ -122,9 +122,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Esta orden tiene por objeto:",
-      "parrafo": 17,
-      "truncada": false
+      "cita": "Crear la Oficina de Asistencia a las Víctimas del Delito de la Audiencia Nacional, la Oficina de Información y Asistencia a las Víctimas del Terrorismo de la Audiencia Nacional y las Oficinas de Asistencia a las Víctimas del Delito de Mallorca, Ibiza, Menorca, Ávila, Burgos, León, Ponferrada, Palencia, Salamanca,",
+      "parrafo": 18,
+      "truncada": true
     },
     "a_quien": {
       "cita": "En el caso de la Audiencia Nacional, se crea la Oficina de Asistencia a las Víctimas del Delito de la Audiencia Nacional, donde se atenderá a las víctimas de delitos, distintos al terrorismo, cuyo enjuiciamiento sea competencia de la Audiencia Nacional y la Oficina de Información y Asistencia a las Víctimas del",
@@ -135,12 +135,6 @@
       "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 216,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Complemento general de puesto: 4.077,12 euros.",
-      "parrafo": 105,
-      "truncada": false,
-      "importe": "4.077,12 euros"
     }
   }
 }

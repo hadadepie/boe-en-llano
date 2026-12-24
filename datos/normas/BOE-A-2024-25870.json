@@ -93,5 +93,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 9/2004, de 29 de diciembre, sobre creación de la Empresa Pública Regional Radio Televisión de la Región de Murcia.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de la Región de Murcia».",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los dos restantes, hasta los once que componen el Consejo, serán elegidos por la Asamblea Regional en los términos y con los criterios establecidos en esta ley y en el plazo de un mes desde la entrada en vigor de la misma.",
+      "parrafo": 29,
+      "truncada": false
+    }
   }
 }

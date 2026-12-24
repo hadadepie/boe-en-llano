@@ -134,10 +134,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Diputación provincial de Cuenca, para desarrollar un centro de interpretación de la Guerrilla Antifranquista, por importe de 100.000 euros.",
-      "parrafo": 44,
-      "truncada": false,
-      "importe": "100.000 euros"
+      "cita": "El importe total de las subvenciones asciende a 970.000 euros, que se financiarán con cargo a aplicaciones presupuestarias de nueva creación en el capítulo IV y capítulo VII correspondientes al presupuesto de gastos del Ministerio de Política Territorial y Memoria Democrática para 2024, tras la tramitación de la",
+      "parrafo": 72,
+      "truncada": true,
+      "importe": "970.000 euros",
+      "tipo_importe": "total"
     },
     "plazo": {
       "cita": "El procedimiento se iniciará con la entrada en vigor del real decreto y las entidades beneficiarias presentarán una solicitud en el plazo máximo de diez días a través del registro electrónico accesible en la sede electrónica asociada del Ministerio de Política Territorial y Memoria Democrática.",

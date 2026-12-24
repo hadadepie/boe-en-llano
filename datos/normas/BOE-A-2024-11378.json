@@ -107,23 +107,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 902/2022, de 25 de octubre, por el que se aprueba la concesión directa a las comunidades autónomas y a las ciudades de Ceuta y Melilla de ayudas para la modernización de empresas privadas de transporte de viajeros prestadoras de servicios de transporte por carretera y de empresas privadas",
-      "parrafo": 18,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 40,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "1.º Solicitud de carta de pago para reintegrar el importe total remanente de presupuesto, pudiendo detraerse de esta cantidad hasta un máximo del tres por ciento del presupuesto asignado como costes indirectos imputables a las actuaciones subvencionadas, sin perjuicio de lo que resulte del informe definitivo del cierre",
-      "parrafo": 32,
-      "truncada": true,
-      "importe": "tres por ciento"
-    }
   }
 }

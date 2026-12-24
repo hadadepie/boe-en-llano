@@ -235,9 +235,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Este real decreto tiene por objeto regular la devolución y destrucción, por parte de las oficinas de farmacia y de los servicios de farmacia, de:",
+      "cita": "Este real decreto tiene por objeto regular la devolución y destrucción, por parte de las oficinas de farmacia y de los servicios de farmacia",
       "parrafo": 36,
-      "truncada": false
+      "truncada": true
     },
     "a_quien": {
       "cita": "Sustancias estupefacientes.",

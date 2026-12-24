@@ -110,23 +110,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Es objeto de este reglamento la determinación de los cánones ferroviarios previstos en los artículos 96 y siguientes de la Ley 38/2015, de 29 de septiembre, del Sector Ferroviario.",
-      "parrafo": 44,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente reglamento entrará en vigor el primer día del mes siguiente a su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 1068,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "– Para los servicios de viajeros, por cada tren-kilómetro de diferencia, en valor absoluto, entre la capacidad adjudicada y la utilizada en un mes por tipo de línea y tipo de servicio, cuando dicha diferencia, sea superior al 2 por ciento de la capacidad adjudicada y en cuanto exceda a dicho porcentaje.",
-      "parrafo": 84,
-      "truncada": false,
-      "importe": "2 por ciento"
-    }
   }
 }

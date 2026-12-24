@@ -132,10 +132,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "El porcentaje máximo de subcontratación no excederá, en ningún caso, del 60 % de los gastos subvencionables de la actividad subvencionable.",
-      "parrafo": 45,
+      "cita": "El importe de esta subvención complementaria se abonará, tras notificarse la correspondiente resolución de concesión, antes del 31 de diciembre de 2025, junto con el tercer pago previsto en la letra c) del apartado 3 del artículo 8 del Real Decreto 964/2024, de 24 de septiembre, alcanzando por tanto un importe total conjunto como máximo de 2.500.000 euros.",
+      "parrafo": 40,
       "truncada": false,
-      "importe": "60 %"
+      "importe": "2.500.000 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La entidad interesada presentará su solicitud, en el plazo máximo de diez días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de Cultura, mediante los formularios habilitados a tal efecto.",

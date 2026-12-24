@@ -99,23 +99,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Resolución de 24 de marzo de 1992, sobre organización y atribución de funciones a la Inspección de los Tributos en el ámbito de la competencia del Departamento de Inspección Financiera y Tributaria.",
-      "parrafo": 8,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 184,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Que su volumen de operaciones supere la cifra de 6.010.121,04 euros durante el año natural inmediato anterior, calculado conforme a lo dispuesto en el artículo 121 de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido incluso cuando desarrollen su actividad fuera del territorio de aplicación de",
-      "parrafo": 126,
-      "truncada": true,
-      "importe": "6.010.121,04 euros"
-    }
   }
 }

@@ -98,28 +98,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Que, en la cláusula 2.2 del mencionado Memorando de Entendimiento, se establece que la red ASTRI estará compuesta por un mínimo de nueve (9) y hasta doce (12) telescopios.",
-      "parrafo": 18,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente convenio entrará en vigor tras su firma por los representantes de ambas Partes.",
-      "parrafo": 66,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "El IAC dispondrá del 20 % del tiempo de observación de todos los telescopios e instrumentos instalados en los Observatorios de Canarias, de forma gratuita, así como de un 5 % adicional del tiempo de observación que se destinará a programas de colaboración entre todas las Instituciones Usuarias, según se define en el",
-      "parrafo": 37,
-      "truncada": true,
-      "importe": "20 %"
-    },
-    "plazo": {
-      "cita": "Incumplimiento de las obligaciones y compromisos asumidos por una de las partes firmantes: En este caso, cualquiera de las Partes podrá notificar a la Parte incumplidora un requerimiento de cumplimiento, en un plazo de noventa (90) días (salvo pacto en contrario y en ningún caso inferior a un mes).",
-      "parrafo": 75,
-      "truncada": false
-    }
   }
 }

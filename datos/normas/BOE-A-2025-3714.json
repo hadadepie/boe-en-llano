@@ -120,23 +120,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Esta norma tiene por objeto establecer los criterios y el procedimiento para la determinación de los daños ocasionados sobre las producciones de planta ornamental cultivada en contenedor con ciclo de cultivo inferior al año en los cultivos de arbustos (excepto los de coníferas); aromáticas, medicinales y culinarias;",
-      "parrafo": 29,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "Esta orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 22,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "El importe de los gastos (fijos + variables) realizados para la recuperación de la planta se considera el 45 % del precio de aseguramiento, luego el valor de la pérdida será:",
-      "parrafo": 76,
-      "truncada": false,
-      "importe": "45 %"
-    }
   }
 }

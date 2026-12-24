@@ -142,23 +142,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 863/2003, de 4 de julio, por el que se aprueba la Norma de calidad para la elaboración, comercialización y venta de confituras, jaleas, «marmalades» de frutas y crema de castañas.",
-      "parrafo": 25,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el 14 de junio de 2026.",
-      "parrafo": 150,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Los productos definidos en el apartado 3 deberán tener un contenido de materia seca soluble, determinado por refractómetro, igual o superior al 60 %, excepto los productos que cumplan los requisitos del Reglamento (CE) n.º 1924/2006 del Parlamento Europeo y del Consejo en lo que respecta al contenido reducido de",
-      "parrafo": 53,
-      "truncada": true,
-      "importe": "60 %"
-    }
   }
 }

@@ -124,23 +124,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 502/2022, de 27 de junio, por el que se regula el ejercicio de la pesca en los caladeros nacionales.",
-      "parrafo": 16,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 41,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Estas reservas podrán alcanzar de forma ordinaria hasta el 5 % de las posibilidades a repartir en la respectiva pesquería, si bien de forma excepcional podrán alcanzar el 10 % cuando así lo justifique la necesidad de la flota española de obtener posibilidades de pesca mediante intercambios con otros Estados miembros de",
-      "parrafo": 28,
-      "truncada": true,
-      "importe": "5 %"
-    }
   }
 }

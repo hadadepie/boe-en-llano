@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se añade una letra, la c, al apartado 2 del artículo 8 de la Ley 21/2000, de 29 de diciembre, sobre los derechos de información concernientes a la salud y la autonomía del paciente, y la documentación clínica",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor dos meses después de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los efectos económicos que la presente ley conlleve en los presupuestos de la Generalitat son exigibles a partir del ejercicio presupuestario posterior a su entrada en vigor.",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

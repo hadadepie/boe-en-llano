@@ -113,9 +113,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional, por razones de interés público y social, a las siguientes entidades:",
+      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional, por razones de interés público y social, a las siguientes entidades",
       "parrafo": 43,
-      "truncada": false
+      "truncada": true
     },
     "a_quien": {
       "cita": "La Universidad Politécnica de Valencia, que habrá de destinarla a sufragar los gastos relacionados con la segunda fase de mejora de la infraestructura y equipamiento de la Infraestructura de Micro y Nano Fabricación del Centro de Tecnología Nanofotónica.",
@@ -126,12 +126,6 @@
       "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 284,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Asimismo, contribuye a la ejecución parcial del objetivo 260, consistente en la «Finalización del 100 % de los proyectos de I+D (de al menos 676 000 000 EUR) en consonancia con el objetivo de fortalecer las infraestructuras científicas y la capacidad del SECTI mediante la renovación del equipamiento científico, la",
-      "parrafo": 57,
-      "truncada": true,
-      "importe": "100 %"
     },
     "plazo": {
       "cita": "Las entidades interesadas deberán presentar la siguiente documentación, en el plazo de quince días hábiles, contados desde el día siguiente al de la publicación de este real decreto en el «Boletín Oficial del Estado»:",

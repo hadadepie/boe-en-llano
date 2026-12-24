@@ -101,23 +101,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "En el caso de contratos de servicios y obras sujetas a regulación armonizada, y a los efectos de lo que se dispone en el apartado anterior, las facturas que emita la contratista deben indicar, en conceptos diferenciados, el importe de las prestaciones que corresponden a los diferentes subcontratistas.",
-      "parrafo": 61,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
-      "parrafo": 70,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Los contratos de obras, servicios y suministros de valor estimado igual o inferior a 5.000 euros, IVA excluido, realizados por los órganos de contratación de Cataluña con operadores económicos con capacidad de obrar y que cuenten con la habilitación profesional cuando sea necesaria, se consideran pagos menores a",
-      "parrafo": 48,
-      "truncada": true,
-      "importe": "5.000 euros"
-    }
   }
 }

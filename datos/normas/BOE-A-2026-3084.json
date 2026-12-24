@@ -126,23 +126,5 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, aprobado mediante Real Decreto Legislativo 1/2007, de 16 de noviembre.",
-      "parrafo": 37,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 65,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Excepcionalmente, en caso de que el precio máximo ofertado sea superior en un cincuenta por ciento al precio medio ofertado en los treinta días previos a la situación sobrevenida en relación con el mismo bien o servicio, o en relación con bienes y servicios de naturaleza análoga, el precio de referencia, de acuerdo con",
-      "parrafo": 47,
-      "truncada": true,
-      "importe": "un cincuenta por ciento"
-    }
   }
 }

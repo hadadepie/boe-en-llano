@@ -95,23 +95,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Reglamento de fundaciones de competencia estatal, aprobado por el Real Decreto 1337/2005, de 11 de noviembre.",
-      "parrafo": 27,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 106,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Fundaciones cuyo patrimonio neto sea inferior a 120.000 euros.",
-      "parrafo": 72,
-      "truncada": false,
-      "importe": "120.000 euros"
-    }
   }
 }

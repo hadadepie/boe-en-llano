@@ -105,16 +105,15 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 3/2019, de 22 de marzo, del Estatuto de las Personas Consumidoras en Castilla-La Mancha.",
+      "parrafo": 18,
+      "truncada": false
+    },
     "cuando": {
       "cita": "La presente ley entrará en vigor a los tres meses de su publicación en el «Diario Oficial de Castilla-La Mancha».",
       "parrafo": 132,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El volumen de facturación realizada a que se refiere la infracción sea superior a 600.000 euros.",
-      "parrafo": 95,
-      "truncada": false,
-      "importe": "600.000 euros"
     },
     "plazo": {
       "cita": "Las empresas que sean sancionadas por infracciones muy graves no podrán recibir ayudas de la Administración autonómica durante el plazo de cuatro años desde que la sanción sea firme en vía administrativa o, en su caso, judicial.",

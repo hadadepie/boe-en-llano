@@ -117,23 +117,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "El objeto de este decreto-ley es la modificación del Decreto-ley 1/2020, de 17 de enero, contra el turismo de excesos para la mejora de la calidad en zonas turísticas.",
-      "parrafo": 55,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este decreto-ley entra en vigor el mismo día de su publicación en el “Boletín Oficial de las Illes Balears” y hasta el 31 de diciembre de 2027.»",
-      "parrafo": 114,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "«3. A las infracciones leves les corresponde una sanción entre 1.000 y 6.000 euros, excepto la infracción de la prohibición contenida en el artículo 8 bis, a la que le corresponde una sanción entre 500 y 1.500 euros.»",
-      "parrafo": 106,
-      "truncada": false,
-      "importe": "6.000 euros"
-    }
   }
 }

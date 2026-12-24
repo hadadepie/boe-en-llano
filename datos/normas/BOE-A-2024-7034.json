@@ -117,23 +117,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Instrucción para la recepción de cementos (RC-16), aprobada por el Real Decreto 256/2016, de 10 de junio.",
-      "parrafo": 16,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el 1 de julio de 2024.",
-      "parrafo": 924,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "«Ejemplo 2: EN 197-1- CEM II/A-L 32,5 N: corresponde a un cemento portland con un contenido entre 6 % y 20 % en masa de caliza (L), con un contenido de carbono orgánico total inferior a 0,5 % en masa, de clase resistente 32,5 y resistencia inicial normal.",
-      "parrafo": 127,
-      "truncada": false,
-      "importe": "6 %"
-    }
   }
 }

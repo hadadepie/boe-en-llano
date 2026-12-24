@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 3/2012, de 2 de abril, del deporte de Galicia.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 79,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de un año desde la entrada en vigor de la presente ley las federaciones deportivas gallegas aprobarán en asamblea su código de buen gobierno, en los términos establecidos en el artículo 55 bis.",
+      "parrafo": 64,
+      "truncada": false
+    }
   }
 }

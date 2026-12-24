@@ -187,23 +187,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Instrucción Técnica Complementaria ITC-BT-03, «Empresas instaladoras en baja tensión», del Reglamento electrotécnico para baja tensión, aprobada por el Real Decreto 842/2002, de 2 de agosto.",
-      "parrafo": 18,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 100,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "3.º Tener suscrito un seguro de responsabilidad civil profesional u otra garantía equivalente que cubra los posibles daños derivados de su actividad, por importe mínimo de 300.000 euros por siniestro.",
-      "parrafo": 59,
-      "truncada": false,
-      "importe": "300.000 euros"
-    }
   }
 }

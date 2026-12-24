@@ -92,5 +92,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Adición de una disposición adicional al texto refundido de la ley municipal y de régimen local de Cataluña.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los preceptos que conllevan gastos con cargo a los presupuestos de la Generalitat surten efectos a partir del primer día de la entrada en vigor de la ley de presupuestos correspondiente al ejercicio presupuestario inmediatamente posterior a la entrada en vigor de la presente ley.",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

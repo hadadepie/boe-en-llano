@@ -489,9 +489,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Estas Normas de Gestión Técnica del Sistema Gasista (NGTS) de competencia ministerial tienen por objeto establecer los mecanismos para garantizar el suministro y el mantenimiento de las existencias mínimas de seguridad, los procedimientos de coordinación para la explotación y mantenimiento de las instalaciones, la",
-      "parrafo": 219,
-      "truncada": true
+      "cita": "La presente orden tiene como objeto aprobar las Normas de Gestión Técnica del Sistema Gasista (en adelante, NGTS), de competencia ministerial, que se insertan a continuación.",
+      "parrafo": 18,
+      "truncada": false
     },
     "a_quien": {
       "cita": "Estas NGTS serán de aplicación al Gestor Técnico del Sistema (en adelante, GTS), a la Corporación de Reservas Estratégicas de Productos Petrolíferos (en adelante, CORES), a todos los sujetos que accedan a las instalaciones gasistas, a los titulares de éstas y a los consumidores.",
@@ -502,12 +502,6 @@
       "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», a excepción del apartado 8.5 de las NGTS incluidas en el anexo, el cual entrará en vigor seis meses después.",
       "parrafo": 29,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El diseño de las estaciones de medida contemplará que los contadores estén dimensionados para trabajar en márgenes de caudal situados entre el 60 % y el 85 % del caudal máximo del contador.",
-      "parrafo": 454,
-      "truncada": false,
-      "importe": "60 %"
     },
     "plazo": {
       "cita": "Los titulares de equipos de medida ya instalados que no cumplan las características indicadas en este apartado deberán presentar a la Secretaría de Estado de Energía, en un plazo de 6 meses desde la entrega vigor de esta orden, un plan para sustituir o adaptar sus equipos, incluyendo plazos justificados de",

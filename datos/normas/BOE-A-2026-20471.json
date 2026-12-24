@@ -119,23 +119,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Este real decreto tiene por objeto regular la concesión directa de subvenciones, con carácter excepcional y por razones de interés público, social y económico, para la financiación de actividades locales que contribuyan a la consecución de los objetivos del Marco de actuaciones para el desarrollo territorial sostenible",
-      "parrafo": 44,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 195,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Conforme a lo establecido en el artículo 29.3 de la Ley 38/2003, de 17 de noviembre, cuando la subcontratación exceda del 20 % del importe de la ayuda, y dicho importe sea superior a 60.000 euros, deberá formalizarse un contrato entre la entidad beneficiaria y la subcontratista, que requerirá la autorización previa del",
-      "parrafo": 166,
-      "truncada": true,
-      "importe": "20 %"
-    }
   }
 }

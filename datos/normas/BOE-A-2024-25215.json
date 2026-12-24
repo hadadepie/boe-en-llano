@@ -114,24 +114,5 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 960/2022, de 15 de noviembre, por el que se regula la concesión directa de una subvención a organismos públicos de gestión de protección civil y emergencias de la Comunidad Autónoma de Extremadura, la Comunitat Valenciana y el Ayuntamiento de Madrid para desarrollar, implementar y validar",
-      "parrafo": 11,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 26,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "«1. El importe de la subvención regulada en este real decreto asciende a un total de 14.995.120 euros para el período 2023-2026, que se realizará mediante un pago único anticipado a cada uno de los beneficiarios, distribuyéndose de acuerdo al anexo I. Este importe incluye tanto la subvención proveniente de los fondos",
-      "parrafo": 18,
-      "truncada": true,
-      "importe": "14.995.120 euros",
-      "tipo_importe": "total"
-    }
   }
 }

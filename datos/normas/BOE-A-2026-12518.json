@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "COMPROMISO PARA EL RECONOCIMIENTO POR PARTE DEL GOBIERNO DE LA REPÚBLICA ÁRABE DE EGIPTO DE TÍTULOS DE COMPETENCIA EXPEDIDOS POR EL GOBIERNO DE ESPAÑA",
+      "parrafo": 1,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente compromiso entrará en vigor tan pronto como lo firmen ambas Partes.",
+      "parrafo": 57,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Autoridad marítima comunicará a la Parte expedidora de títulos los resultados de la evaluación que se lleve a cabo de conformidad con las disposiciones del apartado anterior en un plazo de tres (3) meses desde su finalización.",
+      "parrafo": 13,
+      "truncada": false
+    }
   }
 }

@@ -156,28 +156,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Los gastos objeto de este artículo deberán tener la naturaleza de inversión, tanto en la clasificación económica del presupuesto de la entidad como en términos de contabilidad nacional.",
-      "parrafo": 61,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 95,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Aquellas comunidades autónomas que, conforme a los datos del Banco de España, tengan una deuda pública sobre el Producto Interior Bruto regional a cierre de 2025 inferior al 12,4 por ciento, quedarán eximidas de reducir el endeudamiento neto por los excesos de financiación o superávits pendientes de compensar a cierre",
-      "parrafo": 43,
-      "truncada": true,
-      "importe": "12,4 por ciento"
-    },
-    "plazo": {
-      "cita": "No obstante, lo dispuesto en el párrafo anterior podrá realizarse, a opción del pagador, en los primeros rendimientos del trabajo que se satisfagan o abonen en 2024 a partir del mes siguiente de la entrada en vigor del Real Decreto-ley 4/2024, de 26 de junio, en 2025 a partir del mes siguiente de la entrada en vigor",
-      "parrafo": 41,
-      "truncada": true
-    }
   }
 }

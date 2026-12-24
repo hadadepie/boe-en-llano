@@ -133,9 +133,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Por la presente ley se aprueban los Presupuestos Generales de la Comunidad Autónoma de la Región de Murcia para el ejercicio 2025, integrados por:",
+      "cita": "Por la presente ley se aprueban los Presupuestos Generales de la Comunidad Autónoma de la Región de Murcia para el ejercicio 2025",
       "parrafo": 82,
-      "truncada": false
+      "truncada": true
     },
     "cuando": {
       "cita": "Lo dispuesto en esta disposición producirá efectos desde la entrada en vigor de esta ley hasta la ejecución de los proyectos financiados con fondos provenientes del Instrumento Europeo de Recuperación «Next Generation EU».",
@@ -146,8 +146,7 @@
       "cita": "En el estado de gastos del presupuesto de la Administración General de la Comunidad Autónoma, se aprueban créditos por un importe total de 7.908.545.719 euros, que se financiarán con los derechos económicos a liquidar durante el ejercicio, estimados en 7.908.545.719 euros.",
       "parrafo": 117,
       "truncada": false,
-      "importe": "7.908.545.719 euros",
-      "tipo_importe": "total"
+      "importe": "7.908.545.719 euros"
     },
     "plazo": {
       "cita": "La Consejería competente en materia de función pública autorizará la masa salarial de conformidad con el apartado anterior, en el plazo de tres meses desde la entrada en vigor de esta ley.",

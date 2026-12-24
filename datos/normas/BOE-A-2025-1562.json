@@ -126,6 +126,11 @@
   },
   "capa1": {
     "que": {
+      "cita": "Se aprueba el Reglamento de procedimiento sancionador de las infracciones por incumplimiento de las obligaciones derivadas de las estadísticas del comercio internacional de bienes dentro de la Unión Europea (INTRASTAT) a las que se refiere el Reglamento (UE) 2019/2152 del Parlamento Europeo y del Consejo, de 27 de",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "a_quien": {
       "cita": "El presente reglamento tiene por objeto la regulación de determinados aspectos del procedimiento sancionador, como los órganos competentes, el plazo de resolución y las reducciones aplicables, así como el establecimiento de los criterios de graduación de las sanciones que se impongan como consecuencia de la comisión de",
       "parrafo": 37,
       "truncada": true
@@ -134,12 +139,6 @@
       "cita": "El presente real decreto entrará en vigor el día 1 de febrero de 2025.",
       "parrafo": 27,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El sujeto infractor podrá obtener una reducción del 20 por ciento en el importe de la sanción cuando con anterioridad a la resolución hubiera reconocido su responsabilidad.",
-      "parrafo": 76,
-      "truncada": false,
-      "importe": "20 por ciento"
     },
     "plazo": {
       "cita": "En los casos en que, conforme al apartado anterior, los servicios estadísticos efectúen un requerimiento, este deberá ser atendido en el plazo de quince días desde su notificación, mediante la aclaración y justificación de las operaciones realizadas y, si fuera procedente, la rectificación de los datos declarados.",

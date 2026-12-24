@@ -91,5 +91,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 5/2017, de 5 de julio, de participación institucional de las organizaciones sindicales y empresariales más representativas en el ámbito de la Región de Murcia.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de la Región de Murcia».",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Quedan derogadas todas las normas de igual o inferior rango que se opongan o contradigan lo dispuesto en la presente ley, a partir de su entrada en vigor.",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

@@ -101,5 +101,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 46,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El exceso o acumulación de tareas por plazo máximo de nueve meses, dentro de un período de dieciocho meses.",
+      "parrafo": 32,
+      "truncada": false
+    }
   }
 }

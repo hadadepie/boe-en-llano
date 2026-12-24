@@ -89,15 +89,15 @@
   },
   "capa1": {
     "que": {
-      "cita": "Se aprueban por la presente ley los Presupuestos Generales de la Comunidad Autónoma de Cantabria para el año 2025, que están integrados por:",
+      "cita": "Se aprueban por la presente ley los Presupuestos Generales de la Comunidad Autónoma de Cantabria para el año 2025",
       "parrafo": 38,
-      "truncada": false
+      "truncada": true
     },
     "cuanto": {
-      "cita": "Para la ejecución de los programas integrados en el estado de gastos del Presupuesto del párrafo a), del artículo anterior, se aprueban créditos por importe de tres mil setecientos cuarenta y nueve millones ciento catorce mil setecientos sesenta y nueve euros (3.749.114.769 €), cuya distribución por política de gastos",
+      "cita": "Para la ejecución de los programas integrados en el estado de gastos del Presupuesto del párrafo a), del artículo anterior, se aprueban créditos por importe de tres mil setecientos cuarenta y nueve millones ciento catorce mil setecientos sesenta y nueve euros (3.749.114.769 €), cuya distribución por política de gastos es la siguiente:",
       "parrafo": 63,
-      "truncada": true,
-      "importe": "tres mil setecientos cuarenta y nueve millones ciento catorce mil setecientos sesenta y nueve euros"
+      "truncada": false,
+      "importe": "3.749.114.769 €"
     },
     "plazo": {
       "cita": "La duración del nombramiento no podrá exceder de la ejecución del programa, la cual no sobrepasará el plazo de cuatro años, incluidas sus prórrogas.",

@@ -111,23 +111,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "La presente ley tiene por objeto el establecimiento de una exención del 100  % del precio público a satisfacer por los créditos académicos de la primera matrícula en estudios oficiales de grado universitario o estudios no universitarios equivalentes al título oficial de grado al alumnado de los centros públicos de",
-      "parrafo": 13,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de La Rioja».",
-      "parrafo": 29,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "La presente ley tiene por objeto el establecimiento de una exención del 100  % del precio público a satisfacer por los créditos académicos de la primera matrícula en estudios oficiales de grado universitario o estudios no universitarios equivalentes al título oficial de grado al alumnado de los centros públicos de",
-      "parrafo": 13,
-      "truncada": true,
-      "importe": "100  %"
-    }
   }
 }

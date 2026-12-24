@@ -114,23 +114,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 425/2021, de 15 de junio, por el que se establecen las bases reguladoras de las subvenciones destinadas a la organización del Programa CULTIVA, relativo a estancias formativas de jóvenes agricultores en explotaciones modelo, y se convocan las correspondientes al ejercicio 2021.",
-      "parrafo": 11,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 43,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "«3. El importe percibido por cada una de las entidades solicitantes no podrá superar el cincuenta por ciento del presupuesto total de la subvención para la respectiva convocatoria.",
-      "parrafo": 29,
-      "truncada": false,
-      "importe": "cincuenta por ciento"
-    }
   }
 }

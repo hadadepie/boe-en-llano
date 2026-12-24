@@ -93,23 +93,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Esta Dirección General de Política Energética y Minas ha resuelto lo siguiente:",
-      "parrafo": 9,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente resolución surtirá efectos el 1 de octubre de 2026.",
-      "parrafo": 348,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Conforme con lo dispuesto en el artículo 5.3 de la Orden ITC/1660/2009, de 22 de junio, el valor medio ponderado de las primas de las subastas de slots de descarga de buques, celebradas entre el 1 de octubre de 2026 y el 30 de septiembre de 2027, es de 223.450,55 euros.",
-      "parrafo": 72,
-      "truncada": false,
-      "importe": "223.450,55 euros"
-    }
   }
 }

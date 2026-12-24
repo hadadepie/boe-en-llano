@@ -93,23 +93,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "La suspensión se aplica en los mismos términos que se establecen en la disposición transitoria primera de la mencionada Ley 1/2024, de 16 de febrero.",
-      "parrafo": 25,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este decreto ley entra en vigor el mismo día de su publicación en el «Boletín Oficial de las Illes Balears».",
-      "parrafo": 28,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Excepcionalmente, aquellos ayuntamientos en los que al menos un 5 % o fracción de las licencias de taxi no corresponda a vehículos adaptados para personas con movilidad reducida podrán conceder autorizaciones de autotaxi adaptados conforme al anexo VII del Real Decreto 1544/2007, de 23 de noviembre, por el que se",
-      "parrafo": 26,
-      "truncada": true,
-      "importe": "5 %"
-    }
   }
 }

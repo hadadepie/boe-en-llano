@@ -100,5 +100,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Adición de una disposición adicional, la trigésima cuarta, al texto único de la Ley de la función pública de la Administración de la Generalitat de Catalunya aprobado por el Decreto legislativo 1/1997.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los preceptos que conllevan la realización de gastos con cargo a los presupuestos de la Generalitat producen efectos a partir del primer día de la entrada en vigor de la ley de presupuestos correspondiente al ejercicio presupuestario inmediatamente posterior a la entrada en vigor de la presente ley.",
+      "parrafo": 23,
+      "truncada": false
+    }
   }
 }

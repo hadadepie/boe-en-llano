@@ -107,23 +107,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Ley 28/1990, de 26 de diciembre, por la que se aprueba el Convenio Económico entre el Estado y la Comunidad Foral de Navarra.",
-      "parrafo": 28,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 33,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "No obstante, cuando el volumen de operaciones de dicho grupo hubiese excedido de doce millones de euros en el ejercicio anterior y en dicho ejercicio el grupo hubiese realizado en territorio común el 75 por ciento o más de su volumen de operaciones, los contribuyentes que formen parte de dicho grupo quedarán sometidos",
-      "parrafo": 59,
-      "truncada": true,
-      "importe": "75 por ciento"
-    }
   }
 }

@@ -122,23 +122,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Para ello, se regulan las comisiones y gastos a incluir en los documentos de información general y de datos fundamentales para el partícipe, desarrollando el desglose de las diferentes partidas de gastos recogidas en las obligaciones de información del Reglamento de planes y fondos de pensiones, que son imputables al",
-      "parrafo": 10,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "Esta circular entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 66,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "En ningún caso el importe imputado por las comisiones de gestión directa e indirectas podrá ser superior a: X % de la cuenta de posición del plan de pensiones más el 0,55 % de la inversión en instituciones de inversión colectiva cerradas y capital riesgo no pertenecientes al grupo de la gestora.",
-      "parrafo": 90,
-      "truncada": false,
-      "importe": "0,55 %"
-    }
   }
 }

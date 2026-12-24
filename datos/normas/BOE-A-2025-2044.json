@@ -110,23 +110,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Circular 3/2020, de 15 de enero, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la metodología para el cálculo de los peajes de transporte y distribución de electricidad.",
-      "parrafo": 18,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente circular entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», con la excepción de las modificaciones introducidas en los apartados tres y siete, que serán de aplicación a partir del 1 de abril de 2025.",
-      "parrafo": 178,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "4.º El término resultante se incrementará en un 20 % al objeto de desincentivar la contratación de potencias inferiores a las realmente demandadas.»",
-      "parrafo": 29,
-      "truncada": false,
-      "importe": "20 %"
-    }
   }
 }

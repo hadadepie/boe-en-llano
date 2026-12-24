@@ -99,23 +99,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Orden PRE/1576/2002, de 19 de junio, por la que se regula el procedimiento para el pago de obligaciones de la Administración General del Estado.",
-      "parrafo": 20,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 77,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Los importes de las propuestas de pago correspondientes a créditos con presupuesto definitivo anual superior a 50 millones de euros incluidos en los capítulos de gasto 2, 6 y 8, no podrán superar la cuarta parte del crédito presupuestario anual del capítulo de gasto al que pertenecen.",
-      "parrafo": 30,
-      "truncada": false,
-      "importe": "50 millones de euros"
-    }
   }
 }

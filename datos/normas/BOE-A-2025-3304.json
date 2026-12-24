@@ -156,23 +156,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Ley 1/2001, de 29 de marzo, por la que se establece la duración máxima y el régimen de silencio administrativo de determinados procedimientos.",
-      "parrafo": 23,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
-      "parrafo": 75,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "«Se aplicará, además de las que pudieran corresponder en función del grado de parentesco con el causante, una reducción de 55.000 euros a las personas con un grado de discapacidad igual o superior al 33 por 100. La reducción será de 153.000 euros para aquellas personas que acrediten un grado de discapacidad igual o",
-      "parrafo": 31,
-      "truncada": true,
-      "importe": "55.000 euros"
-    }
   }
 }

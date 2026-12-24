@@ -127,21 +127,16 @@
     "metodo": "reglas"
   },
   "capa1": {
-    "que": {
-      "cita": "Los límites fijados en el apartado 4 de la norma segunda para el importe al inicio de los préstamos a plazo y para el riesgo acumulado de los titulares se establecen en 3.000 euros.",
-      "parrafo": 506,
-      "truncada": false
-    },
     "cuando": {
       "cita": "Esta circular entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 510,
       "truncada": false
     },
     "cuanto": {
-      "cita": "No obstante lo indicado en el párrafo anterior, no se declararán las operaciones cuando se trate de préstamos a plazo (siempre que su finalidad sea el consumo, su importe al inicio de la operación sea inferior a 1.000 euros y su plazo original sea igual o inferior a veinticuatro meses), factoring sin recurso, tarjetas",
-      "parrafo": 87,
-      "truncada": true,
-      "importe": "1.000 euros"
+      "cita": "Los límites fijados en el apartado 4 de la norma segunda para el importe al inicio de los préstamos a plazo y para el riesgo acumulado de los titulares se establecen en 3.000 euros.",
+      "parrafo": 506,
+      "truncada": false,
+      "importe": "3.000 euros"
     },
     "plazo": {
       "cita": "Plazo máximo de presentación",

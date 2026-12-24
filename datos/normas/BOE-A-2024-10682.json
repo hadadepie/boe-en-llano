@@ -204,5 +204,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto la modificación de determinados reales decretos por los que se establecen cursos de especialización de grado medio y superior y se fijan sus enseñanzas mínimas para su adaptación a lo establecido en el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la",
+      "parrafo": 54,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Modificación del artículo relativo a la identificación del curso de especialización.",
+      "parrafo": 3,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 569,
+      "truncada": false
+    }
   }
 }

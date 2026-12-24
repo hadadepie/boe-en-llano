@@ -114,6 +114,11 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "El Fondo Agrario y Ganadero tiene las siguientes finalidades",
+      "parrafo": 29,
+      "truncada": true
+    },
     "a_quien": {
       "cita": "Los que tienen esta condición en la programación de desarrollo rural en Cataluña.",
       "parrafo": 37,
@@ -123,12 +128,6 @@
       "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
       "parrafo": 62,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El Fondo Agrario y Ganadero se dota con fondos propios de un importe equivalente al 30 % de los ingresos relacionados con las actividades de producción, almacenamiento y transformación de energía eléctrica de origen nuclear.",
-      "parrafo": 34,
-      "truncada": false,
-      "importe": "30 %"
     },
     "plazo": {
       "cita": "La afectación económica que eventualmente produzca esta ley sobre los presupuestos de la Generalitat tiene efectos a partir de la entrada en vigor de la ley de presupuestos correspondiente al ejercicio presupuestario inmediatamente posterior a la fecha de aprobación de la presente ley.",

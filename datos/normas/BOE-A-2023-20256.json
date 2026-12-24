@@ -93,23 +93,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Los precios sin impuestos de la tarifa de último recurso de gas natural aplicables a consumidores con consumo anual igual o inferior a 50.000 kWh, en vigor desde las cero horas del día 1 de octubre de 2023, serán los indicados a continuación:",
-      "parrafo": 12,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente resolución surtirá efectos el 1 de octubre de 2023.",
-      "parrafo": 408,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Conforme con lo dispuesto en el artículo 5.3 de la Orden ITC/1660/2009, de 22 de junio, el valor medio ponderado de las primas de las subastas realizadas hasta la fecha para la asignación de slots de descarga de buques del periodo comprendido entre el 1 de octubre de 2023 al 30 de septiembre de 2024 es de 847.625,73 €.",
-      "parrafo": 160,
-      "truncada": false,
-      "importe": "847.625,73 €"
-    }
   }
 }

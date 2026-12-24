@@ -97,5 +97,23 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Desde la entrada en vigor de la ley, y con vigencia hasta el 31 de diciembre de 2025, será aplicable una bonificación del 95 % de la cuota tributaria de la tasa por prestación de servicios veterinarios, regulada en el capítulo XIV del título IV de la Ley 12/2001, de 20 de diciembre, de Tasas y Precios Públicos de la",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de Castilla y León».",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Desde la entrada en vigor de la ley, y con vigencia hasta el 31 de diciembre de 2025, será aplicable una bonificación del 95 % de la cuota tributaria de la tasa por prestación de servicios veterinarios, regulada en el capítulo XIV del título IV de la Ley 12/2001, de 20 de diciembre, de Tasas y Precios Públicos de la",
+      "parrafo": 16,
+      "truncada": true,
+      "importe": "95 %"
+    }
   }
 }

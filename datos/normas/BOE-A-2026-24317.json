@@ -95,5 +95,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación el «Diario Oficial de Castilla-La Mancha».",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«5. El órgano sustantivo, una vez comprobada formalmente la adecuación de la documentación presentada, la remitirá, en el plazo de diez días hábiles, al órgano ambiental para que elabore el documento de alcance del estudio de impacto ambiental.",
+      "parrafo": 11,
+      "truncada": false
+    }
   }
 }

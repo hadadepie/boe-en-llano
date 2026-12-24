@@ -103,23 +103,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "cuando": {
-      "cita": "El presente Acuerdo Internacional Administrativo entrará en vigor en el día de su firma, abarcando el ejercicio 2024.",
-      "parrafo": 39,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "De acuerdo con las normas internas del ACNUR, un seis y medio por ciento (6,5 %) de la contribución prevista en este Acuerdo se destinará a financiar costes indirectos.",
-      "parrafo": 26,
-      "truncada": false,
-      "importe": "6,5 %"
-    },
-    "plazo": {
-      "cita": "En caso de remanente, deberá ser reintegrado al Ministerio del Interior en el plazo de un mes (1) desde la presentación de la certificación de la justificación del gasto realizado.",
-      "parrafo": 34,
-      "truncada": false
-    }
   }
 }

@@ -137,23 +137,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Este real decreto tiene por objeto el establecimiento del curso de especialización de Formación Profesional de grado superior en Aprendizaje automático: gestión de datos y entrenamiento, así como de los aspectos básicos de su currículo.",
-      "parrafo": 29,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 436,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Se ha dividido el conjunto de datos en dos subconjuntos, entrenamiento y test, usando las muestras del subconjunto de test solamente para evaluar el modelo y respetando que el subconjunto de test represente un porcentaje del conjunto de datos completo entre el 10 por ciento y el 30 por ciento.",
-      "parrafo": 626,
-      "truncada": false,
-      "importe": "10 por ciento"
-    }
   }
 }

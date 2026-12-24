@@ -101,23 +101,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 1135/2002, de 31 de octubre, relativo a las normas mínimas para la protección de cerdos.",
-      "parrafo": 10,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el 9 de marzo de 2026.",
-      "parrafo": 124,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "1.º En lo relativo a materiales de enriquecimiento suministrados, la valoración del uso que hacen los animales de éste será de más del 86,4 %, de acuerdo con el cálculo establecido en anexo IV.",
-      "parrafo": 83,
-      "truncada": false,
-      "importe": "86,4 %"
-    }
   }
 }

@@ -101,23 +101,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Este Decreto-ley tiene por objeto la adopción de todas las medidas necesarias para reparar en el territorio de Aragón los daños causados y las pérdidas producidas como consecuencia de las inundaciones, desprendimientos, avenidas y desbordamientos de ríos y barrancos generadas por las lluvias torrenciales acaecidas",
-      "parrafo": 17,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "Esta disposición entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Aragón».",
-      "parrafo": 116,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Sin perjuicio de lo anterior, y con objeto de atender las necesidades de financiación de los Ayuntamientos, estos recibirán una cuantía de hasta 150.000 euros para hacer frente a las obras de emergencia por los daños ocasionadas en las infraestructuras y servicios de titularidad municipal, en el casco urbano de la",
-      "parrafo": 76,
-      "truncada": true,
-      "importe": "150.000 euros"
-    }
   }
 }

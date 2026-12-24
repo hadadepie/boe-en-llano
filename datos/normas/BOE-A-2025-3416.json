@@ -92,28 +92,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Las modalidades y la extensión de la responsabilidad se establecen en el Reglamento.",
-      "parrafo": 1436,
-      "truncada": false
-    },
-    "a_quien": {
-      "cita": "Si después del pago de la indemnización se localizare un envío certificado, una encomienda o un envío con valor declarado, o una parte del contenido anteriormente considerado como perdido, se notificará al expedidor o, dado el caso, al destinatario que el envío estará a su disposición durante un plazo de tres meses,",
-      "parrafo": 3783,
-      "truncada": true
-    },
-    "cuanto": {
-      "cita": "Tercer Congreso Extraordinario, celebrado en Ginebra, así como la decisión adoptada recientemente por el Consejo de Administración de afectar un importe adicional de hasta 10 % del límite de gastos anuales de la Unión, con el objeto de cumplir con las garantías de la Unión con respecto a la Caja de Previsión de la UPU,",
-      "parrafo": 2135,
-      "truncada": true,
-      "importe": "10 %"
-    },
-    "plazo": {
-      "cita": "De no haber notificación de parte de un País miembro dentro de ese plazo de seis meses, la Oficina Internacional hará llegar una reiteración a ese País miembro.",
-      "parrafo": 1315,
-      "truncada": false
-    }
   }
 }

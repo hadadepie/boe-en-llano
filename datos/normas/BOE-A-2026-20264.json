@@ -133,23 +133,5 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Requisitos y procedimiento para el reintegro de los anticipos a cuenta de las ayudas previstas en el artículo 3 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre",
-      "parrafo": 50,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 69,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Que la suma de su base imponible general y de la base del ahorro del Impuesto sobre la Renta de las Personas Físicas (IRPF) del ejercicio 2025 sea superior a 42.000 euros.",
-      "parrafo": 52,
-      "truncada": false,
-      "importe": "42.000 euros"
-    }
   }
 }

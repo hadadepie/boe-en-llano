@@ -133,23 +133,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 1219/2024, de 3 de diciembre, por el que se establecen las bases reguladoras de la concesión de ayudas a inversiones materiales o inmateriales en transformación, comercialización o desarrollo de productos agroalimentarios en el marco del Plan Estratégico de la Política Agrícola Común, para",
-      "parrafo": 16,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 20,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Si aplicada esta reducción hubiese solicitudes seleccionadas que no puedan ser beneficiarias de la ayuda por falta de crédito, pero quedase disponible un remanente de crédito no inferior a un 10 por ciento de los gastos subvencionables, podrá proponerse la concesión de la ayuda por este importe al siguiente",
-      "parrafo": 18,
-      "truncada": true,
-      "importe": "10 por ciento"
-    }
   }
 }

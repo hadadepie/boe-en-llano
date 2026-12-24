@@ -100,23 +100,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 171/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunidad de Castilla y León.",
-      "parrafo": 17,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 28,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "En las provincias de Ávila y de Salamanca, del 25 por cierto para grandes empresas, del 35 por ciento para medianas empresas y del 45 por ciento para pequeñas empresas.",
-      "parrafo": 20,
-      "truncada": false,
-      "importe": "35 por ciento"
-    }
   }
 }

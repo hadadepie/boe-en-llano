@@ -137,10 +137,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "El importe de esta subvención suplementaria correspondiente a cada póliza de hasta el 70% de la prima del seguro, se calculará detrayendo la cuantía de la subvención que ya se hubiera otorgado por la Entidad Estatal de Seguros Agrarios, O.A., (ENESA) y, en su caso, por la comunidad autónoma correspondiente, de modo que",
-      "parrafo": 42,
+      "cita": "La financiación de las ayudas referidas en los artículos 3 y 4, que ascenderán a un importe total máximo de 9.000.000,00 euros, se realizará con cargo a las partidas que con tal fin se creen tanto en el presupuesto del Ministerio de Agricultura, Pesca y Alimentación como en el de ENESA, conforme al artículo 67.4 del",
+      "parrafo": 101,
       "truncada": true,
-      "importe": "70%"
+      "importe": "9.000.000,00 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "El pago de esta ayuda se efectuará por la Agrupación Española de Entidades Aseguradoras de los Seguros Agrarios Combinados, SA, (AGROSEGURO) en el plazo máximo de dos meses a contar desde la fecha de entrada en vigor del presente real decreto, siempre y cuando estuvieran disponibles las correspondientes actas de",

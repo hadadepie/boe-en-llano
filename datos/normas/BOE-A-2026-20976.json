@@ -105,23 +105,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "cuando": {
-      "cita": "El presente acuerdo entrará en vigor a la firma de las partes, finalizando su aplicación al concluir las actuaciones ligadas al mismo recogidas en el apartado primero, conforme a los plazos establecidos en el apartado tercero, y al envío de los correspondientes informes previstos en el apartado quinto.",
-      "parrafo": 54,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Que la AECID va a realizar una contribución voluntaria de 750.000 euros (setecientos cincuenta mil euros) a la OCDE, autorizada por el Consejo de ministros el 15 de julio de dos mil veinticinco (2025) (en adelante, la «contribución»), que se formalizará por resolución y a cuyo seguimiento se refiere el presente",
-      "parrafo": 7,
-      "truncada": true,
-      "importe": "750.000 euros"
-    },
-    "plazo": {
-      "cita": "El plazo de doce meses previsto para la presentación de los informes finales podrá ser ampliado por la OCDE sin necesidad de autorización previa de la AECID hasta un máximo de seis meses, debiendo ser notificada y justificada esta ampliación a la AECID con anterioridad a la expiración del plazo inicial.",
-      "parrafo": 38,
-      "truncada": false
-    }
   }
 }

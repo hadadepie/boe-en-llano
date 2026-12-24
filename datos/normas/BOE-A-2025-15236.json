@@ -127,10 +127,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Fundación Real Instituto Elcano de Estudios Internacionales y Estratégicos, para sus gastos de funcionamiento y de actividades culturales, por un importe de 45.000 euros.",
-      "parrafo": 85,
-      "truncada": false,
-      "importe": "45.000 euros"
+      "cita": "Las subvenciones previstas en este real decreto, por una cuantía total de 6.820.600,00 euros, se financiarán con cargo a los créditos de las aplicaciones correspondiente del presupuesto del Ministerio de Cultura (por importe de 4.655.600 euros) y del presupuesto de gastos del Organismo Autónomo ICAA (por importe",
+      "parrafo": 142,
+      "truncada": true,
+      "importe": "6.820.600,00 euros",
+      "tipo_importe": "total"
     },
     "plazo": {
       "cita": "La propuesta de resolución será notificada a las entidades interesadas, que dispondrán de un plazo de diez días para formular alegaciones, en su caso.",

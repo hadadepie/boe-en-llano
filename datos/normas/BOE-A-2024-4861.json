@@ -104,23 +104,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Orden DEF/253/2015, de 9 de febrero, por la que se regula el Régimen de vacaciones, permisos, reducciones de jornada y licencias de los miembros de las Fuerzas Armadas.",
-      "parrafo": 17,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 68,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Asimismo, se mantendrá el derecho a esta reducción de jornada hasta que la persona a su cargo cumpla 26 años si, antes de alcanzar los 23 años, acreditara, además, un grado de discapacidad igual o superior al 65 por ciento».",
-      "parrafo": 48,
-      "truncada": false,
-      "importe": "65 por ciento"
-    }
   }
 }

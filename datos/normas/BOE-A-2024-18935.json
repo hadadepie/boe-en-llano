@@ -107,9 +107,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2024, por un importe máximo de 142 millones de euros al servicio presupuestario «Gastos de varios departamentos.",
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2024, por un importe máximo de 142 millones de euros al servicio presupuestario «Gastos de varios departamentos. Fondos extraordinarios», aplicación presupuestaria DD10 D/226005100/1250/0032 Fondos",
       "parrafo": 20,
-      "truncada": false
+      "truncada": true
     },
     "cuando": {
       "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
@@ -117,9 +117,9 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2024, por un importe máximo de 142 millones de euros al servicio presupuestario «Gastos de varios departamentos.",
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2024, por un importe máximo de 142 millones de euros al servicio presupuestario «Gastos de varios departamentos. Fondos extraordinarios», aplicación presupuestaria DD10 D/226005100/1250/0032 Fondos",
       "parrafo": 20,
-      "truncada": false,
+      "truncada": true,
       "importe": "142 millones de euros",
       "tipo_importe": "maximo"
     }

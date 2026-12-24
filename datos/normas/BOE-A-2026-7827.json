@@ -84,23 +84,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Se acuerda, para el año 2026, la emisión, acuñación y puesta en circulación de monedas de colección de un décimo de onza de oro dedicadas al «Oso Pardo».",
-      "parrafo": 12,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente orden producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 38,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "El precio de venta al público de la moneda vendrá determinado en el momento de la transacción por el precio spot del ORO REUTERS XAU=, precio en tiempo real de las transacciones de compraventa de oro físico en ese momento, más un margen del 22%.",
-      "parrafo": 34,
-      "truncada": false,
-      "importe": "22%"
-    }
   }
 }

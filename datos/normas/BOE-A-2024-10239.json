@@ -128,23 +128,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "El Ministerio para la Transición Ecológica y el Reto Demográfico es el departamento competente, en el ámbito de la Administración General del Estado, para la propuesta y ejecución de la política del Gobierno en materia de lucha contra el cambio climático, prevención de la contaminación, protección del patrimonio",
-      "parrafo": 27,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 547,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "La coordinación de la ejecución de los créditos destinados a financiar proyectos para la conservación y enriquecimiento del patrimonio histórico español con cargo al dos por ciento cultural y órgano de contratación y competente para la tramitación y firma de convenios y encargos.",
-      "parrafo": 446,
-      "truncada": false,
-      "importe": "dos por ciento"
-    }
   }
 }

@@ -360,6 +360,11 @@
   },
   "capa1": {
     "que": {
+      "cita": "El presente real decreto tiene por objeto la modificación de determinados reales decretos por los que se establecen títulos de Formación Profesional de grado medio y se fijan sus enseñanzas mínimas para su adaptación a lo establecido en el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación",
+      "parrafo": 91,
+      "truncada": true
+    },
+    "a_quien": {
       "cita": "Modificaciones relativas a las cualificaciones profesionales y unidades de competencia.",
       "parrafo": 4,
       "truncada": false
@@ -368,12 +373,6 @@
       "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 2192,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Horas originales (Currículo básico: 55 %)",
-      "parrafo": 2199,
-      "truncada": false,
-      "importe": "55 %"
     }
   }
 }

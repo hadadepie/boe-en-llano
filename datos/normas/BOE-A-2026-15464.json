@@ -93,28 +93,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Los institutos de la Universitat de València tienen por objeto campos de estudios multidisciplinares o interdisciplinares.",
-      "parrafo": 323,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este decreto entrará en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat Valenciana».",
-      "parrafo": 35,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Una representación del estudiantado que curse enseñanzas de los diferentes ciclos y centros impartidas por el departamento, que tendrá que ser como mínimo el 25 % del total de miembros del consejo.",
-      "parrafo": 135,
-      "truncada": false,
-      "importe": "25 %"
-    },
-    "plazo": {
-      "cita": "La promulgación de la Ley orgánica 2/2023, de 22 de marzo, requiere una adaptación de los Estatutos de las universidades públicas, otorgando su Disposición Transitoria Primera un plazo de tres años, desde su entrada en vigor, para que las universidades públicas aprueben sus Estatutos adaptados al nuevo marco normativo",
-      "parrafo": 13,
-      "truncada": true
-    }
   }
 }

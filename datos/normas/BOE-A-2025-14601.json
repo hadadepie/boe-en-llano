@@ -103,5 +103,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se cambia la redacción del apartado 2 del artículo único del Decreto-ley 6/2025, de 28 de marzo",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el mismo día de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Con efectos desde la fecha de entrada en vigor del Decreto-ley 6/2025, de 25 de marzo, lo dispuesto en los apartados 2 y 4 de su artículo único, será de aplicación al primer período de liquidación que se inicie, a partir de la entrada en vigor de la ley que se apruebe, una vez tramitado el proyecto de ley que se ha",
+      "parrafo": 51,
+      "truncada": true
+    }
   }
 }

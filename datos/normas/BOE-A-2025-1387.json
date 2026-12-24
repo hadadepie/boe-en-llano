@@ -100,23 +100,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Anexo A, documento de proyecto y presupuesto para el proyecto en el área temática de reasentamiento denominado proyecto de apoyo a la ejecución del programa de reasentamiento en España para el año 2025 y de la ampliación del programa nacional de reasentamiento para 2024.",
-      "parrafo": 8,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este Acuerdo entrará en vigor una vez firmado por los representantes de ambas Partes.",
-      "parrafo": 98,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Área temática de reasentamiento: EUR 1.800.000,00 (un millón ochocientos mil euros).",
-      "parrafo": 17,
-      "truncada": false,
-      "importe": "un millón ochocientos mil euros"
-    }
   }
 }

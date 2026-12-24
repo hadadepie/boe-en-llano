@@ -103,23 +103,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Se modifica el apartado 2 del artículo 1, que queda redactado como sigue:",
-      "parrafo": 15,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 151,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "En el caso de que el importe del incremento de las rentas previsto en el artículo 3 sea inferior o igual a 6.000 euros, se excluirá del cómputo de rentas para el cálculo del ingreso mínimo vital el 100 % de este incremento.",
-      "parrafo": 141,
-      "truncada": false,
-      "importe": "6.000 euros"
-    }
   }
 }

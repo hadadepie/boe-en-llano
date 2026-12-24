@@ -102,23 +102,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación de la Orden INT/26/2021, de 15 de enero, por la que se establecen las normas específicas para la clasificación y provisión de destinos en la Guardia Civil.",
-      "parrafo": 13,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 141,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "«3. El número total de dotaciones que conforma el catálogo de puestos de trabajo de la Dirección General de la Guardia Civil podrá ser un 5 % superior al de efectivos máximos contemplados en la plantilla reglamentaria vigente, para cada empleo y escala.",
-      "parrafo": 17,
-      "truncada": false,
-      "importe": "5 %"
-    }
   }
 }

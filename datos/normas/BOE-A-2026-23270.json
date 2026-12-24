@@ -143,23 +143,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Esta orden tiene por objeto regular los mecanismos, plazos y periodicidad que deben seguir las comunidades autónomas y las ciudades autónomas de Ceuta y de Melilla para suministrar y transmitir al Ministerio de Vivienda y Agenda Urbana la información de seguimiento, control y evaluación de las actuaciones entre ambas",
-      "parrafo": 18,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 101,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "I A 2 2 3 Certificado 50 % de ejecución de la obra emitido por la dirección facultativa.",
-      "parrafo": 120,
-      "truncada": false,
-      "importe": "50 %"
-    }
   }
 }

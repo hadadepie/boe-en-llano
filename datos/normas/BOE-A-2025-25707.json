@@ -97,23 +97,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Se crea una nueva sección 2.ª, quedando redactada en los siguientes términos:",
-      "parrafo": 64,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».",
-      "parrafo": 108,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "El mínimo del contribuyente será, con carácter general, de 6.105 euros anuales.",
-      "parrafo": 67,
-      "truncada": false,
-      "importe": "6.105 euros"
-    }
   }
 }

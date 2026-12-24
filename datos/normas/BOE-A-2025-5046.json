@@ -94,23 +94,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Se trata de una iniciativa global para personas con discapacidad que promueve los derechos, la inclusión social, la igualdad de género y la igualdad de oportunidades.",
-      "parrafo": 323,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente Acta entró en vigor el 14 de noviembre de 2024, fecha de su firma.",
-      "parrafo": 1145,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Se estima una previsión presupuestaria de aproximadamente 101 millones de euros para el periodo 2024-2028, que se ejecutarían adicionalmente a la cartera activa del anterior MAP.",
-      "parrafo": 33,
-      "truncada": false,
-      "importe": "101 millones de euros"
-    }
   }
 }

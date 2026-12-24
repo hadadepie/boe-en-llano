@@ -105,23 +105,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 1051/2022, de 27 de diciembre, por el que se establecen normas para la nutrición sostenible en los suelos agrarios.",
-      "parrafo": 13,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 101,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "«2. Se prohíbe la aplicación de otros materiales orgánicos u órgano-minerales, incluidos residuos, mediante sistemas de plato, abanico y por cañón, siempre que la humedad de estos materiales sea igual o superior al 90 % y su contenido en nitrógeno amoniacal sea superior al 0,1 % sobre materia fresca.»",
-      "parrafo": 24,
-      "truncada": false,
-      "importe": "90 %"
-    }
   }
 }

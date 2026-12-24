@@ -139,23 +139,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Esta orden tiene por objeto desarrollar la plataforma electrónica de gestión y la oficina de asignación de recogidas de residuos de aparatos eléctricos y electrónicos (en adelante, «RAEE»), de conformidad con los artículos 55 y 56 del Real Decreto 110/2015, de 20 de febrero, sobre residuos de aparatos eléctricos y",
-      "parrafo": 41,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "La presente orden ministerial entrará en vigor el 2 de enero de 2025.",
-      "parrafo": 197,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Se considerará admisible un margen de error de hasta un 10 % del dato del peso.",
-      "parrafo": 81,
-      "truncada": false,
-      "importe": "10 %"
-    }
   }
 }

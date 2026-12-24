@@ -116,23 +116,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Real Decreto 451/2022, de 14 de junio, por el que se regula la concesión directa de ayudas destinadas a la financiación de estrategias de energía sostenible para las Illes Balears y Canarias, en el marco del Plan de Recuperación, Transformación y Resiliencia.",
-      "parrafo": 16,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 343,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Publicación de las bases, licitaciones o instrumentos que permitan el apoyo o realización de, al menos, 167 acciones, proyectos o programas apoyados o realizados, por valor de, al menos, el 60 % del presupuesto transferido inicialmente, indicado en el artículo 10.",
-      "parrafo": 115,
-      "truncada": false,
-      "importe": "60 %"
-    }
   }
 }
