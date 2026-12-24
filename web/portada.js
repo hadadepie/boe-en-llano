@@ -164,7 +164,10 @@ function pintarDecisionesEsencial(normas, filas) {
 // ---------- Buscador ----------
 // Busca palabras del titular, el identificador BOE y el número oficial (33/2020) en todas las normas de todas las semanas (datos/buscar.json,
 // que solo se descarga al empezar a escribir). Sin tildes ni mayúsculas; todas las palabras
-// deben aparecer. Los resultados salen de la más reciente a la más antigua.
+// deben aparecer. Sin equivalencias, los resultados salen de la más reciente a la más antigua; con ellas, primero
+// las normas con las palabras escritas, luego las de la expresión del BOE y al final las que solo las contienen
+// dentro de otra palabra, cada grupo de la más reciente a la más antigua. Con un año suelto (2026), dentro de cada
+// grupo van antes las normas cuyo titular lo lleva: el identificador y el número oficial llevan el de publicación.
 // Si la consulta lleva una palabra corriente de EQUIVALENCIAS (equivalencias.js), se busca también cómo lo
 // escribe el BOE y el resultado lo dice. Sin equivalencia, la búsqueda es solo la literal.
 
@@ -178,9 +181,21 @@ const sinTildes = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(
 // « palabra palabra »: solo letras y números, con espacio delante, para comparar desde el inicio de palabra.
 const enPalabras = (s) => ` ${sinTildes(s).replace(/[^a-z0-9]+/g, " ").trim()} `;
 
+const ES_ANO = /^(19|20)\d{2}$/;
+const SIN_SINGULAR = new Set(["interes", "medicinas"]);
+
+// Singular aproximado, solo para lo que se escribe y para `dice` (no para titulares ni `boe`): «permisos» → «permiso»,
+// «alquileres» → «alquiler». Se quedan como están las palabras de hasta tres letras, «interés» (daría «inter») y
+// «medicinas» («medicina» es la carrera o la especialidad, no los medicamentos).
+function singular(p) {
+  return p.length <= 3 || SIN_SINGULAR.has(p) ? p : p.replace(/([lnrj]|[ai]d)es$/, "$1").replace(/([aeot])s$/, "$1");
+}
+
+const raices = (s) => ` ${enPalabras(s).trim().split(" ").map(singular).join(" ")} `;
+
 function filaBuscable(fila) {
   const texto = `${fila[2]} ${fila[0]} ${fila[5] || ""}`;
-  return { fila, texto: sinTildes(texto), palabras: enPalabras(texto) };
+  return { fila, texto: sinTildes(texto), palabras: enPalabras(texto), titular: sinTildes(fila[2]) };
 }
 
 function cargarBusqueda() {
@@ -195,8 +210,8 @@ function cargarBusqueda() {
 // Equivalencias que tocan a la consulta: [{ cubre: palabras de la consulta que sustituye, boe: [{ expresion, clave }] }].
 function equivalenciasDe(consulta) {
   const utiles = enPalabras(consulta).trim().split(" ").filter((p) => p && !PALABRAS_VACIAS.has(p));
-  const seguidas = ` ${utiles.join(" ")} `;
-  const tocan = EQUIVALENCIAS.flatMap(({ dice, boe }) => dice.map(enPalabras).filter((d) => seguidas.includes(d)).map((d) => ({ d, boe })));
+  const seguidas = ` ${utiles.map(singular).join(" ")} `; // el singular solo sirve para reconocer la equivalencia
+  const tocan = EQUIVALENCIAS.flatMap(({ dice, boe }) => dice.map(raices).filter((d) => seguidas.includes(d)).map((d) => ({ d, boe })));
   return {
     utiles,
     // Si coinciden «subida sueldo» y «sueldo», vale solo la frase larga.
@@ -205,17 +220,42 @@ function equivalenciasDe(consulta) {
   };
 }
 
-// { filas, equivalencias } o null si no hay nada que buscar. Con equivalencias, van primero las normas que llevan
-// las palabras escritas, luego las que llevan la expresión del BOE y al final las que solo las contienen
-// dentro de otra palabra («paro» en «amparo»). `equivalencias`: las que han traído alguna norma.
+// { filas, equivalencias, porAno } o null si no hay nada que buscar. Con equivalencias, singular y plural dan lo mismo y
+// van primero las normas que llevan las palabras escritas, luego las que llevan la expresión del BOE y al final las
+// que solo las contienen dentro de otra palabra («paro» en «amparo»). `equivalencias`: las que han traído alguna norma.
 function buscarNormas(lista, consulta) {
   const palabras = sinTildes(consulta).split(/\s+/).filter((p) => p.length >= 2);
   if (!palabras.length) return null;
-  const literales = lista.filter((x) => palabras.every((p) => x.texto.includes(p)));
   const { utiles, aplicables } = equivalenciasDe(consulta);
-  if (!aplicables.length) return { filas: literales.map((x) => x.fila), equivalencias: [] };
+  const anos = palabras.filter((p) => ES_ANO.test(p));
+  // El año cuenta como número suelto del titular, no como parte de «2951/2025».
+  const sueltos = anos.map((a) => new RegExp(`(^|[^0-9/])${a}($|[^0-9/])`));
+  // Dentro de cada grupo (orden estable), primero las que llevan los años en el titular y `puedeSubir`.
+  // `porAno`: si las hay, ya no salen solo por fecha.
+  const resultado = (grupos, equivalencias, puedeSubir = () => true) => {
+    let porAno = false;
+    const filas = grupos.flatMap((grupo) => {
+      const conAno = new Set(sueltos.length ? grupo.filter((x) => puedeSubir(x) && sueltos.every((a) => a.test(x.titular))) : []);
+      porAno = porAno || conAno.size > 0;
+      return [...conAno, ...grupo.filter((x) => !conAno.has(x))];
+    }).map((x) => x.fila);
+    return { filas, equivalencias, porAno };
+  };
+  // Las palabras de la equivalencia se buscan en singular; las demás, tal como se escriben y, además,
+  // en singular solo como palabra entera («tres» no puede quedarse en «tr»).
+  const propias = new Set(aplicables.flatMap((e) => e.cubre));
+  const contiene = (x, p) => {
+    if (!aplicables.length) return x.texto.includes(p);
+    const s = singular(p);
+    return propias.has(s) ? x.texto.includes(s) : x.texto.includes(p) || x.palabras.includes(` ${s} `);
+  };
+  const literales = lista.filter((x) => palabras.every((p) => contiene(x, p)));
+  if (!aplicables.length) return resultado([literales], []);
 
-  const lleva = (x, p) => x.palabras.includes(` ${p}`);
+  const lleva = (x, p) => {
+    const s = singular(p);
+    return propias.has(s) ? x.palabras.includes(` ${s}`) : x.palabras.includes(` ${p}`) || x.palabras.includes(` ${s} `);
+  };
   const enteras = literales.filter((x) => utiles.every((p) => lleva(x, p)));
   const yaEstan = new Set(enteras);
   const usadas = new Set();
@@ -223,18 +263,18 @@ function buscarNormas(lista, consulta) {
     if (yaEstan.has(x)) return false;
     const halladas = aplicables.map((e) => ({ cubre: e.cubre, boe: e.boe.filter((b) => x.palabras.includes(b.clave)) })).filter((e) => e.boe.length);
     const cubiertas = new Set(halladas.flatMap((e) => e.cubre));
-    if (!halladas.length || !utiles.every((p) => cubiertas.has(p) || lleva(x, p))) return false;
+    if (!halladas.length || !utiles.every((p) => cubiertas.has(singular(p)) || lleva(x, p))) return false;
     halladas.forEach((e) => e.boe.forEach((b) => usadas.add(b.expresion)));
     return true;
   });
-  if (!equivalentes.length) return { filas: literales.map((x) => x.fila), equivalencias: [] }; // nada que añadir: por fecha
+  if (!equivalentes.length) return resultado([literales], [], (x) => yaEstan.has(x)); // nada que añadir: por fecha
   equivalentes.forEach((x) => yaEstan.add(x));
   const dentro = literales.filter((x) => !yaEstan.has(x));
-  return { filas: [...enteras, ...equivalentes, ...dentro].map((x) => x.fila), equivalencias: [...usadas] };
+  return resultado([enteras, equivalentes, dentro], [...usadas]);
 }
 
-function textoCuenta(total, equivalencias) {
-  const cuantas = equivalencias.length ? MAX_RESULTADOS : `las ${MAX_RESULTADOS} más recientes`;
+function textoCuenta(total, equivalencias, porAno) {
+  const cuantas = equivalencias.length || porAno ? MAX_RESULTADOS : `las ${MAX_RESULTADOS} más recientes`;
   const cuenta = total > MAX_RESULTADOS
     ? `${miles(total)} normas coinciden; se muestran ${cuantas}. Añade otra palabra para afinar.`
     : `${plural(total, "norma coincide", "normas coinciden")}.`;
@@ -249,33 +289,41 @@ function filaResultado([id, fecha, titularNorma, indiceTema, impacto]) {
 function prepararBuscador() {
   const campo = $("q");
   const panel = $("resultados");
+  const cuenta = $("resultados-cuenta");
   let turno = 0;
+  const ocultar = () => { panel.hidden = true; cuenta.replaceChildren(); };
+  // El recuento es la región que se anuncia (aria-live), y un lector no anuncia lo que ya está escrito cuando
+  // aparece: si la sección estaba oculta, se muestra vacía y el texto llega un instante después.
+  const anunciar = (mio, ...contenido) => {
+    if (!panel.hidden) { cuenta.replaceChildren(...contenido); return; }
+    panel.hidden = false;
+    setTimeout(() => { if (mio === turno) cuenta.replaceChildren(...contenido); }, 100);
+  };
   const buscar = async () => {
     const consulta = campo.value.trim();
     const mio = ++turno;
-    if (consulta.length < 2) { panel.hidden = true; return; }
+    if (consulta.length < 2) { ocultar(); return; }
     let lista;
     try {
       lista = await cargarBusqueda();
     } catch (error) {
       console.warn(error);
-      panel.hidden = false;
-      $("resultados-cuenta").textContent = "No se ha podido cargar el buscador. Inténtalo de nuevo más tarde.";
+      if (mio !== turno) return;
+      anunciar(mio, "No se ha podido cargar el buscador. Inténtalo de nuevo más tarde.");
       $("resultados-lista").replaceChildren();
       return;
     }
     if (mio !== turno) return; // ya se ha escrito otra cosa
     const resultado = buscarNormas(lista, consulta);
-    if (resultado === null) { panel.hidden = true; return; }
-    const { filas: encontradas, equivalencias } = resultado;
-    panel.hidden = false;
+    if (resultado === null) { ocultar(); return; }
+    const { filas: encontradas, equivalencias, porAno } = resultado;
     if (!encontradas.length) {
-      $("resultados-cuenta").replaceChildren(
+      anunciar(mio,
         "No hay ninguna norma con eso entre las publicadas aquí. Ojo: la web solo recoge las normas generales " +
         "(sección I del BOE) desde el 17/08/2023, así que no encontrarla no significa que no exista ni que sea falsa. " +
         "Puedes comprobarla en el buscador oficial: ",
         el("a", { href: "https://www.boe.es/buscar/", target: "_blank", rel: "noopener" }, "boe.es"), ".");
-    } else $("resultados-cuenta").textContent = textoCuenta(encontradas.length, equivalencias);
+    } else anunciar(mio, textoCuenta(encontradas.length, equivalencias, porAno));
     $("resultados-lista").replaceChildren(...encontradas.slice(0, MAX_RESULTADOS).map(filaResultado));
   };
   campo.addEventListener("input", buscar);

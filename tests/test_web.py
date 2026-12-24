@@ -1224,7 +1224,7 @@ console.log(vm.runInContext(`
   const lista = filas.map(filaBuscable);
   JSON.stringify(consultas.map((q) => {
     const r = buscarNormas(lista, q);
-    return r && [r.filas.map((f) => f[0]), r.equivalencias, textoCuenta(r.filas.length, r.equivalencias)];
+    return r && [r.filas.map((f) => f[0]), r.equivalencias, textoCuenta(r.filas.length, r.equivalencias, r.porAno)];
   }));
 `, contexto));
 """
@@ -1294,11 +1294,143 @@ def test_las_coincidencias_dentro_de_palabra_no_tapan_la_equivalencia():
 def test_el_diccionario_del_buscador_esta_bien_escrito():
     """Sin formas repetidas ni palabras vacías en `dice` (se quitan de la consulta y no coincidirían nunca)."""
     guion = GUION_BUSCAR.split("const { filas")[0] + (
-        'console.log(vm.runInContext("JSON.stringify([EQUIVALENCIAS, [...PALABRAS_VACIAS]])", contexto));')
+        'console.log(vm.runInContext("JSON.stringify([EQUIVALENCIAS, [...PALABRAS_VACIAS], '
+        'EQUIVALENCIAS.flatMap((e) => e.dice.map(raices))])", contexto));')
     r = subprocess.run(["node", "-e", guion, str(WEB)], capture_output=True, text=True, encoding="utf-8")
     assert r.returncode == 0, r.stderr
-    equivalencias, vacias = json.loads(r.stdout)
+    equivalencias, vacias, raices = json.loads(r.stdout)
     formas = [d for e in equivalencias for d in e["dice"]]
-    assert len(formas) == len(set(formas))
+    assert len(raices) == len(set(raices))  # ni repetidas ni singular y plural de la misma
     assert not [d for d in formas if set(d.split()) & set(vacias)]
     assert all(e["dice"] and e["boe"] for e in equivalencias)
+
+
+NORMAS_FORMAS = {
+    "BOE-A-2026-1": "Se establece el permiso de conducción.",
+    "BOE-A-2026-2": "Se amplía el permiso de nacimiento y cuidado.",
+    "BOE-A-2026-3": "Se actualizan las retribuciones del personal al servicio del sector público; incremento retributivo de los funcionarios.",
+    "BOE-A-2026-4": "Se fija el salario mínimo interprofesional.",
+}
+
+
+@con_node
+def test_el_buscador_da_lo_mismo_en_singular_y_en_plural():
+    pares = [("permiso de conducir", "permisos de conducir"), ("carnet de conducir", "carnets de conducir"),
+             ("baja por maternidad", "bajas por maternidad"), ("permiso de paternidad", "permisos de paternidad"),
+             ("sueldo funcionario", "sueldo funcionarios"), ("carné de conducir", "carnés de conducir"), ("subida sueldo funcionarios", "subida sueldos funcionarios"),
+             ("subida de salario al funcionario", "subida de salarios a los funcionarios"), ("subida salarial", "subidas salariales")]
+    r = buscar(*[q for par in pares for q in par], normas=NORMAS_FORMAS)
+    for (uno, varios), a, b in zip(pares, r[::2], r[1::2]):
+        assert a[0] and a[:2] == b[:2], (uno, varios, a, b)
+
+
+@con_node
+def test_el_buscador_no_confunde_interes_con_interior_ni_medicinas_con_medicina():
+    normas = {"BOE-A-2026-1": "Revalorización de pensiones. Ministerio del Interior.", "BOE-A-2026-2": "Especialidad de Medicina del Trabajo."}
+    interes, medicinas = buscar("subida interes", "medicinas", normas=normas)
+    assert interes[0] == [] and medicinas[0] == []
+
+
+@con_node
+def test_las_retribuciones_del_sector_publico_no_dependen_de_un_porcentaje():
+    normas = {"BOE-A-2026-1": "Retribuciones del personal al servicio del sector público."}
+    (ids, usadas, _), = buscar("subida salario", normas=normas)
+    assert ids == ["BOE-A-2026-1"] and usadas == ["retribuciones del personal al servicio del sector público"]
+    assert "0,5 por ciento" not in (WEB / "equivalencias.js").read_text(encoding="utf-8")
+
+
+@con_node
+def test_un_ano_suelto_pone_primero_los_titulares_que_lo_llevan_sin_quitar_resultados():
+    normas = {"BOE-A-2026-24189": "Se fija el salario mínimo interprofesional para 2027.",
+              "BOE-A-2025-24000": "Se fija el salario mínimo interprofesional para 2026.",
+              "BOE-A-2026-26373": "Revalorización de las pensiones."}
+    smi, literal, completo, parcial, numero = buscar(
+        "smi 2026", "salario 2026", "BOE-A-2026-24189", "26373", "46/2026", normas=normas)
+    # La «para 2027» (publicada en 2026) no se pierde: va detrás.
+    assert smi[0] == literal[0] == ["BOE-A-2025-24000", "BOE-A-2026-24189"]
+    assert completo[0] == ["BOE-A-2026-24189"]
+    assert parcial[0] == numero[0] == ["BOE-A-2026-26373"]
+
+
+@con_node
+def test_con_ano_en_el_titular_no_se_dice_que_son_las_mas_recientes():
+    normas = {f"BOE-A-2026-{i}": "Impuestos." for i in range(100, 130)}
+    normas["BOE-A-2025-1"] = "Impuestos para 2026."
+    (ids, _, cuenta), = buscar("impuestos 2026", normas=normas)
+    assert len(ids) == 31 and ids[0] == "BOE-A-2025-1"
+    assert "se muestran 25." in cuenta and "recientes" not in cuenta
+
+
+@con_node
+def test_las_palabras_ajenas_a_la_equivalencia_se_buscan_como_se_escriben():
+    normas = {"BOE-A-2026-1": "Impuesto sobre el Valor Añadido en el tratado de Madrid."}
+    tras, tres, madres, escrita = buscar("iva tras", "iva tres", "iva madres", "iva tratado", normas=normas)
+    assert tras[0] == tres[0] == madres[0] == []
+    assert escrita[0] == ["BOE-A-2026-1"]
+
+
+@con_node
+def test_el_ano_ordena_dentro_de_cada_grupo_y_no_cuenta_un_numero_con_barra():
+    normas = {"BOE-A-2025-1": "Recurso de amparo sobre el año 2025.",
+              "BOE-A-2025-2": "Subsidio por desempleo, Ley 3/2025.",
+              "BOE-A-2025-3": "Prestación por desempleo para 2025.",
+              "BOE-A-2025-4": "Medidas contra el paro."}
+    (ids, _, _), = buscar("paro 2025", normas=normas)
+    # Palabras escritas, equivalencias (la del año en el titular, delante) y dentro de otra palabra.
+    assert ids == ["BOE-A-2025-4", "BOE-A-2025-3", "BOE-A-2025-2", "BOE-A-2025-1"]
+
+
+# Escribe en el buscador con un DOM mínimo y anota el estado justo después y pasado el aplazamiento.
+GUION_ANUNCIO = r"""
+const fs = require("fs"), vm = require("vm");
+const nodo = () => ({ hidden: true, value: "", textContent: "", oyentes: {}, append() {}, setAttribute() {},
+  replaceChildren(...h) { this.textContent = h.filter((x) => typeof x === "string").join(""); },
+  addEventListener(tipo, f) { this.oyentes[tipo] = f; } });
+const ids = {};
+const contexto = { console, setTimeout, window: {},
+  document: { title: "", createElement: nodo, addEventListener() {}, getElementById: (i) => ids[i] || (ids[i] = nodo()) } };
+vm.createContext(contexto);
+for (const f of ["app.js", "equivalencias.js", "portada.js"]) vm.runInContext(fs.readFileSync(`${process.argv[1]}/${f}`, "utf8"), contexto);
+vm.runInContext("cargarBusqueda = async () => []; prepararBuscador();", contexto);
+const $ = (i) => contexto.document.getElementById(i);
+const foto = () => [$("resultados").hidden, $("resultados-cuenta").textContent.slice(0, 16)];
+const escribe = async (q) => { $("q").value = q; await $("q").oyentes.input(); };
+const espera = () => new Promise((r) => setTimeout(r, 300));
+(async () => {
+  const fotos = [];
+  await escribe("zanahoria"); fotos.push(foto());
+  await espera(); fotos.push(foto());
+  await escribe(""); fotos.push(foto());
+  await escribe("zanahoria"); await escribe(""); await espera(); fotos.push(foto());
+  console.log(JSON.stringify(fotos));
+})();
+"""
+
+
+@con_node
+def test_el_recuento_se_anuncia_despues_de_mostrar_los_resultados():
+    html = (WEB / "index.html").read_text(encoding="utf-8")
+    assert re.search(r'<p id="resultados-cuenta"[^>]*aria-live="polite"', html)
+    assert not re.search(r'<section id="resultados"[^>]*aria-live', html)
+    r = subprocess.run(["node", "-e", GUION_ANUNCIO, str(WEB)], capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    assert json.loads(r.stdout) == [[False, ""], [False, "No hay ninguna n"], [True, ""], [True, ""]]
+
+
+@con_node
+def test_un_fallo_de_carga_tras_borrar_la_busqueda_no_abre_la_seccion():
+    guion = GUION_ANUNCIO.split("const espera")[0] + """
+(async () => {
+  let falla;
+  contexto.cargarBusqueda = () => new Promise((_, rechaza) => { falla = rechaza; });
+  contexto.console = { warn() {} };
+  const primera = escribe("zanahoria");
+  await escribe("");
+  falla(new Error("sin red"));
+  await primera;
+  console.log(JSON.stringify(foto()));
+})();
+"""
+    r = subprocess.run(["node", "-e", guion, str(WEB)], capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    assert json.loads(r.stdout) == [True, ""]
