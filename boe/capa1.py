@@ -73,7 +73,10 @@ _ENUMERADOR = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[a-z]\))\s+(?![%€])")  # «80 
 def frases(p):
     """Tramos (ini, fin) de las frases del párrafo. No corta tras «1.», «art.», «núm.»..."""
     cortes = [0]
+    comillas = not p.startswith("«") and p.count("«") == p.count("»")
     for m in _CORTE_FRASE.finditer(p):
+        if comillas and p.count("«", 0, m.start()) > p.count("»", 0, m.start() + 1):
+            continue  # el punto está dentro de un nombre entre comillas («Impuesto sobre las Primas. Autoliquidación»)
         previo = re.search(r"[\wáéíóúñº.ª]+$", p[:m.start()])
         tok = previo.group(0).lower() if previo else ""
         if re.fullmatch(r"[\d.]+|[a-z]", tok) or tok in _ABREV or _SIGLAS.fullmatch(tok):
@@ -115,60 +118,376 @@ def cita_en(p, pos, cap=CAP_CITA):
     return p[ini:fin].strip(), truncada
 
 
-def fila(lista, indice, pos, **extra):
+def fila(lista, indice, pos, cap=CAP_CITA, **extra):
     """Fila con cita literal del párrafo `indice` (0-based) en la posición `pos`; parrafo es 1-based."""
-    cita, truncada = cita_en(lista[indice], pos)
+    cita, truncada = cita_en(lista[indice], pos, cap)
     if not cita or cita[0].islower():
         return None  # una cita que empieza en minúscula es un trozo de frase: no se enseña
     return {"cita": cita, "parrafo": indice + 1, "truncada": truncada, **extra}
 
 
+# ---------- Estructura: artículos propios, texto citado de otras normas y materia del título ----------
+
+_ORDINAL = (r"(?:\d+|[uú]nic[oa]|primer[oa]?|segund[oa]|tercer[oa]?|cuart[oa]|quint[oa]|sext[oa]|s[eé]ptim[oa]|octav[oa]|"
+            r"noven[oa]|d[eé]cim[oa]|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez)")
+# «Artículo 3.», «Disposición adicional primera.», «Tercero.»: la etiqueta de una unidad del articulado.
+_ETIQUETA = re.compile(
+    rf"^(?:(?:Art[ií]culo|Art\.|Cl[aá]usula)\s+{_ORDINAL}(?:\s*(?:bis|ter|qu[aá]ter))?\b[.\-–ºª:]*|"
+    rf"Disposici[oó]n\s+(?:adicional|transitoria|derogatoria|final)(?:\s+[\wáéíóú]+){{0,2}}\s*\.|"
+    rf"(?:Primer[oa]|Segund[oa]|Tercer[oa]|Cuart[oa]|Quint[oa]|Sext[oa]|S[eé]ptim[oa]|Octav[oa]|Noven[oa]|D[eé]cim[oa]|[UÚ]nic[oa])\s*[.\-–]+)\s*", re.I)
+_PRIMERO = re.compile(r"^(?:Art[ií]culo|Art\.)\s+(?:1\b(?!\d)|[uú]nico|primero|uno)\b", re.I)
+_DIVISION = re.compile(r"^(?:T[IÍ]TULO|CAP[IÍ]TULO|SECCI[OÓ]N|Subsecci[oó]n|ANEXO|LIBRO|[ÍI]NDICE)\b", re.I)
+_DISPOSICION = re.compile(r"^Disposici[oó]n\s+(?:adicional|transitoria|derogatoria|final)", re.I)
+# Verbo principal: «se aprueba», «queda fijado»…, no el de un título («por la que se aprueba», «aprobado por»).
+_VERBO_PRINCIPAL = re.compile(
+    r"(?<!que )(?<!cual )(?<!cuales )\b(?:se\s+[a-záéíóúñ]+|ser[aá]n?|es|son|tienen?|tendr[aá]n?|podr[aá]n?|deber[aá]n?|"
+    r"quedan?|quedar[aá]n?|corresponden?|(?:modific|aprob|autoriz|conced|declar|public|convoc|orden|dispon)(?:ar|er))\b", re.I)
+MAX_CITADO = 400  # unas comillas sin cerrar en tantos párrafos son una errata: no se marca el resto como citado
+
+
+def titulo_de_unidad(p):
+    """Título de un artículo o disposición sin su etiqueta («Objeto.»), "" si solo lleva la etiqueta, o None si el
+    párrafo no es un encabezado (o si la etiqueta va seguida ya del contenido: «Primero. Se aprueba…»)."""
+    m = _ETIQUETA.match(p)
+    if not m or len(p) > 900:
+        return None
+    resto = p[m.end():].strip()
+    if _VERBO_PRINCIPAL.search(resto) or resto.endswith((":", ";")):
+        return None
+    return resto
+
+
+def parrafos_citados(lista):
+    """Índices (0-based) de los párrafos entrecomillados: el texto que una norma da a otra. Empiezan por «, y siguen
+    hasta que se cierran las comillas (puede ser muchos párrafos después)."""
+    citados, i = set(), 0
+    while i < len(lista):
+        if not lista[i].startswith("«"):
+            i += 1
+            continue
+        abiertas, j = 0, i
+        while j < min(len(lista), i + MAX_CITADO):
+            abiertas += lista[j].count("«") - lista[j].count("»")
+            if abiertas <= 0:
+                break
+            j += 1
+        else:
+            j = i  # no se cierran: solo este párrafo
+        citados.update(range(i, j + 1))
+        i = j + 1
+    return citados
+
+
+_FORMULA_SOLA = re.compile(r"^(?:DISPONGO|DISPONE|RESUELVO|RESUELVE|ACUERDO|ACUERDA)\s*:?$")
+_PREAMBULO = re.compile(r"^(?:PRE[AÁ]MBULO|EXPOSICI[OÓ]N DE MOTIVOS)\b.{0,20}$", re.I)
+
+
+def inicio_articulado(lista, inicio, formula):
+    """Dónde empieza el contenido para Qué y Cuánto. Con fórmula («dispongo:»), tras ella. Sin fórmula, en el
+    primer artículo seguido de contenido: ni el índice (títulos seguidos de títulos) ni el preámbulo."""
+    if formula:
+        return min(inicio + 1, len(lista) - 1)
+    for i in range(inicio, len(lista) - 1):
+        if _FORMULA_SOLA.match(lista[i]):
+            return i + 1  # había un índice antes: «dispongo:» viene después
+    # Si tras el índice viene el «Preámbulo», el articulado empieza después
+    base = max([inicio] + [i for i, p in enumerate(lista[:600]) if _PREAMBULO.match(p) and not (
+        i + 1 < len(lista) and (_DIVISION.match(lista[i + 1]) or _ETIQUETA.match(lista[i + 1])))])
+    for prueba in (_PRIMERO, _ARRANQUE_ARTICULADO):
+        for i in range(base, len(lista) - 1):
+            p, sig = lista[i], lista[i + 1]
+            if not prueba.match(p) or _DIVISION.match(p):
+                continue
+            if titulo_de_unidad(p) is None and _ETIQUETA.match(p) and len(p) > 140:
+                return i  # etiqueta y contenido en el mismo párrafo
+            if not (_DIVISION.match(sig) or _DISPOSICION.match(sig) or re.match(r"Art(?:[ií]culo|\.)\s+\d", sig)):
+                return i
+    return base
+
+
+def _subtitulo(lista, i):
+    """¿Es el nombre de un título o capítulo («CAPÍTULO I» / «Disposiciones generales»)? Va tras él y sin punto final."""
+    return i > 0 and bool(_DIVISION.match(lista[i - 1])) and len(lista[i - 1]) <= 60 and not lista[i].endswith((".", ":", ";"))
+
+
+def unidades(lista, inicio, citados=()):
+    """Artículos y disposiciones propios desde `inicio`: [(índice del encabezado, título, [índices del contenido])].
+    El contenido que va en el mismo párrafo que la etiqueta («Primero. Se aprueba…») cuenta como contenido."""
+    res = []
+    for i in range(inicio, len(lista)):
+        p = lista[i]
+        if i in citados:
+            if res:
+                res[-1][2].append(i)
+            continue
+        if _FIRMA.match(p) or re.match(r"(?:ANEXO|Anexo)\b", p) and len(p) <= 200:
+            break
+        if _DIVISION.match(p) or _subtitulo(lista, i):
+            continue
+        if _ETIQUETA.match(p):
+            t = titulo_de_unidad(p)
+            res.append((i, t or "", [i] if t is None else []))
+        elif res:
+            res[-1][2].append(i)
+        else:
+            res.append((i, "", [i]))
+    return res
+
+
+_VACIAS = set("""para por con sin sobre entre desde hasta ante bajo segun como que cual cuales cuyo cuya donde cuando este
+esta estos estas dicho dicha otro otra otros otras mismo misma todo toda todos todas sus las los del una unas unos
+real decreto ley leyes orden resolucion acuerdo circular reglamento legislativo foral organica ministerio direccion general secretaria
+estado presidencia consejo gobierno comunidad autonoma autonomica generalitat junta espana espanol espanola nacional
+medida medidas urgente urgentes materia materias ambito determinado determinada determinados determinadas diverso diversos diversas
+aprueba aprueban establece establecen regula regulan modifica modifican modificacion adoptan adopta dispone publica publican
+dicta dictan crea crean desarrolla desarrollan fija fijan determina determinan declara declaran aplicacion relativo relativa
+relativos relativas norma normas normativa regulacion regimen articulo articulos titulo disposicion texto refundido
+enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre ano anos ejercicio parte partir
+aprobado aprobada caracter instrumento ratificacion adhesion aceptacion convenio internacional administrativo reino hecho hecha
+andalucia aragon asturias principado balears baleares illes islas canarias cantabria castilla leon mancha cataluna catalunya
+extremadura galicia madrid murcia region navarra rioja comunitat valenciana valencia pais vasco euskadi""".split())
+_CABEZA_TITULO = re.compile(r"^.{0,120}?\bde \d{1,2} de [a-z]+(?: de \d{4})?,\s*")
+_COLA_TITULO = re.compile(r"\by (?:de )?(?:se (?:adoptan|establecen|dictan) )?otr[oa]s\b")
+
+
+def _raices(texto):
+    """Raíces (primeras 6 letras, sin tildes) de las palabras con contenido, en orden y sin repetir."""
+    return list(dict.fromkeys(w[:6] for w in re.findall(r"[a-z]{4,}", resumir.normalizar(texto)) if w not in _VACIAS))
+
+
+def materia_del_titulo(titulo):
+    """{raíz: peso} de lo que el título oficial dice que trata la norma. Pesa más lo que se nombra antes, y no cuentan
+    el rango, la fecha, el órgano ni lo que va tras «y otras medidas…»."""
+    t = _CABEZA_TITULO.sub("", resumir.normalizar(titulo or ""), count=1)
+    m = re.match(r"(?:de la|del|de) [^,]{3,160},\s*(?=por |sobre |para |de )", t)  # «de la Dirección General…, por la que…»
+    if m:
+        t = t[m.end():]
+    m = _COLA_TITULO.search(t)
+    if m and m.start() > 20:
+        t = t[:m.start()]
+    return {r: 1 / (1 + 0.25 * k) for k, r in enumerate(_raices(t)[:12])}
+
+
+def afinidad(materia, texto):
+    """Qué parte (0-1) de la materia del título aparece en `texto`."""
+    total = sum(materia.values())
+    if not total:
+        return 0.0
+    presentes = set(_raices(texto))
+    return sum(p for r, p in materia.items() if r in presentes) / total
+
+
 # ---------- Qué ----------
 
-_OBJETO_FUERTE = re.compile(r"\btienen? por (?:objeto|finalidad)\b|\bobjeto de (?:esta|este|la presente|el presente)\b", re.I)
+_SUJETO_NORMA = (r"(?:(?:esta|este|la\s+presente|el\s+presente)\s+(?:real\s+|proposici[oó]n\s+de\s+)?"
+                 r"(?:ley|orden|resoluci[oó]n|circular|instrucci[oó]n|decreto|norma|acuerdo|convenio|tratado|protocolo|compromiso|adenda|memorando|canje|acta|programa))")
+# El objeto de la propia norma. «Estas ayudas tienen por objeto…» o «El título III tiene por objeto…» es el de otra cosa.
+_OBJETO_FUERTE = re.compile(
+    rf"\b{_SUJETO_NORMA}\b[^.;:]{{0,60}}?\btienen?\s+(?:como|por)\s+(?:objeto|objetivo|finalidad)\b|"
+    rf"(?:^|[.\s])(?:El|Es|Constituye(?:\s+el)?)\s+(?:objeto|finalidad|objetivo)\s+de\s+{_SUJETO_NORMA}\b|"
+    rf"^(?:\d+\.\s+)?(?:La\s+ley|El\s+(?:real\s+)?decreto(?:-ley)?)\s+tiene\s+por\s+(?:objeto|finalidad)\b", re.I)
+# «Mediante esta orden se aprueba…», «Este real decreto regula…»: vale si habla de lo que anuncia el título.
+_OBJETO_VERBO = re.compile(
+    rf"\b(?:Mediante|Por|En)\s+{_SUJETO_NORMA}(?:[- ]ley)?\s+se\s+(?:aprueban?|establecen?|regulan?|crean?|convocan?|conceden?|modifican?|fijan?|determinan?|adoptan?)\b|"
+    rf"^(?:\d+\.\s+)?{_SUJETO_NORMA}(?:[- ]ley)?\s+(?:regula|establece|aprueba|fija|determina|desarrolla)\b", re.I)
 _OBJETO_DEBIL = re.compile(
-    r"\b(?:se|por la presente se) (?:aprueban?|establecen?|regulan?|crean?|publican?|convocan?|conceden?|"
-    r"declaran?|autorizan?|determinan?|fijan?|dispone)\b|^(?:Aprobar|Establecer|Convocar|Declarar|Conceder)\b", re.I)
-_TITULO_OBJETO = re.compile(r"^Art[ií]culo (?:1|[uú]nico|primero)\b.*\b(?:objeto|finalidad)\b", re.I)
+    r"(?<!que )(?<!cual )(?<!cuales )\b(?:se|por la presente se) (?:aprueban?|establecen?|regulan?|crean?|publican?|convocan?|conceden?|"
+    r"declaran?|autorizan?|determinan?|fijan?|dispone|modifican?|prorrogan?)\b|^(?:Aprobar|Establecer|Convocar|Declarar|Conceder)\b|"
+    r"\bquedan?\s+(?:modificad|redactad|fijad|aprobad)", re.I)
+_TITULO_OBJETO = re.compile(r"^(?:Art[ií]culo|Art\.)\s+(?:1|[uú]nico|primero)\b.*\b(?:objeto|finalidad)\b", re.I)
+# «Uno. El apartado 2 del artículo 5 queda redactado…»: el detalle de un cambio, no lo que hace la norma.
+_RETOQUE = re.compile(
+    r"^(?:(?:[^\W\d]{2,14}|\d+|[a-z])[.)]\s*)*(?:Se\s+(?:modifican?|a[nñ]aden?|introducen?|suprimen?|crean?|incorporan?|da|sustituyen?|derogan?|renumeran?)\s+)?"
+    r"(?:nueva\s+redacci[oó]n\s+(?:al?|a\s+la)\s+)?(?:(?:el|la|los|las|un|una|al)\s+)?(?:(?:nuev[oa]s?|dos|tres|cuatro|cinco)\s+)*(?:p[aá]rrafos?|apartados?|art[ií]culos?|letras?|"
+    r"disposici(?:[oó]n|ones)|n[uú]meros?|puntos?|subapartados?|anexos?|t[ií]tulos?|r[uú]bricas?|cap[ií]tulos?|ep[ií]grafes?|(?:primer|segundo|tercer|[uú]ltimo)\s+p[aá]rrafo)\b", re.I)
+_DEFINICION = re.compile(r"^\W*(?:\w\)\s*)?(?:A\s+(?:los\s+)?efectos\s+de\b.{0,120}?\bse\s+(?:entiende|entender[aá])n?|Se\s+(?:entiende|entender[aá])n?)\b|»\s*(?:significa|:)", re.I)
+# Coletilla que solo anuncia la lista o el texto que sigue: se corta (la cita sigue siendo literal y lleva «[…]»).
+_COLETILLA = re.compile(
+    r",?\s+(?:(?:que\s+est[aá]n?\s+|(?<!est[aá]n )(?<!est[aá] ))(?:integrad|compuest|formad)[oa]s?\s+por|que\s+(?:est[aá]n?|quedan?|se)\s+(?:integrad|compuest|formad|estructura|compone|recoge|incluye|indica|detalla|relaciona|transcribe|inserta|concreta|expres)[^,.;:]{0,60}|"
+    r"(?:(?:y|que|quedando)\s+)?(?:queda(?:n|ndo)?\s+)?(?:redactad[oa]s?\s+)?(?:en\s+los\s+(?:siguientes\s+t[eé]rminos|t[eé]rminos\s+(?:siguientes|que\s+[^,.;:]{3,50}))|"
+    r"(?:de|en)\s+la\s+(?:siguiente\s+(?:forma|manera)|(?:forma|manera)\s+siguiente)|como\s+sigue|del\s+siguiente\s+modo|"
+    r"con\s+(?:el\s+siguiente\s+(?:contenido|texto|tenor(?:\s+literal)?)|la\s+siguiente\s+redacci[oó]n|arreglo\s+a\s+[^,.;:]{3,60}siguientes[^,.;:]{0,30}|las\s+siguientes\s+[^,.;:]{3,40})))\s*:$", re.I)
+_OTRA_NORMA = re.compile(r"\bdel?\s+(?:la\s+|el\s+)?(?:Ley|Real\s+Decreto|Decreto|Orden|Reglamento|C[oó]digo|Estatuto|texto\s+refundido)\b")
+MIN_AFINIDAD = 0.35   # parte del título que tiene que nombrar un artículo para tomarlo como lo principal
+# «Aprobación del modelo 430.», «Concesión de un crédito…»: un artículo titulado así que va de lo del título es el principal.
+_TITULO_ACTO = re.compile(r"^(?:Aprobaci[oó]n|Creaci[oó]n|Concesi[oó]n|Establecimiento|Fijaci[oó]n|Convocatoria|Autorizaci[oó]n|Reconocimiento)\b", re.I)
+MAX_ARTICULOS_POCOS = 3  # con tan pocos artículos, el primero ya dice buena parte de lo que hace la norma
+MAX_PRINCIPAL = 8     # artículos entre los que se busca
+_TITULO_TRATADO = re.compile(r"^(?:Acuerdo|Convenio|Tratado|Protocolo|Instrumento|Enmiendas?|Canje|Memorando|Estatutos)\b", re.I)
+MIN_VENTAJA = 0.25    # y cuánto más que el primero, que es el que manda si no hay uno claramente mejor
 
 
-def fila_que(lista, inicio, formula, excluir=()):
-    # Lo entrecomillado es texto de otra norma; y «entrará/entró en vigor» es la fila Cuándo, no el objeto.
-    lista = [("" if p.startswith("«") or _VERBAL_VIGOR.search(p) else p) for p in lista]
-    fin = len(lista)
+# Al quitar los dos puntos, la frase no dice nada: «…esta resolución tiene por objeto», «…queda modificado del modo siguiente»
+_COLGADA = re.compile(r"\b(?:por\s+objeto|(?:del?|la)\s+(?:modo|forma)\s+siguiente)$", re.I)
+
+
+def _fila_sin_dos_puntos(lista, i, pos=0, cortar=False):
+    """`fila()`, pero una cita que acaba en «:» anuncia lo que sigue y no lo dice: se le quita la coletilla («… en los
+    siguientes términos:») o, si no la hay, no vale. Con `cortar`, basta con quitarle los dos puntos (lleva «[…]»)."""
+    r = fila(lista, i, pos)
+    if not r or not r["cita"].endswith(":"):
+        return r
+    corta = _COLETILLA.sub("", r["cita"])
+    if corta == r["cita"]:
+        if not cortar:
+            return None
+        corta = re.sub(r"(?:,?\s+y)?,?\s+(?:en\s+(?:particular|concreto)|a|de|para|con|en|los\s+siguientes|las\s+siguientes)$", "",
+                       corta[:-1].rstrip()).rstrip(" ,;")
+    return {**r, "cita": corta, "truncada": True} if len(corta) >= 40 and not _COLGADA.search(corta) else None
+
+
+def _contenido(lista, i, citados, excluir=()):
+    p = lista[i]
+    return (i not in citados and i + 1 not in excluir and es_sustancial(p) and not _subtitulo(lista, i) and titulo_de_unidad(p) is None
+            and not _DEFINICION.search(p) and not _AMBITO.search(p) and not _VERBAL_VIGOR.search(p) and not _RETOQUE.match(_ETIQUETA.sub("", p)))
+
+
+def articulo_principal(lista, inicio, titulo, citados=()):
+    """La unidad (artículo) que trata de lo que anuncia el título oficial, o None si ninguna destaca. En igualdad, la
+    primera. Se miran su título y, con menos peso, su primer párrafo. Solo entre los primeros: en una ley larga, un
+    artículo tardío que repite palabras del título trata de un detalle."""
+    if _TITULO_TRATADO.match(titulo or ""):
+        return None  # el título de un tratado nombra a las partes, no la materia
+    materia = materia_del_titulo(titulo)
+    mejor, nota_mejor, primera, primer_articulo = None, 0.0, None, None
+    for u in unidades(lista, inicio, citados)[:MAX_PRINCIPAL]:
+        i, nombre, dentro = u
+        if _DISPOSICION.match(lista[i]) or not dentro:
+            continue
+        primero = next((lista[j][:CAP_CITA] for j in dentro if len(lista[j]) >= 60 and j not in citados), "")
+        nota = max(afinidad(materia, nombre), (0.7 if nombre else 1) * afinidad(materia, primero))
+        if nota >= MIN_AFINIDAD and _TITULO_ACTO.match(nombre):
+            nota += MIN_VENTAJA  # «Aprobación del Reglamento», «Concesión de la ayuda»: el acto que da sentido a la norma
+        if primera is None:
+            primera, primer_articulo = nota, u
+        if nota > nota_mejor + 1e-9:
+            mejor, nota_mejor = u, nota
+    if mejor is None or nota_mejor < MIN_AFINIDAD:
+        return None
+    if mejor[1].startswith("Modificaci") and primer_articulo[1].startswith("Modificaci"):
+        return primer_articulo  # si cambia varias normas, la primera: ninguna es «la» principal
+    return mejor if nota_mejor == primera or nota_mejor >= primera + MIN_VENTAJA else None
+
+
+def fila_que(lista, inicio, formula, excluir=(), titulo=None, citados=None, principal=None):
+    """Lo que hace la norma, por orden: su artículo «Objeto»; la frase en que dice cuál es su objeto; el artículo que
+    trata de lo que anuncia el título; el primer párrafo tras «resuelve:»; una frase que apruebe, regule… lo que
+    anuncia el título; el objeto dicho en el preámbulo; el título del primer artículo; el retoque de una norma de un solo
+    artículo; el título del artículo principal, o del primero si hay muy pocos. Si nada encaja, None."""
+    citados = parrafos_citados(lista) if citados is None else citados
+    materia = materia_del_titulo(titulo)
+    ini = inicio_articulado(lista, inicio, formula)
+    fin = next((i for i in range(ini + 1, len(lista)) if _ANEXO.match(lista[i]) and len(lista[i]) <= 200 and i not in citados), len(lista))
+
+    def encaja(r, minimo=MIN_AFINIDAD):
+        return r and (not materia or afinidad(materia, r["cita"]) >= minimo)
+
     # 1. Párrafo que sigue a «Artículo 1. Objeto.» / «Artículo único. Objeto.»
-    for i in range(inicio, fin - 1):
-        if _TITULO_OBJETO.match(lista[i]) and len(lista[i]) <= 120:
+    for i in range(ini, fin - 1):
+        if i not in citados and _TITULO_OBJETO.match(lista[i]) and len(lista[i]) <= 160:
             for j in range(i + 1, min(i + 3, fin)):
-                if len(lista[j]) >= 30 and not es_encabezado(lista[j]):
-                    r = fila(lista, j, 0)
+                if len(lista[j]) >= 30 and not es_encabezado(lista[j]) and not _VERBAL_VIGOR.search(lista[j]):
+                    r = _objeto(lista, j, 0, materia)
                     if r:
                         return r
-    # 2. «tiene por objeto…», «objeto de esta ley»
-    for i in range(inicio, fin):
-        m = _OBJETO_FUERTE.search(lista[i])
-        if m:
-            r = fila(lista, i, m.start())
-            if r:
-                return r
-    # 3. Resoluciones y órdenes: primer párrafo con contenido tras «resuelve:» / «dispongo:»
+                    break
+            break
+    # 2. La norma dice cuál es su objeto: «Este real decreto tiene por objeto…»
+    r = _objeto_propio(lista, range(ini, fin), citados, materia)
+    if r:
+        return r
+    # 3. El artículo que trata de lo que anuncia el título
+    if principal:
+        anuncio, reserva = False, None
+        for j in principal[2]:
+            if not _contenido(lista, j, citados, excluir):
+                anuncio = anuncio or (j not in citados and lista[j].endswith(":"))
+                continue
+            r = _fila_sin_dos_puntos(lista, j)
+            if r and re.search(r"\bmodific", r["cita"]) and principal[1].startswith("Modificaci") and (t := _fila_titulo(lista, principal)):
+                return t  # «Modificación del Reglamento X» dice lo mismo que «El Reglamento X queda modificado como sigue:», entero
+            if r and (not anuncio or (encaja(r) and _VERBO_PRINCIPAL.search(r["cita"]))):
+                return r  # el primer párrafo, o el punto de la lista que habla de lo que anuncia el título
+            if not r:
+                anuncio, reserva = True, reserva or _fila_sin_dos_puntos(lista, j, cortar=True)
+                if encaja(reserva) and _OBJETO_DEBIL.search(reserva["cita"]):
+                    return reserva  # «se aprueban los siguientes modelos:» ya dice lo que hace la norma
+        if encaja(reserva):
+            return reserva
+    # 4. Resoluciones y órdenes: primer párrafo con contenido tras «resuelve:» / «dispongo:»
     if formula:
         en_ambito = False
-        for i in range(inicio + 1, fin):
-            if es_encabezado(lista[i]):
+        for i in range(ini, fin):
+            if _DISPOSICION.match(lista[i]) or _FIRMA.match(lista[i]):
+                break
+            if es_encabezado(lista[i]) or titulo_de_unidad(lista[i]) is not None:
                 en_ambito = bool(_TITULO_AMBITO.search(lista[i]))
             # Se salta lo que ya es «A quién» (ámbito de aplicación): no repetir la misma idea en dos filas.
-            elif (not en_ambito and i + 1 not in excluir and es_sustancial(lista[i])
-                  and not _AMBITO.search(lista[i]) and not _VERBAL_VIGOR.search(lista[i])):
-                r = fila(lista, i, 0)
-                if r:
+            elif not en_ambito and _contenido(lista, i, citados, excluir):
+                r = _fila_sin_dos_puntos(lista, i) or _fila_sin_dos_puntos(lista, i, cortar=True)
+                if encaja(r, 0.01):
                     return r
+                break  # el primero no vale: los siguientes son detalle
+    # 5. Verbo dispositivo en la parte que manda, si habla de lo que anuncia el título
+    for i in [j for u in unidades(lista, ini, citados) if not _DISPOSICION.match(lista[u[0]]) for j in u[2]]:
+        m = _OBJETO_VERBO.search(lista[i]) or _OBJETO_DEBIL.search(lista[i])
+        if m and len(lista[i]) >= 40 and _contenido(lista, i, citados, excluir):
+            r = _fila_sin_dos_puntos(lista, i, m.start())
+            if encaja(r):
+                return r
+    # 6. El objeto que la norma declara en su preámbulo
+    r = _objeto_propio(lista, range(0, ini), citados, materia)
+    if r:
+        return r
+    # 7. El título del primer artículo, si dice qué norma cambia o aprueba («Modificación del Reglamento…»)
+    for u in unidades(lista, ini, citados)[:1]:
+        if (r := _fila_titulo(lista, u)) and encaja(r):
+            return r
+    # 8. Una norma de un solo artículo que retoca otra: el retoque es lo que hace, si dice en qué norma
+    articulos = [u for u in unidades(lista, ini, citados) if not _DISPOSICION.match(lista[u[0]])]
+    if len([u for u in articulos if re.match(r"Art", lista[u[0]])]) == 1:
+        for j in articulos[-1][2][:2]:
+            if j not in citados and es_sustancial(lista[j]) and _RETOQUE.match(lista[j]) and _OTRA_NORMA.search(lista[j]):
+                return _fila_sin_dos_puntos(lista, j)
+    # 9. El título del artículo principal, o el del primero si la norma tiene muy pocos y son, por tanto, lo que hace
+    numerados = [u for u in articulos if u[1] and re.match(r"Art", lista[u[0]])]
+    if principal or 1 <= len(numerados) <= MAX_ARTICULOS_POCOS:
+        return _fila_titulo(lista, principal or numerados[0])
+    return None
+
+
+def _fila_titulo(lista, unidad):
+    """El título de un artículo como cita, sin la etiqueta «Artículo 1.», o None si es demasiado corto para decir algo."""
+    i, nombre, _ = unidad
+    if len(nombre) < 40 or not nombre[0].isupper():
         return None
-    # 4. Verbo dispositivo en la parte que manda
-    for i in range(inicio, fin):
-        m = _OBJETO_DEBIL.search(lista[i])
-        if m and len(lista[i]) >= 40:
-            r = fila(lista, i, m.start())
+    corta = nombre if len(nombre) <= CAP_CITA else nombre[:nombre.rfind(" ", 0, CAP_CITA)]
+    return {"cita": corta, "parrafo": i + 1, "truncada": corta != nombre}
+
+
+def _objeto(lista, i, pos, materia):
+    """La frase del objeto. Si solo anuncia una lista («tiene por objeto:»), se corta en los dos puntos cuando ya dice de
+    qué trata la norma; si no, vale el primer punto de la lista que lo diga."""
+    r = _fila_sin_dos_puntos(lista, i, pos)
+    if r:
+        return r
+    r = _fila_sin_dos_puntos(lista, i, pos, cortar=True)
+    if r and len([x for x in _raices(_OBJETO_FUERTE.sub("", r["cita"])) if x not in ("objeto", "finali", "tiene", "siguie")]) >= 3:
+        return r
+    if i + 1 < len(lista) and materia:
+        punto = _fila_sin_dos_puntos(lista, i + 1)
+        if punto and len(punto["cita"]) >= 40 and afinidad(materia, punto["cita"]) >= MIN_AFINIDAD:
+            return punto
+    return None
+
+
+def _objeto_propio(lista, indices, citados, materia):
+    for i in indices:
+        if i in citados or _VERBAL_VIGOR.search(lista[i]):
+            continue
+        m = _OBJETO_FUERTE.search(lista[i])
+        if m:
+            r = _objeto(lista, i, m.start(), materia)
             if r:
                 return r
     return None
@@ -274,8 +593,8 @@ def fila_cuando(lista, inicio):
 # ---------- Cuánto ----------
 
 _NUM = r"(?<![\w/.,])\d{1,3}(?:[.   ]\d{3})+(?:,\d+)?|(?<![\w/.,])\d+(?:[.,]\d+)?"
-_UNIDAD = (r"(?:(?:cts?\.?|c[eé]ntimos?)\s*(?:de\s+)?(?:€|euros?)(?:\s*/\s*[A-Za-z]+)?"
-           r"|(?:(?:mil(?:lones)?|millón|miles)\s+(?:de\s+)?)?(?:€|euros?\b)(?:\s*/\s*[A-Za-z]+)?"
+_UNIDAD = (r"(?:(?:cts?\.?|c[eé]ntimos?)\s*(?:de\s+)?(?:€|euros?)(?:\s*/\s*[A-Za-zñáéíóú]+)?"
+           r"|(?:(?:mil(?:lones)?|millón|miles)\s+(?:de\s+)?)?(?:€|euros?\b)(?:\s*/\s*[A-Za-zñáéíóú]+)?"
            r"|%|por\s+ciento)")
 _IMPORTE_CIFRAS = re.compile(rf"(?:{_NUM})\s*{_UNIDAD}", re.I)
 _PALABRAS_NUM = {w for w in resumir._VALOR_PALABRA} | {"mil", "millon", "millones", "y"}
@@ -344,20 +663,172 @@ def tipo_importe(p, ini):
     return max(cand)[1] if cand else None
 
 
-def fila_cuanto(lista, inicio, excluir=()):
-    """Primer importe literal de la parte que manda (el preámbulo cuenta cifras de contexto, no de la norma).
+# El importe es lo que está en juego si la frase o el título del artículo lo dicen; una cifra suelta (el 25 % del capital
+# que define quién controla una empresa, el 60 % de los votos, una multa) no lo es.
+_TITULO_DINERO = re.compile(
+    r"\b(?:cuant[ií]as?|importes?|financiaci[oó]n|dotaci[oó]n|cr[eé]ditos?|presupuest\w*|precios?|tarifas?|c[aá]nones|canon|"
+    r"retribuci\w+|remuneraci\w+|indemnizaci\w+|cuotas?|tipos?\s+(?:de\s+gravamen|impositivos?)|l[ií]mite\w*\s+de\s+gasto)\b", re.I)
+_DINERO_PEGADO = re.compile(
+    r"\b(?:importe|cuant[ií]a|dotaci[oó]n|cr[eé]dito|suplemento|presupuesto|coste|gasto|subvenci[oó]n|subvenciones|ayudas?|pr[eé]stamo|remuneraci[oó]n|retribuci[oó]n|indemnizaci[oó]n|contribuci[oó]n|"
+    r"aportaci[oó]n|aportar[aá]n?|precio|financiaci[oó]n|valor\s+estimado|cantidad)\b[^.;:]{0,140}$", re.I)
+_NO_EN_JUEGO = re.compile(r"\b(?:multas?|sanci(?:[oó]n|ones)|sancionar\w*|infracci(?:[oó]n|ones)|fianzas?|garant[ií]as?\s+(?:provisional|definitiva)|anticip\w+|sobre\s+(?:el|un)\s+importe|"
+                          r"subcontrat\w+|contrat(?:os?\s+menor|aci[oó]n)|superior(?:es)?\s+al?|super(?:ar|e)\w*|exced\w+|inferior(?:es)?\s+al?|capital\s+social|al\s+menos|como\s+m[ií]nimo|en\s+ning[uú]n\s+caso|auditor\w*|cuenta\s+justificativa)\b", re.I)
+
+
+# Un porcentaje solo dice «cuánto» si algo sube, baja, se descuenta o se grava en esa medida.
+_CAMBIO = re.compile(r"\b(?:revaloriz\w+|increment\w+|aument\w+|reduc\w+|rebaj\w+|descuento\w*|bonific\w+|deduc\w+|tipo\s+(?:de\s+(?:gravamen|inter[eé]s|cotizaci[oó]n)|impositivo|reducido|general)|"
+                     r"gravamen|inter[eé]s|subir[aá]n?|actualiz\w+)\b", re.I)
+_TITULO_CUANTIA = re.compile(r"\b(?:cuant[ií]as?|importes?|tipos?\s+(?:de\s+gravamen|impositivos?))\b", re.I)
+# La norma entera va de dinero, según su título; en las demás, un importe suelto es un detalle.
+_NORMA_DE_DINERO = re.compile(
+    r"\b(?:subvenci\w+|ayudas?|becas?|cr[eé]ditos?\s+extraordinari\w+|suplementos?\s+de\s+cr[eé]dito|operaciones\s+de\s+cr[eé]dito|presupuest\w+|precios?|tarifas?|retribu\w+|remunera\w+|pr[eé]stamos?|avales|aportaci\w+|"
+    r"dotaci\w+|importes?|cuant[ií]as?|tasas?|c[aá]non|canon|peajes?|arancel|indemnizaci\w+|endeudamiento|premios?)\b", re.I)
+MAX_UNIDADES_BREVE = 12  # una norma con pocos artículos: el importe que menciona es el suyo
+
+
+_PALABRA_IMPORTE = r"(?:importe|precio|cuant[ií]a|dotaci[oó]n|cantidad|presupuesto|cr[eé]ditos?|financiaci[oó]n|coste)"
+_DICE_TOTAL = re.compile(rf"\b{_PALABRA_IMPORTE}\s+(?:\w+\s+)?(?:total|global|m[aá]xim[oa])\b[^.;:]{{0,140}}$|\btotal\s+(?:de|asciende\s+a)?\s*$", re.I)
+_VERBO_IMPORTE = re.compile(r"\b(?:asciend\w+|ascender\w*|aportar[aá]n?|percibir[aá]n?|abonar[aá]n?|destinar[aá]n?|compromete\w*)\b", re.I)
+_ESTADO_DE_GASTOS = re.compile(r"\bestados? de gastos\b|\bse aprueban cr[eé]ditos\b", re.I)
+_TITULO_PRESUPUESTOS = re.compile(r"^(?!.*\b(?:cr[eé]dito|modific)).*\bpresupuestos? (?:general\w*|de la comunidad)", re.I)
+
+
+def _valor(p, par):
+    """Euros de un importe en cifras («2,1 millones de euros») o en letra seguido de las cifras («diez mil euros
+    (10.000 €)»); None si no se puede saber."""
+    m = re.match(_NUM, p[par[0]:par[1]]) or re.match(rf"\s*\(\s*({_NUM})", p[par[1]:])
+    if not m:
+        letra = [n for n in resumir.numeros_con_letra(p[par[0]:par[1]]) if re.fullmatch(r"\d+", str(n))]
+        return float(letra[0]) if len(letra) == 1 else None
+    cifras = re.sub(r"\.(?=\d{1,2}$)", ",", m.group(m.lastindex or 0))  # «1.5 millones»: punto decimal, no de miles
+    v = float(re.sub(r"[^\d,]", "", cifras).replace(",", "."))
+    resto = p[par[0] + m.end():par[1]].lower() if not m.lastindex else ""
+    return v * (1e6 if re.match(r"\s*mill", resto) else 1e3 if re.match(r"\s*mil", resto) else 1)
+
+
+def fila_cuanto(lista, inicio, excluir=(), que=None, principal=None, titulo=None, citados=()):
+    """El importe de lo que decide la norma, solo si hay indicios de que lo es; si no, None. Por orden:
+
+    0. en una ley de presupuestos, el mayor estado de gastos;
+    1. el que está en la propia cita de «Qué»;
+    2. el del artículo que trata de lo que anuncia el título (`principal`), en una frase que también hable de ello (si es
+       un porcentaje, que diga que algo sube, baja, se descuenta o se grava; si hay varios importes, el que los resume);
+    3. si la norma va de dinero según su título, o es breve: el importe de la frase o del artículo que dice que lo es
+       (cuantía, crédito, precio…), siempre que sea el total y no uno de varios.
 
     `excluir`: índices (0-based) de párrafos que no cuentan (convenios modelo)."""
-    for i in range(inicio, len(lista)):
-        imp = importes(lista[i]) if i not in excluir else None
-        if imp:
-            ini, fin = imp[0]
-            r = fila(lista, i, ini, importe=lista[i][ini:fin])
-            if r:
-                if t := tipo_importe(lista[i], ini):
-                    r["tipo_importe"] = t
+    def hacer(i, par):
+        importe = lista[i][par[0]:par[1]]
+        r = fila(lista, i, par[0], importe=importe)
+        if not r or importe not in r["cita"]:  # frase larga o importe en letra: la cita se alarga para que quepa entero
+            r = fila(lista, i, par[0], cap=CAP_CITA * 3 // 2, importe=importe)
+        if r and (t := tipo_importe(lista[i], par[0])):
+            r["tipo_importe"] = t
+        return r if r and r["importe"] in r["cita"] else None
+
+    def es_porcentaje(i, par):
+        return bool(_UNIDAD_PORCENTAJE.search(lista[i][par[0]:par[1]]))
+
+    propias = unidades(lista, inicio, citados)
+    if _TITULO_PRESUPUESTOS.search(titulo or ""):
+        # Una ley de presupuestos aprueba varios estados de gastos (el del Gobierno, el del Parlamento…): el mayor
+        mayores = [(v, -j, par) for _, _, dentro in propias for j in dentro if j not in citados and _ESTADO_DE_GASTOS.search(lista[j])
+                   for par in importes(lista[j]) if not es_porcentaje(j, par) and (v := _valor(lista[j], par))]
+        if mayores:
+            _, j, par = max(mayores)
+            return hacer(-j, par)
+    if que:
+        i = que["parrafo"] - 1
+        a = lista[i].find(que["cita"])
+        for par in importes(lista[i]) if i not in excluir and a >= 0 else ():
+            entero = par[1] <= a + len(que["cita"]) or (que["truncada"] and par[0] < a + len(que["cita"]))
+            if (a <= par[0] and entero and not _NO_EN_JUEGO.search(que["cita"])
+                    and (not es_porcentaje(i, par) or _CAMBIO.search(que["cita"]) or _TITULO_CUANTIA.search(que["cita"]))):
+                if r := hacer(i, par):
+                    return r
+    materia = materia_del_titulo(titulo)
+    candidatos, valores = [], []
+    for i in principal[2] if principal else ():
+        if i in excluir or i in citados or i < inicio:
+            continue
+        for par in importes(lista[i]):
+            frase, _ = cita_en(lista[i], par[0])
+            if not es_porcentaje(i, par) and not _NO_EN_JUEGO.search(frase):
+                valores.append((_valor(lista[i], par), i))
+            if (afinidad(materia, frase) >= MIN_AFINIDAD and not _NO_EN_JUEGO.search(frase)
+                    and (not es_porcentaje(i, par) or _CAMBIO.search(frase))):
+                candidatos.append((i, par, _valor(lista[i], par), bool(_DICE_TOTAL.search(lista[i][:par[0]]))))
+    if candidatos:
+        i, par, *_ = candidatos[0]
+        if not es_porcentaje(i, par):
+            euros = [c for c in candidatos if not es_porcentaje(c[0], c[1])]
+            i, par = _el_que_resume(lista, euros, valores, False) or (None, None)
+        if par and (r := hacer(i, par)):
+            return r
+    breve = len(propias) <= MAX_UNIDADES_BREVE
+    if titulo and not breve and not _NORMA_DE_DINERO.search(titulo):
+        return None
+    dinero_en_titulo = not titulo or bool(_NORMA_DE_DINERO.search(titulo))
+    ayuda = bool(re.search(r"subvenci|ayuda|pr[eé]stamo|beca", titulo or "", re.I))
+    # En una ayuda, primero el artículo titulado «Cuantía», «Financiación»…: antes de él solo hay topes de gastos
+    if ayuda:
+        propias = sorted(propias, key=lambda u: not _TITULO_DINERO.search(u[1]))
+    for porcentajes in (False, True):
+        primero = None
+        for _, nombre, dentro in propias:
+            if porcentajes and not _TITULO_CUANTIA.search(nombre):
+                continue
+            candidatos, valores = [], []  # valores: (euros, párrafo) de todos los importes del artículo
+            for n, j in enumerate(dentro):
+                if j in excluir or (j in citados and not (breve and dinero_en_titulo)):  # al modificar una ayuda, la cifra nueva va entre comillas
+                    continue
+                for par in importes(lista[j]):
+                    frase = cita_en(lista[j], par[0])[0]
+                    if es_porcentaje(j, par) != porcentajes or _NO_EN_JUEGO.search(frase) or (porcentajes and not _CAMBIO.search(frase)):
+                        continue
+                    valor = _valor(lista[j], par)
+                    valores.append((valor, j))
+                    antes = lista[j][:par[0]]
+                    if ((_DINERO_PEGADO.search(antes) or (n == 0 and _TITULO_DINERO.search(nombre)))
+                            and (porcentajes or _VERBO_PRINCIPAL.search(frase) or _VERBO_IMPORTE.search(frase))):
+                        candidatos.append((j, par, valor, bool(_DICE_TOTAL.search(antes))))
+            elegido = _el_que_resume(lista, candidatos, valores, porcentajes)
+            if elegido and primero and _valor(lista[elegido[0]], elegido[1]) != _valor(lista[primero[0]], primero[1]):
+                return None  # dos artículos dan cada uno su importe: ninguno es «el» de la norma
+            if elegido and (ayuda or not titulo or _DICE_TOTAL.search(lista[elegido[0]][:elegido[1][0]])) and (r := hacer(*elegido)):
                 return r
+            if elegido:
+                primero = primero or elegido
+            elif candidatos:
+                return None  # el artículo da varios importes y ninguno resume la norma
+        if primero:
+            return hacer(*primero)
     return None
+
+
+_DESGLOSE = re.compile(r"\b(?:de\s+l[oa]s\s+(?:que|cuales)|distribu\w+|desglos\w+|correspond\w+|de\s+ellos|(?:mes|mensual\w*)\b.{0,40}\b(?:año|anual\w*))\b", re.I)
+
+
+# «El importe máximo de la subvención a la Asociación X será de…»: si hay más importes, es el de una sola entidad
+_PARA_UNO = re.compile(r"\b(?i:subvenci[oó]n|ayuda|aportaci[oó]n)\s+(?:a|al|para)\s+(?:la\s+|el\s+)?[A-ZÁÉÍÓÚ][^.;:]*$")
+
+
+def _el_que_resume(lista, candidatos, valores, porcentajes):
+    """De los importes de un artículo, el que dice cuánto en conjunto: el único, el que se llama total o máximo (si solo
+    hay uno así y es el mayor) o el primero si los demás son su desglose. None si son varios sueltos (uno por entidad)."""
+    if not candidatos:
+        return None
+    varios = len({v for v, _ in valores}) > 1
+    totales = [c for c in candidatos if c[3] and not (varios and _PARA_UNO.search(lista[c[0]][:c[1][0]]))]
+    mayor = max((v for v, _ in valores if v), default=0)
+    if totales and len({c[2] for c in totales}) == 1 and (totales[0][2] or 0) >= mayor:
+        return totales[0][:2]
+    j, par, valor, _ = candidatos[0]
+    otros = {(v, k) for v, k in valores if v != valor}
+    if porcentajes or not otros or (all(k == j for _, k in otros) and _DESGLOSE.search(lista[j][par[0]:])):
+        return j, par
+    suma = sum(v or 0 for v in {v for v, _ in otros})
+    return (j, par) if valor and abs(suma - valor) <= valor * 0.01 else None
 
 
 # ---------- Plazo ----------
@@ -418,15 +889,20 @@ def parrafos_modelo(lista):
 
 # ---------- Norma entera ----------
 
-def extraer(norma, texto):
-    """Las cinco filas de una norma (None si no hay evidencia) a partir de su texto oficial."""
+def extraer(norma, texto, titulo=None):
+    """Las cinco filas de una norma (None si no hay evidencia) a partir de su texto oficial.
+
+    `titulo`: el título oficial, para reconocer el artículo que trata de lo que anuncia la norma."""
     lista = resumir.parrafos(texto)
     inicio, formula = inicio_dispositivo(lista)
     a_quien = fila_a_quien(lista, inicio, norma)
     excluir = {a_quien["parrafo"]} if a_quien and "parrafo" in a_quien else set()
     cuando = fila_cuando(lista, inicio)
     ini_cp, modelo = inicio_cuanto_plazo(lista, inicio), parrafos_modelo(lista)
-    que = fila_que(lista, inicio, formula, excluir)
+    citados = parrafos_citados(lista)
+    ini_art = inicio_articulado(lista, inicio, formula)
+    principal = articulo_principal(lista, ini_art, titulo, citados) if titulo else None
+    que = fila_que(lista, inicio, formula, excluir, titulo, citados, principal)
     if a_quien and que and a_quien.get("parrafo") and a_quien["parrafo"] == que.get("parrafo"):
         # «A quién» repetía el párrafo de «Qué»: no dice nada nuevo (queda, si acaso, la clasificación ya hecha)
         a_quien = {"clasificado": a_quien["clasificado"]} if a_quien.get("clasificado") else None
@@ -434,7 +910,7 @@ def extraer(norma, texto):
         "que": que,
         "a_quien": a_quien,
         "cuando": cuando,
-        "cuanto": fila_cuanto(lista, ini_cp, modelo),
+        "cuanto": fila_cuanto(lista, max(ini_art, ini_cp), modelo, que, principal, titulo, citados),
         "plazo": fila_plazo(lista, ini_cp, cuando, modelo),
     }
 
@@ -458,7 +934,7 @@ def capa1(norma, texto):
     norma = norma or {}
     if len(texto or "") < MIN_TEXTO or norma.get("tribunal") or (norma.get("rango") or "").startswith("Corrección"):
         return None
-    filas = extraer(None, texto)  # sin norma: nada de «clasificado» (no es cita)
+    filas = extraer(None, texto, norma.get("titulo"))  # sin norma: nada de «clasificado» (no es cita)
     res = {k: {"cita": f["cita"], "parrafo": f["parrafo"], "truncada": f["truncada"],
                **({"importe": f["importe"], **({"tipo_importe": f["tipo_importe"]} if f.get("tipo_importe") else {})}
                   if k == "cuanto" and f.get("importe") and f["importe"] in f["cita"] else {})}  # trozo literal de la cita (si la cita recortada lo deja fuera, no se guarda)

@@ -153,8 +153,8 @@ def test_una_celda_de_tabla_con_un_porcentaje_no_es_una_cita():
     assert capa1.cita_en("80\u202f%", 0) == ("80\u202f%", False)
     texto = DECRETO.replace("El importe máximo asciende a cincuenta y nueve mil trescientos diez euros (59.310,00 €), con cargo al presupuesto.",
                             "80\u202f%")
-    assert capa1.extraer(None, texto)["cuanto"]["importe"] == "80\u202f%"
-    assert "cuanto" not in capa1.capa1({}, texto)  # cita de 4 caracteres: la fila no se publica
+    assert capa1.extraer(None, texto)["cuanto"] is None  # un porcentaje suelto no dice qué sube, baja o se paga
+    assert "cuanto" not in capa1.capa1({}, texto)
 
 
 def test_a_quien_que_repite_el_parrafo_de_que_se_descarta():
@@ -309,3 +309,149 @@ def test_tipo_importe_sin_falsos_positivos():
     assert _tipo("El total de beneficiarios es 50 y la ayuda de 1.000 euros.") is None
     assert _tipo("Se admite un máximo de 3 plazas con una ayuda de 1.000 euros.") is None
     assert _tipo("Subtotal de gastos: 1.000 euros.") is None
+
+
+# ---------- Qué y Cuánto: lo que decide la norma, no un párrafo secundario ----------
+
+# BOE-A-2026-26373, párrafos 41-48 tal como están en el BOE (el 46, recortado al final).
+PENSIONES_TITULO = ("Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras "
+                    "medidas urgentes en materia de Seguridad Social.")
+PENSIONES = "\n".join([
+    "DISPONGO:",
+    "Artículo 1. Límite de la cuantía inicial de las pensiones públicas.",
+    "Desde el 1 de enero de 2027 y hasta la aprobación de la correspondiente Ley de Presupuestos Generales del Estado, el "
+    "límite máximo para la percepción de las pensiones públicas del sistema de la Seguridad Social y de Clases Pasivas del "
+    "Estado causadas en 2027 será de 3.481,00 euros mensuales o 48.734,00 euros anuales.",
+    "Artículo 2. Revalorización de las pensiones y de otras prestaciones públicas.",
+    "Desde el 1 de enero de 2027 y hasta la aprobación de la correspondiente Ley de Presupuestos Generales del Estado, se "
+    "aplicarán las siguientes normas para la revalorización de las pensiones y de otras prestaciones públicas:",
+    "1. Las pensiones abonadas por el sistema de la Seguridad Social, en su modalidad contributiva, así como las pensiones "
+    "ordinarias y extraordinarias del Régimen de Clases Pasivas del Estado se revalorizarán en 2027 con carácter general el "
+    "3,5 por ciento respecto del importe que tuvieran a 31 de diciembre de 2026.",
+    "2. El complemento de pensiones contributivas del sistema de la Seguridad Social y de las pensiones de Clases Pasivas del "
+    "Estado para la reducción de la brecha de género tendrá para 2027 un importe de 38,20 euros mensuales.",
+])
+
+
+def _filas(titulo, *parrafos):
+    return capa1.extraer(None, "\n".join(parrafos), titulo)
+
+
+def test_pensiones_que_y_cuanto_son_la_revalorizacion_y_no_el_limite():
+    f = _filas(PENSIONES_TITULO, PENSIONES)
+    assert "se revalorizarán en 2027 con carácter general el 3,5 por ciento" in f["que"]["cita"]
+    assert f["cuanto"]["importe"] == "3,5 por ciento" and f["cuanto"]["parrafo"] == f["que"]["parrafo"] == 6
+    assert all(capa1.cita_literal(PENSIONES, f[k]) for k in ("que", "cuanto"))
+
+
+def test_un_credito_accesorio_no_desplaza_a_la_medida_del_titulo():
+    # Como BOE-A-2026-24119: «Concesión de…» es un acto, pero el título habla de retribuciones.
+    f = _filas("Real Decreto-ley 1/2027, de 1 de enero, por el que se aprueban medidas en materia de retribuciones del personal "
+               "al servicio del sector público.",
+               "DISPONGO:",
+               "Artículo 1. Incremento retributivo del personal al servicio del sector público.",
+               "En 2027, las retribuciones del personal al servicio del sector público tendrán un incremento del 4,5 por ciento.",
+               "Artículo 2. Concesión de un crédito extraordinario en el Presupuesto del Ministerio de Hacienda.",
+               "Para los gastos del personal del sector público se concede un crédito extraordinario de 4.000.000 euros.")
+    assert f["que"]["parrafo"] == 3 and f["cuanto"]["importe"] == "4,5 por ciento"
+
+
+def test_que_no_acaba_en_dos_puntos():
+    f = _filas("Ley 1/2027, de 1 de enero, del paisaje.",
+               "Artículo 1. Objeto.",
+               "La presente ley tiene por objeto:",
+               "a) Establecer el régimen jurídico de la protección, la gestión y la ordenación del paisaje.",
+               "Artículo 2. Definiciones.",
+               "A efectos de esta ley se entiende por paisaje cualquier parte del territorio.")
+    assert f["que"]["parrafo"] == 3 and f["que"]["cita"].startswith("Establecer el régimen jurídico")
+
+
+def test_que_no_es_el_objeto_de_otra_cosa_que_regula_la_norma():
+    f = _filas("Ley 1/2027, de 1 de enero, de Cooperativas.",
+               "Artículo 1. Objeto.",
+               "Esta ley tiene por objeto la regulación de las sociedades cooperativas de la comunidad autónoma.",
+               "Artículo 2. Registro.",
+               "El Registro de Cooperativas tiene por objeto la inscripción de las cooperativas y de sus actos.")
+    assert f["que"]["parrafo"] == 2
+
+
+def test_que_no_sale_del_texto_entre_comillas_de_la_norma_modificada():
+    f = _filas("Real Decreto 1/2027, de 1 de enero, por el que se modifica el Reglamento General de Costas.",
+               "Artículo único. Modificación del Reglamento General de Costas, aprobado por el Real Decreto 876/2014.",
+               "El artículo 5 queda redactado como sigue:",
+               "«Artículo 5. Objeto.",
+               "Este reglamento tiene por objeto fijar las distancias mínimas de las edificaciones en la costa.»")
+    assert f["que"]["cita"].startswith("Modificación del Reglamento General de Costas")
+
+
+def test_cuanto_sin_indicio_de_ser_lo_que_decide_la_norma_no_sale():
+    # Una multa y un porcentaje de detalle en una ley que no va de dinero.
+    articulos = [p for k in range(3, 18) for p in (f"Artículo {k}. Organización {k}.", "El consejo se reunirá cuando lo pida su presidencia.")]
+    f = _filas("Ley 1/2027, de 1 de enero, de atención farmacéutica.",
+               "Artículo 1. Objeto.", "La presente ley tiene por objeto la regulación de la atención farmacéutica a la ciudadanía.",
+               "Artículo 2. Definiciones.", "Es cotitular quien posee un porcentaje no inferior al 25 % de la oficina de farmacia.",
+               *articulos, "Artículo 18. Sanciones.", "Las infracciones leves se sancionarán con una multa de 3.000 euros.")
+    assert f["cuanto"] is None
+
+
+AYUDA = "Real Decreto 1/2027, de 1 de enero, por el que se regula la concesión directa de subvenciones a dos fundaciones."
+OBJETO = ("Artículo 1. Objeto.", "Este real decreto tiene por objeto regular la concesión directa de subvenciones a dos fundaciones.")
+
+
+def test_cuanto_no_elige_el_importe_de_una_sola_entidad():
+    assert _filas(AYUDA, *OBJETO, "Artículo 2. Cuantía.",
+                  "a) La Fundación Uno percibirá una subvención por importe de 180.250 euros.",
+                  "b) La Fundación Dos percibirá una subvención por importe de 6.940 euros.")["cuanto"] is None
+
+
+def test_cuanto_elige_el_total_si_lo_hay():
+    f = _filas(AYUDA, *OBJETO, "Artículo 2. Gastos subvencionables.",
+               "Los costes indirectos no podrán superar el 15 % de la subvención ni ser superiores a 3.000 euros.",
+               "Artículo 3. Cuantía.",
+               "a) La Fundación Uno percibirá una subvención por importe de 180.250 euros.",
+               "b) La Fundación Dos percibirá una subvención por importe de 6.940 euros.",
+               "El importe total de las subvenciones asciende a 187.190 euros.")
+    assert f["cuanto"]["importe"] == "187.190 euros"
+
+
+def test_cuanto_en_presupuestos_es_el_mayor_estado_de_gastos():
+    f = _filas("Ley 1/2027, de 1 de enero, de Presupuestos Generales de la Comunidad de Ejemplo para el año 2027.",
+               "Artículo 1. De los créditos iniciales.",
+               "En el estado de gastos del presupuesto de la Asamblea se aprueban créditos por importe de 40.728.400 euros.",
+               "En el estado de gastos del presupuesto de la Administración se aprueban créditos por importe de 32.519.166.558 euros.")
+    assert f["cuanto"]["importe"] == "32.519.166.558 euros"
+
+
+
+def test_cuanto_no_es_un_tope_que_no_se_puede_superar():
+    assert _filas(AYUDA, *OBJETO, "Artículo 2. Cuantía.",
+                  "El importe de la ayuda no podrá superar los 20.000 euros por plan y anualidad.")["cuanto"] is None
+
+
+def test_valor_con_punto_decimal_y_de_miles():
+    def valor(p):
+        return capa1._valor(p, capa1.importes(p)[0])
+    assert valor("Son 1.5 millones de euros.") == valor("Son 1.500.000 euros.") == 1_500_000
+
+
+def test_que_no_se_queda_en_el_anuncio_de_la_lista():
+    f = _filas("Real Decreto 1/2027, de 1 de enero, por el que se modifica el Real Decreto 1008/2022, de 5 de diciembre.",
+               "Artículo único. Modificación del Real Decreto 1008/2022, de 5 de diciembre, sobre préstamos.",
+               "El Real Decreto 1008/2022, de 5 de diciembre, sobre préstamos, queda modificado del modo siguiente:",
+               "Uno. Se suprime el artículo 3.")
+    assert f["que"]["cita"].startswith("Modificación del Real Decreto 1008/2022")
+
+
+def test_importe_por_dia_no_se_corta():
+    p = "El salario mínimo queda fijado en 42,87 euros/día o 1.286 euros/mes."
+    assert [p[a:b] for a, b in capa1.importes(p)] == ["42,87 euros/día", "1.286 euros/mes"]
+
+
+def test_en_los_datos_ningun_que_acaba_en_dos_puntos():
+    from pathlib import Path
+    malas = []
+    for archivo in Path("datos/normas").glob("*.json"):
+        fila = (json.loads(archivo.read_text(encoding="utf-8")).get("capa1") or {}).get("que")
+        if fila and fila["cita"].rstrip().endswith(":"):
+            malas.append(archivo.stem)
+    assert malas == []
