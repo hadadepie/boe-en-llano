@@ -4,6 +4,7 @@ Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
 ## Hecho el 24/12/2026 (buscador con palabras corrientes y «Lo esencial» con «Qué» y «Cuánto»)
+- «Qué» de «Lo esencial» ya no se corta antes de decir la medida (`boe/capa1.py`, subido hasta `4dce1ae7`, falta la Action «Solo publicar»): 154 resoluciones de tabaco toman la frase del preámbulo, 19 cambian y 18 pierden «Qué» (10 de ellas el bloque; 2.713 → 2.703 fichas con bloque). «[…]» delante de citas que empiezan en minúscula. 741 pruebas en verde.
 - Buscador (subido hasta `cbfacc29`): equivalencias de palabras corrientes en `web/equivalencias.js`, escritas a mano y con aviso «También se ha buscado». Después, en local (`c017b554`): singular y plural, el año ordena sin quitar resultados, recuento anunciado con `aria-live` y fuera «0,5 por ciento».
 - «Lo esencial» (`a8a569e5`, textos en `00ff488b` y en `2e022633`): «Qué» y «Cuánto» recogen lo que decide la norma; el bloque sale con 2 filas si una es «Qué» (decisión de la autora, sustituye al mínimo de 3 del 15/12). Bloque de 1.790 a 2.713 normas, «Cuánto» de 1.306 a 343, 100 lo pierden, 22 tenían el «Cuándo» de otra norma. Suite: 736 pruebas en verde.
 - Revisión de 40 fichas que afectan a mucha gente: 19 claras, 19 flojas, 2 engañosas.
