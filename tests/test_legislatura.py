@@ -1,5 +1,6 @@
 """Pruebas de boe/legislatura.py. Sin red: índices reducidos con el texto real."""
 
+import json
 from datetime import date
 
 from boe import legislatura
@@ -60,6 +61,24 @@ def test_no_vuelve_a_recorrer_una_legislatura_cerrada(monkeypatch, tmp_path):
     (tmp_path / "congreso" / "legislatura_xv.json").write_text('{"consultado": "2026-11-22", "resumen": {}}', encoding="utf-8")
     monkeypatch.setattr(legislatura, "recorrer", lambda **k: (_ for _ in ()).throw(AssertionError("no debe recorrer")))
     assert legislatura.procesar(tmp_path, hoy=date(2026, 11, 29))["consultado"] == "2026-11-22"
+
+
+def test_la_cache_cerrada_recoge_los_acuerdos_posteriores_del_boe(monkeypatch, tmp_path):
+    (tmp_path / "congreso").mkdir()
+    (tmp_path / "normas").mkdir()
+    voto = {"rdl": "36/2026", "organo": "Pleno", "resultado": "derogado", "afavor": 1, "enContra": 2}
+    previo = {"consultado": "2026-11-24", "resumen": {},
+              "decretos_ley": [voto, {"rdl": "37/2026", "resultado": "sin votación publicada"}]}
+    (tmp_path / "congreso" / "legislatura_xv.json").write_text(json.dumps(previo), encoding="utf-8")
+    (tmp_path / "normas" / "A.json").write_text(json.dumps(
+        {"id": "A", "fecha_publicacion": "2026-11-28",
+         "titulo": "Acuerdo de convalidación del Real Decreto-ley 37/2026"}), encoding="utf-8")
+    monkeypatch.setattr(legislatura, "recorrer", lambda **k: (_ for _ in ()).throw(AssertionError("no debe recorrer")))
+    s = legislatura.procesar(tmp_path, hoy=date(2026, 12, 24))
+    assert s["decretos_ley"][0] == voto and s["decretos_ley"][1]["resultado"] == "convalidado"
+    assert (s["resumen"]["convalidado"], s["resumen"]["derogado"], s["resumen"]["sin votación publicada"]) == (1, 1, 0)
+    assert s["consultado"] == "2026-11-24"  # no se ha vuelto a consultar el Congreso
+    assert json.loads((tmp_path / "congreso" / "legislatura_xv.json").read_text(encoding="utf-8")) == s
 
 
 def test_empate_cuenta_como_derogado_y_se_marca():

@@ -124,14 +124,17 @@ def cifras(votaciones, numeros_conocidos, acuerdos=None):
                           "publicado_boe": a["fecha"], "id_boe": a["id"]})
         else:
             lista.append({"rdl": rdl, "resultado": "sin votación publicada"})
+    return resumir(lista), lista
+
+
+def resumir(lista):
     cuenta = lambda **f: sum(1 for x in lista if all(x.get(k) == val for k, val in f.items()))
-    resumen = {
+    return {
         "convalidado": cuenta(resultado="convalidado"), "derogado": cuenta(resultado="derogado"),
         "sin votación publicada": cuenta(resultado="sin votación publicada"),
         "pleno": cuenta(organo="Pleno"), "diputacion_permanente": cuenta(organo="Diputación Permanente"),
         "empates": cuenta(empate=True, resultado="derogado"),  # derogados por empate
     }
-    return resumen, lista
 
 
 def discrepancia(v, acuerdo):
@@ -159,6 +162,23 @@ def numeros_de_la_legislatura(votaciones, carpeta_datos=CARPETA_DATOS):
     return completos
 
 
+def aplicar_acuerdos(previo, carpeta_datos=CARPETA_DATOS):
+    """La caché de una legislatura cerrada, completada con los acuerdos que el BOE haya publicado después
+    (sin consultar el Congreso: las votaciones ya guardadas no se tocan)."""
+    acuerdos = acuerdos_boe(carpeta_datos)
+    lista = previo.get("decretos_ley") or []
+    guardados = {x["rdl"] for x in lista}
+    conocidos = numeros_de_la_legislatura(guardados, carpeta_datos)
+    ultimo = max(map(numero, guardados | (conocidos & set(acuerdos))), default=(0, 0))
+    cambian = {x["rdl"] for x in lista if x["resultado"] == "sin votación publicada" and x["rdl"] in acuerdos}
+    cambian |= {r for r in conocidos - guardados if numero(r) <= ultimo}  # sin huecos en la numeración
+    if not cambian:
+        return previo
+    lista = sorted([x for x in lista if x["rdl"] not in cambian] + cifras({}, cambian, acuerdos)[1],
+                   key=lambda x: numero(x["rdl"]))
+    return {**previo, "resumen": resumir(lista), "decretos_ley": lista}
+
+
 def procesar(carpeta_datos=CARPETA_DATOS, hoy=None, rehacer=False):
     hoy = hoy or date.today()
     archivo = Path(carpeta_datos) / "congreso" / f"legislatura_{LEGISLATURA.lower()}.json"
@@ -166,7 +186,10 @@ def procesar(carpeta_datos=CARPETA_DATOS, hoy=None, rehacer=False):
         previo = json.loads(archivo.read_text(encoding="utf-8"))
         # Si ya se consultó tras la disolución, el Pleno no puede haber votado nada más.
         if previo.get("consultado", "") > FIN_PLENO.isoformat():
-            return previo
+            salida = aplicar_acuerdos(previo, carpeta_datos)
+            if salida != previo:
+                _guardar(salida, archivo)
+            return salida
     votaciones, dias = recorrer(carpeta_datos=carpeta_datos, hoy=hoy)
     resumen, lista = cifras(votaciones, numeros_de_la_legislatura(votaciones, carpeta_datos), acuerdos_boe(carpeta_datos))
     salida = {
@@ -178,10 +201,13 @@ def procesar(carpeta_datos=CARPETA_DATOS, hoy=None, rehacer=False):
                  "resolución publicada en el BOE cuando la tenemos. Un empate no convalida el decreto-ley. Si el BOE "
                  "publica un resultado distinto del que registran los datos del Congreso, se toma el del BOE y se explica."),
     }
-    archivo = Path(carpeta_datos) / "congreso" / f"legislatura_{LEGISLATURA.lower()}.json"
+    _guardar(salida, archivo)
+    return salida
+
+
+def _guardar(salida, archivo):
     archivo.parent.mkdir(parents=True, exist_ok=True)
     archivo.write_text(json.dumps(salida, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    return salida
 
 
 def main():
