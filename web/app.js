@@ -1939,7 +1939,7 @@ function bloqueLecturaPorCapas(n) {
     el("dl", { clase: "capa1-filas" }, ...filas.map(([clave, etiqueta]) => {
       const f = c[clave];
       // Cuánto enseña solo el importe (trozo literal de la cita), como en la maqueta; las demás filas, la frase.
-      const literal = clave === "cuanto" && f.importe ? f.importe : `${f.cita}${f.truncada ? " […]" : ""}`;
+      const literal = clave === "cuanto" && f.importe ? f.importe : `${/^\p{Ll}/u.test(f.cita) ? "[…] " : ""}${f.cita}${f.truncada ? " […]" : ""}`;
       const tipo = clave === "cuanto" && f.importe ? ETIQUETA_IMPORTE[f.tipo_importe] : null;
       return el("div", { clase: "capa1-fila" },
         el("dt", { texto: etiqueta }),
