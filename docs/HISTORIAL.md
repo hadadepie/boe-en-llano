@@ -3,6 +3,10 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 24/12/2026 (decretos-ley: recuento según los acuerdos del BOE; «Cuándo» sin «:»)
+- Recuento de decretos-ley: `boe/legislatura.py` aplica los acuerdos de convalidación publicados en el BOE sobre la caché: 58 convalidados, 14 derogados y 5 sin votación. En local (`2eb13e78`), sin subir; `web/guia.html` tiene «58» a mano.
+- 12 «Cuándo» de la capa 1 ya no acaban en «:» (`c9bc23bd`, sin subir). Dos entradas en Correcciones. 743 pruebas en verde.
+
 ## Hecho el 24/12/2026 (buscador con palabras corrientes y «Lo esencial» con «Qué» y «Cuánto»)
 - «Qué» de «Lo esencial» ya no se corta antes de decir la medida (`boe/capa1.py`, subido hasta `4dce1ae7`, falta la Action «Solo publicar»): 154 resoluciones de tabaco toman la frase del preámbulo, 19 cambian y 18 pierden «Qué» (10 de ellas el bloque; 2.713 → 2.703 fichas con bloque). «[…]» delante de citas que empiezan en minúscula. 741 pruebas en verde.
 - Buscador (subido hasta `cbfacc29`): equivalencias de palabras corrientes en `web/equivalencias.js`, escritas a mano y con aviso «También se ha buscado». Después, en local (`c017b554`): singular y plural, el año ordena sin quitar resultados, recuento anunciado con `aria-live` y fuera «0,5 por ciento».
