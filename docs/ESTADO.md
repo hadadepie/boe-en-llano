@@ -88,6 +88,7 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 ### 0b · Orientación de la web (conversación del 24/12/2026, sin decidir)
 Objetivo de la autora: tener la base para saber qué normas se aplican, quién decide, a dónde va su dinero, qué hacen Cortes y tribunales y qué cambia respecto a lo anterior; ayudar a contrastar bulos. No logró explicar la web actual a otra persona. Sin IA y mantenible por una persona. **No hay pruebas de que la necesidad esté comprobada.**
 En local, sin versionar y sin publicar (servidor «maqueta», 8011, desde la raíz): `maquetas/portada-preguntas/` (portada de 5 preguntas; `comparar.html`, texto frente a dibujo), `maquetas/tema-vivienda/` (15 huecos; su LEEME), `maquetas/leyes-auto/` (rediseñada; copia en `leyes-auto-antes/`; examen nuevo 13/26/3 en `examen-2026-12-24/`). Informes: `exploracion_grafo/{competencia,necesidad,temas}-24-12.md`.
+Preferencia de la autora tras ver `comparar.html` (24/12): le gusta más con dibujo (su opinión; la prueba con otras personas sigue pendiente).
 Siguiente, en este orden:
 1. La autora enseña portada y `comparar.html` a 3-5 personas; criterio en `necesidad-24-12.md`. De eso sale si las puertas son preguntas y si los dibujos aportan.
 2. Portada: «¿Quién decide?» muestra las elecciones del 29/11 como futuras; «5 de 5 señales» no dice nada; «219 de 227» se lee como juicio.
