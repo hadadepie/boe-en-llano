@@ -94,7 +94,7 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 - **Subido (`c9bc23bd`, `2eb13e78`, 24/12)**: 12 «Cuándo» ya no acaban en «:»; recuento de decretos-ley 58 convalidados, 14 derogados y 5 sin votación (`boe/legislatura.py` aplica los acuerdos del BOE sobre la caché); dos entradas en Correcciones; 743 pruebas en verde.
 - **Publicado y comprobado** (correcciones, «43 de los 58», `informe.json` con 58). `web/guia.html` tiene «58» a mano y `tests/test_web.py` fallará con la próxima convalidación: hay que cambiarlo a la vez.
 - **Datos**: `python -m boe.importes_creditos` para `datos/presupuestos/creditos.json` (RDL 37, 38 y 40).
-- Fichas 5113, 7444 («0,1 %») y 6951 («Qué») corregidas en local (24/12). Con su entrada en Correcciones; falta subir. 6951 se queda sin «Lo esencial»; alternativa: «Qué» desde su art. 1.1.
+- Fichas 5113, 7444 («0,1 %») y 6951 («Qué») corregidas en local (24/12). Con su entrada en Correcciones; subido (`e9f14409`), publicado y comprobado. 6951 se queda sin «Lo esencial»; alternativa: «Qué» desde su art. 1.1.
 - BOE-A-2025-6597: «Cuánto» muestra «50 %», que es un objetivo de la Agenda 2030 (art. 1), no dinero.
 - Pendientes menores (24/12): BOE-A-2024-2774 arrastra media frase; BOE-A-2024-4143 «Cuándo» arrastra una frase de más.
 - `boe/competencias.py:100` (analizada, sin decidir): cualquier norma con un crédito, aunque sea secundario, sale como «A las administraciones» y «Organización interna»; exigir crédito o presupuesto en el título cambia 33 de 53.
