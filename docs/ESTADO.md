@@ -1,6 +1,6 @@
 # Estado del proyecto — El BOE en llano
 
-Última actualización: 24/12/2026 (subido hasta `f58f5fea`: «Cuándo» sin «:» y recuento de decretos-ley con 58 convalidados; publicado y comprobado); antes, 24/12/2026 (subido hasta `4dce1ae7`, «Qué» de «Lo esencial» sin cortes, ya publicado y comprobado); antes, 24/12/2026 (subido hasta `a57d7ba0` y publicado con «Solo publicar»: buscador con singular y plural, «Lo esencial» con «Qué» y «Cuánto», textos); antes, 19/12/2026 (Máximo/Total en Cuánto y explicado en la web, tabaco fuera de destacadas y aviso único en la ficha; todo subido, falta lanzar la Action); antes, 19/12/2026 (etiquetas Máximo/Total en Cuánto y frase de «¿Quién decidió?» con compartir, subidos en `dba565d3`…`a5a711fc`, falta lanzar la Action); antes, 19/12 (buscador por id y número, `0b423b5f`, y nivel de impacto «Reparte dinero a una entidad», `1bfdcf42`; ambos subidos, falta lanzar la Action); antes, 19/12 («Cuánto» sin tolerancia de monedas), 15/12/2026 (noche: capa 1 con «Cuándo» y «Cuánto» afinados, revisada y subida a GitHub, falta lanzar la Action; capa 1 revisada, identificador BOE en la ficha subido, falta lanzar la Action; lectura por capas decidida, prototipo y experimento A/B en HISTORIAL; informe de distancia hecho y lo suelto apartado en `old/`; glosario con 6 instituciones y enlaces oficiales, subido; 2.8 reorientada; grafo de instituciones y propuesta 2.8 en backlog; T9 infografías rehechas y subidas en `516f9b98`; el esquema «Quién elige» se rehizo después con iconos y color (`9a62c1a4`, `df1f0985`), falta verlo en el móvil real tras lanzar la Action; pasadas a HISTORIAL; T9 y T11 pasados a HISTORIAL; falta lanzar la Action de la web; T10 pasado a HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
+Última actualización: 24/12/2026 (noche: cuatro fichas de «Lo esencial» corregidas, subidas hasta `1ecdcbac`, publicadas y comprobadas; lo anterior, en HISTORIAL). Resumen corto para retomar el trabajo (personas o sesiones nuevas de Claude). Solo lo
 vivo. El resto, buscando por encabezado (`grep -n '^#' docs/…`): `docs/REFERENCIA.md` (web, datos, cadena, decisiones,
 rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `docs/BACKLOG.md` (propuestas; largo).
 
@@ -90,12 +90,9 @@ Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AA
 - Después: congelar alcance unas semanas, tabla mantener/pausar/recortar por área, enseñar la web a 2-3 personas y cerrar 4 puntos de neutralidad (`dinero.js:18` sin cita en la frase; cifras sin enlace en `como.html:130`, `guia.html:225` y `:419`; enfoque de las alertas T10).
 
 ### 1c · Pendientes del 24/12/2026 (buscador y «Lo esencial»)
-- **Subido hasta `a57d7ba0` el 24/12** (Action n.º 94 en verde; web comparada con la local). No cubre los avisos de lector de pantalla ni el móvil real.
-- **Subido (`c9bc23bd`, `2eb13e78`, 24/12)**: 12 «Cuándo» ya no acaban en «:»; recuento de decretos-ley 58 convalidados, 14 derogados y 5 sin votación (`boe/legislatura.py` aplica los acuerdos del BOE sobre la caché); dos entradas en Correcciones; 743 pruebas en verde.
-- **Publicado y comprobado** (correcciones, «43 de los 58», `informe.json` con 58). `web/guia.html` tiene «58» a mano y `tests/test_web.py` fallará con la próxima convalidación: hay que cambiarlo a la vez.
+- `web/guia.html` tiene «58» convalidados a mano y `tests/test_web.py` fallará con la próxima convalidación: hay que cambiarlo a la vez.
+- Sin comprobar: avisos de lector de pantalla y móvil real (buscador, «Lo esencial»).
 - **Datos**: `python -m boe.importes_creditos` para `datos/presupuestos/creditos.json` (RDL 37, 38 y 40).
-- Fichas 5113, 7444 («0,1 %») y 6951 («Qué») corregidas en local (24/12). Con su entrada en Correcciones; subido (`e9f14409`), publicado y comprobado. 6951 se queda sin «Lo esencial»; alternativa: «Qué» desde su art. 1.1.
-- BOE-A-2025-6597 («50 %», meta de la Agenda 2030): corregida (`7a6fcc39`) con su entrada en Correcciones; publicado y comprobado.
 - Pendientes menores (24/12): BOE-A-2024-2774 arrastra media frase; BOE-A-2024-4143 «Cuándo» arrastra una frase de más.
 - `boe/competencias.py:100` (analizada, sin decidir): cualquier norma con un crédito, aunque sea secundario, sale como «A las administraciones» y «Organización interna»; exigir crédito o presupuesto en el título cambia 33 de 53.
 - Maqueta «Quién decide» (`maquetas/leyes-auto`, con `quien.html`, sin versionar): irá en una sesión propia; ver su LEEME, «Para retomar».

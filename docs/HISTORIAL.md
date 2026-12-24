@@ -3,6 +3,11 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 24/12/2026
+
+- «Cuándo» sin «:» en 12 fichas y recuento de decretos-ley con 58 convalidados (`c9bc23bd`, `2eb13e78`); buscador y «Qué»/«Cuánto» de «Lo esencial» (hasta `a57d7ba0` y `4dce1ae7`).
+- Capa 1, cuatro fichas: fuera el «0,1 %» de una disposición (BOE-A-2025-5113 y 7444), el «Qué» que era el objeto de un programa (6951, se queda sin «Lo esencial»; se descartó tomarlo de su art. 1.1) y el «50 %» meta de la Agenda 2030 (6597). Con sus entradas en Correcciones; 746 pruebas; publicado y comprobado (`792aeab3`, `7a6fcc39`, Action n.º 97 y 98).
+
 ## Hecho el 24/12/2026 (decretos-ley: recuento según los acuerdos del BOE; «Cuándo» sin «:»)
 - Recuento de decretos-ley: `boe/legislatura.py` aplica los acuerdos de convalidación publicados en el BOE sobre la caché: 58 convalidados, 14 derogados y 5 sin votación. En local (`2eb13e78`), sin subir; `web/guia.html` tiene «58» a mano.
 - 12 «Cuándo» de la capa 1 ya no acaban en «:» (`c9bc23bd`, sin subir). Dos entradas en Correcciones. 743 pruebas en verde.
