@@ -14,6 +14,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 WEB = RAIZ / "web"
 sys.path.insert(0, str(RAIZ / "herramientas"))
 import versionar  # noqa: E402
+from boe import capa1  # noqa: E402
 
 PAGINAS = sorted(WEB.glob("*.html"))
 REDIRECCION = "vistazo.html"  # «En un vistazo», retirada: sin cabecera ni contenido, solo lleva a otra página
@@ -1123,9 +1124,10 @@ def test_las_entradas_del_glosario_con_enlace_usan_https_y_dominios_permitidos()
         assert m.group(1).split("/")[2] in glosario, clave
 
 
-def test_la_ficha_pinta_la_lectura_por_capas_solo_con_tres_filas_y_marcada_como_reglas():
+def test_la_ficha_pinta_la_lectura_por_capas_con_el_mismo_minimo_que_los_datos_y_marcada_como_reglas():
     js = (WEB / "app.js").read_text(encoding="utf-8")
-    assert "const MIN_FILAS_CAPA1 = 3;" in js  # la misma regla que boe.capa1.MIN_FILAS
+    assert f"const MIN_FILAS_CAPA1 = {capa1.MIN_FILAS};" in js  # la misma regla que boe.capa1.se_publica
+    assert f"const MIN_FILAS_CAPA1_CON_QUE = {capa1.MIN_FILAS_CON_QUE};" in js
     assert "Extraído del texto por reglas, no por IA" in js
     assert 'const ETIQUETA_IMPORTE = { maximo: "Máximo:", total: "Total:" };' in js  # tipo_importe de Cuánto
     assert not re.search(r"innerHTML[^\n]*capa1|capa1[^\n]*innerHTML", js)
@@ -1191,7 +1193,9 @@ console.log(vm.runInContext(`
     contenida: caso(bloque("ESTA orden tiene por objeto regular  las ayudas al alquiler y fijar sus bases:")),
     corta: caso(bloque("Esta orden tiene por objeto regular las ayudas")),
     distinta: caso(bloque("Se convocan las becas del curso.")),
-    sin_bloque: caso({ que: { cita: objeto, parrafo: 1 }, cuando: fila }),
+    sin_bloque: caso({ que: { cita: objeto, parrafo: 1 } }),
+    filas: [["que"], ["que", "cuando"], ["cuando", "plazo"], ["cuando", "cuanto", "plazo"]]
+      .map((claves) => (filasCapa1({ capa1: Object.fromEntries(claves.map((k) => [k, fila])) }) || []).length),
   });
 `, contexto));
 """
@@ -1205,6 +1209,7 @@ def test_que_es_no_repite_la_frase_que_ya_ensena_lo_esencial():
     cambia = "Cambia 2 artículos de 1 norma."
     assert d["contenida"]["respuesta"].strip() == f"Orden (Ministerio). {cambia}"
     assert cambia not in d["contenida"]["detalle"]
+    assert d["filas"] == [0, 2, 0, 3]  # dos filas bastan si una es «Qué»; si no, tres
     for caso in ("corta", "distinta", "sin_bloque"):
         assert "Según la propia norma:" in d[caso]["respuesta"], caso
         assert "regular las ayudas al alquiler" in d[caso]["respuesta"], caso

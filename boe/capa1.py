@@ -4,7 +4,7 @@ Cada fila es una CITA LITERAL del texto oficial (un trozo de un párrafo, nunca 
 párrafo (1-based, el de `boe.resumir.parrafos`). Si no hay evidencia, la fila queda vacía (None). Nada se inventa.
 
 `extraer(norma, texto)` da las cinco filas; `capa1(norma, texto)` es lo que se guarda en datos/normas/<id>.json
-(campo «capa1») y publica la ficha: solo las filas con cita, y solo si hay al menos MIN_FILAS. No descarga
+(campo «capa1») y publica la ficha: solo las filas con cita, y solo si se cumple `se_publica`. No descarga
 nada ni ejecuta ningún modelo. El prototipo de cobertura está en herramientas/prototipo_capa1.py.
 """
 
@@ -15,7 +15,8 @@ from boe import resumir
 
 MIN_TEXTO = 1500        # por debajo, «sin texto suficiente»: no se intenta
 MIN_CITA = 15           # una «cita» más corta (la celda «80 %» de una tabla) no dice nada
-MIN_FILAS = 3           # filas con cita literal para publicar el bloque
+MIN_FILAS = 3           # filas con cita literal para publicar el bloque…
+MIN_FILAS_CON_QUE = 2   # …o estas, si una es «Qué» (misma regla en web/app.js)
 CAP_CITA = 320          # una cita más larga se recorta (siempre un trozo literal del párrafo)
 FILAS = ["que", "a_quien", "cuando", "cuanto", "plazo"]
 ETIQUETAS = {"que": "Qué", "a_quien": "A quién", "cuando": "Cuándo", "cuanto": "Cuánto", "plazo": "Plazo"}
@@ -38,7 +39,7 @@ _ENCABEZADO = re.compile(
     r"^(Art[ií]culo|Disposici[oó]n|T[IÍ]TULO|CAP[IÍ]TULO|SECCI[OÓ]N|ANEXO|Primero|Segundo|Tercero|Cuarto|"
     r"Quinto|Sexto|S[eé]ptimo|Octavo|Noveno|D[eé]cimo|[UÚ]nico)\b", re.I)
 _VERBO = re.compile(r"\b(se|ser[aá]n?|podr[aá]n?|deber[aá]n?|queda|quedan|es|son)\b", re.I)
-_FIRMA = re.compile(r"^(En )?[A-ZÁÉÍÓÚÑ][\wáéíóúñ ]+, (a )?\d{1,2} de [a-záéíóú]+ de \d{4}")
+_FIRMA = re.compile(r"^(En\s)?[A-ZÁÉÍÓÚÑ][\wáéíóúñ\s]+,\s(a\s)?\d{1,2}\sde\s[a-záéíóú]+\sde\s\d{4}")
 
 
 def es_encabezado(p):
@@ -304,7 +305,7 @@ _DEFINICION = re.compile(r"^\W*(?:\w\)\s*)?(?:A\s+(?:los\s+)?efectos\s+de\b.{0,1
 # Coletilla que solo anuncia la lista o el texto que sigue: se corta (la cita sigue siendo literal y lleva «[…]»).
 _COLETILLA = re.compile(
     r",?\s+(?:(?:que\s+est[aá]n?\s+|(?<!est[aá]n )(?<!est[aá] ))(?:integrad|compuest|formad)[oa]s?\s+por|que\s+(?:est[aá]n?|quedan?|se)\s+(?:integrad|compuest|formad|estructura|compone|recoge|incluye|indica|detalla|relaciona|transcribe|inserta|concreta|expres)[^,.;:]{0,60}|"
-    r"(?:(?:y|que|quedando)\s+)?(?:queda(?:n|ndo)?\s+)?(?:redactad[oa]s?\s+)?(?:en\s+los\s+(?:siguientes\s+t[eé]rminos|t[eé]rminos\s+(?:siguientes|que\s+[^,.;:]{3,50}))|"
+    r"(?:(?:y|que)\s+(?:queda(?:n|ndo)?\s+)?(?:redactad[oa]s?\s+)?|quedando\s+(?:redactad[oa]s?\s+)?)?(?:en\s+los\s+(?:siguientes\s+t[eé]rminos|t[eé]rminos\s+(?:siguientes|que\s+[^,.;:]{3,50}))|"
     r"(?:de|en)\s+la\s+(?:siguiente\s+(?:forma|manera)|(?:forma|manera)\s+siguiente)|como\s+sigue|del\s+siguiente\s+modo|"
     r"con\s+(?:el\s+siguiente\s+(?:contenido|texto|tenor(?:\s+literal)?)|la\s+siguiente\s+redacci[oó]n|arreglo\s+a\s+[^,.;:]{3,60}siguientes[^,.;:]{0,30}|las\s+siguientes\s+[^,.;:]{3,40})))\s*:$", re.I)
 _OTRA_NORMA = re.compile(r"\bdel?\s+(?:la\s+|el\s+)?(?:Ley|Real\s+Decreto|Decreto|Orden|Reglamento|C[oó]digo|Estatuto|texto\s+refundido)\b")
@@ -338,7 +339,7 @@ def _fila_sin_dos_puntos(lista, i, pos=0, cortar=False):
 
 def _contenido(lista, i, citados, excluir=()):
     p = lista[i]
-    return (i not in citados and i + 1 not in excluir and es_sustancial(p) and not _subtitulo(lista, i) and titulo_de_unidad(p) is None
+    return (i not in citados and i + 1 not in excluir and es_sustancial(p) and not _FIRMA.match(p) and not _subtitulo(lista, i) and titulo_de_unidad(p) is None
             and not _DEFINICION.search(p) and not _AMBITO.search(p) and not _VERBAL_VIGOR.search(p) and not _RETOQUE.match(_ETIQUETA.sub("", p)))
 
 
@@ -573,11 +574,12 @@ def sujeto_propio(prefijo, verbo):
     return bool(_SOLO_VIGOR.match(verbo) and _PROPIA_DESNUDA.search(prefijo))
 
 
-def fila_cuando(lista, inicio):
-    """Primer párrafo de la parte que manda donde la propia norma dice cuándo entra en vigor / surte efectos."""
+def fila_cuando(lista, inicio, citados=()):
+    """Primer párrafo de la parte que manda donde la propia norma dice cuándo entra en vigor / surte efectos
+    (no el texto citado de la norma que modifica: `citados`)."""
     for i in range(inicio, len(lista)):
         p = lista[i]
-        if len(p) < resumir.MIN_PARRAFO_VIGENCIA or p.startswith("«"):
+        if len(p) < resumir.MIN_PARRAFO_VIGENCIA or p.startswith("«") or i in citados:
             continue
         if not (resumir._VIGOR.search(p) or _VERBAL_VIGOR.search(p)):
             continue
@@ -897,12 +899,15 @@ def extraer(norma, texto, titulo=None):
     inicio, formula = inicio_dispositivo(lista)
     a_quien = fila_a_quien(lista, inicio, norma)
     excluir = {a_quien["parrafo"]} if a_quien and "parrafo" in a_quien else set()
-    cuando = fila_cuando(lista, inicio)
-    ini_cp, modelo = inicio_cuanto_plazo(lista, inicio), parrafos_modelo(lista)
     citados = parrafos_citados(lista)
+    cuando = fila_cuando(lista, inicio, citados)
+    vigor_ajeno = {i for i in citados if _VERBAL_VIGOR.search(lista[i])}  # la entrada en vigor de otra norma tampoco es un plazo
+    ini_cp, modelo = inicio_cuanto_plazo(lista, inicio), parrafos_modelo(lista)
     ini_art = inicio_articulado(lista, inicio, formula)
     principal = articulo_principal(lista, ini_art, titulo, citados) if titulo else None
     que = fila_que(lista, inicio, formula, excluir, titulo, citados, principal)
+    if que and re.sub("[ºª]", "", que["cita"]).isupper():
+        que = None  # el título repetido en mayúsculas al empezar el texto (acuerdos internacionales) no añade nada
     if a_quien and que and a_quien.get("parrafo") and a_quien["parrafo"] == que.get("parrafo"):
         # «A quién» repetía el párrafo de «Qué»: no dice nada nuevo (queda, si acaso, la clasificación ya hecha)
         a_quien = {"clasificado": a_quien["clasificado"]} if a_quien.get("clasificado") else None
@@ -911,7 +916,7 @@ def extraer(norma, texto, titulo=None):
         "a_quien": a_quien,
         "cuando": cuando,
         "cuanto": fila_cuanto(lista, max(ini_art, ini_cp), modelo, que, principal, titulo, citados),
-        "plazo": fila_plazo(lista, ini_cp, cuando, modelo),
+        "plazo": fila_plazo(lista, ini_cp, cuando, modelo | vigor_ajeno),
     }
 
 
@@ -926,11 +931,16 @@ def cita_literal(texto, f):
 
 # ---------- Lo que se guarda y se publica ----------
 
+def se_publica(filas):
+    """¿Bastan estas filas con cita para el bloque? Dos si una es «Qué» (se sabe qué hace la norma); si no, tres."""
+    return len(filas) >= (MIN_FILAS_CON_QUE if "que" in filas else MIN_FILAS)
+
+
 def capa1(norma, texto):
     """Campo «capa1» de una norma: {fila: {"cita", "parrafo", "truncada"}} (Cuánto, además, el "importe" literal que
     muestra la ficha) solo con las filas que tienen cita,
     o None si no se publica: texto corto, sentencia o decisión de un tribunal, corrección de errores,
-    o menos de MIN_FILAS filas con cita literal. `A quién` cuenta solo si viene de un encabezado de ámbito."""
+    o sin filas suficientes (`se_publica`). `A quién` cuenta solo si viene de un encabezado de ámbito."""
     norma = norma or {}
     if len(texto or "") < MIN_TEXTO or norma.get("tribunal") or (norma.get("rango") or "").startswith("Corrección"):
         return None
@@ -939,4 +949,4 @@ def capa1(norma, texto):
                **({"importe": f["importe"], **({"tipo_importe": f["tipo_importe"]} if f.get("tipo_importe") else {})}
                   if k == "cuanto" and f.get("importe") and f["importe"] in f["cita"] else {})}  # trozo literal de la cita (si la cita recortada lo deja fuera, no se guarda)
            for k in FILAS if (f := filas.get(k)) and len(f.get("cita") or "") >= MIN_CITA}
-    return res if len(res) >= MIN_FILAS else None
+    return res if se_publica(res) else None

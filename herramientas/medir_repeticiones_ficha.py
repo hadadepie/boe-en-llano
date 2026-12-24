@@ -9,7 +9,7 @@ import glob
 import json
 import re
 
-MIN_FILAS_CAPA1 = 3   # web/app.js: con menos filas no se enseña «Lo esencial»
+MIN_FILAS_CAPA1 = 3   # web/app.js: sin «Qué», con menos filas no se enseña «Lo esencial»
 
 
 def espacios(t):

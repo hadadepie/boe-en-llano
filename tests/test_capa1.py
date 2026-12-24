@@ -1,4 +1,4 @@
-"""Pruebas de la lectura por capas, capa 1 «Lo esencial» (boe/capa1.py): la regla de las 3 filas con cita, qué normas
+"""Pruebas de la lectura por capas, capa 1 «Lo esencial» (boe/capa1.py): cuántas filas con cita hacen falta, qué normas
 se quedan sin bloque y que la cadena de datos la guarda y la exporta sin descargar nada."""
 
 import json
@@ -21,7 +21,7 @@ DECRETO = "\n".join([
     "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
 ])
 
-# Sin encabezado de ámbito ni importes ni plazos: solo Qué y Cuándo (2 filas).
+# Sin encabezado de ámbito ni importes ni plazos: solo Qué y Cuándo (2 filas), o solo Qué.
 DOS_FILAS = "\n".join([
     RELLENO,
     "Artículo único. Objeto.",
@@ -29,6 +29,8 @@ DOS_FILAS = "\n".join([
     "Disposición final única. Entrada en vigor.",
     "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
 ])
+
+UNA_FILA = "\n".join(DOS_FILAS.splitlines()[:-2])
 
 
 def test_con_tres_filas_o_mas_se_guarda_solo_lo_citado():
@@ -49,10 +51,21 @@ def test_cada_cita_es_un_trozo_literal_del_parrafo_que_dice():
         assert f.get("importe", "") in lista[f["parrafo"] - 1]  # el importe es un trozo literal del párrafo
 
 
-def test_con_menos_de_tres_filas_no_hay_bloque():
-    filas = capa1.extraer(None, DOS_FILAS)
-    assert sum(1 for f in filas.values() if f and f.get("cita")) == 2
-    assert capa1.capa1({}, DOS_FILAS) is None
+def test_con_dos_filas_hay_bloque_si_una_es_que():
+    assert set(capa1.capa1({}, DOS_FILAS)) == {"que", "cuando"}
+
+
+def test_con_una_sola_fila_no_hay_bloque_aunque_sea_que():
+    filas = capa1.extraer(None, UNA_FILA)
+    assert [k for k, f in filas.items() if f and f.get("cita")] == ["que"]
+    assert capa1.capa1({}, UNA_FILA) is None
+
+
+def test_sin_que_hacen_falta_tres_filas():
+    fila = {"cita": "Una cita literal cualquiera.", "parrafo": 1, "truncada": False}
+    assert not capa1.se_publica({"cuando": fila, "plazo": fila})
+    assert capa1.se_publica({"cuando": fila, "plazo": fila, "cuanto": fila})
+    assert capa1.se_publica({"que": fila, "plazo": fila})
 
 
 def test_a_quien_sin_encabezado_de_ambito_no_cuenta():
@@ -72,7 +85,7 @@ def test_texto_corto_sentencias_y_correcciones_se_quedan_sin_bloque():
 
 def test_derivados_de_texto_incluye_capa1_solo_si_se_publica():
     assert guardar.derivados_de_texto({"id": "X", "rango": "Real Decreto"}, DECRETO)["capa1"]["cuanto"]["parrafo"] == 7
-    assert "capa1" not in guardar.derivados_de_texto({"id": "X", "rango": "Real Decreto"}, DOS_FILAS)
+    assert "capa1" not in guardar.derivados_de_texto({"id": "X", "rango": "Real Decreto"}, UNA_FILA)
 
 
 def _xml(texto):
@@ -82,7 +95,7 @@ def _xml(texto):
 
 def test_completar_capa1_solo_lee_el_crudo_solo_toca_su_campo_y_no_descarga(tmp_path, monkeypatch):
     monkeypatch.setattr(descargar, "descargar_norma_xml", lambda *a, **k: (_ for _ in ()).throw(AssertionError("descarga")))
-    for i, texto in (("A", DECRETO), ("B", DOS_FILAS)):
+    for i, texto in (("A", DECRETO), ("B", UNA_FILA)):
         guardar.escribir_json(tmp_path / "normas" / f"BOE-A-2026-0000{i}.json",
                               {"id": f"BOE-A-2026-0000{i}", "rango": "Real Decreto", "tema": "Dinero"})
         (tmp_path / "crudo" / "normas").mkdir(parents=True, exist_ok=True)
@@ -98,7 +111,7 @@ def test_completar_capa1_solo_lee_el_crudo_solo_toca_su_campo_y_no_descarga(tmp_
 
     a["capa1"] = {"que": {"cita": "obsoleta", "parrafo": 1, "truncada": False}}
     guardar.escribir_json(tmp_path / "normas" / "BOE-A-2026-0000A.json", a)
-    (tmp_path / "crudo" / "normas" / "BOE-A-2026-0000A.xml").write_text(_xml(DOS_FILAS), encoding="utf-8")
+    (tmp_path / "crudo" / "normas" / "BOE-A-2026-0000A.xml").write_text(_xml(UNA_FILA), encoding="utf-8")
     assert guardar.completar_capa1(tmp_path) == 1  # ya no cumple las reglas: se quita
     assert "capa1" not in json.loads((tmp_path / "normas" / "BOE-A-2026-0000A.json").read_text(encoding="utf-8"))
 
@@ -123,7 +136,7 @@ def test_capa1_nunca_guarda_clasificado_de_a_quien():
 
 
 def test_completar_textos_oficiales_quita_capa1_si_ya_no_sale(tmp_path, monkeypatch):
-    monkeypatch.setattr(descargar, "descargar_norma_xml", lambda *a, **k: _xml(DOS_FILAS))
+    monkeypatch.setattr(descargar, "descargar_norma_xml", lambda *a, **k: _xml(UNA_FILA))
     ruta = tmp_path / "normas" / "BOE-A-2026-0000A.json"
     guardar.escribir_json(ruta, {"id": "BOE-A-2026-0000A", "rango": "Real Decreto",
                                  "capa1": {"que": {"cita": "obsoleta", "parrafo": 1, "truncada": False}}})
@@ -455,3 +468,39 @@ def test_en_los_datos_ningun_que_acaba_en_dos_puntos():
         if fila and fila["cita"].rstrip().endswith(":"):
             malas.append(archivo.stem)
     assert malas == []
+
+
+# ---------- Con dos filas se ven más «Qué» y «Cuándo»: que no sean una firma, un título ni la fecha de otra norma ----------
+
+def test_que_no_es_la_firma_aunque_lleve_espacios_duros():
+    f = _filas("Resolución de 21 de febrero de 2025, por la que se modifica la de 18 de marzo de 2022.",
+               "Esta Dirección General resuelve:",
+               "Madrid, 21 de febrero de\xa02025.–La Directora General de Transporte por Carretera y Ferrocarril.")
+    assert f["que"] is None
+
+
+def test_que_no_es_el_titulo_repetido_en_mayusculas():
+    for titulo in ("Acta de la IX Reunión de la Comisión Mixta Hispano-Hondureña de Cooperación",
+                   "Adenda N.º 3 al Acuerdo Administrativo entre el Gobierno del Reino de España y el PNUD"):
+        f = _filas(titulo + ".", titulo.upper(), "Las delegaciones se reunieron en Sevilla.")
+        assert f["que"] is None, titulo
+
+
+def test_que_conserva_el_verbo_al_quitar_como_sigue():
+    f = _filas("Reforma del artículo 130 del Reglamento de Les Corts Valencianes.",
+               "Artículo único.",
+               "El artículo 130 del Reglamento de Les Corts Valencianes queda redactado como sigue:",
+               "«Artículo 130. Los debates se ordenan por la Mesa.»")
+    assert f["que"]["cita"] == "El artículo 130 del Reglamento de Les Corts Valencianes queda redactado" and f["que"]["truncada"]
+
+
+def test_cuando_no_sale_del_texto_citado_de_la_norma_modificada():
+    # Como BOE-A-2025-998: la fecha entre comillas es la del real decreto que se modifica.
+    f = _filas("Real Decreto 34/2025, de 21 de enero, por el que se modifica el Real Decreto 1054/2022.",
+               "Artículo único. Modificación del Real Decreto 1054/2022, de 27 de diciembre.",
+               "La disposición final sexta queda redactada como sigue:",
+               "«Disposición final sexta. Entrada en vigor.",
+               "El presente real decreto entrará en vigor a partir del 1 de julio de 2023, con las salvedades que se indican.»",
+               "Disposición final única. Entrada en vigor.",
+               "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».")
+    assert f["cuando"]["parrafo"] == 6 and f["plazo"] is None

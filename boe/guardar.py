@@ -255,7 +255,7 @@ def derivados_de_texto(norma, texto):
     - "tribunal": si es una decisión de un tribunal sobre normas (`boe.tribunales`);
     - "creditos": si concede créditos extraordinarios o suplementos de crédito (`boe.presupuestos`);
     - "competencias": ¿a quién obliga? y ¿quién la aplica? (`boe.competencias`);
-    - "capa1": lectura por capas, «Lo esencial» con citas literales; solo si hay al menos 3 filas (`boe.capa1`).
+    - "capa1": lectura por capas, «Lo esencial» con citas literales; solo con 3 filas, o 2 si una es «Qué» (`boe.capa1`).
     """
     derivados = {"textos_oficiales": extractos.extractos_de_texto(texto)}
     tribunal = tribunales.clasificar(norma, texto)
