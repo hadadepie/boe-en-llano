@@ -103,5 +103,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban y se publican como anexo las orientaciones curriculares de las enseñanzas de «Lengua Española y Literatura» y de «Geografía e Historia de España», para los programas de educación en el exterior desarrollados en el marco de sistemas educativos extranjeros que conducen a la obtención de títulos españoles no",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta resolución entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 13,
+      "truncada": false
+    }
   }
 }

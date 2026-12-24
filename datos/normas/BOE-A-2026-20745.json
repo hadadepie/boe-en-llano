@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Pues bien, esta resolución tiene por objeto aprobar el mensaje de prohibición de participación de menores de edad previsto en el artículo 11.3 del Real Decreto 958/2020, de 3 de noviembre, así como el conjunto de mensajes obligatorios que estas comunicaciones deben incluir con el fin de advertir de los efectos dañinos",
+      "parrafo": 6,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Los contratos publicitarios suscritos con anterioridad a la publicación de la presente resolución podrán continuar ejecutándose durante un plazo de 3 meses desde dicha publicación sin necesidad de que las comunicaciones comerciales que se difundan se adapten a la presente resolución.",
+      "parrafo": 39,
+      "truncada": false
+    }
   }
 }

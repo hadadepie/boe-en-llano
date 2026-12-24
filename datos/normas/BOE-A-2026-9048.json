@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Para el ejercicio 2026 la base imponible del Impuesto sobre el Valor de la Producción de Energía Eléctrica estará constituida por el importe total que corresponda percibir al contribuyente por la producción e incorporación al sistema eléctrico de energía eléctrica, medida en barras de central, por cada instalación, en",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto foral legislativo de armonización tributaria entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra» con los efectos en él establecidos.",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

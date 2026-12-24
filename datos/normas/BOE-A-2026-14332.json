@@ -174,5 +174,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 933/2010, de 23 de julio, por el que se establecen los títulos de Técnico Deportivo en las disciplinas hípicas de salto, doma y concurso completo y Técnico Deportivo en las disciplinas hípicas de resistencia, orientación y turismo ecuestre, y se fijan sus enseñanzas mínimas y los",
+      "parrafo": 102,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 707,
+      "truncada": false
+    }
   }
 }

@@ -107,5 +107,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden EHA/3786/2008, de 29 de diciembre, por la que se aprueban el modelo 303 Impuesto sobre el Valor Añadido, Autoliquidación, y el modelo 308 Impuesto sobre el Valor Añadido, solicitud de devolución: Recargo de equivalencia, artículo 30 bis del Reglamento del IVA y sujetos pasivos ocasionales y se",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y se aplicará por primera vez a las autoliquidaciones del Impuesto sobre el Valor Añadido, modelo 303, correspondientes a los siguientes periodos de liquidación:",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

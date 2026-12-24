@@ -122,5 +122,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto regular las distinciones honoríficas Medalla de Oro de la Comunidad de Madrid, Gran Cruz de la Orden del Dos de Mayo y Medalla Internacional de la Comunidad de Madrid.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 96,
+      "truncada": false
+    }
   }
 }

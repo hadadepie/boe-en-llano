@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Real Decreto 1614/2011, de 14 de noviembre, por el que se desarrolla la Ley 13/2011, de 27 de mayo, de regulación del juego, en lo relativo a licencias, autorizaciones y registros del juego, queda redactado",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los nueve meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 88,
+      "truncada": false
+    }
   }
 }

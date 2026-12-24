@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto adecuar la adaptación del Plan General de Contabilidad Pública a la Administración General del Estado, aprobada por la Resolución de 17 de noviembre de 2011, de la Intervención General de la Administración del Estado (en adelante, IGAE), a las modificaciones introducidas por la",
+      "parrafo": 1,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será de aplicación a las cuentas anuales de la Administración General del Estado, así como de las entidades que se encuentran en el ámbito de aplicación de la Instrucción de Contabilidad para la",
+      "parrafo": 87,
+      "truncada": true
+    }
   }
 }

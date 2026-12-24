@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El anexo del Real Decreto 1463/2018 de 21 de diciembre, por el que se desarrollan las obligaciones del servicio público de noticias de titularidad estatal encomendado a la Agencia EFE, S.M.E., S.A.U., y su compensación económica, queda modificado",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», si bien será aplicable al ejercicio presupuestario de 2026 computado desde el 1 de enero de 2026.",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

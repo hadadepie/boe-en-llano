@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Sin perjuicio de los órganos colegiados regulados en otras normas, los siguientes órganos colegiados estarán adscritos al Organismo Autónomo Agencia Nacional de Evaluación de la Calidad y Acreditación (ANECA)",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 89,
+      "truncada": false
+    }
   }
 }

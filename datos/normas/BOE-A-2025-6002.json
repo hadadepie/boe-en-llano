@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto revisar el complemento específico de todos los empleos del personal militar, actuando sobre las cuantías del componente general, por estar asociado a la mayor responsabilidad que se adquiere en función del empleo que se ostenta, siguiendo un orden creciente en cada una de las",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 72,
+      "truncada": false
+    }
   }
 }

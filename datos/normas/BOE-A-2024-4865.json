@@ -349,5 +349,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Secretaría de Estado de Transportes y Movilidad Sostenible es el órgano directamente responsable, bajo la dirección del titular del Departamento, de la definición y propuesta de las políticas del Ministerio referentes a la planificación, definición, propuesta y ejecución de las políticas del Ministerio vinculadas a",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 524,
+      "truncada": false
+    }
   }
 }

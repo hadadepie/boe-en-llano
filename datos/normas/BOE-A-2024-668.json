@@ -111,5 +111,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este acuerdo tiene por objeto la cooperación entre las partes en relación a las actividades ferroviarias entre Portugal y España en materia de tráfico transfronterizo e internacional (trenes de pasajeros, mercancías u otros, etc.).",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor veinte días después de su firma por el conjunto de las partes implicadas.",
+      "parrafo": 91,
+      "truncada": false
+    }
   }
 }

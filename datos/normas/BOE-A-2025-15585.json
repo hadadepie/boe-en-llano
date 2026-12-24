@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este Decreto-ley tiene por objeto la adopción de todas las medidas necesarias para reparar en el territorio de Aragón los daños causados y las pérdidas producidas como consecuencia de las inundaciones, desprendimientos, avenidas y desbordamientos de ríos y barrancos generadas por las lluvias torrenciales acaecidas",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta disposición entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 116,
+      "truncada": false
+    }
   }
 }

@@ -92,5 +92,17 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De acuerdo con el artículo 6.7 del Real Decreto-ley 4/2024, de 26 de junio, por el que se prorrogan determinadas medidas para afrontar las consecuencias económicas y sociales derivadas de los conflictos en Ucrania y Oriente Próximo y se adoptan medidas urgentes en materia fiscal, energética y social, se actualizan, con",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 87,
+      "truncada": false
+    }
   }
 }

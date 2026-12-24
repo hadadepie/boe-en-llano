@@ -119,5 +119,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es el desarrollo parcial de la Ley 19/2022, de 30 de septiembre, para el reconocimiento de personalidad jurídica a la laguna del Mar Menor y su cuenca; regulándose los aspectos relacionados con la constitución, composición y funcionamiento de los órganos de representación y gobernanza de",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 118,
+      "truncada": false
+    }
   }
 }

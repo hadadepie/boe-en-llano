@@ -695,5 +695,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Ministerio de Defensa, además de los órganos de la estructura básica del Estado Mayor de la Defensa, el Ejército de Tierra, la Armada y el Ejército del Aire y del Espacio, se estructura en los siguientes órganos superiores y directivos",
+      "parrafo": 78,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado.»",
+      "parrafo": 365,
+      "truncada": false
+    }
   }
 }

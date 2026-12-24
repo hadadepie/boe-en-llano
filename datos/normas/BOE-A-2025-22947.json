@@ -142,5 +142,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Real Decreto 781/2013, de 11 de octubre, por el que se establecen normas relativas a la elaboración, composición, etiquetado, presentación y publicidad de los zumos de frutas y otros productos similares destinados a la alimentación humana, queda modificado",
+      "parrafo": 76,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 14 de junio de 2026.",
+      "parrafo": 150,
+      "truncada": false
+    }
   }
 }

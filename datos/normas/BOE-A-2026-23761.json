@@ -79,5 +79,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En la pieza principal del recurso contencioso-administrativo número 1013/2026, interpuesto por la representación del partido político Iustitia Europa contra el Acuerdo núm. 204/2026, de 16 de julio, de la Junta Electoral Central, recaído en el Expediente núm. 209/361, relativo a la interpretación y aplicación de la",
+      "parrafo": 1,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "(iv) El plazo del que dispondrán los interesados para personarse será de veinte días hábiles, contados a partir del día siguiente al de la publicación en el «Boletín Oficial del Estado» de esta resolución.",
+      "parrafo": 13,
+      "truncada": false
+    }
   }
 }

@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea una Agrupación de Oficinas de Justicia en el Municipio, con sede en Graus, que agrupará las siguientes Oficinas de Justicia en los Municipios de la Comarca de Ribagorza: Arén, Benabarre, Beranuy, Bonansa, Capella, Castigaleu, Graus, Isábena, La Puebla de Castro, Lascuarre, Laspaúles, Monesma y Cajigar,",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 128,
+      "truncada": false
+    }
   }
 }

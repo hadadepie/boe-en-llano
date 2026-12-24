@@ -85,5 +85,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Acuerdo de la Comisión Mixta prevista en la disposición transitoria segunda del Estatuto de Autonomía para el País Vasco, de traspaso de funciones y servicios de la Administración del Estado a la Comunidad Autónoma del País Vasco en materia de ordenación y gestión del litoral, adoptado por el Pleno de",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El Ministerio para la Transición Ecológica y el Reto Demográfico en el plazo de dos meses emitirá un informe de adscripción en el que se pronunciará sobre la integridad del dominio público marítimo-terrestre, la prevención medioambiental o la garantía de uso público.",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

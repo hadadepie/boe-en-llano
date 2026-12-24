@@ -113,5 +113,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden EHA/3111/2009, de 5 de noviembre, por la que se aprueba el modelo 390 de declaración-resumen anual del Impuesto sobre el Valor Añadido y se modifica el anexo I de la Orden EHA/1274/2007, de 26 de abril, por la que se aprueban los modelos 036 de declaración censal de alta, modificación y baja en",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 1 de noviembre de 2024 y se aplicará por primera vez, en el caso del modelo 322, a la autoliquidación correspondiente a octubre de 2024, y en el caso del modelo 390, a la declaración-resumen anual correspondiente a 2024.",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley Foral 15/2018, de 27 de junio, de Ciencia y Tecnología.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 120,
+      "truncada": false
+    }
   }
 }

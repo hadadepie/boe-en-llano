@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "(La consulta de los anexos se puede hacer en la página web del Ministerio de Inclusión, Seguridad Social y Migraciones: https://www.inclusion.gob.es/web/migraciones/normativa-ue-normativa-internacional-y-jurisprudencia-ue).",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este Acuerdo entrará en vigor una vez firmado por los representantes de ambas Partes.",
+      "parrafo": 102,
+      "truncada": false
+    }
   }
 }

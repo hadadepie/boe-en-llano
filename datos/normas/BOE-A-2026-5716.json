@@ -139,5 +139,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de la Ley de Ordenación de los Transportes Terrestres, aprobado mediante el Real Decreto 1211/1990, de 28 de septiembre.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Corresponde al titular de la Dirección de la Agencia Estatal de Seguridad Aérea resolver estos procedimientos en el plazo máximo de tres meses a contar desde la fecha en que la solicitud haya tenido entrada en el registro de la Agencia, transcurrido el cual sin que se haya notificado resolución expresa, la solicitud",
+      "parrafo": 125,
+      "truncada": true
+    }
   }
 }

@@ -134,5 +134,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Secretaría de Estado de Juventud e Infancia es el órgano superior del Departamento al que corresponde, bajo la autoridad de la persona titular del Ministerio, el impulso, el desarrollo y la coordinación de la política del Gobierno en materia de juventud, adolescencia e infancia, con especial atención a la garantía",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 152,
+      "truncada": false
+    }
   }
 }

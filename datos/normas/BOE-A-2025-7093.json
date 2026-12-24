@@ -193,5 +193,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Con el fin de contribuir a paliar las tensiones de liquidez generadas por la disminución de ingresos derivada de la imposición por Estados Unidos de aranceles a la importación, el Ministerio de Economía, Comercio y Empresa, otorgará avales a la financiación concedida por entidades de crédito y establecimientos",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 88,
+      "truncada": false
+    }
   }
 }

@@ -107,5 +107,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Real Decreto 902/2022, de 16 de noviembre, por el que se aprueba la concesión directa a las comunidades autónomas y a las ciudades de Ceuta y Melilla de ayudas para la modernización de empresas privadas de transporte de viajeros prestadoras de servicios de transporte por carretera y de empresas privadas que",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 40,
+      "truncada": false
+    }
   }
 }

@@ -120,5 +120,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De acuerdo con lo dispuesto en la Orden de 2 de junio de 1994, por la que se desarrolla la estructura de la Agencia Estatal de Administración Tributaria (en adelante, Agencia Tributaria), el Servicio de Planificación y Relaciones Institucionales tendrá a su cargo las siguientes funciones",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», excepto el punto 3 de la disposición final primera, relativo a la integración de la Administración de San Blas en la Administración de Sudeste, que entrará en vigor el día 8 de marzo de 2024.",
+      "parrafo": 221,
+      "truncada": false
+    }
   }
 }

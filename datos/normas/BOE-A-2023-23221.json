@@ -112,5 +112,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De conformidad con lo establecido en la disposición final segunda de la Ley 6/2022, de 30 de junio, del Procedimiento de Elaboración de las Disposiciones de Carácter General, se aprueba el texto refundido de la Ley de Sede de las Instituciones de la Comunidad Autónoma del País Vasco, cuyo texto se inserta a",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto legislativo y el texto refundido que aprueba entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

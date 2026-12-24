@@ -90,5 +90,17 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De conformidad con lo establecido en los artículos 28, 29 y 30 de la Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil, se dispone el cese de los efectos de la declaración de emergencia de interés nacional declarada mediante la Orden INT/748/2026, de 23 de julio, al haberse restablecido las",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta Orden surtirá efectos desde el momento en que se acuerda y se comunicará a los órganos competentes de las comunidades autónomas afectadas.",
+      "parrafo": 11,
+      "truncada": false
+    }
   }
 }

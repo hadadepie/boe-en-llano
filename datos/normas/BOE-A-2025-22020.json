@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificar el apartado segundo del Acuerdo del Consejo de Seguridad Nacional, de 19 de marzo de 2024, por el que se aprueba el procedimiento para el desarrollo del Catálogo de Recursos de la Seguridad Nacional publicado por Orden PJC/326/2024, de 14 de abril, incluyendo como vocales del Grupo de Trabajo a los miembros",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo se publicará en el «Boletín Oficial del Estado» y producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 18,
+      "truncada": false
+    }
   }
 }

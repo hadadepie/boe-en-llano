@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Durante el año 2025 las mutuas colaboradoras con la Seguridad Social desarrollarán los programas de actividades preventivas de la Seguridad Social que se relacionan seguidamente, a los que se incorporarán, en su caso, las actuaciones que procedan a las que se refieren la línea de actuación 4 del objetivo 3 y la línea",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 67,
+      "truncada": false
+    }
   }
 }

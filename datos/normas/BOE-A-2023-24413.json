@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 281, «Declaración informativa trimestral de operaciones de comercio de bienes corporales realizadas en la Zona Especial Canaria sin que las mercancías transiten por territorio canario», cuyos diseños de registro figuran en el anexo de la presente orden.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será de aplicación tanto a la presentación del modelo 281, «Declaración informativa trimestral de operaciones de comercio de bienes corporales realizadas en la Zona Especial Canaria sin que las mercancías",
+      "parrafo": 61,
+      "truncada": true
+    }
   }
 }

@@ -137,5 +137,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden de 21 de diciembre de 2001 por la que se aprueba el modelo 195 de declaración trimestral en euros de cuentas u operaciones cuyos titulares no hayan facilitado el número de identificación fiscal a las entidades de crédito en el plazo establecido, y el modelo 199 de declaración anual en euros de",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será aplicable, por primera vez, a las declaraciones informativas correspondientes al ejercicio 2025 para los modelos 199, 182, 193, 184, 282, 289 y 345, y correspondientes al ejercicio 2026 para el modelo 195,",
+      "parrafo": 478,
+      "truncada": true
+    }
   }
 }

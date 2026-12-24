@@ -85,5 +85,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El artículo 130 del Reglamento de Les Corts Valencianes queda redactado",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente disposición entrará en vigor el día siguiente al de su publicación en el «Butlletí Oficial de Les Corts Valencianes».",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

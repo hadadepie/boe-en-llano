@@ -178,5 +178,17 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 10/2017, de 27 de octubre, por la que se consolidan las disposiciones legales de la Comunidad Autónoma de La Rioja en materia de impuestos propios y tributos cedidos.",
+      "parrafo": 40,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cuando varíen los datos declarados a la Administración, los sujetos pasivos deberán presentar una declaración de modificación en el plazo de un mes desde el día siguiente al que se produzca la modificación.",
+      "parrafo": 149,
+      "truncada": false
+    }
   }
 }

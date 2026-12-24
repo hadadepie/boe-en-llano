@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta resolución tiene por objeto la creación y regulación del registro electrónico de la Sociedad Estatal de Promoción Industrial y Desarrollo Empresarial Entidad Pública Empresarial (en adelante, SEPIDES, E.P.E.), para la recepción y remisión, por vía electrónica, de solicitudes, escritos y comunicaciones, en el",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución producirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 47,
+      "truncada": false
+    }
   }
 }

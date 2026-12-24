@@ -146,5 +146,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea el órgano colegiado denominado agencia nacional española para la gestión de los capítulos de juventud y deporte del Programa «Erasmus+» y para la gestión del Programa «Cuerpo Europeo de Solidaridad», que se integrará en el Instituto de la Juventud (INJUVE) con el fin de cumplir las obligaciones inherentes a la",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 66,
+      "truncada": false
+    }
   }
 }

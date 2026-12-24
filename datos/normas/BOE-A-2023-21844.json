@@ -139,5 +139,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto la determinación de las enfermedades de los animales sujetas a declaración obligatoria en el ámbito nacional, de la Unión Europea y de la Organización Mundial de Sanidad Animal, así como los requisitos para su notificación conforme a los artículos 19, 20 y 21 del Reglamento (UE)",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 43,
+      "truncada": false
+    }
   }
 }

@@ -134,5 +134,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La persona titular de la Dirección del Gabinete de la Presidencia del Gobierno tendrá rango de Secretario de Estado.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 242,
+      "truncada": false
+    }
   }
 }

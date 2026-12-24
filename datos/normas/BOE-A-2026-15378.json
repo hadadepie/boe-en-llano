@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta resolución habilita la presentación de solicitudes y documentos, así como la realización de trámites y el acceso a los servicios, a través del canal telefónico y telemático.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

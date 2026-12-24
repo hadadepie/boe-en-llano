@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Queda establecido un Consorcio de Infraestructuras de Investigación Europeas relativo a la Infraestructura de Biobancos y Recursos Biomoleculares para la Investigación (BBMRI-ERIC).",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Se establece por un período de tiempo indeterminado a partir de la fecha en que surta efecto la decisión de la Comisión Europea por la que se establece la infraestructura.",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

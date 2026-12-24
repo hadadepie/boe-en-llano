@@ -145,5 +145,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Ministerio de Defensa es el Departamento de la Administración General del Estado al que le corresponde la preparación, el desarrollo y la ejecución de la política de defensa determinada por el Gobierno y la gestión de la administración militar.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 389,
+      "truncada": false
+    }
   }
 }

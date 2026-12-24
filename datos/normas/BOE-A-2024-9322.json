@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el currículo de la enseñanza de formación de oficiales para la integración en el Cuerpo General del Ejército del Aire y del Espacio, mediante la forma de ingreso sin exigencia de titulación universitaria previa, cuyo texto se inserta a continuación.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 33,
+      "truncada": false
+    }
   }
 }

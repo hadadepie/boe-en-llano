@@ -112,5 +112,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 319, «Pago a cuenta del IVA correspondiente a las entregas de gasolinas, gasóleos y biocarburantes posteriores a la ultimación del régimen de depósito distinto del aduanero», que figura como anexo de esta orden.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 1 de enero de 2026 y, sin perjuicio de lo dispuesto en el número 5.º del apartado undécimo del anexo de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, se aplicará por primera vez a las extracciones realizadas a partir del día 1 de febrero de 2026.",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

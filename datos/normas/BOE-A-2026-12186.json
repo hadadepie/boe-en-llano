@@ -96,5 +96,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto regular los colegios profesionales cuya actividad se desarrolle exclusivamente dentro del ámbito territorial del Principado de Asturias, sin perjuicio de lo dispuesto en la legislación estatal básica aplicable.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Plazo máximo de respuesta motivada de dos meses, prorrogable una sola vez, por causa debidamente justificada, que deberá ser comunicada antes del vencimiento del plazo inicial.",
+      "parrafo": 91,
+      "truncada": false
+    }
   }
 }

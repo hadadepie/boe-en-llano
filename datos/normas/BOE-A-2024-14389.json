@@ -92,5 +92,17 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobar los valores de poder calorífico inferior para el carbón, Fuel Oil BIA (1 % S, 0,3 % S, 0,73 % S), Gasoil 0,1 % S y Diésel Oil a efectos de liquidación para el año 2023, que serán",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden, que entró en vigor el 31 de diciembre de 2022, define los componentes del precio de cada uno de los combustibles fósiles utilizados, junto con la metodología para la determinación de dicho precio y su poder calorífico inferior, además de definir el procedimiento de subastas de acuerdo con el cual han de",
+      "parrafo": 5,
+      "truncada": true
+    }
   }
 }

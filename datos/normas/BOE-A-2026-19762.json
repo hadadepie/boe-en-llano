@@ -107,5 +107,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden EHA/3947/2006, de 21 de diciembre, por la que se aprueban los modelos, plazos, requisitos y condiciones para la presentación e ingreso de la declaración-liquidación y de la declaración resumen anual de operaciones del impuesto especial sobre el carbón y se modifica la Orden de 15 de junio",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y se aplicará por primera vez a los periodos de liquidación del Impuesto Especial sobre el Carbón, que se inicien a partir del 1 de enero de 2027.",
+      "parrafo": 29,
+      "truncada": false
+    }
   }
 }

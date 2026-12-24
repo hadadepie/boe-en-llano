@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto restablecer temporalmente los controles fronterizos en las fronteras interiores aéreas y marítimas españolas con respecto a los vuelos y enlaces marítimos de pasajeros procedentes de la República Italiana, con la finalidad de responder a la amenaza grave para el orden público y la",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Los vuelos de pasajeros cuyo último aeropuerto de salida antes de su llegada a territorio español se encuentre situado en la República Italiana.",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

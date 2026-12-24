@@ -110,5 +110,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente acuerdo tiene por objeto definir las condiciones y modalidades de colaboración entre las Partes para la efectiva puesta a disposición por la Parte marroquí de su profesorado funcionario en los centros docentes españoles dependientes del Estado español presentes en el Reino de Marruecos.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor en la fecha de su firma dejando sin efecto el Memorando de Entendimiento entre el Ministerio de Educación, Cultura y Deporte del Reino de España y el Ministerio de Educación Nacional y Formación Profesional del Reino de Marruecos en materia de enseñanza de lengua árabe y de",
+      "parrafo": 96,
+      "truncada": true
+    }
   }
 }

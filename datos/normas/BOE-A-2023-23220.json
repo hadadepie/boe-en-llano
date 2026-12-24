@@ -110,5 +110,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De conformidad con lo establecido en la disposición final segunda de la Ley 6/2022, de 30 de junio, del Procedimiento de Elaboración de las Disposiciones de Carácter General, se aprueba el texto refundido de la Ley sobre el Himno Oficial de Euskadi, cuyo texto se inserta a continuación.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Decreto legislativo y el texto refundido que aprueba entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

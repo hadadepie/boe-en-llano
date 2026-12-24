@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden HAC/532/2025, de 26 de mayo, por la que se aprueba el modelo 780 «Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras. Autoliquidación» y el modelo 781 «Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras. Pago",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y resultará de aplicación por primera vez a las declaraciones cuyo plazo de presentación se inicie a partir del 1 de enero de 2026, relativas al período impositivo 2025 y siguientes.",
+      "parrafo": 18,
+      "truncada": false
+    }
   }
 }

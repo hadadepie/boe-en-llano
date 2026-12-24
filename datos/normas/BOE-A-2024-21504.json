@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden ISM/680/2022, de 19 de julio, por la que se desarrolla la gestión del sistema de acogida de protección internacional mediante acción concertada.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días naturales de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

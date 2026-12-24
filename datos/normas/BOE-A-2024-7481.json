@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Procedimiento para el desarrollo del Catálogo de Recursos de la Seguridad Nacional, nivel Administración General del Estado.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo de un año a contar desde la publicación de este Acuerdo, se presentará al Consejo de Seguridad Nacional un primer borrador de Catálogo de recursos de la Seguridad Nacional, nivel Administración General del Estado, para su consideración.",
+      "parrafo": 32,
+      "truncada": false
+    }
   }
 }

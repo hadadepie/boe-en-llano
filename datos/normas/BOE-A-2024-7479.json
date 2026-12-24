@@ -85,5 +85,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se convocan elecciones al Parlamento Europeo, que se celebrarán el domingo día 9 de junio de 2024.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

@@ -87,5 +87,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Obligaciones de servicio público al prestador del servicio postal universal",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cualquiera que sea el procedimiento utilizado, sea manual o de otra naturaleza, en los sobres con la documentación electoral que deben llegar a cada Mesa electoral debe constar la fecha de su certificación, de manera que permita a dicha Mesa comprobar que se ha hecho dentro del plazo legalmente previsto.",
+      "parrafo": 89,
+      "truncada": false
+    }
   }
 }

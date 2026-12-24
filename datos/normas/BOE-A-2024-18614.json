@@ -186,5 +186,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Reglamento de Vehículos Históricos tiene por objeto establecer la reglamentación general de los llamados vehículos históricos que, por reunir ciertos requisitos de antigüedad y/o singularidad, precisan un régimen jurídico especial que proteja su valor cultural y su significación histórica.",
+      "parrafo": 174,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de un año desde la entrada en vigor del presente real decreto, la persona titular del Ministerio de Industria y Turismo promoverá la modificación del Manual de Procedimiento de Inspección de Estaciones ITV a los efectos de introducir en el mismo consideraciones específicas para los vehículos",
+      "parrafo": 57,
+      "truncada": true
+    }
   }
 }

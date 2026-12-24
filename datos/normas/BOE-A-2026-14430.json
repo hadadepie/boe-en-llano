@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Resolución de 13 de enero de 2021, de la Presidencia de la Agencia Estatal de Administración Tributaria, sobre organización y atribuciones de funciones en el Área de Aduanas e Impuestos Especiales, queda modificada del modo en que a continuación se indica",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 166,
+      "truncada": false
+    }
   }
 }

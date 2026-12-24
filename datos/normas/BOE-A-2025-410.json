@@ -112,5 +112,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden EHA/1274/2007, de 26 de abril, por la que se aprueban los modelos 036 de Declaración censal de alta, modificación y baja en el Censo de empresarios, profesionales y retenedores y 037 de Declaración censal simplificada de alta, modificación y baja en el Censo de empresarios, profesionales y",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 3 de febrero de 2025 y se aplicará por primera vez a los modelos 030 y 036 que se presenten a partir de dicha fecha.",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

@@ -118,5 +118,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de los anexos I, III y V del Real Decreto 983/2021, de 16 de noviembre, por el que se aprueba la concesión directa a las comunidades autónomas y a las ciudades de Ceuta y Melilla de ayudas para la transformación de flotas de transporte de viajeros y mercancías de empresas privadas prestadoras de servicios",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado, siendo de aplicación a la totalidad de expedientes que se tramiten al amparo del art. 16 del Real Decreto 983/2021».",
+      "parrafo": 88,
+      "truncada": false
+    }
   }
 }

@@ -89,5 +89,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el anexo de la Ley 20/2003, de 28 de abril, del Himno de Canarias, para sustituir en el tercer verso la expresión «Repartido en siete peñas» por «Repartido en ocho peñas», quedando la letra del anexo",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Canarias.",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

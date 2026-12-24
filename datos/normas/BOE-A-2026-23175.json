@@ -127,5 +127,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto establecer la obligatoriedad de las comunicaciones y notificaciones por medios electrónicos en todos los trámites y actuaciones del procedimiento de concesión de las subvenciones y ayudas de la Dirección General de Artes Escénicas y Música.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 40,
+      "truncada": false
+    }
   }
 }

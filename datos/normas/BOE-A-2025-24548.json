@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden HAC/1272/2025, de 4 de noviembre, por la que se regulan las operaciones de cierre del ejercicio 2025 relativas al presupuesto de gastos y operaciones no presupuestarias.",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

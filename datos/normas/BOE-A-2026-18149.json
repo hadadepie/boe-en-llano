@@ -501,5 +501,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La crisis cuya gestión se desarrollará a través de la declaración de situación de interés para la Seguridad Nacional es la producida por los efectos derivados de la permanencia temporal indeterminada en la ciudad de Ceuta, mientras se resuelven y se lleven a cabo los trámites y actuaciones pertinentes, de un elevado",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto producirá efectos el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 78,
+      "truncada": false
+    }
   }
 }

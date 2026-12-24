@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto establecer el procedimiento para la presentación de la autoliquidación y el pago por vía electrónica de las tasas de telecomunicaciones gestionadas por la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, modelo de autoliquidación 790, establecidas en el",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos a los veinte días hábiles de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

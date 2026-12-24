@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de la resolución la modificación de la Resolución de la Dirección General de Política Energética y Minas, de 26 de septiembre de 2021, por la que por la que se aprueba el Plan de Actuación Invernal para la operación del sistema gasista, al objeto de determinar el volumen de gas natural licuado",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 33,
+      "truncada": false
+    }
   }
 }

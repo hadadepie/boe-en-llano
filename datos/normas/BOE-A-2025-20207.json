@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Instrucción técnica complementaria número 9, «Normas de diseño y emplazamiento para fábricas y depósitos de explosivos», del Reglamento de Explosivos, aprobado por el Real Decreto 130/2017, de 24 de febrero, queda redactada",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 140,
+      "truncada": false
+    }
   }
 }

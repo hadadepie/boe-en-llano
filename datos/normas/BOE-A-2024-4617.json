@@ -119,5 +119,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se deroga la Ley 14/2018, de 8 de noviembre, de memoria democrática de Aragón, y sus disposiciones concordantes, y se suprime la estructura orgánica específica de memoria democrática en la Administración basada en dicha ley, así como la Comisión Técnica de Memoria Democrática de Aragón, órganos previstos en los",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

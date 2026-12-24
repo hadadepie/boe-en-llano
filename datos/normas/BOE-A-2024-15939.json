@@ -108,5 +108,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto la creación de los siguientes órganos colegiados en el Ministerio de Inclusión, Seguridad Social y Migraciones, así como la regulación de sus funciones, régimen de funcionamiento y composición",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 105,
+      "truncada": false
+    }
   }
 }

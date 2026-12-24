@@ -120,5 +120,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba la norma específica de peritación de daños en las producciones de planta ornamental cultivada en contenedor con ciclo de cultivo inferior al año en los cultivos de arbustos (excepto los de coníferas), aromáticas, medicinales y culinarias, planta de temporada, trepadoras y planta de interior amparados por el",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

@@ -111,5 +111,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Comisión Nacional Española de Cooperación con la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (en adelante, la Comisión Nacional) es un órgano colegiado interministerial adscrito a la Agencia Estatal «Agencia Española de Cooperación Internacional para el Desarrollo» (en adelante,",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 123,
+      "truncada": false
+    }
   }
 }

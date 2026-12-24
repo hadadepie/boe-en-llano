@@ -85,5 +85,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de la Asamblea.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«1. Concluido el debate de totalidad, si lo hubiera habido, o, en su caso, el plazo para la presentación de enmiendas al articulado, los Servicios Jurídicos de la Cámara, en el plazo máximo de siete días y mínimo de tres días, emitirán informe a los efectos de determinar la corrección técnica del proyecto, ponderando",
+      "parrafo": 51,
+      "truncada": true
+    }
   }
 }

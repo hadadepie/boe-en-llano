@@ -130,5 +130,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Crear y constituir un total de quinientas plazas judiciales, de las cuales trescientas cincuenta y una se corresponden con plazas en Secciones de Tribunales de Instancia, ciento diecinueve con plazas en órganos colegiados y treinta con plazas de juez o jueza de adscripción territorial en los respectivos Tribunales",
+      "parrafo": 35,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 678,
+      "truncada": false
+    }
   }
 }

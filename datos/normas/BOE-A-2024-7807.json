@@ -88,5 +88,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Acuerdo de la Comisión Mixta prevista en la disposición transitoria segunda del Estatuto de Autonomía para el País Vasco, de traspaso a la Comunidad Autónoma del País Vasco de las funciones de la Administración del Estado correspondientes a los servicios de transporte de viajeros por ferrocarril de",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La entrega de la documentación y expedientes de las funciones que se traspasan se realizará en el plazo de tres meses desde la publicación del real decreto por el que se aprueba este Acuerdo.",
+      "parrafo": 73,
+      "truncada": false
+    }
   }
 }

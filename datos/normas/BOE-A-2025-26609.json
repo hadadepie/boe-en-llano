@@ -82,5 +82,17 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Fijar el calendario de días inhábiles a efectos del cómputo de plazos administrativos que debe regir durante todo el año 2026 en la comunidad autónoma de las Illes Balears",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Publicar este acuerdo en el «Boletín Oficial del Estado» y en el «Boletín Oficial de las Illes Balears», que surtirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial de las Illes Balears».",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

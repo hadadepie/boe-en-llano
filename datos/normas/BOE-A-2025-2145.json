@@ -632,5 +632,17 @@
       "duracion": "«hasta el 31 de»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, queda modificada",
+      "parrafo": 2300,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El bien inmueble deberá estar arrendado en un plazo máximo de seis meses desde la fecha de finalización de las obras.",
+      "parrafo": 143,
+      "truncada": false
+    }
   }
 }

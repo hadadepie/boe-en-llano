@@ -234,5 +234,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, cuyo titular es el Notario Mayor del Reino, es el departamento de la Administración General del Estado al que corresponde, dentro del ámbito de las competencias que le confieren las disposiciones legales vigentes, la propuesta y ejecución de la",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 528,
+      "truncada": false
+    }
   }
 }

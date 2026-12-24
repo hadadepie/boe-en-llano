@@ -87,5 +87,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba la disolución del Colegio Oficial de Agentes y Comisionistas de Aduanas de Bilbao.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del País Vasco.",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

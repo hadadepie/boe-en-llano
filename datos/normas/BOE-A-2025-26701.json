@@ -122,5 +122,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden FOM/897/2005, de 7 de abril, relativa a la declaración sobre la red y al procedimiento de adjudicación de capacidad de infraestructura ferroviaria.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes de adjudicación de capacidad de infraestructura, a las que se refiere este apartado, obtendrán la respuesta del administrador de infraestructuras ferroviarias en el plazo máximo de cinco días hábiles a contar desde la fecha de su recepción en su registro de entrada, de acuerdo con las reglas o criterios",
+      "parrafo": 44,
+      "truncada": true
+    }
   }
 }

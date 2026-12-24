@@ -113,5 +113,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Queda expresamente derogada la Orden de 24 de junio de 1987 sobre pruebas de detección anti-VIH, en materia de obtención, extracción, trasplante, injerto o implantación de órganos humanos, así como cuantas otras disposiciones de igual o inferior rango se opongan a lo dispuesto en esta norma.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    }
   }
 }

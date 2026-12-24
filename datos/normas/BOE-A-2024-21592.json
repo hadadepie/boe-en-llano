@@ -92,5 +92,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto determinar y actualizar el contenido de la sede electrónica del Comisionado para el Mercado de Tabacos, con el fin de dar cumplimiento a lo establecido en el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector",
+      "parrafo": 6,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 36,
+      "truncada": false
+    }
   }
 }

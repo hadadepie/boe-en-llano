@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica la disposición adicional octava de la Ley Foral 17/2020, de 16 de diciembre, reguladora de las Actividades con Incidencia Ambiental",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente a su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

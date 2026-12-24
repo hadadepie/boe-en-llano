@@ -124,5 +124,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la participación del Ministerio de Defensa en adquisiciones en común de material de defensa y productos relacionados, que sean objeto de financiación en el marco del Reglamento (UE) 2025/1106 del Consejo, de 27 de mayo de 2025, por el que se crea el instrumento «Acción",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

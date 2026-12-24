@@ -116,5 +116,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del plazo referente a la justificación y solicitud de pago correspondientes al primer ejercicio financiero de la primera convocatoria de la intervención de apoyo a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, así como en estructuras e",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

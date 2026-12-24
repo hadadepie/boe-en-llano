@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Instrucción Técnica Complementaria número 4 «Especificaciones técnicas de marcado de las armas y los componentes esenciales» del Reglamento de Armas, aprobado por el Real Decreto 137/1993, de 29 de enero, queda redactada",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

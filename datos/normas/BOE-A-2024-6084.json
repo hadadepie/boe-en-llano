@@ -103,5 +103,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban las normas por las que han de regirse los procesos de selección para el ingreso en los Centros Docentes Militares de Formación (CDMF) para acceder a las escalas de oficiales de los Cuerpos Generales y de Infantería de Marina, bien como militar de carrera o de complemento, cuyo texto se inserta a",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

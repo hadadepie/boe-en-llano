@@ -133,5 +133,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento del título de Formación Profesional de Grado Superior de Técnico Superior en Diseño y construcción artesanal de instrumentos musicales de cuerda, y de los grados C, B y A, vinculados a este, con carácter oficial y validez en todo el territorio nacional, así como de",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 207,
+      "truncada": false
+    }
   }
 }

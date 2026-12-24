@@ -425,5 +425,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 929/2020, de 27 de octubre, sobre seguridad operacional e interoperabilidad ferroviarias.",
+      "parrafo": 54,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día de su publicación en el «Boletín Oficial del Estado» salvo lo previsto en el artículo 1, que entrará en vigor a los seis meses de dicha publicación, con el fin de que las empresas ferroviarias y los administradores de infraestructuras puedan adaptar el diseño de sus",
+      "parrafo": 102,
+      "truncada": true
+    }
   }
 }

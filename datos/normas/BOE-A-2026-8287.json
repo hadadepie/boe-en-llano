@@ -111,5 +111,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "– Las entidades gestoras y servicios comunes de la Seguridad Social.",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La solicitud irá acompañada de la documentación que aporte la persona interesada para acreditar la existencia de esta situación, y la Administración deberá resolver sobre la misma en un plazo de tres días, sin perjuicio de que, para comprobar la procedencia de esta adaptación, la Administración podrá recabar los",
+      "parrafo": 78,
+      "truncada": true
+    }
   }
 }

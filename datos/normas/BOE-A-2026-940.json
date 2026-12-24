@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta resolución tiene como objeto la actualización y adecuación del registro electrónico de la Autoridad Portuaria de Gijón, creado mediante Resolución de 15 de enero de 2013 (BOE de 15 de marzo de 2013), en adelante registro electrónico, para la recepción y remisión de las solicitudes, escritos y comunicaciones que se",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "El Registro electrónico de la Autoridad Portuaria de Gijón estará habilitado para la recepción de los escritos, solicitudes, comunicaciones y documentos presentados ante la Autoridad Portuaria de Gijón, así como para la remisión de documentos que se dirijan a otros órganos administrativos o a las personas físicas o",
+      "parrafo": 9,
+      "truncada": true
+    }
   }
 }

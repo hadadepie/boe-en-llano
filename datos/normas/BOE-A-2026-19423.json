@@ -140,5 +140,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden es determinar la tipología de los fondos de pensiones para su clasificación en función de su política de inversión, conforme a la habilitación prevista en el artículo 69.10 del Reglamento de planes y fondos de pensiones, aprobado por el Real Decreto 304/2004 de 20 febrero.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Esta orden será aplicable a todos los fondos de pensiones inscritos en el Registro Especial de Fondos de Pensiones establecido en el artículo 96.1.a) y 96.2 del Reglamento de planes y fondos de pensiones.",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

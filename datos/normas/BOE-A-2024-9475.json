@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los precios de venta al público (PVP) de las labores de tabaco que se indican a continuación, incluidos los diferentes tributos, en expendedurías de tabaco y timbre de la Península e Illes Balears, serán",
+      "parrafo": 3,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 243,
+      "truncada": false
+    }
   }
 }

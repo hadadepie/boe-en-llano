@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se concede la delegación de la inspección del Impuesto sobre Actividades Económicas, con los límites y condiciones establecidos en la Orden del Ministerio de Economía y Hacienda, de 10 de junio de 1992, por la que se desarrolla la delegación y colaboración en la inspección del Impuesto sobre Actividades Económicas, y",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 1 de enero de 2025.",
+      "parrafo": 35,
+      "truncada": false
+    }
   }
 }

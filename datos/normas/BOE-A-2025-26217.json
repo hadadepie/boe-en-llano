@@ -119,5 +119,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente orden es determinar el procedimiento para reconocer la condición de operador confiable así como la regulación de la creación y el mantenimiento de un registro de operadores confiables, de conformidad con lo previsto en el apartado undécimo del anexo de la Ley 37/1992, de 28 de diciembre, del",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Transcurrido un plazo de tres meses desde la presentación de la solicitud sin haberse notificado la resolución expresa, podrá entenderse desestimada por silencio administrativo.",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

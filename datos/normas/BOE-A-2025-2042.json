@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Queda sin efecto la Instrucción de esta Junta de 10 de julio de 2003 sobre sustitución de cargos representativos locales.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Recibida la anterior comunicación, la Junta Electoral competente publicará anuncio en el Boletín Oficial que corresponda, con el fin de que, en el plazo de dos días desde la publicación del anuncio, puedan los representantes de las candidaturas denunciar irregularidades que impidan el nombramiento de la persona",
+      "parrafo": 18,
+      "truncada": true
+    }
   }
 }

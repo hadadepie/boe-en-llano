@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En consecuencia, quedan ampliadas las funciones y servicios traspasados a la Comunidad Autónoma del País Vasco por el Real Decreto 2808/1980, de 26 de septiembre, en materia de enseñanza (homologación y declaración de equivalencia de títulos obtenidos en el marco de sistemas de educación superior extranjeros), según",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La ampliación de funciones y servicios traspasados será efectiva a partir de la fecha señalada en el Acuerdo de la Comisión Mixta.",
+      "parrafo": 13,
+      "truncada": false
+    }
   }
 }

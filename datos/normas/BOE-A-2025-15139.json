@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 929/1995, de 9 de junio, por el que se aprueba el Reglamento técnico de control y certificación de plantas de vivero de frutales.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "– en un plazo de tres meses a partir de la detección de los materiales de reproducción y los plantones de frutal sintomáticos, no se habrán observado síntomas de Phytophthora ramorum (cepas de la UE) Werres, De Cock & Man in ‘t Veld en dichos materiales y plantones sintomáticos en un mínimo de dos inspecciones que",
+      "parrafo": 506,
+      "truncada": true
+    }
   }
 }

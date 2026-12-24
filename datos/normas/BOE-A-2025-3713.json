@@ -96,22 +96,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "ACTA DE LA XII REUNIÓN DE LA COMISIÓN MIXTA HISPANO-PERUANA DE COOPERACIÓN",
-      "parrafo": 1,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente Acta entró en vigor el 22 de noviembre, fecha de su firma.",
-      "parrafo": 1238,
-      "truncada": false
-    },
-    "plazo": {
-      "cita": "Sistema de monitoreo, evaluación y aprendizaje: En el plazo máximo de un año tras la puesta en vigor del presente MAP, se desarrollará un sistema de monitoreo, evaluación y aprendizaje que permita a través de sus procesos, herramientas y recursos, identificar la manera en que las diferentes intervenciones en su",
-      "parrafo": 585,
-      "truncada": true
-    }
   }
 }

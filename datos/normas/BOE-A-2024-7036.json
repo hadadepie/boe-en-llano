@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El anexo III «Condiciones de utilización de menciones relativas al modo de obtención o a los métodos de elaboración de vinos con denominación de origen o indicación geográfica protegidas (artículo 17)» del Real Decreto 1363/2011, de 7 de octubre, por el que se desarrolla la reglamentación comunitaria en materia de",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente disposición entrará en vigor a los seis meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

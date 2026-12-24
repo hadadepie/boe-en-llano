@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "– Por «Administración española» se entenderá la Dirección General de la Marina Mercante, Subdirección General de Normativa Marítima y Cooperación Internacional, y",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La Administración de Ghana notificará a la Administración española, en un plazo de noventa (90) días, cualquier cambio significativo que se produzca en los procedimientos de formación y titulación que se apliquen bajo su autoridad con arreglo al Convenio STCW y, en particular, al párrafo 1.2 de la regla 1/10. Entre",
+      "parrafo": 13,
+      "truncada": true
+    }
   }
 }

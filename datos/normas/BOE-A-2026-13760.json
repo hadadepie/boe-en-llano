@@ -197,5 +197,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En el marco del sistema nacional de obligaciones de eficiencia energética (en adelante, SNOEE) y de las medidas de eficiencia energética alternativas (en adelante, medidas alternativas), esta orden tiene como objeto establecer el concepto de «empresa de gran consumo de energía del sector industrial» y regular las",
+      "parrafo": 35,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y producirá efectos con carácter retroactivo desde el día 1 de enero de 2024.",
+      "parrafo": 71,
+      "truncada": false
+    }
   }
 }

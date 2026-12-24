@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Conforme a lo dispuesto en el artículo 2, apartado 2, del acuerdo, y con sujeción al procedimiento de notificación previsto en el artículo 2, apartado 2, letra a), inciso i), de la presente adenda, la información adicional objeto de intercambio, es, respecto de cada Cuenta sujeta a comunicación de información de otra",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente adenda surtirá efectos respecto de las Autoridades competentes que también sean signatarias de la misma y constituirá parte integrante del acuerdo, cuyas disposiciones se aplicarán mutatis mutandis.",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente convenio tiene por objeto renovar entre las Partes el laboratorio de investigación denominado «Laboratorio Franco-Español de Astrofísica en Canarias (FSLAC)».",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Cualquiera de las Partes podrá, en el plazo de un (1) mes de la recepción de la notificación, comunicar a la otra su negativa justificada a la adscripción de personal.",
+      "parrafo": 81,
+      "truncada": false
+    }
   }
 }

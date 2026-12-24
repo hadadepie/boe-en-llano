@@ -92,5 +92,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se adiciona un nuevo artículo 6 ter a la Ley 1/1987, de 27 de marzo, de Elecciones para las Juntas Generales de los Territorios Históricos de Araba, Bizkaia y Gipuzkoa",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

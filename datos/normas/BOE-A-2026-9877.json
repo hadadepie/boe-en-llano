@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Queda constituida, bajo la razón social «Eurofima» Sociedad Europea para la Financiación de Material Ferroviario («Eurofima» Société européenne pour le financement de matériel ferroviaire, «Eurofima» Europäische Gesellschaft für die Finanzierung von Eisenbahnmaterial, «Eurofima» Società europea per il finanziamento di",
+      "parrafo": 90,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La compra de acciones ofrecidas por los accionistas conforme a los principios expuestos deberá efectuarse en un plazo máximo de 270 días naturales desde la Junta General ordinaria en la que se aprueben las cuentas auditadas del año natural anterior, en el bien entendido de que la Sociedad podrá aplazar el pago del",
+      "parrafo": 125,
+      "truncada": true
+    }
   }
 }

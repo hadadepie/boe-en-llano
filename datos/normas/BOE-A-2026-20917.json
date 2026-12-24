@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De criterios y requisitos de seguridad nuclear y protección radiológica que deberán aplicarse en la elaboración de la documentación que, de acuerdo con los artículos 34 y 40 del Reglamento sobre instalaciones nucleares y radiactivas, y otras actividades relacionadas con la exposición a las radiaciones ionizantes",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente instrucción entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 146,
+      "truncada": false
+    }
   }
 }

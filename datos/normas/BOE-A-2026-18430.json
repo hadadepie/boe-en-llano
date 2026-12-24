@@ -325,5 +325,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 681/2026, de 25 de agosto, por el que se declara la situación de interés para la seguridad nacional en la ciudad de Ceuta.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto producirá efectos el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

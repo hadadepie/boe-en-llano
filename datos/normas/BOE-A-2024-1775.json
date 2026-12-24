@@ -111,5 +111,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Resolución de 3 de julio de 2014, de la Intervención General de la Seguridad Social, por la que se aprueba la Instrucción de gestión contable para las entidades que integran el sistema de la Seguridad Social.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Resolución entrará en vigor el día siguiente de su publicación en el «Boletín Oficial del Estado», y su contenido tendrá efectos a partir de comienzos del año 2024.",
+      "parrafo": 119,
+      "truncada": false
+    }
   }
 }

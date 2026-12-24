@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Real Decreto 1042/2021, de 23 de noviembre, por el que se regula la concesión directa de una subvención a la Federación Española de Municipios y Provincias para la modernización y ampliación de los dispositivos de atención y protección a las víctimas de violencia machista en el marco del Plan de Recuperación,",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

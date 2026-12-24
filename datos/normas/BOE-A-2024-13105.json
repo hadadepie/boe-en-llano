@@ -93,5 +93,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los precios sin impuestos de la tarifa de último recurso de gas natural para la TUR.1, TUR.2 y TUR.3 en vigor desde las cero horas del día 1 de julio de 2024 serán los mismos publicados en la Resolución de 26 de marzo de 2024, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos el 1 de julio de 2024.",
+      "parrafo": 76,
+      "truncada": false
+    }
   }
 }

@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este acuerdo es aplicable a los familiares dependientes de personas que no son nacionales del Estado receptor y que son empleados del Estado acreditante en una misión diplomática u oficina consular y han sido aceptados por el Estado receptor como tales (definiéndose a estos empleados a efectos de este acuerdo como",
+      "parrafo": 4,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La autorización para ejercer una actividad remunerada en el Estado receptor, obtenida conforme al procedimiento que establece el presente acuerdo, se extinguirá en un plazo máximo de dos meses, contados desde la fecha en que cesen las funciones del miembro de la misión diplomática u oficina consular a cuyo cargo esté",
+      "parrafo": 32,
+      "truncada": true
+    }
   }
 }

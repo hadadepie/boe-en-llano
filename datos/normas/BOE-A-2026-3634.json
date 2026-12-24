@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El propósito de este acuerdo es establecer las condiciones mutuamente acordadas para la emisión de Certificados de Reconocimiento Españoles, en adelante llamados Refrendos de la Bandera Española, a Títulos apropiados, tal como son definidos en el Convenio STCW.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este acuerdo entrará en vigor en la última de las siguientes dos fechas:",
+      "parrafo": 69,
+      "truncada": false
+    }
   }
 }

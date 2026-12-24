@@ -126,5 +126,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las actuaciones realizadas a través de medios electrónicos, informáticos y telemáticos en los procedimientos de aplicación de los tributos cuya tramitación corresponda a la Dirección General de Tributos se regirán por la normativa aplicable a la Agencia Estatal de Administración Tributaria salvo que exista normativa",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor al día siguiente de su publicación en el «Boletín Oficial del Estado» y será aplicable cuando produzca efectos la resolución que, en desarrollo de aquella, dicte la persona titular de la Dirección General de Tributos del Ministerio de Hacienda que será asimismo objeto de publicación",
+      "parrafo": 45,
+      "truncada": true
+    }
   }
 }

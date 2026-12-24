@@ -107,5 +107,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta circular tiene por objeto desarrollar el Sistema de Información Regulatoria de Costes (IRC) para la captación y tratamiento de la información técnico-económica de la actividad regulada de distribución de gas natural, incluyendo las actividades vinculadas a la distribución de gas natural y las actividades conexas,",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta Circular surtirá efectos el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 197,
+      "truncada": false
+    }
   }
 }

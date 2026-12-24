@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crean las «Infraestructuras de investigación europeas para las tecnologías de obtención de imágenes en ciencias biológicas y biomédicas» como Consorcio de Infraestructuras de Investigación Europeas (ERIC), de conformidad con el Reglamento (CE) n.o 723/2009 del Consejo (1), denominado «Consorcio de Infraestructuras",
+      "parrafo": 45,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El informe será aprobado por el Consejo de Administración de Euro-BioImaging y se transmitirá a la Comisión Europea y a las autoridades públicas pertinentes en un plazo de seis meses desde el final del ejercicio financiero correspondiente.",
+      "parrafo": 294,
+      "truncada": false
+    }
   }
 }

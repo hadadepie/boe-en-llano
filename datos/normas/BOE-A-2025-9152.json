@@ -108,5 +108,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El nuevo tipo de interés efectivo anual aplicable a los préstamos cualificados concedidos por las entidades de crédito para financiar actuaciones protegidas en materia de vivienda y suelo, en el marco de los convenios suscritos para el Programa 1998 del Plan de Vivienda 1996-1999, entre las entidades de crédito, y el",
+      "parrafo": 48,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Este tipo de interés efectivo, revisado y modificado, será de aplicación a los préstamos cualificados vivos y tendrá vigencia a partir de la publicación en el «Boletín Oficial del Estado», desde el inicio de la siguiente anualidad completa de amortización de cada préstamo.",
+      "parrafo": 49,
+      "truncada": false
+    }
   }
 }

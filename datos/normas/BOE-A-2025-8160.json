@@ -223,5 +223,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene como objeto establecer las obligaciones de vigilancia de la persona titular de la explotación y el régimen de visitas zoosanitarias, de conformidad con lo establecido en la normativa de sanidad animal de la Unión Europea y determina las funciones asignadas al profesional veterinario, así",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día 1 de junio de 2025.",
+      "parrafo": 340,
+      "truncada": false
+    }
   }
 }

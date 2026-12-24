@@ -109,5 +109,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En el anexo VII del Acuerdo, la sección B se sustituye por el texto que figura en el anexo IX del presente Protocolo.",
+      "parrafo": 99,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Protocolo entrará en vigor entre la Parte UE y cada País Andino signatario individual el primer día del mes siguiente a la fecha de recepción por el Depositario de las últimas notificaciones mencionadas en el párrafo 2 con respecto a la Parte UE y el País Andino signatario correspondiente.",
+      "parrafo": 159,
+      "truncada": false
+    }
   }
 }

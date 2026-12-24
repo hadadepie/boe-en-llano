@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el currículo para la enseñanza de formación de oficiales para la integración en el Cuerpo General del Ejército de Tierra, mediante la forma de ingreso, por promoción interna de personal de la escala de suboficiales, sin exigencia de titulación universitaria previa, con créditos adquiridos, cuyo texto se",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 18,
+      "truncada": false
+    }
   }
 }

@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de esta orden ministerial es regular la edición y difusión del «Boletín Oficial del Ministerio de Defensa» (BOD), fijar su contenido y estructura, y establecer los aspectos esenciales del procedimiento de publicación de documentos para dotar a la edición electrónica del BOD de validez jurídica.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 171,
+      "truncada": false
+    }
   }
 }

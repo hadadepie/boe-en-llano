@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Queda derogada la Ley 2/2018, de 13 de abril, de memoria y reconocimiento democráticos de las Illes Balears.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor al día siguiente de su publicación en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "De conformidad con lo previsto en el artículo 18 del Decreto núm. 10/2018, de 14 de febrero, por el que se establece el régimen jurídico de los conciertos sociales en la Región de Murcia en los servicios sociales especializados en los sectores de personas mayores y personas con discapacidad, que determina que los",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de la Región de Murcia».",
+      "parrafo": 10,
+      "truncada": false
+    }
   }
 }

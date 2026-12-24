@@ -89,5 +89,18 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Consejo de Ministros, en su reunión de 1 de julio de 2025, a propuesta de la Vicepresidenta Primera del Gobierno y Ministra de Hacienda y del Ministro para la Transformación Digital y de la Función Pública, ha aprobado un acuerdo por el que se aprueba el incremento del 0,5 por ciento de las retribuciones del",
+      "parrafo": 1,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Digital y de la Función Pública, ha aprobado un acuerdo por el que se aprueba el incremento del 0,5 por ciento de las retribuciones del personal al servicio del sector público previsto en el artículo 6.2 del Real Decreto-ley 4/2024, de 26 de junio, por el que se prorrogan determinadas medidas para afrontar",
+      "parrafo": 1,
+      "truncada": true,
+      "importe": "0,5 por ciento"
+    }
   }
 }

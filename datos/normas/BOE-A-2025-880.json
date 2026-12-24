@@ -122,5 +122,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La información sobre las comisiones y gastos en el documento de información general sobre el plan de pensiones y en el documento de datos fundamentales para el partícipe, a la cual hace referencia el artículo 1, se reportará de acuerdo con el modelo previsto en el anexo I.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta circular entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 66,
+      "truncada": false
+    }
   }
 }

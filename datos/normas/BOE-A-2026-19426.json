@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Establecer la tasa de retribución financiera aplicable a las actividades de transporte, regasificación y gestión técnica del sistema de gas natural en el periodo regulatorio 2027-2032.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente circular entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 50,
+      "truncada": false
+    }
   }
 }

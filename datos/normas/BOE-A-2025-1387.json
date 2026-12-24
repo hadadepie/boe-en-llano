@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Donante se compromete a aportar ayuda financiera para la realización de los proyectos en las áreas temáticas de reasentamiento, retorno voluntario asistido y reintegración, movilidad laboral e inclusión social descritos en la cláusula 1.3 (los «Proyectos») por un valor total de EUR 4.000.000,00 (cuatro millones de",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este Acuerdo entrará en vigor una vez firmado por los representantes de ambas Partes.",
+      "parrafo": 98,
+      "truncada": false
+    }
   }
 }

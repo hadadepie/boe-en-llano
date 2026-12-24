@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba la propuesta de enmienda del Convenio Constitutivo del Fondo Monetario Internacional que figura como anexo II de esta resolución (la «propuesta de enmienda sobre la reforma del Directorio Ejecutivo»).",
+      "parrafo": 33,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los países miembros pagarán al Fondo el aumento de su cuota dentro del plazo de 30 días a contar desde la última de las fechas siguientes: a) la fecha en que notifiquen al Fondo su aceptación, o b) la fecha en que se hayan cumplido todas las condiciones establecidas en el párrafo 3, con la salvedad de que el Directorio",
+      "parrafo": 23,
+      "truncada": true
+    }
   }
 }

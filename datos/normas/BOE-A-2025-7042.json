@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La regulación del funcionamiento orgánico del Consejo de Gobierno de la Universidad se establece en el Reglamento del Consejo de Gobierno de la UVic-UCC.",
+      "parrafo": 330,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Pronunciarse, de forma razonada, sobre el plan de acción para la facultad o escuela correspondiente que presenten el nuevo decano o decana o director o directora en un plazo máximo de seis meses después de su nombramiento.",
+      "parrafo": 462,
+      "truncada": false
+    }
   }
 }

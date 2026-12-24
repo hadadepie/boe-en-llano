@@ -127,5 +127,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento del certificado profesional en Construcción en piedra seca y de los grados B y A vinculados a este, con carácter oficial y validez en todo el territorio nacional, así como de su currículo.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 134,
+      "truncada": false
+    }
   }
 }

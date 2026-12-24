@@ -146,5 +146,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Secretaría de Estado de Ciencia, Innovación y Universidades ejercerá, bajo la superior dirección de la persona titular del Ministerio de Ciencia, Innovación y Universidades, respecto de las unidades dependientes de ella, las atribuciones previstas en el artículo 62 de la Ley 40/2015, de 1 de octubre, de Régimen",
+      "parrafo": 33,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 335,
+      "truncada": false
+    }
   }
 }

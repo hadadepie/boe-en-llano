@@ -109,5 +109,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente acuerdo tiene por objeto establecer el marco y las condiciones de cooperación institucional entre las Partes para impulsar la enseñanza y estudio de la lengua y cultura españolas a través del programa de Secciones Bilingües en la Escuela, con el fin de fomentar una educación bilingüe y multicultural que",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este acuerdo entrará en vigor en la fecha de la última firma por las dos Partes y permanecerá en vigor por un período de cuatro (4) años.",
+      "parrafo": 36,
+      "truncada": false
+    }
   }
 }

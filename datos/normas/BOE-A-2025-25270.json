@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Con el objeto de cumplir con los fines que tiene SEPES Entidad Pública Empresarial de Suelo, y ante los nuevos retos mandatados por el Gobierno, entre los que destaca la necesidad de producción de viviendas en alquiler asequible y para potenciar y priorizar los desarrollos urbanísticos de carácter residencial, incluida",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 104,
+      "truncada": false
+    }
   }
 }

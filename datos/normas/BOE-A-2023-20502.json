@@ -92,5 +92,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se convocan elecciones parciales a la Presidencia de aquellas Entidades Locales Menores de la Comunidad Autónoma de Cantabria en las que no se presentaron candidaturas en las pasadas elecciones del 28 de mayo de 2023 y que aparecen relacionadas en el anexo a este decreto.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

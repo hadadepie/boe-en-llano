@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se introducen las siguientes modificaciones en la Ley 6/2023, de 23 de febrero, de protección y modernización de la agricultura social y familiar y del patrimonio agrario de Aragón",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 103,
+      "truncada": false
+    }
   }
 }

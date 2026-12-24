@@ -115,5 +115,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Resolución de 1 de julio de 2011, de la Intervención General de la Administración del Estado, por la que se aprueba la adaptación del Plan General de Contabilidad Pública a las entidades que integran el sistema de la Seguridad Social.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 200,
+      "truncada": false
+    }
   }
 }

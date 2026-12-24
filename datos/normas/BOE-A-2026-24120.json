@@ -168,5 +168,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Desde el 1 de enero de 2027 hasta la aprobación de la Ley de Presupuestos Generales del Estado para el año 2027, a los efectos de lo dispuesto en los artículos 11.2 y 12 a 20 de la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y ciudades",
+      "parrafo": 89,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 257,
+      "truncada": false
+    }
   }
 }

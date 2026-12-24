@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto la creación y regulación de la Comisión Ministerial de Administración Digital del Ministerio de Vivienda y Agenda Urbana, como órgano colegiado responsable del impulso y de la coordinación interna de la política del Departamento y sus organismos públicos en materia de administración digital,",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 88,
+      "truncada": false
+    }
   }
 }

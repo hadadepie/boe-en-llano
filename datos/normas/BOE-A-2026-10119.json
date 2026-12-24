@@ -103,5 +103,17 @@
       "duracion": "título: «volcan»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el primer párrafo del apartado tres de la disposición adicional sexta del texto refundido de las normas legales aprobadas por la Comunidad Autónoma de Canarias en relación al Impuesto General Indirecto Canario y el Arbitrio sobre Importaciones y Entregas de Mercancías en las Islas Canarias, aprobado por",
+      "parrafo": 37,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Decreto-ley entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Canarias, con efectos desde el día 1 de enero de 2026.",
+      "parrafo": 40,
+      "truncada": false
+    }
   }
 }

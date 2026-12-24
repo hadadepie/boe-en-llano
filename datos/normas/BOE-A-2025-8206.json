@@ -129,5 +129,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Circular 1/2018, de 12 de marzo, de la Comisión Nacional del Mercado de Valores, sobre advertencias relativas a instrumentos financieros.",
+      "parrafo": 669,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Circular entrará en vigor a los 20 días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 700,
+      "truncada": false
+    }
   }
 }

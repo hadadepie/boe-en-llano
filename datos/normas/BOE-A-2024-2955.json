@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "– Por parte del Reino de España, el Instituto de la Cinematografía y de las Artes Audiovisuales y, en su caso, las autoridades competentes de las Comunidades Autónomas.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor en la fecha de las últimas notificaciones, por la vía diplomática, en que una de las partes comunique a la otra el cumplimiento de los requisitos establecidos en su normativa interna para dicho fin.",
+      "parrafo": 74,
+      "truncada": false
+    }
   }
 }

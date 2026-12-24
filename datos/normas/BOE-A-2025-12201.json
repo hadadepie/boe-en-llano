@@ -92,5 +92,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden ETD/669/2020, de 8 de julio, por la que se crea y regula el Consejo Asesor de Asuntos Económicos.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial producirá efectos desde el momento de su firma.",
+      "parrafo": 17,
+      "truncada": false
+    }
   }
 }

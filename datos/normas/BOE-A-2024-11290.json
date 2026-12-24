@@ -93,5 +93,17 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se actualizan las cuantías recogidas en el anexo V de la Ley 31/2022, de 23 de diciembre",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 96,
+      "truncada": false
+    }
   }
 }

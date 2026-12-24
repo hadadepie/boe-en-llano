@@ -107,5 +107,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente circular tiene por objeto modificar la Circular 1/2026, de 18 de marzo, de la Comisión Nacional de los Mercados y la Competencia, por la que se regula el Registro de Alias, con el fin de acordar con carácter transitorio preinscribir los alias cuya inscripción haya sido solicitada antes de las 15 horas del",
+      "parrafo": 27,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La circular entró en vigor al día siguiente de su publicación en el BOE (esto es, el 28 de marzo de 2026).",
+      "parrafo": 5,
+      "truncada": false
+    }
   }
 }

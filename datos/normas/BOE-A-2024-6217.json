@@ -112,5 +112,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el Estatuto del Fondo Español de Garantía Agraria, Organismo Autónomo (FEGA), cuyo texto se inserta a continuación.",
+      "parrafo": 45,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 60,
+      "truncada": false
+    }
   }
 }

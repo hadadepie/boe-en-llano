@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este Real Decreto tiene por objeto la creación del Consejo de la Productividad de España (en adelante, el Consejo), dando así cumplimiento a la Recomendación del Consejo de la Unión Europea, de 20 de septiembre de 2016, sobre la creación de consejos nacionales de productividad.",
+      "parrafo": 28,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 147,
+      "truncada": false
+    }
   }
 }

@@ -123,5 +123,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de los anexos 2.I, 2.II, 2.III y 2.IV del Real Decreto 713/2010, de 28 de mayo, sobre registro y depósito de convenios colectivos, acuerdos colectivos de trabajo y planes de igualdad.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 15 de enero de 2026 y resultará plenamente aplicable a todos los convenios colectivos y acuerdos colectivos de trabajo que se presenten a partir de esa fecha en la plataforma que da soporte al registro electrónico de convenios, con independencia de la fecha de suscripción del",
+      "parrafo": 29,
+      "truncada": true
+    }
   }
 }

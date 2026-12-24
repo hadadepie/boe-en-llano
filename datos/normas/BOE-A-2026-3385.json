@@ -733,5 +733,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica la Ley 9/2021, de 25 de febrero, de simplificación administrativa y de apoyo a la reactivación económica de Galicia",
+      "parrafo": 1065,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Las obras deberán concluir en el plazo máximo de dos años.",
+      "parrafo": 181,
+      "truncada": false
+    }
   }
 }

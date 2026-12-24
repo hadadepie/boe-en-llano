@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden TMD/369/2024, de 24 de abril por la que se crean y regulan la Junta de Contratación y la Mesa de Contratación de los Servicios Centrales en el Ministerio de Política Territorial y Memoria Democrática y la Mesa de Contratación de los Servicios Periféricos integrados en las Delegaciones del",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    }
   }
 }

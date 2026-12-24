@@ -115,5 +115,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la presente orden es detallar los aspectos técnicos, funcionales y de contenido recogidos en el Reglamento que establece los requisitos que deben adoptar los sistemas y programas informáticos o electrónicos que soporten los procesos de facturación de empresarios y profesionales, y la estandarización de",
+      "parrafo": 40,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de la aplicación de lo establecido por la disposición final cuarta del Real Decreto 1007/2023, de 5 de diciembre.",
+      "parrafo": 264,
+      "truncada": false
+    }
   }
 }

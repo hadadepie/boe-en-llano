@@ -146,5 +146,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Ministerio de Economía, Comercio y Empresa es el departamento de la Administración General del Estado encargado de la propuesta, coordinación y ejecución de la política del Gobierno en materia económica, a través de reformas para la mejora de la competitividad y del comercio, centrada en el apoyo a la empresa y en",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 462,
+      "truncada": false
+    }
   }
 }

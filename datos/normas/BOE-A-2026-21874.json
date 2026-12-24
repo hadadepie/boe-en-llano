@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden EDU/2157/2010, de 30 de julio, por la que se regula el currículo mixto de las enseñanzas acogidas al Acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat en centros docentes españoles, así como los requisitos para su",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de Estado».",
+      "parrafo": 92,
+      "truncada": false
+    }
   }
 }

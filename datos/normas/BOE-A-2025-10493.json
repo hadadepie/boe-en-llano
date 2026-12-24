@@ -144,5 +144,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Subdirección General de Intervención y Fiscalización del sistema de la Seguridad Social realizará las siguientes funciones",
+      "parrafo": 67,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 190,
+      "truncada": false
+    }
   }
 }

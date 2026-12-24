@@ -107,5 +107,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Una vez realizados los procesos indicados en el apartado anterior, la IGAE enviará, al menos una vez al mes, a la Agencia Estatal de Administración Tributaria (en adelante, AEAT) la relación certificada de deudas en descubierto ajustada al modelo del fichero contemplado en el anexo I, o mediante el servicio web",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "A tal efecto, se dará traslado de copia del escrito de interposición advirtiendo de que se formará el expediente administrativo con los antecedentes disponibles y que se dará traslado al Tribunal dentro del plazo de un mes previsto en el artículo 235.3 de la Ley 58/2003, de 17 de diciembre, General Tributaria,",
+      "parrafo": 45,
+      "truncada": true
+    }
   }
 }

@@ -194,5 +194,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Código Alimentario Español, aprobado por Decreto 2484/1967, de 21 de septiembre, queda modificado",
+      "parrafo": 43,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de marzo de 2026.",
+      "parrafo": 245,
+      "truncada": false
+    }
   }
 }

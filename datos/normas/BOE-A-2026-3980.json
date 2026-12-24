@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 262/2019, de 12 de abril, por el que se establece la estructura de las Consejerías del Ministerio de Agricultura, Pesca y Alimentación en el exterior y se regula la organización, funciones y provisión de puestos de trabajo.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 42,
+      "truncada": false
+    }
   }
 }

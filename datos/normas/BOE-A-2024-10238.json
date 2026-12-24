@@ -141,5 +141,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Ministerio de Trabajo y Economía Social es el Departamento encargado de la propuesta y ejecución de la política del Gobierno en materia de trabajo y relaciones laborales, de empleo, de trabajo autónomo, de economía social y de responsabilidad social de las empresas.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 272,
+      "truncada": false
+    }
   }
 }

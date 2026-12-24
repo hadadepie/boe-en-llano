@@ -113,5 +113,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Comisión Ministerial de Administración Digital del Ministerio de Hacienda es el órgano colegiado responsable del impulso y de la coordinación del departamento en materia de Administración Digital, actuando asimismo como órgano de enlace con la Agencia Estatal de Administración Digital, dependiente de la Secretaría",
+      "parrafo": 9,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Lo previsto en esta orden se entiende sin perjuicio de las competencias que corresponden a la Agencia Estatal de Administración Tributaria, con lo que la orden solo se aplicará a la Agencia Estatal de Administración Tributaria en cuanto sea compatible con su normativa específica.",
+      "parrafo": 149,
+      "truncada": false
+    }
   }
 }

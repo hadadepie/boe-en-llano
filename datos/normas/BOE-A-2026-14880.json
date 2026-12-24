@@ -96,5 +96,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Mediante el presente real decreto se crea una nueva vocalía en el Tribunal Administrativo Central de Recursos Contractuales para atender al volumen de asuntos sometidos a su conocimiento, conforme a lo dispuesto en el artículo 45.1 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

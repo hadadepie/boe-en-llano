@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Tipo impositivo del Impuesto sobre el Valor Añadido aplicable a determinadas entregas y adquisiciones intracomunitarias de productos energéticos durante el mes de agosto de 2026.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto foral legislativo de armonización tributaria entrará en vigor el día de su publicación en el «Boletín Oficial de Navarra» con los efectos en él establecidos.",
+      "parrafo": 36,
+      "truncada": false
+    }
   }
 }

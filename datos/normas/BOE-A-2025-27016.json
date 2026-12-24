@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea una Oficina Consular en Bangalore, con categoría de Consulado General, dependiente orgánica y funcionalmente de la Misión Diplomática Permanente de España en la República de la India y con jurisdicción sobre los siguientes Estados: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu y el territorio de Puducherry.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    }
   }
 }

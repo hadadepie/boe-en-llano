@@ -88,5 +88,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobar los Estatutos de la Universidad de Valladolid, que se incorporan como anexo del presente acuerdo.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La mencionada Ley Orgánica 2/2023, en su disposición transitoria primera, otorga a las Universidades públicas un plazo de tres años, desde su entrada en vigor, para adaptar sus respectivos estatutos.",
+      "parrafo": 360,
+      "truncada": false
+    }
   }
 }

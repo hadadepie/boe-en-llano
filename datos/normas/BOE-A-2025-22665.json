@@ -115,5 +115,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las reglas previstas para la elaboración de las candidaturas electorales en los artículos 44.bis, 187.2 y 206 de la LOREG o en la legislación electoral autonómica aplicable que establezca un sistema de elaboración de listas, cuyo objetivo sea favorecer la representación paritaria y la presencia equilibrada de mujeres y",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La presente instrucción, dado su carácter general, conforme al artículo 18.6 de la LOREG, se publicará en el «Boletín Oficial del Estado» y será de aplicación a partir del día siguiente al de su publicación.",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

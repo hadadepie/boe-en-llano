@@ -114,5 +114,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto establecer las normas de gestión del pago por medios telemáticos de la tasa de solicitud de expedición de pasaporte ordinario, comprendida en el ámbito de aplicación de la Ley 9/2011, de 10 de mayo, de tasas consulares, que se efectúen a través de la sede electrónica del Ministerio de",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

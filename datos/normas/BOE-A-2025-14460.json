@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el punto 12 del artículo 50 de la Ley 8/2012, de 19 de julio, del turismo de las Illes Balears, que quedará redactado",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "En caso de que se produzcan estas alteraciones, la persona comercializadora de la vivienda, a partir de que tenga constancia de los hechos, requerirá que el abandono de la misma por el cliente se haga en un plazo máximo de veinticuatro horas.",
+      "parrafo": 12,
+      "truncada": false
+    }
   }
 }

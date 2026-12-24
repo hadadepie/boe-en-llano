@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Texto Refundido de las Disposiciones Legales del Principado de Asturias en materia de Tributos Cedidos por el Estado, aprobado por Decreto Legislativo 2/2014, de 22 de octubre.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 108,
+      "truncada": false
+    }
   }
 }

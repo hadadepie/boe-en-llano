@@ -93,5 +93,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Continúa la suspensión del otorgamiento de autorizaciones de arrendamiento de vehículos con conductor y de licencias de autotaxi, establecida en la disposición transitoria primera de la Ley 1/2024, de 16 de febrero, de mejora de la regulación de los servicios de transporte con vehículos de hasta nueve plazas en las",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto ley entra en vigor el mismo día de su publicación en el «Boletín Oficial de las Illes Balears».",
+      "parrafo": 28,
+      "truncada": false
+    }
   }
 }

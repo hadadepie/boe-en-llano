@@ -112,5 +112,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica la tabla recogida en el apartado primero del anexo I del Acuerdo de Consejo de Ministros, de 27 de diciembre de 2022 (modificado por Acuerdo de Consejo de Ministros de 5 de diciembre de 2023), por el que se establecen los términos y condiciones del segundo tramo de la línea de avales a financiación",
+      "parrafo": 34,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "«En el plazo de un mes desde la formalización de la operación, la entidad financiera deberá comunicar al ICO la operación formalizada y solicitar el aval.",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

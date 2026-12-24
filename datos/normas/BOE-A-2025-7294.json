@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A partir de la fecha de aplicación de esta orden se modifican las condiciones de operación en los siguientes apartados",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "A partir de la fecha de aplicación de esta orden se modifican las condiciones de operación en los siguientes apartados:",
+      "parrafo": 8,
+      "truncada": false
+    }
   }
 }

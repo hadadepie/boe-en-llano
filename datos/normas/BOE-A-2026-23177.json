@@ -729,5 +729,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de este real decreto es la adopción de las medidas que se concretan en los siguientes artículos y disposiciones para llevar a cabo el impulso de la tecnología DAB+ en el servicio de comunicación audiovisual de radiodifusión sonora digital terrestre.",
+      "parrafo": 27,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Real Decreto entrará en vigor a los tres meses a contar desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 234,
+      "truncada": false
+    }
   }
 }

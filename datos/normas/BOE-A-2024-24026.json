@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los preceptos del texto refundido de la Ley Foral del Impuesto sobre la Renta de las Personas Físicas, aprobado por el Decreto Foral Legislativo 4/2008, de 2 de junio, que a continuación se relacionan, quedarán redactados",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra», con los efectos en ella previstos.",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Cuando por motivos de carácter técnico, de dimensión excepcional o teniendo en cuenta la metodología de trabajo y con el fin de garantizar la eficiencia se justifique en la memoria, de forma motivada, que la contratación conjunta es necesaria para la ejecución correcta de las obras o puede afectar de forma",
+      "parrafo": 38,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 70,
+      "truncada": false
+    }
   }
 }

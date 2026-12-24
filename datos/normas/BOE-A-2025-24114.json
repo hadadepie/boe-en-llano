@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Régimen excepcional de los créditos de la hacienda pública de la Generalitat de Catalunya derivados de la gestión de las prestaciones económicas para jóvenes extutelados, para menores de edad en situación de riesgo o por el acogimiento de menores de edad tutelados o bajo la guarda protectora de la Generalitat de",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

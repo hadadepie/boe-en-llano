@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A partir de la fecha de aplicación de esta orden, la tarifa de referencia queda establecida para cada una de las rutas, en los siguientes importes por trayecto",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "A partir de la fecha de aplicación de esta orden, la tarifa de referencia queda establecida para cada una de las rutas, en los siguientes importes por trayecto:",
+      "parrafo": 7,
+      "truncada": false
+    }
   }
 }

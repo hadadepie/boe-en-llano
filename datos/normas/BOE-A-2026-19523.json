@@ -86,5 +86,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobar la modificación de la dirección electrónica de la sede electrónica de la Autoridad Independiente de Protección del Informante, A.A.I.",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 13,
+      "truncada": false
+    }
   }
 }

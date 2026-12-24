@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La instrucción tercera de la Resolución de 16 de julio de 2004, de la Tesorería General de la Seguridad Social, sobre determinación de funciones en materia de gestión recaudatoria de la Seguridad Social, queda redactada",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta resolución surtirá efectos a partir del día 1 de julio de 2024, fecha de entrada en vigor de la reforma del artículo 80.4 del Reglamento General de Recaudación de la Seguridad Social, efectuada por el apartado uno del artículo primero del Real Decreto 322/2024, de 26 de marzo, por el que se modifican el Reglamento",
+      "parrafo": 12,
+      "truncada": true
+    }
   }
 }

@@ -109,5 +109,17 @@
       "duracion": "«durante el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Establecer, en la Comunidad Foral de Navarra las restricciones a la circulación durante 2024 que a continuación se relacionan, sin perjuicio de las restricciones temporales que, en su caso, puedan imponerse",
+      "parrafo": 6,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta resolución producirá efectos durante todo el año 2024 y, en todo caso, hasta que se apruebe la resolución por la que se establezcan medidas especiales de regulación del tráfico en la Comunidad Foral de Navarra para el año 2025, con excepción de las restricciones por fechas concretas de los anexos I y II.",
+      "parrafo": 59,
+      "truncada": false
+    }
   }
 }

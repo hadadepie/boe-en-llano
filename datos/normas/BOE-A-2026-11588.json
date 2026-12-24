@@ -110,5 +110,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Direcciones Provinciales del Instituto Social de la Marina.",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Lo dispuesto en la presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 77,
+      "truncada": false
+    }
   }
 }

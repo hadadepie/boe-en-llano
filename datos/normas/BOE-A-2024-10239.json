@@ -128,5 +128,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Secretaría de Estado de Energía es el órgano superior del Ministerio para la Transición Ecológica y el Reto Demográfico que, bajo la dependencia de la persona titular del Departamento ministerial, dirige y coordina la ejecución de las competencias que corresponden a este Departamento en relación con la formulación",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 547,
+      "truncada": false
+    }
   }
 }

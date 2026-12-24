@@ -124,5 +124,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto establecer los requisitos y procesos de gestión de los avales que se constituyan en cumplimiento de lo dispuesto en el apartado undécimo del anexo de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, en la redacción dada al mismo por la disposición final primera",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día 1 de enero de 2026 y, sin perjuicio de lo dispuesto en el número 5.º del apartado undécimo del anexo de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, se aplicará por primera vez a las extracciones realizadas a partir del día 1 de febrero de 2026.",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

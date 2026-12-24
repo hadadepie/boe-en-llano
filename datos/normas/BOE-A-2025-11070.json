@@ -129,5 +129,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Con vigencia para el periodo comprendido desde el día 1 de julio de 2025 hasta el 30 de junio de 2029, ambos inclusive, la plantilla reglamentaria para los distintos empleos y escalas del Cuerpo de la Guardia Civil, excepto la correspondiente al primer empleo de cada escala será la siguiente",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día 1 de julio de 2025.",
+      "parrafo": 155,
+      "truncada": false
+    }
   }
 }

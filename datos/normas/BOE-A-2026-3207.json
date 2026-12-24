@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "– Declaración responsable referente a que los fondos aportados por la Diputación de Barcelona se han destinado al cumplimiento de los objetivos de este acuerdo.",
+      "parrafo": 125,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor en la fecha de la última firma y finalizará transcurridos cuatro años des de la misma.",
+      "parrafo": 139,
+      "truncada": false
+    }
   }
 }
