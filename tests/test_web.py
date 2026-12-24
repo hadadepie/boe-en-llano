@@ -1209,3 +1209,96 @@ def test_que_es_no_repite_la_frase_que_ya_ensena_lo_esencial():
         assert "Según la propia norma:" in d[caso]["respuesta"], caso
         assert "regular las ayudas al alquiler" in d[caso]["respuesta"], caso
         assert d[caso]["detalle"].count(cambia) == 1, caso
+
+
+# Buscador de la portada: ejecuta el buscarNormas real con filas de prueba y devuelve [ids, equivalencias] de cada consulta.
+GUION_BUSCAR = r"""
+const fs = require("fs"), vm = require("vm");
+const nodo = () => ({ append() {}, setAttribute() {}, addEventListener() {} });
+const contexto = { console, window: {}, document: { title: "", createElement: nodo, addEventListener() {} } };
+vm.createContext(contexto);
+for (const f of ["app.js", "equivalencias.js", "portada.js"]) vm.runInContext(fs.readFileSync(`${process.argv[1]}/${f}`, "utf8"), contexto);
+const { filas, consultas } = JSON.parse(process.argv[2]);
+Object.assign(contexto, { filas, consultas });
+console.log(vm.runInContext(`
+  const lista = filas.map(filaBuscable);
+  JSON.stringify(consultas.map((q) => {
+    const r = buscarNormas(lista, q);
+    return r && [r.filas.map((f) => f[0]), r.equivalencias, textoCuenta(r.filas.length, r.equivalencias)];
+  }));
+`, contexto));
+"""
+
+# De la más reciente a la más antigua (como buscar.json). Titulares como los del BOE, algunos resumidos y con id de prueba.
+NORMAS_BUSCAR = {
+    "BOE-A-2026-26373": "Para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+    "BOE-A-2026-22617": "Subvenciones para la promoción de vivienda destinada al alquiler asequible.",
+    "BOE-A-2026-20001": "Se adoptan medidas urgentes para reforzar la estabilidad de los contratos de arrendamiento de vivienda habitual.",
+    "BOE-A-2025-20002": "Recurso de amparo n.º 2951/2025, interpuesto por el Ministerio Fiscal.",
+    "BOE-A-2025-15741": "Se amplía el permiso de nacimiento y cuidado, mediante la modificación del texto refundido de la Ley del Estatuto de los Trabajadores…",
+    "BOE-A-2025-10001": "Suspensión de autorizaciones de arrendamiento de vehículos con conductor y de licencias de autotaxi.",
+    "BOE-A-2025-10000": "Se determinan las condiciones para la cobertura en caso de impagos del alquiler de viviendas.",
+    "BOE-A-2024-10000": "Se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la protección por desempleo.",
+}
+
+
+def buscar(*consultas, normas=None):
+    filas = [[i, "2026-01-01", t, 0, "Directo", "46/2026" if i.endswith("26373") else None]
+             for i, t in (normas or NORMAS_BUSCAR).items()]
+    r = subprocess.run(["node", "-e", GUION_BUSCAR, str(WEB), json.dumps({"filas": filas, "consultas": consultas})],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    return json.loads(r.stdout)
+
+
+con_node = pytest.mark.skipif(not shutil.which("node"), reason="sin Node.js (en la Action sí está)")
+
+
+@con_node
+def test_el_buscador_entiende_palabras_corrientes_y_dice_que_ha_buscado():
+    pensiones, de_las, paternidad, baja = buscar("subida pensiones", "Subida de las pensiones", "permiso paternidad", "baja por paternidad")
+    assert pensiones == de_las == [["BOE-A-2026-26373"], ["revalorización"], "1 norma coincide. También se ha buscado: revalorización."]
+    assert paternidad[:2] == baja[:2] == [["BOE-A-2025-15741"], ["nacimiento y cuidado"]]
+
+
+@con_node
+def test_el_buscador_pone_primero_lo_literal_y_al_final_lo_que_esta_dentro_de_otra_palabra():
+    alquiler, paro = buscar("alquiler", "paro")
+    # Las dos literales, aunque una sea más antigua que la equivalente; el alquiler de coches no entra.
+    assert alquiler[:2] == [["BOE-A-2026-22617", "BOE-A-2025-10000", "BOE-A-2026-20001"], ["arrendamiento de vivienda"]]
+    assert paro[:2] == [["BOE-A-2024-10000", "BOE-A-2025-20002"], ["desempleo"]]  # «amparo», detrás pero sin perderse
+
+
+@con_node
+def test_sin_equivalencia_la_busqueda_es_la_literal_de_siempre():
+    pensiones, identificador, numero, nada, corta = buscar(
+        "pensiones", "BOE-A-2025-15741", "46/2026", "subida zanahorias", "a")
+    assert pensiones == [["BOE-A-2026-26373"], [], "1 norma coincide."]
+    assert identificador[:2] == [["BOE-A-2025-15741"], []]
+    assert numero[:2] == [["BOE-A-2026-26373"], []]
+    assert nada[:2] == [[], []]  # la equivalencia no cubre la otra palabra: ni resultados ni aviso
+    assert corta is None
+
+
+@con_node
+def test_las_coincidencias_dentro_de_palabra_no_tapan_la_equivalencia():
+    normas = {f"BOE-A-2026-{i}": "Transposición de la Directiva (UE) 2019/1158." for i in range(100, 130)}
+    normas["BOE-A-2025-1"] = "Se modifica el Reglamento del Impuesto sobre el Valor Añadido (Directiva 2006/112/CE)."
+    (ids, usadas, cuenta), = buscar("iva", normas=normas)
+    assert ids[0] == "BOE-A-2025-1" and len(ids) == len(set(ids)) == 31
+    assert cuenta == ("31 normas coinciden; se muestran 25. Añade otra palabra para afinar. "
+                      "También se ha buscado: impuesto sobre el valor añadido.")
+
+
+@con_node
+def test_el_diccionario_del_buscador_esta_bien_escrito():
+    """Sin formas repetidas ni palabras vacías en `dice` (se quitan de la consulta y no coincidirían nunca)."""
+    guion = GUION_BUSCAR.split("const { filas")[0] + (
+        'console.log(vm.runInContext("JSON.stringify([EQUIVALENCIAS, [...PALABRAS_VACIAS]])", contexto));')
+    r = subprocess.run(["node", "-e", guion, str(WEB)], capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stderr
+    equivalencias, vacias = json.loads(r.stdout)
+    formas = [d for e in equivalencias for d in e["dice"]]
+    assert len(formas) == len(set(formas))
+    assert not [d for d in formas if set(d.split()) & set(vacias)]
+    assert all(e["dice"] and e["boe"] for e in equivalencias)

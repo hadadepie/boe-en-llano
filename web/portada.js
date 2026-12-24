@@ -165,25 +165,80 @@ function pintarDecisionesEsencial(normas, filas) {
 // Busca palabras del titular, el identificador BOE y el número oficial (33/2020) en todas las normas de todas las semanas (datos/buscar.json,
 // que solo se descarga al empezar a escribir). Sin tildes ni mayúsculas; todas las palabras
 // deben aparecer. Los resultados salen de la más reciente a la más antigua.
+// Si la consulta lleva una palabra corriente de EQUIVALENCIAS (equivalencias.js), se busca también cómo lo
+// escribe el BOE y el resultado lo dice. Sin equivalencia, la búsqueda es solo la literal.
 
 const MAX_RESULTADOS = 25;
-let busquedaDatos = null; // promesa de [{ fila, texto }]
+let busquedaDatos = null; // promesa de [{ fila, texto, palabras }]
+
+const PALABRAS_VACIAS = new Set(["a", "al", "de", "del", "el", "en", "la", "las", "los", "para", "por", "un", "una", "y"]);
 
 const sinTildes = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+// « palabra palabra »: solo letras y números, con espacio delante, para comparar desde el inicio de palabra.
+const enPalabras = (s) => ` ${sinTildes(s).replace(/[^a-z0-9]+/g, " ").trim()} `;
+
+function filaBuscable(fila) {
+  const texto = `${fila[2]} ${fila[0]} ${fila[5] || ""}`;
+  return { fila, texto: sinTildes(texto), palabras: enPalabras(texto) };
+}
 
 function cargarBusqueda() {
   if (!busquedaDatos) {
     busquedaDatos = cargarIndiceBusqueda()
-      .then((filas) => filas.map((fila) => ({ fila, texto: sinTildes(`${fila[2]} ${fila[0]} ${fila[5] || ""}`) })))
+      .then((filas) => filas.map(filaBuscable))
       .catch((error) => { busquedaDatos = null; throw error; });
   }
   return busquedaDatos;
 }
 
+// Equivalencias que tocan a la consulta: [{ cubre: palabras de la consulta que sustituye, boe: [{ expresion, clave }] }].
+function equivalenciasDe(consulta) {
+  const utiles = enPalabras(consulta).trim().split(" ").filter((p) => p && !PALABRAS_VACIAS.has(p));
+  const seguidas = ` ${utiles.join(" ")} `;
+  const tocan = EQUIVALENCIAS.flatMap(({ dice, boe }) => dice.map(enPalabras).filter((d) => seguidas.includes(d)).map((d) => ({ d, boe })));
+  return {
+    utiles,
+    // Si coinciden «subida sueldo» y «sueldo», vale solo la frase larga.
+    aplicables: tocan.filter(({ d }) => !tocan.some((otra) => otra.d !== d && otra.d.includes(d)))
+      .map(({ d, boe }) => ({ cubre: d.trim().split(" "), boe: boe.map((expresion) => ({ expresion, clave: enPalabras(expresion).trimEnd() })) })),
+  };
+}
+
+// { filas, equivalencias } o null si no hay nada que buscar. Con equivalencias, van primero las normas que llevan
+// las palabras escritas, luego las que llevan la expresión del BOE y al final las que solo las contienen
+// dentro de otra palabra («paro» en «amparo»). `equivalencias`: las que han traído alguna norma.
 function buscarNormas(lista, consulta) {
   const palabras = sinTildes(consulta).split(/\s+/).filter((p) => p.length >= 2);
   if (!palabras.length) return null;
-  return lista.filter((x) => palabras.every((p) => x.texto.includes(p))).map((x) => x.fila);
+  const literales = lista.filter((x) => palabras.every((p) => x.texto.includes(p)));
+  const { utiles, aplicables } = equivalenciasDe(consulta);
+  if (!aplicables.length) return { filas: literales.map((x) => x.fila), equivalencias: [] };
+
+  const lleva = (x, p) => x.palabras.includes(` ${p}`);
+  const enteras = literales.filter((x) => utiles.every((p) => lleva(x, p)));
+  const yaEstan = new Set(enteras);
+  const usadas = new Set();
+  const equivalentes = lista.filter((x) => {
+    if (yaEstan.has(x)) return false;
+    const halladas = aplicables.map((e) => ({ cubre: e.cubre, boe: e.boe.filter((b) => x.palabras.includes(b.clave)) })).filter((e) => e.boe.length);
+    const cubiertas = new Set(halladas.flatMap((e) => e.cubre));
+    if (!halladas.length || !utiles.every((p) => cubiertas.has(p) || lleva(x, p))) return false;
+    halladas.forEach((e) => e.boe.forEach((b) => usadas.add(b.expresion)));
+    return true;
+  });
+  if (!equivalentes.length) return { filas: literales.map((x) => x.fila), equivalencias: [] }; // nada que añadir: por fecha
+  equivalentes.forEach((x) => yaEstan.add(x));
+  const dentro = literales.filter((x) => !yaEstan.has(x));
+  return { filas: [...enteras, ...equivalentes, ...dentro].map((x) => x.fila), equivalencias: [...usadas] };
+}
+
+function textoCuenta(total, equivalencias) {
+  const cuantas = equivalencias.length ? MAX_RESULTADOS : `las ${MAX_RESULTADOS} más recientes`;
+  const cuenta = total > MAX_RESULTADOS
+    ? `${miles(total)} normas coinciden; se muestran ${cuantas}. Añade otra palabra para afinar.`
+    : `${plural(total, "norma coincide", "normas coinciden")}.`;
+  return cuenta + (equivalencias.length ? ` También se ha buscado: ${equivalencias.join(", ")}.` : "");
 }
 
 // buscar.json no trae ámbito, tipo ni recorrido: la tarjeta sale sin ellos.
@@ -210,8 +265,9 @@ function prepararBuscador() {
       return;
     }
     if (mio !== turno) return; // ya se ha escrito otra cosa
-    const encontradas = buscarNormas(lista, consulta);
-    if (encontradas === null) { panel.hidden = true; return; }
+    const resultado = buscarNormas(lista, consulta);
+    if (resultado === null) { panel.hidden = true; return; }
+    const { filas: encontradas, equivalencias } = resultado;
     panel.hidden = false;
     if (!encontradas.length) {
       $("resultados-cuenta").replaceChildren(
@@ -219,9 +275,7 @@ function prepararBuscador() {
         "(sección I del BOE) desde el 17/08/2023, así que no encontrarla no significa que no exista ni que sea falsa. " +
         "Puedes comprobarla en el buscador oficial: ",
         el("a", { href: "https://www.boe.es/buscar/", target: "_blank", rel: "noopener" }, "boe.es"), ".");
-    } else $("resultados-cuenta").textContent = encontradas.length > MAX_RESULTADOS
-        ? `${miles(encontradas.length)} normas coinciden; se muestran las ${MAX_RESULTADOS} más recientes. Añade otra palabra para afinar.`
-        : `${plural(encontradas.length, "norma coincide", "normas coinciden")}.`;
+    } else $("resultados-cuenta").textContent = textoCuenta(encontradas.length, equivalencias);
     $("resultados-lista").replaceChildren(...encontradas.slice(0, MAX_RESULTADOS).map(filaResultado));
   };
   campo.addEventListener("input", buscar);
