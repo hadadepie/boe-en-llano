@@ -96,5 +96,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto la creación y la regulación de las atribuciones, la composición y el funcionamiento de la Comisión Interministerial para la coordinación y el seguimiento de las medidas a favor de la conectividad y la digitalización de la economía y la sociedad en el ámbito de la Administración",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 47,
+      "truncada": false
+    }
   }
 }

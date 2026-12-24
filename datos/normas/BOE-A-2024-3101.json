@@ -98,16 +98,15 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 10/2017, de 27 de octubre, por la que se consolidan las disposiciones legales de la Comunidad Autónoma de La Rioja en materia de impuestos propios y tributos cedidos.",
+      "parrafo": 7,
+      "truncada": false
+    },
     "cuando": {
       "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de La Rioja».",
       "parrafo": 16,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "«2. En las adquisiciones mortis causa por sujetos pasivos incluidos en los grupos I y II del artículo 20.2.a) de la Ley 29/1987, de 18 de diciembre, del Impuesto sobre Sucesiones y Donaciones, se aplicará una deducción del 99 % de la cuota que resulte después de aplicar las deducciones estatales y autonómicas.»",
-      "parrafo": 9,
-      "truncada": false,
-      "importe": "99 %"
     },
     "plazo": {
       "cita": "Tampoco se exigirá cuando la donación sea en metálico, siempre que la entrega se haya realizado mediante transferencia bancaria y, en el plazo de treinta días hábiles desde que se produjo dicha entrega, se presente la correspondiente autoliquidación, acompañada de justificante de la transferencia bancaria y de",

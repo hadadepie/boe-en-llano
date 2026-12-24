@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba la prestación del servicio de asistencia al ciudadano mediante videoconferencia en los Puntos de Información Catastral gestionados por Administraciones públicas territoriales que se prestará en los términos y condiciones que se determinen por la Dirección General del Catastro mediante instrucciones,",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor al mes desde su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

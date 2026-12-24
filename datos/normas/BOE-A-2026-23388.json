@@ -130,5 +130,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 5/2005, de 27 de junio, de Ordenación del Servicio Farmacéutico de Castilla-La Mancha.",
+      "parrafo": 22,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor a los veinte días de su publicación en el «Diario Oficial de Castilla-La Mancha».",
+      "parrafo": 211,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En todo caso, el nombramiento de regente por parte de la Administración deberá efectuarse en el plazo máximo de un mes, y se deberá convocar el concurso para esta farmacia en un periodo máximo de un año.",
+      "parrafo": 44,
+      "truncada": false
+    }
   }
 }

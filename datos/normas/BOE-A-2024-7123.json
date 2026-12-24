@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se sustituyen los modelos AEM de constitución de la Mesa electoral, AEJ CERA de Acta de escrutinio para el voto CERA y AFC de Acta Consular del anexo 9 del Real Decreto 605/1999, de 16 de abril, de regulación complementaria de los procesos electorales, por los que se acompañan como anexos a la presente orden.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

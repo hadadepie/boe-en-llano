@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Queda derogada la Ley de Cantabria 8/2021, de 17 de noviembre, de Memoria Histórica y Democrática de Cantabria.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
+      "parrafo": 24,
+      "truncada": false
+    }
   }
 }

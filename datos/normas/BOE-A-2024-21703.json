@@ -117,5 +117,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se suprime el párrafo d) y se modifica el párrafo k) del artículo 7 del Reglamento de Provisión de Puestos de Trabajo de la Dirección General de la Policía, aprobado por el Real Decreto 997/1989, de 28 de julio",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 25,
+      "truncada": false
+    }
   }
 }

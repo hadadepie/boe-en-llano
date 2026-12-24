@@ -104,9 +104,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Estas normas tienen por objeto:",
-      "parrafo": 27,
-      "truncada": false
+      "cita": "Se aprueban las normas para la implantación del programa formativo Avanza para facilitar el acceso de personal de las escalas de tropa y marinería a los procesos selectivos para el acceso a las escalas de suboficiales de los cuerpos generales y de Infantería de Marina por promoción interna, tras la obtención de un",
+      "parrafo": 14,
+      "truncada": true
     },
     "a_quien": {
       "cita": "Estas normas serán de aplicación al personal militar de las escalas de tropa y marinería que participe en el programa formativo Avanza, desde la solicitud de incorporación al programa, hasta su incorporación a los procesos selectivos para el ingreso en el centro docente militar.",
@@ -117,12 +117,6 @@
       "cita": "La presente orden ministerial entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 20,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "En ningún caso, las ofertadas al personal procedente de este programa serán inferiores al 50 % del total de las que se convoquen mediante esta forma de ingreso.",
-      "parrafo": 46,
-      "truncada": false,
-      "importe": "50 %"
     }
   }
 }

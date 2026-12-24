@@ -115,5 +115,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 861/2018, de 13 de julio, por el que se establece la normativa básica en materia de declaraciones obligatorias de los sectores del aceite de oliva y las aceitunas de mesa y por el que se modifica el Real Decreto 772/2017, de 28 de julio, por el que se regula el potencial de producción",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el 1 de septiembre de 2025 para la aceituna de mesa y el 1 de octubre de 2025 para el aceite de oliva, incluido el de orujo, inicio de la campaña 2025/2026 conforme al calendario establecido en la disposición adicional primera del Real Decreto 861/2018, de 13 de julio.",
+      "parrafo": 109,
+      "truncada": false
+    }
   }
 }

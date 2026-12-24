@@ -141,5 +141,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se deroga la Orden SND/354/2020, de 19 de abril, por la que se establecen medidas excepcionales para garantizar el acceso de la población a los productos de uso recomendados como medidas higiénicas para la prevención de contagios por el COVID-19, y se dejan sin efecto las siguientes resoluciones",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

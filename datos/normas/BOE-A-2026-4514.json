@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se añade un segundo párrafo al artículo 13.1 del Real Decreto 434/1988, de 6 de mayo, sobre reestructuración de la Casa de Su Majestad el Rey",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 14,
+      "truncada": false
+    }
   }
 }

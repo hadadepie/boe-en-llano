@@ -99,16 +99,15 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 1/2023, de 5 de abril.",
+      "parrafo": 13,
+      "truncada": false
+    },
     "cuando": {
       "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
       "parrafo": 59,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "La cuantía de la indemnización será de un 30 por ciento de la cantidad reconocida por la Administración General del Estado para el mismo supuesto.",
-      "parrafo": 29,
-      "truncada": false,
-      "importe": "30 por ciento"
     },
     "plazo": {
       "cita": "El Consejo de Gobierno aprobará, en el plazo máximo de tres meses desde la entrada en vigor de esta ley, las modificaciones reglamentarias precisas para su ejecución, garantizando la simplificación de los procedimientos, la tramitación preferente y, siempre que sea posible, el pago en un único acto.",

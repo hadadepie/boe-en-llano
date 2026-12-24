@@ -123,5 +123,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se introducen las siguientes modificaciones en la Orden EHA/3434/2007, de 23 de noviembre, por la que se aprueban los modelos 322 de autoliquidación mensual, modelo individual, y 353 de autoliquidación mensual, modelo agregado, así como otra normativa tributaria",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y se aplicará por primera vez:",
+      "parrafo": 38,
+      "truncada": false
+    }
   }
 }

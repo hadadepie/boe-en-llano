@@ -115,15 +115,15 @@
   },
   "capa1": {
     "que": {
-      "cita": "En el estado de gastos del presupuesto de la Asamblea de Madrid se aprueban créditos por un importe total de 40.728.400 euros, que se financiarán con los derechos económicos a reconocer durante el ejercicio del año 2026 de igual cuantía.",
-      "parrafo": 175,
-      "truncada": false
+      "cita": "Los Presupuestos Generales de la Comunidad de Madrid para el ejercicio del año 2026 están integrados por",
+      "parrafo": 162,
+      "truncada": true
     },
     "cuanto": {
-      "cita": "En el estado de gastos del presupuesto de la Asamblea de Madrid se aprueban créditos por un importe total de 40.728.400 euros, que se financiarán con los derechos económicos a reconocer durante el ejercicio del año 2026 de igual cuantía.",
-      "parrafo": 175,
+      "cita": "En el estado de gastos del presupuesto de la Administración de la Comunidad de Madrid se aprueban créditos por un importe total de 32.519.166.558 euros, de los que 29.915.099.507 euros corresponden al gasto no financiero y aportaciones a empresas públicas, que se financiarán:",
+      "parrafo": 177,
       "truncada": false,
-      "importe": "40.728.400 euros",
+      "importe": "32.519.166.558 euros",
       "tipo_importe": "total"
     },
     "plazo": {

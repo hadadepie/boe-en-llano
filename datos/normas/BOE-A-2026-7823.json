@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento de la Ley 23/1982, de 16 de junio, reguladora del Patrimonio Nacional, aprobado por Real Decreto 496/1987, de 18 de marzo.",
+      "parrafo": 23,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 231,
+      "truncada": false
+    }
   }
 }

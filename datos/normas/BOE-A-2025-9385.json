@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Estatuto de la Universidad Internacional Menéndez Pelayo, aprobado por el Real Decreto 331/2002, de 5 de abril.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

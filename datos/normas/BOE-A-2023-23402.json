@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el texto refundido de las disposiciones legales vigentes dictadas por la Comunidad Autónoma de Canarias en materia de tributos cedidos, aprobado por el Decreto legislativo 1/2009, de 21 de abril",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias».",
+      "parrafo": 54,
+      "truncada": false
+    }
   }
 }

@@ -179,5 +179,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el párrafo primero del artículo 1.1 de la Ley 1/2013, de 14 de mayo, de medidas para reforzar la protección a los deudores hipotecarios, reestructuración de deuda y alquiler social",
+      "parrafo": 26,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

@@ -155,9 +155,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Este real decreto tiene por objeto regular los productos sanitarios para diagnóstico in vitro de uso humano y sus accesorios, y en particular:",
+      "cita": "Este real decreto tiene por objeto regular los productos sanitarios para diagnóstico in vitro de uso humano y sus accesorios",
       "parrafo": 38,
-      "truncada": false
+      "truncada": true
     },
     "a_quien": {
       "cita": "Este real decreto se aplicará a los productos incluidos dentro del ámbito de aplicación del artículo 1 del Reglamento (UE) 2017/746 del Parlamento Europeo y del Consejo, de 5 de abril de 2017.",
@@ -168,12 +168,6 @@
       "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 360,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El importe mínimo que se garantizará en concepto de responsabilidad será de 250.000 euros por persona sometida a un estudio del funcionamiento, pudiendo ser percibido en forma de indemnización a tanto alzado o de renta equivalente al mismo capital.",
-      "parrafo": 277,
-      "truncada": false,
-      "importe": "250.000 euros"
     },
     "plazo": {
       "cita": "Las autorizaciones contempladas en el apartado 1 se solicitarán por medios electrónicos a la Agencia Española de Medicamentos y Productos Sanitarios, la cual estudiará la documentación presentada y notificará la resolución en el plazo de tres meses a contar desde la fecha en que la solicitud haya tenido entrada en la",

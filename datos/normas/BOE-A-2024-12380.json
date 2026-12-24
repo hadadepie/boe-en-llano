@@ -115,5 +115,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El artículo 7 del Real Decreto 698/2023, de 25 de julio, por el que se regula la concesión directa de subvenciones a universidades públicas para la financiación del incremento de plazas de Grado en Medicina y de las inversiones destinadas a mejorar la calidad docente, queda redactado",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

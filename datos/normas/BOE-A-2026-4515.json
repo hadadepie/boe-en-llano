@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto establecer la aplicación del procedimiento para la presentación de la autoliquidación y las condiciones para el pago por vía telemática de las tasas reguladas en la Ley 9/2011, de 10 de mayo, de tasas consulares, con código 005, gestionadas por el Ministerio de Asuntos",
+      "parrafo": 5,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos al día siguiente de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 25,
+      "truncada": false
+    }
   }
 }

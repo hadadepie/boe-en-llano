@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El ámbito territorial de las unidades de recaudación ejecutiva dependientes de las direcciones provinciales de la Tesorería General de la Seguridad Social en Illes Balears, Barcelona, Burgos, Cádiz, Madrid, Sevilla, València/Valencia y Zaragoza, que figuran en el anexo de esta resolución, será el fijado en el mismo,",
+      "parrafo": 6,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta resolución surtirá efectos desde el día 1 de enero de 2024.",
+      "parrafo": 12,
+      "truncada": false
+    }
   }
 }

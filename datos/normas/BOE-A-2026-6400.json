@@ -109,20 +109,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "Modificación del Real Decreto 1173/2015, de 29 de diciembre, de desarrollo del Fondo Europeo Marítimo y de Pesca en lo relativo a las ayudas a la paralización definitiva y temporal de la actividad pesquera.",
-      "parrafo": 24,
-      "truncada": false
+      "cita": "El anexo III del Real Decreto 1173/2015, de 29 de diciembre, de desarrollo del Fondo Europeo Marítimo y de Pesca en lo relativo a las ayudas a la paralización definitiva y temporal de la actividad pesquera, queda redactado",
+      "parrafo": 25,
+      "truncada": true
     },
     "cuando": {
       "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 65,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "* Importe mínimo a percibir: 125,43 euros por día.",
-      "parrafo": 62,
-      "truncada": false,
-      "importe": "125,43 euros"
     }
   }
 }

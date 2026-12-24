@@ -107,20 +107,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "Modificación del Real Decreto 1614/2011, de 14 de noviembre, por el que se desarrolla la Ley 13/2011, de 27 de mayo, de regulación del juego, en lo relativo a licencias, autorizaciones y registros del juego.",
-      "parrafo": 25,
-      "truncada": false
+      "cita": "El Real Decreto 1614/2011, de 14 de noviembre, por el que se desarrolla la Ley 13/2011, de 27 de mayo, de regulación del juego, en lo relativo a licencias, autorizaciones y registros del juego, queda redactado",
+      "parrafo": 26,
+      "truncada": true
     },
     "cuando": {
       "cita": "Este real decreto entrará en vigor a los nueve meses de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 88,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "En los años posteriores al período inicial, el importe vinculado a la totalidad de las licencias generales de las que sea titular el operador, cualquiera que fuera su modalidad, será de un millón trescientos mil euros, salvo en el supuesto de que el operador sólo fuera titular de una licencia general para la modalidad",
-      "parrafo": 64,
-      "truncada": true,
-      "importe": "un millón trescientos mil euros"
     }
   }
 }

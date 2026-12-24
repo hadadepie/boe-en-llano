@@ -107,23 +107,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "cuando": {
-      "cita": "El presente acuerdo entrará en vigor a la firma de los firmantes, finalizando su aplicación al concluir las actuaciones ligadas al mismo recogidas en el apartado primero, conforme a los plazos establecidos en el apartado tercero, y al envío de los correspondientes informes previstos en el apartado quinto.",
-      "parrafo": 54,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "La contribución de 600.000 euros se organiza según lo detallado entre las actividades incluidas en el Programa de Trabajo y de Presupuesto 2025-2026, y se reparte como sigue:",
-      "parrafo": 12,
-      "truncada": false,
-      "importe": "600.000 euros"
-    },
-    "plazo": {
-      "cita": "El plazo de doce meses previsto para la presentación de los informes finales podrá ser ampliado por la OCDE sin necesidad de autorización previa de la AECID hasta un máximo de seis meses, debiendo ser notificada y justificada esta ampliación a la AECID con anterioridad a la expiración del plazo inicial.",
-      "parrafo": 38,
-      "truncada": false
-    }
   }
 }

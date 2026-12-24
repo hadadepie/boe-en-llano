@@ -102,5 +102,17 @@
       "duracion": "«durante el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Excepcionalmente, el Servicio de Tráfico, en función de las condiciones en que se esté desarrollando la circulación, podrá permitir la circulación durante los periodos y a los vehículos afectados por las restricciones establecidas en la presente resolución, a cuyos efectos dictará las instrucciones oportunas a los",
+      "parrafo": 68,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta resolución producirá efectos durante todo el año 2025 y, en todo caso, hasta que se apruebe la resolución por la que se establezcan medidas especiales de regulación del tráfico en la Comunidad Foral de Navarra para el año 2026, con excepción de las restricciones por fechas concretas de los anexos I y II.",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

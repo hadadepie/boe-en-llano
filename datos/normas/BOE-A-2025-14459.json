@@ -92,5 +92,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley Foral 9/2005, de 6 de julio, del Taxi.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 56,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las solicitudes de autorización para la contratación de dicha persona se entenderán estimadas si en el plazo de un mes el municipio o entidad local competente en el Área Territorial de Prestación Conjunta no hubiera dictado y notificado resolución expresa.",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

@@ -97,9 +97,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Se aprueba el presupuesto de la Administración General de la Comunidad de Castilla y León, que incluye el de las Cortes de Castilla y León e Instituciones Propias de la Comunidad y el de la Política Agrícola Común, por un importe total de ingresos y gastos de 13.150.669.634 euros.",
-      "parrafo": 33,
-      "truncada": false
+      "cita": "Los Presupuestos Generales de la Comunidad para el ejercicio 2024 están integrados por",
+      "parrafo": 25,
+      "truncada": true
     },
     "cuando": {
       "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Castilla y León».",
@@ -107,11 +107,10 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Se aprueba el presupuesto de la Administración General de la Comunidad de Castilla y León, que incluye el de las Cortes de Castilla y León e Instituciones Propias de la Comunidad y el de la Política Agrícola Común, por un importe total de ingresos y gastos de 13.150.669.634 euros.",
-      "parrafo": 33,
+      "cita": "En el estado de gastos de la Administración General de la Comunidad de Castilla y León se consignan créditos necesarios para atender el cumplimiento de obligaciones por un importe de 12.189.061.812 euros.",
+      "parrafo": 34,
       "truncada": false,
-      "importe": "13.150.669.634 euros",
-      "tipo_importe": "total"
+      "importe": "12.189.061.812 euros"
     },
     "plazo": {
       "cita": "De los acuerdos a los que hace referencia el artículo 120 de la Ley 9/2017, de 8 de noviembre, se dará cuenta por el órgano de contratación competente, en un plazo máximo de sesenta días, a la Junta de Castilla y León.",

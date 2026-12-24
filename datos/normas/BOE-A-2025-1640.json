@@ -97,20 +97,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "Los precios de referencia para los hidrocarburos producidos durante 2024 en concesiones de explotación de yacimientos sujetas al Impuesto sobre el Valor de la Extracción de Gas, Petróleo y Condensados y, en su caso, a la obligación de realizar pago a los propietarios de terrenos suprayacentes serán los siguientes:",
+      "cita": "Los precios de referencia para los hidrocarburos producidos durante 2024 en concesiones de explotación de yacimientos sujetas al Impuesto sobre el Valor de la Extracción de Gas, Petróleo y Condensados y, en su caso, a la obligación de realizar pago a los propietarios de terrenos suprayacentes serán",
       "parrafo": 8,
-      "truncada": false
+      "truncada": true
     },
     "cuando": {
       "cita": "Esta resolución surtirá efectos desde el día siguiente a su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 18,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Petróleo crudo: 74,5584 €/barril.",
-      "parrafo": 9,
-      "truncada": false,
-      "importe": "74,5584 €/barril"
     }
   }
 }

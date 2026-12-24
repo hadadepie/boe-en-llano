@@ -96,5 +96,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el currículo de la enseñanza de formación para el acceso a la escala de tropa correspondiente a las especialidades fundamentales del Cuerpo General del Ejército de Tierra, cuyo texto se inserta a continuación.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

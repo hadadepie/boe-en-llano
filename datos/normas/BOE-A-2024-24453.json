@@ -101,5 +101,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley Foral 10/2010, de 10 de mayo, del Derecho a la Vivienda en Navarra.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La información pública se sustanciará mediante publicación en el Portal de Gobierno Abierto del Gobierno de Navarra por un plazo de dos meses en el que se podrán presentar alegaciones por la ciudadanía, a contar desde su anuncio en el “Boletín Oficial de Navarra”.",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

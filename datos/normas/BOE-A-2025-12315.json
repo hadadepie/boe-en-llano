@@ -84,5 +84,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se adaptan las características de la subsede electrónica a lo dispuesto en el Real Decreto 829/2023, de 20 de noviembre, por el que se reestructuran los departamentos ministeriales",
+      "parrafo": 5,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La presente resolución surtirá eficacia a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 8,
+      "truncada": false
+    }
   }
 }

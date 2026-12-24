@@ -101,8 +101,8 @@
   },
   "capa1": {
     "que": {
-      "cita": "«Costes directos»: aquellos costes que sean inequívocamente identificables con una actividad subvencionada y cuyo nexo directo con tal actividad pueda demostrarse de manera indubitada.",
-      "parrafo": 14,
+      "cita": "La contribución del FSE+ se utilizará para prestar ayuda a los beneficiarios en forma de subvenciones, instrumentos financieros, premios, o de una combinación de estas modalidades.",
+      "parrafo": 19,
       "truncada": false
     },
     "a_quien": {
@@ -114,12 +114,6 @@
       "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 109,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El Impuesto sobre el Valor Añadido (IVA), el Impuesto General Indirecto Canario (IGCI) y el Impuesto sobre la Producción, los Servicios y la Importación de Ceuta y Melilla (IPSI) para las operaciones cuyo coste total sea de al menos 5 millones de euros (IVA, IGCI o IPSI incluido), cuando estos sean recuperables con",
-      "parrafo": 35,
-      "truncada": true,
-      "importe": "5 millones de euros"
     }
   }
 }

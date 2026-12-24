@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este Decreto-ley tiene por objeto aprobar una serie de medidas urgentes para la protección de las personas y el medio natural en el ámbito de la comunidad autónoma de las Illes Balears en lo que se refiere a determinadas explotaciones ganaderas intensivas de aves de corral, según el censo ganadero y la proximidad a los",
+      "parrafo": 70,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este Decreto-ley entra en vigor el mismo día de su publicación en el «Boletín Oficial de las Illes Balears».",
+      "parrafo": 88,
+      "truncada": false
+    }
   }
 }

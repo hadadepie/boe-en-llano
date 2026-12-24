@@ -59,34 +59,6 @@
       "texto": "El Estado"
     }
   },
-  "capa1": {
-    "que": {
-      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, institucional y social, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2",
-      "parrafo": 36,
-      "truncada": true
-    },
-    "a_quien": {
-      "cita": "Serán personas beneficiarias de las subvenciones las siguientes entidades, con la cuantía y destino que se indica en cada caso.",
-      "parrafo": 43,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
-      "parrafo": 175,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Al Real Instituto Elcano, asciende a sesenta mil euros (60.000,00 €), que se financiarán a través del presupuesto de gastos del Ministerio de Defensa, con cargo a la aplicación presupuestaria 14.01.121M2.485.02.",
-      "parrafo": 87,
-      "truncada": false,
-      "importe": "sesenta mil euros"
-    },
-    "plazo": {
-      "cita": "Las entidades beneficiarias presentarán una solicitud en el plazo de veinte días a partir de dicha entrada en vigor, a través de la sede electrónica asociada del Ministerio de Defensa.",
-      "parrafo": 91,
-      "truncada": false
-    }
-  },
   "tema": "Instituciones, ayudas e internacional",
   "impacto": "Subvención",
   "ambito": "Estatal",
@@ -137,5 +109,27 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-20"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente real decreto tiene por objeto regular la concesión directa, con carácter excepcional y por razones de interés público, institucional y social, en aplicación de lo previsto en el artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en relación con lo establecido en los apartados 2",
+      "parrafo": 36,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "Serán personas beneficiarias de las subvenciones las siguientes entidades, con la cuantía y destino que se indica en cada caso.",
+      "parrafo": 43,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 175,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Las entidades beneficiarias presentarán una solicitud en el plazo de veinte días a partir de dicha entrada en vigor, a través de la sede electrónica asociada del Ministerio de Defensa.",
+      "parrafo": 91,
+      "truncada": false
+    }
   }
 }

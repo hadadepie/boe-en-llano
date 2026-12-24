@@ -125,5 +125,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Orden ECD/2475/2015, de 19 de noviembre, por la que se crea el distintivo de calidad de centros docentes Sello Vida Saludable.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 20,
+      "truncada": false
+    }
   }
 }

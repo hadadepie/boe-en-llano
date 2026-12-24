@@ -89,5 +89,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Panteón de Galegas e Galegos Ilustres, símbolo de la identidad del pueblo gallego y de su continuidad histórica, es el espacio físico destinado a honrar y perpetuar la memoria de las personas que hayan contribuido significativamente a la afirmación de la identidad de Galicia, al conocimiento de esa identidad y a su",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Diario Oficial de Galicia».",
+      "parrafo": 57,
+      "truncada": false
+    }
   }
 }

@@ -112,5 +112,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Corresponde a la Vicepresidencia Primera del Gobierno el ejercicio de las funciones que le encomiende el Presidente del Gobierno, así como la presidencia de la Comisión Delegada del Gobierno que se determine en el correspondiente real decreto.",
+      "parrafo": 4,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 16,
+      "truncada": false
+    }
   }
 }

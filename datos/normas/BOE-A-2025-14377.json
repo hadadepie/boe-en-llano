@@ -109,5 +109,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 335/2023, de 3 de mayo, por el que se regula la concesión directa de una subvención a la Cámara Oficial de Comercio, Industria, Servicios y Navegación de España para el desarrollo de la Red de Oficinas Acelera Pyme en las Cámaras de Comercio, en el marco del Plan de Recuperación,",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

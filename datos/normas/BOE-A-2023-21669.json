@@ -112,9 +112,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Artículo 1. Modificación del Texto Refundido de las disposiciones legales de la Comunidad Autónoma de Extremadura en materia de tributos cedidos por el Estado, aprobado por Decreto Legislativo 1/2018, de 10 de abril.",
-      "parrafo": 98,
-      "truncada": false
+      "cita": "Artículo 2. Modificación del Decreto 168/2022, de 30 de diciembre, por el que se establecen las bases reguladoras de las subvenciones para el fomento, consolidación y modernización del empleo autónomo en el ámbito de la Comunidad Autónoma de Extremadura y se aprueba la primera convocatoria de las ayudas de los",
+      "parrafo": 171,
+      "truncada": true
     },
     "a_quien": {
       "cita": "Que sean titulares de explotaciones agrícolas que figuren en el Registro General de la Producción Agraria (REGEPA) a 30 de junio de 2023 y que cuenten en su explotación con superficie de cultivo de cereza en las comarcas de Extremadura indicadas en el anexo IV.",
@@ -127,10 +127,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "El contribuyente podrá aplicar sobre la cuota íntegra autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción del 30 % de las cantidades satisfechas en el período impositivo en concepto de alquiler de su vivienda habitual, con el límite de 1.000 euros anuales, siempre y cuando se cumplan los",
-      "parrafo": 152,
-      "truncada": true,
-      "importe": "30 %"
+      "cita": "– El importe máximo por hectárea será de 2.500 euros.",
+      "parrafo": 204,
+      "truncada": false,
+      "importe": "2.500 euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La Consejería de Agricultura, Ganadería y Desarrollo Sostenible publicará, en el plazo máximo de diez días desde la publicación de este Decreto-ley, en el portal Web Juntaex, https://www.juntaex.es/temas/agricultura-ganaderia/gestion-agricola, la relación provisional de personas titulares de explotaciones con",

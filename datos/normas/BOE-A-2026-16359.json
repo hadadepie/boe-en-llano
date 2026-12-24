@@ -109,5 +109,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley foral tiene por objeto reforzar la estabilidad y permanencia del parque de vivienda protegida en Navarra.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

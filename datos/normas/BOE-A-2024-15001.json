@@ -148,16 +148,15 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid.",
+      "parrafo": 26,
+      "truncada": false
+    },
     "cuando": {
       "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid», siendo de aplicación directamente y completando, por tanto, las previsiones que al respecto tenga el planeamiento urbanístico vigente en los términos establecidos en la misma.",
       "parrafo": 65,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El uso alternativo de vivienda protegida en arrendamiento que se implante en los términos previstos en este artículo en ningún caso podrá superar el 30 por ciento de la edificabilidad del uso global terciario del ámbito o sector.",
-      "parrafo": 52,
-      "truncada": false,
-      "importe": "30 por ciento"
     },
     "plazo": {
       "cita": "Las solicitudes de licencia deberán presentarse en el plazo de dos años una vez transcurrido el plazo previsto en el apartado 7 de este artículo, y las obras deberán estar ejecutadas, debidamente terminadas y aptas según la normativa urbanística, ambiental y de seguridad para su destino específico en un plazo máximo de",

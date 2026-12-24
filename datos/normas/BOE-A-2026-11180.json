@@ -88,5 +88,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley del Principado de Asturias 8/2002, de 21 de octubre, de Espectáculos Públicos y Actividades Recreativas.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el plazo máximo de nueve meses desde la entrada en vigor de la presente ley, el Consejo de Gobierno del Principado de Asturias procederá a la adaptación del «Decreto 91/2004, de 11 de noviembre, por el que se establece el catálogo de los espectáculos públicos, las actividades recreativas y los establecimientos,",
+      "parrafo": 31,
+      "truncada": true
+    }
   }
 }

@@ -85,5 +85,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Quedan disueltos el Congreso de los Diputados y el Senado elegidos el día 23 de julio de 2023.",
+      "parrafo": 4,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 18,
+      "truncada": false
+    }
   }
 }

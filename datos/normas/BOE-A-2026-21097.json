@@ -105,28 +105,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Esta Aportación se utilizará exclusivamente para el Proyecto, tal como se establece en el anexo A de este Acuerdo.",
-      "parrafo": 29,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente Acuerdo internacional administrativo entró en vigor el 10 de septiembre de 2026, fecha de la última de sus firmas, según se establece en su artículo XVI.",
-      "parrafo": 126,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "(a) Año 2026: 70.000 euros, a la firma del acuerdo.",
-      "parrafo": 26,
-      "truncada": false,
-      "importe": "70.000 euros"
-    },
-    "plazo": {
-      "cita": "Si las Partes acuerdan mutuamente que el Proyecto no puede completarse dentro del plazo del presente Acuerdo, las Partes prorrogarán el plazo del Acuerdo por el período que consideren apropiado después de examinar el progreso del Proyecto.",
-      "parrafo": 110,
-      "truncada": false
-    }
   }
 }

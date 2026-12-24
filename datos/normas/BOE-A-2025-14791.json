@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto la delimitación gráfica del asentamiento rural preexistente de Cofete, situado en el parque natural de Jandía, en la isla de Fuerteventura.",
+      "parrafo": 25,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Canarias», con efectos retroactivos desde el reconocimiento del parque natural de Jandía por la Ley 12/1994, de 19 de diciembre, de Espacios Naturales de Canarias.",
+      "parrafo": 33,
+      "truncada": false
+    }
   }
 }

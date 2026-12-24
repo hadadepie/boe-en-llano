@@ -101,20 +101,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "Se modifica la Resolución de 28 de febrero de 1996, de la Secretaría de Estado de Interior, por la que se aprueban las instrucciones para la realización de los ejercicios de tiro del personal de seguridad privada, en el sentido siguiente:",
+      "cita": "Se modifica la Resolución de 28 de febrero de 1996, de la Secretaría de Estado de Interior, por la que se aprueban las instrucciones para la realización de los ejercicios de tiro del personal de seguridad privada, en el sentido siguiente",
       "parrafo": 13,
-      "truncada": false
+      "truncada": true
     },
     "cuando": {
       "cita": "Esta resolución entrará en vigor a los dos meses de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 45,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Aptos: Más del 50 por ciento de impactos en las siluetas en cada una de las modalidades (tiro de puntería y tiro instintivo).",
-      "parrafo": 33,
-      "truncada": false,
-      "importe": "50 por ciento"
     }
   }
 }

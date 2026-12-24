@@ -87,5 +87,17 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se declara el cese de los efectos de la Orden INT/762/2026, de 25 de julio, por la que se amplía a la provincia de Toledo el ámbito territorial de la declaración de emergencia de interés nacional declarada por la Orden INT/748/2026, de 23 de julio, por la que se declara la emergencia de interés nacional en el",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden surtirá efectos desde el momento en que se acuerda y se comunicará al órgano competente de la Junta de Comunidades de Castilla-La Mancha.",
+      "parrafo": 9,
+      "truncada": false
+    }
   }
 }

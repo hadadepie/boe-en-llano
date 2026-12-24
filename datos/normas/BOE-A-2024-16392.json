@@ -96,5 +96,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto crear y regular el Portal de Internet del Ministerio de Juventud e Infancia, con el fin de dar cumplimiento a lo establecido en el artículo 39 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y el artículo 6 del Reglamento de actuación y funcionamiento del sector",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden producirá efectos a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 47,
+      "truncada": false
+    }
   }
 }

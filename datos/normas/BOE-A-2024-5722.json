@@ -110,5 +110,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 239 de «Declaración de información de determinados mecanismos de planificación fiscal en el ámbito del Acuerdo Multilateral entre Autoridades Competentes sobre intercambio automático de información relativa a los mecanismos de elusión del Estándar común de comunicación de información y las",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

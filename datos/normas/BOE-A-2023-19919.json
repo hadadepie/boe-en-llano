@@ -85,5 +85,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Reglamento del Congreso de los Diputados de 10 de febrero de 1982.",
+      "parrafo": 7,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente modificación del Reglamento del Congreso entrará en vigor el día de su publicación en el «Boletín Oficial de las Cortes Generales».",
+      "parrafo": 29,
+      "truncada": false
+    }
   }
 }

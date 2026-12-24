@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto la modificación de la denominación de una cuenta de primer orden, así como también la modificación de la denominación de cuatro cuentas de segundo orden y del contenido de algunas de las cuentas de primer orden de las que dependen estas últimas, que se venían utilizando para la",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será de aplicación a las cuentas anuales de la Administración General del Estado del ejercicio 2022 y siguientes.",
+      "parrafo": 75,
+      "truncada": false
+    }
   }
 }

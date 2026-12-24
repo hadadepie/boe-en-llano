@@ -110,5 +110,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los planes de estudios conducentes a la obtención de los títulos universitarios oficiales de Grado que habiliten para el ejercicio de la profesión de Dentista deberán cumplir, además de lo previsto en el Real Decreto 822/2021, de 28 de septiembre, por el que se establece la organización de las enseñanzas universitarias",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 28,
+      "truncada": false
+    }
   }
 }

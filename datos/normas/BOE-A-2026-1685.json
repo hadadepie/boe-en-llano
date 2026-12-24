@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La cuantía garantizada, en cómputo mensual, de la Prestación Aragonesa Complementaria del Ingreso Mínimo Vital, en el supuesto de una persona beneficiaria individual, será el resultado de aplicar a la cuantía vigente a 1 de enero, la variación interanual del IPC y el incremento anual de la cuantía del Ingreso Mínimo",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

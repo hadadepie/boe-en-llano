@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto del presente Acuerdo es garantizar la protección de la información clasificada española y egipcia en el ámbito de la defensa generada y/o intercambiada por las Partes o los contratistas dentro de sus competencias, y por cualquier Parte y/o contratista dentro de las competencias de la otra Parte.",
+      "parrafo": 8,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Dicha lista permitirá que personas concretas visiten una instalación específica más de una vez sin necesidad de una nueva autorización escrita, y será válida por un periodo máximo de 12 meses (a partir de la fecha de la autorización).",
+      "parrafo": 134,
+      "truncada": false
+    }
   }
 }

@@ -129,20 +129,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "Modificación del Real Decreto 1338/2018, de 29 de octubre, por el que se regula el potencial de producción vitícola.",
-      "parrafo": 19,
-      "truncada": false
+      "cita": "El Real Decreto 1338/2018, de 29 de octubre, por el que se regula el potencial de producción vitícola queda redactado",
+      "parrafo": 20,
+      "truncada": true
     },
     "cuando": {
       "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 961,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Fecha de brotación de las yemas (50 % de las yemas en el estadio C de Baggiolini).",
-      "parrafo": 112,
-      "truncada": false,
-      "importe": "50 %"
     },
     "plazo": {
       "cita": "«6. Las autorizaciones para nuevas plantaciones concedidas tendrán un periodo de validez máximo de tres años contados a partir de la fecha de la notificación de la resolución de la solicitud de la autorización.",

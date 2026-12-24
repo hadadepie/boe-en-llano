@@ -134,5 +134,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto regular los términos de la formación necesaria para la obtención del permiso de conducción de la clase A, según determina el artículo 5.4 del Reglamento General de Conductores, aprobado por el Real Decreto 818/2009, de 8 de mayo.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La asistencia virtual, por su parte, se verificará de conformidad a lo dispuesto en el apartado 3 del artículo 2. La documentación acreditativa de asistencia, además de la del resto de documentación del curso, deberá conservarse durante un plazo de cinco años desde la realización del mismo.",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

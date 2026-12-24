@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el apartado 3 del artículo 10 del Real Decreto 1052/2022, de 27 de diciembre, por el que se regulan las zonas de bajas emisiones",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "La normativa municipal vigente que establece el régimen de la ZBE, en el plazo de un mes desde su entrada en vigor.",
+      "parrafo": 23,
+      "truncada": false
+    }
   }
 }

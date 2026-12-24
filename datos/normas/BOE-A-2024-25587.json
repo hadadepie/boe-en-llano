@@ -96,5 +96,17 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En definitiva, la presente ley tiene por objeto la modificación del artículo 25 de la Ley 21/2023, de 22 de diciembre, por la que se aprueban los Presupuestos Generales de la Comunidad Autónoma de Euskadi para el ejercicio 2024, con el fin de incluir la salvedad de asumir alteraciones de las retribuciones del personal",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 18,
+      "truncada": false
+    }
   }
 }

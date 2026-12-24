@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El artículo 3 del Real Decreto 367/1997, de 14 de marzo, por el que se determina la organización periférica de la Dirección General de la Guardia Civil, queda modificado",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

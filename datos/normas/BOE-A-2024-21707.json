@@ -120,5 +120,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento del Curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral con carácter oficial y validez en todo el territorio nacional, así como de los aspectos básicos de su currículo.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 122,
+      "truncada": false
+    }
   }
 }

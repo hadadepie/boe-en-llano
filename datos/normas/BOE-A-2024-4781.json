@@ -127,5 +127,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Determinar, de acuerdo con lo establecido en el artículo 130 del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, los procedimientos en los que se podrá automatizar la adopción de la resolución, utilizando como sistema de firma el sello",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado» y será de aplicación a las solicitudes que se presenten a partir de dicha fecha, salvo el anexo sobre direcciones provinciales a las que se atribuyen competencias y actuaciones en procedimientos de",
+      "parrafo": 54,
+      "truncada": true
+    }
   }
 }

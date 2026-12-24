@@ -86,5 +86,18 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023, prevé en su artículo 19.dos.2.a) un aumento del 0,5 por ciento de las retribuciones del personal del sector público, con efectos de 1 de enero de 2023, vinculado a la evolución del IPCA y que tiene carácter adicional al 2,5 por",
+      "parrafo": 1,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "La Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023, prevé en su artículo 19.dos.2.a) un aumento del 0,5 por ciento de las retribuciones del personal del sector público, con efectos de 1 de enero de 2023, vinculado a la evolución del IPCA y que tiene carácter adicional al 2,5 por",
+      "parrafo": 1,
+      "truncada": true,
+      "importe": "0,5 por ciento"
+    }
   }
 }

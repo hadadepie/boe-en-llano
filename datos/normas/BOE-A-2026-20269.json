@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Convenio tiene por objeto definir las modalidades y condiciones económicas para mejorar la capacidad de intercambio de energía eléctrica entre Andorra y España mediante la realización de una nueva interconexión eléctrica entre Adrall y la frontera de Andorra, prevista en el Plan español de desarrollo de la",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente Convenio entrará en vigor en la fecha de la última Nota diplomática mediante la cual las Partes Contratantes se notifiquen mutuamente por escrito el cumplimiento de sus respectivos requisitos legales.",
+      "parrafo": 37,
+      "truncada": false
+    }
   }
 }

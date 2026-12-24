@@ -130,5 +130,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El anexo del Real Decreto 1851/2009, de 4 de diciembre, por el que se desarrolla el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, en cuanto a la anticipación de la jubilación de las personas trabajadoras con discapacidad en grado igual o",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y se aplicará a hechos causantes posteriores a su entrada en vigor.",
+      "parrafo": 61,
+      "truncada": false
+    }
   }
 }

@@ -51,28 +51,6 @@
       "texto": "1. La presente ley será de aplicación a los contribuyentes en sus relaciones con la Administración tributaria autonómica respecto de los tributos cuya gestión corresponda a la Comunidad de Madrid.\n2. Se entenderán por contribuyentes a los efectos de esta ley las personas físicas y jurídicas y demás obligados tributarios, en los términos previstos en el artículo 35 de la Ley 58/2003, de 17 de diciembre, en sus relaciones con la Administración tributaria de la Comunidad de Madrid."
     }
   },
-  "capa1": {
-    "que": {
-      "cita": "Modificación del Decreto 21/2002, de 24 de enero, por el que se regula la atención al ciudadano en la Comunidad de Madrid.",
-      "parrafo": 191,
-      "truncada": false
-    },
-    "a_quien": {
-      "cita": "La presente ley será de aplicación a los contribuyentes en sus relaciones con la Administración tributaria autonómica respecto de los tributos cuya gestión corresponda a la Comunidad de Madrid.",
-      "parrafo": 35,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
-      "parrafo": 209,
-      "truncada": false
-    },
-    "plazo": {
-      "cita": "Si los defectos observados fueran subsanables, se concederá al interesado un plazo de diez días hábiles, contados a partir del siguiente al de la notificación del requerimiento de subsanación.",
-      "parrafo": 148,
-      "truncada": false
-    }
-  },
   "tema": "Instituciones, ayudas e internacional",
   "impacto": "Directo",
   "ambito": "Comunidad de Madrid",
@@ -114,5 +92,27 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-20"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objeto de la ley es regular los servicios de información, asistencia y participación que la Administración tributaria autonómica pone a disposición de los contribuyentes para facilitar los trámites y reducir las cargas administrativas y el órgano que asume su defensa, con la finalidad de garantizar la efectividad de",
+      "parrafo": 33,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley será de aplicación a los contribuyentes en sus relaciones con la Administración tributaria autonómica respecto de los tributos cuya gestión corresponda a la Comunidad de Madrid.",
+      "parrafo": 35,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 209,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Si los defectos observados fueran subsanables, se concederá al interesado un plazo de diez días hábiles, contados a partir del siguiente al de la notificación del requerimiento de subsanación.",
+      "parrafo": 148,
+      "truncada": false
+    }
   }
 }

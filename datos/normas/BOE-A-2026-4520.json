@@ -123,5 +123,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de este real decreto la creación y regulación de la Unidad técnica de apoyo y coordinación de las autoridades de vigilancia (en adelante, Unidad técnica) en la Administración General del Estado, conforme a lo establecido en el artículo 28 de la Ley 11/2023, de 8 de mayo, de trasposición de",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 55,
+      "truncada": false
+    }
   }
 }

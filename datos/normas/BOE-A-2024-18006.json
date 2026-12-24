@@ -121,5 +121,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento del Curso de especialización de Formación Profesional de Grado Medio en Coordinación del personal en reuniones profesionales, congresos, ferias, exposiciones y eventos, así como de los aspectos básicos de su currículo.",
+      "parrafo": 26,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 141,
+      "truncada": false
+    }
   }
 }

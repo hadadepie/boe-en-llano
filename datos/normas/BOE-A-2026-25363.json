@@ -113,5 +113,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se adicionan los apartados 3 y 4 al artículo 66 de la Ley 23/2006, de capitalidad de Palma, que quedarán redactados",
+      "parrafo": 79,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente norma entrará en vigor el mismo día de su publicación en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 400,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El Ayuntamiento de Palma constituirá, en el plazo de doce meses desde la entrada en vigor de esta ley, una sociedad mercantil de capital íntegramente municipal, como medio propio e instrumento de la política municipal de vivienda.",
+      "parrafo": 261,
+      "truncada": false
+    }
   }
 }

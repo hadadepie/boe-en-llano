@@ -121,9 +121,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Este real decreto tiene por objeto regular la concesión de subvenciones directas, con carácter excepcional y por razones de interés público y social, que permitan la financiación de actividades desarrolladas por:",
+      "cita": "Este real decreto tiene por objeto regular la concesión de subvenciones directas, con carácter excepcional y por razones de interés público y social, que permitan la financiación de actividades desarrolladas por",
       "parrafo": 19,
-      "truncada": false
+      "truncada": true
     },
     "a_quien": {
       "cita": "La Asociación de Familias de Alumnos de la Escuela de Educación Infantil del Ministerio de Transportes y Movilidad Sostenible.",
@@ -134,12 +134,6 @@
       "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 105,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El importe de la subvención concedida a la Asociación de Familias de Alumnos de la Escuela de Educación Infantil del Ministerio de Transportes y Movilidad Sostenible será de 180.250 euros.",
-      "parrafo": 55,
-      "truncada": false,
-      "importe": "180.250 euros"
     },
     "plazo": {
       "cita": "En el plazo de quince días hábiles desde la publicación de este real decreto en el «Boletín Oficial del Estado», las entidades beneficiarias remitirán por medios electrónicos al órgano gestor de las subvenciones la solicitud de la concesión de la subvención, junto con un presupuesto de gastos e ingresos relativo a las",

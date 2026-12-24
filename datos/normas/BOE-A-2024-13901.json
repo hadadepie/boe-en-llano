@@ -97,20 +97,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "El Real Decreto 738/2015, de 31 de julio, por el que se regula la actividad de producción de energía eléctrica y el procedimiento de despacho en los sistemas eléctricos de los territorios no peninsulares, establece la retribución correspondiente a los grupos generadores que tienen otorgado el régimen retributivo",
-      "parrafo": 2,
+      "cita": "Aprobar el precio del combustible, prc (c,i,h,j) en euros/tonelada, del gas natural definitivo a aplicar en la liquidación correspondiente al ejercicio 2023 de cada grupo generador en el territorio no peninsular de Baleares fijando su valor",
+      "parrafo": 76,
       "truncada": true
     },
     "cuando": {
       "cita": "La presente resolución surtirá efectos el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 197,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Aprobar el componente variable de la facturación mensual de los peajes aplicados en el punto de salida, Clog, del combustible gas natural a emplear a efectos de despacho en el territorio no peninsular de Baleares, con un valor de 2,27 euros/MWh.",
-      "parrafo": 193,
-      "truncada": false,
-      "importe": "2,27 euros/MWh"
     }
   }
 }

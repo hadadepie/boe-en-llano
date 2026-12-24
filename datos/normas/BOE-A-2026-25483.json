@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden ETD/374/2022, de 25 de abril, por la que se establece el sistema de reaseguro a cargo del Consorcio de Compensación de Seguros en materia de responsabilidad civil por daños nucleares.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 25,
+      "truncada": false
+    }
   }
 }

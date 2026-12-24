@@ -100,8 +100,8 @@
   },
   "capa1": {
     "que": {
-      "cita": "Mediante la Ley 2/2023, de 16 de marzo, se aprueban los presupuestos de la Generalitat de Cataluña para el 2023 y, dado que no fue posible que el Anteproyecto de presupuestos para el 2026 entrase en vigor el 1 de enero del mismo año, se ha aprobado el Decreto 272/2025, de 23 de diciembre, por el que se establecen los",
-      "parrafo": 7,
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2026, por un importe máximo de 5.988.654.049,01 euros, distribuido en un importe de 3.430.669.506,06 euros al servicio presupuestario DD09 «Gastos diversos departamentos. Otros gastos de personal»,",
+      "parrafo": 29,
       "truncada": true
     },
     "cuando": {
@@ -110,9 +110,9 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2026, por un importe máximo de 5.988.654.049,01 euros, distribuido en un importe de 3.430.669.506,06 euros al servicio presupuestario DD09 «Gastos diversos departamentos.",
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2026, por un importe máximo de 5.988.654.049,01 euros, distribuido en un importe de 3.430.669.506,06 euros al servicio presupuestario DD09 «Gastos diversos departamentos. Otros gastos de personal»,",
       "parrafo": 29,
-      "truncada": false,
+      "truncada": true,
       "importe": "5.988.654.049,01 euros",
       "tipo_importe": "maximo"
     }

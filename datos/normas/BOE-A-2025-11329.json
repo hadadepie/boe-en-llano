@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del apartado 1 del artículo 13 de la Ley 12/2012, de 21 de junio, contra el Dopaje en el Deporte en el País Vasco, que quedará redactado",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

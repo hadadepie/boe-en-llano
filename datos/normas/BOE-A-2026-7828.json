@@ -108,28 +108,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "La presente ley se aprueba de acuerdo con las competencias exclusivas en materia de comercio interior, ferias y artesanía que establece el artículo 121 del Estatuto de autonomía de Cataluña.",
-      "parrafo": 300,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
-      "parrafo": 305,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "1.ª El establecimiento debe destinar al menos el ochenta por ciento de su superficie de venta a la venta de excedentes de producción o de temporada.",
-      "parrafo": 88,
-      "truncada": false,
-      "importe": "ochenta por ciento"
-    },
-    "plazo": {
-      "cita": "En todos los casos, el ayuntamiento debe enviar estas comunicaciones, con la correspondiente documentación, a la dirección general competente en materia de comercio en el plazo de un mes desde su presentación al ayuntamiento.",
-      "parrafo": 260,
-      "truncada": false
-    }
   }
 }

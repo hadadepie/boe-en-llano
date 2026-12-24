@@ -101,5 +101,23 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-13"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se concede un suplemento de crédito por importe de 346.333,00 euros en el ejercicio 2026 para atender necesidades de financiación de la Fundación I+D Automoción y Mecatrónica.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 71,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Se concede un suplemento de crédito por importe de 346.333,00 euros en el ejercicio 2026 para atender necesidades de financiación de la Fundación I+D Automoción y Mecatrónica.",
+      "parrafo": 9,
+      "truncada": false,
+      "importe": "346.333,00 euros"
+    }
   }
 }

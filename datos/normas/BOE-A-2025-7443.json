@@ -90,5 +90,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Es acción de cazar la ejercida por las personas mediante el uso de artes, armas, animales o medios homologados apropiados para buscar, atraer, perseguir o acosar a los animales, con el fin de darles muerte, apropiarse de ellos o de facilitar su captura por una tercera.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente Ley entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del País Vasco.",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

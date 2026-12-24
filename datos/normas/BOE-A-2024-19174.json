@@ -127,10 +127,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Los gastos protocolarios y de representación están supeditados a su inexcusable relación con el funcionamiento y actividades objeto de subvención, y en ningún caso podrán superar el 5 % del importe de la subvención concedida.",
-      "parrafo": 107,
-      "truncada": false,
-      "importe": "5 %"
+      "cita": "El importe máximo de la subvención será de trescientos cincuenta mil euros con cargo a la aplicación presupuestaria 24.01.334A.487 del Presupuesto del Ministerio de Cultura para 2023, prorrogado para el ejercicio 2024. «Para gastos de funcionamiento de fundaciones y asociaciones vinculadas con partidos políticos con",
+      "parrafo": 111,
+      "truncada": true,
+      "importe": "trescientos cincuenta mil euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "Las entidades beneficiarias presentarán su solicitud en el plazo máximo de diez días desde la entrada en vigor de este real decreto, en el registro electrónico, accesible a través de la sede electrónica asociada del Ministerio de Cultura, mediante los formularios habilitados a tal efecto, conforme a lo dispuesto en el",

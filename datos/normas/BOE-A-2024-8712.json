@@ -112,5 +112,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto detallar las previsiones relativas a los procedimientos para la toma de decisiones en las Conferencias Sectoriales previstas en los artículos 147 a 152 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, específicamente en lo que se refiere a la concreción de",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 41,
+      "truncada": false
+    }
   }
 }

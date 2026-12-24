@@ -90,5 +90,17 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se declara el cese de los efectos de la Orden INT/399/2025, de 28 de abril, por la que se declara la emergencia de interés nacional en el territorio de diversas comunidades autónomas como consecuencia de la interrupción del suministro eléctrico acaecida el 28 de abril de 2025, en las Comunidades Autónomas de Andalucía,",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden surtirá efectos desde el momento en que se acuerda y se comunicará a los órganos competentes de las comunidades autónomas afectadas.",
+      "parrafo": 9,
+      "truncada": false
+    }
   }
 }

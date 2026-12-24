@@ -125,5 +125,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del anexo I del Real Decreto 330/2008, de 29 de febrero, por el que se adoptan medidas de control a la importación de determinados productos respecto a las normas aplicables en materia de seguridad de los productos.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor al mes de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

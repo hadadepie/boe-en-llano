@@ -86,5 +86,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea la Oficina Consular honoraria de España en Punta del Este, con categoría de Consulado Honorario, con circunscripción consular en los departamentos de Rocha, Maldonado y Lavalleja, y sede en la ciudad de Punta del Este.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "A fin de que INTERPOL pueda desempeñar los cometidos descritos en su Estatuto, en particular facilitar la cooperación policial internacional y el funcionamiento de los órganos citados en su artículo 5, se le deberán conceder los privilegios e inmunidades en el territorio del país anfitrión que se definen en el presente",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente acuerdo entrará en vigor en la fecha de recepción de dicha notificación por INTERPOL, y se aplicará de manera provisional a contar de la fecha de la última firma.",
+      "parrafo": 59,
+      "truncada": false
+    }
   }
 }

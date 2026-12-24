@@ -71,24 +71,6 @@
       "texto": "El Estado"
     }
   },
-  "capa1": {
-    "que": {
-      "cita": "Desde el 1 de enero de 2027 y hasta la aprobación de la correspondiente Ley de Presupuestos Generales del Estado, el límite máximo para la percepción de las pensiones públicas del sistema de la Seguridad Social y de Clases Pasivas del Estado causadas en 2027 será de 3.481,00 euros mensuales o 48.734,00 euros anuales.",
-      "parrafo": 43,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado», con efectos desde el día 1 de enero de 2027, excepto lo dispuesto en la disposición adicional primera, que producirá efectos desde el mismo día de su publicación.",
-      "parrafo": 132,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Desde el 1 de enero de 2027 y hasta la aprobación de la correspondiente Ley de Presupuestos Generales del Estado, el límite máximo para la percepción de las pensiones públicas del sistema de la Seguridad Social y de Clases Pasivas del Estado causadas en 2027 será de 3.481,00 euros mensuales o 48.734,00 euros anuales.",
-      "parrafo": 43,
-      "truncada": false,
-      "importe": "3.481,00 euros"
-    }
-  },
   "tema": "Trabajo y empleo",
   "impacto": "Directo",
   "ambito": "Estatal",
@@ -158,6 +140,24 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "Las pensiones abonadas por el sistema de la Seguridad Social, en su modalidad contributiva, así como las pensiones ordinarias y extraordinarias del Régimen de Clases Pasivas del Estado se revalorizarán en 2027 con carácter general el 3,5 por ciento respecto del importe que tuvieran a 31 de diciembre de 2026,",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado», con efectos desde el día 1 de enero de 2027, excepto lo dispuesto en la disposición adicional primera, que producirá efectos desde el mismo día de su publicación.",
+      "parrafo": 132,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las pensiones abonadas por el sistema de la Seguridad Social, en su modalidad contributiva, así como las pensiones ordinarias y extraordinarias del Régimen de Clases Pasivas del Estado se revalorizarán en 2027 con carácter general el 3,5 por ciento respecto del importe que tuvieran a 31 de diciembre de 2026,",
+      "parrafo": 46,
+      "truncada": true,
+      "importe": "3,5 por ciento"
     }
   }
 }

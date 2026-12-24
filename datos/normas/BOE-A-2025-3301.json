@@ -85,5 +85,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban las Cuentas Generales de Navarra de 2023 formuladas por el Departamento de Economía y Hacienda y aprobadas por el Gobierno de Navarra, de acuerdo con lo establecido en el artículo 130 de la Ley Foral 13/2007, de 4 de abril, de la Hacienda Pública de Navarra, y cuyo contenido se publica en el Portal de",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 10,
+      "truncada": false
+    }
   }
 }

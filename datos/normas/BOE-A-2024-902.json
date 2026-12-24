@@ -97,5 +97,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el artículo 85 de la Ley 2/2006, de 30 de junio, de Suelo y Urbanismo",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del País Vasco».",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "A los efectos de la elaboración o, en su caso, la modificación o revisión de los planes urbanísticos, las administraciones competentes para la aprobación inicial de los planes urbanísticos podrán acordar la suspensión, por el plazo máximo de un año, del otorgamiento de toda clase de aprobaciones, autorizaciones y",
+      "parrafo": 12,
+      "truncada": true
+    }
   }
 }

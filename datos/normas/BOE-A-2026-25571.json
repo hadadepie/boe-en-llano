@@ -86,5 +86,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea el Consulado Honorario de España en Santo Domingo Este, con circunscripción consular en los municipios de Boca Chica y Santo Domingo Este, de la provincia de Santo Domingo, y en la provincia de San Pedro de Macorís, con sede en la ciudad de Santo Domingo Este.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 19,
+      "truncada": false
+    }
   }
 }

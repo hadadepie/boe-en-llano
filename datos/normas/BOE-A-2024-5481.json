@@ -152,5 +152,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Ministerio de Política Territorial y Memoria Democrática es el Departamento de la Administración General del Estado al que le corresponde la propuesta y ejecución de la política del Gobierno en materia de relaciones y cooperación con las comunidades autónomas y las entidades que integran la administración local y",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 255,
+      "truncada": false
+    }
   }
 }

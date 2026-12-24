@@ -85,5 +85,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se disuelven las Cortes de Castilla y León y se convocan elecciones a las mismas, que se celebrarán el domingo 15 de marzo de 2026.",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial de Castilla y León».",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

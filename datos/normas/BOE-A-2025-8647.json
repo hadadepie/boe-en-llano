@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En ningún caso se admitirá por las personas encargadas de los Registros Civiles, incluidos los Registros Civiles Consulares, como título apto para la inscripción del nacimiento y filiación de los nacidos mediante gestación subrogada una certificación registral extranjera, o la simple declaración acompañada de",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Pues bien, la situación ha cambiado a partir de la publicación de la sentencia de la Sala Primera (Pleno) del Tribunal Supremo 1626/2024, de 4 diciembre, que ratifica la denegación del reconocimiento de efectos a una sentencia extranjera en un caso de gestación subrogada.",
+      "parrafo": 8,
+      "truncada": false
+    }
   }
 }

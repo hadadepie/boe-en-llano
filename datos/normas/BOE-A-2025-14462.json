@@ -123,28 +123,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "No obstante lo dispuesto anteriormente, el intercambio de plazas entre particulares para el inicio de la actividad turística o para la ampliación de esta está permitido en las tres islas en los cuatro casos que se determinan a continuación:",
-      "parrafo": 85,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Este Decreto-ley entra en vigor el día siguiente al de su publicación en el «Boletín Oficial de las Illes Balears».",
-      "parrafo": 384,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "— Si uno o varios establecimientos de alojamiento turístico de un mismo propietario y situados en la misma isla reducen plazas en un máximo del 20 % de las que tenga legalmente inscritas cada establecimiento para destinarlas a un nuevo establecimiento de alojamiento turístico del mismo propietario.",
-      "parrafo": 88,
-      "truncada": false,
-      "importe": "20 %"
-    },
-    "plazo": {
-      "cita": "Esta autorización previa se tiene que emitir en el plazo máximo de tres meses.",
-      "parrafo": 142,
-      "truncada": false
-    }
   }
 }

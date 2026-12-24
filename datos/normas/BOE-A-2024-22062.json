@@ -101,15 +101,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Actualización de las condiciones operativas en las rutas aéreas bajo obligaciones de servicio público declaradas en el Acuerdo del Consejo de Ministros de 2 de junio de 2006.",
-      "parrafo": 7,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Gran Canaria-Tenerife Norte: 84 euros.",
-      "parrafo": 99,
-      "truncada": false,
-      "importe": "84 euros"
+      "cita": "A partir de la fecha de aplicación de esta orden, las condiciones específicas mínimas establecidas son",
+      "parrafo": 8,
+      "truncada": true
     },
     "plazo": {
       "cita": "A partir de la fecha de aplicación de esta orden, las condiciones específicas mínimas establecidas son las siguientes:",

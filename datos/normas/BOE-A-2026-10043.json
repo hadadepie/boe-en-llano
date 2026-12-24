@@ -176,5 +176,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto desarrollar la estructura y funcionamiento del Sistema de Información Estatal de Servicios Sociales (en adelante SIESS), en cumplimiento de la función estadística del Estado y en virtud del artículo 37 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor a los nueve meses de su publicación en el «Boletín Oficial del Estado», excepto la previsión establecida en el artículo 4.2 para las comunidades autónomas y ciudades de Ceuta y Melilla, que entrará en vigor a los 12 meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 47,
+      "truncada": false
+    }
   }
 }

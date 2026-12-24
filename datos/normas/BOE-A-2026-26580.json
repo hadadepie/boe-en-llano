@@ -56,24 +56,6 @@
       "texto": "La comunidad autónoma"
     }
   },
-  "capa1": {
-    "que": {
-      "cita": "Asimismo, se establece el deber de atender los requerimientos de comparecencia ante los inspectores de la Agencia de Vivienda Social de la Comunidad de Madrid cuando al efecto fueren debidamente requeridos.»",
-      "parrafo": 31,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
-      "parrafo": 46,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Respecto de las restantes obligaciones, la multa a imponer será entre 30,05 y 300,50 euros, en la cuantía que se determine reglamentariamente para cada tipo de infracción.",
-      "parrafo": 26,
-      "truncada": false,
-      "importe": "300,50 euros"
-    }
-  },
   "tema": "Vivienda y urbanismo",
   "impacto": "Directo",
   "ambito": "Comunidad de Madrid",
@@ -119,5 +101,17 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-20"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid».",
+      "parrafo": 46,
+      "truncada": false
+    }
   }
 }

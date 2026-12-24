@@ -126,10 +126,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "La Fundación José Ortega y Gasset-Gregorio Marañón (FOM), para el programa de actividades públicas de la conmemoración del Lyceum Club Femenino (1926-2026), por un importe de 140.000 euros.",
-      "parrafo": 24,
-      "truncada": false,
-      "importe": "140.000 euros"
+      "cita": "Las subvenciones previstas en este real decreto, por una cuantía total de 315.000 euros, se financiarán con cargo a los créditos de las aplicaciones del presupuesto del Ministerio de Cultura correspondientes al ejercicio 2026. La concesión estará condicionada a la existencia de crédito adecuado y suficiente en el",
+      "parrafo": 27,
+      "truncada": true,
+      "importe": "315.000 euros",
+      "tipo_importe": "total"
     },
     "plazo": {
       "cita": "La propuesta de resolución será notificada a las entidades interesadas, que dispondrán de un plazo de diez días para formular alegaciones, en su caso.",

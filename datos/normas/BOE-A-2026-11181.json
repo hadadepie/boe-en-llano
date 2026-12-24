@@ -94,5 +94,23 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Concesión de crédito extraordinario por importe de 10.936.646,00 euros en las siguientes partidas",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 86,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Concesión de crédito extraordinario por importe de 10.936.646,00 euros en las siguientes partidas:",
+      "parrafo": 8,
+      "truncada": false,
+      "importe": "10.936.646,00 euros"
+    }
   }
 }

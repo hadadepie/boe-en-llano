@@ -117,5 +117,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este decreto-ley tiene por objeto establecer medidas urgentes para la protección de las personas y los bienes en las zonas inundables de la comunidad autónoma de las Illes Balears.",
+      "parrafo": 49,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de las Illes Balears».",
+      "parrafo": 109,
+      "truncada": false
+    }
   }
 }

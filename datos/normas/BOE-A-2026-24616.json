@@ -136,5 +136,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto el establecimiento del Certificado profesional en Apoyos y cuidados a personas en situación de dependencia y/o con discapacidad para la promoción de su autonomía personal, y de los grados B y A vinculados a este, con carácter oficial y validez en todo el territorio nacional, así como",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 161,
+      "truncada": false
+    }
   }
 }

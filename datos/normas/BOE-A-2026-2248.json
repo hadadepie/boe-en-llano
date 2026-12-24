@@ -91,5 +91,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se introducen las siguientes modificaciones en el Reglamento Interno del Banco de España, aprobado por su Consejo de Gobierno, de fecha 28 de marzo de 2000 (BOE de 6 de abril de 2000)",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente disposición entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 81,
+      "truncada": false
+    }
   }
 }

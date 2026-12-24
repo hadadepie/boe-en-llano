@@ -94,5 +94,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Ámbito de aplicación de los beneficios fiscales a compensar por el Estado.",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente procedimiento regula la compensación por el Estado de la exención de las cuotas del IBI y la reducción en el IAE, contempladas en el artículo 11 del Real Decreto-ley 33/2026, de 10 de noviembre.",
+      "parrafo": 11,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La presente resolución se publicará en el «Boletín Oficial del Estado» y producirá sus efectos a partir del día siguiente al de su publicación.",
+      "parrafo": 33,
+      "truncada": false
+    }
   }
 }

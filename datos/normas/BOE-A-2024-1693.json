@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobar la modificación del procedimiento de operación 10.5 «Cálculo del mejor valor de energía en los puntos frontera y cierres de energía del sistema de información de medidas eléctricas», aprobado por la Resolución de 8 de agosto de 2022, de la Secretaría de Estado de Energía, por la que se aprueban procedimientos",
+      "parrafo": 15,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 27,
+      "truncada": false
+    }
   }
 }

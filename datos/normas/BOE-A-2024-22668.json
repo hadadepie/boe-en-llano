@@ -108,5 +108,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El Real Decreto 284/2019, de 22 de abril, por el que se establecen las medidas de aplicación de la reglamentación de la Unión Europea en el sector del lúpulo, y se aprueban las bases reguladoras para la concesión de ayudas estatales de minimis destinadas a dicho sector, recoge en el ordenamiento jurídico español las",
+      "parrafo": 3,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 172,
+      "truncada": false
+    }
   }
 }

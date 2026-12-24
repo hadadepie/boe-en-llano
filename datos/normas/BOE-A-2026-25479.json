@@ -135,5 +135,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden EHA/3316/2010, de 17 de diciembre, por la que se aprueban los modelos de autoliquidación 210, 211 y 213 del Impuesto sobre la Renta de no Residentes, que deben utilizarse para declarar las rentas obtenidas sin mediación de establecimiento permanente, la retención practicada en la adquisición de",
+      "parrafo": 500,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y será aplicable, por primera vez, a las declaraciones informativas correspondientes al ejercicio 2026 para los modelos 346, 198, 190, 187 y 289, que se deban presentar a partir del 1 de enero de 2027.",
+      "parrafo": 503,
+      "truncada": false
+    }
   }
 }

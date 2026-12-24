@@ -129,5 +129,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Aprobar el Modelo de datos del sistema de monitorización de la información correspondiente a los registros de operaciones de juego que se acompaña como anexo I.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor a los nueve meses de su publicación en el «Boletín Oficial del Estado», sin perjuicio de que aquellos operadores que hubieran podido adaptar sus sistemas al modelo de datos aprobado en la misma puedan, de forma facultativa, empezar a utilizarlo en sus relaciones con la DGOJ a",
+      "parrafo": 74,
+      "truncada": true
+    }
   }
 }

@@ -178,5 +178,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La Secretaría de Estado de Vivienda y Agenda Urbana es el órgano directamente responsable, bajo la dirección de la persona titular del Departamento, de la definición, propuesta y ejecución de la política del Gobierno relativa al acceso a la vivienda, suelo y arquitectura, innovación, calidad y sostenibilidad de la",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 251,
+      "truncada": false
+    }
   }
 }

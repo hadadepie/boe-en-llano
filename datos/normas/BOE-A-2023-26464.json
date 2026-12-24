@@ -128,5 +128,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden TAS/2865/2003, de 13 de octubre, por la que se regula el convenio especial en el Sistema de la Seguridad Social.",
+      "parrafo": 20,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día primero del mes siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

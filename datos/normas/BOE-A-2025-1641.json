@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente orden tiene por objeto la creación y regulación de la Comisión Ministerial de Administración Digital del Ministerio de Sanidad, que se configura como el órgano colegiado responsable del impulso y la coordinación interna del Departamento y sus organismos públicos en materia de administración digital y se",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 105,
+      "truncada": false
+    }
   }
 }

@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del texto refundido de las disposiciones dictadas por la Comunidad Autónoma de Aragón en materia de tributos cedidos, aprobado por Decreto Legislativo 1/2005, de 26 de septiembre, del Gobierno de Aragón.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón».",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

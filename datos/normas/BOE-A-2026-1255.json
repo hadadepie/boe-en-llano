@@ -286,5 +286,17 @@
       "duracion": "«durante el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Excepcionalmente, el Organismo Autónomo Jefatura Central de Tráfico, en función de las condiciones en que se esté desarrollando la circulación, podrá permitir la circulación durante los periodos y a los vehículos afectados por las restricciones establecidas en la presente Resolución, a cuyos efectos dará las",
+      "parrafo": 102,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta Resolución entrará en vigor a los ocho días hábiles de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 104,
+      "truncada": false
+    }
   }
 }

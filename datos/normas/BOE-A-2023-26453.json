@@ -122,5 +122,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Contribuir a agilizar la reactivación de la actividad judicial ordinaria y concretar y adecuar la planta judicial a las necesidades existentes, mediante la creación de sesenta y nueve unidades judiciales, consistentes en la creación y constitución de treinta y seis juzgados, de treinta y tres plazas de Magistrado o",
+      "parrafo": 46,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 228,
+      "truncada": false
+    }
   }
 }

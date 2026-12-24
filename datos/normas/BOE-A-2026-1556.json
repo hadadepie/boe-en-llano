@@ -107,5 +107,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea la Agregaduría de Interior en la Misión Diplomática de España en el Estado de Qatar, con sede en Doha, y dependiente de la Consejería de Interior en la República Islámica de Pakistán, que tendrá el régimen y las funciones establecidas en el Real Decreto 1300/2006, de 10 de noviembre, sobre organización y",
+      "parrafo": 21,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 36,
+      "truncada": false
+    }
   }
 }

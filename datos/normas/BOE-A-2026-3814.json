@@ -90,5 +90,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Consecuentemente con lo dispuesto por el citado real decreto-ley, se establece el próximo 30 de junio de 2026 como fecha límite de presentación de la información sobre el esfuerzo fiscal correspondiente al año 2024.",
+      "parrafo": 3,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Los ayuntamientos deberán grabar y transmitir la información citada en el apartado anterior a partir de la publicación de la presente resolución en el «Boletín Oficial del Estado» y antes del 30 de junio de 2026.",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

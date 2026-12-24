@@ -108,5 +108,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Por «Información Clasificada» se entenderá cualquier información o material, con independencia de su forma, naturaleza o método de transmisión, que contenga datos que las Partes califiquen de Información Clasificada y que, conforme a las leyes y reglamentos de cualquiera de ellas, sea marcada como tal.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor a partir de la fecha de su firma.",
+      "parrafo": 122,
+      "truncada": false
+    }
   }
 }

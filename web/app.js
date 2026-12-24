@@ -1911,9 +1911,10 @@ function recorrido(n, { compacto = false, destacado = false } = {}) {
 
 // ---------- Lectura por capas: «Lo esencial» (capa 1) ----------
 // Citas literales del texto oficial sacadas por reglas (boe.capa1; datos/normas/<id>.json → «capa1»), nunca texto
-// generado. El bloque solo existe si la norma trae al menos tres filas con cita; el resto de normas no lo lleva.
+// generado. El bloque solo existe con dos filas con cita si una es «Qué», o con tres si no; el resto de normas no lo lleva.
 const FILAS_CAPA1 = [["que", "Qué"], ["a_quien", "A quién"], ["cuando", "Cuándo"], ["cuanto", "Cuánto"], ["plazo", "Plazo"]];
 const MIN_FILAS_CAPA1 = 3;
+const MIN_FILAS_CAPA1_CON_QUE = 2;
 const ETIQUETA_IMPORTE = { maximo: "Máximo:", total: "Total:" }; // «tipo_importe» de Cuánto (boe.capa1.tipo_importe)
 
 // Filas con cita que enseña el bloque, o null si la norma no lo lleva.
@@ -1921,7 +1922,8 @@ function filasCapa1(n) {
   const c = n.capa1;
   if (!c) return null;
   const filas = FILAS_CAPA1.filter(([clave]) => c[clave] && c[clave].cita);
-  return filas.length < MIN_FILAS_CAPA1 ? null : filas;
+  const minimo = filas.some(([clave]) => clave === "que") ? MIN_FILAS_CAPA1_CON_QUE : MIN_FILAS_CAPA1;
+  return filas.length < minimo ? null : filas;
 }
 
 // Para comparar dos citas: sin numeración inicial, sin «…», punto o dos puntos finales y sin distinguir mayúsculas.

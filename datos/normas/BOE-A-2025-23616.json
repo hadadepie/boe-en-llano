@@ -101,5 +101,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden PJC/1/2024, de 2 de enero, por la que se crean las unidades administrativas de la Oficina de Asistencia a las Víctimas del Delito de la Audiencia Nacional, la Oficina de Información y Asistencia a las Víctimas del Terrorismo de la Audiencia Nacional y de las Oficinas de Asistencia a las",
+      "parrafo": 24,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 46,
+      "truncada": false
+    }
   }
 }

@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica la disposición transitoria primera del libro sexto del Código tributario de Cataluña, relativo a los tributos cedidos, que resta redactada",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Este Decreto ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
+      "parrafo": 59,
+      "truncada": false
+    }
   }
 }

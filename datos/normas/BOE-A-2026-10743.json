@@ -108,5 +108,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 657/2024, de 9 de julio, por el que se establecen las bases reguladoras para la concesión de ayudas a actuaciones de fortalecimiento industrial en la transformación de productos de la pesca y acuicultura dentro del Proyecto Estratégico para la Recuperación y Transformación Económica del",
+      "parrafo": 8,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», siendo de aplicación a la convocatoria en tramitación.",
+      "parrafo": 16,
+      "truncada": false
+    }
   }
 }

@@ -105,5 +105,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del Real Decreto 210/2024, de 27 de febrero, por el que se desarrolla la estructura orgánica básica del Ministerio para la Transformación Digital y de la Función Pública.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado», excepto la letra C) del artículo 21 del Real Decreto 1009/2023, de 5 de diciembre, que lo hará cuando se produzca la constitución efectiva de la Agencia Estatal de Administración Digital, conforme a lo previsto",
+      "parrafo": 270,
+      "truncada": true
+    }
   }
 }

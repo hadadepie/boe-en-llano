@@ -98,5 +98,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica el artículo 3 de la Ley 6/1994, de 19 de mayo, de Sanidad Animal de Castilla y León, que pasa a tener la siguiente redacción.",
+      "parrafo": 9,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor en el plazo de veinte días a partir del día siguiente de su publicación en el «Boletín Oficial de Castilla y León».",
+      "parrafo": 21,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La presente ley entrará en vigor en el plazo de veinte días a partir del día siguiente de su publicación en el «Boletín Oficial de Castilla y León».",
+      "parrafo": 21,
+      "truncada": false
+    }
   }
 }

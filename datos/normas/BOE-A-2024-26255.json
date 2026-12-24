@@ -98,5 +98,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se adiciona un nuevo apartado al artículo 5 de la Ley 9/2017, de 3 de agosto, de regulación de las corridas de toros y de protección de los animales en las Illes Balears",
+      "parrafo": 28,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor al día siguiente de su publicación en el «Butlletí Oficial de les Illes Balears».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

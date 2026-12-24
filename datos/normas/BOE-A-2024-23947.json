@@ -102,5 +102,22 @@
       "duracion": "título: «dana»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La compensación por el Estado de los beneficios fiscales en los tributos locales contemplados en el mencionado artículo, es aplicable a los municipios afectados por la DANA mencionada y que se incluyen en el anexo del Real Decreto-ley 6/2024, de 5 de noviembre.",
+      "parrafo": 12,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "El presente procedimiento regula la compensación por el Estado de la exención del Impuesto sobre Bienes Inmuebles (IBI) y la reducción del Impuesto sobre Actividades Económicas (IAE), contemplados en el artículo 12 del Real Decreto-ley 6/2024, de 5 de noviembre, referidas a las cuotas correspondientes al",
+      "parrafo": 11,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor al día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 39,
+      "truncada": false
+    }
   }
 }

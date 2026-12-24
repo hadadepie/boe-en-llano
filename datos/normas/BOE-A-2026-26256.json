@@ -115,24 +115,6 @@
       "texto": "Sin dato"
     }
   },
-  "capa1": {
-    "que": {
-      "cita": "Esta modificación también tiene por objeto garantizar la trazabilidad y transparencia de las operaciones, asegurando la correcta identificación del titular real y la naturaleza transfronteriza de los flujos financieros.",
-      "parrafo": 5,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "La presente circular entrará en vigor a los 20 días de su publicación en el «Boletín Oficial del Estado», excepto lo dispuesto en la norma 1, la norma 4 y la norma 7, que entrará en vigor el 1 de enero de 2027.",
-      "parrafo": 312,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Activos de Administraciones regionales/autoridades locales o entes del sector público (Estados miembros, ponderación de riesgo 20 %).",
-      "parrafo": 470,
-      "truncada": false,
-      "importe": "20 %"
-    }
-  },
   "tema": "Impuestos y dinero",
   "impacto": "Colectivos",
   "ambito": "Estatal",
@@ -178,5 +160,17 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-20"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente circular tiene como objetivo introducir ajustes en varias circulares que regulan la información que, con carácter periódico, las entidades obligadas deben remitir al Banco de España.",
+      "parrafo": 2,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente circular entrará en vigor a los 20 días de su publicación en el «Boletín Oficial del Estado», excepto lo dispuesto en la norma 1, la norma 4 y la norma 7, que entrará en vigor el 1 de enero de 2027.",
+      "parrafo": 312,
+      "truncada": false
+    }
   }
 }

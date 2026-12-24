@@ -130,9 +130,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Este decreto-ley tiene por objeto la adopción de medidas urgentes en relación con los municipios rurales, con las finalidades siguientes:",
+      "cita": "Este decreto-ley tiene por objeto la adopción de medidas urgentes en relación con los municipios rurales, con las finalidades siguientes",
       "parrafo": 51,
-      "truncada": false
+      "truncada": true
     },
     "a_quien": {
       "cita": "Las determinaciones del capítulo II de este decreto-ley son de aplicación a los municipios rurales.",
@@ -143,12 +143,6 @@
       "cita": "Este decreto-ley entra en vigor al día siguiente de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
       "parrafo": 193,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "El suelo correspondiente al 50 % del techo en actuaciones de transformación urbanística del suelo urbanizable.",
-      "parrafo": 77,
-      "truncada": false,
-      "importe": "50 %"
     },
     "plazo": {
       "cita": "El expediente se tiene que someter a información pública por plazo de un mes y, si procede, el expediente tiene que contener el documento ambiental estratégico.»",

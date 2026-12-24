@@ -91,14 +91,15 @@
   },
   "capa1": {
     "que": {
-      "cita": "El desglose de los créditos conforme a la finalidad a la cual van destinados se establece de esta manera:",
-      "parrafo": 110,
-      "truncada": false
+      "cita": "El Parlamento de Galicia aprueba los presupuestos generales de la Comunidad Autónoma para el año 2026, en los cuales se integran",
+      "parrafo": 46,
+      "truncada": true
     },
     "cuanto": {
-      "cita": "En los estados de gastos consolidados de los presupuestos de la Administración general de la Comunidad Autónoma, sus organismos autónomos y agencias públicas autonómicas, se consignan créditos por un importe de dieciséis mil trescientos cuarenta y tres millones cuatrocientos ochenta y ocho mil quinientos sesenta y dos",
+      "cita": "En los estados de gastos consolidados de los presupuestos de la Administración general de la Comunidad Autónoma, sus organismos autónomos y agencias públicas autonómicas, se consignan créditos por un importe de dieciséis mil trescientos cuarenta y tres millones cuatrocientos ochenta y ocho mil quinientos sesenta y dos euros (16.343.488.562 €), distribuidos de la siguiente forma:",
       "parrafo": 57,
-      "truncada": true
+      "truncada": false,
+      "importe": "16.343.488.562 €"
     },
     "plazo": {
       "cita": "Su creación se propondrá en el plazo máximo de tres meses, a contar desde la fecha de firmeza de la sentencia judicial.",

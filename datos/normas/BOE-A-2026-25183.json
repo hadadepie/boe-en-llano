@@ -92,5 +92,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Constituye el objeto de la presente orden la creación de un órgano colegiado interministerial gestor del acontecimiento de excepcional interés público «Viaje Apostólico de Su Santidad el Papa León XIV a España», como órgano encargado de la certificación de la adecuación de los gastos realizados a los objetivos y planes",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 67,
+      "truncada": false
+    }
   }
 }

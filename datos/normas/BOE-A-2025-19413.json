@@ -120,5 +120,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se deroga el artículo 7, relativo al seguimiento y control, del Real Decreto 348/2001, de 4 de abril, por el que se regula la elaboración, comercialización e importación de productos alimenticios e ingredientes alimentarios tratados con radiaciones ionizantes.",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

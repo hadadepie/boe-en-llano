@@ -114,5 +114,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden HAC/611/2021, de 16 de junio, por la que se aprueba el formulario 035 «Declaración de inicio, modificación o cese de operaciones comprendidas en los regímenes especiales aplicables a los sujetos pasivos que presten servicios a personas que no tengan la condición de sujetos pasivos o que",
+      "parrafo": 23,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 1 de enero de 2027 y se aplicará por primera vez:",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

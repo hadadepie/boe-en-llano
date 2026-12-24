@@ -127,5 +127,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Transformar el Juzgado de lo Contencioso-Administrativo número 3 de Melilla, en funcionamiento, en Juzgado de Primera Instancia e Instrucción número 6 de Melilla.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 112,
+      "truncada": false
+    }
   }
 }

@@ -89,9 +89,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Se aprueban por la presente ley los Presupuestos Generales de la Comunidad Autónoma de Cantabria para el año 2026, que están integrados por:",
+      "cita": "Se aprueban por la presente ley los Presupuestos Generales de la Comunidad Autónoma de Cantabria para el año 2026",
       "parrafo": 40,
-      "truncada": false
+      "truncada": true
     },
     "cuando": {
       "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».",
@@ -99,10 +99,10 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Para la ejecución de los programas integrados en el estado de gastos del Presupuesto del párrafo a), del artículo anterior, se aprueban créditos por importe de tres mil novecientos veinticinco millones trescientos cuarenta y cuatro mil ochocientos treinta y seis euros (3.925.344.836 €), cuya distribución por política",
+      "cita": "Para la ejecución de los programas integrados en el estado de gastos del Presupuesto del párrafo a), del artículo anterior, se aprueban créditos por importe de tres mil novecientos veinticinco millones trescientos cuarenta y cuatro mil ochocientos treinta y seis euros (3.925.344.836 €), cuya distribución por política de gastos es la siguiente:",
       "parrafo": 64,
-      "truncada": true,
-      "importe": "tres mil novecientos veinticinco millones trescientos cuarenta y cuatro mil ochocientos treinta y seis euros"
+      "truncada": false,
+      "importe": "3.925.344.836 €"
     },
     "plazo": {
       "cita": "El informe, que en el supuesto de proyectos de convenios o acuerdos colectivos será evacuado en el plazo máximo de diez días a contar desde la fecha de recepción del proyecto y de su valoración, que remitirá el órgano competente, versará sobre aquellos extremos de los que se deriven consecuencias directas o indirectas",

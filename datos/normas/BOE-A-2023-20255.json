@@ -102,20 +102,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "El Real Decreto 738/2015, de 31 de julio, por el que se regula la actividad de producción de energía eléctrica y el procedimiento de despacho en los sistemas eléctricos de los territorios no peninsulares, establece la retribución correspondiente a los grupos generadores que tienen otorgado el régimen retributivo",
-      "parrafo": 1,
-      "truncada": true
+      "cita": "Aprobar los siguientes precios del combustible en puerto mensuales en euros por tonelada por tipo de combustible fuel oil BIA (1 por ciento, 0,73 por ciento y 0,3 por ciento), diésel oil, gasoil 0,1 por ciento y hulla a aplicar en la liquidación correspondiente al primer semestre de 2023.",
+      "parrafo": 17,
+      "truncada": false
     },
     "cuando": {
       "cita": "La presente resolución surtirá efectos el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 120,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Aprobar los siguientes precios del combustible en puerto mensuales en euros por tonelada por tipo de combustible fuel oil BIA (1 por ciento, 0,73 por ciento y 0,3 por ciento), diésel oil, gasoil 0,1 por ciento y hulla a aplicar en la liquidación correspondiente al primer semestre de 2023.",
-      "parrafo": 17,
-      "truncada": false,
-      "importe": "1 por ciento"
     }
   }
 }

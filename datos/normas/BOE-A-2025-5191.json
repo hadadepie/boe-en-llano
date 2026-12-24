@@ -102,5 +102,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se modifica la Ley 5/2001, de 5 de diciembre, de personal estatutario del Servicio Murciano de Salud.",
+      "parrafo": 19,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de la Comunidad Autónoma de la Región de Murcia».",
+      "parrafo": 30,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Quedan derogadas todas las normas de igual o inferior rango que se opongan o contradigan lo dispuesto en la presente ley, a partir de su entrada en vigor.",
+      "parrafo": 28,
+      "truncada": false
+    }
   }
 }

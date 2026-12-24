@@ -97,5 +97,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se crea la Comisión Ministerial de Administración Digital del Ministerio de Industria y Turismo, como órgano colegiado para el impulso y la coordinación interna de la política del Departamento en materia de Administración Digital, así como órgano de enlace y colaboración con la Agencia Estatal de Administración Digital",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 77,
+      "truncada": false
+    }
   }
 }

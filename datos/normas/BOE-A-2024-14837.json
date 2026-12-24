@@ -94,5 +94,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se introducen las siguientes modificaciones en el apartado tercero de la Instrucción 3.ª de la Circular 3/1996, de 30 de abril, de la Intervención General de la Administración del Estado, por la que se dictan instrucciones sobre función interventora, relativo a la intervención de las cuentas justificativas de anticipo",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta Circular surtirá efectos desde el día siguiente a su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 18,
+      "truncada": false
+    }
   }
 }

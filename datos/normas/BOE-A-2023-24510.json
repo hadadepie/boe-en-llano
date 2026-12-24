@@ -81,5 +81,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El artículo 46.1 del Reglamento del Congreso quedará redactado",
+      "parrafo": 2,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente modificación del Reglamento del Congreso de los Diputados entrará en vigor el día de su publicación en el «Boletín Oficial de las Cortes Generales».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

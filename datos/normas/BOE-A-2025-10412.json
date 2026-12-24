@@ -91,5 +91,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden INT/649/2010, de 12 de marzo, por la que se crean varias sedes electrónicas en el Ministerio del Interior.",
+      "parrafo": 5,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta resolución producirá efectos el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 16,
+      "truncada": false
+    }
   }
 }

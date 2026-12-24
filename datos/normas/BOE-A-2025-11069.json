@@ -304,5 +304,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Con la finalidad de proceder a su desarrollo, este real decreto tiene por objeto la creación de Secciones de Violencia contra la Infancia y la Adolescencia en aquellos Tribunales de Instancia en los que, examinada su carga de trabajo sobre la materia, se considera necesaria para la mejor prestación del servicio público",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 216,
+      "truncada": false
+    }
   }
 }

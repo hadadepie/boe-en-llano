@@ -107,16 +107,15 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "Modificación del Texto Refundido de las Disposiciones Legales de la Comunidad de Madrid en materia de tributos cedidos por el Estado, aprobado por Decreto Legislativo 1/2010, de 21 de octubre.",
+      "parrafo": 20,
+      "truncada": false
+    },
     "cuando": {
       "cita": "Lo dispuesto en esta Ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Comunidad de Madrid» y será de aplicación a todos los periodos impositivos que se inicien a partir del 1 de enero de 2024.",
       "parrafo": 46,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "Las personas físicas no residentes en España que se conviertan en contribuyentes del Impuesto sobre la Renta de las Personas Físicas en la Comunidad de Madrid, podrán aplicar una deducción del 20 por ciento del valor de adquisición, incluyendo los gastos y tributos inherentes a la adquisición, excluidos los intereses,",
-      "parrafo": 30,
-      "truncada": true,
-      "importe": "20 por ciento"
     },
     "plazo": {
       "cita": "«4. En el caso de que la vivienda por la que se aplique la presente deducción no llegue a habitarse efectivamente en el plazo de doce meses desde su adquisición o construcción o no se habite efectivamente durante un plazo mínimo continuado de tres años, salvo que concurran las circunstancias indicadas en la disposición",

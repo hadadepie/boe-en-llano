@@ -93,5 +93,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley 3/2021, de 30 de junio, de Garantía de Derechos y Prestaciones Vitales.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».",
+      "parrafo": 53,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En particular, en el plazo de un mes desde su entrada en vigor, la consejería competente dictará instrucciones para identificar los expedientes afectados, suspender las actuaciones recaudatorias o compensatorias procedentes y garantizar una aplicación homogénea del artículo 18 bis de la Ley 3/2021, de 30 de junio.",
+      "parrafo": 51,
+      "truncada": false
+    }
   }
 }

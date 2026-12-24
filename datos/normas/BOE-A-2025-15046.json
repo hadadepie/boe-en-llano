@@ -107,9 +107,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Es objeto de este decreto-ley la regulación de la concesión directa de subvenciones a:",
+      "cita": "Es objeto de este decreto-ley la regulación de la concesión directa de subvenciones",
       "parrafo": 46,
-      "truncada": false
+      "truncada": true
     },
     "a_quien": {
       "cita": "Que la beneficiaria sea un ganadero o ganadera comprendida dentro de la definición del artículo 2.a).",
@@ -122,10 +122,10 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Que la beneficiaria haya perdido más del treinta por ciento del potencial productivo de la explotación a causa de la lengua azul en el año 2024, con base en los datos registrados correspondientes de las explotaciones comprobados por el Servicio de Sanidad Animal.",
-      "parrafo": 67,
+      "cita": "El importe máximo a recibir por una persona o entidad beneficiaria de la ayuda será de 20.000,00 euros.",
+      "parrafo": 99,
       "truncada": false,
-      "importe": "treinta por ciento"
+      "importe": "20.000,00 euros"
     },
     "plazo": {
       "cita": "En el plazo de los cinco días naturales, computados desde el siguiente al de la publicación de dicha relación provisional, las personas y entidades comprendidas en la misma, podrán comunicar su voluntad de desistir de la ayuda utilizando para ello el modelo normalizado previsto en el anexo I. En caso de no desistir, se",

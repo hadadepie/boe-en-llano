@@ -111,5 +111,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Corresponde a las Comisiones Delegadas del Gobierno el ejercicio de las funciones previstas en el artículo 6.4 de la Ley 50/1997, de 27 de noviembre, en relación con los asuntos atribuidos a cada una de ellas.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 90,
+      "truncada": false
+    }
   }
 }

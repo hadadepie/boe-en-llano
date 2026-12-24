@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del texto refundido del Estatuto del Personal al Servicio de las Administraciones Públicas de Navarra, aprobado por Decreto Foral Legislativo 251/1993, de 30 de agosto.",
+      "parrafo": 24,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este decreto-ley foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 130,
+      "truncada": false
+    }
   }
 }

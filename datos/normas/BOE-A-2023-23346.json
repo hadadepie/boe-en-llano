@@ -105,16 +105,15 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley Foral General Tributaria.",
+      "parrafo": 14,
+      "truncada": false
+    },
     "cuando": {
       "cita": "La presente Ley Foral entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Navarra».",
       "parrafo": 62,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "La infracción se sancionará con una multa pecuniaria fija de 600 euros.",
-      "parrafo": 32,
-      "truncada": false,
-      "importe": "600 euros"
     },
     "plazo": {
       "cita": "La baja se efectuará en un plazo máximo de 90 días naturales desde el segundo requerimiento, pero nunca antes de que transcurran treinta días naturales desde el mismo.",

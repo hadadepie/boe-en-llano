@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto la creación del Comité Antifraude del Ministerio de Vivienda y Agenda Urbana, con la finalidad de asumir en el ámbito del departamento, y en relación con la ejecución de los fondos procedentes del Plan de Recuperación, Transformación y Resiliencia, las funciones previstas en el ordenamiento",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 52,
+      "truncada": false
+    }
   }
 }

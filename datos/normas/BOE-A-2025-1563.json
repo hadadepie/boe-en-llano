@@ -126,5 +126,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se suprimen del anexo III del Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante los siguientes códigos y grupos de mercancías",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 102,
+      "truncada": false
+    }
   }
 }

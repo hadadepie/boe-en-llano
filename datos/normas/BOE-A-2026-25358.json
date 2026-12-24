@@ -113,5 +113,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden HAP/2662/2012, de 13 de diciembre, por la que se aprueba el modelo 696 de autoliquidación, y el modelo 695 de solicitud de devolución, de la tasa por ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social y se determinan el lugar, forma, plazos y los",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 42,
+      "truncada": false
+    }
   }
 }

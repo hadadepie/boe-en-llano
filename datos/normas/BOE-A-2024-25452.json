@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto crear y regular el Portal de Internet del Hospital Central de la Defensa «Gómez Ulla», Centro Sanitario de Vida y Esperanza, de conformidad con lo establecido en el artículo 39 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y en el artículo 6 del",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución entrará en vigor a partir del día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 31,
+      "truncada": false
+    }
   }
 }

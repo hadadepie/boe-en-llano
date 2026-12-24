@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El presente Acuerdo tiene por objeto definir las modalidades de colaboración entre la UNESCO y España respecto a la designación de la Fundación Tres Culturas del Mediterráneo como centro de categoría 2 auspiciado por la UNESCO, así como los derechos y obligaciones que de ahí se deriven para las Partes.",
+      "parrafo": 16,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Para participar en la recuperación de los costos de administración, seguimiento, elaboración de informes y demás procesos operativos que asume la UNESCO en relación con los institutos y centros de categoría 2, el Centro, a partir de la entrada en vigor del presente Acuerdo y a más tardar el 31 de diciembre de cada año,",
+      "parrafo": 49,
+      "truncada": true
+    }
   }
 }

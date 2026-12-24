@@ -100,5 +100,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 379, «Declaración informativa sobre pagos transfronterizos», de formato electrónico, que deberá remitirse a la Agencia Estatal de Administración Tributaria mediante el envío de ficheros informáticos, de acuerdo con el procedimiento, formato y diseño previstos en esta orden, y con el contenido que",
+      "parrafo": 20,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 1 de enero de 2024 y será aplicable, por primera vez, a las declaraciones informativas correspondientes al primer trimestre del ejercicio 2024.",
+      "parrafo": 40,
+      "truncada": false
+    }
   }
 }

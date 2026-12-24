@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Queda expresamente derogada la Orden de 19 de junio de 1984, por la que se regula el reconocimiento de interés sanitario para actos de carácter científico, así como cuantas otras disposiciones de igual o inferior rango se opongan a lo dispuesto en esta norma.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

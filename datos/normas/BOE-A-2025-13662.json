@@ -103,9 +103,9 @@
   },
   "capa1": {
     "que": {
-      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2025, por un importe máximo de 81.427.942,49 euros al servicio presupuestario DD09 «Gastos varios departamentos.",
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2025, por un importe máximo de 81.427.942,49 euros al servicio presupuestario DD09 «Gastos varios departamentos. Otros gastos de personal», aplicación presupuestaria D/120000900/1210/0032 «Imprevistos",
       "parrafo": 21,
-      "truncada": false
+      "truncada": true
     },
     "cuando": {
       "cita": "Este decreto-ley entra en vigor el día siguiente al de su publicación en el «Diari Oficial de la Generalitat de Catalunya».",
@@ -113,9 +113,9 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2025, por un importe máximo de 81.427.942,49 euros al servicio presupuestario DD09 «Gastos varios departamentos.",
+      "cita": "Se concede un suplemento de crédito a los presupuestos de la Generalitat de Catalunya para el 2023, prorrogados para el 2025, por un importe máximo de 81.427.942,49 euros al servicio presupuestario DD09 «Gastos varios departamentos. Otros gastos de personal», aplicación presupuestaria D/120000900/1210/0032 «Imprevistos",
       "parrafo": 21,
-      "truncada": false,
+      "truncada": true,
       "importe": "81.427.942,49 euros",
       "tipo_importe": "maximo"
     }

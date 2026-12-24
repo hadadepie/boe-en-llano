@@ -130,5 +130,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto regular la organización, el funcionamiento y la actuación de la inspección educativa en el ámbito de gestión del Ministerio competente en materia educativa no universitaria, los mecanismos para la provisión de puestos, su formación y su evaluación.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 250,
+      "truncada": false
+    }
   }
 }

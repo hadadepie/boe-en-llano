@@ -95,5 +95,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente resolución tiene por objeto establecer la aplicación del procedimiento para la presentación de la autoliquidación y el pago por vía electrónica de la tasa por la concesión de autorizaciones administrativas singulares en el ámbito postal gestionada por este Departamento, modelo de autoliquidación 790 al que",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos a los diez días hábiles de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 34,
+      "truncada": false
+    }
   }
 }

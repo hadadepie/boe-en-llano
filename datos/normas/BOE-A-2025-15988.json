@@ -103,5 +103,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el currículo de la enseñanza de formación de suboficiales para el acceso a la Escala de Suboficiales correspondientes a las especialidades fundamentales del Cuerpo General del Ejército del Aire y del Espacio, mediante las formas de ingreso sin exigencia de titulación previa, cuyo texto se inserta a",
+      "parrafo": 19,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 71,
+      "truncada": false
+    }
   }
 }

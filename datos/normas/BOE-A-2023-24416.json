@@ -103,16 +103,15 @@
     "metodo": "reglas"
   },
   "capa1": {
+    "que": {
+      "cita": "Modificación del artículo 10 del Texto Refundido de las disposiciones legales de la Comunidad Autónoma de las Illes Balears en materia de tributos cedidos por el Estado, aprobado por el Decreto Legislativo 1/2014, de 6 de junio.",
+      "parrafo": 26,
+      "truncada": false
+    },
     "cuando": {
       "cita": "Este decreto ley entrará en vigor el mismo día en que se publique en el «Boletín Oficial de las Illes Balears».",
       "parrafo": 69,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "«d) El tipo de gravamen aplicable será del 2 %, siempre que se cumplan los requisitos de la letra c) anterior, incluido el valor máximo del inmueble de 270.151,20 euros, en los siguientes supuestos específicos:",
-      "parrafo": 28,
-      "truncada": false,
-      "importe": "2 %"
     },
     "plazo": {
       "cita": "Este carácter de habitual debe mantenerse durante un plazo de tres años, durante los cuales no se podrá transmitir la vivienda.",

@@ -117,5 +117,17 @@
       "duracion": "«para el ano»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los costes tipo para los transportes efectuados en el año 2025, a que se refiere el artículo 7.2 del Real Decreto 147/2019, de 15 de marzo, sobre compensación al transporte marítimo y aéreo de mercancías no incluidas en el anexo I del Tratado de Funcionamiento de la Unión Europea, con origen o destino en las Islas",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 16,
+      "truncada": false
+    }
   }
 }

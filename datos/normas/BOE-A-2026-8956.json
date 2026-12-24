@@ -121,5 +121,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueban los currículos de la enseñanza de formación de oficiales para la integración en el Cuerpo General de la Armada y en el Cuerpo de Infantería de Marina, mediante la forma de ingreso sin titulación, cuyos textos se insertan a continuación.",
+      "parrafo": 14,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

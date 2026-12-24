@@ -142,10 +142,11 @@
       "truncada": false
     },
     "cuanto": {
-      "cita": "El importe concreto de la ayuda ascenderá a una cuantía equivalente al 20 % de los ingresos agrarios declarados en el último ejercicio fiscal con respecto de:",
-      "parrafo": 49,
+      "cita": "La financiación de las ayudas referidas en los artículos 3 y 4, que ascenderán a un importe total máximo de 30.000 miles de euros, se realizará con cargo a las partidas que con tal fin se creen tanto en el presupuesto del Ministerio de Agricultura, Pesca y Alimentación como en el de ENESA.",
+      "parrafo": 89,
       "truncada": false,
-      "importe": "20 %"
+      "importe": "30.000 miles de euros",
+      "tipo_importe": "maximo"
     },
     "plazo": {
       "cita": "La Subsecretaría publicará en el tablón de anuncios de la sede electrónica asociada del Ministerio de Agricultura, Pesca y Alimentación, en el plazo máximo de quince días a contar desde el día de la entrada en vigor del presente real decreto, la propuesta de resolución con la relación de personas y entidades titulares",

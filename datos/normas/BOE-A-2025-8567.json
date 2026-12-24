@@ -147,5 +147,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre.",
+      "parrafo": 37,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 72,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "La persona trabajadora dispondrá de un plazo de diez días naturales desde la fecha en que se le notifique la resolución en la que se califique la incapacidad permanente en alguno de los grados citados en el párrafo primero de esta letra n) para manifestar por escrito a la empresa su voluntad de mantener la relación",
+      "parrafo": 50,
+      "truncada": true
+    }
   }
 }

@@ -112,20 +112,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "Modificación del Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad.",
-      "parrafo": 20,
-      "truncada": false
+      "cita": "El presente real decreto tiene por objeto adaptar el régimen arancelario aplicable a la nota simple telemática y a la información continuada regulada en el artículo 354.a) del Reglamento Hipotecario, aprobado por el Decreto de 14 de febrero de 1947, a la realidad jurídica, tecnológica y económica derivada de la",
+      "parrafo": 1,
+      "truncada": true
     },
     "cuando": {
       "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 30,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "«g) Por la nota simple informativa telemática, por cada finca, cualquiera que sea el número de asientos que contenga el folio electrónico registral, y por todos los conceptos: 9,02 euros.",
-      "parrafo": 22,
-      "truncada": false,
-      "importe": "9,02 euros"
     }
   }
 }

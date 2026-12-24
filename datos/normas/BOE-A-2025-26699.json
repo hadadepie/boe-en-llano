@@ -136,5 +136,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "En todo lo no previsto en este real decreto, el Consejo Superior de la Guardia Civil se regirá por su reglamento interno de funcionamiento y, en su defecto, por la Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 71,
+      "truncada": false
+    }
   }
 }

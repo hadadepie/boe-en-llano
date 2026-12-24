@@ -157,5 +157,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta ley tiene como objeto la regulación de las relaciones económicas derivadas del matrimonio.",
+      "parrafo": 109,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Tienen la consideración de cargas familiares las necesarias para el mantenimiento de la familia de acuerdo con su nivel de vida y los usos sociales.",
+      "parrafo": 127,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor a los dos meses siguientes de su publicación en el «Butlletí Oficial de las Illes Balears».",
+      "parrafo": 604,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "Determinados los créditos, se han de compensar para que resulte exigible un crédito único, que se tiene que pagar en metálico, o en bienes, en su caso, en el plazo máximo de tres años.",
+      "parrafo": 78,
+      "truncada": false
+    }
   }
 }

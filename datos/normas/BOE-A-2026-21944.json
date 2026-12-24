@@ -99,29 +99,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "La contribución total del donante se utilizará exclusivamente para el Proyecto, tal como se establece en el anexo I de este Acuerdo.",
-      "parrafo": 38,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "El presente Acuerdo entrará en vigor a partir de la fecha de su última firma, (la «Fecha de Entrada en Vigor»), y seguirá siendo válido a partir de la Fecha de Entrada en Vigor por un período de 12 meses, a menos que se rescinda antes o se prorrogue de conformidad con los siguientes apartados.",
-      "parrafo": 69,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "Para la realización de la acción formativa propuesta, el donante se obliga a desembolsar la cantidad total de 80.000 EUROS, destinados a cubrir los costos del Proyecto según lo establecido en el anexo II, (Presupuesto), de este Acuerdo, con cargo a su presupuesto de 2026.",
-      "parrafo": 14,
-      "truncada": false,
-      "importe": "80.000 EUROS",
-      "tipo_importe": "total"
-    },
-    "plazo": {
-      "cita": "Si las partes acuerdan mutuamente que el Proyecto no puede completarse dentro del plazo del presente Acuerdo, las partes prorrogarán el plazo del Acuerdo por el período que consideren apropiado después de examinar el progreso del Proyecto.",
-      "parrafo": 70,
-      "truncada": false
-    }
   }
 }

@@ -140,5 +140,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Crear el «Museo Nacional de Artes Escénicas» como museo nacional sucesor del Museo Nacional del Teatro.",
+      "parrafo": 31,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 160,
+      "truncada": false
+    }
   }
 }

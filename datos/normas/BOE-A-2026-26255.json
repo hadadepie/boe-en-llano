@@ -46,24 +46,6 @@
       "texto": "Sin dato"
     }
   },
-  "capa1": {
-    "que": {
-      "cita": "Objetivo de ahorro de energía final asignado al SNOEE, tasa de ahorro y equivalencia financiera en 2027.",
-      "parrafo": 37,
-      "truncada": false
-    },
-    "cuando": {
-      "cita": "Esta orden surtirá efectos a partir del día 1 de enero de 2027, con excepción de lo previsto en los resuelve sexto, séptimo y octavo, que entrarán en vigor el día siguiente al de la publicación de esta orden ministerial en el «Boletín Oficial del Estado».",
-      "parrafo": 164,
-      "truncada": false
-    },
-    "cuanto": {
-      "cita": "A más tardar el 31 de marzo del año 2028, los sujetos obligados deberán haber dado cumplimiento a la totalidad de su obligación de ahorro energético correspondiente al año 2027, habiendo satisfecho, en todo caso, mediante aportaciones económicas al FNEE al menos un 5 % de dicha obligación.",
-      "parrafo": 50,
-      "truncada": false,
-      "importe": "5 %"
-    }
-  },
   "tema": "Movilidad, energía y medio ambiente",
   "impacto": "Colectivos",
   "ambito": "Estatal",
@@ -112,5 +94,17 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-20"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El objetivo de ahorro de energía final del Sistema Nacional de Obligaciones de Eficiencia Energética de 850 ktep, lo que equivale a 9.885,50 GWh;",
+      "parrafo": 39,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden surtirá efectos a partir del día 1 de enero de 2027, con excepción de lo previsto en los resuelve sexto, séptimo y octavo, que entrarán en vigor el día siguiente al de la publicación de esta orden ministerial en el «Boletín Oficial del Estado».",
+      "parrafo": 164,
+      "truncada": false
+    }
   }
 }

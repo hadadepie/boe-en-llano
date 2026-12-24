@@ -99,5 +99,22 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Ley Foral 6/1990, de 2 de julio, de la Administración Local de Navarra.",
+      "parrafo": 6,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta ley foral entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de Navarra».",
+      "parrafo": 10,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "«4. El Tribunal Administrativo de Navarra, observando las normas de protección de datos, publicará las resoluciones que resuelvan los recursos de alzada que tramite en el plazo máximo de una semana a partir de la notificación a todos los interesados en los recursos».",
+      "parrafo": 8,
+      "truncada": false
+    }
   }
 }

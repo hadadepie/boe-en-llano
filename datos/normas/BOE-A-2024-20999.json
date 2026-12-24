@@ -156,5 +156,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto establecer una cualificación profesional, que se incluye en el Catálogo Nacional de Cualificaciones Profesionales.",
+      "parrafo": 17,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 77,
+      "truncada": false
+    }
   }
 }

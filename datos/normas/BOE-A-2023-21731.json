@@ -96,5 +96,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "El artículo 8 de la Ley 4/1985, de 26 de junio, sobre designación de senadores representantes de Castilla-La Mancha, queda redactado",
+      "parrafo": 7,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor el día de su publicación en el «Diario Oficial de Castilla-La Mancha».",
+      "parrafo": 15,
+      "truncada": false
+    }
   }
 }

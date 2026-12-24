@@ -97,5 +97,18 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Para el ejercicio del 2025, con efectos del 1 de enero, el indicador de renta de suficiencia de Cataluña, establecido por el artículo 15.2 de la Ley 13/2006, del 27 de julio, de prestaciones sociales de carácter económico, se fija en 12 mensualidades de 778,49 euros, que equivale a 9.341,92 euros anuales.",
+      "parrafo": 42,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Para el ejercicio del 2025, con efectos del 1 de enero, el indicador de renta de suficiencia de Cataluña, establecido por el artículo 15.2 de la Ley 13/2006, del 27 de julio, de prestaciones sociales de carácter económico, se fija en 12 mensualidades de 778,49 euros, que equivale a 9.341,92 euros anuales.",
+      "parrafo": 42,
+      "truncada": false,
+      "importe": "778,49 euros"
+    }
   }
 }

@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Queda expresamente derogada la Orden ITC/1197/2010, de 29 de abril, por la que se crea y regula el Registro de Entidades Solicitantes de Ayudas del Ministerio de Industria y Turismo.",
+      "parrafo": 15,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

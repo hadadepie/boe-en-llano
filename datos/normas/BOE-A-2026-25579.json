@@ -123,5 +123,27 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "La presente ley tiene por objeto establecer el régimen jurídico de los espectáculos públicos y las actividades recreativas que se desarrollen en el territorio de la comunidad autónoma de Castilla-La Mancha, regulando los derechos y obligaciones de las personas físicas y jurídicas, públicas o privadas, que intervienen",
+      "parrafo": 179,
+      "truncada": true
+    },
+    "a_quien": {
+      "cita": "La presente ley es de aplicación a todo espectáculo público y actividad recreativa que se celebre en el territorio de la comunidad autónoma de Castilla-La Mancha, con independencia del carácter público o privado de las personas organizadoras y las prestadoras que lo desarrollen, de la titularidad pública o privada del",
+      "parrafo": 207,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta ley entrará en vigor a los tres meses de su publicación en el «Diario Oficial de Castilla-La Mancha».",
+      "parrafo": 862,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "El capítulo III determina los sujetos competentes en materia sancionadora, el plazo máximo de resolución del procedimiento y su caducidad, así como precisa la concurrencia de responsabilidades y la prescripción de las infracciones y sanciones.",
+      "parrafo": 160,
+      "truncada": false
+    }
   }
 }

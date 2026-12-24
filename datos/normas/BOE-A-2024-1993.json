@@ -104,5 +104,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Durante los periodos electorales, cuando un organismo dependiente de cualquiera de las Administraciones Públicas, o un órgano de estas, sea de ámbito estatal, autonómico o local, decida realizar una encuesta que contenga preguntas sobre intención de voto, ha de comunicarlo previamente a la Junta Electoral Central para",
+      "parrafo": 14,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "El organismo público autor de la encuesta deberá facilitar a las formaciones políticas que lo hayan solicitado los resultados dentro del plazo máximo de cuarenta y ocho horas desde el momento en que se disponga de ellos, comunicándolo en ese mismo momento a la Junta Electoral Central.",
+      "parrafo": 22,
+      "truncada": false
+    }
   }
 }

@@ -106,20 +106,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "Se modifica el apartado 2 del artículo 1, que queda redactado como sigue:",
-      "parrafo": 15,
-      "truncada": false
+      "cita": "Modificación del Real Decreto 789/2022, de 27 de septiembre, por el que se regula la compatibilidad del Ingreso Mínimo Vital con los ingresos procedentes de rentas del trabajo o de la actividad económica por cuenta propia con el fin de mejorar las oportunidades reales de inclusión social y laboral de las personas",
+      "parrafo": 13,
+      "truncada": true
     },
     "cuando": {
       "cita": "El presente real decreto entrará en vigor el día siguiente de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 151,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "En el caso de que el importe del incremento de las rentas previsto en el artículo 3 sea inferior o igual a 6.000 euros, se excluirá del cómputo de rentas para el cálculo del ingreso mínimo vital el 100 % de este incremento.",
-      "parrafo": 141,
-      "truncada": false,
-      "importe": "6.000 euros"
     }
   }
 }

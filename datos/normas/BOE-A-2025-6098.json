@@ -127,5 +127,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto establecer una norma con rango de reglamento que desarrolle el artículo 33.3. bis del Real Decreto 625/1985, de 2 de abril, para no iniciarse el procedimiento de recaudación voluntaria, por parte de la entidad gestora de las prestaciones por desempleo, cuando el importe de la deuda generada",
+      "parrafo": 13,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 26,
+      "truncada": false
+    }
   }
 }

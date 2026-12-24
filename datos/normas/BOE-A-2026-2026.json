@@ -106,5 +106,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba la relación de subgrupos de clasificación de contratistas de obras recogida en el anexo de esta orden para los cuales, a los únicos efectos de acreditar la experiencia para la clasificación de los contratistas de obras y de asignación de categorías de clasificación, se tendrá en cuenta la obra ejecutada",
+      "parrafo": 12,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "Esta orden entrará en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 16,
+      "truncada": false
+    }
   }
 }

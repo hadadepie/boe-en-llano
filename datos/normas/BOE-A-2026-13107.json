@@ -109,5 +109,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se introduce en la Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal un nuevo artículo 33 bis",
+      "parrafo": 22,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 32,
+      "truncada": false
+    }
   }
 }

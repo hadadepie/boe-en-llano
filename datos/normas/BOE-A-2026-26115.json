@@ -100,5 +100,23 @@
   "vida": {
     "consolidada": false,
     "consultado": "2026-12-13"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Con cargo al nivel adicional de protección de la Comunidad Autónoma de Castilla-La Mancha, se actualizan las cuantías máximas y mínimas mensuales de las prestaciones económicas previstas en el Decreto 1/2019, de 8 de enero, del procedimiento para el reconocimiento de la situación de dependencia y del derecho de acceso",
+      "parrafo": 10,
+      "truncada": true
+    },
+    "cuanto": {
+      "cita": "Con cargo al nivel adicional de protección de la Comunidad Autónoma de Castilla-La Mancha, se incrementarán de oficio en un veinte por ciento las cuantías de las prestaciones económicas reconocidas con anterioridad a la entrada en vigor de esta ley, a las personas en situación de dependencia, sin que el importe",
+      "parrafo": 65,
+      "truncada": true,
+      "importe": "un veinte por ciento"
+    },
+    "plazo": {
+      "cita": "Las cuantías previstas en los artículos 1 y 2 producirán efectos económicos en las prestaciones económicas que se reconozcan a partir de la entrada en vigor de esta ley.",
+      "parrafo": 92,
+      "truncada": false
+    }
   }
 }

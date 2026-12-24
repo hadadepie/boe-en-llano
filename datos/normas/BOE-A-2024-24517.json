@@ -119,5 +119,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Esta orden tiene por objeto aprobar la relación de códigos de identificación que forman parte del número de autorización administrativa de las empresas de trabajo temporal, necesaria para su inscripción en el Registro de Empresas de Trabajo Temporal; establecer el modelo de contrato de puesta a disposición; y regular",
+      "parrafo": 18,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el primer día del mes siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 30,
+      "truncada": false
+    }
   }
 }

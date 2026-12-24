@@ -99,5 +99,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Si se concede el traslado de una persona condenada, los Estados acordarán sin demora la fecha, el lugar y el resto de pormenores de su ejecución.",
+      "parrafo": 70,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente Acuerdo entrará en vigor a los treinta (30) días de la fecha de la última de las dos notificaciones.",
+      "parrafo": 112,
+      "truncada": false
+    }
   }
 }

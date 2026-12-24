@@ -114,5 +114,33 @@
       "duracion": "título: «emergencia»"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Ayuda extraordinaria a explotaciones de cereza afectadas por adversidades climáticas.",
+      "parrafo": 102,
+      "truncada": false
+    },
+    "a_quien": {
+      "cita": "Serán beneficiarias las personas y entidades titulares de explotaciones de cerezo que cuenten con superficies de las variedades recogidas en el anexo II, situadas en los términos municipales pertenecientes a las comarcas relacionadas en el anexo I y declaradas en la solicitud única de la campaña 2026, teniendo en",
+      "parrafo": 113,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente decreto-ley entrará en vigor el mismo día de su publicación en el «Diario Oficial de Extremadura».",
+      "parrafo": 286,
+      "truncada": false
+    },
+    "cuanto": {
+      "cita": "Las ayudas de este capítulo se financiarán por importe de 2.000.000 euros con cargo al presupuesto de la Sección 12 «Consejería de Agricultura, Ganadería y Medio Natural», Servicio 002 «Dirección General de Agricultura y Ganadería», Programa 312B «Competitividad y calidad de la producción agrícola y ganadera»,",
+      "parrafo": 174,
+      "truncada": true,
+      "importe": "2.000.000 euros"
+    },
+    "plazo": {
+      "cita": "Las personas y entidades interesadas que consideren que en ellas concurren los requisitos necesarios para obtener la condición de beneficiarias y no aparecieran en dicha lista tendrán un plazo improrrogable de diez días hábiles siguientes a la fecha de publicación de la relación para alegar y justificar su derecho.",
+      "parrafo": 138,
+      "truncada": false
+    }
   }
 }

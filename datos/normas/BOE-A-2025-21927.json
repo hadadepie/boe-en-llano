@@ -91,5 +91,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Los formularios y procedimientos disponibles se incorporarán paulatinamente, a medida que estén disponibles, quedando reflejados en la propia sede electrónica.",
+      "parrafo": 13,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente resolución surtirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado», previo anuncio en la propia sede electrónica con 48 horas de antelación.",
+      "parrafo": 12,
+      "truncada": false
+    }
   }
 }

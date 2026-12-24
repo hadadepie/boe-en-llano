@@ -102,5 +102,17 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el currículo de la enseñanza de formación de suboficiales para el acceso a la escala de suboficiales correspondientes a las especialidades fundamentales del Cuerpo General de la Armada y del Cuerpo de Infantería de Marina, mediante las formas de ingreso con exigencia de titulación previa, cuyo texto se",
+      "parrafo": 16,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 90,
+      "truncada": false
+    }
   }
 }

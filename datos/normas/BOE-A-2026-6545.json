@@ -127,20 +127,14 @@
   },
   "capa1": {
     "que": {
-      "cita": "En los contratos de arrendamiento de vivienda habitual sujetos a la Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos, vigentes en la fecha de entrada en vigor de este real decreto-ley, en los que el periodo de prórroga obligatoria previsto en el artículo 9.1 finalice antes del 31 de diciembre de 2027, o",
-      "parrafo": 30,
-      "truncada": true
+      "cita": "Prórroga extraordinaria de los contratos de arrendamiento de vivienda habitual.",
+      "parrafo": 29,
+      "truncada": false
     },
     "cuando": {
       "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
       "parrafo": 39,
       "truncada": false
-    },
-    "cuanto": {
-      "cita": "En el caso de que el arrendador sea un gran tenedor en los términos que establece el artículo 3.k) de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda, el incremento de la renta será el que resulte del nuevo pacto entre las partes, sin que la variación anual de la renta pueda exceder del dos por ciento.",
-      "parrafo": 34,
-      "truncada": false,
-      "importe": "dos por ciento"
     }
   }
 }
