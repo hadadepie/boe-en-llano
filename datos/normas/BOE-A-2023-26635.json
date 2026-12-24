@@ -93,17 +93,5 @@
       "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Los precios sin impuestos de la tarifa de último recurso de gas natural aplicables a consumidores con consumo anual igual o inferior a 50.000 kWh, en vigor desde las cero horas del día 1 de enero de 2024, serán los indicados a continuación",
-      "parrafo": 11,
-      "truncada": true
-    },
-    "cuando": {
-      "cita": "La presente resolución surtirá efectos el 1 de enero de 2024.",
-      "parrafo": 244,
-      "truncada": false
-    }
   }
 }

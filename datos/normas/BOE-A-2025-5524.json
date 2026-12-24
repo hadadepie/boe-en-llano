@@ -109,24 +109,5 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Los Presupuestos Generales de la Comunidad de Madrid para el ejercicio del año 2025 están integrados por",
-      "parrafo": 173,
-      "truncada": true
-    },
-    "cuanto": {
-      "cita": "En el estado de gastos del Presupuesto de la Administración de la Comunidad de Madrid se aprueban créditos por un importe total de 30.813.057.651 euros, de los que 27.884.230.456 euros corresponden al gasto no financiero y aportaciones a empresas públicas, que se financiarán:",
-      "parrafo": 192,
-      "truncada": false,
-      "importe": "30.813.057.651 euros",
-      "tipo_importe": "total"
-    },
-    "plazo": {
-      "cita": "El mencionado informe será evacuado en el plazo máximo de quince días, a contar desde la fecha de recepción del proyecto, y versará sobre todos aquellos extremos de los que se deriven consecuencias directas o indirectas en materia de gasto público, tanto para el año 2025 como para ejercicios futuros y, especialmente,",
-      "parrafo": 917,
-      "truncada": true
-    }
   }
 }

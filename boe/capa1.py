@@ -305,6 +305,8 @@ _DEFINICION = re.compile(r"^\W*(?:\w\)\s*)?(?:A\s+(?:los\s+)?efectos\s+de\b.{0,1
 # Coletilla que solo anuncia la lista o el texto que sigue: se corta (la cita sigue siendo literal y lleva «[…]»).
 _COLETILLA = re.compile(
     r",?\s+(?:(?:que\s+est[aá]n?\s+|(?<!est[aá]n )(?<!est[aá] ))(?:integrad|compuest|formad)[oa]s?\s+por|que\s+(?:est[aá]n?|quedan?|se)\s+(?:integrad|compuest|formad|estructura|compone|recoge|incluye|indica|detalla|relaciona|transcribe|inserta|concreta|expres)[^,.;:]{0,60}|"
+    r"(?:que|en\s+(?:los\s+que|los\s+cuales))\s+se\s+(?:integran|distribuir[aá]n?(?:\s+en\s+la\s+siguiente\s+forma)?)|"
+    r"consistentes\s+en|distribuidas\s+de\s+la\s+siguiente\s+forma|(?<=,\s)que\s+ser[aá]n?\s+(?:el|los)\s+siguientes?|"
     r"(?:(?:y|que)\s+(?:queda(?:n|ndo)?\s+)?(?:redactad[oa]s?\s+)?|quedando\s+(?:redactad[oa]s?\s+)?)?(?:en\s+los\s+(?:siguientes\s+t[eé]rminos|t[eé]rminos\s+(?:siguientes|que\s+[^,.;:]{3,50}))|"
     r"(?:de|en)\s+la\s+(?:siguiente\s+(?:forma|manera)|(?:forma|manera)\s+siguiente)|como\s+sigue|del\s+siguiente\s+modo|"
     r"con\s+(?:el\s+siguiente\s+(?:contenido|texto|tenor(?:\s+literal)?)|la\s+siguiente\s+redacci[oó]n|arreglo\s+a\s+[^,.;:]{3,60}siguientes[^,.;:]{0,30}|las\s+siguientes\s+[^,.;:]{3,40})))\s*:$", re.I)
@@ -318,8 +320,14 @@ _TITULO_TRATADO = re.compile(r"^(?:Acuerdo|Convenio|Tratado|Protocolo|Instrument
 MIN_VENTAJA = 0.25    # y cuánto más que el primero, que es el que manda si no hay uno claramente mejor
 
 
-# Al quitar los dos puntos, la frase no dice nada: «…esta resolución tiene por objeto», «…queda modificado del modo siguiente»
-_COLGADA = re.compile(r"\b(?:por\s+objeto|(?:del?|la)\s+(?:modo|forma)\s+siguiente)$", re.I)
+# Al quitar los dos puntos, la frase no dice nada: «…esta resolución tiene por objeto», «…queda modificado del modo
+# siguiente», o se queda a medias antes de la medida: «los precios … serán», «…están integrados», «…consistentes».
+_COLGADA = re.compile(r"\b(?:por\s+objeto|(?:del?|la)\s+(?:modo|forma)\s+siguiente|ser[aá]n?|son|es|"
+                      r"integrad[oa]s(?:\s+por)?|integran(?:\s+por)?|consistentes|ser[aá]n?\s+l[oa]s\s+indicad[oa]s\s+a\s+continuaci[oó]n|distribuidas|distribuir[aá]n?)$", re.I)
+
+
+# «…están integrados por:», «…se integran:»: solo enumera las partes; lo que sigue es el detalle de una, no la medida.
+_SOLO_PARTES = re.compile(r"\b(?:integrad[oa]s\s+por|se\s+integran(?:\s+por)?)\s*:$", re.I)
 
 
 def _fila_sin_dos_puntos(lista, i, pos=0, cortar=False):
@@ -409,6 +417,8 @@ def fila_que(lista, inicio, formula, excluir=(), titulo=None, citados=None, prin
                 return t  # «Modificación del Reglamento X» dice lo mismo que «El Reglamento X queda modificado como sigue:», entero
             if r and (not anuncio or (encaja(r) and _VERBO_PRINCIPAL.search(r["cita"]))):
                 return r  # el primer párrafo, o el punto de la lista que habla de lo que anuncia el título
+            if not r and _SOLO_PARTES.search(lista[j]):
+                return None
             if not r:
                 anuncio, reserva = True, reserva or _fila_sin_dos_puntos(lista, j, cortar=True)
                 if encaja(reserva) and _OBJETO_DEBIL.search(reserva["cita"]):
@@ -491,6 +501,24 @@ def _objeto_propio(lista, indices, citados, materia):
             r = _objeto(lista, i, m.start(), materia)
             if r:
                 return r
+    return None
+
+
+# Las resoluciones de precios del tabaco solo dicen qué hacen en la frase del preámbulo que las introduce: «… se publican
+# los precios de venta al público … de determinadas labores de tabaco …». La cita empieza ahí, a mitad de frase (la
+# única que puede empezar en minúscula: `fila()` las descarta).
+_PRECIOS_TABACO = re.compile(r"\bse\s+publican\s+los\s+precios\s+de\s+venta\s+al\s+p[uú]blico\b[^.;:]{0,30}"
+                             r"(?:\([A-Z]+\)\s+)?de\s+determinadas\s+labores\s+de\s+tabaco\b", re.I)
+
+
+def fila_precios_tabaco(lista):
+    """El «Qué» de una resolución de precios del tabaco, o None si el texto no lo dice así."""
+    for i, p in enumerate(lista[:5]):
+        m = _PRECIOS_TABACO.search(p)
+        if m:
+            fin = next(b for a, b in frases(p) if a <= m.start() < b)
+            cita = p[m.start():fin].strip()
+            return {"cita": cita, "parrafo": i + 1, "truncada": False} if len(cita) <= CAP_CITA else None
     return None
 
 
@@ -905,7 +933,7 @@ def extraer(norma, texto, titulo=None):
     ini_cp, modelo = inicio_cuanto_plazo(lista, inicio), parrafos_modelo(lista)
     ini_art = inicio_articulado(lista, inicio, formula)
     principal = articulo_principal(lista, ini_art, titulo, citados) if titulo else None
-    que = fila_que(lista, inicio, formula, excluir, titulo, citados, principal)
+    que = fila_que(lista, inicio, formula, excluir, titulo, citados, principal) or fila_precios_tabaco(lista)
     if que and re.sub("[ºª]", "", que["cita"]).isupper():
         que = None  # el título repetido en mayúsculas al empezar el texto (acuerdos internacionales) no añade nada
     if a_quien and que and a_quien.get("parrafo") and a_quien["parrafo"] == que.get("parrafo"):

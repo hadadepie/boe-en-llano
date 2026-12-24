@@ -112,24 +112,5 @@
       "duracion": "«presupuestos generales»"
     },
     "metodo": "reglas"
-  },
-  "capa1": {
-    "que": {
-      "cita": "Los Presupuestos Generales de la Comunidad de Madrid para el ejercicio del año 2026 están integrados por",
-      "parrafo": 162,
-      "truncada": true
-    },
-    "cuanto": {
-      "cita": "En el estado de gastos del presupuesto de la Administración de la Comunidad de Madrid se aprueban créditos por un importe total de 32.519.166.558 euros, de los que 29.915.099.507 euros corresponden al gasto no financiero y aportaciones a empresas públicas, que se financiarán:",
-      "parrafo": 177,
-      "truncada": false,
-      "importe": "32.519.166.558 euros",
-      "tipo_importe": "total"
-    },
-    "plazo": {
-      "cita": "El mencionado informe será evacuado en el plazo máximo de quince días, a contar desde la fecha de recepción del proyecto, y versará sobre todos aquellos extremos de los que se deriven consecuencias directas o indirectas en materia de gasto público, tanto para el año 2026 como para ejercicios futuros y, especialmente,",
-      "parrafo": 854,
-      "truncada": true
-    }
   }
 }

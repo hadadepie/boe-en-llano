@@ -494,6 +494,54 @@ def test_que_conserva_el_verbo_al_quitar_como_sigue():
     assert f["que"]["cita"] == "El artículo 130 del Reglamento de Les Corts Valencianes queda redactado" and f["que"]["truncada"]
 
 
+def test_que_no_se_corta_antes_de_decir_la_medida():
+    # Como las resoluciones de precios del tabaco: «…serán los siguientes:» y la tabla. Sin cita que diga los precios.
+    f = _filas("Resolución de 1 de enero de 2027, por la que se publican los precios de venta al público de labores de tabaco.",
+               "Primero.",
+               "Los precios de venta al público de las labores de tabaco en las expendedurías de la Península serán los siguientes:",
+               "A) CIGARRILLOS")
+    assert f["que"] is None
+
+
+def test_que_de_precios_del_tabaco_es_la_frase_que_los_publica():
+    preambulo = ("En virtud de la Ley 13/1998, de 4 de mayo, se publican los precios de\xa0venta al público (PVP) de "
+                 "determinadas labores de tabaco en expendedurías de tabaco y timbre del área del Monopolio.")
+    f = _filas("Resolución de 1 de enero de 2027, por la que se publican los precios de venta al público de labores de tabaco.",
+               preambulo, "Primero.",
+               "Los precios de venta al público de las labores de tabaco en las expendedurías de la Península serán los siguientes:",
+               "A) CIGARRILLOS")
+    assert f["que"] == {"cita": preambulo[preambulo.index("se publican"):], "parrafo": 1, "truncada": False}
+
+
+def test_que_quita_que_seran_los_siguientes_y_no_admite_los_indicados_a_continuacion():
+    titulo = "Resolución de 1 de enero de 2027, por la que se aprueban los valores de poder calorífico del carbón."
+    f = _filas(titulo, "Esta Dirección General resuelve:",
+               "Aprobar los valores de poder calorífico inferior para el carbón para el año 2026, que serán los siguientes:")
+    assert f["que"]["cita"] == "Aprobar los valores de poder calorífico inferior para el carbón para el año 2026"
+    f = _filas(titulo, "Esta Dirección General resuelve:",
+               "Los valores de poder calorífico inferior para el carbón en el año 2026 serán los indicados a continuación:")
+    assert f["que"] is None
+
+
+def test_que_quita_la_cola_que_solo_anuncia_el_reparto():
+    f = _filas("Real Decreto 1/2027, de 1 de enero, por el que se amplía la plantilla del Ministerio Fiscal.",
+               "Artículo único. Ampliación de la plantilla orgánica del Ministerio Fiscal.",
+               "Se crean doscientas plazas en la plantilla orgánica del Ministerio Fiscal, que se distribuirán en la siguiente forma:",
+               "Una plaza de fiscal en la Fiscalía Provincial de Cuenca.")
+    assert f["que"]["cita"] == "Se crean doscientas plazas en la plantilla orgánica del Ministerio Fiscal" and f["que"]["truncada"]
+
+
+def test_que_no_es_una_parte_suelta_de_la_lista_de_presupuestos():
+    f = _filas("Ley 1/2027, de 1 de enero, de Presupuestos Generales de la Comunidad de Ejemplo para el año 2027.",
+               "Artículo 1. Ámbito de los presupuestos generales de la comunidad.",
+               "Los presupuestos generales de la comunidad para el año 2027 están integrados por:",
+               "a) El presupuesto de la Asamblea de la comunidad de Ejemplo.",
+               "b) Los presupuestos de los órganos auxiliares de la comunidad de Ejemplo:",
+               "Artículo 2. De los créditos.",
+               "En el estado de gastos del presupuesto de la Asamblea se aprueban créditos por importe de 40.728.400 euros.")
+    assert f["que"] is None
+
+
 def test_cuando_no_sale_del_texto_citado_de_la_norma_modificada():
     # Como BOE-A-2025-998: la fecha entre comillas es la del real decreto que se modifica.
     f = _filas("Real Decreto 34/2025, de 21 de enero, por el que se modifica el Real Decreto 1054/2022.",
