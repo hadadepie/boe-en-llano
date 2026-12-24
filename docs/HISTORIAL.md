@@ -3,6 +3,14 @@
 Lo ya hecho y las correcciones registradas, para consultar cuándo y por qué se hizo algo. No hace falta leerlo al
 empezar: lo vivo está en `docs/ESTADO.md` y el detalle técnico, en `docs/REFERENCIA.md`.
 
+## Hecho el 24/12/2026 (buscador con palabras corrientes y «Lo esencial» con «Qué» y «Cuánto»)
+- Buscador (subido hasta `cbfacc29`): equivalencias de palabras corrientes en `web/equivalencias.js`, escritas a mano y con aviso «También se ha buscado». Después, en local (`c017b554`): singular y plural, el año ordena sin quitar resultados, recuento anunciado con `aria-live` y fuera «0,5 por ciento».
+- «Lo esencial» (`a8a569e5`, textos en `00ff488b` y en `2e022633`): «Qué» y «Cuánto» recogen lo que decide la norma; el bloque sale con 2 filas si una es «Qué» (decisión de la autora, sustituye al mínimo de 3 del 15/12). Bloque de 1.790 a 2.713 normas, «Cuánto» de 1.306 a 343, 100 lo pierden, 22 tenían el «Cuándo» de otra norma. Suite: 736 pruebas en verde.
+- Revisión de 40 fichas que afectan a mucha gente: 19 claras, 19 flojas, 2 engañosas.
+- Maquetas sin versionar: `maquetas/leyes/` (textos a mano) y `maquetas/leyes-auto/` (solo reglas: 11 claras, 29 flojas y 2 erróneas de 42 tarjetas; la página de ley sirve para la LOE y el Estatuto de los Trabajadores).
+- Estudio de modelos en `exploracion_modelos/informe.md`, sin versionar.
+- La Action completa del 20/12 terminó en verde.
+
 ## Hecho el 20/12/2026 (Action arreglada y guía: cómo comprobar un mensaje que cita el BOE)
 - Action semanal del 20/12 fallida en «Pruebas»: una prueba de `tests/test_web.py` reasignaba la const `titularLargo`. Arreglada en `35b1c10b` (subida). Node LTS instalado en este ordenador (`C:\Program Files\nodejs`): 701 pruebas pasan, ninguna saltada. La ejecución en «solo publicar» salió en verde; la completa falló después al descargar: `www.boe.es` no respondió desde el servidor de GitHub (4 intentos de 30 s, sumario del 14/12). En local, `boe.principal --dias 7` termina bien, también en un clon limpio; los datos de esa prueba se descartaron.
 - Propuesta 2 de desinformación: pregunta «¿cómo lo compruebo?» en `web/guia.html` y línea en «Correcciones» (`6b2e0ee4`, subida; textos aprobados por la autora). El buscador de boe.es no encuentra por identificador (BOE-A-…), sí por número; con identificador se abre `boe.es/buscar/doc.php?id=…`.
