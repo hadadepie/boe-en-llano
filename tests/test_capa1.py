@@ -569,3 +569,22 @@ def test_cuando_no_acaba_en_dos_puntos():
     assert cuando(vacia) is None
     nota = "El presente acuerdo entró en vigor el 30 de julio de 2002, fecha de la última de sus firmas."
     assert cuando(vacia, nota)["cita"] == nota
+
+
+def test_que_no_es_el_objeto_de_un_programa_que_la_norma_contiene():
+    # Como BOE-A-2025-6951: «este Programa de Inversiones» no es la ley del Plan Estadístico.
+    objeto = ("El objeto de este Programa de Inversiones es disponer de un resumen homogeneizado con la estimación "
+              "de los créditos presupuestarios necesarios.")
+    cuerpo = ("Artículo 19. Programa de inversiones.", objeto)
+    assert _filas("Ley 1/2025, de 19 de marzo, del Plan Estadístico 2025-2028.", *cuerpo)["que"] is None
+    f = _filas("Resolución de 1 de enero de 2027, por la que se publica el Programa de Inversiones.", *cuerpo)
+    assert f["que"]["cita"] == objeto
+
+
+def test_cuanto_no_es_el_porcentaje_de_una_disposicion_si_la_norma_no_va_de_dinero():
+    # Como BOE-A-2025-5113: un tipo reducido en una disposición adicional de un decreto-ley de medidas fiscales.
+    cuerpo = ("Artículo único. Modificación del texto refundido.", "El texto refundido queda modificado como sigue:",
+              "Disposición adicional segunda. Tipo de gravamen reducido en Actos Jurídicos Documentados.",
+              "Durante el año 2025 se aplicará el tipo de gravamen del 0,1 % a las escrituras públicas de adquisición de vivienda.")
+    assert _filas("Decreto-ley 1/2025, de 23 de enero, de medidas fiscales urgentes en materia tributaria.", *cuerpo)["cuanto"] is None
+    assert _filas("Decreto-ley 2/2025, de 23 de enero, de tasas.", *cuerpo)["cuanto"] is not None

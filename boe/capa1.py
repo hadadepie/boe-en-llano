@@ -311,6 +311,8 @@ _COLETILLA = re.compile(
     r"(?:de|en)\s+la\s+(?:siguiente\s+(?:forma|manera)|(?:forma|manera)\s+siguiente)|como\s+sigue|del\s+siguiente\s+modo|"
     r"con\s+(?:el\s+siguiente\s+(?:contenido|texto|tenor(?:\s+literal)?)|la\s+siguiente\s+redacci[oó]n|arreglo\s+a\s+[^,.;:]{3,60}siguientes[^,.;:]{0,30}|las\s+siguientes\s+[^,.;:]{3,40})))\s*:$", re.I)
 _OTRA_NORMA = re.compile(r"\bdel?\s+(?:la\s+|el\s+)?(?:Ley|Real\s+Decreto|Decreto|Orden|Reglamento|C[oó]digo|Estatuto|texto\s+refundido)\b")
+# «Este Programa» es la propia norma solo si su título habla de un programa; si no, es algo que la norma contiene.
+_UN_PROGRAMA = re.compile(r"\b(?:este|presente)\s+programa\b", re.I)
 MIN_AFINIDAD = 0.35   # parte del título que tiene que nombrar un artículo para tomarlo como lo principal
 # «Aprobación del modelo 430.», «Concesión de un crédito…»: un artículo titulado así que va de lo del título es el principal.
 _TITULO_ACTO = re.compile(r"^(?:Aprobaci[oó]n|Creaci[oó]n|Concesi[oó]n|Establecimiento|Fijaci[oó]n|Convocatoria|Autorizaci[oó]n|Reconocimiento)\b", re.I)
@@ -815,8 +817,11 @@ def fila_cuanto(lista, inicio, excluir=(), que=None, principal=None, titulo=None
         propias = sorted(propias, key=lambda u: not _TITULO_DINERO.search(u[1]))
     for porcentajes in (False, True):
         primero = None
-        for _, nombre, dentro in propias:
+        for k, nombre, dentro in propias:
             if porcentajes and not _TITULO_CUANTIA.search(nombre):
+                continue
+            # El porcentaje de una disposición es un detalle si la norma, por su título, no va de dinero
+            if porcentajes and not dinero_en_titulo and _DISPOSICION.match(lista[k]):
                 continue
             candidatos, valores = [], []  # valores: (euros, párrafo) de todos los importes del artículo
             for n, j in enumerate(dentro):
@@ -946,6 +951,8 @@ def extraer(norma, texto, titulo=None):
     que = fila_que(lista, inicio, formula, excluir, titulo, citados, principal) or fila_precios_tabaco(lista)
     if que and re.sub("[ºª]", "", que["cita"]).isupper():
         que = None  # el título repetido en mayúsculas al empezar el texto (acuerdos internacionales) no añade nada
+    if que and titulo and _UN_PROGRAMA.search(que["cita"]) and not re.search(r"\bprograma", titulo, re.I):
+        que = None  # es el objeto de un programa que la norma contiene, no el de la norma: sin fila, no se busca otra (y sin «Qué» puede caer todo el bloque)
     if a_quien and que and a_quien.get("parrafo") and a_quien["parrafo"] == que.get("parrafo"):
         # «A quién» repetía el párrafo de «Qué»: no dice nada nuevo (queda, si acaso, la clasificación ya hecha)
         a_quien = {"clasificado": a_quien["clasificado"]} if a_quien.get("clasificado") else None
