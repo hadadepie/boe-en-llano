@@ -85,6 +85,17 @@ rarezas de las fuentes), `docs/HISTORIAL.md` (lo hecho y las correcciones) y `do
 Orden acordado con la autora el 08/12/2026. Un ticket por sesión. Al cerrarlo, pasarlo a HISTORIAL y borrarlo de aquí.
 Fechas: ahorro de tokens medido el 14/12 (`herramientas/tokens_dia.py --desde AAAA-MM-DD`; 13/12 frente a 08/12: -16 % de caché leída y -40 % de salida con los mismos mensajes; el 05/12, con Opus de principal, triplicaba el coste por mensaje; carga fija ~76K); 23/12, cierre de las cifras de la XV; enero de 2027, BOE-A-2023-25011.
 
+### 0b · Orientación de la web (conversación del 24/12/2026, sin decidir)
+Objetivo de la autora: tener la base para saber qué normas se aplican, quién decide, a dónde va su dinero, qué hacen Cortes y tribunales y qué cambia respecto a lo anterior; ayudar a contrastar bulos. No logró explicar la web actual a otra persona. Sin IA y mantenible por una persona. **No hay pruebas de que la necesidad esté comprobada.**
+En local, sin versionar y sin publicar (servidor «maqueta», 8011, desde la raíz): `maquetas/portada-preguntas/` (portada de 5 preguntas; `comparar.html`, texto frente a dibujo), `maquetas/tema-vivienda/` (15 huecos; su LEEME), `maquetas/leyes-auto/` (rediseñada; copia en `leyes-auto-antes/`; examen nuevo 13/26/3 en `examen-2026-12-24/`). Informes: `exploracion_grafo/{competencia,necesidad,temas}-24-12.md`.
+Siguiente, en este orden:
+1. La autora enseña portada y `comparar.html` a 3-5 personas; criterio en `necesidad-24-12.md`. De eso sale si las puertas son preguntas y si los dibujos aportan.
+2. Portada: «¿Quién decide?» muestra las elecciones del 29/11 como futuras; «5 de 5 señales» no dice nada; «219 de 227» se lee como juicio.
+3. Vivienda: la materia del BOE no basta (muestra de 30: 12 tratan, 18 de pasada, sin segunda revisión).
+4. Verificar (dicho por agentes, sin comprobar): `datos/congreso/convalidaciones.json` no casa con el BOE en RDL 28 y 29/2026 y 8/2023; `web/app.js` `TIPO_A_TERMINO` daría al «Decreto-ley» autonómico la definición del real decreto-ley.
+Comprobado: «30 días hábiles» es correcto (STC 32/2026 y art. 90.1 del Reglamento; `exploracion/plazo86/`). Propuesta sin aprobar: aclarar junto a él que en el calendario pueden ser unas seis semanas.
+Si se rediseña: estilo nuevo sobre `web/`, no una web B (la maqueta perdería casi todo lo propio y tiene generador aparte).
+
 ### 0 · Promesa del proyecto: decidida el 15/12/2026 (opción a)
 - Decidido: README y portada prometen «clasificación y titular en llano» (commit `3fed7425`: `README:4`, `web/index.html:10`, `:19` y `:118`). Los resúmenes con IA quedan como experimentales; hoy no hay ninguno (las 3.892 fichas siguen «pendientes»).
 - Después: congelar alcance unas semanas, tabla mantener/pausar/recortar por área, enseñar la web a 2-3 personas y cerrar 4 puntos de neutralidad (`dinero.js:18` sin cita en la frase; cifras sin enlace en `como.html:130`, `guia.html:225` y `:419`; enfoque de las alertas T10).
