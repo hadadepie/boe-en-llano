@@ -720,6 +720,9 @@ _NO_EN_JUEGO = re.compile(r"\b(?:multas?|sanci(?:[oó]n|ones)|sancionar\w*|infra
 # Un porcentaje solo dice «cuánto» si algo sube, baja, se descuenta o se grava en esa medida.
 _CAMBIO = re.compile(r"\b(?:revaloriz\w+|increment\w+|aument\w+|reduc\w+|rebaj\w+|descuento\w*|bonific\w+|deduc\w+|tipo\s+(?:de\s+(?:gravamen|inter[eé]s|cotizaci[oó]n)|impositivo|reducido|general)|"
                      r"gravamen|inter[eé]s|subir[aá]n?|actualiz\w+)\b", re.I)
+# Un porcentaje de la Agenda 2030 o de los Objetivos de Desarrollo Sostenible es una meta a alcanzar, no una medida.
+# («Agenda 2030» dentro del nombre de un ministerio, «Consumo y Agenda 2030», no convierte la cifra en una meta)
+_META = re.compile(r"\b(?:(?<!Consumo y )(?<!Sociales y )Agenda\s+2030|Objetivos\s+de\s+Desarrollo\s+Sostenible|(?-i:ODS))\b", re.I)
 _TITULO_CUANTIA = re.compile(r"\b(?:cuant[ií]as?|importes?|tipos?\s+(?:de\s+gravamen|impositivos?))\b", re.I)
 # La norma entera va de dinero, según su título; en las demás, un importe suelto es un detalle.
 _NORMA_DE_DINERO = re.compile(
@@ -771,6 +774,9 @@ def fila_cuanto(lista, inicio, excluir=(), que=None, principal=None, titulo=None
     def es_porcentaje(i, par):
         return bool(_UNIDAD_PORCENTAJE.search(lista[i][par[0]:par[1]]))
 
+    def es_meta(i, par):  # la frase entera: la cita recortada puede dejar fuera dónde lo dice
+        return any(a <= par[0] < b and bool(_META.search(lista[i][a:b])) for a, b in frases(lista[i]))
+
     propias = unidades(lista, inicio, citados)
     if _TITULO_PRESUPUESTOS.search(titulo or ""):
         # Una ley de presupuestos aprueba varios estados de gastos (el del Gobierno, el del Parlamento…): el mayor
@@ -785,7 +791,7 @@ def fila_cuanto(lista, inicio, excluir=(), que=None, principal=None, titulo=None
         for par in importes(lista[i]) if i not in excluir and a >= 0 else ():
             entero = par[1] <= a + len(que["cita"]) or (que["truncada"] and par[0] < a + len(que["cita"]))
             if (a <= par[0] and entero and not _NO_EN_JUEGO.search(que["cita"])
-                    and (not es_porcentaje(i, par) or _CAMBIO.search(que["cita"]) or _TITULO_CUANTIA.search(que["cita"]))):
+                    and (not es_porcentaje(i, par) or (not es_meta(i, par) and (_CAMBIO.search(que["cita"]) or _TITULO_CUANTIA.search(que["cita"]))))):
                 if r := hacer(i, par):
                     return r
     materia = materia_del_titulo(titulo)
@@ -798,7 +804,7 @@ def fila_cuanto(lista, inicio, excluir=(), que=None, principal=None, titulo=None
             if not es_porcentaje(i, par) and not _NO_EN_JUEGO.search(frase):
                 valores.append((_valor(lista[i], par), i))
             if (afinidad(materia, frase) >= MIN_AFINIDAD and not _NO_EN_JUEGO.search(frase)
-                    and (not es_porcentaje(i, par) or _CAMBIO.search(frase))):
+                    and (not es_porcentaje(i, par) or (_CAMBIO.search(frase) and not es_meta(i, par)))):
                 candidatos.append((i, par, _valor(lista[i], par), bool(_DICE_TOTAL.search(lista[i][:par[0]]))))
     if candidatos:
         i, par, *_ = candidatos[0]
@@ -829,7 +835,7 @@ def fila_cuanto(lista, inicio, excluir=(), que=None, principal=None, titulo=None
                     continue
                 for par in importes(lista[j]):
                     frase = cita_en(lista[j], par[0])[0]
-                    if es_porcentaje(j, par) != porcentajes or _NO_EN_JUEGO.search(frase) or (porcentajes and not _CAMBIO.search(frase)):
+                    if es_porcentaje(j, par) != porcentajes or _NO_EN_JUEGO.search(frase) or (porcentajes and (not _CAMBIO.search(frase) or es_meta(j, par))):
                         continue
                     valor = _valor(lista[j], par)
                     valores.append((valor, j))

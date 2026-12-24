@@ -588,3 +588,17 @@ def test_cuanto_no_es_el_porcentaje_de_una_disposicion_si_la_norma_no_va_de_dine
               "Durante el año 2025 se aplicará el tipo de gravamen del 0,1 % a las escrituras públicas de adquisición de vivienda.")
     assert _filas("Decreto-ley 1/2025, de 23 de enero, de medidas fiscales urgentes en materia tributaria.", *cuerpo)["cuanto"] is None
     assert _filas("Decreto-ley 2/2025, de 23 de enero, de tasas.", *cuerpo)["cuanto"] is not None
+
+
+def test_cuanto_no_es_la_meta_de_la_agenda_2030():
+    # Como BOE-A-2025-6597: el 50 % y el 20 % son lo que se quiere lograr, no una cifra de la ley.
+    titulo = "Ley 1/2025, de 1 de abril, de prevención del desperdicio alimentario."
+    meta = ("Dar respuesta al objetivo de la Agenda 2030, reduciendo los residuos, de forma que se logre una reducción del 50 % "
+            "del desperdicio alimentario en la venta minorista y una reducción del 20 % de las pérdidas de alimentos.")
+    assert _filas(titulo, "Artículo 1. Objeto y fines de la ley.", meta)["cuanto"] is None
+    medida = "Se aplicará una reducción del 50 % de la tasa a quien done alimentos para evitar el desperdicio alimentario."
+    assert _filas(titulo, "Artículo 1. Prevención del desperdicio alimentario.", medida)["cuanto"]["importe"] == "50 %"
+    ministerio = "El Ministerio de Derechos Sociales, Consumo y Agenda 2030 aplicará una reducción del 50 % de la tasa."
+    assert _filas(titulo, "Artículo 1. Prevención del desperdicio alimentario.", ministerio)["cuanto"]["importe"] == "50 %"
+    sigla = "Para contribuir a los ODS se logrará una reducción del 50 % de los residuos."
+    assert _filas(titulo, "Artículo 1. Objeto.", sigla)["cuanto"] is None
