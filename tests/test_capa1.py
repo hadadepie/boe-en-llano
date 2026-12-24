@@ -552,3 +552,20 @@ def test_cuando_no_sale_del_texto_citado_de_la_norma_modificada():
                "Disposición final única. Entrada en vigor.",
                "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».")
     assert f["cuando"]["parrafo"] == 6 and f["plazo"] is None
+
+
+def test_cuando_no_acaba_en_dos_puntos():
+    base = [RELLENO, "Artículo único. Objeto.", "Se aprueba el programa de ayudas para la mejora de la accesibilidad."]
+    cuando = lambda *p: capa1.extraer(None, "\n".join(base + list(p)))["cuando"]
+    for frase, queda in [
+            ("La presente ley entrará en vigor el 1 de enero de 2026, excepto lo siguiente:", ", excepto"),
+            ("Esta ley entrará en vigor el 1 de enero de 2026, salvo en lo que sigue:", ", salvo"),
+            ("Este real decreto entrará en vigor el 1 de enero de 2026, sin perjuicio de:", ", sin perjuicio de"),
+            ("Esta resolución entrará en vigor el 1 de enero de 2026, con las siguientes excepciones:", ", con las siguientes excepciones"),
+            ("La presente orden entrará en vigor el 1 de enero de 2027 y se aplicará por primera vez a las siguientes:", " y se aplicará por primera vez")]:
+        f = cuando(frase)
+        assert f["cita"] == frase[:frase.index(queda) + len(queda)] and f["truncada"]
+    vacia = "Este acuerdo entrará en vigor en la última de las siguientes dos fechas:"
+    assert cuando(vacia) is None
+    nota = "El presente acuerdo entró en vigor el 30 de julio de 2002, fecha de la última de sus firmas."
+    assert cuando(vacia, nota)["cita"] == nota

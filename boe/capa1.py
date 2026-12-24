@@ -602,9 +602,16 @@ def sujeto_propio(prefijo, verbo):
     return bool(_SOLO_VIGOR.match(verbo) and _PROPIA_DESNUDA.search(prefijo))
 
 
+# «…entrará en vigor el 1 de julio, excepto:»: la fecha está antes del anuncio de excepciones o de a qué se aplica. El
+# anuncio se conserva («…, excepto […]», para que se vea que las hay) y se quita solo lo que sigue.
+_COLA_CUANDO = re.compile(r"(,\s*(?:excepto|salvo|sin\s+perjuicio(?:\s+de)?|con\s+las\s+siguientes\s+excepciones)\b(?=[^,.:]*:$)|"
+                          r"\s+y\s+se\s+aplicar[aá]\s+por\s+primera\s+vez\b(?=[^:]*:$)).*$", re.I)
+
+
 def fila_cuando(lista, inicio, citados=()):
     """Primer párrafo de la parte que manda donde la propia norma dice cuándo entra en vigor / surte efectos
-    (no el texto citado de la norma que modifica: `citados`)."""
+    (no el texto citado de la norma que modifica: `citados`). Una frase que acaba en «:» se corta tras el anuncio de excepciones
+    o de aplicación; si no lo tiene, no dice cuándo y se sigue buscando."""
     for i in range(inicio, len(lista)):
         p = lista[i]
         if len(p) < resumir.MIN_PARRAFO_VIGENCIA or p.startswith("«") or i in citados:
@@ -615,6 +622,9 @@ def fila_cuando(lista, inicio, citados=()):
             m = _VERBAL_VIGOR.search(p, a, b)
             if m and sujeto_propio(p[a:m.start()], m.group(0)):
                 r = fila(lista, i, m.start())
+                if r and r["cita"].endswith(":"):
+                    corta = _COLA_CUANDO.sub(r"\1", r["cita"])
+                    r = {**r, "cita": corta, "truncada": True} if corta != r["cita"] else None
                 if r:
                     return r
     return None
