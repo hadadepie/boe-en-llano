@@ -51,6 +51,7 @@ const GLOSARIO = {
   "ley": ["Ley", "Norma aprobada por un parlamento: las Cortes Generales (Congreso y Senado) o el parlamento de una comunidad autónoma. Solo una ley puede regular ciertas materias, como los impuestos o los derechos de las personas."],
   "ley orgánica": ["Ley orgánica", "Ley sobre materias que la Constitución reserva a este tipo (derechos fundamentales, Estatutos de Autonomía, régimen electoral…). Necesita mayoría absoluta del Congreso en una votación final sobre el conjunto."],
   "real decreto-ley": ["Real decreto-ley", "Norma con fuerza de ley que aprueba el Gobierno, sin pasar antes por las Cortes, en casos de «extraordinaria y urgente necesidad» (artículo 86 de la Constitución). Se aplica desde que se publica, pero el Congreso tiene 30 días hábiles para convalidarlo o derogarlo."],
+  "decreto-ley autonómico": ["Decreto-ley autonómico", "Norma con rango de ley que aprueba el Gobierno de una comunidad autónoma en casos de urgencia extraordinaria, según su Estatuto. Su parlamento tiene que decidir en 30 días (un mes en Extremadura) si la convalida o la deroga."],
   "real decreto": ["Real decreto", "Norma que aprueba el Gobierno (el Consejo de Ministros) para desarrollar o aplicar las leyes. Está por debajo de la ley y no puede contradecirla."],
   "orden": ["Orden ministerial", "Norma que dicta un ministerio sobre asuntos de su competencia. Está por debajo de los reales decretos."],
   "resolución": ["Resolución", "Decisión de un órgano público sobre un asunto concreto: fijar un precio regulado, convocar ayudas, publicar un acuerdo del Congreso…"],
@@ -86,7 +87,7 @@ const GLOSARIO = {
   "fiscal general del estado": ["Fiscal General del Estado", "Jefe del Ministerio Fiscal, que defiende la legalidad y el interés público ante los tribunales (artículo 124 de la Constitución). Lo nombra el Rey a propuesta del Gobierno, oído el Consejo General del Poder Judicial.", "https://www.fiscal.es/"],
 };
 const TIPO_A_TERMINO = {
-  "Ley": "ley", "Ley Orgánica": "ley orgánica", "Real Decreto-ley": "real decreto-ley", "Decreto-ley": "real decreto-ley",
+  "Ley": "ley", "Ley Orgánica": "ley orgánica", "Real Decreto-ley": "real decreto-ley", "Decreto-ley": "decreto-ley autonómico",
   "Real Decreto": "real decreto", "Orden": "orden", "Resolución": "resolución",
   "Corrección (errores o erratas)": "corrección de errores", "Acuerdo Internacional": "acuerdo internacional",
 };

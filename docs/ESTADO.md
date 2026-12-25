@@ -93,7 +93,7 @@ Siguiente, en este orden:
 1. La autora enseña portada y `comparar.html` a 3-5 personas; criterio en `necesidad-24-12.md`. De eso sale si las puertas son preguntas y si los dibujos aportan.
 2. Portada: «¿Quién decide?» muestra las elecciones del 29/11 como futuras; «5 de 5 señales» no dice nada; «219 de 227» se lee como juicio.
 3. Vivienda: la materia del BOE no basta (muestra de 30: 12 tratan, 18 de pasada, sin segunda revisión).
-4. Verificar (dicho por agentes, sin comprobar): `datos/congreso/convalidaciones.json` no casa con el BOE en RDL 28 y 29/2026 y 8/2023; `web/app.js` `TIPO_A_TERMINO` daría al «Decreto-ley» autonómico la definición del real decreto-ley.
+4. Comprobado el 25/12: `convalidaciones.json` en bruto difiere del BOE, pero la web no falla (`exportar` lo corrige). Corregido el 25/12 (sin subir): los 117 «Decreto-ley» autonómicos tienen definición propia en ⓘ y entrada en «Correcciones».
 Comprobado: «30 días hábiles» es correcto (STC 32/2026 y art. 90.1 del Reglamento; `exploracion/plazo86/`). Propuesta sin aprobar: aclarar junto a él que en el calendario pueden ser unas seis semanas.
 Si se rediseña: estilo nuevo sobre `web/`, no una web B (la maqueta perdería casi todo lo propio y tiene generador aparte).
 

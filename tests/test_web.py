@@ -1124,6 +1124,14 @@ def test_las_entradas_del_glosario_con_enlace_usan_https_y_dominios_permitidos()
         assert m.group(1).split("/")[2] in glosario, clave
 
 
+def test_el_decreto_ley_autonomico_no_usa_la_definicion_del_estatal():
+    js = (WEB / "app.js").read_text(encoding="utf-8")
+    mapa = js[js.index("const TIPO_A_TERMINO"):js.index("let contadorTerminos")]
+    assert '"Decreto-ley": "decreto-ley autonómico"' in mapa
+    definicion = js[js.index('  "decreto-ley autonómico": ["Decreto-ley autonómico",'):].split("],", 1)[0]
+    assert "Congreso" not in definicion and "artículo 86" not in definicion
+
+
 def test_la_ficha_pinta_la_lectura_por_capas_con_el_mismo_minimo_que_los_datos_y_marcada_como_reglas():
     js = (WEB / "app.js").read_text(encoding="utf-8")
     assert f"const MIN_FILAS_CAPA1 = {capa1.MIN_FILAS};" in js  # la misma regla que boe.capa1.se_publica
