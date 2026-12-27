@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-29",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-8159",
     "entrada_en_vigor": null,
     "notas": [],
@@ -78,21 +78,29 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 285 de 27 de noviembre de 2025",
         "id": "BOE-A-2025-24008",
-        "fecha": "2025-11-27"
+        "fecha": "2025-11-27",
+        "codigo": "201"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 7, por Real Decreto 1043/2026, de 25 de noviembre",
         "id": "BOE-A-2026-24915",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición adicional 2.1, por Real Decreto 398/2025, de 20 de mayo",
         "id": "BOE-A-2025-9965",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

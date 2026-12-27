@@ -61,7 +61,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-19805",
     "entrada_en_vigor": null,
     "notas": [],
@@ -82,9 +82,15 @@
         "relacion": "Se modifica",
         "texto": "los arts. 1.5 y 2.4, por Real Decreto 255/2025, de 1 de abril",
         "id": "BOE-A-2025-6601",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

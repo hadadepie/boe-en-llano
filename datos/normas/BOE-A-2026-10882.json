@@ -70,7 +70,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-10882",
     "entrada_en_vigor": null,
     "notas": [],
@@ -86,7 +86,12 @@
         "id": "BOE-A-2011-13384"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

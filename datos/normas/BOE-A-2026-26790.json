@@ -1,0 +1,100 @@
+{
+  "id": "BOE-A-2026-26790",
+  "fecha_publicacion": "2026-12-22",
+  "departamento_sumario": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
+  "epigrafe": "Instituciones de inversión colectiva",
+  "titulo": "Corrección de errores de la Circular 2/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, por la que se modifican la Circular 4/2008, de 11 de septiembre, la Circular 6/2009, de 9 de diciembre, la Circular 3/2022, de 21 de julio y la Circular 1/2014, de 26 de febrero.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26790",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26790.pdf",
+  "rango": "Corrección (errores o erratas)",
+  "departamento": "Comisión Nacional del Mercado de Valores",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": null,
+  "fecha_disposicion": null,
+  "fecha_vigencia": null,
+  "url_eli": "https://www.boe.es/eli/es/cir/2026/11/25/2/corrigendum/20261222",
+  "materias": [
+    "Comisión Nacional del Mercado de Valores",
+    "Entidades de crédito",
+    "Información",
+    "Instituciones de Inversión Colectiva",
+    "Mercado de Valores",
+    "Sociedades de Inversión",
+    "Sociedades Gestoras de Instituciones de Inversión Colectiva"
+  ],
+  "cambia": [],
+  "corrige": [
+    {
+      "id": "BOE-A-2026-25577",
+      "relacion": "Corrección de errores",
+      "texto": "de la Circular 2/2026, de 25 de noviembre"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "Advertidos dos errores en la Circular 2/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, por la que se modifican la Circular 4/2008, de 11 de septiembre, la Circular 6/2009, de 9 de diciembre, la Circular 3/2022, de 21 de julio y la Circular 1/2014, de 26 de febrero, publicada en el «Boletín Oficial del Estado» núm. 302 de 5 de diciembre de 2026, se efectúan las oportunas rectificaciones:",
+      "En la línea novena de la página núm. 166276, donde dice: «14. Se suprime la disposición final única.», debe decir: «14. Se suprime la disposición adicional única.».",
+      "En la primera línea del segundo párrafo de la página núm. 166277, donde dice: «Se suprime el apartado 1 de la disposición adicional primera de la Circular 1/2021,», debe decir: «Se suprime el apartado 1 de la disposición adicional segunda de la Circular 1/2021,»."
+    ],
+    "recortado": false
+  },
+  "textos_oficiales": {},
+  "competencias": {
+    "a_quien": {
+      "valor": "corrige",
+      "motivo": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "texto": "Corrige otra norma"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Instituciones, ayudas e internacional",
+  "impacto": "Técnico",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "sin coincidencias: tema por defecto"
+    ],
+    "motivos_impacto": [
+      "corrección de errores"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "corrige",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)",
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Corrección de errores: la Circular 2/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, por la que se modifican la Circular 4/2008, de 11 de septiembre, la Circular 6/2009, de 9 de diciembre, la Circular 3/2022, de 21 de julio y la Circular 1/2014, de 26 de febrero.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26790",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

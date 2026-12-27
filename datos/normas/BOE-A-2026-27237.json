@@ -1,0 +1,85 @@
+{
+  "id": "BOE-A-2026-27237",
+  "fecha_publicacion": "2026-12-26",
+  "departamento_sumario": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
+  "epigrafe": "Mercado de valores",
+  "titulo": "Corrección de errores de la Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27237",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27237.pdf",
+  "rango": "Corrección (errores o erratas)",
+  "departamento": "Comisión Nacional del Mercado de Valores",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": null,
+  "fecha_disposicion": null,
+  "fecha_vigencia": null,
+  "url_eli": null,
+  "materias": [],
+  "cambia": [],
+  "preambulo": {
+    "parrafos": [
+      "Advertidos errores en los anexos I, II y III de la Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados, publicada en el «Boletín Oficial del Estado» número 302, de 5 de diciembre de 2026, se procede a efectuar las oportunas rectificaciones:",
+      "– Sustituir la palabra «period» por «year» en «Ejercicio actual / current period» por «Ejercicio actual / current year» y «Ejercicio anterior/ previous period» por «Ejercicio anterior/ previous year» de las páginas 166286, 166292, 166297, 166300, 166306, 166312, 166315, 166320 y 166325",
+      "● «Resultado del ejercicio / Profit/(loss) for the year » por «Resultado del periodo / Profit/(loss) for the period» de las páginas 166288, 166302 y 166317.",
+      "● «D) Resultado del ejercicio procedente de las actividades continuadas / Profit/(loss) for the period from continuing operations» por «D) Resultado del periodo procedente de las actividades continuadas / Profit/(loss) for the period from continuing operations», de la página 166290.",
+      "● «E) Resultado del ejercicio / Profit/(loss) for the year» por «E) Resultado del periodo / Profit/(loss) for the period» de las páginas 166290, 166295 y 166323."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {},
+  "competencias": {
+    "a_quien": {
+      "valor": "corrige",
+      "motivo": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "texto": "Corrige otra norma"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Instituciones, ayudas e internacional",
+  "impacto": "Técnico",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "sin coincidencias: tema por defecto"
+    ],
+    "motivos_impacto": [
+      "corrección de errores"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "corrige"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "corrige",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "corrige": "rango: Corrección (errores o erratas)"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "corrección de errores: obliga lo mismo que la norma que corrige",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Corrección de errores: la Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27237",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

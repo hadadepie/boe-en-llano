@@ -65,7 +65,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-26631",
     "entrada_en_vigor": null,
     "notas": [],
@@ -81,15 +81,22 @@
         "relacion": "Se corrigen errores",
         "texto": "por Orden HAC/475/2024, de 16 de mayo",
         "id": "BOE-A-2024-10148",
-        "fecha": null
+        "fecha": null,
+        "codigo": "203"
       },
       {
         "relacion": "Se sustituye",
         "texto": "los anexos I a IV, por Orden HAC/1484/2024, de 26 de diciembre",
         "id": "BOE-A-2024-27285",
-        "fecha": null
+        "fecha": null,
+        "codigo": "245"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

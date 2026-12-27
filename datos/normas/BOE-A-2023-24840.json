@@ -75,7 +75,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-29",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840",
     "entrada_en_vigor": "Entrada en vigor: en la forma indicada en la disposición final 4.",
     "notas": [
@@ -93,21 +93,29 @@
         "relacion": "Se modifica",
         "texto": "la disposición final 4, por Real Decreto-ley 43/2026, de 24 de noviembre",
         "id": "BOE-A-2026-24701",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición final 4, por Real Decreto-ley 15/2025, de 2 de diciembre",
         "id": "BOE-A-2025-24446",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 4 y 6 del Reglamento y, con cambio de efectos, la disposición final 4, por Real Decreto 254/2025, de 1 de abril",
         "id": "BOE-A-2025-6600",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

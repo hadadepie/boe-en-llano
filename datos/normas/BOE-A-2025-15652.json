@@ -80,7 +80,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15652",
     "entrada_en_vigor": null,
     "notas": [],
@@ -116,9 +116,15 @@
         "relacion": "Se dicta de conformidad",
         "texto": "y se aprueba el Estatuto de la Agencia Estatal de Salud Pública: Real Decreto 1003/2026, de 18 de noviembre",
         "id": "BOE-A-2026-24299",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

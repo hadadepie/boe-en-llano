@@ -57,7 +57,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-2146",
     "entrada_en_vigor": null,
     "notas": [
@@ -75,9 +75,15 @@
         "relacion": "Se modifica",
         "texto": "los arts. 8 y 15, por Ley 5/2025, de 23 de diciembre",
         "id": "BOE-A-2026-3385",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

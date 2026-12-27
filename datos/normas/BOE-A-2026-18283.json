@@ -56,7 +56,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-12-13",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18283",
     "entrada_en_vigor": "Entrada en vigor: el 11 de julio de 2026, salvo lo indicado en la disposición final 3.2, que lo hará el 10 de enero de 2027.",
     "notas": [
@@ -70,7 +70,15 @@
         "id": "BOCM-m-2010-90068"
       }
     ],
-    "despues": [],
+    "despues": [
+      {
+        "relacion": "Recurso",
+        "texto": "8285/2026, con suspensión, desde el 23 de diciembre de 2026, de vigencia y aplicación de la norma y, desde el 26 de noviembre de 2026, para las partes legitimadas",
+        "id": "BOE-A-2026-26913",
+        "fecha": null,
+        "codigo": "694"
+      }
+    ],
     "marcas": {
       "derogada": false,
       "anulada": false,

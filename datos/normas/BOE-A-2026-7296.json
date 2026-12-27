@@ -75,14 +75,19 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-7296",
     "entrada_en_vigor": "Efectos desde el 1 de enero de 2026.",
     "notas": [
       "Efectos desde el 1 de enero de 2026."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

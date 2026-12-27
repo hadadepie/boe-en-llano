@@ -78,7 +78,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15204",
     "entrada_en_vigor": null,
     "notas": [],
@@ -99,7 +99,12 @@
         "id": "BOE-A-1994-2639"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

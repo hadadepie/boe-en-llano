@@ -73,7 +73,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-237",
     "entrada_en_vigor": null,
     "notas": [
@@ -111,15 +111,22 @@
         "relacion": "Se añade",
         "texto": "la disposición adicional 5, por Ley 5/2025, de 23 de diciembre",
         "id": "BOE-A-2026-3385",
-        "fecha": null
+        "fecha": null,
+        "codigo": "407"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición final 2.5 y SE AÑADE la disposición adicional 4 , por Ley 5/2024, de 27 de diciembre",
         "id": "BOE-A-2025-2145",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

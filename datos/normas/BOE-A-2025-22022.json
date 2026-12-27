@@ -54,14 +54,19 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-22022",
     "entrada_en_vigor": "Efectos desde el 2 de noviembre de 2025.",
     "notas": [
       "Efectos desde el 2 de noviembre de 2025."
     ],
     "modifica": [],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

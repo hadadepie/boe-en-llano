@@ -69,7 +69,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-7258",
     "entrada_en_vigor": null,
     "notas": [],
@@ -105,21 +105,29 @@
         "relacion": "Se añade",
         "texto": "la disposición transitoria 5, por Real Decreto 485/2025, de 17 de junio",
         "id": "BOE-A-2025-12314",
-        "fecha": null
+        "fecha": null,
+        "codigo": "407"
       },
       {
         "relacion": "Se añade",
         "texto": "el anexo XIII y SE MODIFICA los arts. 2, 8, 10, 11, el anexo VII y los títulos del anexo IX y del capítulo VI de la ITC AEM 1 y la disposición transitoria 1, todo ello en la forma y con los efectos indicados, por Real Decreto 164/2025, de 4 de marzo",
         "id": "BOE-A-2025-7190",
-        "fecha": null
+        "fecha": null,
+        "codigo": "407"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 6.9.b) de la ITC AEM 1, por Real Decreto 770/2025, de 2 de septiembre",
         "id": "BOE-A-2025-17507",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

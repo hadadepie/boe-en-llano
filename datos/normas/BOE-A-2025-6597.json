@@ -96,7 +96,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6597",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 20, el 2 de enero de 2025.",
     "notas": [
@@ -199,15 +199,22 @@
         "relacion": "Recurso",
         "texto": "4946/2025",
         "id": "BOE-A-2025-15582",
-        "fecha": null
+        "fecha": null,
+        "codigo": "552"
       },
       {
         "relacion": "Recurso",
         "texto": "4926/2025, promovido contra la disposición adicional 8, disposición transitoria única y disposición final 19",
         "id": "BOE-A-2025-15581",
-        "fecha": null
+        "fecha": null,
+        "codigo": "552"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

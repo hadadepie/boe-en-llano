@@ -56,7 +56,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-944",
     "entrada_en_vigor": "Entrada en vigor y efectos: en la forma indicada en las disposiciones finales 8 y 10.",
     "notas": [
@@ -110,7 +110,12 @@
         "id": "BOE-A-1999-21488"
       }
     ],
-    "despues": []
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

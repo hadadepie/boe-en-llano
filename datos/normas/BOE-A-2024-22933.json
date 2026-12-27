@@ -71,7 +71,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22933",
     "entrada_en_vigor": null,
     "notas": [],
@@ -87,9 +87,15 @@
         "relacion": "Se modifica",
         "texto": "los arts. 2, 7, 8, y 10, por Real Decreto 1028/2025, de 12 de noviembre",
         "id": "BOE-A-2025-22948",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

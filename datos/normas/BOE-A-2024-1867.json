@@ -54,7 +54,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-1867",
     "entrada_en_vigor": null,
     "notas": [],
@@ -65,7 +65,20 @@
         "id": "BOE-A-2009-21183"
       }
     ],
-    "despues": []
+    "despues": [
+      {
+        "relacion": "Se modifica",
+        "texto": "la norma 5.6 , por Circular 2/2026, de 3 de diciembre",
+        "id": "BOE-A-2026-26256",
+        "fecha": null,
+        "codigo": "270"
+      }
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {
@@ -125,5 +138,37 @@
       "parrafo": 60,
       "truncada": true
     }
-  }
+  },
+  "cambios_recibidos": [
+    {
+      "por": "BOE-A-2026-26256",
+      "referencia": "la norma 5.6 , por Circular 2/2026, de 3 de diciembre",
+      "consolidada": true,
+      "bloques": [
+        {
+          "bloque": "nq",
+          "titulo": "Norma quinta",
+          "nuevo": false,
+          "en_vigor_desde": "2027-01-04",
+          "hasta": null,
+          "cambiado_despues_por": null,
+          "comparacion": [
+            {
+              "iguales": 8
+            },
+            {
+              "añadido": "El Banco de España podrá solicitar o autorizar por causas debidamente justificadas el envío en papel o por soporte magnético de cualquier información que deba ser remitida mediante transmisión telemática."
+            },
+            {
+              "eliminado": "La información a la que se refiere la norma tercera deberá firmarse electrónicamente por alguna de las personas autorizadas para ello, de acuerdo con lo establecido en el apartado 6 de la norma 72 de la Circular del Banco de España 4/2017, de 27 de noviembre, a entidades de crédito, sobre normas de información financiera pública y reservada, y modelos de estados financieros."
+            },
+            {
+              "iguales": 1
+            }
+          ]
+        }
+      ],
+      "recortado": false
+    }
+  ]
 }

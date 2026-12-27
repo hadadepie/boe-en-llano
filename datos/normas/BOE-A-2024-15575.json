@@ -80,7 +80,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15575",
     "entrada_en_vigor": null,
     "notas": [
@@ -133,33 +133,43 @@
         "relacion": "Corrección de errores",
         "texto": "en BOIB núm. 91, de 11 de julio de 2024",
         "id": "BOIB-i-2024-90145",
-        "fecha": "2024-07-11"
+        "fecha": "2024-07-11",
+        "codigo": "201"
       },
       {
         "relacion": "Se modifica",
         "texto": "las disposiciones adicionales 11, 13 y 14, por Ley 4/2026, de 11 de junio",
         "id": "BOE-A-2026-15579",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 2.7 y la disposición adicional 12, por Ley 4/2025, de 18 de julio",
         "id": "BOE-A-2025-22026",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 2.7 y la disposición adicional 12, por Decreto-ley 3/2025, de 14 de marzo",
         "id": "BOE-A-2025-10211",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 2, 3, disposiciones adicionales 13, 14 y SE AÑADE la adicional 16, por Ley 7/2024, de 11 de diciembre",
         "id": "BOE-A-2025-720",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios_recibidos": [
     {

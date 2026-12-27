@@ -1,0 +1,140 @@
+{
+  "id": "BOE-A-2026-26917",
+  "fecha_publicacion": "2026-12-23",
+  "departamento_sumario": "MINISTERIO DE HACIENDA",
+  "epigrafe": "Impuestos",
+  "titulo": "Orden HAC/1382/2026, de 15 de diciembre, por la que se aprueba el modelo 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», se determinan la forma y procedimiento para su presentación, y se modifican: la Orden EHA/1981/2005, de 21 de junio; Orden EHA/3851/2007, de 26 de diciembre; Orden EHA/3496/2009, de 17 de diciembre, y Orden HAC/171/2021, de 25 de febrero.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26917",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26917.pdf",
+  "rango": "Orden",
+  "departamento": "Ministerio de Hacienda",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "HAC/1382/2026",
+  "fecha_disposicion": "2026-12-15",
+  "fecha_vigencia": "2026-12-24",
+  "url_eli": "https://www.boe.es/eli/es/o/2026/12/15/hac1382",
+  "materias": [
+    "Agencia Estatal de la Administración Tributaria",
+    "Formularios administrativos",
+    "Impuestos Especiales",
+    "Matriculación de vehículos",
+    "Sistema tributario",
+    "Transportes"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2021-3100",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2009-21048",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2005-10950",
+      "relacion": "Modifica"
+    },
+    {
+      "id": "BOE-A-2007-22442",
+      "relacion": "Suprime"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "Esta orden tiene por objeto introducir una serie de modificaciones en los modelos 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», 05 «Impuesto Especial sobre Determinados Medios de Transporte. Solicitud de no sujeción, exención y reducción de la base imponible» y 568 «Impuesto Especial sobre Determinados Medios de Transporte. Solicitud de devolución por reventa y envío de medios de transporte fuera del territorio», creando nuevas casillas que faciliten la correcta gestión del Impuesto Especial sobre Determinados Medios de Transporte. En cuanto al modelo 576, se unifican las disposiciones relativas a su presentación, actualmente dispersas en varias órdenes.",
+      "Por otro lado, la Agencia Estatal de Administración Tributaria y la Agencia Tributaria de Cataluña suscribieron con fecha 10 de diciembre de 2025 un Convenio para la realización de determinadas actuaciones materiales relativas a la gestión del Impuesto Especial sobre Determinados Medios de Transporte competencia de la Agencia Estatal de Administración Tributaria.",
+      "El citado convenio de 10 de diciembre de 2025 tiene por objeto establecer las condiciones de la colaboración entre la Agencia Estatal de Administración Tributaria y la Agencia Tributaria de Cataluña en lo relativo a la aplicación del Impuesto Especial sobre Determinados Medios de Transporte en el ámbito territorial de esta última, cuando el domicilio fiscal de los sujetos pasivos se encuentre dentro del territorio de la Comunidad Autónoma de Cataluña.",
+      "La colaboración se implementará de manera progresiva, contemplándose en ejecución del mismo varias precisiones en cuanto a la forma de presentación electrónica del modelo 576, en el artículo 4 de la presente orden, y en cuanto a la forma de presentación del modelo 05 en la disposición final cuarta, en ambos casos para los sujetos pasivos cuyo domicilio fiscal se encuentre dentro de la Comunidad Autónoma de Cataluña.",
+      "Por lo que se refiere al modelo 568, se modifica para su homogeneización con los cambios introducidos por esta orden en los modelos 576 y 05."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "objeto": {
+      "parrafo": 1,
+      "texto": "Esta orden tiene por objeto introducir una serie de modificaciones en los modelos 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», 05 «Impuesto Especial sobre Determinados Medios de Transporte. Solicitud de no sujeción, exención y reducción de la base imponible» y 568 «Impuesto Especial sobre Determinados Medios de Transporte. Solicitud de devolución por reventa y envío de medios de transporte fuera del territorio», creando nuevas casillas que faciliten la correcta gestión del Impuesto Especial sobre Determinados Medios de Transporte. En cuanto al modelo 576, se unifican las disposiciones relativas a su presentación, actualmente dispersas en varias órdenes."
+    },
+    "entrada_en_vigor": {
+      "parrafo": 126,
+      "texto": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y se aplicará por primera vez a:\na) Los modelos 576 y 05 que se presenten a partir del día 1 de febrero de 2027.\nb) Los modelos 568 que se presenten a partir del día 1 de marzo de 2027."
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se aprueba el modelo 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», que figura como anexo I de la presente orden.",
+      "parrafo": 29,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» y se aplicará por primera vez",
+      "parrafo": 126,
+      "truncada": true
+    },
+    "plazo": {
+      "cita": "Los modelos 576 y 05 que se presenten a partir del día 1 de febrero de 2027.",
+      "parrafo": 127,
+      "truncada": false
+    }
+  },
+  "tema": "Impuestos y dinero",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "8 puntos",
+      "epígrafe: impuesto",
+      "título: impuesto",
+      "materia: agencia estatal de la administracion tributaria",
+      "materia: impuestos especiales",
+      "materia: sistema tributario"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "aprueba"
+    ],
+    "dinero": "recauda",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "aprueba": "título: «modelo»"
+      },
+      "dinero": "título: «impuesto»",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se aprueba el modelo 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», se determinan la forma y procedimiento para su presentación, y se modifican: la Orden EHA/1981/2005, de 21 de junio; Orden EHA/3851/2007, de 26 de diciembre; Orden EHA/3496/2009, de 17 de diciembre, y Orden HAC/171/2021, de 25 de febrero.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26917",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

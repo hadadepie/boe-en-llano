@@ -1,0 +1,96 @@
+{
+  "id": "BOE-A-2026-26659",
+  "fecha_publicacion": "2026-12-21",
+  "departamento_sumario": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
+  "epigrafe": "Mercado de valores",
+  "titulo": "Circular 3/2026, de 14 de diciembre, de la Comisión Nacional del Mercado de Valores, por la que se modifica la Circular 4/2022, de 22 de diciembre, sobre normas contables, cuentas anuales y estados financieros intermedios de las infraestructuras del mercado español de valores.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26659",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26659.pdf",
+  "rango": "Circular",
+  "departamento": "Comisión Nacional del Mercado de Valores",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "3/2026",
+  "fecha_disposicion": "2026-12-14",
+  "fecha_vigencia": "2027-01-01",
+  "url_eli": "https://www.boe.es/eli/es/cir/2026/12/14/3",
+  "materias": [
+    "Comisión Nacional del Mercado de Valores",
+    "Contabilidad",
+    "Estados financieros",
+    "Garantías",
+    "Información",
+    "Mercado de Valores",
+    "Sociedades"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2022-24434",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "Desde la publicación de la Circular 4/2022, de 22 de diciembre, de la Comisión Nacional del Mercado de Valores, sobre normas contables, cuentas anuales y estados financieros intermedios de las infraestructuras del mercado español, entraron en vigor la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión (en adelante, LMVSI) y el Reglamento (UE) 2022/858 del Parlamento Europeo y del Consejo, de 30 de mayo de 2022, sobre un régimen piloto de infraestructuras del mercado basadas en la tecnología de registro descentralizado y por el que se modifican los Reglamentos (UE) n.º 600/2014 y (UE) n.º 909/2014 y la Directiva 2014/65/UE (en adelante, Reglamento del régimen piloto de infraestructuras del mercado basadas en la tecnología de registro descentralizado).",
+      "Como consecuencia de ello, el ámbito de aplicación de la Circular 4/2022, de 22 de diciembre, debe ser actualizado y ajustado. En particular, por una parte, se deben hacer los cambios necesarios para asegurar que la Circular 4/2022 resulta de aplicación a las entidades referidas en los puntos 1.º y 2.º de la letra a) del apartado 1 del artículo 232 de la LMVSI y a la entidad a la que, en su caso y de conformidad con lo dispuesto en el artículo 116 del Real Decreto 814/2023, de 8 de noviembre, sobre instrumentos financieros, admisión a negociación, registro de valores negociables e infraestructuras de mercado, las Bolsas de Valores encomienden la gestión del Sistema de Interconexión Bursátil.",
+      "Por otra parte, se deben incorporar expresamente al mencionado ámbito de aplicación a las entidades que operan infraestructuras que hayan sido autorizadas bajo el Reglamento del régimen piloto de infraestructuras del mercado basadas en la tecnología de registro descentralizado, los cuales pueden ser sistemas de negociación, sistemas de liquidación o sistemas de negociación y liquidación."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {},
+  "competencias": {
+    "a_quien": {
+      "valor": "sector",
+      "motivo": "circular de un supervisor: obliga a las entidades que supervisa",
+      "texto": "A un sector concreto"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Instituciones, ayudas e internacional",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "sin coincidencias: tema por defecto"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sector",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "circular de un supervisor: obliga a las entidades que supervisa",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "La Comisión Nacional del Mercado de Valores, por la que se modifica la Circular 4/2022, de 22 de diciembre, sobre normas contables, cuentas anuales y estados financieros intermedios de las infraestructuras del mercado español de valores.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26659",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

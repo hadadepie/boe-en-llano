@@ -1,0 +1,101 @@
+{
+  "id": "BOE-A-2026-27042",
+  "fecha_publicacion": "2026-12-24",
+  "departamento_sumario": "TRIBUNAL CONSTITUCIONAL",
+  "epigrafe": "Recursos de inconstitucionalidad",
+  "titulo": "Recurso de inconstitucionalidad n.º 5465-2026, en relación con la Ley 1/2026, de 15 de abril, por la que se habilita a la Comunidad de Madrid para el ejercicio de la acción popular en determinados ámbitos.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27042",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27042.pdf",
+  "rango": "Auto",
+  "departamento": "Tribunal Constitucional",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": null,
+  "fecha_disposicion": "2026-12-16",
+  "fecha_vigencia": null,
+  "url_eli": null,
+  "materias": [],
+  "cambia": [],
+  "preambulo": {
+    "parrafos": [
+      "El Pleno del Tribunal Constitucional, por auto de 1 de diciembre de 2026, dictado en el recurso de inconstitucionalidad número 5465-2026 promovido por el Presidente del Gobierno, ha acordado mantener la suspensión de la vigencia y aplicación de la Ley 1/2026, de 15 de abril, por la que se habilita a la Comunidad de Madrid para el ejercicio de la acción popular en determinados ámbitos.",
+      "Madrid, 16 de diciembre de 2026.–El Secretario de Justicia del Pleno del Tribunal Constitucional, Alfonso Pérez Camino."
+    ],
+    "recortado": false
+  },
+  "textos_oficiales": {},
+  "tribunal": {
+    "tribunal": "Tribunal Constitucional",
+    "documento": "Auto",
+    "tipo": "Recurso de inconstitucionalidad",
+    "decision": "Mantiene la suspensión",
+    "fecha_decision": null,
+    "promotor": {
+      "categoria": "Gobierno de España",
+      "texto": "el Presidente del Gobierno"
+    },
+    "norma_afectada": {
+      "rango": "Ley",
+      "numero": "1/2026",
+      "fecha": "15 de abril",
+      "texto": "Ley 1/2026, de 15 de abril, por la que se habilita a la Comunidad de Madrid para el ejercicio de la acción popular en determinados ámbitos."
+    },
+    "suspension_161_2": false,
+    "asunto": "5465-2026"
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "tribunal",
+      "motivo": "decisión de un tribunal sobre una norma (mantiene la suspensión)",
+      "texto": "Es una decisión de un tribunal"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Instituciones, ayudas e internacional",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "sin coincidencias: tema por defecto"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Auto"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "decisión de un tribunal sobre una norma (mantiene la suspensión)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Recurso de inconstitucionalidad n.º 5465-2026, en relación con la Ley 1/2026, de 15 de abril, por la que se habilita a la Comunidad de Madrid para el ejercicio de la acción popular en determinados ámbitos.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27042",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

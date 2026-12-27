@@ -1,0 +1,181 @@
+{
+  "id": "BOE-A-2026-26919",
+  "fecha_publicacion": "2026-12-23",
+  "departamento_sumario": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+  "epigrafe": "Seguridad de los productos",
+  "titulo": "Real Decreto 1111/2026, de 22 de diciembre, relativo a la seguridad general de los productos.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26919",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26919.pdf",
+  "rango": "Real Decreto",
+  "departamento": "Ministerio de Derechos Sociales, Consumo y Agenda 2030",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "1111/2026",
+  "fecha_disposicion": "2026-12-22",
+  "fecha_vigencia": "2027-01-12",
+  "url_eli": "https://www.boe.es/eli/es/rd/2026/12/22/1111",
+  "materias": [
+    "Comercialización",
+    "Comercio electrónico",
+    "Consumidores y usuarios",
+    "Productos industriales",
+    "Sanidad"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2004-511",
+      "relacion": "Deroga"
+    },
+    {
+      "id": "BOE-A-1990-14814",
+      "relacion": "Deroga"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "El artículo 51 de la Constitución Española insta a los poderes públicos a garantizar la defensa de las personas consumidoras y usuarias, protegiendo su seguridad, su salud y sus legítimos intereses económicos mediante procedimientos eficaces. En cumplimiento de este mandato, diversas normas han configurado un sistema de protección, y han dotado a las Administraciones Públicas de amplias potestades para garantizar la seguridad y salud de las personas consumidoras y usuarias de nuestro país.",
+      "Así, en el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre, se establece como un derecho básico de las personas consumidoras y usuarias la protección contra los riesgos que puedan afectar a su salud y seguridad, y contiene, en el capítulo III del título I del libro primero, las disposiciones para desarrollar esa protección. Entre estas disposiciones, el artículo 14.2 de la norma habilita a las Administraciones Públicas competentes a establecer reglamentariamente medidas proporcionadas en cualquiera de las fases de producción y comercialización de bienes y servicios, en particular, en lo relativo a su control, vigilancia e inspección, para asegurar la protección de la salud y seguridad de las personas consumidoras y usuarias.",
+      "Sobre esta base legal, existe una extensa regulación de todos los aspectos generales o específicos que concretan el contenido y forma de hacer efectivo el deber de no perjudicar la salud y seguridad de las personas consumidoras y usuarias o, lo que es lo mismo, el deber general de no introducir en el mercado productos peligrosos. Entre esas disposiciones reglamentarias, debe destacarse el Real Decreto 1801/2003, de 26 de diciembre, sobre seguridad general de los productos, que incorporó a nuestro ordenamiento la Directiva 2001/95/CE del Parlamento Europeo y del Consejo, de 3 de diciembre de 2001 relativa a la seguridad general de los productos.",
+      "Esta Directiva ha sido objeto de revisión por parte de las autoridades europeas. Dicha revisión se ha realizado prestando especial atención a la evolución de las nuevas tecnologías y de las ventas en línea, para garantizar la coherencia con la evolución de la legislación de armonización de la Unión Europea y de la legislación de normalización, asegurando un mejor funcionamiento de las recuperaciones de productos por motivos de seguridad y estableciendo un marco más claro para los productos que imitan alimentos, regulados hasta ahora por la Directiva 87/357/CEE del Consejo de 25 de junio de 1987 relativa a la aproximación de las legislaciones de los Estados miembros sobre los productos de apariencia engañosa que ponen en peligro la salud o la seguridad de los consumidores."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "objeto": {
+      "parrafo": 47,
+      "texto": "1. Este real decreto tiene por objeto garantizar que los productos de consumo que se pongan en el mercado sean seguros."
+    },
+    "entrada_en_vigor": {
+      "parrafo": 198,
+      "texto": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado»."
+    },
+    "competencia": {
+      "parrafo": 194,
+      "texto": "Este real decreto se dicta con carácter de norma básica al amparo de lo establecido en el artículo 149.1.13.ª, 16.ª y 18.ª de la Constitución Española, que atribuyen al Estado la competencia exclusiva en materia de bases y coordinación de la planificación general de la actividad económica; bases y coordinación general de la sanidad y; las bases del régimen jurídico de las Administraciones públicas y del régimen estatutario de sus funcionarios que, en todo caso, garantizarán a los administrados un tratamiento común ante ellas; el procedimiento administrativo común, sin perjuicio de las especialidades derivadas de la organización propia de las comunidades autónomas.",
+      "articulos": [
+        "149.1.13.ª",
+        "149.1.16.ª",
+        "149.1.18.ª"
+      ]
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "la propia norma dice que es básica: el Estado fija lo común y las comunidades lo desarrollan y lo aplican",
+      "reglas": [
+        "149.1.13.ª",
+        "149.1.16.ª",
+        "149.1.18.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.13.ª",
+          "materia": "bases y coordinación de la planificación general de la economía",
+          "reparto": "depende",
+          "matiz": "son bases y coordinación, pero en la práctica el Estado la usa también para ayudas que gestiona él mismo"
+        },
+        {
+          "regla": "149.1.16.ª",
+          "materia": "sanidad exterior, bases y coordinación de la sanidad, productos farmacéuticos",
+          "reparto": "depende",
+          "matiz": "la sanidad exterior y la legislación de fármacos son del Estado; la sanidad la gestionan las comunidades"
+        },
+        {
+          "regla": "149.1.18.ª",
+          "materia": "bases del régimen jurídico de las administraciones, procedimiento y contratos",
+          "reparto": "compartida"
+        }
+      ]
+    },
+    "ambito_aplicacion": {
+      "parrafo": 47,
+      "texto": "1. Este real decreto tiene por objeto garantizar que los productos de consumo que se pongan en el mercado sean seguros."
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "Este real decreto tiene por objeto garantizar que los productos de consumo que se pongan en el mercado sean seguros.",
+      "parrafo": 47,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "El presente real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 198,
+      "truncada": false
+    },
+    "plazo": {
+      "cita": "En el supuesto de que el empresario no lleve a cabo las medidas correctivas requeridas dentro del plazo establecido, o cuando dichas medidas correctivas, la justificación de estas, o las alegaciones formuladas sean valoradas como insuficientes o no satisfactorias por las autoridades de vigilancia del mercado, estas",
+      "parrafo": 117,
+      "truncada": true
+    }
+  },
+  "tema": "Salud, consumo y animales",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "2 puntos",
+      "materia: consumidores y usuarios",
+      "materia: sanidad"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Real Decreto): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Relativo a la seguridad general de los productos.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26919",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": true,
+    "consultado": "2026-12-27",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26919",
+    "entrada_en_vigor": null,
+    "notas": [],
+    "modifica": [
+      {
+        "relacion": "Deroga",
+        "texto": "el Real Decreto 1801/2003, de 26 de diciembre",
+        "id": "BOE-A-2004-511"
+      },
+      {
+        "relacion": "Deroga",
+        "texto": "el Real Decreto 820/1990, de 22 de junio",
+        "id": "BOE-A-1990-14814"
+      }
+    ],
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
+  }
+}

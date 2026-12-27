@@ -66,7 +66,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-16833",
     "entrada_en_vigor": "Entrada en vigor: 20 de agosto de 2025, salvo lo indicado en la disposición final 10, que tendrá efectos desde el 1 de enero de 2026.",
     "notas": [
@@ -115,9 +115,15 @@
         "relacion": "Se modifica",
         "texto": "la disposición adicional 1, por Ley 11/2026, de 9 de julio",
         "id": "BOE-A-2026-24007",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

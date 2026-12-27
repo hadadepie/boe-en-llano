@@ -75,7 +75,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-9743",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición transitoria 1, el 16 de abril de 2025.",
     "notas": [
@@ -104,21 +104,29 @@
         "relacion": "Se modifica",
         "texto": "el art. 2, por Ley 5/2026, de 31 de julio",
         "id": "BOE-A-2026-19331",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 1, por Ley 3/2026, de 29 de junio",
         "id": "BOE-A-2026-15683",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 1.2, por Decreto-ley 14/2025, de 26 de diciembre",
         "id": "DOGV-r-2025-90320",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

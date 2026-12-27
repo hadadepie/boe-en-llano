@@ -1,0 +1,115 @@
+{
+  "id": "BOE-A-2026-26914",
+  "fecha_publicacion": "2026-12-23",
+  "departamento_sumario": "TRIBUNAL CONSTITUCIONAL",
+  "epigrafe": "Cuestiones de inconstitucionalidad",
+  "titulo": "Cuestión de inconstitucionalidad n.º 7500-2026, en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el Gobierno de la Generalitat de Cataluña.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26914",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26914.pdf",
+  "rango": "Providencia",
+  "departamento": "Tribunal Constitucional",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "7500/2026",
+  "fecha_disposicion": "2026-12-15",
+  "fecha_vigencia": null,
+  "url_eli": null,
+  "materias": [
+    "Alquiler de vehículos automóviles",
+    "Cataluña",
+    "Conductores de vehículos de motor",
+    "Cuestiones de inconstitucionalidad",
+    "Organización de las Comunidades Autónomas"
+  ],
+  "cambia": [],
+  "preambulo": {
+    "parrafos": [
+      "El Pleno del Tribunal Constitucional, por providencia de 15 de diciembre de 2026, ha acordado admitir a trámite la cuestión de inconstitucionalidad núm. 7500-2026 planteada por la Sección de lo Contencioso-Administrativo del TI Plaza n. 8 de Barcelona, en el procedimiento abreviado núm. 408-2024, en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el gobierno de la Generalitat de Cataluña, y, de conformidad con lo dispuesto en el artículo 10.1 c) LOTC, reservar para sí el conocimiento de la presente cuestión.",
+      "De conformidad con lo establecido en el art. 37.2 LOTC, quienes sean parte en el procedimiento abreviado núm. 408-2024, podrán personarse ante este Tribunal dentro de los quince días siguientes a la publicación del presente edicto en el «Boletín Oficial del Estado».",
+      "Madrid, 15 de diciembre de 2026.–El Secretario de Justicia del Pleno del Tribunal Constitucional, Alfonso Pérez Camino."
+    ],
+    "recortado": false
+  },
+  "textos_oficiales": {},
+  "tribunal": {
+    "tribunal": "Tribunal Constitucional",
+    "documento": "Providencia",
+    "tipo": "Cuestión de inconstitucionalidad",
+    "decision": "Admite a trámite",
+    "fecha_decision": null,
+    "promotor": {
+      "categoria": "Empresas, asociaciones u otras entidades",
+      "texto": "la Sección de lo Contencioso-Administrativo del TI Plaza n. 8 de Barcelona"
+    },
+    "norma_afectada": {
+      "rango": "Decreto-ley",
+      "numero": "9/2022",
+      "fecha": "5 de julio",
+      "texto": "Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el Gobierno de la Generalitat de Cataluña."
+    },
+    "suspension_161_2": false,
+    "asunto": "7500-2026"
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "tribunal",
+      "motivo": "el tribunal admite a trámite un recurso: aún no decide el fondo",
+      "texto": "Es una decisión de un tribunal"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "no es una norma que se aplique por sí misma",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Movilidad, energía y medio ambiente",
+  "impacto": "Directo",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "4 puntos",
+      "título: vehiculo",
+      "materia: alquiler de vehiculos automoviles",
+      "materia: conductores de vehiculos de motor"
+    ],
+    "motivos_impacto": [
+      "afecta a mucha gente: alquiler"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "judicial"
+    ],
+    "dinero": "nada",
+    "colectivos": [
+      "vivienda"
+    ],
+    "efecto": "tribunal",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "judicial": "rango: Providencia"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {
+        "vivienda": "título: «alquiler»"
+      },
+      "efecto": "el tribunal admite a trámite un recurso: aún no decide el fondo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Cuestión de inconstitucionalidad n.º 7500-2026, en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el Gobierno de la Generalitat de Cataluña.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26914",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

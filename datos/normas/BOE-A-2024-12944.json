@@ -159,7 +159,7 @@
   ],
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12944",
     "entrada_en_vigor": null,
     "notas": [],
@@ -245,27 +245,36 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 23 de julio de 2024",
         "id": "BOE-A-2024-15348",
-        "fecha": "2024-07-23"
+        "fecha": "2024-07-23",
+        "codigo": "301"
       },
       {
         "relacion": "Se deja sin efecto",
         "texto": "la modificación de los arts. 21, 32 y la prorroga, en los términos señalados, de los arts. 36 y 37, en la redacción dada por el Real Decreto-ley 9/2024, de 23 de diciembre, por Resolución de 22 de enero de 2025",
         "id": "BOE-A-2025-1136",
-        "fecha": "2025-01-22"
+        "fecha": "2025-01-22",
+        "codigo": "230"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 21, 32 y SE PRORROGA, en los términos señalados, los arts. 36 y 37, por Real Decreto-ley 9/2024, de 23 de diciembre",
         "id": "BOE-A-2024-26915",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se prorroga",
         "texto": "en los términos señalados, los arts. 36 y 37, por Real Decreto-ley 1/2025, de 28 de enero",
         "id": "BOE-A-2025-1560",
-        "fecha": null
+        "fecha": null,
+        "codigo": "401"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

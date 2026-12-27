@@ -1,0 +1,127 @@
+{
+  "id": "BOE-A-2026-26786",
+  "fecha_publicacion": "2026-12-22",
+  "departamento_sumario": "JEFATURA DEL ESTADO",
+  "epigrafe": "Medidas urgentes",
+  "titulo": "Real Decreto-ley 48/2026, de 21 de diciembre, para garantizar la prestación del servicio público encomendado a la Corporación Radio Televisión Española, S.A., S.M.E.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26786",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26786.pdf",
+  "rango": "Real Decreto-ley",
+  "departamento": "Jefatura del Estado",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "48/2026",
+  "fecha_disposicion": "2026-12-21",
+  "fecha_vigencia": "2026-12-23",
+  "url_eli": "https://www.boe.es/eli/es/rdl/2026/12/21/48",
+  "materias": [
+    "Contabilidad",
+    "Empresas públicas",
+    "Radiodifusión",
+    "Radiotelevisión Española",
+    "Sistema tributario",
+    "Sociedades públicas"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2006-9958",
+      "relacion": "Añade"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "La Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal, atribuye a la Corporación de Radio y Televisión Española, SA, S.M.E. (en adelante, Corporación RTVE) la prestación del servicio público de comunicación audiovisual de titularidad estatal, configurándolo como un servicio esencial para la comunidad y la cohesión social, la pluralidad informativa y el funcionamiento de una sociedad democrática. Para garantizar el adecuado cumplimiento de dicha misión, la propia ley configura un sistema de financiación vinculado al coste derivado de las obligaciones de servicio público encomendadas a la Corporación RTVE, así como mecanismos de control económico-financiero y contabilidad analítica dirigidos a asegurar la transparencia en la gestión y la correcta determinación del coste neto de dichas obligaciones.",
+      "Por su parte, la Ley 8/2009, de 28 de agosto, de financiación de la Corporación de Radio y Televisión Española, articula el régimen de financiación de la Corporación RTVE sobre la base de la compensación de los costes derivados del cumplimiento de las obligaciones de servicio público, de conformidad con los principios de suficiencia financiera, transparencia y eficiencia, en los términos previstos por el ordenamiento jurídico nacional y por el Derecho de la Unión Europea.",
+      "La experiencia acumulada en la aplicación de este régimen, así como la evolución de los criterios de interpretación de la normativa, aconsejan precisar expresamente el tratamiento de aquellos costes tributarios que, aun estando directamente vinculados a la prestación del servicio público, no resulten recuperables por la Corporación conforme a la normativa aplicable. En particular, determinados impuestos soportados por la Corporación RTVE pueden no tener la consideración de deducibles, total o parcialmente, de acuerdo con la legislación tributaria, así como con la doctrina administrativa y la jurisprudencia que la interpretan y aplican. En tales supuestos, el importe correspondiente constituye un coste efectivamente soportado por la Corporación en el desarrollo de las actividades necesarias para el cumplimiento de las obligaciones de servicio público que tiene legalmente encomendadas. En consideración a lo anterior, y de conformidad con la norma de registro y valoración 12.ª del Plan General de Contabilidad, aprobado por el Real Decreto 1514/2007, de 16 de noviembre, los tributos indirectos no recuperables forman parte del coste de los bienes y servicios a los que se refieren.",
+      "Resulta, no obstante, conveniente introducir una precisión legal que clarifique expresamente que los tributos soportados que no resulten recuperables, deducibles o compensables conforme a la normativa aplicable forman parte de los costes de prestación del servicio público a efectos de la determinación de su coste neto."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 41,
+      "texto": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    "competencia": {
+      "parrafo": 37,
+      "texto": "Este real decreto-ley se dicta al amparo de lo dispuesto en el artículo 149.1.27.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre las normas básicas del régimen de prensa, radio y televisión y, en general, de los medios de comunicación social.",
+      "articulos": [
+        "149.1.27.ª"
+      ]
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma con rango de ley (Real Decreto-ley)",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "compartida",
+      "motivo": "según su título competencial: 149.1.27.ª (normas básicas de prensa, radio, televisión y medios de comunicación): compartida",
+      "reglas": [
+        "149.1.27.ª"
+      ],
+      "texto": "El Estado fija lo común; las comunidades lo desarrollan o lo aplican",
+      "detalle_reglas": [
+        {
+          "regla": "149.1.27.ª",
+          "materia": "normas básicas de prensa, radio, televisión y medios de comunicación",
+          "reparto": "compartida"
+        }
+      ]
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "Se introduce en la Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal un nuevo artículo 33 bis",
+      "parrafo": 29,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 41,
+      "truncada": false
+    }
+  },
+  "tema": "Impuestos y dinero",
+  "impacto": "Directo",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "1 puntos",
+      "materia: sistema tributario"
+    ],
+    "motivos_impacto": [
+      "afecta a mucha gente: prestacion"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [],
+    "dinero": "pagos",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {},
+      "dinero": "título: «prestacion»",
+      "colectivos": {},
+      "efecto": "norma con rango de ley (Real Decreto-ley)",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Para garantizar la prestación del servicio público encomendado a la Corporación Radio Televisión Española, S.A., S.M.E.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26786",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

@@ -112,7 +112,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2023",
     "entrada_en_vigor": null,
     "notas": [],
@@ -122,21 +122,29 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 38, de 12 de febrero de 2026",
         "id": "BOE-A-2026-3206",
-        "fecha": "2026-02-12"
+        "fecha": "2026-02-12",
+        "codigo": "201"
       },
       {
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 26 de febrero de 2026",
         "id": "BOE-A-2026-4666",
-        "fecha": "2026-02-26"
+        "fecha": "2026-02-26",
+        "codigo": "301"
       },
       {
         "relacion": "Se modifica",
         "texto": "con los efectos indicados, la disposición adicional 1, por Real Decreto-ley 32/2026, de 3 de noviembre",
         "id": "BOE-A-2026-23104",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "cambios_recibidos": [

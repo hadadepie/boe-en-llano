@@ -132,7 +132,7 @@
   ],
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12516",
     "entrada_en_vigor": null,
     "notas": [],
@@ -153,9 +153,15 @@
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 25 de junio de 2026",
         "id": "BOE-A-2026-13943",
-        "fecha": "2026-06-25"
+        "fecha": "2026-06-25",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios": [
     {

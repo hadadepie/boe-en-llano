@@ -51,7 +51,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-11588",
     "entrada_en_vigor": null,
     "notas": [],
@@ -67,7 +67,20 @@
         "id": "BOE-A-2022-21407"
       }
     ],
-    "despues": []
+    "despues": [
+      {
+        "relacion": "Se deroga",
+        "texto": "con efectos desde el 1 de enero de 2027, por Resolución de 9 de diciembre de 2026",
+        "id": "BOE-A-2026-26421",
+        "fecha": "2026-12-09",
+        "codigo": "210"
+      }
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

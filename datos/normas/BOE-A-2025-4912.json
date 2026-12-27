@@ -77,7 +77,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-4912",
     "entrada_en_vigor": null,
     "notas": [
@@ -110,15 +110,22 @@
         "relacion": "Se modifica",
         "texto": "la disposición adicional 1 y SE AÑADE la disposición adicional 3, por Ley 7/2026, de 31 de julio",
         "id": "BOC-j-2026-90220",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición adicional 1, por Decreto-ley 3/2025, de 21 de abril",
         "id": "BOE-A-2025-11961",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

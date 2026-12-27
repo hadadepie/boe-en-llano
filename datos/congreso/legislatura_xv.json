@@ -5,11 +5,11 @@
   "consultado": "2026-11-24",
   "dias_consultados": 819,
   "resumen": {
-    "convalidado": 58,
+    "convalidado": 63,
     "derogado": 14,
     "sin votación publicada": 0,
     "pleno": 56,
-    "diputacion_permanente": 16,
+    "diputacion_permanente": 21,
     "empates": 0
   },
   "decretos_ley": [
@@ -797,6 +797,41 @@
       "resultado": "convalidado",
       "publicado_boe": "2026-11-28",
       "id_boe": "BOE-A-2026-25024"
+    },
+    {
+      "rdl": "42/2026",
+      "organo": "Diputación Permanente",
+      "resultado": "convalidado",
+      "publicado_boe": "2026-12-24",
+      "id_boe": "BOE-A-2026-27039"
+    },
+    {
+      "rdl": "43/2026",
+      "organo": "Diputación Permanente",
+      "resultado": "convalidado",
+      "publicado_boe": "2026-12-24",
+      "id_boe": "BOE-A-2026-27040"
+    },
+    {
+      "rdl": "44/2026",
+      "organo": "Diputación Permanente",
+      "resultado": "convalidado",
+      "publicado_boe": "2026-12-24",
+      "id_boe": "BOE-A-2026-27041"
+    },
+    {
+      "rdl": "45/2026",
+      "organo": "Diputación Permanente",
+      "resultado": "convalidado",
+      "publicado_boe": "2026-12-24",
+      "id_boe": "BOE-A-2026-27037"
+    },
+    {
+      "rdl": "46/2026",
+      "organo": "Diputación Permanente",
+      "resultado": "convalidado",
+      "publicado_boe": "2026-12-24",
+      "id_boe": "BOE-A-2026-27038"
     }
   ],
   "fuente": "https://www.congreso.es/es/opendata/votaciones",

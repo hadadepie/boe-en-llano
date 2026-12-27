@@ -74,7 +74,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2622",
     "entrada_en_vigor": null,
     "notas": [],
@@ -95,9 +95,15 @@
         "relacion": "Se dicta de conformidad",
         "texto": "y se regula la organización y funcionamiento de la inspección educativa en el ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes: Orden EFD/1158/2026, de 28 de octubre",
         "id": "BOE-A-2026-23105",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

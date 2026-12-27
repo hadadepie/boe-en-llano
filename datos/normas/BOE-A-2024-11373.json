@@ -105,7 +105,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11373",
     "entrada_en_vigor": null,
     "notas": [],
@@ -115,15 +115,22 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 147 de 18 de junio de 2024",
         "id": "BOE-A-2024-12289",
-        "fecha": "2024-06-18"
+        "fecha": "2024-06-18",
+        "codigo": "201"
       },
       {
         "relacion": "Se publica acuerdo de convalidación",
         "texto": "por Resolución de 20 de junio de 2024",
         "id": "BOE-A-2024-12860",
-        "fecha": "2024-06-20"
+        "fecha": "2024-06-20",
+        "codigo": "301"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {

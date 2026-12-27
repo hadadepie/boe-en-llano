@@ -152,7 +152,7 @@
   ],
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-26915",
     "entrada_en_vigor": "Efectos económicos para los artículos 78, 79 y 80, desde el 1 de enero de 2025.",
     "notas": [
@@ -341,15 +341,22 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 19 de 22 de enero de 2025",
         "id": "BOE-A-2025-994",
-        "fecha": "2025-01-22"
+        "fecha": "2025-01-22",
+        "codigo": "201"
       },
       {
         "relacion": "Se deroga",
         "texto": "por Resolución de 22 de enero de 2025",
         "id": "BOE-A-2025-1136",
-        "fecha": "2025-01-22"
+        "fecha": "2025-01-22",
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [
     {

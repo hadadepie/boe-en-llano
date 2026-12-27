@@ -1,0 +1,122 @@
+{
+  "id": "BOE-A-2026-26915",
+  "fecha_publicacion": "2026-12-23",
+  "departamento_sumario": "MINISTERIO DE DEFENSA",
+  "epigrafe": "Organización",
+  "titulo": "Orden DEF/1380/2026, de 17 de diciembre, por la que se modifica la Orden DEF/710/2020, de 27 de julio, por la que se desarrolla la organización básica del Estado Mayor de la Defensa.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26915",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26915.pdf",
+  "rango": "Orden",
+  "departamento": "Ministerio de Defensa",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "DEF/1380/2026",
+  "fecha_disposicion": "2026-12-17",
+  "fecha_vigencia": "2026-12-24",
+  "url_eli": "https://www.boe.es/eli/es/o/2026/12/17/def1380",
+  "materias": [
+    "Administración Militar",
+    "Defensa Nacional",
+    "Ejército del Aire",
+    "Estado Mayor de la Defensa",
+    "Fuerzas Armadas",
+    "Organización de la Administración del Estado"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2005-322",
+      "relacion": "Deroga"
+    },
+    {
+      "id": "BOE-A-2020-8638",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "El Real Decreto 521/2020, de 19 de mayo, por el que se establece la organización básica de las Fuerzas Armadas, se aprobó con vista a proporcionar los instrumentos necesarios para su adaptación a un entorno en continua evolución, de forma que se pudiera hacer frente a los distintos riesgos y amenazas contra la Defensa Nacional. A dichos riesgos y amenazas, que provenían tradicionalmente de los dominios de operación de las Fuerzas Armadas terrestre, marítimo y aéreo, han de sumarse, actualmente, los procedentes de los dominios espacial, ciberespacial y cognitivo. A tal efecto, las Fuerzas Armadas deben estar en condiciones de cumplir y asumir dichas responsabilidades mediante el desarrollo de operaciones multidominio.",
+      "La Orden DEF/710/2020, de 27 de julio, por la que se desarrolla la organización básica del Estado Mayor de la Defensa, expuso, dentro de la estructura operativa dependiente del Jefe de Estado Mayor de la Defensa, cuáles son los mandos componentes de máximo nivel designados previamente por el Jefe de Estado Mayor de la Defensa. Además, se especificaron los mandos operativos permanentes para el desarrollo de las operaciones militares que las Fuerzas Armadas tienen activadas continuamente.",
+      "La necesidad de que nuestras Fuerzas Armadas incrementasen su actuación en el dominio espacial llevó al cambio de denominación del Ejército del Aire, que pasó a denominarse Ejército del Aire y del Espacio (EA), mediante el Real Decreto 524/2022, de 27 de junio de 2022, y a la creación dentro del EA, del Mando del Espacio, conforme a lo dispuesto en la Orden DEF/264/2023, de 16 de marzo, por la que se desarrolla la organización básica del Ejército del Aire y del Espacio. Para adaptarse a la nueva situación, la estructura operativa dependiente del Jefe de Estado Mayor de la Defensa fue variada mediante la Orden DEF/1110/2023, de 4 de octubre, por la que se modificó la Orden DEF/710/2020, de 27 de julio, creando los mandos operativos Aéreo y Espacial (reemplazando al Mando Operativo Aeroespacial), así como los mandos componentes Aéreo y Espacial (en lugar del Mando Componente Aeroespacial) y se acometieron otros cambios de menor calado.",
+      "La experiencia adquirida desde la publicación de la Orden DEF/710/2020, de 27 de julio, así como la rápida evolución del entorno operativo en los últimos años, tienen como consecuencia la necesidad de actualizar y adaptar la estructura del Estado Mayor de la Defensa frente a los nuevos retos operativos que se presentan.",
+      "En esta actualización, se establece, dentro del Estado Mayor Conjunto de la Defensa, el Puesto de Mando del Jefe de Estado Mayor de la Defensa, con la idea de promover una mayor agilidad y eficiencia en la toma de decisiones, facilitando la conducción estratégica de las operaciones militares. Asimismo, se amplía la definición de las misiones principales del Estado Mayor Conjunto de la Defensa."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 80,
+      "texto": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "Modificación de la Orden DEF/710/2020, de 27 de julio, por la que se desarrolla la organización básica del Estado Mayor de la Defensa.",
+      "parrafo": 18,
+      "truncada": false
+    },
+    "cuando": {
+      "cita": "La presente orden ministerial entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».",
+      "parrafo": 80,
+      "truncada": false
+    }
+  },
+  "tema": "Instituciones, ayudas e internacional",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "5 puntos",
+      "título: defensa",
+      "materia: administracion militar",
+      "materia: defensa nacional",
+      "materia: estado mayor de la defensa"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifica la Orden DEF/710/2020, de 27 de julio, por la que se desarrolla la organización básica del Estado Mayor de la Defensa.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26915",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

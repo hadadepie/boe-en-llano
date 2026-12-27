@@ -68,7 +68,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-22950",
     "entrada_en_vigor": "Entrada en vigor, con la salvedad indicada en la disposición final 6.1, el 3 de diciembre de 2025.",
     "notas": [
@@ -96,9 +96,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 301, de 16 de diciembre de 2025",
         "id": "BOE-A-2025-25696",
-        "fecha": "2025-12-16"
+        "fecha": "2025-12-16",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

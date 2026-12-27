@@ -1,0 +1,104 @@
+{
+  "id": "BOE-A-2026-26658",
+  "fecha_publicacion": "2026-12-21",
+  "departamento_sumario": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+  "epigrafe": "Sanidad animal",
+  "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Sanidad de la Producción Agroalimentaria y Bienestar Animal, por la que se modifican parcialmente los anexos I, II y III de la Orden APA/2442/2006, de 27 de julio, por la que se establecen medidas específicas de protección en relación con la influenza aviar.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26658",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26658.pdf",
+  "rango": "Resolución",
+  "departamento": "Ministerio de Agricultura, Pesca y Alimentación",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": null,
+  "fecha_disposicion": "2026-12-14",
+  "fecha_vigencia": null,
+  "url_eli": "https://www.boe.es/eli/es/res/2026/12/14/(3)",
+  "materias": [
+    "Aves",
+    "Comunidades Autónomas",
+    "Enfermedad animal",
+    "Humedales",
+    "Municipios",
+    "Sanidad veterinaria",
+    "Zoonosis"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2006-13654",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "La disposición adicional única de la Orden APA/2442/2006, de 27 de julio, por la que se establecen medidas específicas de protección en relación con la influenza aviar, faculta a la persona titular de esta unidad para modificar mediante resolución, que se publicará en el «Boletín Oficial del Estado», los anexos I, II y III de la misma, con base en las notificaciones e información recibidas de las comunidades autónomas.",
+      "La Generalitat Valenciana ha comunicado la necesidad de modificar el anexo II, para incluir en el mismo el municipio de Cullera (provincia de Valencia).",
+      "La Junta de Castilla y León ha comunicado la necesidad de modificar el anexo III de la misma, para incluir en el mismo a los municipios de Aguasal y Olmedo (provincia de Valladolid)."
+    ],
+    "recortado": false
+  },
+  "textos_oficiales": {},
+  "competencias": {
+    "a_quien": {
+      "valor": "sin_dato",
+      "motivo": "el rango (Resolución) no basta para saberlo",
+      "texto": "Sin dato"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "tema": "Salud, consumo y animales",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "12 puntos",
+      "epígrafe: sanidad",
+      "título: sanidad",
+      "epígrafe: animal",
+      "título: animal",
+      "materia: enfermedad animal",
+      "materia: sanidad veterinaria"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "crea",
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "sin_dato",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "crea": "título: «por la que se establece»",
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "el rango (Resolución) no basta para saberlo",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifican parcialmente los anexos I, II y III de la Orden APA/2442/2006, de 27 de julio, por la que se establecen medidas específicas de protección en relación con la influenza aviar.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26658",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

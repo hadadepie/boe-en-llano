@@ -120,7 +120,7 @@
   ],
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2547",
     "entrada_en_vigor": null,
     "notas": [],
@@ -176,9 +176,15 @@
         "relacion": "Se deroga",
         "texto": "por Resolución de 26 de febrero de 2026",
         "id": "BOE-A-2026-4667",
-        "fecha": "2026-02-26"
+        "fecha": "2026-02-26",
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [
     {

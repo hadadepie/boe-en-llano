@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-24",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-24124",
     "entrada_en_vigor": null,
     "notas": [
@@ -105,15 +105,22 @@
         "relacion": "Se modifica",
         "texto": "los arts. 112, 128 y SE AÑADE las disposiciones adicionales 24 y 25, por Ley 5/2025, de 23 de diciembre",
         "id": "BOE-A-2026-3385",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 103, 106, 109, 130 y 232, por Ley 5/2024, de 27 de diciembre",
         "id": "BOE-A-2025-2145",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

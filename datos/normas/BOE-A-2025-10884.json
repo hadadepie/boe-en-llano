@@ -98,7 +98,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-10884",
     "entrada_en_vigor": null,
     "notas": [
@@ -311,27 +311,36 @@
         "relacion": "Corrección de errores",
         "texto": "en BOC núm. 146 de 31 de julio de 2025",
         "id": "BOCT-c-2025-90199",
-        "fecha": "2025-07-31"
+        "fecha": "2025-07-31",
+        "codigo": "201"
       },
       {
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 187, de 5 de agosto de 2025",
         "id": "BOE-A-2025-16145",
-        "fecha": "2025-08-05"
+        "fecha": "2025-08-05",
+        "codigo": "201"
       },
       {
         "relacion": "Recurso",
         "texto": "9143/2025 planteado en relación con el art. 97 de la Ley 2/2025, de 2 de abril, con suspensión, desde el 4 de febrero de 2026, de vigencia y aplicación de los preceptos impugnados y, desde el 29 de diciembre de 2025, para las partes legitimadas",
         "id": "BOE-A-2026-2551",
-        "fecha": null
+        "fecha": null,
+        "codigo": "694"
       },
       {
         "relacion": "Se declara",
         "texto": "en el Recurso 9143/2025, el levantamiento de suspensión de la vigencia y aplicación del art. 97 de la Ley 2/2025, de 2 de abril, por Auto 26/2026, de 28 de abril",
         "id": "BOE-A-2026-12184",
-        "fecha": null
+        "fecha": null,
+        "codigo": "470"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

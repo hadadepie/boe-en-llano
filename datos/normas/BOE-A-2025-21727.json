@@ -66,7 +66,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-21727",
     "entrada_en_vigor": null,
     "notas": [
@@ -94,15 +94,22 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 274 de 14 de noviembre de 2025",
         "id": "BOE-A-2025-23057",
-        "fecha": "2025-11-14"
+        "fecha": "2025-11-14",
+        "codigo": "201"
       },
       {
         "relacion": "Se modifica",
         "texto": "con efectos desde el 1 de julio de 2026, la disposición transitoria 2, por Orden HAC/529/2026, de 7 de mayo",
         "id": "BOE-A-2026-11583",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

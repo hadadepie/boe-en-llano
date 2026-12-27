@@ -1,0 +1,118 @@
+{
+  "id": "BOE-A-2026-26916",
+  "fecha_publicacion": "2026-12-23",
+  "departamento_sumario": "MINISTERIO DE HACIENDA",
+  "epigrafe": "Comercio intracomunitario. Estadísticas",
+  "titulo": "Orden HAC/1381/2026, de 15 de diciembre, por la que se modifica la Orden HFP/1480/2021, de 28 de diciembre, por la que se aprueban el contenido y los plazos de presentación de la declaración de intercambio de bienes dentro de la Unión Europea (Intrastat) y se determinan las condiciones generales y el procedimiento para su presentación por medios telemáticos.",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26916",
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26916.pdf",
+  "rango": "Orden",
+  "departamento": "Ministerio de Hacienda",
+  "origen_legislativo": "Estatal",
+  "numero_oficial": "HAC/1381/2026",
+  "fecha_disposicion": "2026-12-15",
+  "fecha_vigencia": "2027-01-01",
+  "url_eli": "https://www.boe.es/eli/es/o/2026/12/15/hac1381",
+  "materias": [
+    "Acceso a la información",
+    "Administración electrónica",
+    "Agencia Estatal de la Administración Tributaria",
+    "Comercio exterior",
+    "Empresas",
+    "Estadística",
+    "Información",
+    "Intercambios intracomunitarios",
+    "Unión Europea"
+  ],
+  "cambia": [
+    {
+      "id": "BOE-A-2021-21790",
+      "relacion": "Modifica"
+    }
+  ],
+  "preambulo": {
+    "parrafos": [
+      "El artículo 11.1 del Reglamento (UE) 2019/2152 del Parlamento Europeo y del Consejo, de 27 de noviembre de 2019, relativo a las estadísticas empresariales europeas que deroga diez actos jurídicos en el ámbito de las estadísticas empresariales, indica que el intercambio entre Estados miembros de datos confidenciales sobre las exportaciones de bienes dentro de la Unión tendrá lugar, exclusivamente con fines estadísticos, entre las autoridades estadísticas nacionales que contribuyan al desarrollo, la elaboración y la difusión de las estadísticas del comercio de bienes dentro de la Unión.",
+      "Asimismo, el artículo 11.2 del citado reglamento, señala que las autoridades estadísticas nacionales del Estado miembro de exportación deberán proporcionar a las autoridades estadísticas nacionales del Estado miembro de importación la información estadística sobre sus exportaciones de bienes dentro de la Unión con destino a dicho Estado miembro, de conformidad con el artículo 12.",
+      "Por su parte, el artículo 12.2 del Reglamento (UE) 2019/2152, indica que la información estadística que se recoja realmente a través de encuestas a empresas o a partir de datos administrativos a la que se refiere el artículo 11.2 deberá cubrir al menos el 95 % del valor de las exportaciones totales de bienes de cada Estado miembro dentro de la Unión a los demás Estados miembros en conjunto. Asimismo, el artículo 12.3 indica que la Comisión podrá adoptar actos de ejecución precisando las especificaciones técnicas relacionadas con la recogida o compilación de la información a la que se refiere el apartado 1 y especificar con más detalle la aplicación de la tasa de cobertura indicada en el apartado 2 en relación con el período de referencia.",
+      "En consecuencia con todo lo anterior, el Reglamento de Ejecución (UE) 2020/1197 de la Comisión, de 30 de julio de 2020, por el que se establecen especificaciones técnicas y modalidades con arreglo al Reglamento (UE) 2019/2152 del Parlamento Europeo y del Consejo relativo a las estadísticas empresariales europeas que deroga diez actos jurídicos en el ámbito de las estadísticas empresariales, determina en su sección 29, capítulo IV, del anexo V, que los Estados miembros deberán asegurarse de que la información estadística referida en el artículo 11.2, del Reglamento 2019/2152 y expuesta en el artículo 12.2, cubra al menos el 95 % del valor de las exportaciones de bienes dentro de la Unión desde cada Estado miembro hacia la suma de los demás Estados miembros, en cada año de referencia.",
+      "Asimismo, la Orden HFP/1480/2021, de 28 de diciembre, por la que se aprueban el contenido y los plazos de presentación de la declaración de intercambio de bienes dentro de la Unión Europea (Intrastat) y se determinan las condiciones generales y el procedimiento para su presentación por medios telemáticos, estableció el importe de los umbrales de exención, para los flujos de exportación e importación, que se fijó en 400.000 euros."
+    ],
+    "recortado": true
+  },
+  "textos_oficiales": {
+    "entrada_en_vigor": {
+      "parrafo": 25,
+      "texto": "La presente orden entrará en vigor el 1 de enero de 2027 y será de aplicación para las declaraciones cuyo período de referencia sea enero de 2027 o posterior."
+    }
+  },
+  "competencias": {
+    "a_quien": {
+      "valor": "general",
+      "motivo": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "texto": "A quien esté en la situación que regula"
+    },
+    "quien_aplica": {
+      "valor": "sin_dato",
+      "motivo": "la norma no dice con qué competencia se dicta",
+      "texto": "Sin dato"
+    }
+  },
+  "capa1": {
+    "que": {
+      "cita": "El artículo 5 de la Orden HFP/1480/2021, de 28 de diciembre, queda redactado",
+      "parrafo": 17,
+      "truncada": true
+    },
+    "cuando": {
+      "cita": "La presente orden entrará en vigor el 1 de enero de 2027 y será de aplicación para las declaraciones cuyo período de referencia sea enero de 2027 o posterior.",
+      "parrafo": 25,
+      "truncada": false
+    }
+  },
+  "tema": "Impuestos y dinero",
+  "impacto": "Colectivos",
+  "ambito": "Estatal",
+  "clasificacion": {
+    "metodo": "reglas",
+    "motivos_tema": [
+      "1 puntos",
+      "materia: agencia estatal de la administracion tributaria"
+    ],
+    "motivos_impacto": [
+      "regla por defecto"
+    ]
+  },
+  "etiquetas": {
+    "acciones": [
+      "modifica"
+    ],
+    "dinero": "nada",
+    "colectivos": [],
+    "efecto": "general",
+    "duracion": "sin_plazo",
+    "social": false,
+    "motivos": {
+      "acciones": {
+        "modifica": "título: «por la que se modifica»"
+      },
+      "dinero": "sin palabras de dinero en el título",
+      "colectivos": {},
+      "efecto": "norma general (Orden): obliga a quien esté en el caso que regula",
+      "duracion": "ni el título ni la entrada en vigor dicen hasta cuándo rige"
+    },
+    "metodo": "reglas"
+  },
+  "ficha": {
+    "estado": "pendiente",
+    "titulo_llano": "Se modifica la Orden HFP/1480/2021, de 28 de diciembre, por la que se aprueban el contenido y los plazos de presentación de la declaración de intercambio de bienes dentro de la Unión Europea (Intrastat) y se determinan las condiciones generales y el procedimiento para su presentación por medios telemáticos.",
+    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26916",
+    "aviso": "Resumen orientativo, no es asesoramiento jurídico. Consulta el texto oficial.",
+    "metodo": "reglas",
+    "motivo_pendiente": "no hay modelo de IA configurado"
+  },
+  "vida": {
+    "consolidada": false,
+    "consultado": "2026-12-27"
+  }
+}

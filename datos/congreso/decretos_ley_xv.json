@@ -1,5 +1,5 @@
 {
-  "consultado": "2026-11-23",
+  "consultado": "2026-12-27",
   "fuente": "https://www.boe.es/eli/es/rdl/",
   "nota": "Título, materias y normas modificadas según el documento oficial de cada real decreto-ley en el BOE (su análisis en el momento de publicarse). «Normas modificadas» cuenta normas distintas con relación expresa (modifica, añade, deroga, prorroga…): mide el tamaño del decreto-ley, no su importancia.",
   "decretos": {
@@ -2927,6 +2927,206 @@
       ],
       "temas_materias": [
         "Movilidad, energía y medio ambiente"
+      ]
+    },
+    "42/2026": {
+      "rdl": "42/2026",
+      "encontrado": true,
+      "id_boe": "BOE-A-2026-24700",
+      "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+      "fecha": "2026-11-24",
+      "fecha_publicacion": "2026-11-25",
+      "materias": [
+        "Estatuto de los Trabajadores",
+        "Familia",
+        "Funcionarios públicos",
+        "Jornada laboral",
+        "Nacimientos",
+        "Sanidad",
+        "Seguridad Social",
+        "Trabajadores",
+        "Trabajo"
+      ],
+      "normas_modificadas": 4,
+      "tema": "Trabajo y empleo",
+      "tema_reglas": "Trabajo y empleo",
+      "motivos_tema": [
+        "9 puntos",
+        "título: trabajador",
+        "título: estatuto de los trabajadores",
+        "título: jornada",
+        "materia: estatuto de los trabajadores",
+        "materia: funcionarios publicos",
+        "materia: jornada laboral"
+      ],
+      "temas_materias": [
+        "Trabajo y empleo"
+      ]
+    },
+    "43/2026": {
+      "rdl": "43/2026",
+      "encontrado": true,
+      "id_boe": "BOE-A-2026-24701",
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "fecha": "2026-11-24",
+      "fecha_publicacion": "2026-11-25",
+      "materias": [
+        "Actividades económicas",
+        "Administración General del Estado",
+        "Agricultura",
+        "Control financiero",
+        "Empresas",
+        "Entidades de crédito",
+        "Estadística",
+        "Estimación directa",
+        "Estimación objetiva",
+        "Facturas",
+        "Ganadería",
+        "Impuesto sobre el Valor Añadido",
+        "Impuesto sobre la Renta de las Personas Físicas",
+        "Industrias",
+        "Informática",
+        "Organización de la Administración del Estado",
+        "Pago fraccionado",
+        "Pesca",
+        "Política económica",
+        "Recaudación",
+        "Sistema tributario",
+        "Trabajadores autónomos"
+      ],
+      "normas_modificadas": 11,
+      "tema": "Impuestos y dinero",
+      "tema_reglas": "Impuestos y dinero",
+      "motivos_tema": [
+        "9 puntos",
+        "título: impuesto",
+        "título: tribut",
+        "título: intereses",
+        "materia: impuesto sobre el valor anadido",
+        "materia: impuesto sobre la renta de las personas fisicas",
+        "materia: recaudacion"
+      ],
+      "temas_materias": [
+        "Impuestos y dinero"
+      ]
+    },
+    "44/2026": {
+      "rdl": "44/2026",
+      "encontrado": true,
+      "id_boe": "BOE-A-2026-24702",
+      "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.",
+      "fecha": "2026-11-24",
+      "fecha_publicacion": "2026-11-25",
+      "materias": [
+        "Arrendamiento Financiero",
+        "Autorizaciones",
+        "Banco de España",
+        "Bienes inmuebles",
+        "Comercialización",
+        "Consumidores y usuarios",
+        "Consumo",
+        "Contratos",
+        "Control financiero",
+        "Créditos",
+        "Documentos",
+        "Enjuiciamiento Civil",
+        "Entidades de crédito",
+        "Hipoteca",
+        "Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados",
+        "Información",
+        "Intereses",
+        "Internet",
+        "Préstamos",
+        "Protección de datos personales",
+        "Suspensión de pagos",
+        "Venta a distancia"
+      ],
+      "normas_modificadas": 11,
+      "tema": "Impuestos y dinero",
+      "tema_reglas": "Impuestos y dinero",
+      "motivos_tema": [
+        "3 puntos",
+        "materia: impuesto sobre transmisiones patrimoniales y actos juridicos documentados",
+        "materia: intereses",
+        "materia: prestamos"
+      ],
+      "temas_materias": [
+        "Impuestos y dinero"
+      ]
+    },
+    "45/2026": {
+      "rdl": "45/2026",
+      "encontrado": true,
+      "id_boe": "BOE-A-2026-24703",
+      "titulo": "Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje en el año 2027 y de medidas financieras para la renovación de la flota española por razones medioambientales.",
+      "fecha": "2026-11-24",
+      "fecha_publicacion": "2026-11-25",
+      "materias": [
+        "Administraciones Públicas",
+        "Aval",
+        "Ayudas",
+        "Baleares",
+        "Buques",
+        "Canarias",
+        "Concesiones administrativas",
+        "Consumidores y usuarios",
+        "Créditos Presupuestarios",
+        "Ferrocarriles",
+        "Ministerio de Economía Comercio y Empresa",
+        "Navieras",
+        "Procedimiento administrativo",
+        "RENFE",
+        "Tarifas",
+        "Transporte de viajeros",
+        "Transportes marítimos",
+        "Transportes por carretera",
+        "Transportes terrestres"
+      ],
+      "normas_modificadas": 1,
+      "tema": "Movilidad, energía y medio ambiente",
+      "tema_reglas": "Movilidad, energía y medio ambiente",
+      "motivos_tema": [
+        "5 puntos",
+        "título: transporte",
+        "materia: buques",
+        "materia: ferrocarriles",
+        "materia: transporte de viajeros"
+      ],
+      "temas_materias": [
+        "Movilidad, energía y medio ambiente"
+      ]
+    },
+    "46/2026": {
+      "rdl": "46/2026",
+      "encontrado": true,
+      "id_boe": "BOE-A-2026-26373",
+      "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+      "fecha": "2026-12-15",
+      "fecha_publicacion": "2026-12-16",
+      "materias": [
+        "Clases Pasivas",
+        "Cotización a la Seguridad Social",
+        "Créditos Extraordinarios y Suplementarios",
+        "Instituto Social de las Fuerzas Armadas",
+        "Mutualidad General de Funcionarios Civiles del Estado",
+        "Pensiones",
+        "Régimen General de la Seguridad Social",
+        "Seguridad Social",
+        "Seguro obligatorio de vejez e invalidez"
+      ],
+      "normas_modificadas": 1,
+      "tema": "Trabajo y empleo",
+      "tema_reglas": "Trabajo y empleo",
+      "motivos_tema": [
+        "7 puntos",
+        "título: seguridad social",
+        "título: pension",
+        "materia: cotizacion a la seguridad social",
+        "materia: mutualidad general de funcionarios civiles del estado",
+        "materia: pensiones"
+      ],
+      "temas_materias": [
+        "Trabajo y empleo"
       ]
     }
   }

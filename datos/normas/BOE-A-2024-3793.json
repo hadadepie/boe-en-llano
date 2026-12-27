@@ -61,7 +61,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-3793",
     "entrada_en_vigor": null,
     "notas": [],
@@ -77,27 +77,36 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 76, de 27 de marzo de 2024",
         "id": "BOE-A-2024-6089",
-        "fecha": "2024-03-27"
+        "fecha": "2024-03-27",
+        "codigo": "201"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "y se crea la Orden del Mérito a la Seguridad del Ministerio: Real Decreto 103/2025, de 18 de febrero",
         "id": "BOE-A-2025-3191",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 1, 4 y 9, SE AÑADE el 8 bis, 8 ter y SE SUPRIME el art.13, por Real Decreto 328/2026, de 22 de abril",
         "id": "BOE-A-2026-9079",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 4 y las referencias indicadas, por Real Decreto 353/2025, de 30 de abril",
         "id": "BOE-A-2025-8650",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

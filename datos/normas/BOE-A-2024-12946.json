@@ -62,7 +62,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12946",
     "entrada_en_vigor": null,
     "notas": [],
@@ -78,9 +78,15 @@
         "relacion": "Se deroga",
         "texto": "por Orden HAC/974/2025, de 1 de septiembre",
         "id": "BOE-A-2025-17504",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": true,
+      "anulada": false,
+      "vigencia_agotada": true
+    }
   },
   "cambia": [
     {

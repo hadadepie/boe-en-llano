@@ -57,7 +57,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-8194",
     "entrada_en_vigor": null,
     "notas": [],
@@ -83,27 +83,36 @@
         "relacion": "Se corrigen errores",
         "texto": "del Real Decreto 867/2025, de 30 de septiembre, en BOE núm. 277, de 18 de noviembre de 2025",
         "id": "BOE-A-2025-23280",
-        "fecha": "2025-11-18"
+        "fecha": "2025-11-18",
+        "codigo": "203"
       },
       {
         "relacion": "Se dicta de conformidad",
         "texto": "y se crea la División Centro de Publicaciones, por Orden ECM/1395/2024, de 26 de noviembre",
         "id": "BOE-A-2024-25867",
-        "fecha": null
+        "fecha": null,
+        "codigo": "440"
       },
       {
         "relacion": "Se modifica",
         "texto": "el art. 6, por Real Decreto 65/2026, de 3 de febrero",
         "id": "BOE-A-2026-2553",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "los arts. 2.7, 6, 9 a 11 y SE AÑADE el 11 bis, por Real Decreto 867/2025, de 30 de septiembre",
         "id": "BOE-A-2025-19422",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

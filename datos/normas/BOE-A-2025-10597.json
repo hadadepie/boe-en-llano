@@ -65,7 +65,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-10597",
     "entrada_en_vigor": null,
     "notas": [
@@ -93,9 +93,15 @@
         "relacion": "Se sustituye",
         "texto": "los anexos I y II, por Orden HAC/1413/2025, de 28 de noviembre",
         "id": "BOE-A-2025-25041",
-        "fecha": null
+        "fecha": null,
+        "codigo": "245"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [
     {

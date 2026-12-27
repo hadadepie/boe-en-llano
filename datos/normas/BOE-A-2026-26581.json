@@ -90,8 +90,31 @@
     "motivo_pendiente": "no hay modelo de IA configurado"
   },
   "vida": {
-    "consolidada": false,
-    "consultado": "2026-12-20"
+    "consolidada": true,
+    "consultado": "2026-12-27",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26581",
+    "entrada_en_vigor": null,
+    "notas": [
+      "Publicada en el BOCM núm. 267, de 6 de noviembre de 2026"
+    ],
+    "modifica": [
+      {
+        "relacion": "Deroga",
+        "texto": "el Decreto 22/1999, de 11 de febrero (BOCM núm. 41, de 18 de febrero de 1999)",
+        "id": ""
+      },
+      {
+        "relacion": "Modifica",
+        "texto": "los arts. 30.4 y 38.1 del Decreto 21/2002, de 24 de enero (BOCM núm. 30, de 5 de febrero de 2002)",
+        "id": ""
+      }
+    ],
+    "despues": [],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "capa1": {
     "que": {

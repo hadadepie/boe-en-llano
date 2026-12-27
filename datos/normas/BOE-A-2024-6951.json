@@ -70,7 +70,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-6951",
     "entrada_en_vigor": null,
     "notas": [
@@ -208,51 +208,64 @@
         "relacion": "Se corrigen erratas",
         "texto": "en el Decreto ley 21/2025, de 14 de octubre, en DOGC núm. 9590, de 26 de enero de 2026.",
         "id": "DOGC-f-2026-90012",
-        "fecha": "2026-01-26"
+        "fecha": "2026-01-26",
+        "codigo": "204"
       },
       {
         "relacion": "Se deroga",
         "texto": "los arts. 632-1.4, 641-14, la disposición transitoria 3 y, con efectos desde el 1 de febrero de 2027, el 684-2, SE MODIFICA los arts. 631-20, 632-16, 641.1, 641-14, 642-1 y SE AÑADE los arts. 612-13, 612-14, 641-17, 642-10, la disposición transitoria 7 y, en la forma indicada, el art. 612-15, por Ley 11/2026, de 9 de julio",
         "id": "BOE-A-2026-24007",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se deroga",
         "texto": "el art. 641-8, SE MODIFICA y SE AÑADE, con los efectos indicados, determinados preceptos, por Decreto-ley 5/2025, de 25 de marzo",
         "id": "BOE-A-2025-10270",
-        "fecha": null
+        "fecha": null,
+        "codigo": "210"
       },
       {
         "relacion": "Se modifica",
         "texto": "la subsección 8 de la sección I del capítulo I del título III y SE AÑADE la subsección 12 a la sección única del capítulo II del título III y los arts. 641-15, 641-16 y 642-9, por Ley 5/2026, de 20 de mayo",
         "id": "BOE-A-2026-15679",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "el anexo, por Decreto-ley 3/2026, de 24 de marzo",
         "id": "BOE-A-2026-10430",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "y SE AÑADE determinados preceptos, con efectos desde el 1 de diciembre de 2025, por Decreto-ley 21/2025, de 14 de octubre",
         "id": "BOE-A-2026-561",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "con efectos desde el 1 de enero de 2025, el art. 612-3, por Ley 8/2025, de 30 de julio",
         "id": "BOE-A-2025-16833",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       },
       {
         "relacion": "Se modifica",
         "texto": "la disposición transitoria 1 del libro sexto del Código tributario de Catalunya, por Decreto-ley 10/2024, de 26 de noviembre",
         "id": "BOE-A-2024-27531",
-        "fecha": null
+        "fecha": null,
+        "codigo": "270"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambios_recibidos": [
     {

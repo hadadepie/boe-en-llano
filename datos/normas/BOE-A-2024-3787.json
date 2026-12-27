@@ -67,7 +67,7 @@
   },
   "vida": {
     "consolidada": true,
-    "consultado": "2026-11-25",
+    "consultado": "2026-12-27",
     "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-3787",
     "entrada_en_vigor": null,
     "notas": [],
@@ -77,9 +77,15 @@
         "relacion": "Corrección de errores",
         "texto": "en BOE núm. 60 de 8 de marzo de 2024",
         "id": "BOE-A-2024-4499",
-        "fecha": "2024-03-08"
+        "fecha": "2024-03-08",
+        "codigo": "201"
       }
-    ]
+    ],
+    "marcas": {
+      "derogada": false,
+      "anulada": false,
+      "vigencia_agotada": false
+    }
   },
   "cambia": [],
   "competencias": {
